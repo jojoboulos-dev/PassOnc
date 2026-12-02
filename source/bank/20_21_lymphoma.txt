@@ -48,6 +48,7 @@ N: Spread is contiguous (NS most); non-contiguous spread commoner in MC/LD; left
 N: Lanzkowsky gap-fill: RS-cell immunoglobulin variable-region genes carry crippling rearrangements (no Ig production); RS cells escape apoptosis via NF-κB — normally held inactive by IκB, released when IκB kinase (IKK) phosphorylates IκB and targets it for proteasomal degradation; NF-κB activation is the final common pathway of costimulation (CD40/CD40L), genetic lesions and EBV LMP1.
 N: Mixed cellularity: heterogeneous background (small lymphocytes, eosinophils, neutrophils, histiocytes, plasma cells, fibroblasts) with easily found RS cells; lymphocyte-depleted: reticulin fibrosis around single cells.
 N: NLPHL popcorn cells resemble germinal-centre centroblasts ultrastructurally; epithelioid histiocytes gather at the rim of nodules.
+N: Lanzkowsky second pass: RS cells depend on constitutive NF-κB — IKK phosphorylates IκB, which is ubiquitinated and degraded, freeing NF-κB to the nucleus; nodular sclerosis bands radiate from a thickened capsule along penetrating arteries; increased HRS cells not essential for diagnosis; NLPHL popcorn (LP) cells resemble germinal-centre centroblasts and are ringed by CD3+/CD57+ T-cell rosettes.
 Q: Reed–Sternberg cells of classical HL typically express:
 * CD30 and CD15, but not CD45
 - CD20 and CD45, but not CD30
@@ -96,6 +97,7 @@ N: Ann Arbor/Cotswolds (Lugano): I single region; II ≥2 regions same side; III
 N: 80–85% stage I–III; 15–20% stage IV (lung, marrow, bone, liver).
 N: Adverse factors: stage IV, B symptoms, bulk, extranodal disease, high ESR, anaemia, low albumin, male sex, slow early response on interim PET (Deauville score).
 N: Lung lesions may cavitate (exclude infection); a positive DAT may occur with or without haemolysis; neurological dysfunction is late and extremely rare; FDG-PET evaluates bone pain/raised alkaline phosphatase.
+N: Lanzkowsky second pass: lung lesions may cavitate (exclude infection); splenomegaly common, CT may show hypodense splenic lesions; DAT may be positive with or without haemolysis; baseline CBC, renal/hepatic chemistry, ESR/CRP; IWG criteria now also allow unidimensional measurement.
 Q: Which symptom is NOT a "B" symptom in Hodgkin lymphoma?
 * Pruritus
 - Drenching night sweats
@@ -151,6 +153,7 @@ N: Late effects: secondary breast cancer (chest RT in females — start annual M
 N: Oophoropexy before pelvic RT; testicular shielding.
 N: Overall survival >95% for early stage, ~90% for advanced stage.
 N: Testicular shielding with frog-leg position and fitted shield reduces scatter; coronary risk after mediastinal RT rises with time and with family history, obesity, smoking, hypertension, diabetes and hypercholesterolaemia (COG survivorship guidelines).
+N: Lanzkowsky second pass: relapsed/novel — bispecific AFM13 (CD30/CD16A) and anti-CD30 CAR-T in early trials; survivorship follow-up per COG guidelines (survivorshipguidelines.org), frequency driven by RT dose, chemotherapy and age; ovarian failure more likely in older girls treated with cyclophosphamide/alkylators; psychosocial and neurocognitive risk.
 Q: Brentuximab vedotin targets which antigen?
 * CD30
 - CD20
@@ -219,6 +222,7 @@ N: Lymphoblastic lymphoma = same disease as ALL with <25% marrow blasts; T-LBL m
 N: ALCL: CD30+, ALK+ in >90% of pediatric cases, t(2;5) NPM1–ALK (~80%); "hallmark" horseshoe nuclei; often cytotoxic granules; lymphomatoid papulosis may precede.
 N: Rare pediatric entities: pediatric-type follicular lymphoma (localised, BCL2-negative, excellent with excision), pediatric nodal marginal zone lymphoma, MALT, cutaneous T-cell lymphomas, large B-cell lymphoma with IRF4 rearrangement (Waldeyer ring).
 N: Predisposition: ataxia–telangiectasia, Wiskott–Aldrich, CVID, SCID, XLP, Bloom, Nijmegen, CMMRD, ALPS, HIV, post-transplant, anti-TNF (hepatosplenic T-cell lymphoma with infliximab + thiopurine).
+N: Lanzkowsky second pass: risk factors — post-transplant immunosuppression (T-depleted HSCT, SOT), EBV, HIV, possibly HTLV, inherited immunodeficiencies/DNA-repair defects; consider HIV testing, immune work-up and predisposition testing.
 Q: What is the characteristic translocation of Burkitt lymphoma?
 * t(8;14) MYC-IGH
 - t(14;18) BCL2-IGH
@@ -275,6 +279,7 @@ N: FAB/LMB groups: A completely resected stage I/abdominal II; B unresected (not
 N: Diagnosis: tissue or fluid with flow, cytogenetics (MYC FISH), molecular; LDH (≥2× normal adverse), uric acid; marrow and CSF; CT/PET.
 N: Outcomes: stage I–II 85–98%; stage III 85–90%; stage IV with marrow 85–90%; BL with CNS ~80% (better with rituximab).
 N: Lanzkowsky gap-fill: before any procedure with a mediastinal mass obtain chest CT with airway measurements; baseline labs include electrolytes, uric acid, LDH, calcium, phosphorus and creatinine; PET/CT may help staging and response but its role is less established than in HL.
+N: Lanzkowsky second pass: ALCL often disseminates non-contiguously, may become leukaemic and involve CNS; lymphoblastic lymphoma mostly adolescents with mediastinal mass/SVC syndrome — chest CT with airway measurement before any procedure/sedation; Murphy stage III includes abdominal implants on mesentery/peritoneum; CSF cytology/cell count/protein/glucose (omittable in some subsets); PET/PET-CT for staging and response.
 Q: In the Murphy (St Jude) staging system, any primary mediastinal NHL is at least stage:
 * III
 - I
@@ -323,6 +328,7 @@ N: ALCL: ALCL99 (BFM-type 6 courses, MTX 3 g/m² without IT was as good as 1 g/m
 N: Relapse: B-NHL relapse has poor salvage (~30%) — R-ICE then autologous/allogeneic HSCT, CAR-T for relapsed large B-cell; LBL relapse very poor; ALCL relapse often salvageable (vinblastine, allogeneic HSCT, crizotinib/brentuximab).
 N: Emergency steroids or low-dose RT (6–7.5 Gy) for airway/SVC compromise may be needed before diagnosis — obtain tissue within 48 h.
 N: Optimal CNS prophylaxis for lymphoblastic lymphoma remains unclear; US LBL patients enrol on COG ALL protocols; other ALCL regimens modelled on B-cell protocols give similar results; integrating vinblastine differently into frontline ALCL therapy may help.
+N: Lanzkowsky second pass: minimise cardiac, fertility, growth and neurocognitive harm; BFM lowered cranial RT to 12 Gy for LL and removed it for most others; LL treated on COG ALL protocols in the US; PMBL a distinct entity — DA-EPOCH-R gives high cumulative (infused) anthracycline, pediatric data limited; vinblastine active as single agent in relapsed ALCL; relapsed disease consolidated with HSCT after CR/VGPR.
 Q: Paediatric lymphoblastic lymphoma is treated with:
 * ALL-type (BFM-based) therapy including maintenance
 - Short intensive Burkitt-type courses
