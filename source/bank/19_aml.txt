@@ -1,5 +1,10 @@
 @T aml-epi | Acute myeloid leukemia | Epidemiology and predisposition to AML | easy | Lanzkowsky ch. 19
 R: AML is ~20% of childhood leukaemia (~500 US cases/year) but causes most acute leukaemia deaths; peaks in the neonatal period and adolescence. Multihit model: class I mutations (proliferation: RAS, FLT3, KIT, CBL) + class II (differentiation block: RUNX1, KMT2A, PML-RARA). Predisposition: Fanconi anaemia (~50% risk, increased chemo toxicity), severe congenital neutropenia (~21%, often preceded by CSF3R mutation, monosomy 7 in half), Shwachman–Diamond (~30%, chromosome 7 abnormalities), Down syndrome, DBA, dyskeratosis congenita, NF1, Bloom, Li–Fraumeni, AT. Therapy-related AML: alkylators → 3–5 y latency, −5/−7, poor-risk; topoisomerase II inhibitors (epipodophyllotoxins, anthracyclines) → short latency 6–36 months, KMT2A/11q23, FAB M4/M5. Identical-twin concordance approaches 100% if the affected twin was an infant.
+N: AML is the less common acute leukaemia of childhood (about 15–20%) but causes most leukaemia deaths; incidence peaks in infancy and again in adolescence.
+N: Predisposition: Fanconi anaemia (about 50% lifetime AML/MDS), severe congenital neutropenia (about 21%, often preceded by CSF3R mutation and monosomy 7), Shwachman–Diamond (about 30% MDS/AML), Down syndrome, Bloom, NF1, Noonan (JMML), Li–Fraumeni, familial platelet disorder (RUNX1), GATA2 deficiency, CEBPA germline.
+N: Therapy-related AML: alkylators → 5–10 years later, preceded by MDS, monosomy 5/7; epipodophyllotoxins/topoisomerase II inhibitors → 1–3 years, no MDS phase, FAB M4/M5 with 11q23 (KMT2A).
+N: Identical twins: concordance about double the general twin rate overall, approaching 100% when the first twin is an infant (shared placental clone).
+N: Multi-hit model: a preleukaemic initiating lesion plus a cooperating proliferative mutation (e.g. FLT3, RAS, KIT).
 Q: Which inherited marrow failure syndrome carries roughly a 50% risk of AML?
 * Fanconi anaemia
 - Diamond–Blackfan anaemia
@@ -38,6 +43,12 @@ E: AML peaks in infancy and adolescence, unlike ALL's 2–5-year peak.
 
 @T aml-clin | Acute myeloid leukemia | Clinical presentation, extramedullary disease and CNS involvement in AML | easy | Lanzkowsky ch. 19
 R: Median WBC 20,000/μL; ~20% >100,000. Auer rods suggest AML (especially M2/M3). Hb <9 g/dL in 50%; platelets <100,000 in 75%. WHO: ≥20% blasts, except t(8;21), inv(16)/t(16;16), t(15;17) define AML at any blast count. Coagulopathy: low fibrinogen, factors V, IX, X. TLS less common than in ALL, more in M4/M5. Extramedullary disease (myeloid sarcoma/chloroma, gingival hypertrophy, leukaemia cutis, orbit, paraspinal) in 10–20%; associated with t(8;21), inv(16), KMT2A; treat with AML therapy even without marrow involvement. CNS disease 5–10%; associated with hyperleukocytosis, M4/M5 (incl. M4eo/inv(16)), KMT2A, age <2 y; unlike ALL it does not affect OS or risk group. All patients receive IT therapy.
+N: Extramedullary disease in 10–20%: gingival hypertrophy, leukaemia cutis ("blueberry muffin" in infants), lymphadenopathy, myeloid sarcoma (chloroma) of orbit, periorbital and paraspinal sites; associated with t(8;21), inv(16), KMT2A-R and M4/M5.
+N: Myeloid sarcoma may precede marrow disease and is treated with AML therapy, not local therapy alone.
+N: CNS involvement at diagnosis in 5–10% (high WBC, M4/M5, infants, inv(16), KMT2A); unlike ALL it is not used for risk stratification — but all get IT cytarabine, and CNS-positive patients get twice-weekly IT until clear plus extra doses.
+N: Coagulopathy: DIC is classic in APL but also occurs in M4/M5; low fibrinogen and factors V, IX, X.
+N: Tumour lysis is less common than in ALL, more in M4/M5 with high WBC.
+N: Early deaths (first 2 weeks) come from leukostasis and haemorrhage; later deaths mainly from bacterial infection.
 Q: Which cytogenetic abnormality allows a diagnosis of AML even if marrow blasts are below 20%?
 * t(8;21)
 - Monosomy 7
@@ -83,6 +94,12 @@ E: Lanzkowsky lists hypofibrinogenaemia and low factors V, IX and X.
 
 @T aml-class | Acute myeloid leukemia | FAB/WHO classification and morphology of AML | easy | Lanzkowsky ch. 19
 R: FAB: M0 undifferentiated; M1 without maturation; M2 with maturation (t(8;21)); M3 APL (hypergranular, multiple Auer rods/faggot cells), M3v microgranular with bilobed nuclei; M4 myelomonocytic, M4eo with abnormal eosinophils (inv(16)); M5 monocytic (common <2 y); M6 erythroleukaemia; M7 megakaryoblastic (CD41, CD42, CD61; myelofibrosis; Down syndrome; t(1;22) RBM15-MKL1 in non-DS infants; platelet peroxidase on EM). M5 and M7 are commoner in early childhood. Myeloblasts: larger, 2–5 distinct nucleoli, granules, Auer rods, lower N:C ratio than lymphoblasts. Pediatric AML differs from adult: DNMT3A and TP53 mutations rare; GATA2, FLT3, CBL, KRAS/NRAS, WT1 common.
+N: WHO: ≥20% blasts for AML, except t(8;21), inv(16)/t(16;16), and t(15;17) which define AML at any blast count.
+N: Auer rods (needle-shaped azurophilic inclusions) = myeloid; bundles ("faggot cells") in APL.
+N: FAB: M0 minimal differentiation (MPO−, CD13/33+), M1 without maturation, M2 with maturation (t(8;21)), M3 APL (hypergranular; M3v microgranular with bilobed nucleus, high WBC), M4 myelomonocytic (M4Eo with inv(16)), M5 monocytic (infants, gum/skin, CNS, KMT2A), M6 erythroid, M7 megakaryoblastic (Down syndrome; t(1;22) in non-DS infants; myelofibrosis; dry tap).
+N: Young children: M5 and M7 commoner; older children: M1–M3.
+N: Markers: MPO, CD13, CD33, CD117 (myeloid); CD14, CD64, CD11b/c, non-specific esterase (monocytic); glycophorin (M6); CD41, CD61 (M7).
+N: Pediatric AML genomics differ from adult: DNMT3A and TP53 rare; fusions, FLT3, NRAS/KRAS, KIT, WT1, GATA2, CBL, MYC-ITD commoner.
 Q: Which immunophenotype is characteristic of acute megakaryoblastic leukaemia (FAB M7)?
 * CD41, CD42 and CD61 positive
 - CD14 and CD64 positive
@@ -121,6 +138,11 @@ E: Myeloblasts are larger with granules, Auer rods and prominent nucleoli.
 
 @T aml-genetics | Acute myeloid leukemia | Cytogenetic and molecular risk groups in AML | easy | Lanzkowsky ch. 19
 R: Favourable: t(8;21) RUNX1-RUNX1T1 (~15%, M2, chloromas) and inv(16)/t(16;16) CBFB-MYH11 (core-binding factor leukaemias), t(15;17) PML-RARA, NPM1 mutation, biallelic/bZIP CEBPA, GATA1s (DS). Unfavourable: FLT3-ITD with high allelic ratio (15–30% of paediatric AML; high WBC, normal karyotype), monosomy 7, del(5q)/−5, inv(3)/t(3;3) MECOM, t(6;9) DEK-NUP214, NUP98 fusions, CBFA2T3-GLIS2, KMT2A-AFDN t(6;11), t(10;11) MLLT10, t(4;11), FUS-ERG, ETV6 fusions. KMT2A-r affects 15–20% of childhood AML with variable outcome: t(1;11) EFS >90%, t(6;11) ~10%.
+N: Favourable: t(8;21) RUNX1–RUNX1T1 (~15%, M2, myeloid sarcoma, KIT mutations), inv(16)/t(16;16) CBFB–MYH11 (~15%, M4Eo), t(15;17) PML–RARA, NPM1 mutation, biallelic CEBPA (bZIP), DS-ML with GATA1, t(1;11) KMT2A–MLLT11 (EFS >90%).
+N: Unfavourable: monosomy 7, −5/5q−, FLT3-ITD with high allelic ratio (and without NPM1), KMT2A partners t(6;11), t(10;11), t(4;11); t(6;9) DEK–NUP214; NUP98–NSD1 and NUP98–KDM5A; CBFA2T3–GLIS2 (inv(16)(p13q24), non-DS infant AMKL); t(7;12) MNX1 in infants; complex karyotype; t(8;16).
+N: FLT3-ITD in 15–30% of pediatric AML (rises with age); NUP98–NSD1 frequently co-occurs with FLT3-ITD and is very poor.
+N: KMT2A-R AML is 15–20% of childhood AML and outcome depends on partner: t(1;11) >90% EFS, t(6;11) about 10%.
+N: Core binding factor (t(8;21), inv(16)) AML: excellent with chemotherapy; no HSCT in CR1.
 Q: Which AML genetic lesion is considered favourable risk?
 * NPM1 mutation
 - FLT3-ITD with high allelic ratio
@@ -159,6 +181,14 @@ E: Monosomy 7 and del(5q) are unfavourable.
 
 @T aml-support | Acute myeloid leukemia | Supportive care, hyperleukocytosis and cardioprotection in AML | easy | Lanzkowsky ch. 19
 R: Deaths in the first 2 weeks: leukostasis and haemorrhage; later: bacterial infection. Up to 70% have a bacterial infection each course; viridans streptococcal bacteraemia >40% (high-dose cytarabine, mucositis); invasive fungal ~20%. Measures: hospitalise until ANC recovery, empiric antibiotics for first fever 38.4°C, cefepime/vancomycin prophylaxis after chemo until count recovery, PJP prophylaxis, antifungal escalation, chlorhexidine, ethanol locks, G-CSF. Platelets <10,000 or bleeding; RBC if Hb <8. Hyperleukocytosis (>100,000): leukostasis (CNS, pulmonary); leukapheresis lowers blasts but does not correct metabolic problems or anaemia; exchange transfusion <10 kg. Anthracycline cardiotoxicity risks: female, young age, high cumulative dose, time since exposure. Dexrazoxane (iron chelator) at 10:1 ratio to doxorubicin before each dose.
+N: Up to 70% have a bacteraemia each course; viridans streptococci bacteraemia >40% cumulatively (high-dose cytarabine, mucositis); invasive fungal infection ~20%.
+N: Inpatient stay after each course until ANC recovers (rising for 2 days) and afebrile reduces toxic deaths.
+N: Prophylaxis: levofloxacin or empirical cefepime/vancomycin per protocol, PJP prophylaxis, antifungal (echinocandin or posaconazole/voriconazole — mould-active), ethanol lock of lines.
+N: Hyperleukocytosis (WBC >100,000) → leukostasis (CNS: headache, confusion, stroke; lung: hypoxia, haemorrhage); occurs at lower counts in AML than ALL because blasts are large and sticky.
+N: Leukapheresis or exchange (if <10 kg) reduces blasts rapidly but does not fix metabolic problems or anaemia; avoid red cell transfusion before cytoreduction (raises viscosity).
+N: Platelets kept above 10,000 (higher if bleeding/DIC); red cells 3–5 mL/kg raises Hb about 1 g/dL.
+N: Dexrazoxane: iron chelator/topoisomerase IIβ inhibitor, 10:1 ratio to doxorubicin-equivalent dose, given before anthracycline; baseline and per-cycle echocardiogram.
+N: G-CSF 5 µg/kg after each course until ANC >1000 shortens neutropenia (protocol dependent).
 Q: What is the most common cause of death in the first 2 weeks after AML diagnosis?
 * Leukostasis and haemorrhage
 - Bacterial sepsis
@@ -204,6 +234,14 @@ E: About 20%, versus up to 70% with bacterial infection per course.
 
 @T aml-tx | Acute myeloid leukemia | Treatment, MRD and HSCT indications in newly diagnosed AML | easy | Lanzkowsky ch. 19
 R: OS ~65%; up to 85% achieve CR; relapse 20–40%. COG backbone: ADE induction (cytarabine 100 mg/m² q12h ×10 d, daunorubicin 50 mg/m² days 1,3,5 with dexrazoxane, etoposide) + gemtuzumab ozogamicin (anti-CD33–calicheamicin) day 6; 5 courses or 3 + HSCT; etoposide recently omitted; gilteritinib for FLT3+. G-CSF after each course. MRD by flow/PCR: end-induction MRD >0.02% (or >0.1% after induction 1) is adverse; ~a quarter of MRD-negative patients still relapse. HSCT in CR1: not for favourable cytogenetics; considered for FLT3-ITD, high-risk translocations, and MRD >0.1% after induction 1 (unless NPM1, CEBPA, CBF). Post-transplant 5-y OS: 47% in CR, 28% in relapse, 17% in induction failure.
+N: Backbone: induction 1 and 2 with cytarabine + anthracycline (daunorubicin/ADE or mitoxantrone), then intensification with high-dose cytarabine ± etoposide or with asparaginase (Capizzi); total 4–5 cycles; no maintenance.
+N: Gemtuzumab ozogamicin (anti-CD33–calicheamicin) added to induction 1 improved relapse-free survival in AAML0531 (benefit greatest with high CD33); risk of SOS/VOD.
+N: About 85% achieve CR; 20–40% relapse; overall survival about 65–70%.
+N: MRD by multiparameter flow (≥0.1% after induction 1 is adverse) or PCR for fusions/NPM1; even MRD-negative patients relapse in about 25%.
+N: HSCT in CR1: high-risk cytogenetics, FLT3-ITD with high allelic ratio (without NPM1/CEBPA), persistent MRD after induction 1 (except favourable genetics), induction failure; not for CBF, NPM1, CEBPA, APL, DS-ML.
+N: 5-year OS after HSCT: about 47% in CR, 28% in relapse, 17% in primary induction failure.
+N: FLT3 inhibitors: sorafenib (AAML1031 improved EFS in high-allelic-ratio FLT3-ITD), midostaurin, gilteritinib (in current COG trial).
+N: CPX-351 (liposomal daunorubicin:cytarabine 1:5 molar) being tested frontline; may reduce cardiotoxicity.
 Q: Which antibody–drug conjugate added to frontline AML induction improved EFS in AAML0531?
 * Gemtuzumab ozogamicin (anti-CD33)
 - Inotuzumab ozogamicin (anti-CD22)
@@ -249,6 +287,12 @@ E: CPX-351 persists in marrow and may reduce cardiotoxicity; it is being studied
 
 @T aml-relapse | Acute myeloid leukemia | Relapsed and refractory AML and novel targets | easy | Lanzkowsky ch. 19
 R: About 30–50% relapse. Achieving CR2 is the most important prognostic factor; relapse <1 year from diagnosis has 13% 5-y survival vs 36% if later. Reinduction: FLAG-Ida (fludarabine, cytarabine, G-CSF, idarubicin); pneumonia is the commonest toxicity. Post-transplant relapse: ~85% do not survive; options include withdrawal of immunosuppression, DLI, chemo, TKI, second HSCT (only in MRD-negative CR2). Novel targets: menin inhibitors and DOT1L inhibitors (pinometostat) for KMT2A-r; CD123 (flotetuzumab, CD123×CD3); mesothelin (anetumab ravtansine) expressed in 25–35%; MDM2 inhibitors; MEK inhibitor trametinib for RAS-mutant; venetoclax (BCL-2); hypomethylating agents.
+N: About 50% of children with AML relapse overall; achieving CR2 is the key prognostic factor.
+N: Early relapse (<1 year from diagnosis) 5-year survival about 13%; late relapse about 36%.
+N: Reinduction: FLAG-Ida (fludarabine, high-dose cytarabine, G-CSF, idarubicin) or FLAG alone if anthracycline limit reached; liposomal daunorubicin (CPX-351 or DNX) less cardiotoxic; then HSCT.
+N: Post-HSCT relapse: about 85% die; second HSCT only for MRD-negative remission.
+N: Targets: CD33 (gemtuzumab), CD123 (flotetuzumab bispecific, CAR-T), mesothelin (anetumab ravtansine), FLT3 (gilteritinib), menin inhibitors for KMT2A-R and NPM1 (revumenib approved 2024 — update beyond Lanzkowsky), DOT1L inhibitor (pinometostat), MEK (trametinib) for RAS-mutated, BCL-2 (venetoclax), hypomethylating agents (azacitidine, decitabine), HDAC inhibitors.
+N: Bortezomib added frontline (AAML1031) gave no benefit.
 Q: What is the most important prognostic factor for overall survival in relapsed AML?
 * Achieving a second complete remission
 - WBC at relapse
@@ -294,6 +338,15 @@ E: TARGET found mesothelin in 25–35%; anetumab ravtansine is being studied.
 
 @T aml-apl | Acute myeloid leukemia | Acute promyelocytic leukemia (APL) | easy | Lanzkowsky ch. 19
 R: APL is 5–10% of paediatric AML; t(15;17) PML-RARA arrests differentiation at the promyelocyte stage. <5% have variant RARA partners (e.g., ZBTB16 t(11;17) — ATRA-resistant). Standard risk WBC <10,000/μL; high risk >10,000. Start ATRA immediately on suspicion — haemorrhage is the main early danger. ATRA + arsenic trioxide (ATO binds PML, degrading the fusion): 2-y EFS 97% vs 86% for ATRA–chemo; high-risk patients add idarubicin. DIC: keep platelets ≥50,000 and fibrinogen ≥100 mg/dL; antifibrinolytics only for life-threatening haemorrhage. Differentiation syndrome: fever, weight gain, oedema, dyspnoea with infiltrates, effusions, hypotension, renal failure; treat with dexamethasone 10 mg/m² q12h; stop ATRA/ATO only if critically ill.
+N: APL is 5–10% of pediatric AML (commoner in Hispanic and Italian populations); PML–RARA t(15;17); <5% variant RARA partners (PLZF/ZBTB16 t(11;17) is ATRA-resistant).
+N: Morphology: hypergranular promyelocytes with Auer rod bundles; microgranular variant M3v (bilobed nuclei, high WBC); flow CD33+, CD13+, HLA-DR negative, CD34 negative.
+N: Risk: standard WBC <10,000; high ≥10,000.
+N: Start ATRA immediately on suspicion — before genetic confirmation — because early haemorrhagic death is the main threat.
+N: Coagulopathy (DIC plus hyperfibrinolysis via annexin II): keep platelets ≥30–50,000 and fibrinogen ≥100–150 mg/dL with platelets and cryoprecipitate/FFP; avoid LP and central lines until coagulopathy corrected.
+N: ATRA + arsenic trioxide (no chemotherapy) for standard risk: 2-year EFS 97% vs 86% with ATRA-chemo (APL0406); COG AAML1331 confirmed in children; high risk adds limited anthracycline or gemtuzumab.
+N: Differentiation syndrome: fever, weight gain, oedema, pulmonary infiltrates, effusions, hypotension, renal failure → dexamethasone 10 mg/m² every 12 h immediately; hold ATRA/ATO only if severe; prophylactic steroids if WBC high.
+N: Arsenic: QTc prolongation (keep K >4, Mg >2), hepatotoxicity; ATRA: pseudotumour cerebri (headache — commoner in children; lower dose 25 mg/m²/day).
+N: Monitor PML–RARA by PCR; molecular relapse → treat before haematological relapse.
 Q: In APL, which WBC count at diagnosis defines high-risk disease?
 * >10,000/μL
 - >50,000/μL
@@ -346,6 +399,13 @@ E: Early ATRA reduces fatal haemorrhage; start on morphologic suspicion.
 
 @T aml-ds | Acute myeloid leukemia | Myeloid leukaemia of Down syndrome and transient abnormal myelopoiesis | easy | Lanzkowsky ch. 19
 R: TAM/TMD affects 4–10% of DS (and mosaic) neonates: circulating megakaryoblasts identical to AMKL, hepatosplenomegaly; remits spontaneously in 4–10 weeks in most; severe cases (organ infiltration, hydrops, liver fibrosis) get low-dose cytarabine or exchange. ~20% of TAM survivors develop AMKL (DS-ML) by age 4; overall 1–2% of DS children develop DS-ML. GATA1 mutation (GATA1s) increases cytarabine sensitivity. DS-ML: low WBC, no CNS disease; CR ~90%, EFS 70–80%; AAML0431 reduced-intensity therapy 5-y EFS ~91%; day-28 MRD matters (DFS 93% vs 76%). Age >4 y: lacks GATA1, EFS ~33%, treat as non-DS AML. HSCT usually not needed.
+N: Transient abnormal myelopoiesis (TAM/TMD) in 4–10% of DS newborns (including mosaics): circulating megakaryoblasts, hepatosplenomegaly, effusions, liver fibrosis; GATA1 mutation.
+N: TAM resolves spontaneously in most by 4–10 weeks; treat with low-dose cytarabine only if life-threatening (hydrops, liver failure, hyperviscosity, WBC very high).
+N: About 20% of TAM survivors develop ML-DS (AMKL) by age 4; overall 1–2% of DS children develop ML-DS.
+N: ML-DS: under 4 years, low WBC, often preceded by MDS phase with thrombocytopenia, no CNS disease, GATA1s plus trisomy 21; blasts very sensitive to cytarabine (CBS gene dosage, GATA1).
+N: Reduced-intensity therapy (AAML0431): 5-year EFS about 91%, OS 93%; MRD ≥0.01% at end of induction 1 lowers DFS (76% vs 93%).
+N: DS children >4 years with AML often lack GATA1 and behave like sporadic AML (EFS ~33%) — treat with standard AML therapy.
+N: Increased toxicity: mucositis, infections, cardiotoxicity; anthracycline doses reduced.
 Q: What proportion of Down syndrome newborns develop transient abnormal myelopoiesis?
 * 4–10%
 - <1%
@@ -384,6 +444,11 @@ E: 5-y DFS 93% for MRD-negative vs 76% for MRD-positive at day 28.
 
 @T aml-infant | Acute myeloid leukemia | Infant AML | easy | Lanzkowsky ch. 19
 R: AML <2 y has distinct biology: KMT2A rearrangements in ~50%, monocytic (M4/M5) and megakaryoblastic (M7) phenotypes, hyperleukocytosis, CNS and skin involvement (leukaemia cutis). Organ immaturity increases toxicity, especially anthracycline cardiotoxicity; dose by body weight rather than BSA.
+N: AML under 2 years: KMT2A rearrangements in about 50%; M5 and M7 frequent; skin and CNS involvement common.
+N: Non-DS infant AMKL subtypes: t(1;22) RBM15–MKL1 (favourable), CBFA2T3–GLIS2 (very poor), NUP98–KDM5A (poor), HOX-rearranged.
+N: t(7;12)(q36;p13) MNX1–ETV6: almost exclusively in infants, poor prognosis.
+N: Dose by weight (not BSA) under protocol thresholds (e.g. <0.6 m²) because of organ immaturity and higher anthracycline cardiotoxicity.
+N: Congenital leukaemia (first month): leukaemia cutis nodules; some KMT2A-R congenital AML remit spontaneously.
 Q: How should chemotherapy doses be calculated for infants with AML?
 * By body weight rather than body surface area
 - By BSA with a 25% increase
