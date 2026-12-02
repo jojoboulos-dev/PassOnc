@@ -1,0 +1,106 @@
+@T hm-genomic-methods | Genomic methods and reference values | Molecular and genomic testing methods in haematology/oncology | easy | Lanzkowsky 7e, Ch 1
+R: Genetic testing aims to find the causative variant (targeted gene or panel sequencing), to map disease through markers co-inherited with it (linkage analysis using SNPs or short tandem repeats — useful when the mutation is regulatory), or to survey the whole genome (whole-exome or whole-genome sequencing). FISH detects classic translocations and copy changes and remains a key clinical test in leukaemia and solid tumours; array CGH and SNP arrays detect copy number changes and loss of heterozygosity; targeted PCR detects single known variants quickly (factor V Leiden, JAK2 V617F); Sanger sequencing finds point mutations but misses deletions and structural variants; NGS sequences millions of fragments in parallel (a genome for under about $1000). All methods generate variants of uncertain significance that must be interpreted cautiously.
+N: WES captures only exons (cheaper historically); WGS also covers regulatory and structural variation; long-read sequencing simplifies alignment and structural variant detection.
+N: RNA sequencing detects fusions (e.g. Ph-like ALL, cryptic AML fusions) and expression signatures; methylation profiling classifies CNS tumours and sarcomas.
+N: Germline testing uses blood or, if haematological malignancy contaminates blood, cultured skin fibroblasts; somatic testing uses tumour.
+N: Direct-to-consumer genotyping arrays report questionable risk information.
+N: Incidental/secondary findings and VUS need genetic counselling; reclassification over time is common.
+Q: Which method is best for detecting known recurrent translocations at diagnosis of leukaemia?
+* FISH (with karyotype/PCR)
+- Sanger sequencing
+- Linkage analysis
+- Whole-exome sequencing alone
+- Haemoglobin electrophoresis
+E: FISH remains a key clinical method for classic cytogenetic changes.
+Q: Which limitation applies to Sanger sequencing?
+* It misses copy number and structural changes
+- It cannot detect point mutations
+- It is the cheapest genome-wide test
+- It sequences millions of fragments in parallel
+- It detects methylation
+E: Array CGH or SNP arrays were used to complement it.
+Q: When is linkage analysis particularly useful?
+* When the causal mutation lies in regulatory regions such as enhancers or promoters
+- When the variant is already known
+- For somatic tumour profiling
+- For measuring MRD
+- For HLA typing only
+E: Markers near the causal variant segregate with disease in families.
+Q: Which test is a rapid, low-cost method for a single known variant like factor V Leiden?
+* Targeted PCR
+- Whole-genome sequencing
+- Karyotype
+- Array CGH
+- Bone marrow biopsy
+E: It only detects the predefined variant.
+Q: Which sample is used for germline testing in a patient with leukaemic cells in the blood?
+* Cultured skin fibroblasts
+- Peripheral blood
+- Bone marrow
+- Buccal swab always
+- Tumour tissue
+E: Blood and marrow contain the malignant clone.
+Q: What does whole-exome sequencing omit?
+* Most non-coding regulatory and intronic regions
+- All exons
+- Mitochondrial genes only
+- The X chromosome
+- Nothing
+E: WGS covers coding and non-coding regions.
+
+@T hm-ref-values | Genomic methods and reference values | Normal haematological values in fetuses, newborns and children (Lanzkowsky Appendix) | easy | Lanzkowsky 7e, Appendix
+R: Pediatric haematological values change rapidly after birth; knowing them prevents unnecessary investigations. Fetal Hb rises from about 11.7 g/dL at 18–21 weeks to about 13.6 g/dL after 30 weeks while MCV falls from ~131 to ~114 fL. Term cord blood Hb averages about 16.8 g/dL, rises to ~18.4 g/dL on day 1 (haemoconcentration) and falls back to ~16.8 by day 14; newborn MCV is about 105–110 fL. Total blood volume is about 80–85 mL/kg in newborns, falling toward ~70–75 mL/kg in older children. HbF is ~60–80% at birth and falls to adult levels (<2%) by 1–2 years; HbA2 is low at birth. Platelet counts (150–450 × 10⁹/L) are similar to adult ranges from birth; neonatal neutrophil counts peak at 12–24 hours.
+N: Physiological nadir: ~11 g/dL at 8–12 weeks in term infants; ~8 g/dL at 4–8 weeks in very preterm infants.
+N: Lymphocyte predominance from about 2 weeks to 4–5 years; neutrophils predominate thereafter (the "crossovers").
+N: Neonatal coagulation: vitamin K–dependent factors (II, VII, IX, X) and contact factors (XI, XII) are ~50% of adult levels, prolonging PT/aPTT; fibrinogen, FV, FVIII and VWF are normal or high; antithrombin and protein C/S are low; preterm infants are lower still — always use age-specific ranges.
+N: Neonatal red cells have lower activity of some enzymes and glutathione stability (oxidant susceptibility) but higher PK/G6PD activity reflecting young cell age; methaemoglobin levels are slightly higher in newborns.
+N: Serum iron and TSAT are high at birth then fall in infancy; ferritin peaks in the first month then falls with growth.
+Q: What is the mean term cord blood haemoglobin?
+* About 16.8 g/dL
+- About 11 g/dL
+- About 22 g/dL
+- About 13 g/dL
+- About 9 g/dL
+E: It rises transiently on day 1 to about 18.4 g/dL.
+Q: What is the approximate total blood volume of a term newborn?
+* About 80–85 mL/kg
+- About 40 mL/kg
+- About 120 mL/kg
+- About 60 mL/kg
+- About 150 mL/kg
+E: Blood volume per kg falls slightly with age.
+Q: What is the approximate MCV of a term newborn?
+* About 105–110 fL
+- About 70 fL
+- About 85 fL
+- About 130 fL
+- About 60 fL
+E: Fetal red cells are larger; MCV falls through infancy.
+Q: At what age does HbF fall to adult levels?
+* By about 1–2 years
+- By 1 week
+- By 10 years
+- Never
+- At puberty
+E: HbF is about 60–80% at birth.
+Q: Which coagulation factors are physiologically low in term newborns?
+* Vitamin K–dependent and contact factors (II, VII, IX, X, XI, XII)
+- Fibrinogen and factor VIII
+- Von Willebrand factor
+- Factor V
+- All factors are at adult levels
+E: VWF and FVIII are normal or high in neonates.
+Q: Why does fetal MCV fall with gestation?
+* Erythropoiesis shifts from large early fetal cells toward smaller definitive red cells
+- Iron deficiency develops in utero
+- Thalassaemia is universal in fetuses
+- Fetal cells shrink from dehydration
+- Measurement error only
+E: MCV falls from about 131 fL at 18–21 weeks to about 114 fL after 30 weeks.
+Q: When do lymphocytes predominate over neutrophils in childhood?
+* From about 2 weeks to 4–5 years of age
+- Only in the first 24 hours
+- Throughout adolescence
+- Never
+- Only after 10 years
+E: Neutrophils predominate at birth and again after early childhood.
