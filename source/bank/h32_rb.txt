@@ -1,0 +1,117 @@
+@T h-rb-genetics | Retinoblastoma | Advanced RB1 genetics and molecular testing (Pizzo) | hard | Pizzo ch. 32
+R: Pizzo: ~60% of RB is nonheritable unilateral, 15% heritable unilateral, 25% heritable bilateral; overall ~45% heritable in developed-country series. RB1 locus ~200 kb, 27 exons, 4.7-kb transcript expressed broadly (brain, kidney, ovary, retina). Second-allele inactivation: loss of the wild-type chromosome with reduplication of the mutant one (LOH), point mutations, deletions, or promoter hypermethylation. De novo germline mutations arise preferentially on the paternal allele (also in sporadic osteosarcoma). pRB (928 aa, 110 kDa, nuclear) recruits HDAC1 to repress E2F1 targets; phosphatases reset pRB after mitosis. ~5% carry gross deletions including RB1 (interstitial 13q deletions 4 kb–33 Mb, non-recurrent breakpoints): larger deletions cause dysmorphism, short stature, feeding difficulties and prolonged neutropenia on some regimens without worse tumour outcome. Testing: sequencing of exons, flanking introns and promoter, deletion/duplication analysis, promoter methylation; deep (~2500×) sequencing detects low-level mosaicism. RB1-negative tumours: MYCN amplification (median age 4 months) or chromothripsis inactivating RB1. Aqueous humour liquid biopsy: 6p gain ~2-fold enucleation risk; needle tracks heal without seeding.
+Q: According to Pizzo, approximately what proportion of all retinoblastoma is heritable and bilateral?
+* 25%
+- 5%
+- 15%
+- 45%
+- 60%
+E: ~60% nonheritable unilateral, 15% heritable unilateral, 25% heritable bilateral.
+Q: In tumours lacking detectable RB1 point mutations or MYCN amplification, which mechanism may inactivate RB1?
+* Chromothripsis
+- Microsatellite instability
+- Telomere lengthening
+- Gene amplification of RB1
+- Mitochondrial DNA deletion
+E: Pizzo notes chromothripsis as a cause of RB1 inactivation in a small subset.
+Q: Which mechanism is commonly responsible for the second "hit" making the RB1 locus homozygous?
+* Loss of the wild-type chromosome with reduplication of the mutant chromosome
+- Gene amplification
+- Activating point mutation
+- Translocation to an Ig locus
+- Gain of chromosome 13
+E: LOH by chromosome loss and reduplication is common; point mutations, deletions and promoter methylation also occur.
+Q: Pizzo describes deep sequencing at what approximate depth to detect low-level RB1 mosaicism?
+* ~2500×
+- ~10×
+- ~30×
+- ~100×
+- ~500×
+E: Deep (2500×) sequencing can reveal low-level mosaicism.
+Q: Patients with large constitutional 13q deletions treated with chemotherapy for RB may experience:
+* Prolonged neutropenia without increased treatment failure
+- Increased treatment failure
+- Severe ototoxicity in all
+- Resistance to carboplatin
+- Spontaneous regression
+E: Pizzo notes prolonged neutropenia with some regimens but no excess treatment failures.
+Q: The pRB–E2F1 repressor complex silences transcription by recruiting which enzyme?
+* Histone deacetylase 1 (HDAC1)
+- DNA methyltransferase 1
+- Telomerase
+- Topoisomerase II
+- CDK4
+E: HDAC1 recruitment to E2F-regulated promoters represses S-phase genes.
+Q: Size of 13q deletions in RB patients, per comparative genomic hybridisation studies in Pizzo, ranges:
+* From ~4 kb to 33 Mb with non-recurrent breakpoints
+- Always exactly 13q14.2 only
+- Always >50 Mb
+- Recurrent 1-Mb deletion in all
+- Only whole-chromosome monosomy
+E: Breakpoints are non-recurrent; larger deletions produce the dysmorphic phenotype.
+
+@T h-rb-clin | Retinoblastoma | Advanced clinical and prognostic aspects of retinoblastoma (Pizzo) | hard | Pizzo ch. 32
+R: In developed countries >97–98% survive; second cancers are now the leading cause of death in RB survivors there. Spontaneous hyphema without trauma (rubeosis iridis) warrants evaluation for RB; glaucoma from neovascular angle, synechiae, or forward iris–lens displacement; pseudohypopyon from anterior seeding; intraocular RB is painless unless glaucoma/inflammation. Diffuse infiltrating RB: older children, unilateral sporadic, mimics uveitis/endophthalmitis, no calcified mass; good prognosis after enucleation — any child with endophthalmitis should be considered to have it until proven otherwise. Histology: viable cells cuff vessels within 90–110 µm (pseudorosettes), necrosis with dystrophic calcification; basophilic DNA deposits on vessel walls. Diagnostic FNAB only for atypical presentations, with precautions. Most important pathologic predictors of metastasis: tumour at the optic nerve transection margin and extrascleral orbital extension; severe anaplasia adds risk. Trilateral RB: 1/180 heritable patients receiving IV chemo developed pineoblastoma vs 3/35 not receiving it — protective effect debated; pineoblastoma survival improved from <5% to ~40% (chemo + autologous SCT). Ophthalmic artery chemosurgery (Kaneko, Japan; Abramson, US) gives superior salvage of advanced eyes vs systemic chemo. EBRT in young heritable patients nearly triples second cancers; reserved for monocular patients with exhausted options.
+Q: Per Pizzo, what is currently the leading cause of death among retinoblastoma patients in developed countries?
+* Second cancers
+- Metastatic retinoblastoma
+- Trilateral retinoblastoma
+- Chemotherapy toxicity
+- Anaesthesia complications
+E: With >97% survival of the eye tumour, second malignancies dominate mortality in heritable RB.
+Q: Diffuse infiltrating retinoblastoma typically:
+* Occurs in older children, mimics uveitis/endophthalmitis, and lacks a calcified mass
+- Is bilateral and familial
+- Presents in neonates with leukocoria
+- Has a dismal prognosis after enucleation
+- Is MYCN-amplified
+E: Any child with endophthalmitis signs should be considered to have it until proven otherwise; prognosis after enucleation is good.
+Q: Spontaneous hyphema without trauma in a young child should prompt evaluation for retinoblastoma because of:
+* Bleeding from rubeosis iridis (iris neovascularisation)
+- Vitamin K deficiency
+- Haemophilia only
+- Optic neuritis
+- Corneal abrasion
+E: Rubeosis iridis from RB can bleed into the anterior chamber.
+Q: Which histopathologic findings are the most important predictors of metastasis after enucleation?
+* Tumour at the optic nerve transection and extrascleral orbital extension
+- Focal choroidal invasion <3 mm
+- Prelaminar optic nerve invasion
+- Calcification
+- Flexner–Wintersteiner rosettes
+E: These features indicate residual disease and the highest metastatic risk.
+Q: In Pizzo, viable retinoblastoma cells form perivascular cuffs extending approximately how far from vessels?
+* 90–110 µm
+- 10–20 µm
+- 500 µm
+- 1–2 mm
+- 5 mm
+E: Viability depends on blood supply, producing pseudorosettes with surrounding necrosis and calcification.
+Q: With intensive chemotherapy and autologous stem cell transplant, survival of trilateral retinoblastoma (pineoblastoma) has improved to approximately:
+* 40%
+- <5%
+- 15%
+- 70%
+- 90%
+E: A meta-analysis showed improvement from <5% to ~40%.
+Q: The concept of selective ophthalmic artery chemotherapy was originally developed by:
+* Kaneko in Japan, later introduced to the US by Abramson
+- Knudson in the US
+- Reese and Ellsworth
+- Murphree in the UK
+- Shields in Canada
+E: Intra-arterial (ophthalmic artery chemosurgery) began in Japan.
+Q: In Pizzo, external beam radiotherapy for retinoblastoma is now usually reserved for:
+* Monocular patients with intraocular disease who have exhausted other options
+- All Group B eyes
+- Unilateral Group A tumours
+- Prophylaxis of trilateral RB
+- Every bilateral patient
+E: EBRT nearly triples second cancers in young heritable patients.
+Q: Gain of which chromosome arm in aqueous humour cfDNA was associated with a two-fold higher risk of enucleation?
+* 6p
+- 1q
+- 16q
+- 13q
+- 17p
+E: Chromosome 6p gain in aqueous humour cfDNA correlated with eye loss.

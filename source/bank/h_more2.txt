@@ -1,0 +1,179 @@
+@T h-lpd | Non-Hodgkin lymphoma | Cancer in primary immunodeficiency and XLP (Pizzo) | hard | Pizzo ch. 20
+R: T-cell immunodeficiency predisposes to EBV lymphomas; prolonged immunosuppression (HIV, transplant) to HHV-8 Kaposi sarcoma and HPV squamous cancers. International Immunodeficiency Cancer Registry (Good & Gatti, Minnesota, 1970s): among PID patients with cancer — ataxia-telangiectasia 30%, CVID 24%, Wiskott–Aldrich 16%, SCID 8%, IgA deficiency 8%, XLA 4%. DNA-repair immunodeficiencies with carcinoma risk: Nijmegen breakage, AT, Bloom, Werner. AT (ATM, PI3-kinase family): 1 in 40,000–100,000, cerebellar degeneration, defective checkpoint activation after ionising radiation, aberrant antigen-receptor rearrangement (TCR/IG translocations). XLP: 1–3 per million males; XLP1 SH2D1A (SAP, SLAM-associated protein), XLP2 BIRC4/XIAP; fulminant infectious mononucleosis/EBV-HLH, dysgammaglobulinaemia, lymphoma; hepatic failure with coagulopathy and pancytopenia are ominous.
+Q: In the International Immunodeficiency Cancer Registry, which PID accounted for the largest share of cancer cases?
+* Ataxia-telangiectasia (~30%)
+- CVID
+- Wiskott–Aldrich
+- SCID
+- X-linked agammaglobulinaemia
+E: Followed by CVID 24% and WAS 16%.
+Q: XLP type 1 is caused by mutations in:
+* SH2D1A (SAP)
+- BIRC4 (XIAP)
+- PRF1
+- ATM
+- WAS
+E: XLP2 is caused by XIAP/BIRC4; both present with EBV-driven HLH.
+Q: The cardinal presentation of XLP1 after primary EBV infection is:
+* Fulminant infectious mononucleosis/EBV-HLH with liver failure
+- Isolated thrombocytopenia
+- Burkitt lymphoma at birth
+- Recurrent pyogenic infections only
+- Eczema and microthrombocytopenia
+E: Lymphoma and dysgammaglobulinaemia are other phenotypes.
+Q: ATM, mutated in ataxia-telangiectasia, belongs to which kinase family?
+* Phosphatidylinositol 3-kinase–related kinases
+- Receptor tyrosine kinases
+- Cyclin-dependent kinases
+- MAP kinases
+- JAK kinases
+E: ATM activates checkpoints and p53 after double-strand breaks.
+Q: Prolonged iatrogenic immunosuppression increases the risk of which virus-associated solid tumour?
+* HHV-8 associated Kaposi sarcoma
+- EBV-negative Wilms tumour
+- HPV-associated retinoblastoma
+- Hepatitis B neuroblastoma
+- HTLV-1 osteosarcoma
+E: HPV-associated squamous carcinomas also increase.
+
+@T h-nrsts | Rhabdomyosarcoma and soft-tissue sarcomas | Advanced NRSTS epidemiology, risk and surgery (Pizzo) | hard | Pizzo ch. 26
+R: ~7% of STS patients have monogenic predisposition (higher in children): Li–Fraumeni, hereditary RB, Werner, NF1 (MPNST lifetime 6–13%), FAP (desmoid fibromatosis ~10%). CCSS: secondary sarcoma risk >9-fold; risk factors primary sarcoma, prior SMN, RT, high-dose anthracyclines/alkylators. Grading more reliable on incisional than needle biopsy. Metastases uncommon, mostly lung; bone/liver/brain <10% of metastatic; marrow exceedingly rare. ARST0332: high risk (metastatic) ~15% survival; intermediate (unresectable, or high-grade >5 cm) ~50% — unresectable tumours die of local progression, large high-grade of distant spread. Surgery: en bloc excision including reactive zone without breaching pseudocapsule; whole compartment removal almost never needed; amputation for e.g. ray resection in digital epithelioid sarcoma or infant with tumour encasing knee neurovascular bundle. Nodal metastases <10% overall; >15% only in clear cell and epithelioid sarcoma → sentinel node biopsy.
+Q: Desmoid fibromatosis develops in approximately what proportion of patients with FAP?
+* 10%
+- 1%
+- 30%
+- 60%
+- 90%
+E: APC loss stabilises β-catenin; sporadic desmoids carry CTNNB1 mutations.
+Q: The lifetime risk of MPNST in NF1 cited by Pizzo is:
+* 6–13%
+- <1%
+- 25–30%
+- 50%
+- 80%
+E: Lanzkowsky quotes up to 15%.
+Q: In ARST0332, long-term survival of metastatic NRSTS was approximately:
+* 15%
+- 50%
+- 75%
+- 90%
+- 2%
+E: Intermediate-risk survival ~50%; low risk is excellent.
+Q: In intermediate-risk NRSTS, patients with unresectable tumours typically die from:
+* Local tumour progression
+- Distant metastases
+- Treatment toxicity
+- Second malignancies
+- Infection
+E: Large high-grade resected tumours, by contrast, fail distantly.
+Q: Which NRSTS subtypes have regional nodal metastasis rates consistently above 15%?
+* Clear cell sarcoma and epithelioid sarcoma
+- Synovial sarcoma and MPNST
+- Infantile fibrosarcoma and DFSP
+- Liposarcoma and leiomyosarcoma
+- Alveolar soft part sarcoma and desmoid
+E: Sentinel node biopsy or nodal sampling is recommended for these.
+Q: Grading of soft-tissue sarcoma is more reliable on:
+* Incisional biopsy than needle biopsy
+- Fine-needle aspirate
+- Imaging alone
+- Frozen section only
+- Serum markers
+E: Fresh tissue allows cytogenetics and molecular diagnostics.
+Q: In CCSS, survivors' risk of secondary sarcoma compared with the general population is:
+* More than ninefold higher
+- Equal
+- Twofold
+- 100-fold in all
+- Lower
+E: Prior RT and high-dose anthracyclines/alkylators increase risk.
+
+@T h-endo | Rare tumors and endocrine tumors | Paediatric endocrine tumours (Pizzo) | hard | Pizzo ch. 30
+R: Pituitary adenomas 1.6–2.7% of paediatric supratentorial tumours; >75% in children >12 y, more girls. Primary hypothyroidism can cause pituitary hyperplasia mimicking adenoma and hyperprolactinaemia. Central DI is NOT typical of a benign sellar mass (suggests craniopharyngioma, germinoma, LCH). Atypical adenoma: p53 staining, high mitoses, Ki-67 >3%. Prolactin >250 ng/mL ≈ prolactinoma; discordance → stalk effect, macroprolactin, high-dose hook effect; check IGF-1 for GH co-secretion. Cushing disease refractory → bilateral adrenalectomy (Nelson syndrome risk). Differentiated thyroid cancer (PTC) in children: often nodal and lung (micronodular, basal) metastases yet 10-y survival ~100%; age <10 may recur more; total thyroidectomy ± prophylactic central (level VI) neck dissection for Bethesda V–VI; thyroglobulin with TG antibodies (positive in up to 25%); RAI-refractory → VEGFR TKIs; RET inhibitors (BLU-667/pralsetinib). MTC in children is essentially hereditary (RET): MEN2A codons 609, 611, 618, 620 (exon 10) and 634 (exon 11, commonest); MEN2B M918T.
+Q: Which presentation is NOT typical of a benign pituitary adenoma and should suggest an alternative diagnosis?
+* Central diabetes insipidus
+- Bitemporal hemianopsia
+- Delayed puberty
+- Headache
+- Galactorrhoea
+E: DI suggests germinoma, LCH or craniopharyngioma.
+Q: A prolactin level above which value makes prolactinoma highly likely?
+* 250 ng/mL
+- 25 ng/mL
+- 50 ng/mL
+- 100 ng/mL
+- 1000 ng/mL only
+E: Discordant values raise stalk effect, macroprolactin or the hook effect.
+Q: Which condition can cause pituitary hyperplasia that mimics an adenoma with hyperprolactinaemia?
+* Severe primary hypothyroidism
+- Graves disease
+- Addison disease
+- Diabetes mellitus
+- Turner syndrome
+E: TRH excess stimulates thyrotrophs and lactotrophs; always exclude hypothyroidism.
+Q: Paediatric medullary thyroid carcinoma should be regarded as:
+* A hereditary RET-driven disease (MEN2A/2B) in almost all cases
+- Usually sporadic
+- EBV-associated
+- A DICER1 manifestation
+- Radiation-induced
+E: The commonest MEN2A codon is 634; MEN2B is M918T.
+Q: Why must thyroglobulin antibodies be measured with thyroglobulin in differentiated thyroid cancer follow-up?
+* They occur in up to 25% of patients and make TG levels uninterpretable
+- They indicate metastases
+- They predict RAI response
+- They cause hypothyroidism
+- They are a tumour marker for MTC
+E: TG is only reliable when antibodies are absent.
+Q: The 10-year survival of children with differentiated thyroid cancer, even with distant metastases, is:
+* Almost 100%
+- About 50%
+- About 70%
+- About 30%
+- About 10%
+E: Micronodular iodine-avid lung metastases carry the best prognosis.
+Q: An atypical pituitary adenoma is characterised by:
+* Extensive p53 staining, high mitotic index and Ki-67 >3%
+- Distant metastases
+- Calcification
+- Prolactin secretion only
+- Cystic change
+E: Metastatic tumours are pituitary carcinomas.
+
+@T h-rare | Rare tumors and endocrine tumors | Rare paediatric carcinomas: nasopharyngeal and NUT carcinoma (Pizzo) | hard | Pizzo ch. 33
+R: "Rare" tumours (e.g., PPB, pancreatoblastoma, adult-type early-onset cancers) together make up 14% of cancers <15 y and 24% <20 y. NPC: only 1% of all NPC occurs <19 y, but it is 35–50% of paediatric nasopharyngeal malignancies; endemic in Southeast Asia (25–50/100,000) and Alaskan Inuit (15–20/100,000). WHO types: I keratinising SCC (sporadic), II non-keratinising, III undifferentiated (lymphoepithelioma — almost universal in children, EBV+). Clonal EBV DNA in tumour cells; IgA/IgG anti-EBV serology used for screening/monitoring. In the US, higher in African-American and Asian children. Presents with nasal obstruction, epistaxis, headache, cervical mass; MRI to supraclavicular fossa, CT for skull base, chest CT. NUT carcinoma: >75% BRD4-NUTM1 t(15;19); remainder BRD3-NUT or unknown (NUT-variant, perhaps more indolent); midline (mediastinum, upper aerodigestive tract); median survival <1 year.
+Q: Which histologic type of nasopharyngeal carcinoma predominates in children?
+* Type III undifferentiated (lymphoepithelioma), EBV-positive
+- Type I keratinising squamous cell carcinoma
+- Adenocarcinoma
+- Type II only
+- Small cell carcinoma
+E: Childhood NPC resembles endemic adult disease.
+Q: NUT carcinoma is most commonly defined by which fusion?
+* BRD4-NUTM1 t(15;19)
+- BRD3-NUT t(9;15)
+- EWSR1-WT1
+- ETV6-NTRK3
+- SS18-SSX
+E: >75% are BRD4-NUT; median survival is under 1 year.
+Q: Rare tumours as a group account for what proportion of cancers in patients younger than 20 years?
+* About 24%
+- About 2%
+- About 50%
+- About 10%
+- About 5%
+E: 14% under 15 years and 24% under 20 years.
+Q: Pizzo notes paediatric NPC in the US is more frequent in:
+* African-American and Asian children
+- Hispanic children only
+- White children
+- Native Hawaiian children only
+- No ethnic variation
+E: Endemic areas include Southeast Asia and Alaskan Inuit populations.
+Q: Paediatric NPC accounts for what proportion of nasopharyngeal malignancies in children?
+* 35–50%
+- 1%
+- 10%
+- 80%
+- 100%
+E: Yet only 1% of all NPC occurs before age 19.

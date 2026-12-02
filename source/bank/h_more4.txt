@@ -1,0 +1,89 @@
+@T h-celltx | Principles of therapy | Cellular immunotherapy principles (Pizzo) | hard | Pizzo ch. 11
+R: T-cell activation needs signal 1 (TCR or CAR antigen recognition), signal 2 (costimulation, e.g., CD28–CD80/86; CARs can supply it via CD28 or 4-1BB endodomains), signal 3 (cytokines IL-2, IL-7, IL-15). Checkpoints CTLA4 and PD-1 deliver negative signals. Tumours rarely express costimulatory ligands and convert APCs into MDSCs/TAMs. Lymphodepletion before infusion frees homeostatic IL-7 and IL-15, supporting expansion; high-dose IL-2 (used with TILs) is too toxic. Virus-specific T cells (VSTs) after HSCT treat CMV, EBV, adenovirus, BK, HHV-6, RSV, hMPV; Riddell pioneered donor CD8+ CMV clones; CD4+ and CD8+ both needed. Faster selection: multimer-selected (needs known TCR epitope) or activation-marker capture (cytokine capture). Toxicities: CRS and ICANS. Antigen escape (antigen-loss variants) seen even in early melanoma TCR-clone trials.
+Q: In CAR design, costimulatory "signal 2" is supplied by endodomains such as:
+* CD28 or 4-1BB
+- CD3ζ only
+- PD-1
+- CTLA4
+- CD19
+E: CD3ζ provides signal 1; costimulatory domains enhance expansion and persistence.
+Q: Why does lymphodepleting chemotherapy before adoptive T-cell transfer help?
+* It releases homeostatic cytokines IL-7 and IL-15 that support transferred T cells
+- It eliminates tumour completely
+- It prevents CRS
+- It increases PD-L1 expression
+- It provides costimulatory ligands
+E: Fewer endogenous T cells means more cytokine availability for infused cells.
+Q: Which virus-specific T-cell selection method requires prior knowledge of viral TCR epitopes/HLA restriction?
+* Multimer-based selection
+- Cytokine-capture selection
+- Peptide-pulsed expansion over weeks
+- Allogeneic third-party banks
+- Lymphodepletion
+E: Activation-marker/cytokine-capture approaches do not require known epitopes.
+Q: The term ICANS refers to:
+* Immune effector cell-associated neurotoxicity syndrome
+- Interleukin-associated cardiac arrhythmia
+- Infection after CAR therapy
+- Interstitial capillary leak
+- Immune checkpoint-associated nephritis
+E: ICANS and CRS are the hallmark toxicities of T-cell engaging therapies.
+Q: Who pioneered infusion of donor-derived CMV-specific CD8+ T-cell clones?
+* Riddell
+- Rosenberg
+- June
+- Sadelain
+- Brenner
+E: Later work showed both CD4+ and CD8+ CMV-specific T cells are needed.
+
+@T h-targeted | Principles of therapy | Targeted therapy principles in paediatric oncology (Pizzo) | hard | Pizzo ch. 12
+R: ATRA in APL (late 1980s) validated targeted differentiation therapy; imatinib approval for CML in 2001 marks modern targeted therapy. Imatinib inhibits BCR-ABL, KIT and PDGFR (GIST, PDGFR-fusion MPN). Validated paediatric targets: ABL-class fusions (ALL), ALK fusions (ALCL, inflammatory myofibroblastic tumour), BRAF (gliomas), NTRK fusions (tumour-agnostic: larotrectinib 2018 for adults and children; entrectinib 2019 ≥12 y, also ROS1 NSCLC). Everolimus: SEGA in tuberous sclerosis (2010), TS seizures/SEGA/angiomyolipoma ≥2 y (2018). Paediatric cancers have far fewer genomic alterations than adult cancers; actionable alterations explain a small subset. NCI–COG Pediatric MATCH (NCT03155620) sequences tumours and assigns patients with an "actionable mutation of interest" to matched phase 2 arms. Synthetic lethality: SMARCB1 loss (rhabdoid tumour — sole recurrent alteration; epithelioid sarcoma; chordoma) creates EZH2 dependence → tazemetostat reduces H3K27me3.
+Q: Which event is considered the beginning of modern molecularly targeted cancer therapy?
+* FDA approval of imatinib for CML in 2001
+- ATRA for APL in 1988
+- Rituximab approval in 1997
+- Trastuzumab approval in 1998
+- Larotrectinib approval in 2018
+E: ATRA validated the concept earlier, but imatinib launched the precision-oncology era.
+Q: Larotrectinib received tumour-agnostic approval in 2018 for:
+* Solid tumours with NTRK gene fusions in adults and children
+- ALK-positive ALCL
+- BRAF V600E glioma only
+- Ph+ ALL
+- RET-mutant thyroid cancer only
+E: Entrectinib followed in 2019 for patients ≥12 years.
+Q: The synthetic-lethal relationship exploited by tazemetostat in rhabdoid tumours is:
+* SMARCB1 (SWI/SNF) loss creates dependence on EZH2 (PRC2)
+- BRCA loss and PARP inhibition
+- MYCN amplification and Aurora kinase
+- TP53 loss and MDM2
+- ATRX loss and telomerase
+E: EZH2 inhibition reduces H3K27 trimethylation and causes regression in xenografts.
+Q: How does Pediatric MATCH assign patients to treatment?
+* Tumour NGS identifies an actionable mutation of interest, directing the patient to a matched phase 2 arm
+- Random assignment to any targeted drug
+- Histology-based assignment only
+- Germline testing only
+- Physician choice without sequencing
+E: Only a minority of childhood cancers carry such actionable alterations.
+Q: Everolimus is approved in tuberous sclerosis for:
+* Subependymal giant cell astrocytoma (and TS seizures, angiomyolipoma)
+- Medulloblastoma
+- Optic pathway glioma
+- Ependymoma
+- Choroid plexus carcinoma
+E: mTOR inhibition targets TSC1/TSC2 loss.
+Q: Why do paediatric cancers have fewer actionable genomic alterations than adult cancers?
+* They develop over a shorter time and accumulate fewer mutations
+- They are mostly germline
+- Sequencing is less accurate in children
+- They lack oncogenes
+- Children have more DNA repair
+E: Low mutational burden limits single-agent targeted approaches.
+Q: ALK fusions are validated targets in which two paediatric tumours?
+* Anaplastic large cell lymphoma and inflammatory myofibroblastic tumour
+- Neuroblastoma and Wilms tumour
+- Ewing sarcoma and osteosarcoma
+- Medulloblastoma and ATRT
+- Hepatoblastoma and HCC
+E: ALK-mutant neuroblastoma is also targetable but involves point mutations rather than fusions.

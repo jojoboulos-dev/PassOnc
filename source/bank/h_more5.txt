@@ -1,0 +1,68 @@
+@T h-ewing-tx | Malignant bone tumors | Advanced Ewing sarcoma local therapy and metastatic trials (Pizzo) | hard | Pizzo ch. 27
+R: Example proton plan for pelvic Ewing: 45 Gy to prechemotherapy volume, 55.8 Gy to postchemotherapy volume + 1 cm, boost to residual tumour (~62 Gy); bowel displaced with laparoscopic spacer. Whole-lung irradiation (WLI) 12–18 Gy for lung metastases (derived from IESS-I). Euro-EWING 99 R2Pulm (lung mets): standard chemo + WLI vs BuMel HDT — no significant difference; 3-y EFS ~53%, OS ~68%; WLI more effective than BuMel for poor histologic responders and less toxic → WLI recommended standard. After busulfan, limit spinal cord to 36 Gy (myelopathy reported at 50 Gy to vertebrae). AEWS1221: definitive local therapy to metastatic sites; SBRT 5 × 8 Gy for bone lesions. Irradiating >50% of marrow volume causes significant myelosuppression. Omit dactinomycin and doxorubicin during RT (radiosensitisers); post-busulfan patients have additive lung, cord and gut toxicity.
+Q: In the Euro-EWING 99 R2Pulm comparison for pulmonary metastatic Ewing sarcoma, whole-lung irradiation versus BuMel:
+* Showed no significant difference overall, with WLI less toxic and better for poor histologic responders
+- Showed BuMel was clearly superior
+- Showed WLI caused more deaths
+- Was stopped early for BuMel superiority
+- Showed both arms had <20% EFS
+E: 3-year EFS ~53% and OS ~68%; WLI is recommended as standard.
+Q: After high-dose busulfan, the maximum recommended spinal cord radiation dose in Euro-EWING 99 is:
+* 36 Gy
+- 18 Gy
+- 45 Gy
+- 50 Gy
+- 60 Gy
+E: Myelopathy occurred after 50 Gy to vertebral sites following busulfan.
+Q: COG AEWS1221 evaluated which radiotherapy technique for metastatic bone sites?
+* Stereotactic body radiotherapy, 5 fractions of 8 Gy
+- Whole-body irradiation
+- Brachytherapy
+- Single fraction 1 Gy
+- Craniospinal irradiation
+E: SBRT improves feasibility of treating multiple metastatic sites.
+Q: What usual whole-lung irradiation dose range does Pizzo cite for Ewing pulmonary metastases?
+* 12–18 Gy
+- 2–4 Gy
+- 30–36 Gy
+- 45–50 Gy
+- 55.8 Gy
+E: Acute and chronic complications are limited at these doses.
+Q: Irradiating more than what proportion of estimated marrow volume causes significant myelosuppression?
+* 50%
+- 5%
+- 20%
+- 80%
+- 100%
+E: This matters when treating multiple metastatic bone sites.
+
+@T h-os-tx | Malignant bone tumors | Advanced osteosarcoma chemotherapy trials (Pizzo) | hard | Pizzo ch. 28
+R: OS is ~3% of childhood cancer; randomised trials take >5 years to accrue and ~10 years for follow-up. Rizzoli (Bologna): adding preoperative ifosfamide to cisplatin/doxorubicin/HD-MTX increased good histologic responses but not survival. EOI BO06/80931: giving 2 vs 3 of 6 cisplatin/doxorubicin cycles preoperatively raised good response from 36% to 50% without changing PFS/OS. Lesson: increasing histologic response by changing preoperative therapy does not improve survival; histologic response is prognostic, not a surrogate to optimise. EURAMOS-1: MAPIE for poor responders no benefit, more toxicity; MAP + pegylated interferon-α2b maintenance for good responders no significant benefit. L-MTP-PE (mifamurtide) improved OS (INT-0133) but not EFS; approved in Europe.
+Q: In the EOI BO06/80931 trial, increasing preoperative chemotherapy raised the good-histologic-response rate from 36% to 50%, which resulted in:
+* No difference in progression-free or overall survival
+- A 20% improvement in OS
+- Worse survival
+- Elimination of lung metastases
+- Higher limb-salvage rates only
+E: Manipulating preoperative therapy to increase necrosis does not improve outcome.
+Q: The Rizzoli Institute added which drug preoperatively to improve histologic response without improving survival?
+* Ifosfamide
+- Etoposide
+- Carboplatin
+- Vincristine
+- Gemcitabine
+E: Histologic response is a prognostic marker rather than a modifiable surrogate.
+Q: In EURAMOS-1, good histologic responders were randomised to MAP with or without:
+* Pegylated interferon-α2b maintenance (no significant benefit)
+- Mifamurtide
+- Denosumab
+- Ifosfamide/etoposide
+- Zoledronic acid
+E: Poor responders were randomised to MAP vs MAPIE, also without benefit.
+Q: Why are randomised osteosarcoma trials slow?
+* OS is rare (~3% of childhood cancer), needing >5 years to accrue and ~10 years of follow-up
+- Ethics committees prohibit randomisation
+- Surgery cannot be standardised
+- No active drugs exist
+- Patients refuse chemotherapy
+E: This drives cooperative-group and international collaboration (e.g., EURAMOS).

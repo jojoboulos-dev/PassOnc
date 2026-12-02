@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PassOnc — Pediatric Oncology Question Bank</title>
+<meta name="description" content="PassOnc: pediatric oncology MCQ bank. Easy level from Lanzkowsky, hard level from Pizzo & Poplack.">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d3e'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23f6c453' font-family='Georgia,serif' font-weight='700'%3EPO%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f5f3ee;--surface:#ffffff;--surface-2:#efece4;--ink:#1d2321;--muted:#5f6a66;--line:#ddd8cc;
+  --brand:#0f3d3e;--brand-2:#1d6b6c;--accent:#e0a526;--ok:#1f7a4d;--ok-bg:#e3f3ea;--bad:#b23a2e;--bad-bg:#f9e4e1;
+  --easy:#2b7a78;--hard:#8a3b5c;--radius:14px;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121716;--surface:#1b2221;--surface-2:#242d2b;--ink:#e9efec;--muted:#9aa8a3;--line:#2f3a38;
+  --brand:#7fd1c7;--brand-2:#5fb3aa;--accent:#f0c05a;--ok:#5fd39a;--ok-bg:#16301f;--bad:#ff8a7a;--bad-bg:#3a1c18;
+  --easy:#7fd1c7;--hard:#e59ac0;--shadow:none}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--brand-2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px 96px}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.logo{font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:-.3px;color:var(--brand);text-decoration:none;display:flex;align-items:center;background:none;border:0;padding:0}
+.logo b{color:var(--accent)}
+.spacer{flex:1}
+.iconbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--muted)}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.2px;line-height:1.2}
+h1{font-size:30px;margin:28px 0 6px}
+h2{font-size:21px;margin:28px 0 10px}
+h3{font-size:17px;margin:0}
+.lead{color:var(--muted);margin:0 0 18px}
+.seg{display:flex;background:var(--surface-2);border-radius:999px;padding:4px;gap:4px;margin:8px 0}
+.seg button{flex:1;border:0;background:none;padding:9px 10px;border-radius:999px;font-size:14px;color:var(--muted);font-weight:600}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:12px}
+@media(min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+.mode{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);display:block;width:100%}
+.mode h3{margin-bottom:4px}
+.mode p{margin:0;color:var(--muted);font-size:14px}
+.mode .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--brand-2);margin-bottom:6px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.stat{flex:1;min-width:110px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:22px;font-family:var(--serif)}
+.stat span{font-size:12px;color:var(--muted)}
+.search{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;margin:6px 0 12px}
+details.group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:0 0 10px;overflow:hidden}
+details.group>summary{list-style:none;padding:13px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:650}
+details.group>summary::-webkit-details-marker{display:none}
+details.group>summary .chev{transition:transform .15s;color:var(--muted)}
+details.group[open]>summary .chev{transform:rotate(90deg)}
+.count{margin-left:auto;font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
+.topic{display:flex;align-items:center;gap:10px;padding:11px 16px;border-top:1px solid var(--line)}
+.topic label{display:flex;gap:10px;align-items:flex-start;flex:1;cursor:pointer}
+.topic input{margin-top:4px;width:18px;height:18px;accent-color:var(--brand-2)}
+.topic .tname{font-size:15px}
+.topic .meta{font-size:12px;color:var(--muted)}
+.lvl{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:4px;vertical-align:1px}
+.lvl.easy{background:color-mix(in srgb,var(--easy) 15%,transparent);color:var(--easy)}
+.lvl.hard{background:color-mix(in srgb,var(--hard) 15%,transparent);color:var(--hard)}
+.pbar{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;width:70px;flex:none}
+.pbar i{display:block;height:100%;background:var(--ok)}
+.linkbtn{background:none;border:0;color:var(--brand-2);font-size:13px;font-weight:600;padding:4px 0}
+.actions{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.actions .in{max-width:860px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.btn{color:#0d1413}}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.full{flex:1}
+select.num{padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+.qhead{display:flex;align-items:center;gap:10px;margin:18px 0 8px;font-size:13px;color:var(--muted)}
+.prog{flex:1;height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--brand-2);transition:width .2s}
+.qtopic{font-size:13px;color:var(--muted);margin:0 0 6px}
+.qtext{font-size:19px;font-weight:600;margin:0 0 16px;line-height:1.4}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 9px;font-size:16px}
+.opt .k{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--muted)}
+.opt:hover:not(:disabled){border-color:var(--brand-2)}
+.opt.correct{border-color:var(--ok);background:var(--ok-bg)}
+.opt.correct .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.fb{border-radius:12px;padding:14px 16px;margin:12px 0}
+.fb.ok{background:var(--ok-bg);border:1px solid color-mix(in srgb,var(--ok) 40%,transparent)}
+.fb.bad{background:var(--bad-bg);border:1px solid color-mix(in srgb,var(--bad) 40%,transparent)}
+.fb h4{margin:0 0 6px;font-size:15px}
+.fb p{margin:0}
+.review{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 16px;margin:12px 0}
+.review h4{margin:0 0 6px;font-family:var(--serif);font-size:16px}
+.review p{margin:0;font-size:15px}
+.src{font-size:12px;color:var(--muted);margin-top:8px}
+.result{text-align:center;padding:24px 16px}
+.big{font-family:var(--serif);font-size:56px;font-weight:700;color:var(--brand);line-height:1}
+.missed{margin:6px 0 0;padding:0;list-style:none}
+.missed li{padding:12px 0;border-top:1px solid var(--line)}
+.missed .a{color:var(--ok);font-weight:600}
+.flash{min-height:200px}
+.hint{font-size:13px;color:var(--muted)}
+.pill{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--surface-2);font-size:13px;margin:0 6px 6px 0}
+footer{color:var(--muted);font-size:13px;margin:40px 0 0;text-align:center}
+.hidden{display:none!important}
+kbd{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:var(--surface-2)}
+.sources li{margin:0 0 8px}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <button class="logo" onclick="go('home')" aria-label="PassOnc home">Pass<b>Onc</b></button>
+  <div class="spacer"></div>
+  <button class="iconbtn" onclick="go('about')">About</button>
+</div></header>
+<main class="wrap" id="app"></main>
+<div class="actions hidden" id="actions"><div class="in" id="actionsIn"></div></div>
+<script id="bank" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const BANK = JSON.parse(document.getElementById('bank').textContent);
+const T = {}; BANK.topics.forEach(t => { t.qs = []; T[t.id] = t; });
+BANK.questions.forEach((q, i) => { q.id = i; T[q.t].qs.push(q); });
+const LS = 'passonc.v1';
+let store = { ans: {}, level: 'easy', sel: [] };
+try { const s = JSON.parse(localStorage.getItem(LS) || 'null'); if (s) store = Object.assign(store, s); } catch (e) {}
+function save() { try { localStorage.setItem(LS, JSON.stringify(store)); } catch (e) {} }
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function topicsFor(level) { return BANK.topics.filter(t => level === 'both' || t.level === level); }
+function groups(level) {
+  const g = {}; topicsFor(level).forEach(t => { (g[t.group] = g[t.group] || []).push(t); });
+  return Object.entries(g);
+}
+function tStats(t) {
+  let seen = 0, ok = 0; t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; if (a.c) ok++; } });
+  return { seen, ok, n: t.qs.length };
+}
+function setActions(html) { const a = $('#actions'); if (!html) { a.classList.add('hidden'); return; } $('#actionsIn').innerHTML = html; a.classList.remove('hidden'); }
+let session = null;
+
+function go(view, arg) {
+  window.scrollTo(0, 0);
+  if (view === 'home') return home();
+  if (view === 'pick') return pick(arg);
+  if (view === 'about') return about();
+}
+
+function home() {
+  setActions('');
+  const lv = store.level;
+  const tq = topicsFor(lv).reduce((s, t) => s + t.qs.length, 0);
+  let seen = 0, ok = 0, wrong = 0;
+  topicsFor(lv).forEach(t => t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; a.c ? ok++ : wrong++; } }));
+  $('#app').innerHTML = `
+  <h1>Pediatric oncology, one small topic at a time.</h1>
+  <p class="lead">${BANK.questions.length} five-option MCQs across ${BANK.topics.length} focused topics. Easy is built from <i>Lanzkowsky's Manual</i>; Hard is built from <i>Pizzo &amp; Poplack</i> and covers what Lanzkowsky doesn't.</p>
+  <div class="seg" role="tablist">
+    ${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy' : l === 'hard' ? 'Hard' : 'Both'}</button>`).join('')}
+  </div>
+  <p class="hint" style="margin:0">${lv === 'easy' ? 'Easy: questions from Lanzkowsky\'s Manual (7th ed.)' : lv === 'hard' ? 'Hard: Pizzo &amp; Poplack (8th ed.) content beyond Lanzkowsky' : 'Both levels mixed'}</p>
+  <div class="stats">
+    <div class="stat"><b>${tq}</b><span>questions in level</span></div>
+    <div class="stat"><b>${seen ? Math.round(ok / seen * 100) + '%' : '—'}</b><span>accuracy (${seen} answered)</span></div>
+    <div class="stat"><b>${wrong}</b><span>to review</span></div>
+  </div>
+  <h2>Choose a mode</h2>
+  <div class="grid two">
+    <button class="mode" onclick="go('pick','quiz')"><span class="tag">Questions mode</span><h3>Test yourself</h3><p>Answer untimed MCQs. A wrong answer shows the explanation and a quick review of the topic.</p></button>
+    <button class="mode" onclick="go('pick','study')"><span class="tag">Study mode</span><h3>Learn the topic</h3><p>Read the topic summary, then step through every question with the answer revealed on tap.</p></button>
+    <button class="mode" onclick="startMistakes()" ${wrong ? '' : 'disabled style="opacity:.5"'}><span class="tag">Mistakes</span><h3>Redo what you missed</h3><p>${wrong ? wrong + ' questions you last answered wrong.' : 'Nothing yet — answer some questions first.'}</p></button>
+    <button class="mode" onclick="startRandom()"><span class="tag">Quick 20</span><h3>Random mix</h3><p>20 random questions from the current level.</p></button>
+  </div>
+  <footer>Progress is saved in this browser only. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
+}
+function setLevel(l) { store.level = l; store.sel = []; save(); home(); }
+
+function pick(mode) {
+  const lv = store.level;
+  const sel = new Set(store.sel.filter(id => T[id] && (lv === 'both' || T[id].level === lv)));
+  const render = (filter = '') => {
+    const f = filter.toLowerCase();
+    const html = groups(lv).map(([g, ts]) => {
+      const vis = ts.filter(t => !f || (t.topic + ' ' + g).toLowerCase().includes(f));
+      if (!vis.length) return '';
+      const n = vis.reduce((s, t) => s + t.qs.length, 0);
+      const allOn = vis.every(t => sel.has(t.id));
+      return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${vis.length} topics · ${n} Qs</span></summary>
+        <div class="topic"><button class="linkbtn" data-g="${esc(g)}" onclick="toggleGroup(this)">${allOn ? 'Clear group' : 'Select whole group'}</button></div>
+        ${vis.map(t => { const s = tStats(t); const pct = s.n ? s.ok / s.n * 100 : 0;
+          return `<div class="topic"><label><input type="checkbox" value="${t.id}" ${sel.has(t.id) ? 'checked' : ''} onchange="toggleTopic(this)">
+          <span><span class="tname">${esc(t.topic)}</span><br><span class="meta"><span class="lvl ${t.level}">${t.level === 'easy' ? 'EASY' : 'HARD'}</span>${s.n} Qs · ${s.seen ? s.ok + '/' + s.seen + ' correct' : 'not started'}</span></span></label>
+          <div class="pbar" title="${Math.round(pct)}% mastered"><i style="width:${pct}%"></i></div></div>`; }).join('')}
+      </details>`;
+    }).join('');
+    $('#list').innerHTML = html || '<p class="hint">No topics match.</p>';
+    updateBar();
+  };
+  window.toggleTopic = el => { el.checked ? sel.add(el.value) : sel.delete(el.value); store.sel = [...sel]; save(); updateBar(); };
+  window.toggleGroup = el => {
+    const g = el.dataset.g; const ts = topicsFor(lv).filter(t => t.group === g);
+    const allOn = ts.every(t => sel.has(t.id)); ts.forEach(t => allOn ? sel.delete(t.id) : sel.add(t.id));
+    store.sel = [...sel]; save(); render($('#q').value);
+    const d = [...document.querySelectorAll('details.group')].find(x => x.querySelector(`[data-g="${CSS.escape(g)}"]`)); if (d) d.open = true;
+  };
+  const updateBar = () => {
+    const n = [...sel].reduce((s, id) => s + T[id].qs.length, 0);
+    if (mode === 'quiz') {
+      setActions(`<select class="num" id="howmany" aria-label="Number of questions">${[10, 20, 40, 'All'].map(v => `<option ${v === 20 ? 'selected' : ''}>${v}</option>`).join('')}</select>
+        <button class="btn full" ${n ? '' : 'disabled'} onclick="startQuiz()">Start ${n ? '· ' + n + ' available' : ''}</button>`);
+    } else {
+      setActions(`<button class="btn full" ${sel.size ? '' : 'disabled'} onclick="startStudy()">Study ${sel.size ? sel.size + ' topic' + (sel.size > 1 ? 's' : '') : ''}</button>`);
+    }
+  };
+  window.startQuiz = () => {
+    const v = $('#howmany').value; let pool = shuffle([...sel].flatMap(id => T[id].qs));
+    if (v !== 'All') pool = pool.slice(0, +v);
+    runQuiz(pool, 'Custom quiz');
+  };
+  window.startStudy = () => runStudy([...sel]);
+  $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'Questions mode' : 'Study mode'}</h1>
+   <p class="lead">${mode === 'quiz' ? 'Pick one or more topics, then start.' : 'Pick topics to study — you will see the summary, then each question.'} Level: <b>${lv === 'both' ? 'Both' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
+   <input class="search" id="q" placeholder="Search topics, e.g. retinoblastoma genetics" oninput="window._r(this.value)">
+   <div id="list"></div>`;
+  window._r = render; render();
+}
+
+function startRandom() { runQuiz(shuffle(topicsFor(store.level).flatMap(t => t.qs)).slice(0, 20), 'Quick 20'); }
+function startMistakes() {
+  const pool = BANK.questions.filter(q => store.ans[q.id] && !store.ans[q.id].c && (store.level === 'both' || T[q.t].level === store.level));
+  runQuiz(shuffle(pool), 'Mistakes');
+}
+
+function renderOpts(q) {
+  q._ord = shuffle(q.o.map((_, i) => i));
+  return q._ord.map((oi, k) => `<button class="opt" data-oi="${oi}" onclick="answer(${oi})"><span class="k">${'ABCDE'[k]}</span><span>${esc(q.o[oi])}</span></button>`).join('');
+}
+function runQuiz(pool, title) {
+  if (!pool.length) return;
+  session = { pool, i: 0, right: 0, missed: [], title };
+  showQ();
+}
+function showQ() {
+  const s = session, q = s.pool[s.i], t = T[q.t];
+  s.done = false;
+  $('#app').innerHTML = `<div class="qhead"><span>${s.i + 1} / ${s.pool.length}</span><div class="prog"><i style="width:${s.i / s.pool.length * 100}%"></i></div><span>${s.right} ✓</span></div>
+   <div class="card"><p class="qtopic"><span class="lvl ${t.level}">${t.level.toUpperCase()}</span>${esc(t.group)} · ${esc(t.topic)}</p>
+   <p class="qtext">${esc(q.q)}</p><div id="opts">${renderOpts(q)}</div><div id="fb"></div></div>
+   <p class="hint" style="margin-top:12px">Keys: <kbd>A</kbd>–<kbd>E</kbd> to answer, <kbd>Enter</kbd> for next.</p>`;
+  setActions(`<button class="btn ghost" onclick="endQuiz()">End</button><div class="spacer"></div><button class="btn hidden" id="nextBtn" onclick="nextQ()">${s.i + 1 < s.pool.length ? 'Next' : 'Finish'}</button>`);
+}
+function answer(oi) {
+  const s = session; if (s.done) return; s.done = true;
+  const q = s.pool[s.i], t = T[q.t], ok = oi === q.a;
+  document.querySelectorAll('.opt').forEach(b => { b.disabled = true; const v = +b.dataset.oi; if (v === q.a) b.classList.add('correct'); else if (v === oi) b.classList.add('wrong'); });
+  store.ans[q.id] = { c: ok, t: Date.now() }; save();
+  if (ok) s.right++; else s.missed.push({ q, pick: oi });
+  $('#fb').innerHTML = ok
+    ? `<div class="fb ok"><h4>Correct</h4><p>${esc(q.e)}</p></div>`
+    : `<div class="fb bad"><h4>Not quite — the answer is: ${esc(q.o[q.a])}</h4><p>${esc(q.e)}</p></div>
+       <div class="review"><h4>Quick review · ${esc(t.topic)}</h4><p>${esc(t.review)}</p><div class="src">Source: ${esc(t.src)}</div></div>`;
+  $('#nextBtn').classList.remove('hidden');
+  $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function nextQ() { const s = session; if (s.i + 1 < s.pool.length) { s.i++; showQ(); window.scrollTo(0, 0); } else endQuiz(); }
+function endQuiz() {
+  const s = session; if (!s) return home();
+  const answered = s.i + (s.done ? 1 : 0); const pct = answered ? Math.round(s.right / answered * 100) : 0;
+  const weak = {}; s.missed.forEach(m => weak[m.q.t] = (weak[m.q.t] || 0) + 1);
+  $('#app').innerHTML = `<div class="card result"><div class="big">${pct}%</div><p>${s.right} of ${answered} correct · ${esc(s.title)}</p></div>
+   ${Object.keys(weak).length ? `<h2>Topics to revisit</h2><div>${Object.entries(weak).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<span class="pill">${esc(T[id].topic)} (${n})</span>`).join('')}</div>` : ''}
+   ${s.missed.length ? `<h2>What you missed</h2><ul class="missed">${s.missed.map(m => `<li><div>${esc(m.q.q)}</div><div class="hint">You chose: ${esc(m.q.o[m.pick])}</div><div class="a">${esc(m.q.o[m.q.a])}</div><div class="hint">${esc(m.q.e)}</div></li>`).join('')}</ul>` : ''}`;
+  const weakIds = Object.keys(weak);
+  setActions(`<button class="btn ghost" onclick="home()">Home</button>${weakIds.length ? `<button class="btn full" onclick='runStudy(${JSON.stringify(weakIds)})'>Study weak topics</button>` : ''}`);
+  session = null; window.scrollTo(0, 0);
+}
+
+function runStudy(ids) {
+  const items = []; ids.forEach(id => { items.push({ kind: 'review', t: T[id] }); T[id].qs.forEach(q => items.push({ kind: 'q', q })); });
+  session = { study: true, items, i: 0 }; showStudy();
+}
+function showStudy() {
+  const s = session, it = s.items[s.i];
+  let html = `<div class="qhead"><span>${s.i + 1} / ${s.items.length}</span><div class="prog"><i style="width:${(s.i + 1) / s.items.length * 100}%"></i></div></div>`;
+  if (it.kind === 'review') {
+    html += `<div class="card flash"><p class="qtopic"><span class="lvl ${it.t.level}">${it.t.level.toUpperCase()}</span>${esc(it.t.group)}</p><h2 style="margin-top:4px">${esc(it.t.topic)}</h2><p>${esc(it.t.review)}</p><div class="src">Source: ${esc(it.t.src)} · ${it.t.qs.length} questions follow</div></div>`;
+  } else {
+    const q = it.q, t = T[q.t];
+    html += `<div class="card flash"><p class="qtopic">${esc(t.topic)}</p><p class="qtext">${esc(q.q)}</p>
+      <div id="opts">${shuffle(q.o.map((_, i) => i)).map((oi, k) => `<div class="opt" data-oi="${oi}"><span class="k">${'ABCDE'[k]}</span><span>${esc(q.o[oi])}</span></div>`).join('')}</div>
+      <div id="reveal" class="hidden"><div class="fb ok"><h4>Answer: ${esc(q.o[q.a])}</h4><p>${esc(q.e)}</p></div></div></div>`;
+  }
+  $('#app').innerHTML = html;
+  const isQ = it.kind === 'q';
+  setActions(`<button class="btn ghost" ${s.i ? '' : 'disabled'} onclick="stepStudy(-1)">Back</button>
+    ${isQ ? `<button class="btn ghost full" id="rv" onclick="revealStudy()">Show answer</button>` : '<div class="spacer"></div>'}
+    <button class="btn" onclick="stepStudy(1)">${s.i + 1 < s.items.length ? 'Next' : 'Done'}</button>`);
+}
+function revealStudy() {
+  const it = session.items[session.i]; if (it.kind !== 'q') return;
+  $('#reveal').classList.remove('hidden');
+  document.querySelectorAll('#opts .opt').forEach(d => { if (+d.dataset.oi === it.q.a) d.classList.add('correct'); });
+  const b = $('#rv'); if (b) b.disabled = true;
+}
+function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
+
+function resetProgress() { if (confirm('Reset all saved progress on this device?')) { store.ans = {}; save(); home(); } }
+
+function about() {
+  setActions(`<button class="btn full" onclick="home()">Back to PassOnc</button>`);
+  $('#app').innerHTML = `<h1>About PassOnc</h1>
+  <p>PassOnc is a question bank for pediatric oncology, organized into small topics (for example, <i>Genetics of retinoblastoma</i> rather than all of retinoblastoma).</p>
+  <h2>Levels</h2>
+  <p><span class="lvl easy">EASY</span> Built from <i>Lanzkowsky's Manual of Pediatric Hematology and Oncology</i>, 7th ed. (Academic Press, 2021/2022), oncology chapters.</p>
+  <p><span class="lvl hard">HARD</span> Built from <i>Pizzo &amp; Poplack's Pediatric Oncology</i>, 8th ed. (Wolters Kluwer, 2020): molecular, trial-level and mechanistic detail beyond Lanzkowsky.</p>
+  <p class="hint">Every question and summary was written for this app as paraphrase, not copied text. It's a study aid, not a clinical reference: check doses and protocols against current trial documents and your institution's guidance.</p>
+  <h2>Counts</h2>
+  <p>${BANK.topics.filter(t => t.level === 'easy').length} easy topics · ${BANK.questions.filter(q => T[q.t].level === 'easy').length} easy questions<br>${BANK.topics.filter(t => t.level === 'hard').length} hard topics · ${BANK.questions.filter(q => T[q.t].level === 'hard').length} hard questions</p>
+  <h2>Other good sources for pediatric oncology questions</h2>
+  <ul class="sources">
+   <li><b>ASPHO Board Review</b> and the ASPHO annual board-review course question sets</li>
+   <li><b>ASH-SAP</b> (American Society of Hematology Self-Assessment Program) for leukemia, lymphoma and transfusion topics</li>
+   <li><b>Pediatric Hematology-Oncology board review books</b>, e.g. <i>Pediatric Hematology and Oncology: Board Review</i> style MCQ collections</li>
+   <li><b>COG protocol summaries</b> and the <b>COG Long-Term Follow-Up Guidelines</b> (survivorshipguidelines.org), useful for writing late-effects questions</li>
+   <li><b>PDQ Pediatric Treatment summaries</b> (cancer.gov, Health Professional version), free and updated often</li>
+   <li><b>Nathan and Oski's Hematology and Oncology of Infancy and Childhood</b>, for deeper hematology and oncology content</li>
+   <li><b>WHO Classification of Tumours</b> (Paediatric Tumours volume), for pathology and molecular-classification questions</li>
+   <li><b>SIOP and Pediatric Blood &amp; Cancer review articles</b>, plus <i>Pediatric Clinics of North America</i> oncology issues</li>
+  </ul>`;
+}
+
+document.addEventListener('keydown', e => {
+  if (!session || session.study) { if (session && session.study) { if (e.key === 'ArrowRight' || e.key === 'Enter') stepStudy(1); if (e.key === 'ArrowLeft') stepStudy(-1); if (e.key === ' ') { e.preventDefault(); revealStudy(); } } return; }
+  const k = e.key.toUpperCase(); const i = 'ABCDE'.indexOf(k);
+  if (i >= 0 && !session.done) { const q = session.pool[session.i]; answer(q._ord[i]); }
+  else if (e.key === 'Enter' && session.done) nextQ();
+});
+home();
+</script>
+</body>
+</html>
