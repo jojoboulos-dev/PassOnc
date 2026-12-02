@@ -1,0 +1,65 @@
+@T hz-all | Acute lymphoblastic leukemia | Pizzo gap-fill: ALL genomics, diagnosis and CNS therapy | hard | Pizzo ch. 16
+R: Pizzo second pass on ALL. Overall EFS is close to 90%, but it ranges from >95% to 20–30% across genomic subgroups. B-ALL leukaemogenesis starts in committed lymphoid precursors, whereas AML and Ph+ ALL show multilineage involvement. ALL is more common in European Americans than in African Americans, and Hispanic risk tracks Native American ancestry. The diagnosis needs at least 20–25% marrow blasts, except with a few pathognomonic lesions. CNS relapse has fallen below 8% overall (below 3% in lower-risk patients) with IT MTX-based prophylaxis.
+N: Pizzo: IKZF1 deletion/mutation (~15% of all ALL) is adverse in every subtype except those with ERG/DUX4 dysregulation; deletions also hit TCF3, EBF1, LEF1, IKZF3.
+N: Ph-like ALL: CRLF2 rearrangement (with IL7R heterodimer → JAK/STAT, PI3K/mTOR), SH2B3 and IL7R lesions; kinase activation (JAK/STAT, mTOR, PI3K, MEK/ERK) offers TKI or JAK-inhibitor targets.
+N: KMT2A: >130 partners but nine account for ~90%; t(4;11) KMT2A–AFF1 is the commonest in ALL.
+N: BCR-ABL1: pediatric Ph+ ALL usually uses the minor breakpoint (p190); p210 is typical of CML; the rare p230 occurs in neutrophilic CML.
+N: Near-tetraploid ALL (>67 chromosomes) is associated with T-ALL or ETV6–RUNX1+ B-ALL; iAMP21 (≥3 extra RUNX1 copies on one chromosome 21) relapsed in 38–61% depending on regimen before intensification.
+N: T-ALL: 10 recurrently altered pathways (NOTCH1, cell cycle, JAK–STAT [IL7R, JAK1, JAK3, STAT5B], Ras 14%, ribosomal 13%, ubiquitination 9%, RNA processing 9%…); TCRB (7q34) or TCRA/D (14q11) enhancers drive oncogenes; LMO2 activation caused leukaemia in an X-SCID gene therapy trial (vector insertion).
+N: Pharmacogenomics beyond TPMT/NUDT15: MTHFR C677T and SLCO1B1 variants are associated with MTX toxicity/clearance.
+N: Cranial RT: a meta-analysis of 28 studies showed lower overall intellectual function in irradiated ALL survivors.
+N: CD19 CAR-T: 80–90% MRD-negative remission in heavily pretreated disease; HSCT vs chemo in relapse is debated as immunotherapies change the balance.
+Q: Per Pizzo, what minimum marrow blast percentage is generally required to confirm ALL (absent pathognomonic cytogenetics)?
+* 20–25%
+- 5%
+- 10%
+- 50%
+E: More than 5% blasts is suggestive, but 20–25% is generally required. Some specific cytogenetic lesions allow a diagnosis below that.
+Q: IKZF1 alterations carry an adverse prognosis in nearly all ALL subtypes. Which exception does Pizzo note?
+* Cases with ERG (DUX4) dysregulation
+- ETV6–RUNX1 ALL
+- Hyperdiploid ALL
+- T-ALL with NOTCH1 mutation
+E: In DUX4-rearranged ALL (with ERG deletion), IKZF1 deletion does not worsen the favourable outcome.
+Q: Which receptor heterodimer is activated by CRLF2 rearrangement in Ph-like ALL?
+* CRLF2 with IL7Rα, signalling via JAK/STAT and PI3K/mTOR
+- CRLF2 with CD19
+- FLT3 with KIT
+- CRLF2 with MPL
+E: CRLF2 rearrangement (P2RY8–CRLF2 or IGH–CRLF2) often co-occurs with JAK1/2 mutations, which makes JAK inhibitors rational.
+Q: Which BCR-ABL1 protein is usual in pediatric Ph+ ALL?
+* p190 (minor breakpoint)
+- p210 (major breakpoint)
+- p230 (micro breakpoint)
+- p120
+E: p210 is typical of CML (and about a third of adult Ph+ ALL), and p230 of rare neutrophilic CML.
+Q: Nine partner genes account for about what share of KMT2A rearrangements?
+* About 90%
+- About 30%
+- About 50%
+- 100%
+E: More than 130 partners are known. AFF1 (t(4;11)) is the commonest partner in ALL.
+Q: Near-tetraploid ALL (more than 67 chromosomes) is associated with which subtypes?
+* T-ALL or ETV6–RUNX1+ B-ALL
+- Hypodiploid B-ALL
+- KMT2A-rearranged infant ALL
+- Ph+ ALL
+E: Near-tetraploidy is a distinct chromosomal doubling pattern, different from high hyperdiploidy (51–67).
+Q: The development of T-ALL in an X-linked SCID gene therapy trial implicated which oncogene?
+* LMO2, activated by retroviral vector insertion
+- TAL1, through a 1p32 deletion
+- NOTCH1, through a point mutation
+- MYC, through t(8;14)
+E: Insertional activation of LMO2 caused leukaemia. LMO2 is also activated in T-ALL by TCR translocations or deletions.
+Q: Besides TPMT/NUDT15, which polymorphism does Pizzo link most clearly to MTX toxicity?
+* MTHFR C677T
+- CYP2D6*4
+- UGT1A1*28
+- DPYD*2A
+E: Folate-pathway variants (MTHFR) and the SLCO1B1 transporter are associated with methotrexate toxicity and clearance.
+Q: With current CNS-directed therapy, what is the incidence of CNS relapse according to Pizzo?
+* Under 8% overall and below 3% in lower-risk patients
+- About 25%
+- About 50%
+- Under 0.1%
+E: Most protocols use risk-adapted IT MTX ± HD-MTX. Cranial RT is now limited to very few patients.
