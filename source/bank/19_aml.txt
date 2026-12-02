@@ -48,6 +48,7 @@ Q: Epipodophyllotoxin-related secondary AML is typically which subtype?
 - FAB M3 with t(15;17)
 - FAB M7 with GATA1
 - FAB M2 with t(8;21) after 10 years
+- FAB M0 with complex karyotype after 15 years
 E: Topo II inhibitor AML is monocytic with KMT2A rearrangement, has no MDS phase and appears within 1–3 years.
 
 @T aml-clin | Acute myeloid leukemia | Clinical presentation, extramedullary disease and CNS involvement in AML | easy | Lanzkowsky ch. 19
@@ -108,6 +109,7 @@ Q: Can extramedullary disease (myeloid sarcoma) in AML occur before marrow invol
 - No; it always follows marrow relapse
 - Only in APL
 - Only in Down syndrome
+- Only in infant AML
 E: EMD is usually concurrent, but isolated myeloid sarcoma can precede leukaemia and should be treated as AML.
 
 @T aml-class | Acute myeloid leukemia | FAB/WHO classification and morphology of AML | easy | Lanzkowsky ch. 19
@@ -261,6 +263,7 @@ Q: When should PJP prophylaxis start in AML?
 - Only after HSCT
 - Only if lymphopenic below 200
 - Never during AML therapy
+- At the start of maintenance only
 E: Lanzkowsky advises prophylaxis from the start. An echocardiogram before each anthracycline cycle monitors cardiotoxicity.
 
 @T aml-tx | Acute myeloid leukemia | Treatment, MRD and HSCT indications in newly diagnosed AML | easy | Lanzkowsky ch. 19
@@ -377,12 +380,14 @@ Q: Which drug was FDA-approved in 2024 for relapsed/refractory KMT2A-rearranged 
 - Gilteritinib
 - Midostaurin
 - Enasidenib
+- Imatinib
 E: Menin inhibitors disrupt the menin–KMT2A interaction. Lanzkowsky discusses DOT1L inhibition for KMT2A-r leukaemia instead.
 Q: How often is MDM2 overexpressed in AML, and what does it inactivate?
 * In up to 50%; it inactivates TP53
 - In 5%; it inactivates RB1
 - In 90%; it activates FLT3
 - Never; MDM2 is a tumour suppressor
+- In 100%; it activates MYC
 E: MDM2 inhibitors aim to restore p53 function in TP53-wild-type AML.
 
 @T aml-apl | Acute myeloid leukemia | Acute promyelocytic leukemia (APL) | easy | Lanzkowsky ch. 19

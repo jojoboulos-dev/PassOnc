@@ -114,12 +114,14 @@ Q: Which maternal HLA type raises the risk of HPA-1a alloimmunisation about 25-f
 - HLA-B27
 - HLA-DQ2
 - HLA-A2
+- HLA-DR4
 E: HPA-1a-negative mothers who carry HLA-DRB3*01:01 are the ones who usually make anti-HPA-1a.
 Q: After a NAIT-related intracranial haemorrhage, what follow-up does Lanzkowsky advise?
 * Repeat cranial imaging monthly for 3 months to detect hydrocephalus
 - MRI only if seizures occur
 - Weekly platelet counts for 1 year
 - EEG at 6 months
+- No imaging unless platelets fall again
 E: Post-haemorrhagic hydrocephalus can evolve, so serial imaging for 3 months is advised.
 
 @T hm-plt-kmp | Platelet disorders | Kasabach–Merritt phenomenon and secondary neonatal causes | easy | Lanzkowsky 7e, Ch 12
@@ -173,6 +175,7 @@ Q: Kasabach–Merritt phenomenon never occurs with which lesion?
 - Kaposiform haemangioendothelioma
 - Tufted angioma
 - KHE with lymphatic component
+- Kaposiform haemangioendothelioma with KMP history
 E: KMP is a localised consumptive coagulopathy within KHE or tufted angioma. Infantile haemangiomas (GLUT1+) do not cause it.
 
 @T hm-plt-inherited | Platelet disorders | Inherited thrombocytopenias | easy | Lanzkowsky 7e, Ch 12
@@ -317,24 +320,28 @@ Q: In Bernard–Soulier syndrome, which markers are reduced on platelet flow cyt
 - CD41 and CD61 (GPIIb/IIIa)
 - CD62P
 - CD36
+- CD63
 E: BSS lacks the GPIb–IX–V complex. Loss of CD41/CD61 means Glanzmann thrombasthenia.
 Q: Why does gray platelet syndrome cause myelofibrosis?
 * Absent α-granules let growth factors such as TGF-β leak into the marrow
 - MPL mutation drives megakaryocyte proliferation
 - Immune destruction of megakaryocytes causes scarring
 - Dense-granule serotonin activates fibroblasts
+- Absent dense granules release ADP
 E: Without α-granules to store them, cytokines leak from megakaryocytes and drive marrow fibrosis.
 Q: How does a fingerstick drop placed directly on a slide help with platelet clumps?
 * Clumps disappear in EDTA-induced pseudothrombocytopenia but persist in VWD 2B and platelet-type VWD
 - Clumps disappear in VWD 2B but persist in pseudothrombocytopenia
 - It measures platelet size accurately
 - It detects antiplatelet antibodies
+- It stains platelets for P-selectin
 E: The fingerstick sample avoids EDTA, so true in-vivo aggregation (type 2B or platelet-type VWD) still shows clumps.
 Q: Which inherited thrombocytopenia typically progresses to aplastic anaemia by about age 5?
 * Congenital amegakaryocytic thrombocytopenia (MPL)
 - TAR syndrome
 - MYH9-related disorder
 - Bernard–Soulier syndrome
+- Gray platelet syndrome
 E: CAMT lacks the TPO receptor, so stem cells fail and trilineage aplasia follows. HSCT is curative.
 
 @T hm-itp-dx | Platelet disorders | Immune thrombocytopenia: pathogenesis and diagnosis | easy | Lanzkowsky 7e, Ch 12
@@ -541,12 +548,14 @@ Q: Why is IVIG made today unlikely to cause thrombosis from factor XIa?
 - IVIG is given only with heparin
 - FXIa is inactivated by solvent–detergent treatment
 - Modern IVIG is recombinant
+- IVIG contains heparin
 E: Lanzkowsky notes FXIa contamination (a thrombosis cause) has been removed. Products have ≥2 viral inactivation steps.
 Q: In children with chronic ITP, which TPO receptor agonist has more long-term pediatric data according to Lanzkowsky?
 * Romiplostim
 - Eltrombopag
 - Avatrombopag
 - Lusutrombopag
+- Both have equal pediatric data
 E: Lanzkowsky notes more long-term pediatric experience with romiplostim. Both romiplostim and eltrombopag are approved for children.
 
 @T hm-tma | Platelet disorders | TTP, HUS and complement-mediated TMA | easy | Lanzkowsky 7e, Ch 12
@@ -631,12 +640,14 @@ Q: When should rituximab be given relative to plasma exchange in immune TTP?
 - Immediately before each exchange
 - Only after exchange is stopped for 4 weeks
 - Mixed into the replacement plasma
+- Only during the first exchange
 E: Plasma exchange removes rituximab, so it is timed to avoid an exchange within the next ~48 hours. Caplacizumab is an update beyond the book.
 Q: In children, essential thrombocythaemia is less often JAK2-positive than in adults. Which other mutations are relatively more frequent?
 * MPL and CALR
 - BCR-ABL1
 - KIT D816V
 - PDGFRA
+- FIP1L1–PDGFRA
 E: Pediatric ET is often triple-negative or MPL/CALR. Reactive thrombocytosis (infection, iron deficiency, asplenia) is far more common.
 
 @T hm-plt-function | Platelet disorders | Platelet function disorders and thrombocytosis | easy | Lanzkowsky 7e, Ch 12

@@ -143,12 +143,14 @@ Q: In OMAS, what do the autoantibodies bind?
 - Acetylcholine receptors
 - Myelin basic protein
 - NMDA receptors only
+- Thyroid peroxidase
 E: Serum and CSF IgG/IgM anti-Purkinje antibodies are found. Neurological sequelae often persist despite tumour cure.
 Q: In neuroblastoma, what usually happens to VIP-secreting tumour diarrhoea after the primary is resected?
 * It improves
 - It worsens
 - It persists unchanged for life
 - It converts to constipation from opioids
+- It converts to hypercalcaemia
 E: Removing the source of VIP relieves the secretory diarrhoea. Fluid and electrolyte management is needed until then.
 
 @T nb-dx | Neuroblastoma | Diagnosis and staging (INRGSS, IDRFs, MIBG) of neuroblastoma | easy | Lanzkowsky ch. 23
@@ -220,12 +222,14 @@ Q: In the revised INRC, how is primary-tumour progression defined?
 - Any increase of 1 mm
 - A 50% increase in volume
 - A rise in urinary catecholamines
+- A 10% decrease in sum of diameters
 E: Serial catecholamines are no longer used for response. MIBG (or FDG-PET for non-avid tumours) assesses metastases.
 Q: When is FDG-PET used in neuroblastoma?
 * For the small proportion of MIBG non-avid tumours
 - For all patients instead of MIBG
 - Never in neuroblastoma
 - Only for CNS relapse
+- Only for infants under 18 months
 E: About 10% of neuroblastomas are MIBG non-avid. FDG-PET stages them and assesses response.
 
 @T nb-bio | Neuroblastoma | Biologic prognostic factors in neuroblastoma (MYCN, ploidy, SCA) | easy | Lanzkowsky ch. 23
@@ -326,6 +330,7 @@ Q: Which INRG stage MS patients are treated as intermediate risk?
 - All MS patients
 - MYCN-amplified tumours
 - Only those with hepatomegaly
+- All MS patients under 6 weeks of age
 E: Favourable-biology MS often regresses. Unfavourable histology or diploidy needs chemotherapy.
 
 @T nb-hr | Neuroblastoma | Treatment of high-risk neuroblastoma | easy | Lanzkowsky ch. 23
@@ -411,6 +416,7 @@ Q: What is the approximate long-term survival of high-risk neuroblastoma after m
 - About 90%
 - About 10%
 - About 75%
+- About 30%
 E: This is after induction, surgery, tandem transplant, RT and anti-GD2 immunotherapy. Relapse remains the main problem.
 
 @T nb-cord | Neuroblastoma | Spinal cord compression and special situations in neuroblastoma | easy | Lanzkowsky ch. 23

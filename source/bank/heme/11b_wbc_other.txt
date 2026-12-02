@@ -64,12 +64,14 @@ Q: Which blood-count abnormality is most frequent in GATA2 deficiency?
 - Neutropenia (~90%)
 - Thrombocytosis (~70%)
 - Eosinophilia (~60%)
+- Monocytosis
 E: The figures are B lymphopenia ~86%, NK lymphopenia ~82%, monocytopenia ~78% and neutropenia ~47%.
 Q: Which preventive measure does Lanzkowsky recommend in GATA2 deficiency?
 * Early HPV vaccination
 - Lifelong G-CSF
 - Splenectomy
 - Annual bronchoscopy
+- Prophylactic splenectomy
 E: GATA2 patients get severe HPV disease and dysplasia, so early HPV and varicella vaccination, hearing screening and compression for lymphoedema are advised.
 
 @T hm-eos-baso | White cell disorders | Eosinophilia, hypereosinophilic syndromes and basophilia | easy | Lanzkowsky 7e, Ch 11
@@ -170,18 +172,21 @@ Q: Which cytokine mainly drives eosinophil release from the marrow?
 - IL-3
 - IL-4
 - G-CSF
+- IL-2
 E: IL-5 drives eosinophil production and marrow egress, and eotaxins recruit them into tissue. Anti-IL-5 depletion is well tolerated.
 Q: Lymphocytic HES carries a T-cell clone with which immunophenotype, and what can it progress to?
 * CD3−CD4+ (often CD5 bright, CD7 loss); can progress to angioimmunoblastic T-cell lymphoma
 - CD3+CD8+; progresses to T-LGL leukaemia
 - CD3+CD4−CD8−; progresses to ALPS
 - CD19+CD5+; progresses to CLL
+- CD3+CD4+CD8+; progresses to Sézary syndrome
 E: L-HES is driven by IL-5 from an aberrant T-cell clone. It is usually indolent but can transform to angioimmunoblastic T-cell lymphoma.
 Q: What is the approximate lifespan of a circulating basophil?
 * 2–3 days
 - 6–8 hours
 - 2–3 weeks
 - 120 days
+- About 24 hours
 E: Basophils survive about 2–3 days. The C/EBPα versus GATA2 balance decides basophil versus mast-cell fate.
 
 @T hm-lymph | White cell disorders | Lymphocytosis, lymphopenia, SCID and newborn TREC screening | easy | Lanzkowsky 7e, Ch 11
@@ -280,10 +285,12 @@ Q: During thymic selection, what determines whether a double-positive thymocyte 
 - The cytokine milieu in the medulla
 - Whether it expresses γδ or αβ TCR
 - Its affinity for Fas ligand
+- Expression of CD1a in the medulla
 E: Positive selection on cortical epithelial self-MHC sets the lineage. Negative selection in the medulla removes autoreactive cells.
 Q: Defective CD40–CD40L interaction between Tfh cells and B cells causes which disease?
 * Hyper-IgM syndrome
 - ALPS
 - IPEX
 - Familial HLH
+- Wiskott–Aldrich syndrome
 E: CD40L is needed for class switching, so its absence gives high IgM with low IgG and IgA. Fas defects cause ALPS, perforin defects HLH, and FOXP3 (Treg) defects IPEX.

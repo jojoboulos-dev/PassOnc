@@ -90,12 +90,14 @@ Q: Why might a CMV-seronegative granulocyte product be requested?
 - Granulocytes are irradiated, which activates CMV
 - CMV-positive donors cannot receive G-CSF
 - It reduces febrile reactions
+- Granulocytes cause TRALI in CMV-positive donors
 E: Leukoreduction makes other components CMV-safe, but granulocytes are the leukocytes, so seronegative donors are used for at-risk recipients.
 Q: Which statement about directed blood donations is correct?
 * They are not safer than volunteer donations and are impractical in emergencies
 - They carry lower infection risk because donors are known
 - They prevent alloimmunisation
 - They are preferred for neonates in all cases
+- They are faster to provide than volunteer units
 E: First-time directed donors may have higher marker rates, and testing/ABO confirmation takes time.
 
 @T hm-tx-modify | Transfusion medicine | Leukoreduction, irradiation, washing and pathogen inactivation | easy | Lanzkowsky 7e, Ch 35
@@ -242,6 +244,7 @@ Q: How does TRALI differ from TACO?
 - TRALI causes hypertension; TACO causes hypotension
 - TRALI occurs days after transfusion; TACO within minutes
 - TRALI is IgE-mediated
+- TACO does not respond to diuretics
 E: TRALI is non-cardiogenic lung injury (donor anti-HLA/HNA antibodies), whereas TACO is volume overload with hypertension that responds to diuretics.
 
 @T hm-tx-special | Transfusion medicine | Neonates, haemoglobinopathies and therapeutic apheresis | easy | Lanzkowsky 7e, Ch 35

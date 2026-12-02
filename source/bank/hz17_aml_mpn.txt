@@ -10,42 +10,49 @@ Q: In AAML0531, what was the effect of matched sibling donor SCT for intermediat
 - No difference in any outcome
 - Worse OS because of TRM
 - Improved OS only in CBF AML
+- Improved DFS but worse OS
 E: AAML0531 supported MSD transplant in intermediate-risk patients. Gemtuzumab improved EFS by reducing relapse.
 Q: Per Pizzo, how should therapy-related MDS (t-MDS) be managed?
 * Proceed directly to allo-HSCT without pre-transplant chemotherapy
 - AML induction until CR, then observe
 - Hypomethylating agents alone
 - Supportive care only
+- Low-dose cytarabine
 E: Chemotherapy adds toxicity with low CR rates (40–70% even in t-AML), so t-MDS goes straight to transplant.
 Q: What is the observed-to-expected ratio for MDS in Diamond–Blackfan anaemia?
 * About 287
 - About 2
 - About 28
 - About 1,000
+- About 10,000
 E: The O/E ratio is ~287 for MDS and ~28 for AML, so DBA patients need monitoring for myeloid malignancy as well as for anaemia.
 Q: What is the approximate actuarial risk of MDS/AML by age 40 in Fanconi anaemia?
 * About 50%
 - About 5%
 - About 90%
 - About 20%
+- About 1%
 E: Solid tumours (head and neck SCC, gynaecological) also rise sharply. Some FA genotypes (FANCD1/BRCA2, FANCN) carry earlier and higher leukaemia risk.
 Q: Which antigen is typically lost or reduced in monocytic AML (FAB M5)?
 * CD13
 - CD33
 - CD64
 - CD14
+- CD11b
 E: M5 often loses CD13 while keeping CD14, CD15, CD33, CD36, CD11b/c, CD64 and CD68.
 Q: Which features are independently associated with hyperleukocytosis in pediatric AML?
 * FAB M1, M4, M5, inv(16) and FLT3-ITD
 - FAB M3 and t(15;17) only
 - t(8;21) and FAB M2
 - Down syndrome and M7
+- Myeloid leukaemia of Down syndrome
 E: Mortality rises in proportion to the WBC.
 Q: Which therapeutic question did COG AAML1331 address?
 * ATRA plus arsenic trioxide without chemotherapy for low-risk APL
 - Bortezomib added to ADE
 - Gemtuzumab in induction
 - Sorafenib in FLT3-ITD AML
+- CPX-351 versus ADE
 E: AAML1031 tested bortezomib and sorafenib, AAML0531 gemtuzumab, and AAML1331 chemotherapy-free APL.
 @T hz-mpn | MDS and myeloproliferative disorders | Pizzo gap-fill: CML biology, TKIs and JMML signalling | hard | Pizzo ch. 17B
 R: Pizzo second pass on pediatric MPNs. t(9;22) creates BCR-ABL1 on 22q− and ABL1-BCR on 9q+, and BCR-ABL1 is the oncogenic product. BCR domain I oligomerises and drives phosphorylation of Tyr177, which docks GRB2. Imatinib occupies the ATP pocket. Nilotinib is FDA-approved first- or second-line for pediatric CML, with headache, pyrexia and hyperbilirubinaemia as common adverse events. Omacetaxine (semisynthetic homoharringtonine) was FDA-approved in 2012 for CML resistant to multiple TKIs, including T315I. Children presenting in accelerated or blast phase had 5-year OS of 94% and 74% respectively, so TKI alone may suffice in CML-AP if milestones are met.
@@ -58,34 +65,40 @@ Q: In CML, which BCR tyrosine residue docks GRB2 to activate RAS signalling?
 - Tyr412
 - Thr315
 - Tyr705
+- Ser354
 E: BCR domain I oligomerises the fusion and promotes Tyr177 phosphorylation. T315 is the ABL1 "gatekeeper" resistance site.
 Q: Which agent was FDA-approved in 2012 for CML resistant to multiple TKIs, including the T315I mutation?
 * Omacetaxine (semisynthetic homoharringtonine)
 - Imatinib
 - Dasatinib
 - Bosutinib
+- Nilotinib
 E: Omacetaxine inhibits protein synthesis independently of BCR-ABL1 binding. Ponatinib is the other T315I-active option.
 Q: What 5-year OS did Pizzo report for children presenting in CML accelerated phase and blast phase?
 * 94% and 74%
 - 50% and 10%
 - 100% and 90%
 - 70% and 30%
+- 80% and 80%
 E: These results suggest children with CML-AP may be treated with TKIs alone if response milestones are met.
 Q: Which lesion is homozygously deleted in about half of lymphoid blast-phase CML?
 * CDKN2A
 - TP53
 - RUNX1
 - ASXL1
+- BCR
 E: Myeloid blast phase more often has TP53 mutations (25–30%).
 Q: What did the COG phase 2 trial AAML0122 of tipifarnib in JMML show?
 * Transient benefit in some patients but no improvement in EFS
 - Cure in most patients without HSCT
 - Severe toxicity, so the trial closed early
 - Benefit only in NF1-JMML
+- Improved EFS by 30%
 E: Farnesyltransferase inhibition failed. MEK inhibition is the more promising RAS-pathway strategy.
 Q: How do PTPN11 gain-of-function mutations activate RAS signalling?
 * By disrupting autoinhibition of the SHP-2 phosphatase domain
 - By deleting a RAS GAP
 - By preventing GTP hydrolysis directly
 - By amplifying the GM-CSF receptor
+- By inactivating NF1
 E: SHP-2 relays growth-factor signals to RAS. NF1 loss removes a GAP, and RAS mutations resist GAP-mediated hydrolysis.

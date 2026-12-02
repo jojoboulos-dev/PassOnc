@@ -215,6 +215,7 @@ Q: What did COG ARST1431 add to the RMS risk-group classification?
 - Tumour size
 - Age
 - Histology
+- Primary site alone
 E: Fusion status supersedes alveolar histology for prognosis. Fusion-negative alveolar RMS behaves like embryonal RMS.
 
 @T rms-prog | Rhabdomyosarcoma and soft-tissue sarcomas | Prognostic factors in rhabdomyosarcoma | easy | Lanzkowsky ch. 25
@@ -326,12 +327,14 @@ Q: What has Lanzkowsky found about hyperfractionated RT in RMS?
 - It doubles local control
 - It is mandatory for parameningeal tumours
 - It reduces late effects to zero
+- More acute skin desquamation than postoperative RT
 E: The IRS-IV comparison showed no advantage to hyperfractionation.
 Q: What is the main downside of preoperative radiotherapy in sarcoma?
 * More wound complications
 - Higher local recurrence
 - More late fibrosis than postoperative RT
 - Need for higher doses
+- Crizotinib
 E: Preoperative RT uses lower doses and smaller fields but impairs wound healing.
 
 @T nrsts | Rhabdomyosarcoma and soft-tissue sarcomas | Non-rhabdomyosarcoma soft-tissue sarcomas (NRSTS) | easy | Lanzkowsky ch. 25
@@ -408,4 +411,5 @@ Q: Which multitargeted TKI improved PFS in NRSTS trials, including with chemorad
 - Imatinib
 - Sorafenib
 - Larotrectinib
+- Down syndrome
 E: Pazopanib targets VEGFR, PDGFR and KIT. Larotrectinib is reserved for NTRK-fusion tumours.

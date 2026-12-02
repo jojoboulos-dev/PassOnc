@@ -96,12 +96,14 @@ Q: In suspected acquired aplastic anaemia, which finding helps exclude hypocellu
 - A raised HbF
 - A positive DAT
 - Splenomegaly
+- GM-CSF and IL-3
 E: Clonal cytogenetic abnormalities and dysplasia favour MDS. AA has a normal karyotype, and expert haematopathology helps.
 Q: Which cytokines mediate marrow suppression in acquired aplastic anaemia?
 * IFN-γ and TNF-α, mainly by Fas-mediated apoptosis of progenitors
 - IL-6 and IL-1
 - TPO and EPO
 - IL-10 and TGF-β only
+- Read at 24 hours; any wheal is negative
 E: Activated T cells release IFN-γ and TNF-α, which induce Fas on CD34+ cells and apoptosis. This is why immunosuppression works.
 
 @T hm-aa-supp | Bone marrow failure | Aplastic anaemia: supportive care | easy | Lanzkowsky 7e, Ch 6
@@ -179,12 +181,14 @@ Q: How is the ATG skin test interpreted?
 - Read at 48 hours; any redness is positive
 - Read at 1 minute; a wheal <1 mm is positive
 - It is not used with horse ATG
+- Ceftriaxone raises ciclosporin levels
 E: A positive test prompts desensitisation or another product. Premedicate with diphenhydramine and paracetamol.
 Q: Which antibiotic interaction with ciclosporin does Lanzkowsky highlight?
 * IV trimethoprim–sulfamethoxazole lowers ciclosporin levels
 - Fluconazole lowers ciclosporin levels
 - Vancomycin lowers ciclosporin levels
 - Penicillin raises ciclosporin levels
+- Every 3 months with HLA typing
 E: TMP-SMX IV decreases ciclosporin levels, whereas azoles raise them. Levels guide dosing.
 
 @T hm-aa-ist | Bone marrow failure | Aplastic anaemia: ATG, ciclosporin and eltrombopag | easy | Lanzkowsky 7e, Ch 6
@@ -572,6 +576,7 @@ Q: How often does Lanzkowsky advise bone marrow surveillance in Fanconi anaemia?
 - Every 5 years
 - Only when counts fall
 - Monthly
+- Only before HSCT
 E: Annual marrow studies detect clonal evolution (for example, 1q gain, 3q, −7). HLA typing should be done at diagnosis.
 
 @T hm-dc | Bone marrow failure | Dyskeratosis congenita and telomere biology disorders | easy | Lanzkowsky 7e, Ch 6
@@ -658,6 +663,7 @@ Q: About how many patients with dyskeratosis congenita develop progressive pulmo
 - About 1 in 100
 - Nearly all
 - None
+- About 1 in 2
 E: Type II alveolar cells express telomerase, so short telomeres cause lung fibrosis. Pulmonary toxicity of HSCT conditioning must be minimised.
 
 @T hm-dba | Bone marrow failure | Diamond–Blackfan anaemia: genetics, features and diagnosis | easy | Lanzkowsky 7e, Ch 6
@@ -824,6 +830,7 @@ Q: In DBA, when should prednisone be tapered?
 - After 2 years regardless of Hb
 - Only after HSCT
 - Never; full dose is lifelong
+- When the reticulocyte count exceeds 10%
 E: The goal is the lowest effective steroid dose to limit growth and bone toxicity. Steroid dependence above safe doses calls for transfusion or HSCT.
 
 @T hm-tec | Bone marrow failure | Transient erythroblastopenia of childhood | easy | Lanzkowsky 7e, Ch 6
@@ -1127,4 +1134,5 @@ Q: In severe congenital neutropenia, acquired mutations in which gene correlate 
 - ELANE
 - HAX1
 - G6PC3
+- SBDS
 E: Acquired CSF3R truncating mutations herald leukaemic transformation. Once MDS/AML develops, HSCT is mandatory.

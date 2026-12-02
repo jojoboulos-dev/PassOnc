@@ -161,12 +161,14 @@ Q: Why is purging of autologous PBSC grafts rarely done now?
 - It is technically impossible
 - It increases GVHD
 - It is mandatory only in neuroblastoma
+- Southern blotting only
 E: CD34 selection or purging did not improve outcome in trials, for example in neuroblastoma.
 Q: Which HLA typing method has recently become routine?
 * Next-generation sequencing-based typing
 - Serological typing only
 - Mixed lymphocyte culture
 - Flow cytometric crossmatch
+- Trough level >100 µg/mL
 E: NGS gives high-resolution allele-level typing and resolves ambiguities from SSP/SSO methods.
 
 @T hsct-cond | Hematopoietic stem cell transplantation | Conditioning, engraftment and supportive care in HSCT | easy | Lanzkowsky ch. 30
@@ -266,6 +268,7 @@ Q: What is the typical busulfan exposure target for myeloablative conditioning q
 - Trough level <1 µg/mL
 - Peak level >10 µg/mL
 - Fixed dose with no monitoring
+- Live oral polio vaccine
 E: Targeting busulfan exposure lowers SOS and graft failure and improves efficacy.
 
 @T hsct-gvhd | Hematopoietic stem cell transplantation | Graft-versus-host disease | easy | Lanzkowsky ch. 30

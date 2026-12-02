@@ -75,12 +75,14 @@ Q: Which infection is linked to ocular adnexal (orbital) lymphoma, which may res
 - Helicobacter pylori
 - Borrelia burgdorferi
 - Campylobacter jejuni
+- Mycobacterium marinum
 E: C. psittaci DNA is found in many orbital MALT lymphomas, and antibiotic therapy can induce regression.
 Q: Which feature favours multicentric over unicentric Castleman disease?
 * Anasarca, effusions, cytopenias and constitutional symptoms
 - A single mediastinal mass
 - Cure by excision alone
 - Absence of IL-6 elevation
+- Cure in all cases with rituximab alone
 E: Multicentric disease is systemic, and a minority progress rapidly with haemolysis and fatal infection. Unicentric disease is usually cured by surgery.
 
 @T lpd-ebv | Lymphoproliferative disorders | EBV biology and post-transplant lymphoproliferative disorder (PTLD) | easy | Lanzkowsky ch. 16
@@ -185,18 +187,21 @@ Q: Which PTLD risk factor is highest in HSCT?
 - Autologous unmanipulated grafts
 - Matched sibling bone marrow without serotherapy
 - Recipient EBV seropositivity with seronegative donor
+- Autologous unmanipulated grafts in older recipients
 E: T-cell depletion removes EBV-specific immunity (PTLD 6–12% after mismatched HSCT). Depleting B cells as well lowers the risk.
 Q: Which agent was approved in the EU (2022) for EBV+ PTLD after rituximab failure, beyond what Lanzkowsky describes?
 * Tabelecleucel (off-the-shelf EBV-specific T cells)
 - Brentuximab vedotin
 - Ganciclovir
 - Blinatumomab
+- Cidofovir
 E: Lanzkowsky describes donor or third-party EBV-CTLs as investigational. Tabelecleucel is the approved off-the-shelf product, and its status varies by region.
 Q: Which immunosuppressant switch may help treat PTLD after solid organ transplant?
 * Changing from calcineurin inhibitors to an mTOR inhibitor (sirolimus/everolimus)
 - Adding tacrolimus
 - Adding mycophenolate
 - Adding high-dose steroids alone
+- Stopping all immunosuppression and adding ciclosporin
 E: mTOR inhibitors keep graft protection while having anti-proliferative effects on EBV-driven B cells.
 
 @T alps | Lymphoproliferative disorders | Autoimmune lymphoproliferative syndrome (ALPS) | easy | Lanzkowsky ch. 16
@@ -279,10 +284,12 @@ Q: What fraction of circulating T cells are normally TCRαβ+ double-negative T 
 - About 10%
 - About 25%
 - About 50%
+- About 75%
 E: An elevated DNT count (≥1.5% of total lymphocytes, or ≥2.5% of T cells) is a required ALPS criterion.
 Q: Why can a heterozygous FAS mutation cause ALPS?
 * The mutant protein acts dominant-negatively on wild-type Fas
 - It causes complete gene deletion on both alleles
 - It increases Fas ligand
 - It blocks perforin
+- It deletes the FAS ligand gene on both alleles
 E: The Fas receptor is a trimer, so one mutant subunit impairs signalling. Penetrance still varies.

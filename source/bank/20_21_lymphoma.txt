@@ -91,12 +91,14 @@ Q: What keeps NF-κB constitutively active in Reed–Sternberg cells?
 - NF-κB is permanently bound to IκB
 - RS cells lack the NF-κB gene
 - PD-L1 amplification degrades NF-κB
+- NF-κB is degraded by EBV
 E: RS cells depend on NF-κB signalling for survival, often through NFKBIA or TNFAIP3 mutations or EBV LMP1.
 Q: In NLPHL, what surrounds the LP ("popcorn") cells?
 * Rosettes of CD3+/CD57+ T cells
 - Eosinophil abscesses
 - Fibrous collagen bands
 - CD15+ granulocytes
+- Neutrophil microabscesses
 E: LP cells are CD20+ and CD15/CD30-negative, resemble germinal-centre centroblasts and are ringed by T-cell rosettes.
 
 @T hl-clin | Hodgkin lymphoma | Clinical features, staging and prognosis of Hodgkin lymphoma | easy | Lanzkowsky ch. 20
@@ -231,6 +233,7 @@ Q: Which agents are in early trials for relapsed HL according to Lanzkowsky?
 - Rituximab monotherapy
 - Imatinib
 - Blinatumomab
+- Daratumumab
 E: These are investigational CD30-directed therapies. Brentuximab vedotin and checkpoint inhibitors are already established.
 
 @T nhl-class | Non-Hodgkin lymphoma | Epidemiology and classification of paediatric NHL | easy | Lanzkowsky ch. 21
@@ -344,12 +347,14 @@ Q: An adolescent with lymphoblastic lymphoma has a large mediastinal mass. What 
 - Bone marrow biopsy under general anaesthesia
 - Immediate mediastinoscopy
 - Echocardiogram only
+- Lumbar puncture before chest imaging
 E: Airway and SVC compression can cause collapse under anaesthesia, so use the least invasive diagnostic approach.
 Q: Which NHL subtype classically disseminates non-contiguously and may become leukaemic or involve the CNS?
 * ALCL
 - Follicular lymphoma
 - Nodular lymphocyte-predominant HL
 - MALT lymphoma
+- Nodal marginal zone lymphoma
 E: Lanzkowsky notes ALCL's non-contiguous dissemination and its potential leukaemic phase.
 
 @T nhl-tx | Non-Hodgkin lymphoma | Treatment of paediatric NHL by subtype | easy | Lanzkowsky ch. 21
@@ -413,10 +418,12 @@ Q: Which agent has significant single-agent activity in relapsed ALCL?
 - Rituximab
 - Asparaginase
 - Imatinib
+- Cytarabine
 E: Weekly vinblastine produces durable responses. Crizotinib and brentuximab are also used.
 Q: How did the BFM group change cranial radiotherapy for lymphoblastic lymphoma?
 * Reduced it to 12 Gy for LL and eliminated it for most other NHL
 - Increased it to 24 Gy
 - Replaced it with craniospinal irradiation
 - Kept 18 Gy for all
+- Increased it to 30 Gy for all NHL
 E: This was part of the effort to cut neurocognitive late effects.

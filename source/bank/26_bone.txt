@@ -48,6 +48,7 @@ Q: Which inherited syndrome with poikiloderma and skeletal defects predisposes t
 - Gorlin syndrome
 - Neurofibromatosis type 1
 - Costello syndrome
+- Approved only for Ewing sarcoma in the US
 E: Rothmund–Thomson, Li–Fraumeni, hereditary RB, Bloom, Werner and DBA all raise osteosarcoma risk.
 
 @T os-dx | Malignant bone tumors | Clinical features, imaging and work-up of osteosarcoma | easy | Lanzkowsky ch. 26
@@ -171,12 +172,14 @@ Q: What is the status of mifamurtide (liposomal MTP-PE) in osteosarcoma?
 - FDA-approved and standard worldwide
 - Withdrawn for toxicity
 - Used only in Ewing sarcoma
+- Only on day 7
 E: The INT-0133 data were contested. Mifamurtide is an innate immune stimulant.
 Q: When should HDMTX levels first be checked in osteosarcoma?
 * From 4 hours after the start of infusion, then every 24 hours with alkalinised fluids
 - Only at 72 hours
 - Before the dose only
 - Only if creatinine rises
+- Myogenin
 E: Early levels detect delayed clearance so leucovorin and glucarpidase can be adjusted. Urine alkalinisation is continued until levels fall.
 
 @T os-relapse | Malignant bone tumors | Metastatic and relapsed osteosarcoma | easy | Lanzkowsky ch. 26
@@ -258,6 +261,7 @@ Q: Which immunostain is most useful in supporting a diagnosis of Ewing sarcoma?
 - Desmin
 - Synaptophysin
 - WT1
+- From the most sclerotic intramedullary part
 E: CD99 is strongly membranous but not specific. Fusion testing (EWSR1–FLI1) confirms the diagnosis.
 
 @T ewing-clin | Malignant bone tumors | Clinical features and work-up of Ewing sarcoma | easy | Lanzkowsky ch. 26
@@ -303,6 +307,7 @@ Q: Where should a Ewing sarcoma biopsy preferably be taken?
 - Through the cortex at the centre of the lesion
 - From the marrow cavity distant from the mass
 - From the lungs if nodules are present
+- Bone metastases always respond to BuMel
 E: The biopsy tract must fit the planned resection, so it should be planned by the musculoskeletal oncology team.
 
 @T ewing-tx | Malignant bone tumors | Treatment of Ewing sarcoma | easy | Lanzkowsky ch. 26
@@ -366,12 +371,14 @@ Q: Lanzkowsky says BuMel/PBSC added no survival benefit in Ewing sarcoma. Which 
 - BuMel was harmful in all groups
 - BuMel helped only with bone metastases
 - No randomised data exist
+- They are effective only after BuMel
 E: The app flags this difference from Lanzkowsky. Interpretation depends on the patient group.
 Q: How do checkpoint inhibitors perform in Ewing sarcoma?
 * No responses were seen in SARC028
 - They produce high response rates
 - They are standard first-line therapy
 - They work only in EWSR1–ERG tumours
+- About 90%
 E: Ewing sarcoma has a low mutational burden. PARP inhibitors and other targeted agents remain investigational.
 
 @T chondro-gctb | Malignant bone tumors | Chondrosarcoma and giant cell tumour of bone | easy | Lanzkowsky ch. 26
@@ -416,4 +423,5 @@ Q: What fraction of giant cell tumours of bone present with pathological fractur
 - Under 2%
 - About 75%
 - 100%
+- About 33%
 E: GCTB is epiphyseal, extending to subchondral bone. It is treated with curettage plus adjuvants, and denosumab is used for unresectable disease.

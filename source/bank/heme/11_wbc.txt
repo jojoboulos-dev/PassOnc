@@ -67,12 +67,14 @@ Q: In a child with hyperleukocytosis (WBC >100,000/µL), which statement fits La
 - It is usually a leukaemoid reaction to infection
 - It is benign unless the WBC exceeds 300,000/µL
 - It mainly reflects spurious counting from platelet clumps
+- It indicates a viral illness in most cases
 E: Hyperleukocytosis is almost always due to leukaemia or another myeloproliferative process and needs urgent management.
 Q: In unexplained neutropenia, which test screens for Shwachman–Diamond syndrome?
 * Faecal elastase and serum isoamylase (with pancreatic ultrasound)
 - Dihydrorhodamine flow cytometry
 - Antineutrophil antibodies
 - Serial counts three times weekly for 6 weeks
+- Bone marrow cytogenetics only
 E: Pancreatic insufficiency marks SDS. Serial counts screen for cyclic neutropenia, and DHR is the test for CGD.
 
 @T hm-neutropenia-cong | White cell disorders | Congenital neutropenias: ELANE (SCN, cyclic), SDS, WHIM | easy | Lanzkowsky 7e, Ch 11
@@ -147,12 +149,14 @@ Q: A child has refractory, extensive warts, bronchiectasis and neutropenia, and 
 - Chédiak–Higashi syndrome
 - Shwachman–Diamond syndrome
 - GATA2 deficiency
+- Kostmann syndrome
 E: WHIM (CXCR4 gain-of-function) gives warts, hypogammaglobulinaemia, infections and myelokathexis, with apoptotic hypersegmented neutrophils retained in the marrow.
 Q: Which gene is NOT among those Lanzkowsky lists as causing an SDS-like phenotype?
 * ELANE
 - DNAJC21
 - EFL1
 - SRP54
+- None of these; all cause SDS-like disease
 E: DNAJC21, EFL1 and SRP54 cause SDS-like phenotypes. ELANE causes severe congenital and cyclic neutropenia.
 
 @T hm-phagocyte | White cell disorders | Phagocyte function disorders: LAD-1, Chédiak–Higashi, CGD | easy | Lanzkowsky 7e, Ch 11
@@ -256,16 +260,19 @@ Q: In the DHR test for CGD, what produces the fluorescence?
 - Superoxide reducing nitroblue tetrazolium to formazan
 - Myeloperoxidase converting chloride to hypochlorous acid
 - Complement fixation on opsonised bacteria
+- Hypochlorous acid oxidising rhodamine
 E: Activated NADPH oxidase makes H₂O₂, which oxidises DHR to fluorescent rhodamine 123. NBT is the older slide test.
 Q: Which biologic improved periodontitis and wound healing in LAD-1?
 * Ustekinumab (anti-IL-12/23 p40)
 - Tocilizumab (anti-IL-6R)
 - Anakinra (IL-1R antagonist)
 - Emapalumab (anti-IFN-γ)
+- Rituximab
 E: In LAD-1, the IL-23/IL-17 axis drives periodontitis, and blocking it with ustekinumab improved lesions.
 Q: Which clinical association is described in female carriers of X-linked CGD?
 * Autoimmune and rheumatological features (lupus-like)
 - Progressive myopathy
 - Severe Aspergillus infections in most
 - Neutropenia
+- Recurrent Candida infections only
 E: X-linked CGD carriers often have autoimmune/lupus-like features. Low DHR-positive fractions may also predispose them to infection.
