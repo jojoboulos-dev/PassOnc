@@ -1,0 +1,309 @@
+@W w-fn-approach | Infections | 20 | Recalled x3; paper 4; notebook
+Q: Approach to the febrile neutropenic patient: risk stratification, initial therapy and modifications (incl. perianal infection and pneumonia).
+O: Definition: temperature 38.3°C once or 38.0°C sustained 1 h, with ANC under 500 (or expected to fall under 500 within 48 h).
+O: Risk stratification: high risk — AML, relapsed ALL, HSCT, hypotension, pneumonia, mucositis, expected neutropenia over 7 days, ill appearance; low risk — solid tumour/ALL maintenance, short neutropenia, well (outpatient oral options).
+O: Initial: cultures (all CVC lumens, peripheral), CBC, CRP, lactate; within 60 min: anti-pseudomonal beta-lactam monotherapy (cefepime, piperacillin–tazobactam, meropenem if unstable/ESBL risk); add aminoglycoside/vancomycin for instability, MRSA, catheter infection, skin/soft tissue.
+O: Perianal infection: add anaerobic cover (piperacillin–tazobactam or carbapenem, or metronidazole); stool softeners, sitz baths, avoid rectal exams/temps; imaging (MRI) for abscess; surgery once neutrophils recover or for necrotising infection; G-CSF.
+O: Pneumonia: add atypical cover (macrolide); consider PCP (co-trimoxazole), fungal (CT chest, galactomannan) if persistent; BAL.
+O: Duration: stop empirical antibiotics when afebrile 48 h with negative cultures and evidence of marrow recovery (or clinically well, per 2023 guidelines, even if neutropenic in low risk).
+@W w-fn-96h | Infections | 20 | Recalled x2; paper 4
+Q: Antimicrobial modification in persistent fever over 96 hours, and escalation/de-escalation strategies.
+O: Reassess: exam (mucositis, perianal, CVC site), repeat cultures, imaging (CT chest/sinus/abdomen), biomarkers (galactomannan, beta-D-glucan).
+O: Do not change antibiotics for fever alone in a stable patient; escalate (to carbapenem, add aminoglycoside/glycopeptide/colistin) only for instability or microbiological data.
+O: Empirical antifungal after 96 h of fever in high-risk patients (caspofungin or liposomal amphotericin B), or pre-emptive strategy based on CT/biomarkers.
+O: De-escalation: narrow to culture-directed therapy; stop glycopeptide at 48–72 h if no gram-positive isolated; carbapenem-sparing; stop when criteria met — reduces resistance and C. difficile.
+O: Escalation for MDR risk: colonisation with ESBL/CRE/MDR Pseudomonas, previous infection, local epidemiology, septic shock.
+@W w-mdr | Infections | 15 | Nov 2022 (602B); recalled x3
+Q: Recent advances in management of multidrug-resistant gram-negative infections (ESBL, CRE, MDR Pseudomonas, CRAB).
+O: ESBL: carbapenems (meropenem/ertapenem) preferred for serious infection.
+O: CRE: identify carbapenemase — KPC: ceftazidime–avibactam, meropenem–vaborbactam, imipenem–relebactam; MBL (NDM, VIM): ceftazidime–avibactam plus aztreonam, or cefiderocol; OXA-48: ceftazidime–avibactam. Colistin/polymyxin second line.
+O: DTR Pseudomonas: ceftolozane–tazobactam, ceftazidime–avibactam, imipenem–relebactam, cefiderocol; aminoglycoside/polymyxin combinations.
+O: CRAB: high-dose ampicillin–sulbactam (sulbactam–durlobactam), plus polymyxin, tigecycline/minocycline or cefiderocol (combination therapy); infection control and cohorting.
+O: Stewardship, rapid diagnostics (PCR for carbapenemase genes), source control, therapeutic drug monitoring, extended infusions.
+@W w-mrsa | Infections | 10 | May 2024 (602B); notebook
+Q: Management of MRSA infections, screening, carriage vs colonisation, hand hygiene.
+O: Colonisation = presence without disease (nares, skin); carriage persistent vs intermittent; infection = tissue invasion.
+O: Screening: nasal/groin swabs on admission for high-risk units; contact precautions; decolonisation with mupirocin nasal and chlorhexidine washes.
+O: Treatment: vancomycin (trough/AUC 400–600 monitoring), linezolid (pneumonia, skin; myelosuppression), daptomycin (bacteraemia, not pneumonia), clindamycin/co-trimoxazole for mild skin infection; remove infected catheters; endocarditis exclusion.
+O: Hand hygiene: alcohol rub preferred (faster, more effective, less skin damage) except visible soil or C. difficile spores/norovirus (soap and water).
+@W w-crbsi | Infections | 15 | Nov 2022 (602B); recalled
+Q: Diagnosis and management of intravascular catheter-related bloodstream infections.
+O: Diagnosis: paired blood cultures from catheter and periphery; differential time to positivity of at least 2 h (catheter first) or quantitative culture ratio of 3:1 or more; exit site/tunnel infection signs.
+O: Empirical: vancomycin + anti-pseudomonal beta-lactam.
+O: Catheter removal indicated: S. aureus, Candida, Pseudomonas/mycobacteria, tunnel/port pocket infection, septic thrombophlebitis, persistent bacteraemia over 72 h, endocarditis, haemodynamic instability.
+O: Salvage (CoNS, enterococci, gram-negative in stable patient): systemic antibiotics plus antibiotic/ethanol lock therapy; duration 7–14 days (S. aureus at least 14 days after negative cultures); echocardiography for S. aureus.
+O: Prevention: insertion bundles, chlorhexidine skin prep, dressing care, minimise access, ethanol locks in selected patients.
+@W w-ifi | Infections | 15 | Recalled x3
+Q: Risk factors for invasive fungal infection, prophylaxis, and management with antifungal choice/adjustment (incl. surgery indications).
+O: Risk factors: AML, relapsed leukaemia, allogeneic HSCT (GVHD, steroids), prolonged neutropenia over 10 days, high-dose steroids, mucositis, CVC, TPN, broad-spectrum antibiotics.
+O: Prophylaxis: posaconazole (AML/MDS induction, GVHD), voriconazole, micafungin (or fluconazole for yeast-only risk in low-risk HSCT).
+O: Diagnosis: CT chest (halo, nodules), galactomannan (serum/BAL), beta-D-glucan, PCR, biopsy/culture; EORTC/MSG definitions (possible/probable/proven).
+O: Treatment: aspergillosis — voriconazole (TDM trough 1–5.5) or isavuconazole, liposomal AmB alternative; candidaemia — echinocandin then fluconazole step-down, remove CVC, eye exam; mucormycosis — liposomal AmB 5–10 mg/kg + surgery.
+O: Adjustment: TDM for azoles; switch class on breakthrough; drug interactions (vincristine with azoles — neurotoxicity).
+O: Surgery: lesions near great vessels/pericardium, massive haemoptysis, sinus/bone/skin invasion, persistent single lesion before HSCT, mucormycosis.
+@W w-mucor | Infections | 20 | May 2024 (602B); paper 4; recalled
+Q: Mucormycosis: clinical manifestations, diagnosis and treatment in paediatric cancer patients.
+O: Risk: AML, HSCT, steroids, voriconazole prophylaxis (breakthrough), iron overload/deferoxamine, diabetes/ketoacidosis, neutropenia.
+O: Forms: rhino-orbito-cerebral (black eschar, facial swelling, cranial nerve palsy), pulmonary (reverse halo sign, over 10 nodules, effusion), cutaneous, GI, disseminated. Angioinvasive → infarction/necrosis.
+O: Diagnosis: histology — broad ribbon-like pauciseptate hyphae with right-angle branching; culture; PCR; CT/MRI. Galactomannan and beta-D-glucan negative.
+O: Treatment: early aggressive surgical debridement; liposomal amphotericin B 5–10 mg/kg/day; step-down/salvage isavuconazole or posaconazole; reverse risk factors (control glucose, reduce steroids, G-CSF, stop deferoxamine). Mortality 40–60%.
+@W w-cns-fungal | Infections | 15 | Nov 2022 (602B)
+Q: Diagnosis and management of CNS fungal infections in paediatric cancer patients.
+O: Organisms: Aspergillus (abscesses, infarcts), Candida (microabscesses, meningitis), Mucorales (rhino-cerebral), Cryptococcus (meningitis, raised ICP).
+O: Diagnosis: MRI with contrast, CSF (cell count, glucose, cryptococcal antigen, galactomannan, beta-D-glucan, PCR), biopsy/aspiration.
+O: Treatment: Aspergillus — voriconazole (good CNS penetration) ± surgery; Candida — liposomal AmB ± flucytosine then fluconazole; Cryptococcus — liposomal AmB + flucytosine, then fluconazole; repeated LP for raised pressure; mucor — liposomal AmB + surgery. Avoid echinocandins (poor CNS penetration).
+@W w-pcp | Infections | 15 | May 2024 (602B)
+Q: Diagnosis and management of Pneumocystis jirovecii pneumonia in children with haematological malignancies.
+O: Risk: ALL, steroids, lymphopenia, HSCT, prolonged immunosuppression without prophylaxis.
+O: Presentation: subacute dyspnoea, dry cough, hypoxaemia out of proportion to signs, raised LDH; CT bilateral ground-glass.
+O: Diagnosis: BAL or induced sputum — immunofluorescence or PCR; beta-D-glucan high.
+O: Treatment: high-dose co-trimoxazole (TMP 15–20 mg/kg/day) for 21 days; adjunct steroids if PaO2 under 70 mmHg; alternatives: IV pentamidine, primaquine + clindamycin, atovaquone.
+O: Prophylaxis: co-trimoxazole 2–3 days a week (TMP 5 mg/kg/day); alternatives dapsone, atovaquone, monthly pentamidine.
+@W w-cmv | Infections | 15 | Recalled
+Q: Prevention and management of CMV infection after HSCT.
+O: Risk: seropositive recipient, T-cell depletion, GVHD and steroids, cord blood/haplo.
+O: Prevention: letermovir prophylaxis (CMV-seropositive allogeneic HSCT, to day 100), CMV-safe blood products, pre-emptive strategy with weekly PCR monitoring.
+O: Pre-emptive/treatment: ganciclovir IV (myelosuppression) or valganciclovir; foscarnet (nephrotoxic, electrolyte loss) if cytopenic; cidofovir; maribavir for refractory; CMV-specific T cells; IVIG added for CMV pneumonia.
+O: Disease: pneumonitis, colitis, hepatitis, retinitis, marrow suppression.
+@W w-cdiff | Infections | 10 | Nov 2022 (602B)
+Q: Guidelines for management of Clostridioides difficile infection in cancer patients.
+O: Diagnosis: diarrhoea (3 or more loose stools in 24 h) with positive toxin/two-step test; avoid testing under 1 year (colonisation).
+O: Non-severe: oral vancomycin or fidaxomicin (preferred in adults; fidaxomicin approved for children over 6 months); metronidazole acceptable for mild disease in children.
+O: Severe/fulminant: oral vancomycin (high dose) + IV metronidazole; rectal vancomycin if ileus; surgical consult.
+O: Recurrence: fidaxomicin or vancomycin taper/pulse; bezlotoxumab; faecal microbiota transplantation (caution in neutropenia).
+O: Infection control: contact precautions, soap-and-water handwashing (alcohol does not kill spores), stop unnecessary antibiotics/PPIs.
+@W w-typhlitis | Emergencies | 10 | Recalled x2; notebook
+Q: Causes and management of neutropenic enterocolitis (typhlitis).
+O: Neutropenia plus mucosal injury (cytarabine, anthracyclines) → bacterial invasion of caecum/terminal ileum (gram-negatives, anaerobes, Clostridium septicum, fungi).
+O: Clinical: fever, RLQ pain, distension, diarrhoea, GI bleeding; bowel wall thickness over 3 mm on ultrasound/CT; avoid barium/colonoscopy.
+O: Management: bowel rest, NG decompression, IV fluids, TPN; broad-spectrum antibiotics with anaerobic cover (piperacillin–tazobactam or carbapenem ± metronidazole); antifungal if persistent; G-CSF; correct coagulopathy.
+O: Surgery: perforation, uncontrolled bleeding, abscess, clinical deterioration.
+@W w-hsct-inf | HSCT | 15 | Recalled x2; notebook
+Q: Risk factors for infection after HSCT, phases of opportunistic infections, prophylaxis and treatment.
+O: Phase 1 (pre-engraftment, 0–30 days): neutropenia, mucositis, CVC — gram-negative/positive bacteria, Candida, Aspergillus, HSV.
+O: Phase 2 (30–100 days): cellular immunity deficit, acute GVHD — CMV, adenovirus, PCP, Aspergillus, HHV-6, BK virus.
+O: Phase 3 (over 100 days): chronic GVHD, hyposplenism — encapsulated bacteria, VZV, EBV-PTLD, Aspergillus.
+O: Prophylaxis: levofloxacin in neutropenia (selected), fluconazole/posaconazole, acyclovir (HSV/VZV), letermovir (CMV), co-trimoxazole (PCP) after engraftment, IVIG if low IgG, penicillin in chronic GVHD; protective environment (HEPA), food safety.
+O: Treatment: as for febrile neutropenia plus pathogen-directed therapy; reduce immunosuppression where possible.
+@W w-hsct-vacc | HSCT | 5 | Nov 2022 (602C); notebook x2
+Q: Immunisation after HSCT (and immunisation guidelines in cancer patients).
+O: Post-HSCT all patients are treated as never vaccinated.
+O: Inactivated vaccines from 3–6 months: pneumococcal conjugate (3 doses from 3 months, PPSV23 at 12 months or PCV4th if GVHD), influenza (from 6 months, yearly; 4 months in outbreak), DTaP/Tdap, Hib, hepatitis B, polio (IPV), meningococcal, HPV from 6–12 months.
+O: Live vaccines (MMR, varicella) from 24 months only if no GVHD, off immunosuppression for 1 year, and 8–11 months since IVIG ("2-1-8" rule).
+O: During chemotherapy: no live vaccines; inactivated influenza yearly; resume schedule 3–6 months after end of therapy; household contacts should be vaccinated (including MMR, varicella; avoid live oral polio).
+@W w-gvhd | HSCT | 7.5 | May 2025 (602C); recalled x2; notebook
+Q: Prophylaxis and treatment of graft-versus-host disease in allogeneic HSCT.
+O: Risk: HLA mismatch, unrelated/PBSC donor, female donor to male recipient, older age, TBI.
+O: Prophylaxis: calcineurin inhibitor (ciclosporin/tacrolimus) + methotrexate (or MMF); ATG/alemtuzumab for unrelated donors; post-transplant cyclophosphamide (haplo and increasingly matched); abatacept; T-cell depletion (alpha-beta).
+O: Acute GVHD (skin, liver, gut; MAGIC grading): grade I topical; grade II–IV methylprednisolone 2 mg/kg/day; steroid-refractory: ruxolitinib (REACH2), ECP, MSCs, vedolizumab, alpha-1-antitrypsin.
+O: Chronic GVHD (NIH criteria): prednisone ± CNI; steroid-refractory: ruxolitinib (REACH3), belumosudil (ROCK2), ibrutinib, axatinib, ECP, rituximab (sclerotic).
+@W w-hsct-late | HSCT | 15 | Nov 2025 (602A); notebook
+Q: Late and long-term effects after bone marrow transplant (and non-infectious transplant complications).
+O: Early non-infectious: SOS/VOD, mucositis, engraftment syndrome, TA-TMA, idiopathic pneumonia syndrome, diffuse alveolar haemorrhage, PRES, haemorrhagic cystitis, graft failure.
+O: Late: chronic GVHD; endocrine (growth failure from TBI, hypothyroidism, gonadal failure/infertility), cataract (TBI, steroids), bronchiolitis obliterans, cardiovascular/metabolic syndrome, renal dysfunction, avascular necrosis, osteoporosis, dental, neurocognitive (TBI under 3 years), iron overload, second cancers (skin, oral, thyroid, solid tumours; PTLD).
+O: Surveillance per international guidelines (CIBMTR/EBMT): yearly endocrine, eye, PFT, echo, DXA, skin exam, psychosocial.
+@W w-hsct-bmt-all | HSCT | 10 | Recalled x3
+Q: Indications for HSCT in ALL, AML and relapsed lymphoma (allo vs auto).
+O: ALL CR1: induction failure, persistent MRD (at least 10^-3 after consolidation), hypodiploid with MRD, KMT2A-r infants with poor response, Ph+ with poor TKI response, ETP with MRD; CR2: early marrow relapse, T-cell relapse, late relapse with high MRD; CR3 all.
+O: AML: see high-risk cytogenetics/MRD in CR1, all CR2.
+O: Lymphoma: auto-HSCT for relapsed HL (chemosensitive) and relapsed B-NHL; allogeneic for relapsed ALCL (early), LBL relapse, HL relapse after auto, refractory disease.
+O: Conditioning: myeloablative TBI/etoposide (ALL), busulfan–fludarabine (AML), BEAM/CEM (auto for lymphoma), reduced intensity in comorbidity.
+@W w-hsct-graft | HSCT | 10 | Recalled
+Q: Graft manipulation and sources of stem cells in transplantation.
+O: Sources: marrow (less GVHD than PBSC), PBSC (faster engraftment, more chronic GVHD), umbilical cord blood (HLA tolerance, slow engraftment, low cell dose).
+O: Manipulations: alpha-beta T-cell/CD19 depletion (haplo, low GVHD), CD34 selection, CD45RA naive T-cell depletion, red cell/plasma depletion for ABO mismatch, cord blood expansion (omidubicel), post-transplant cyclophosphamide (in vivo).
+O: Add-backs: DLI, virus-specific T cells, NK cells; gene-modified cells (CAR-T, gene therapy).
+@W w-cart | HSCT | 10 | Recalled
+Q: CAR-T cells: risk factors for relapse after CAR-T and management strategies (and blinatumomab, inotuzumab).
+O: Relapse: CD19-positive (loss of CAR-T persistence, early B-cell recovery) or CD19-negative (antigen escape, lineage switch especially KMT2A-r).
+O: Risk factors: high disease burden before infusion, prior blinatumomab non-response, KMT2A-r, short persistence, low CD19 expression.
+O: Strategies: consolidative HSCT for early B-cell recovery or MRD, reinfusion, dual-target CAR (CD19/CD22), CD22 CAR-T, inotuzumab, checkpoint inhibitors.
+O: Toxicity: CRS (tocilizumab, steroids), ICANS (steroids), cytopenias, hypogammaglobulinaemia (IVIG), HLH-like syndrome.
+O: Blinatumomab: CD19×CD3 BiTE; continuous infusion 28 days; CRS, neurotoxicity (seizures, encephalopathy), infections; used in MRD+ and relapsed B-ALL (AALL1331 superior to chemo in high/intermediate risk relapse).
+@W w-blood-mod | Transfusion | 15 | Nov 2022 (602B); recalled x2
+Q: Clinical benefits and indications of blood product modification (leukoreduction, irradiation, washing, CMV-safe).
+O: Leukoreduction (under 5×10^6 WBC/unit): prevents febrile non-haemolytic reactions, HLA alloimmunisation (platelet refractoriness), CMV transmission (CMV-safe).
+O: Irradiation (25 Gy): prevents TA-GVHD — HSCT recipients, Hodgkin lymphoma, purine analogue therapy (fludarabine, clofarabine, cladribine), ATG/alemtuzumab, congenital T-cell immunodeficiency, intrauterine/neonatal exchange, directed donations from relatives, HLA-matched platelets.
+O: Washing: recurrent severe allergic reactions, IgA deficiency with anti-IgA, neonatal hyperkalaemia risk, T-activation.
+O: Volume reduction, pathogen reduction (amotosalen/UV) and phenotypically matched blood (SCD, thalassaemia).
+@W w-prbc | Transfusion | 15 | Recalled
+Q: Guidelines and complications of packed red cell transfusion.
+O: Thresholds: Hb under 7 g/dL in stable patients; higher (8–10) for symptomatic anaemia, cardiac disease, before RT (variable), sepsis/critical illness depends; dose 10–15 mL/kg raises Hb about 2–3 g/dL.
+O: Products: leukoreduced, irradiated when indicated, ABO/Rh-compatible; transfuse within 4 h.
+O: Complications: acute haemolytic (ABO), febrile non-haemolytic, allergic/anaphylactic, TRALI, TACO, bacterial contamination; delayed haemolytic, TA-GVHD, iron overload, alloimmunisation, infection transmission, hyperkalaemia, hypocalcaemia, hypothermia (massive transfusion).
+@W w-tx-reactions | Transfusion | 15 | May 2024 (602B); notebook
+Q: Types and management of blood transfusion reactions.
+O: First: stop transfusion, keep IV open with saline, check patient/product ID, vital signs, notify blood bank, send DAT, repeat crossmatch, haemolysis markers, cultures.
+O: Acute haemolytic (ABO): fever, pain, hypotension, haemoglobinuria, DIC → fluids, diuresis, pressors.
+O: Febrile non-haemolytic: antipyretic; leukoreduction prevents.
+O: Allergic: urticaria → antihistamine, may resume; anaphylaxis (IgA deficiency) → adrenaline; washed/IgA-deficient products.
+O: TRALI (within 6 h, non-cardiogenic oedema) → oxygen/ventilation, no diuretics; TACO → diuretics, slow rate; septic → cultures, broad antibiotics; delayed haemolytic 3–14 days; TA-GVHD (fatal; prevent by irradiation).
+@W w-plt-refr | Transfusion | 10 | Recalled; notebook
+Q: Platelet transfusion guidelines and platelet refractoriness: causes and management.
+O: Thresholds: prophylactic under 10×10^9/L (under 20 with fever/sepsis); under 50 for LP/central line/minor procedures; under 75–100 for neurosurgery/major bleeding; dose 10 mL/kg or 1 unit per 10 kg.
+O: Refractoriness: 1-hour corrected count increment under 7500 on two transfusions (CCI = increment × BSA / platelets ×10^11).
+O: Non-immune (commonest): fever, sepsis, DIC, splenomegaly, bleeding, drugs (amphotericin, vancomycin), VOD, GVHD.
+O: Immune: HLA class I antibodies (most), HPA antibodies, ABO.
+O: Management: treat causes; fresh ABO-identical platelets; HLA-matched or crossmatched platelets, antibody-specificity prediction; IVIG; antifibrinolytics; avoid prophylactic transfusions if useless (transfuse for bleeding).
+@W w-gcsf | Transfusion & supportive care | 5 | Recalled x2; paper 1
+Q: Haemopoietic growth factors (G-CSF): uses and side effects.
+O: G-CSF (filgrastim 5 µg/kg/day; pegfilgrastim 100 µg/kg once): primary prophylaxis when FN risk 20% or more; secondary prophylaxis; stem cell mobilisation; SCN and cyclic neutropenia; after HSCT to speed engraftment.
+O: Not routinely for afebrile neutropenia or for uncomplicated established FN; avoid during concurrent chest radiotherapy; generally avoided in AML outside specific indications.
+O: Side effects: bone pain, splenomegaly/rupture (rare), leukocytosis, Sweet syndrome, capillary leak; long-term in SCN — MDS/AML.
+O: Others: EPO/darbepoetin (limited in children), romiplostim/eltrombopag (TPO-RA), GM-CSF (with dinutuximab).
+@W w-cinv | Transfusion & supportive care | 15 | Nov 2025 (602A); notebook x2
+Q: Pathophysiology, classification and guidelines for chemotherapy-induced nausea and vomiting (CINV).
+O: Pathways: peripheral (gut enterochromaffin cells release serotonin → 5-HT3 receptors on vagal afferents) and central (substance P/NK1 in area postrema/CTZ and nucleus tractus solitarius; dopamine D2).
+O: Types: acute (under 24 h), delayed (24 h–7 days), anticipatory, breakthrough, refractory.
+O: Emetogenicity (POGO): high (cisplatin, high-dose cyclophosphamide, ifosfamide, dactinomycin, carboplatin), moderate, low, minimal.
+O: Prophylaxis (POGO 2022): high — 5-HT3 antagonist (ondansetron/granisetron/palonosetron) + aprepitant/fosaprepitant + dexamethasone (if no contraindication; olanzapine if dexamethasone contraindicated); moderate — 5-HT3 + dexamethasone (or + aprepitant); low — 5-HT3 alone.
+O: Breakthrough: olanzapine, metoclopramide, chlorpromazine; anticipatory — lorazepam, behavioural therapy.
+@W w-pain | Transfusion & supportive care | 10 | Recalled x2; notebook
+Q: Cancer pain: types and management according to WHO.
+O: Types: nociceptive (somatic, visceral), neuropathic (vincristine, tumour compression), mixed; acute vs chronic; procedural pain; total pain concept.
+O: WHO 2012 paediatric two-step ladder: mild — paracetamol/ibuprofen; moderate–severe — strong opioid (morphine) at low dose (codeine and tramadol not recommended in children).
+O: Principles: by the clock, by the appropriate route (oral), by the child, by the ladder.
+O: Adjuvants: gabapentin/amitriptyline for neuropathic, steroids, bisphosphonates for bone, RT; procedural sedation and EMLA; manage opioid side effects (laxatives, naloxone).
+@W w-infcontrol | Transfusion & supportive care | 10 | Recalled; notebook
+Q: Infection control in paediatric oncology units (hand hygiene, isolation, bacterial resistance).
+O: Standard precautions: hand hygiene (WHO 5 moments), PPE, safe injection, environmental cleaning.
+O: Transmission-based: contact (MRSA, VRE, CRE, C. difficile), droplet (influenza), airborne (TB, varicella, measles — negative pressure).
+O: Protective environment for HSCT: HEPA, positive pressure, no plants/flowers, food safety.
+O: Stewardship: restrict broad-spectrum use, de-escalation, surveillance cultures, cohorting colonised patients; causes of resistance — overuse, inappropriate prescribing, prolonged courses, poor adherence to infection control.
+@W w-tls | Emergencies | 10 | Recalled; notebook
+Q: Tumour lysis syndrome.
+O: Cairo–Bishop: laboratory (2 of: uric acid at least 8 mg/dL, K at least 6, phosphate at least 6.5 (children), Ca at most 7 — or 25% change) within 3 days before to 7 days after therapy; clinical (AKI, arrhythmia, seizures, death).
+O: High risk: Burkitt, T-LBL, B-ALL with high WBC, AML with WBC over 100.
+O: Prevention: hyperhydration 2.5–3 L/m²/day (no K), allopurinol (low/intermediate risk), rasburicase 0.2 mg/kg for high risk (check G6PD first); no routine alkalinisation.
+O: Management: hyperkalaemia (calcium gluconate, insulin–glucose, salbutamol, resin), hyperphosphataemia (binders), symptomatic hypocalcaemia only; dialysis for refractory.
+@W w-hyperleuk | Emergencies | 15 | Nov 2024 (602A); recalled x2; notebook
+Q: Clinical presentation, complications and management of hyperleukocytosis in paediatric leukaemia.
+O: WBC over 100×10^9/L; leukostasis risk higher in AML (blasts larger, stickier) than ALL (ALL often needs WBC over 300); infant ALL, T-ALL, CML, monocytic AML.
+O: Complications: CNS haemorrhage/stroke, pulmonary leukostasis (hypoxia, infiltrates), TLS, DIC, renal failure.
+O: Management: hyperhydration, TLS prophylaxis (rasburicase), avoid red cell transfusion (raises viscosity; give only if needed and slowly), platelets to keep over 20–30 (avoid bleeding), correct coagulopathy; start cytoreduction promptly (hydroxyurea, low-dose cytarabine in AML, steroids in ALL); leukapheresis/exchange controversial (symptomatic AML).
+O: Pseudohyperkalaemia and spurious hypoxaemia in samples.
+@W w-svc | Emergencies | 10 | Notebook
+Q: Management of superior vena cava syndrome / superior mediastinal syndrome.
+O: Causes: T-LBL/T-ALL, HL, NHL, GCT, thrombosis around CVC.
+O: Signs: facial/neck swelling, plethora, distended veins, cough, orthopnoea, stridor, headache.
+O: Approach: upright position, oxygen, avoid sedation/GA; least invasive diagnosis (see mediastinal mass); empirical steroids/RT if no safe diagnosis; thrombolysis/anticoagulation for catheter thrombosis.
+@W w-scc | Emergencies | 10 | Recalled x2; paper 2
+Q: Spinal cord compression in children with cancer.
+O: Causes: epidural extension of NB, Ewing, sarcomas, lymphoma, leukaemia; metastases from CNS tumours (drop mets).
+O: Symptoms: back pain (80%), weakness, sensory level, bladder/bowel dysfunction.
+O: Emergency MRI of whole spine; dexamethasone (1–2 mg/kg load if severe, or 0.25–0.5 mg/kg q6h).
+O: Definitive: chemotherapy for chemosensitive tumours (NB, lymphoma, Ewing), laminotomy/laminoplasty for rapid deterioration or unknown diagnosis, RT; outcome depends on deficit at diagnosis; late spinal deformity after laminectomy.
+@W w-neuro-emerg | Emergencies | 15 | Nov 2024 (602A); recalled
+Q: Neurological emergencies in children with cancer (including altered consciousness and seizures).
+O: Raised ICP/herniation (tumour, hydrocephalus): head up, hyperventilation briefly, mannitol/hypertonic saline, dexamethasone, urgent EVD/shunt.
+O: Stroke/haemorrhage: thrombocytopenia, hyperleukocytosis, asparaginase thrombosis (CSVT), APL coagulopathy, RT vasculopathy.
+O: Seizures: tumour, metabolic (hyponatraemia, SIADH, hypocalcaemia, hypomagnesaemia), infection (encephalitis, abscess), drug toxicity (HD-MTX, ifosfamide encephalopathy — methylene blue, cytarabine, busulfan — prophylactic levetiracetam), PRES (ciclosporin/tacrolimus, hypertension).
+O: Others: spinal cord compression, meningitis, vincristine neurotoxicity, ICANS after CAR-T.
+@W w-abdo | Emergencies | 15 | May 2024 (602A); recalled x2
+Q: Risk factors, diagnosis and treatment of common abdominal emergencies in children with cancer.
+O: Typhlitis (see separate), pancreatitis (asparaginase, steroids; lipase, CT; supportive, stop asparaginase if severe), GI bleeding (thrombocytopenia, ulcers, GVHD, varices, typhlitis), perforation (steroids, tumour necrosis — Burkitt), intussusception (lymphoma), obstruction (tumour, adhesions after RT), hepatic SOS/VOD (defibrotide), cholecystitis, appendicitis (masked by neutropenia), abdominal compartment syndrome.
+O: Approach: early imaging (ultrasound/CT), surgical consult, correct coagulopathy/platelets, broad-spectrum antibiotics with anaerobic cover, bowel rest.
+@W w-gu-emerg | Emergencies | 15 | Nov 2022 (602A); Nov 2025 (602A); notebook
+Q: Management of genitourinary emergencies in paediatric cancer patients.
+O: Haemorrhagic cystitis: early (cyclophosphamide/ifosfamide acrolein — prevent with hyperhydration, mesna, frequent voiding) and late (BK virus/adenovirus after HSCT — hydration, bladder irrigation, platelets, cidofovir, hyperbaric oxygen, surgery).
+O: Acute kidney injury: TLS (uric acid, phosphate), nephrotoxins (cisplatin, ifosfamide, HD-MTX — glucarpidase, aminoglycosides, amphotericin), obstruction (tumour, nodes), sepsis.
+O: Urinary obstruction/retention: pelvic tumours (RMS, GCT, NB), cord compression, vincristine; catheterisation, nephrostomy.
+O: Priapism (leukaemia hyperleukocytosis), testicular torsion/infiltration.
+@W w-hypercalc | Emergencies | 10 | Recalled; notebook
+Q: Causes and management of hypercalcaemia in paediatric malignancy.
+O: Causes: ALL (PTHrP, bone), rhabdoid tumours, NHL, Ewing, RMS, bone metastases, immobilisation, rarely vitamin D/PTH-related.
+O: Symptoms: nausea, polyuria, dehydration, constipation, confusion, arrhythmia (short QT).
+O: Management: hyperhydration (2–3× maintenance saline), loop diuretic after rehydration, bisphosphonates (pamidronate, zoledronate), calcitonin (rapid but short), steroids (lymphoma/leukaemia), dialysis; treat the cancer.
+@W w-vod | Emergencies | 10 | Notebook (MSc/MD)
+Q: Veno-occlusive disease / sinusoidal obstruction syndrome.
+O: Endothelial injury of hepatic sinusoids; causes: HSCT conditioning (busulfan, melphalan, TBI), actinomycin D (Wilms, RMS), 6-thioguanine, gemtuzumab/inotuzumab.
+O: Paediatric EBMT criteria: unexplained consumptive refractory thrombocytopenia, weight gain over 5% for 3 days, hepatomegaly, ascites, rising bilirubin (2 mg/dL or more not required in children).
+O: Prevention: defibrotide in high risk, ursodeoxycholic acid; avoid hepatotoxins.
+O: Treatment: defibrotide 25 mg/kg/day for at least 21 days; fluid/sodium restriction, diuretics, paracentesis, dialysis; severe/very severe mortality high.
+@W w-tma | Emergencies | 10 | Recalled
+Q: Thrombotic microangiopathy (transplant-associated TMA).
+O: Endothelial injury (calcineurin inhibitors, GVHD, infection, TBI, complement activation).
+O: Criteria: LDH rise, schistocytes, de novo thrombocytopenia, anaemia, hypertension, proteinuria (30 mg/dL or more), raised sC5b-9 (high risk).
+O: Management: reduce/stop CNI, control hypertension, treat infection/GVHD; eculizumab (complement C5 blockade) or ravulizumab/narsoplimab; plasma exchange less effective.
+@W w-ds | Emergencies | 10 | Recalled x2 (ATRA syndrome)
+Q: Differentiation syndrome (ATRA syndrome): definition, classification (mild/severe) and prophylaxis.
+O: Cytokine release and tissue infiltration by differentiating myeloid cells (APL on ATRA/ATO; also IDH inhibitors).
+O: Signs: fever, dyspnoea, pulmonary infiltrates, pleural/pericardial effusion, weight gain over 5 kg, hypotension, acute kidney injury.
+O: Mild = 2–3 signs; severe = 4 or more (Montesinos classification).
+O: Treatment: dexamethasone 10 mg/m² twice daily (max 10 mg) until resolution; hold ATRA/ATO in severe; diuretics, supportive care. Prophylaxis: prednisone/dexamethasone for high WBC (over 5–10×10^9/L), hydroxyurea for leukocytosis on ATO.
+@W w-late-general | Late effects | 15 | Notebook x3
+Q: Late effects and second malignant neoplasms in childhood cancer survivors (major treatment-related factors).
+O: Organ by exposure: anthracyclines (cardiomyopathy, cumulative dose over 250 mg/m²), chest RT (heart, lung, breast), cisplatin (hearing, renal), ifosfamide (Fanconi), alkylators (gonads, t-MDS), cranial RT (neurocognitive, GH deficiency, endocrine), TBI (cataract, growth).
+O: SMNs: therapy-related AML (alkylators 5–10 years with -5/-7; topoisomerase II inhibitors 1–3 years with KMT2A), radiation-induced solid tumours (breast, thyroid, sarcoma, CNS meningioma/glioma), genetic predispositions (RB1, TP53, NF1).
+O: COG LTFU guidelines: risk-based screening; psychosocial and educational support; transition to adult care.
+@W w-drugres | Chemotherapy | 10 | Recalled x2
+Q: Mechanisms of drug resistance.
+O: Reduced drug uptake (RFC loss with MTX), increased efflux (P-glycoprotein/MDR1, MRP, BCRP), altered target (BCR-ABL kinase mutations such as T315I, topoisomerase changes), increased DNA repair (MGMT with temozolomide), drug inactivation (glutathione, cytidine deaminase for cytarabine), impaired apoptosis (BCL2, TP53 loss), cancer stem cells, microenvironment, clonal evolution.
+O: Overcoming: combination chemotherapy (Goldie–Coldman), dose intensity, targeted agents, BCL2 inhibitors, MGMT methylation status.
+@W w-cellcycle | Chemotherapy | 10 | Nov 2022 (602A); recalled x2
+Q: Classification of cytotoxic drugs according to cell cycle phase activity and its use in designing protocols.
+O: Cell-cycle-specific (schedule-dependent, best with prolonged exposure): S phase — antimetabolites (MTX, 6-MP, cytarabine, 5-FU, hydroxyurea, gemcitabine); M phase — vinca alkaloids, taxanes; G2 — bleomycin, etoposide (late S/G2); G1 — asparaginase, steroids.
+O: Cell-cycle-non-specific (dose-dependent): alkylators, platinum, anthracyclines (partially), nitrosoureas, dactinomycin.
+O: Protocol design: combine drugs of different phases and mechanisms with non-overlapping toxicity; schedule S-phase drugs as infusions/repeated doses; synchronisation/recruitment; Gompertzian growth and log-kill rationale; dose intensity.
+@W w-plat | Chemotherapy | 10 | May 2024 (602A); recalled x2
+Q: Mechanism of action, uses and adverse effects of platinum compounds (cisplatin, carboplatin, oxaliplatin).
+O: Mechanism: aquated platinum forms intra- and inter-strand DNA cross-links (guanine N7), blocking replication/transcription; cell-cycle-non-specific.
+O: Cisplatin: neuroblastoma, HB, OS, GCT, MB; toxicities — nephrotoxicity (hydration, Mg wasting), ototoxicity (sodium thiosulfate protection in HB/SIOPEL-6), emesis (highly emetogenic), neuropathy.
+O: Carboplatin: dosed by GFR (Calvert/AUC); myelosuppression (thrombocytopenia), hypersensitivity, ototoxicity at high dose; LGG, RB, GCT, NB, HDC.
+O: Oxaliplatin: colorectal/adult; cold-induced acute neuropathy and chronic sensory neuropathy, hypersensitivity; used in some paediatric relapse regimens and HCC.
+@W w-topo | Chemotherapy | 7.5 | Nov 2022 (602A); recalled x2
+Q: Topoisomerase inhibitors (incl. irinotecan, topotecan, etoposide, anthracyclines).
+O: Topo I inhibitors (camptothecins): irinotecan (prodrug → SN-38 via carboxylesterase; UGT1A1), topotecan. Uses: NB, RMS, Ewing relapse (irinotecan + temozolomide), RB, HB. Toxicity: diarrhoea (early cholinergic — atropine; late — loperamide/cefixime), myelosuppression.
+O: Topo II inhibitors: epipodophyllotoxins (etoposide — germ cell, AML, NB, Ewing, HLH; hypotension, hypersensitivity, secondary AML with 11q23) and anthracyclines/mitoxantrone (intercalation + topo II; cardiotoxicity, extravasation).
+@W w-antimetab | Chemotherapy | 7.5 | Nov 2022 (602A); Nov 2024 (602A); recalled
+Q: Purine and pyrimidine antimetabolites (incl. HD vs LD cytarabine, gemcitabine, clofarabine, cladribine).
+O: Purines: 6-MP and 6-TG (TPMT/NUDT15 polymorphisms → severe myelosuppression; VOD with 6-TG; hepatotoxicity); fludarabine, cladribine (LCH, AML; lymphopenia, neurotoxicity), clofarabine (relapsed ALL; capillary leak, hepatotoxicity), nelarabine (T-ALL; neurotoxicity).
+O: Pyrimidines: cytarabine (deoxycytidine analogue, S-phase), 5-FU, gemcitabine (relapsed HL, sarcomas; myelosuppression, LFTs, flu-like), azacitidine/decitabine (hypomethylating; MDS/JMML).
+O: Cytarabine low dose (75–100 mg/m², IT 30–70 mg): ALL consolidation, TAM, ML-DS; myelosuppression, mucositis, flu-like "Ara-C syndrome", rash.
+O: HD cytarabine (1–3 g/m² q12h): AML consolidation, relapsed ALL, lymphoma; cerebellar toxicity (check before each dose), conjunctivitis (steroid eye drops), viridans streptococcal sepsis, hand-foot, pancreatitis, hepatotoxicity.
+@W w-hdmtx | Chemotherapy | 15 | May 2024 (602A); recalled
+Q: Prevention and management of high-dose methotrexate toxicity.
+O: Mechanism: DHFR inhibition; renal excretion; toxicity with delayed clearance (third spaces — effusions/ascites, renal impairment, drug interactions: co-trimoxazole, NSAIDs, PPIs, penicillins, levetiracetam).
+O: Prevention: hydration 3 L/m²/day, alkalinise urine pH 7–8 (bicarbonate), check renal function, drain effusions, avoid interacting drugs; leucovorin rescue from 24–42 h by protocol; daily MTX levels until under 0.1–0.2 µM.
+O: Delayed clearance/AKI: increase hydration and leucovorin (per nomogram), glucarpidase (carboxypeptidase G2) for high levels with renal dysfunction; high-flux dialysis rarely.
+O: Toxicities: AKI, mucositis, myelosuppression, hepatotoxicity, neurotoxicity (stroke-like, seizures — dextromethorphan/aminophylline debated), dermatitis.
+@W w-tki | Chemotherapy | 15 | Nov 2022 (602A); recalled x2
+Q: Uses of tyrosine kinase inhibitors in paediatric cancers and common side effects (imatinib, dasatinib, ponatinib, sorafenib, crizotinib, larotrectinib, ruxolitinib).
+O: BCR-ABL: imatinib, dasatinib (CNS penetration; Ph+ ALL, CML), nilotinib, ponatinib (T315I; arterial thrombosis, hypertension, pancreatitis), bosutinib, asciminib. Growth retardation in children, pleural effusions (dasatinib), QT.
+O: FLT3: sorafenib (AML FLT3-ITD; HCC, desmoid; hand-foot syndrome, hypertension, diarrhoea), gilteritinib, midostaurin.
+O: ALK: crizotinib, lorlatinib (ALCL, IMT, NB). NTRK: larotrectinib, entrectinib (infantile fibrosarcoma, CMN, gliomas; dizziness, weight gain, LFTs).
+O: JAK: ruxolitinib (GVHD, HLH, Ph-like ALL; cytopenias, infections). MEK/BRAF: trametinib, selumetinib, dabrafenib (LGG, NF1 plexiform; rash, paronychia, CPK, cardiomyopathy).
+O: Multi-kinase: pazopanib, cabozantinib, regorafenib (sarcomas).
+@W w-ici | Chemotherapy | 5 | Nov 2024 (602A); recalled x3
+Q: Immune checkpoint inhibitors (pembrolizumab, nivolumab) in paediatric tumours.
+O: Mechanism: anti-PD-1 antibodies block PD-1/PD-L1 interaction, releasing T-cell inhibition (ipilimumab: anti-CTLA-4).
+O: Uses: relapsed HL (most responsive), PMBCL, CMMRD/hypermutant tumours (gliomas, GI cancers), melanoma, MSI-high tumours, NPC, some sarcomas (UPS, alveolar soft part sarcoma).
+O: Immune-related adverse events: thyroiditis, colitis, pneumonitis, hepatitis, dermatitis, hypophysitis, diabetes, myocarditis; manage by grade with steroids, hold/stop drug.
+@W w-mabs | Chemotherapy | 5 | Recalled x3 (gemtuzumab, brentuximab, dinutuximab, rituximab, blinatumomab)
+Q: Monoclonal antibodies: gemtuzumab ozogamicin, dinutuximab (anti-GD2), rituximab — use and toxicity.
+O: Gemtuzumab ozogamicin: anti-CD33 conjugated to calicheamicin; AML (AAML0531 improved EFS, especially KMT2A-r and high CD33), APL high risk; toxicity: myelosuppression, infusion reactions, VOD/SOS (especially near HSCT), hepatotoxicity.
+O: Dinutuximab: chimeric anti-GD2; high-risk NB maintenance with GM-CSF/IL-2 and isotretinoin (ANBL0032: EFS improved); toxicity: neuropathic pain (opioids before/with infusion), capillary leak, hypotension, hypersensitivity, fever, hyponatraemia, hypokalaemia, transverse myelitis, ocular (mydriasis), PRES.
+O: Rituximab: anti-CD20; B-NHL, PTLD, NLPHL, autoimmune cytopenias; infusion reactions, hypogammaglobulinaemia, HBV reactivation, PML.
+@W w-venetoclax | Chemotherapy | 5 | Recalled
+Q: Venetoclax: indications, mechanism and side effects.
+O: Mechanism: BH3 mimetic selectively inhibiting BCL-2, restoring apoptosis.
+O: Uses in children (trials/off-label): relapsed/refractory AML with azacitidine or chemo, ETP-ALL/T-ALL, KMT2A-r leukaemia, hypodiploid ALL; adults CLL and AML.
+O: Side effects: TLS (ramp-up dosing, hydration, allopurinol), neutropenia, infection, GI upset; CYP3A interactions (azoles — dose reduction).
+@W w-other-drugs | Chemotherapy | 5 | Nov 2025 (602A); recalled x2
+Q: Arsenic trioxide, irinotecan, temozolomide, trabectedin, isavuconazole — mechanism, uses, side effects.
+O: Arsenic trioxide: degrades PML-RARA, induces differentiation/apoptosis; APL; QTc prolongation, differentiation syndrome, leukocytosis, neuropathy, hepatotoxicity.
+O: Temozolomide: oral alkylator (methylates O6-guanine; MGMT confers resistance); gliomas, relapsed NB/Ewing with irinotecan; myelosuppression (thrombocytopenia), PCP risk, nausea.
+O: Trabectedin: binds DNA minor groove, affects transcription and tumour microenvironment; soft tissue sarcoma (liposarcoma, leiomyosarcoma), relapse sarcomas; hepatotoxicity, myelosuppression, rhabdomyolysis.
+O: Isavuconazole: triazole (ergosterol synthesis inhibition); aspergillosis and mucormycosis; shortens QTc (unlike others), fewer visual/hepatic effects; drug interactions.
+O: Cladribine: purine analogue (adenosine deaminase resistant); LCH (multisystem relapse), AML; lymphopenia, neurotoxicity, nephrotoxicity.
+@W w-asp | Chemotherapy | 5 | Notebook
+Q: Asparaginase: mechanism, preparations, indications and side effects.
+O: Hydrolyses asparagine; leukaemic blasts lack asparagine synthetase.
+O: Preparations: native E. coli, PEG-asparaginase (calaspargase), Erwinia (crisantaspase/recombinant Rylaze for hypersensitivity/silent inactivation); monitor asparaginase activity (target 0.1 IU/mL or more).
+O: Toxicity: hypersensitivity, pancreatitis, thrombosis (CSVT), hyperglycaemia, hepatotoxicity, hypofibrinogenaemia, hypertriglyceridaemia, encephalopathy (hyperammonaemia).
+@W w-anthra | Chemotherapy | 5 | Notebook
+Q: Anthracyclines: agents, mechanism, indications and side effects.
+O: Agents: doxorubicin, daunorubicin, idarubicin, epirubicin, mitoxantrone (anthracenedione), liposomal formulations.
+O: Mechanism: DNA intercalation, topoisomerase II inhibition, free radicals.
+O: Uses: ALL, AML, lymphomas, sarcomas, NB, Wilms, HB.
+O: Toxicity: cardiomyopathy (cumulative dose, chest RT, young age; dexrazoxane protection; echo monitoring), myelosuppression, mucositis, alopecia, red urine, extravasation necrosis (dexrazoxane), radiation recall, secondary AML.

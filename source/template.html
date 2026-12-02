@@ -107,6 +107,12 @@ select.num{padding:10px;border-radius:10px;border:1px solid var(--line);backgrou
 .pill{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--surface-2);font-size:13px;margin:0 6px 6px 0}
 footer{color:var(--muted);font-size:13px;margin:40px 0 0;text-align:center}
 .hidden{display:none!important}
+.wq{padding:13px 16px;border-top:1px solid var(--line)}
+.wq .wt{font-weight:600;font-size:15px}
+.wq .wm{font-size:12px;color:var(--muted);margin:3px 0 6px}
+.wq ul{margin:8px 0 4px;padding-left:20px}.wq li{margin:0 0 7px;font-size:14.5px}
+.wq .row{display:flex;gap:14px;align-items:center}
+.wq.done .wt{color:var(--muted)}
 .subjsw{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;background:var(--surface)}
 .subjsw button{border:0;background:none;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--muted)}
 .subjsw button.on{background:var(--brand);color:#fff}
@@ -164,6 +170,7 @@ function go(view, arg) {
   if (view === 'home') return home();
   if (view === 'pick') return pick(arg);
   if (view === 'about') return about();
+  if (view === 'written') return written();
 }
 
 function home() {
@@ -193,6 +200,7 @@ function home() {
     <button class="mode" onclick="go('pick','study')"><span class="tag">Study mode</span><h3>Learn the topic</h3><p>Read the topic summary, then step through every question with the answer revealed on tap.</p></button>
     <button class="mode" onclick="startMistakes()" ${wrong ? '' : 'disabled style="opacity:.5"'}><span class="tag">Mistakes</span><h3>Redo what you missed</h3><p>${wrong ? wrong + ' questions you last answered wrong.' : 'Nothing yet — answer some questions first.'}</p></button>
     <button class="mode" onclick="startRandom()"><span class="tag">Quick 20</span><h3>Random mix</h3><p>20 random questions from the current level.</p></button>
+    ${store.subj === 'onc' ? `<button class="mode" onclick="go('written')"><span class="tag">Written exam</span><h3>Essay questions</h3><p>${(BANK.written || []).length} past NCI Cairo MSc essay questions with answer outlines. ${Object.keys(store.wdone || {}).length} practised.</p></button>` : ''}
   </div>
   <footer>Progress is saved in this browser only. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
 }
@@ -327,6 +335,38 @@ function revealStudy() {
 }
 function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
 
+function written() {
+  session = null;
+  const W = BANK.written || []; store.wdone = store.wdone || {};
+  const order = [...new Set(W.map(w => w.group))];
+  const render = (f = '') => {
+    f = f.toLowerCase();
+    $('#wlist').innerHTML = order.map(g => {
+      const ws = W.filter(w => w.group === g && (!f || (w.q + ' ' + w.o.join(' ')).toLowerCase().includes(f)));
+      if (!ws.length) return '';
+      return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${ws.filter(w => store.wdone[w.id]).length}/${ws.length} practised</span></summary>
+        ${ws.map(w => `<div class="wq ${store.wdone[w.id] ? 'done' : ''}" id="wq-${w.id}"><div class="wt">${esc(w.q)}</div>
+          <div class="wm">${esc(w.marks)} marks · ${esc(w.seen)}</div>
+          <div class="row"><button class="linkbtn" onclick="wToggle('${w.id}')">Show answer outline</button>
+          <label class="hint"><input type="checkbox" ${store.wdone[w.id] ? 'checked' : ''} onchange="wDone('${w.id}',this.checked)"> practised</label></div>
+          <ul class="hidden" id="wo-${w.id}">${w.o.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div>`).join('')}
+      </details>`;
+    }).join('') || '<p class="hint">No questions match.</p>';
+  };
+  window.wToggle = id => { const u = $('#wo-' + id); u.classList.toggle('hidden'); };
+  window.wDone = (id, v) => { if (v) store.wdone[id] = Date.now(); else delete store.wdone[id]; save(); const e = $('#wq-' + id); if (e) e.classList.toggle('done', v); };
+  window.wRandom = () => {
+    const pool = W.filter(w => !store.wdone[w.id]); const w = (pool.length ? pool : W)[Math.floor(Math.random() * (pool.length || W.length))];
+    $('#q').value = ''; render(); const d = $('#wq-' + w.id); d.closest('details').open = true; d.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    d.style.background = 'var(--surface-2)'; setTimeout(() => d.style.background = '', 1500);
+  };
+  setActions(`<button class="btn ghost" onclick="home()">Home</button><button class="btn full" onclick="wRandom()">Random essay to practise</button>`);
+  $('#app').innerHTML = `<h1>Written exam</h1>
+   <p class="lead">Past essay questions from NCI Cairo pediatric oncology MSc papers (2021–2025) and recalled exams. Plan your answer first, then open the outline to check what you missed. Outlines are study aids written for PassOnc; check details against Lanzkowsky, Pizzo and current protocols.</p>
+   <input class="search" id="q" placeholder="Search essays, e.g. JMML, mucormycosis, ETP" oninput="window._wr(this.value)">
+   <div id="wlist"></div>`;
+  window._wr = render; render();
+}
 function notesHtml(t) { return t.notes && t.notes.length ? `<ul class="notes">${t.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''; }
 function resetProgress() { if (confirm('Reset your ' + SUBJ[store.subj].name.toLowerCase() + ' progress on this device?')) { topicsFor('both').forEach(t => t.qs.forEach(q => delete store.ans[q.id])); save(); home(); } }
 

@@ -38,5 +38,18 @@ legacy=[]
 if os.path.exists('data_v1.json'):
     old=json.load(open('data_v1.json'))
     legacy=[key(q) for q in old['questions']]
+W=[];cw=None
+for f in sorted(glob.glob(root+'/written/*.txt')):
+    for ln in open(f,encoding='utf8'):
+        ln=ln.rstrip('\n')
+        if not ln.strip(): continue
+        if ln.startswith('@W '):
+            p=[x.strip() for x in ln[3:].split('|')]
+            cw={'id':p[0],'group':p[1],'marks':p[2],'seen':p[3],'q':'','o':[]};W.append(cw)
+        elif ln.startswith('Q: '): cw['q']=ln[3:]
+        elif ln.startswith('O: '): cw['o'].append(ln[3:])
+        else: E.append((f,ln[:60]))
+wids=[w['id'] for w in W]
+print('written',len(W),'dupW',set(i for i in wids if wids.count(i)>1),'noQ',[w['id'] for w in W if not w['q'] or not w['o']], E[-5:])
 if len(sys.argv)>2:
-    json.dump({'topics':T,'questions':Q,'legacy':legacy},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))
+    json.dump({'topics':T,'questions':Q,'legacy':legacy,'written':W},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))

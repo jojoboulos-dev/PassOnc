@@ -1,0 +1,77 @@
+@W w-cmmrd | Solid tumours | 10 | Recalled
+Q: Constitutional mismatch repair deficiency (CMMRD) and cancer predisposition (Li–Fraumeni) relevance.
+O: Biallelic germline MLH1, MSH2, MSH6 or PMS2 mutations; café-au-lait spots (NF1-like), consanguinity.
+O: Tumours: high-grade gliomas, haematological (T-LBL/NHL), colorectal/small bowel cancers in childhood; hypermutated tumours.
+O: Surveillance (brain MRI, endoscopy from 4–6 years, blood counts); immune checkpoint inhibitors highly effective for hypermutant tumours; avoid temozolomide resistance issues.
+@W w-paraneo | Solid tumours | 10 | Recalled
+Q: Paraneoplastic syndromes in paediatric cancers.
+O: Neurological: OMAS (NB), limbic encephalitis (HL — Ophelia, teratoma — anti-NMDAR encephalitis), cerebellar degeneration (HL).
+O: Endocrine/metabolic: VIP diarrhoea (ganglioneuroblastoma/NB), hypercalcaemia (PTHrP — ALL, rhabdoid), SIADH, Cushing (ACC), hypoglycaemia (IGF-2 secreting tumours), precocious puberty (hCG — hepatoblastoma, GCT).
+O: Haematological: Evans/AIHA (HL), eosinophilia (HL), polycythaemia (Wilms EPO), acquired von Willebrand disease (Wilms).
+O: Skin/other: pruritus (HL), nephrotic syndrome (HL — minimal change), dermatomyositis.
+@W w-castleman | Lymphoma & histiocytosis | 10 | Recalled
+Q: Castleman disease.
+O: Unicentric (hyaline vascular; local mass; surgical excision curative) vs multicentric (plasma cell type; HHV-8-associated or idiopathic iMCD; fever, lymphadenopathy, cytopenias, IL-6 driven; TAFRO subtype).
+O: Treatment of iMCD: siltuximab or tocilizumab (anti-IL-6), steroids, rituximab, sirolimus; HHV-8 MCD: rituximab ± etoposide.
+@W w-hes | Leukaemia | 10 | Recalled x2
+Q: Hypereosinophilia and hypereosinophilic syndrome.
+O: Hypereosinophilia: AEC over 1.5×10^9/L on two occasions; HES = with organ damage.
+O: Causes: reactive (parasites, allergy, drugs — DRESS), lymphoproliferative (aberrant T cells), myeloid neoplasms with PDGFRA/PDGFRB/FGFR1/JAK2 rearrangement, ALL with t(5;14) IL3-IGH, HL, LCH.
+O: Organ damage: heart (endomyocardial fibrosis), lung, skin, nerves, thrombosis.
+O: Treatment: steroids first-line; imatinib for PDGFRA/B (FIP1L1-PDGFRA); mepolizumab (anti-IL-5); hydroxyurea; HSCT for FGFR1.
+@W w-myelsarc | Leukaemia | 10 | Recalled
+Q: Myeloid sarcoma: diagnosis and management.
+O: Extramedullary tumour of myeloid blasts (chloroma); orbit, skin, gums, CNS, bone; t(8;21), KMT2A-r, inv(16); may precede marrow AML.
+O: Diagnosis: biopsy with MPO, CD33, CD117, CD43; FISH/molecular; marrow evaluation.
+O: Treatment: as AML (systemic chemotherapy); RT for residual or compressive lesions; HSCT per AML risk.
+@W w-rare-lymph | Lymphoma | 10 | Recalled
+Q: Short accounts: plasmablastic lymphoma, Sézary syndrome, PTLD.
+O: Plasmablastic lymphoma: HIV/immunosuppression, oral cavity, EBV+, CD20−, CD138+, MYC rearranged; poor; EPOCH/bortezomib.
+O: Sézary syndrome: leukaemic CTCL — erythroderma, lymphadenopathy, Sézary cells (cerebriform CD4+, CD7−/CD26−); rare in children; ECP, mogamulizumab, HSCT.
+O: PTLD: EBV-driven after transplant; reduce immunosuppression, rituximab, low-dose chemo, EBV-specific T cells (tabelecleucel).
+@W w-pml | Infections | 5 | Recalled
+Q: Progressive multifocal leukoencephalopathy (PML).
+O: JC virus reactivation in immunosuppression (rituximab, brentuximab, HSCT, HIV).
+O: Subacute focal deficits, cognitive decline, vision loss; MRI non-enhancing white-matter lesions; CSF JCV PCR.
+O: Treatment: restore immunity (stop drugs, ART), pembrolizumab and JCV-specific T cells under study; high mortality.
+@W w-iris | Infections | 10 | Nov 2025 (602A)
+Q: Diagnosis and treatment of immune reconstitution inflammatory syndrome (IRIS) after chemotherapy in haematological malignancy.
+O: Paradoxical inflammatory worsening of a known infection (or unmasking) during neutrophil/lymphocyte recovery — typical with invasive fungal infection (aspergillosis, candidiasis — chronic disseminated/hepatosplenic), TB, PCP, cryptococcus.
+O: Diagnosis: temporal relation to count recovery, new/enlarging lesions with negative cultures, raised CRP, exclusion of treatment failure/new infection (biopsy when possible).
+O: Treatment: continue antimicrobials; corticosteroids (e.g., prednisone 0.5–1 mg/kg tapering) for severe/symptomatic IRIS; NSAIDs for mild; avoid unnecessary antifungal switches; continue chemo if possible.
+@W w-mol-leuk | Leukaemia | 10 | Recalled x2
+Q: Molecular approach to treatment of leukaemia (targeted therapy) and cytokines in AML.
+O: Targets: BCR-ABL (imatinib, dasatinib, ponatinib), Ph-like ABL-class (dasatinib) and JAK-STAT (ruxolitinib), FLT3 (midostaurin, gilteritinib, sorafenib), KMT2A/NPM1 (menin inhibitors revumenib, ziftomenib), IDH1/2 (ivosidenib, enasidenib), BCL2 (venetoclax), PML-RARA (ATRA/ATO), CD19/CD22/CD33/CD123 antibodies and CAR-T.
+O: Cytokines in AML: G-CSF/GM-CSF priming (sensitises blasts), interferon/IL-2 (limited), high IL-6/IL-8 associated with poor outcome; G-CSF not routinely after AML induction.
+@W w-cachexia | Transfusion & supportive care | 10 | Paper 2 (recalled); notebook
+Q: Cancer cachexia, anorexia, fatigue and constipation in children with cancer.
+O: Cachexia: cytokine-driven (TNF, IL-6) weight and muscle loss not reversible by feeding alone; screening, dietitian, enteral (NG/gastrostomy) before TPN; appetite stimulants (megestrol, cyproheptadine, dronabinol); treat nausea, mucositis, pain, depression.
+O: Constipation: vincristine (autonomic neuropathy), opioids, ondansetron, immobility, hypercalcaemia; prevent with osmotic laxatives (PEG, lactulose) + stimulant (senna); avoid rectal interventions in neutropenia.
+O: Fatigue: anaemia, deconditioning, sleep, mood; exercise, treat anaemia/hypothyroidism.
+@W w-covid | Transfusion & supportive care | 10 | Paper 1 (recalled); notebook
+Q: COVID-19 in children with cancer: febrile neutropenia in proven COVID and vaccination guidelines.
+O: Most children have mild disease; risk higher with lymphopenia, HSCT, intensive therapy.
+O: FN with proven COVID still requires standard empirical antibiotics; consider co-infection; isolation; delay chemo only if clinically necessary; antivirals (remdesivir, nirmatrelvir where approved) and monoclonals in high-risk.
+O: Vaccination: mRNA vaccines recommended for immunocompromised children 6 months and older; give during maintenance or 3 months after HSCT/CAR-T (repeat full series), additional doses; household contacts vaccinated.
+@W w-gen-peds | General paediatrics | 10 | Recalled (general paediatrics paper)
+Q: General paediatric essays: encephalitis, nephrotic syndrome, maculopapular rash, GI bleeding, infective endocarditis, recurrent pneumonia.
+O: Encephalitis: viral (HSV — acyclovir 20 mg/kg q8h for 14–21 days, enterovirus, arboviruses), autoimmune (anti-NMDAR — steroids, IVIG, plasma exchange, rituximab, look for teratoma); MRI, EEG, CSF PCR.
+O: Nephrotic syndrome: proteinuria over 40 mg/m²/h, albumin under 2.5 g/dL, oedema, hyperlipidaemia; minimal change commonest; prednisolone 60 mg/m²/day for 4–6 weeks then alternate day; steroid-resistant — biopsy, CNIs; complications: infection (peritonitis), thrombosis, hypovolaemia.
+O: Maculopapular rash DD: viral exanthems (measles, rubella, HHV-6, enterovirus, EBV with amoxicillin), drug reactions (DRESS), scarlet fever, Kawasaki, GVHD, engraftment syndrome, leukaemia cutis.
+O: GI bleeding: upper (ulcers, varices, Mallory–Weiss) vs lower (fissure, polyps, IBD, Meckel, intussusception, colitis); resuscitation, PPI, endoscopy, octreotide for varices, correct coagulopathy.
+O: Infective endocarditis: modified Duke criteria; streptococci, S. aureus, enterococci, HACEK; complications (emboli, heart failure, abscess); prolonged IV bactericidal therapy (4–6 weeks), surgery indications; prophylaxis for high-risk lesions.
+O: Recurrent/non-resolving pneumonia: same site (anatomic — foreign body, sequestration, bronchiectasis) vs different sites (immunodeficiency, CF, aspiration, PCD, cardiac); CT, sweat test, immunology, bronchoscopy.
+@W w-coag-dist | General paediatrics | 10 | Paper 2 (recalled); recalled x2
+Q: Coagulation disturbances and venous thromboembolism in children with cancer.
+O: DIC (APL, sepsis, AML-M5): replace fibrinogen (cryo), platelets, FFP; treat cause.
+O: Asparaginase-related hypofibrinogenaemia and thrombosis (CSVT, CVC-related); vitamin K deficiency (antibiotics, malnutrition); liver dysfunction; acquired von Willebrand disease (Wilms).
+O: VTE risk factors: CVC, asparaginase, steroids, immobility, infection, thrombophilia; diagnosis by Doppler/CT/MR venography; LMWH (enoxaparin 1 mg/kg q12h, anti-Xa 0.5–1) for 3 months; hold for platelets under 50 or before LP; rivaroxaban/dabigatran approved in children.
+@W w-haemoptysis | General paediatrics | 10 | Paper 1 (recalled)
+Q: Massive haemoptysis in children with cancer.
+O: Causes: invasive fungal infection (aspergillosis/mucormycosis eroding vessels), thrombocytopenia, DIC, tumour, pulmonary haemorrhage after HSCT (DAH).
+O: Management: protect airway, position bleeding side down, oxygen, intubation with large tube or selective bronchial intubation, correct platelets/coagulopathy, tranexamic acid, bronchoscopy, bronchial artery embolisation, surgery for fungal lesions near vessels.
+@W w-sickle-adv | General paediatrics | 10 | Recalled
+Q: Sickle cell anaemia: recent advances.
+O: Disease modifiers: hydroxyurea from 9 months; L-glutamine; crizanlizumab (anti-P-selectin; mixed later trial data); voxelotor (withdrawn 2024).
+O: Curative: matched sibling HSCT (over 90% survival); haploidentical HSCT; gene therapy — lovotibeglogene autotemcel (LentiGlobin T87Q) and exagamglogene autotemcel (CRISPR BCL11A enhancer), FDA 2023 for 12 years and older.
+O: Prevention: TCD screening (STOP), penicillin, vaccines, early transfusion programmes.
