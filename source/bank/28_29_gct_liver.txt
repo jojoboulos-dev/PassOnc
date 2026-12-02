@@ -6,6 +6,10 @@ N: Histology: germinoma/seminoma/dysgerminoma (PLAP, OCT3/4, SALL4, CD117, D2-40
 N: Markers: AFP half-life 5–7 days (physiologically very high in neonates — falls to adult levels by ~8–12 months; use age-specific normals); β-hCG half-life 24–36 hours; LDH nonspecific.
 N: Isochromosome 12p in adolescent/adult-type GCTs (not in infant yolk sac tumours or teratomas, which show 1p/6q/1q changes).
 N: Predisposition: Klinefelter (mediastinal GCT), DSD with Y material (gonadoblastoma → dysgerminoma — prophylactic gonadectomy), cryptorchidism (testicular), Down syndrome, Currarino triad (sacral defect, anorectal malformation, presacral mass).
+N: Lanzkowsky gap-fill: Teilum hypothesis — oncogenic events at different stages of germ-cell differentiation produce the different GCT histologies; childhood and adult-type GCTs are related but distinct entities (age-linked biology).
+N: Adult-type GCTs show widespread hypermethylation silencing tumour suppressors/pro-apoptotic genes (APC, RASSF1A, HIC1); cisplatin resistance is associated with miR-371–373 upregulation and loss of miR-99a/miR-100.
+N: Histology: teratoma contains all three germ layers (endoderm — GI/respiratory epithelium); yolk sac tumour — polygonal cells with pink vacuolated cytoplasm in nests/lobules; embryonal carcinoma — solid sheets, tubules, acini or papillae; choriocarcinoma — cytotrophoblasts with clear cytoplasm plus syncytiotrophoblasts.
+N: AFP is produced by fetal liver, yolk sac and in smaller amounts by gut; staging uses COG systems; MaGIC unites pediatric, gynaecological and testicular specialists (IGCCCG risk groups for adults).
 Q: Schiller–Duval bodies are characteristic of:
 * Yolk sac (endodermal sinus) tumour
 - Embryonal carcinoma
@@ -125,6 +129,8 @@ N: PRETEXT (pre-treatment extent): I–IV by number of contiguous liver sections
 N: CHIC/PHITT risk: very low (PRETEXT I/II resectable, AFP >100), standard risk (cisplatin monotherapy — SIOPEL-6: sodium thiosulfate halved hearing loss), intermediate (C5VD — cisplatin, 5-FU, vincristine, doxorubicin, or cisplatin + doxorubicin), high risk (metastatic, AFP <100, age >8 — SIOPEL-4 dose-dense cisplatin + doxorubicin/carboplatin).
 N: Surgery is essential for cure: resection after neoadjuvant chemotherapy (POST-TEXT); unresectable PRETEXT IV or central tumours → primary liver transplantation (~80% survival); resection of lung metastases.
 N: Outcomes: overall ~80%; standard risk >90%; metastatic ~60–70%.
+N: Lanzkowsky gap-fill: FAP carries <5% hepatoblastoma risk, and childhood tumours may precede polyposis by years; BWS children are large at birth, may have hypotonia and mild intellectual disability; β-hCG does not track the clinical course as AFP does; diploid, low-proliferation tumours do better than aneuploid ones.
+N: PRETEXT was designed in Europe (preoperative chemotherapy for all) to judge resectability; interval-compressed dosing may matter more than the specific regimen; interventional-radiology ablation and indocyanine-green fluorescence-guided surgery are newer adjuncts.
 Q: What is the most common primary malignant liver tumour in young children?
 * Hepatoblastoma
 - Hepatocellular carcinoma
@@ -210,6 +216,7 @@ N: Fibrolamellar carcinoma: adolescents/young adults without cirrhosis, DNAJB1�
 N: HCC is poorly chemosensitive; complete resection or transplant (Milan criteria extended in children) determines survival; sorafenib/atezolizumab–bevacizumab for advanced disease (adult data).
 N: Hepatocellular neoplasm NOS (HB/HCC features) in older children behaves aggressively.
 N: Benign liver tumours: infantile haemangioma (multifocal/diffuse — hypothyroidism), mesenchymal hamartoma (cystic, infants, 19q13 rearrangement — risk of undifferentiated embryonal sarcoma), focal nodular hyperplasia (after chemotherapy/RT), hepatic adenoma (GSD, steroids). Undifferentiated embryonal sarcoma of liver: 6–10 years, cystic on imaging, AFP normal.
+N: Fibrolamellar carcinoma was initially considered an HCC subtype; when age-matched, its prognosis is similar to or better than HCC; HCC work-up includes hepatitis B surface antigen, core antigen and core antibody.
 Q: Fibrolamellar carcinoma is characterised by:
 * DNAJB1-PRKACA fusion from a chromosome 19 deletion, normal AFP, adolescents
 - CTNNB1 mutation in infants

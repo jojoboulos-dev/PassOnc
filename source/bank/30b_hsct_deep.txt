@@ -1,0 +1,179 @@
+@T hsct-vacc-inf | Hematopoietic stem cell transplantation | Post-HSCT infections, CMV and revaccination | easy | Lanzkowsky ch. 30
+R: After HSCT, immune reconstitution takes 6 months to 2 years, and infection risk follows phases: neutropenic (bacteria, Candida, HSV), early post-engraftment (CMV, adenovirus, Aspergillus, PJP) and late (encapsulated bacteria, VZV, especially with chronic GVHD). CMV causes fever, hepatitis, pneumonitis, enteritis, retinitis and marrow suppression; seropositive recipients or seropositive grafts receive prophylaxis or PCR-guided pre-emptive therapy. Revaccination restarts after transplant: inactivated influenza and pneumococcal from 3–6 months, then DTaP/Tdap, IPV, Hib, hepatitis B, meningococcal and HPV from 6–12 months, and live vaccines (MMR, varicella) only at 24 months if off immunosuppression without active GVHD.
+N: Chronic GVHD and ongoing immunosuppression blunt vaccine responses — check titres afterwards.
+N: Annual influenza vaccine for patient (resume ≥3–6 months post-HSCT) and household.
+N: Supportive care examples: mouth care (chlorhexidine, nystatin), PJP, HSV/VZV and antifungal prophylaxis, IVIG for hypogammaglobulinaemia; empirical fever therapy with fourth-generation cephalosporin or carbapenem ± aminoglycoside.
+N: Other viral threats: adenovirus, HSV, VZV, RSV, parainfluenza, influenza, HHV-6, BK virus.
+Q: When can inactivated influenza and pneumococcal vaccines restart after HSCT?
+* About 3–6 months after transplant
+- Immediately after conditioning
+- Only after 5 years
+- Never
+- At 24 months only
+E: Most inactivated vaccines follow from 6–12 months.
+Q: When are live vaccines such as MMR permitted after HSCT?
+* At 24 months if off immunosuppression with no active GVHD
+- At 3 months
+- At 6 months regardless of GVHD
+- Never after HSCT
+- Before engraftment
+E: Live vaccines are contraindicated during immunosuppression.
+Q: Which patients receive CMV prophylaxis or pre-emptive therapy after allogeneic HSCT?
+* Seropositive recipients or those receiving a seropositive graft
+- Only seronegative recipients of seronegative grafts
+- Only autologous recipients
+- Only those with GVHD of the skin
+- No patients
+E: PCR monitoring guides pre-emptive treatment.
+Q: How long does immune reconstitution take after HSCT?
+* About 6 months to 2 years
+- About 1 week
+- About 1 month
+- More than 10 years always
+- It never recovers
+E: Chronic GVHD prolongs immune deficiency.
+Q: Why should vaccine titres be checked after revaccination in chronic GVHD?
+* Immunosuppressed patients often mount inadequate antibody responses
+- Vaccines cause GVHD
+- Titres predict relapse
+- Vaccines are live in all cases
+- To detect CMV
+E: Repeat doses may be needed.
+Q: Which organism group dominates infections late after HSCT in patients with chronic GVHD?
+* Encapsulated bacteria (e.g. pneumococcus) and VZV
+- Gram-negative rods during neutropenia
+- Candida only
+- HSV only
+- No infections occur late
+E: Functional hyposplenism and hypogammaglobulinaemia contribute.
+
+@T hsct-gvhd-sos | Hematopoietic stem cell transplantation | Chronic GVHD, ECP/PUVA, ruxolitinib and sinusoidal obstruction syndrome | easy | Lanzkowsky ch. 30
+R: GVHD occurs when donor T cells recognise host alloantigens; prophylaxis includes calcineurin inhibitors, methotrexate, ATG (in vivo T-cell depletion) or ex vivo T-cell depletion, and female parous donors increase risk. Acute GVHD is treated with methylprednisolone 1–2 mg/kg/day (topical beclomethasone/budesonide for GI disease); steroid-refractory GVHD responds to ruxolitinib (JAK1/2 inhibition of STAT signalling) and extracorporeal photopheresis. Chronic GVHD resembles autoimmune disease: lichenoid or sclerodermatous skin, sicca and oral lichenoid change, oesophageal and GI fibrosis, cholestatic liver disease, bronchiolitis obliterans and joint contractures. Sinusoidal obstruction syndrome (SOS/VOD) — fibrous obliteration of small hepatic vessels — gives painful hepatomegaly, weight gain/ascites and jaundice; pre-existing hepatitis is a strong risk factor; defibrotide treats it.
+N: ECP: the patient's (donor-derived) leukocytes are collected, treated with psoralen (methoxsalen/Uvadex) and UVA light and reinfused — reduces steroid need in refractory acute and chronic GVHD.
+N: PUVA for cutaneous GVHD: psoralen binds pyrimidines and blocks DNA synthesis; side effects — erythema, blistering, hyperpigmentation, actinic keratoses, secondary skin cancer.
+N: SOS prophylaxis options with mixed success: heparin, LMWH, ursodiol (defibrotide prophylaxis in high-risk children); early CVVH has been used for fluid and cytokine removal.
+N: Acute intestinal GVHD radiographs show mucosal/submucosal oedema, rapid transit and loss of haustra ("ribbon" bowel).
+N: Organ involvement fully explained by a non-GVHD cause is excluded when scoring global chronic GVHD severity (NIH criteria).
+N: Belumosudil (ROCK2) and ibrutinib are approved for chronic GVHD; axatilimab (CSF-1R) approved 2024 — update beyond Lanzkowsky.
+Q: Which JAK inhibitor is used for steroid-refractory GVHD?
+* Ruxolitinib
+- Imatinib
+- Tofacitinib for all
+- Ibrutinib for acute GVHD only
+- Sirolimus
+E: JAK–STAT signalling drives T-cell activation in GVHD.
+Q: What is extracorporeal photopheresis?
+* Reinfusion of the patient's leukocytes after psoralen plus UVA treatment
+- Plasma exchange with albumin
+- Red cell exchange
+- CD34 selection
+- Total skin electron irradiation
+E: It induces tolerogenic changes and reduces steroid requirements.
+Q: Which finding characterises sinusoidal obstruction syndrome?
+* Painful hepatomegaly, weight gain/ascites and hyperbilirubinaemia
+- Skin rash and diarrhoea only
+- Pancytopenia with fever only
+- Haemorrhagic cystitis
+- Bronchiolitis obliterans
+E: Fibrous obliteration of hepatic venules and sinusoids causes post-sinusoidal portal hypertension.
+Q: What is a strong risk factor for SOS after HSCT?
+* Pre-existing hepatitis/liver dysfunction
+- Male sex
+- Young donor
+- Peripheral blood stem cell graft from sibling
+- Low-dose TBI only
+E: Busulfan, cyclophosphamide, prior gemtuzumab/inotuzumab and young age also raise risk.
+Q: Which drug treats severe SOS?
+* Defibrotide
+- Eculizumab
+- Rituximab
+- Tocilizumab
+- Vitamin K
+E: Defibrotide protects sinusoidal endothelium.
+Q: Which donor characteristic increases GVHD risk when there is a choice?
+* Female donor with previous pregnancies for a male recipient
+- Young male donor
+- CMV-negative donor
+- ABO-identical donor
+- Sibling donor
+E: Sex and parity influence alloreactivity.
+Q: Which feature is typical of chronic GVHD of the mouth?
+* Lichenoid lesions, atrophy and sensitivity to spicy/acidic foods
+- Gingival hyperplasia from leukaemia
+- Herpangina
+- Koplik spots
+- Geographic tongue only
+E: Sicca symptoms are also common.
+Q: Which topical therapy is used for gastrointestinal GVHD?
+* Oral beclomethasone or budesonide
+- Topical tacrolimus cream
+- Mesalazine enemas only
+- Oral vancomycin
+- Loperamide alone
+E: Non-absorbed steroids limit systemic exposure.
+
+@T hsct-celltx-gene | Hematopoietic stem cell transplantation | MRD before HSCT, adoptive cell therapies and gene therapy | easy | Lanzkowsky ch. 30
+R: Pre-transplant MRD strongly predicts relapse, yet cure is still possible for MRD-positive patients; survival rose as pre-HSCT MRD fell (about 29%, 52% and 68% across decreasing MRD strata in one pediatric ALL/AML series), and NGS-MRD guides post-HSCT interventions. Adoptive cell therapies include CAR-T cells (MHC-independent; extracellular binding, hinge, transmembrane and intracellular signalling domains; viral vector transduction), CAR-NK cells, tumour-infiltrating lymphocytes and TCR-engineered T cells. Gene therapy uses integrating retro/lentiviral vectors for ex vivo HSC modification, AAV vectors for in vivo delivery (haemophilia), or gene editing with zinc-finger nucleases, TALENs or CRISPR.
+N: High-dose chemotherapy rationale: tumour kill is log-linear with dose until haematopoietic toxicity limits escalation — stem cell rescue allows higher doses; multiple drugs overcome heterogeneity and resistance.
+N: Reduced-intensity conditioning is used when organ function or comorbidity precludes myeloablation.
+N: HSCT for metabolic disease (e.g. MLD with ARSA deficiency and urinary sulfatides; Gaucher type III with progressive neurological/pulmonary disease on ERT) should be early, before CNS damage.
+N: Post-CAR-T consolidative HSCT is debated: some series show durable MRD-negative remissions after HSCT, others show similar survival without it.
+N: Ex vivo T-cell depletion methods: monoclonal antibodies with complement lysis, immunotoxins, immunomagnetic beads (CD34 selection or αβ T-cell/CD19 depletion).
+N: Bone marrow harvest under general/epidural anaesthesia, filtered to remove bone/fat fragments; PBSC donors need G-CSF mobilisation and venous access assessment; donor screening includes infectious markers (HIV, hepatitis, HTLV, syphilis, West Nile, Chagas as indicated).
+N: NK-cell killing depends on the balance of activating and inhibitory (KIR) signals; antibodies blocking inhibitory receptors can enhance it.
+Q: What is the relationship between pre-HSCT MRD and outcome?
+* Higher MRD predicts more relapse, but MRD-positive patients can still be cured
+- MRD has no effect
+- MRD-positive patients should never be transplanted
+- Lower MRD predicts worse survival
+- MRD is only relevant in AML
+E: Survival improves stepwise as pre-HSCT MRD falls.
+Q: Which feature distinguishes CAR-T recognition from native T-cell recognition?
+* CARs recognise surface antigens independently of MHC presentation
+- CARs require MHC class I
+- CARs only recognise peptides
+- CARs act only through NK receptors
+- CARs bind intracellular proteins directly
+E: CARs can also target carbohydrates and glycolipids.
+Q: Which vector type is used for in vivo gene therapy of haemophilia?
+* Adeno-associated virus (AAV)
+- Lentivirus ex vivo only
+- Retrovirus in vivo
+- Plasmid electroporation into HSCs
+- Bacteriophage
+E: AAV vectors are largely non-integrating and target hepatocytes.
+Q: Why must vectors integrate when modifying haematopoietic stem cells?
+* So the transgene is passed to all daughter cells during lifelong proliferation
+- To prevent immune responses
+- To shorten expression
+- To reduce cost
+- To avoid insertional mutagenesis entirely
+E: Integration carries a small risk of insertional oncogenesis.
+Q: Which tools perform targeted gene editing?
+* Zinc-finger nucleases, TALENs and CRISPR–Cas9
+- Rituximab and blinatumomab
+- AAV and lentivirus only
+- Psoralen and UVA
+- Arsenic and ATRA
+E: Nucleases create a double-strand break repaired by cellular DNA repair pathways.
+Q: When is reduced-intensity conditioning preferred?
+* When the patient cannot tolerate myeloablation because of organ dysfunction or comorbidity
+- In all malignant diseases
+- Only in autologous transplants
+- When the donor is a sibling
+- To increase relapse risk deliberately
+E: RIC relies more on graft-versus-tumour effect.
+Q: Why does HSCT for metachromatic leukodystrophy need to be early?
+* Enzyme from donor cells must reach the brain before extensive CNS damage
+- Late HSCT causes GVHD
+- Older children cannot be conditioned
+- ARSA disappears with age
+- Enzyme replacement is curative later
+E: Diagnosis requires ARSA deficiency plus raised urinary sulfatides (to exclude pseudodeficiency).
+Q: What principle justifies high-dose chemotherapy with stem cell rescue?
+* Tumour kill rises with dose, but marrow toxicity limits escalation unless stem cells are reinfused
+- Stem cells kill tumour directly
+- High doses reduce toxicity
+- Rescue prevents GVHD
+- It shortens treatment time only
+E: Combination agents also overcome heterogeneity and resistance.
