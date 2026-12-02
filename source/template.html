@@ -109,6 +109,8 @@ footer{color:var(--muted);font-size:13px;margin:40px 0 0;text-align:center}
 .hidden{display:none!important}
 kbd{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:var(--surface-2)}
 .sources li{margin:0 0 8px}
+.notes{margin:12px 0 0;padding-left:20px}.notes li{margin:0 0 8px;font-size:15px}
+details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--brand-2);font-weight:600;font-size:14px}
 </style>
 </head>
 <body>
@@ -263,7 +265,7 @@ function answer(oi) {
   $('#fb').innerHTML = ok
     ? `<div class="fb ok"><h4>Correct</h4><p>${esc(q.e)}</p></div>`
     : `<div class="fb bad"><h4>Not quite — the answer is: ${esc(q.o[q.a])}</h4><p>${esc(q.e)}</p></div>
-       <div class="review"><h4>Quick review · ${esc(t.topic)}</h4><p>${esc(t.review)}</p><div class="src">Source: ${esc(t.src)}</div></div>`;
+       <div class="review"><h4>Quick review · ${esc(t.topic)}</h4><p>${esc(t.review)}</p>${t.notes && t.notes.length ? `<details class="more"><summary>Full topic notes (${t.notes.length})</summary>${notesHtml(t)}</details>` : ''}<div class="src">Source: ${esc(t.src)}</div></div>`;
   $('#nextBtn').classList.remove('hidden');
   $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
@@ -288,7 +290,7 @@ function showStudy() {
   const s = session, it = s.items[s.i];
   let html = `<div class="qhead"><span>${s.i + 1} / ${s.items.length}</span><div class="prog"><i style="width:${(s.i + 1) / s.items.length * 100}%"></i></div></div>`;
   if (it.kind === 'review') {
-    html += `<div class="card flash"><p class="qtopic"><span class="lvl ${it.t.level}">${it.t.level.toUpperCase()}</span>${esc(it.t.group)}</p><h2 style="margin-top:4px">${esc(it.t.topic)}</h2><p>${esc(it.t.review)}</p><div class="src">Source: ${esc(it.t.src)} · ${it.t.qs.length} questions follow</div></div>`;
+    html += `<div class="card flash"><p class="qtopic"><span class="lvl ${it.t.level}">${it.t.level.toUpperCase()}</span>${esc(it.t.group)}</p><h2 style="margin-top:4px">${esc(it.t.topic)}</h2><p>${esc(it.t.review)}</p>${notesHtml(it.t)}<div class="src">Source: ${esc(it.t.src)} · ${it.t.qs.length} questions follow</div></div>`;
   } else {
     const q = it.q, t = T[q.t];
     html += `<div class="card flash"><p class="qtopic">${esc(t.topic)}</p><p class="qtext">${esc(q.q)}</p>
@@ -309,6 +311,7 @@ function revealStudy() {
 }
 function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
 
+function notesHtml(t) { return t.notes && t.notes.length ? `<ul class="notes">${t.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''; }
 function resetProgress() { if (confirm('Reset all saved progress on this device?')) { store.ans = {}; save(); home(); } }
 
 function about() {

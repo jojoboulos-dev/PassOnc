@@ -6,9 +6,10 @@ def parse(path):
         if not ln.strip(): continue
         if ln.startswith('@T '):
             p=[x.strip() for x in ln[3:].split('|')]
-            cur={'id':p[0],'group':p[1],'topic':p[2],'level':p[3],'src':p[4],'review':''}
+            cur={'id':p[0],'group':p[1],'topic':p[2],'level':p[3],'src':p[4],'review':'','notes':[]}
             topics.append(cur)
         elif ln.startswith('R: '): cur['review']=ln[3:]
+        elif ln.startswith('N: '): cur['notes'].append(ln[3:])
         elif ln.startswith('Q: '):
             q={'t':cur['id'],'q':ln[3:],'o':[],'a':None,'e':''}; qs.append(q)
         elif ln.startswith('* '): q['a']=len(q['o']); q['o'].append(ln[2:])

@@ -1,0 +1,353 @@
+@T hsct-ind | Hematopoietic stem cell transplantation | Indications for allogeneic and autologous HSCT | easy | Lanzkowsky ch. 30
+R: Most allogeneic HSCTs in patients <20 y are for acute leukaemia (43%) or non-malignant disease (35%). High-dose chemotherapy exploits steep log-linear dose–response curves where myelosuppression is dose-limiting. Allogeneic HSCT adds graft-versus-leukaemia; autologous HSCT rescues marrow after high-dose therapy for solid tumours.
+N: AML CR1 indications (Lanzkowsky list): preceding MDS; high-risk cytogenetics (del5q/−5, −7, abn 3q, t(6;9), complex ≥5 abnormalities); >1 cycle to reach CR; FAB M6; FLT3-ITD allelic ratio >0.4; therapy-related AML. High-risk group ≈30% with predicted OS <35%; HSCT ideally after intensification I.
+N: AAML1831: any patient without a good-risk marker who is MRD-positive goes to HSCT; MRD-negative patients without a high-risk marker do not. High risk includes FLT3-ITD AR >0.1 without NPM1/bZIP CEBPA, RAM phenotype, residual MRD ≥0.05% with neutral genetics.
+N: ALL CR1 indications: infant KMT2A-r <6 months with WBC >300,000; severe hypodiploidy (<44, DI <0.81); M3 marrow at end of induction; MRD ≥0.01% after consolidation. Considered: Ph+ with sibling donor, KMT2A with slow response (day 14 M2/M3), iAMP21, ETP-ALL.
+N: ALL CR2 indications: Ph+; marrow relapse <36 months from induction; T-lineage relapse at any time; early isolated CNS relapse (<18 months); late relapse (>36 months) with MRD ≥0.1% after reinduction.
+N: Non-malignant: SCID, WAS, CGD, familial HLH, X-linked hyper-IgM (CD40L), IPEX; sickle cell disease, thalassaemia; Fanconi, Shwachman–Diamond, dyskeratosis congenita (with failure/MDS); Kostmann failing G-CSF (≥10 μg/kg/day) or MDS; DBA steroid-unresponsive; CAMT; Chédiak–Higashi; LAD-I (CD11b/CD18 ≤1%); metabolic (ALD with early MRI changes, MLD, infantile Krabbe asymptomatic, Hurler); malignant infantile osteopetrosis; PNH failing complement blockade.
+N: Autologous indications: relapsed chemosensitive lymphoma; high-risk neuroblastoma; some brain tumours to avoid RT in infants; Ewing with lung-only metastases (Europe; controversial in North America).
+N: The role of HSCT after CAR-T: some data show relapse 14% with consolidative HSCT vs 50% without (benefit mainly in transplant-naive); early loss of B-cell aplasia (<6 months) and lack of NGS-MRD negativity predict relapse; up to 50% cured with tisagenlecleucel alone.
+Q: What proportion of allogeneic HSCTs in patients under 20 years are performed for acute leukaemia?
+* 43%
+- 10%
+- 25%
+- 65%
+- 90%
+E: Non-malignant indications account for another 35%.
+Q: Which AML finding is listed by Lanzkowsky as an indication for HSCT in CR1?
+* FLT3-ITD with allelic ratio >0.4
+- t(8;21)
+- inv(16)
+- NPM1 mutation without FLT3-ITD
+- Down syndrome myeloid leukaemia
+E: Also preceding MDS, −5/−7, t(6;9), complex karyotype, needing >1 cycle for CR, FAB M6 and therapy-related AML.
+Q: Which ALL patient in first remission meets Lanzkowsky's HSCT indication?
+* An infant <6 months with KMT2A rearrangement and WBC >300,000/μL
+- A 4-year-old with ETV6-RUNX1 and MRD-negative
+- Hyperdiploid ALL with trisomy 4 and 10
+- A 12-year-old with WBC 60,000 and MRD-negative
+- Down syndrome ALL in remission
+E: Also severe hypodiploidy, M3 marrow at end of induction, and MRD ≥0.01% after consolidation.
+Q: For ALL in second remission, which relapse is an HSCT indication?
+* T-lineage relapse at any time
+- Late isolated testicular relapse
+- Isolated CNS relapse at 30 months
+- B-ALL marrow relapse at 48 months with MRD <0.1%
+- Any relapse in a girl
+E: Also Ph+, marrow relapse <36 months, early isolated CNS relapse <18 months, and late relapse with MRD ≥0.1%.
+Q: Kostmann syndrome (severe congenital neutropenia) is a clear HSCT indication when:
+* G-CSF ≥10 μg/kg/day is required or MDS develops
+- ANC is below 500 at diagnosis
+- Any infection occurs
+- At diagnosis in all cases
+- Never
+E: Many patients do well on G-CSF; failure or transformation indicates HSCT.
+Q: LAD-I qualifies for HSCT when neutrophil CD11b/CD18 expression is:
+* ≤1% (severe phenotype)
+- <50%
+- Normal
+- >10%
+- Absent only on monocytes
+E: The severe phenotype has very high infection mortality.
+Q: After CD19 CAR-T therapy for B-ALL, which finding best predicts relapse and supports early HSCT?
+* Early loss of B-cell aplasia (<6 months) or lack of NGS-MRD-negative remission
+- Persistent B-cell aplasia
+- Cytokine release syndrome grade 1
+- Normal immunoglobulins at day 28
+- Fever after infusion
+E: Loss of B-cell aplasia signals loss of CAR-T persistence.
+Q: In ELIANA (tisagenlecleucel), 12-month EFS and OS were approximately:
+* 50% EFS and 76% OS
+- 10% and 20%
+- 90% and 95%
+- 30% and 40%
+- 73% and 90%
+E: Lanzkowsky reports overall response 81% with MRD negativity; tisagenlecleucel was FDA-approved in 2017 for R/R B-ALL up to age 25.
+
+@T hsct-donor | Hematopoietic stem cell transplantation | HLA matching, donor selection and stem cell sources | easy | Lanzkowsky ch. 30
+R: HLA genes lie on chromosome 6p; class I (A, B, C — α chain + β2-microglobulin, on nucleated cells and platelets) and class II (DR, DQ, DP — αβ heterodimers, exogenous antigen presentation), inherited as haplotypes. Only 20–25% have a matched sibling (each sibling has a 25% chance). Unrelated adult donors: high-resolution match ≥7/8 (A, B, C, DRB1); 10/10 or 12/12 preferred. Cord blood: ≥4/6 (A, B low/intermediate, DRB1 high) historically; ≥6/8 high-resolution better; minimum TNC ≥2.5 × 10⁷/kg.
+N: Related donor priority: HLA-identical sibling → 10/10 matched relative → single antigen/allele-mismatched relative.
+N: Unrelated priority: 10/10 (A, B, C, DRB1, DQB1) → 7/8; HLA-C*03:03 vs C*03:04 mismatch is equivalent to a match; prefer permissive DPB1 mismatch; minimise DQB1 and DRB3/4/5 mismatches; avoid mismatches targeted by recipient donor-specific antibodies.
+N: Cord blood cell dose: single unit TNC ≥2.5 × 10⁷/kg and CD34 ≥1.5 × 10⁵/kg (≥4 × 10⁷/kg preferred); double units each TNC ≥1.5 × 10⁷/kg. Dose required rises with mismatch: 6/6 ≥2.5, 5/6 ≥4.0, 4/6 ≥5.0 × 10⁷/kg.
+N: Secondary priorities: male donor (or nulliparous female), younger, ABO match > minor > major > bidirectional mismatch, CMV-negative donor for CMV-negative recipient.
+N: Marrow harvest: posterior iliac crests, ~5 mL per aspirate; target >4–5 × 10⁶ CD34/kg; usually 10–15 mL/kg recipient weight; maximum 20 mL/kg donor weight without transfusion; heparin ≥35 U/mL.
+N: PBSC: G-CSF 10 μg/kg/day mobilisation; >5 × 10⁶ CD34/kg engraft well, minimum 2 × 10⁶/kg; plerixafor (CXCR4 antagonist, off-label in children, 0.24 mg/kg) if peripheral CD34 <20/μL. PBSC is the usual autologous source; marrow preferred for most paediatric allogeneic HSCT.
+N: Cord blood: high proliferative capacity, lower alloreactivity and GVHD, immediately available, no donor risk; drawbacks — limited cell dose, slow engraftment, no donor lymphocytes for later DLI, unknown genetic history.
+N: ABO mismatch in 25–30%; major (recipient anti-donor isohaemagglutinins, e.g., O recipient/A donor) → red cell depletion; minor (donor anti-recipient, e.g., A recipient/O donor) → plasma depletion. ABO mismatch is not a contraindication.
+N: Purging autologous PBSC did not improve outcome in a phase 3 neuroblastoma trial.
+Q: HLA genes are located on:
+* The short arm of chromosome 6
+- The long arm of chromosome 6
+- Chromosome 15
+- Chromosome 11
+- The X chromosome
+E: Haplotypes are inherited from each parent, so each sibling has a 25% chance of a full match.
+Q: Approximately what proportion of patients have an HLA-matched sibling donor?
+* 20–25%
+- 5%
+- 50%
+- 75%
+- 90%
+E: Others rely on unrelated, cord blood or haploidentical donors.
+Q: The minimum acceptable high-resolution HLA match for an adult unrelated marrow/PBSC donor is:
+* 7/8 at HLA-A, -B, -C and -DRB1
+- 4/6
+- 5/10
+- 3/6
+- 12/12 only
+E: 10/10 (including DQB1) or 12/12 (including DP) is preferred.
+Q: Which HLA-C mismatch is considered equivalent to a match?
+* C*03:03 vs C*03:04
+- C*07:01 vs C*07:02
+- C*04:01 vs C*06:02
+- Any C mismatch
+- None
+E: Lanzkowsky lists this as a permissible mismatch.
+Q: The minimum total nucleated cell dose for a single 6/6 matched cord blood unit is:
+* 2.5 × 10⁷/kg
+- 1 × 10⁶/kg
+- 5 × 10⁸/kg
+- 2.5 × 10⁵/kg
+- 1 × 10⁹/kg
+E: Less well-matched units require higher doses (5/6 ≥4.0, 4/6 ≥5.0 × 10⁷/kg).
+Q: A group O recipient receives marrow from a group A donor. This is:
+* A major ABO mismatch requiring red cell depletion of the graft
+- A minor mismatch requiring plasma depletion
+- A bidirectional mismatch
+- No mismatch
+- A contraindication to transplant
+E: Major mismatch: recipient antibodies against donor red cells.
+Q: What is the maximum marrow volume that can be harvested from a donor without needing transfusion?
+* 20 mL/kg of donor weight
+- 5 mL/kg
+- 10 mL/kg of recipient weight
+- 40 mL/kg
+- 50 mL/kg
+E: The usual collection is 10–15 mL/kg of recipient weight.
+Q: Plerixafor is used for stem cell mobilisation when peripheral blood CD34+ count after G-CSF is below:
+* 20 cells/μL
+- 200 cells/μL
+- 5 cells/μL
+- 100 cells/μL
+- 1000 cells/μL
+E: Plerixafor (CXCR4 antagonist) is off-label in children; dose 0.24 mg/kg ~10 h before apheresis.
+Q: The minimum CD34+ dose for satisfactory PBSC engraftment is:
+* 2 × 10⁶/kg (with >5 × 10⁶/kg preferred)
+- 2 × 10⁴/kg
+- 2 × 10⁸/kg
+- 1 × 10³/kg
+- 50 × 10⁶/kg
+E: Higher doses produce faster engraftment.
+Q: Which donor characteristic is preferred among otherwise equal donors?
+* Male, young, ABO-matched, CMV-negative for a CMV-negative recipient
+- Multiparous female
+- Older donor
+- Major ABO mismatch
+- CMV-positive for CMV-negative recipient
+E: Parous female donors increase GVHD risk.
+Q: Which is a disadvantage of umbilical cord blood as a graft source?
+* Limited fixed cell dose with slower engraftment and no donor cells for later DLI
+- High GVHD rate
+- Donor risk during collection
+- Requires 10/10 matching
+- Long search time in all cases
+E: Advantages include immediate availability, less GVHD and tolerance of mismatch.
+
+@T hsct-cond | Hematopoietic stem cell transplantation | Conditioning, engraftment and supportive care in HSCT | easy | Lanzkowsky ch. 30
+R: Myeloablative conditioning uses TBI or busulfan plus one or two drugs (TBI/cyclophosphamide or etoposide for ALL; Bu/Cy or TBI/Cy for AML, CML, MDS, JMML). Reduced-intensity regimens rely on donor T cells (graft-versus-tumour) with less toxicity but strong immunosuppression to prevent rejection. Neutrophil engraftment = first of 3 consecutive days with ANC >500; platelet engraftment = first of 3 consecutive values >50,000 (per Lanzkowsky) transfusion independent; usually within 3 weeks. Early mortality can reach 20%.
+N: Lymphoma conditioning: CBV (cyclophosphamide, BCNU, etoposide) or BEAM (BCNU, etoposide, cytarabine, melphalan).
+N: Matched sibling HSCT for severe aplastic anaemia: cyclophosphamide 50 mg/kg/day ×4 + equine ATG; Europe adds fludarabine to lower cyclophosphamide.
+N: Blood products: irradiated (25–30 Gy) to prevent TA-GVHD; CMV-negative or leukoreduced (CMV-safe); avoid pre-transplant transfusions from family members (sensitisation → graft rejection, especially aplastic anaemia).
+N: Infection phases: <30 days — bacteraemia (S. epidermidis, Gram-negatives), Candida, Aspergillus; 30–120 days — CMV, adenovirus, EBV, HHV-6, PJP, moulds; >120 days — encapsulated sinopulmonary organisms, VZV (especially with cGVHD).
+N: Azoles avoided during conditioning and the SOS risk window; antifungal prophylaxis until ~day 70 (resume with steroid therapy for GVHD). Voriconazole trough >0.5 (prophylaxis), >2 (treatment), keep <5; posaconazole >0.7 (absorbed best with fatty meals).
+N: Proven/probable/past aspergillosis → double antifungal coverage until engraftment.
+N: CMV: weekly PCR surveillance to day 120; pre-emptive ganciclovir (foscarnet before engraftment to avoid myelosuppression); seronegative pairs need only CMV-negative products. Ganciclovir has reduced CMV morbidity to <20%.
+N: Interstitial pneumonitis mortality ~40%; TMP-SMX has cut PJP to <2%.
+N: G-CSF is given after all cord blood and autologous transplants.
+N: Immune reconstitution: NK cells first, then T and B cells — functional recovery takes ≥1 year; penicillin prophylaxis for encapsulated organisms with cGVHD; vaccine responses poor during cGVHD.
+Q: Neutrophil engraftment after HSCT is defined as:
+* The first of 3 consecutive days with ANC >500/μL
+- A single ANC >1000/μL
+- ANC >1500/μL for 7 days
+- WBC >1000/μL once
+- The day G-CSF is stopped
+E: Engraftment usually occurs within about 3 weeks.
+Q: Which conditioning regimen is traditionally used for ALL?
+* Fractionated TBI with cyclophosphamide (or etoposide)
+- BEAM
+- CBV
+- Bu/Mel
+- Carboplatin/etoposide/melphalan
+E: Bu/Cy or TBI/Cy is used for AML, CML, MDS and JMML.
+Q: BEAM conditioning used in relapsed lymphoma comprises:
+* BCNU, etoposide, cytarabine and melphalan
+- Busulfan, etoposide, ATG and methotrexate
+- Bleomycin, etoposide, Adriamycin and mitoxantrone
+- Busulfan, etoposide, ara-C and mesna
+- BCNU, epirubicin, asparaginase and melphalan
+E: CBV (cyclophosphamide, BCNU, etoposide) is the alternative.
+Q: Why should transfusions from family members be avoided before HSCT?
+* They can sensitise the recipient and increase graft rejection risk (especially aplastic anaemia)
+- They carry more infections
+- They cause hyperkalaemia
+- They are ABO incompatible
+- They prevent GVHD
+E: Pre-transplant transfusions should be minimised and leukodepleted.
+Q: Which infections dominate the period 30–120 days after allogeneic HSCT?
+* Viral reactivation (CMV, adenovirus, EBV, HHV-6), PJP and moulds
+- Encapsulated bacteria only
+- S. epidermidis bacteraemia only
+- Varicella zoster only
+- Tuberculosis
+E: <30 days: bacteraemia and Candida/Aspergillus; >120 days: encapsulated sinopulmonary organisms.
+Q: Before engraftment, CMV infection is treated with foscarnet rather than ganciclovir because:
+* Ganciclovir is myelosuppressive
+- Foscarnet is oral
+- Ganciclovir is nephrotoxic
+- CMV is ganciclovir-resistant before engraftment
+- Foscarnet prevents GVHD
+E: Ganciclovir-induced neutropenia can be supported with G-CSF.
+Q: Why are azoles avoided during conditioning and the early post-transplant period?
+* Drug interactions and hepatotoxicity during the period of SOS risk
+- They cause neutropenia
+- They are ineffective against Candida
+- They cause GVHD
+- They are nephrotoxic only
+E: Azoles inhibit CYP3A4 (e.g., cyclophosphamide, busulfan metabolism) and are hepatotoxic.
+Q: The target voriconazole trough concentration for treatment is:
+* >2 μg/mL (keep <5)
+- >0.1 μg/mL
+- >10 μg/mL
+- >0.5 only
+- 20–40 μg/mL
+E: Prophylaxis target >0.5; posaconazole >0.7.
+Q: The mortality rate of post-HSCT interstitial pneumonitis is approximately:
+* 40%
+- 5%
+- 10%
+- 75%
+- 95%
+E: TMP-SMX prophylaxis has reduced PJP to <2%.
+Q: Which immune cells reconstitute first after HSCT?
+* NK cells
+- CD4+ T cells
+- B cells
+- Plasma cells
+- CD8+ memory T cells
+E: Full functional humoral and cellular immunity takes a year or more.
+Q: After which transplant types should G-CSF routinely be given?
+* All cord blood and autologous transplants
+- Matched sibling marrow only
+- None
+- Haploidentical only
+- Only if ANC <100 at day 30
+E: Its role in other allogeneic HSCT is less established.
+
+@T hsct-gvhd | Hematopoietic stem cell transplantation | Graft-versus-host disease | easy | Lanzkowsky ch. 30
+R: GVHD results from donor T cells recognising host alloantigens. Acute GVHD typically appears in the first 100 days (often days 30–50) and chronic GVHD from days 80–180, but diagnosis rests on clinical features, not timing. aGVHD affects 20–80% (more with mismatch/unrelated donors); grade II–IV aGVHD lowers relapse 2.5-fold (graft-versus-leukaemia). Prophylaxis: calcineurin inhibitor + methotrexate (± MMF, sirolimus, steroids), ATG, post-transplant cyclophosphamide or graft T-cell depletion. Treatment: methylprednisolone 2 mg/kg/day; steroid-refractory = progression by day 3 or no improvement by day 7; ruxolitinib approved ≥12 y.
+N: aGVHD organs: skin (maculopapular rash; <25%, 25–50%, >50%/erythroderma, bullae), liver (bilirubin — correlates poorly with outcome; biopsy helps), gut (green watery diarrhoea, cramps, faecal casts, ileus; upper-GI variant with anorexia/nausea in ~13%). MAGIC criteria: stage 4 gut = grade IV.
+N: Histologic aGVHD: skin grade I basal vacuolar degeneration; II plus eosinophilic bodies (dyskeratosis); III plus dermal–epidermal separation; IV frank epidermal loss. Liver: <25% of interlobular bile ducts abnormal = grade I.
+N: Risk factors: HLA mismatch, unrelated donor, parous female donor, PBSC graft (a log more T cells than marrow), older age, CMV mismatch.
+N: Methotrexate prophylaxis 15 mg/m² day +1 then 10 mg/m² days +3, +6, +11 (mini-MTX 5 mg/m²); cyclosporine trough 200–250; tacrolimus trough 5–12; sirolimus trough 3–12 (sum with tacrolimus ≤12); MMF 15 mg/kg q8h.
+N: Steroid-refractory aGVHD options: ruxolitinib (JAK1/2), extracorporeal photopheresis, MMF, sirolimus, anti-IL-2R, anti-TNF, anti-CD52, anti-CD3.
+N: cGVHD: 30–80% of allogeneic HSCT; matched sibling marrow 10–15% (<10 y) and 15–25% (10–19 y); unrelated/mismatched 42–56%. Strongest risk factor is prior aGVHD (3-fold). Progressive onset (directly from aGVHD) has the worst outcome, de novo the best. Main cause of late non-relapse mortality; death usually from infection.
+N: cGVHD features: lichenoid or sclerodermatous skin, sicca eyes (Schirmer <5 mm), oral lichenoid lesions, cholestatic liver disease, oesophageal strictures, fasciitis/contractures, bronchiolitis obliterans, vaginal strictures. NIH severity: mild (1–2 organs score ≤1, lung 0), moderate (≥3 organs score ≤1, or any organ score 2, or lung 1), severe (any score 3 or lung 2–3).
+N: cGVHD therapy: steroids ± cyclosporine/tacrolimus; second line MMF + tacrolimus (46% response), sirolimus + tacrolimus (62%), ruxolitinib, ibrutinib (BTK; adults), ECP, PUVA. Supportive: IVIG per IgG, TMP-SMX, antibiotics for sinopulmonary infection, acyclovir/valganciclovir. Treat ≥6–9 months.
+Q: The strongest risk factor for chronic GVHD is:
+* Prior acute GVHD
+- Cord blood graft
+- Young recipient age
+- Male donor
+- Reduced intensity conditioning
+E: Preventing acute GVHD is the best way to prevent chronic GVHD.
+Q: Steroid-refractory acute GVHD is defined as:
+* Progression within 3 days or no improvement after 7 days of methylprednisolone 2 mg/kg/day
+- Any GVHD requiring steroids
+- GVHD lasting more than 100 days
+- Grade I skin GVHD
+- Relapse after taper
+E: Ruxolitinib is approved for steroid-refractory aGVHD in patients ≥12 years.
+Q: Which graft source carries the highest risk of GVHD?
+* Peripheral blood stem cells
+- Bone marrow
+- Umbilical cord blood
+- CD34-selected PBSC
+- TCRαβ-depleted graft
+E: Apheresis collects about one log more T cells than marrow harvest.
+Q: Grade II–IV acute GVHD is associated with what effect on relapse?
+* A 2.5-fold lower relapse rate (graft-versus-leukaemia)
+- No effect
+- Higher relapse
+- 10-fold lower relapse with no added mortality
+- Only affects AML
+E: Leukaemic cells have been observed to disappear during acute GVHD.
+Q: Under MAGIC criteria, stage 4 gut GVHD is graded:
+* IV
+- I
+- II
+- III
+- Not graded
+E: Unlike CIBMTR, MAGIC classifies clinical stage 4 gut as grade IV.
+Q: Which histologic finding defines grade III acute cutaneous GVHD?
+* Separation of the dermal–epidermal junction
+- Basal cell vacuolar degeneration only
+- Eosinophilic bodies only
+- Lymphocytic vasculitis
+- Normal epidermis
+E: Grade I vacuolar change, II eosinophilic (dyskeratotic) bodies, III separation, IV epidermal loss.
+Q: Chronic GVHD incidence after matched sibling marrow in children under 10 years is approximately:
+* 10–15%
+- 1%
+- 30%
+- 50%
+- 80%
+E: 15–25% at 10–19 years; 42–56% with unrelated or mismatched donors.
+Q: Which chronic GVHD onset pattern carries the worst prognosis?
+* Progressive onset directly following acute GVHD
+- De novo onset
+- Quiescent onset after resolved aGVHD
+- Onset after day 365
+- Limited skin only
+E: De novo onset has the lowest risk.
+Q: According to NIH criteria, any lung score of 2 classifies chronic GVHD as:
+* Severe
+- Mild
+- Moderate
+- Limited
+- Overlap
+E: Lung score 1 = at least moderate; score 2–3 = severe.
+Q: What is the principal cause of death in extensive chronic GVHD?
+* Infection
+- Liver failure
+- Relapse
+- Bronchiolitis obliterans alone
+- Renal failure
+E: Aggressive antimicrobial prophylaxis and IVIG are part of supportive care.
+Q: The standard GVHD prophylaxis combination in many centres is:
+* A calcineurin inhibitor (cyclosporine or tacrolimus) plus methotrexate
+- Steroids alone
+- Rituximab plus ATG
+- Ruxolitinib plus sirolimus
+- Etoposide plus dexamethasone
+E: MMF, sirolimus, ATG and post-transplant cyclophosphamide are alternatives.
+Q: The combined trough of sirolimus and tacrolimus should not exceed:
+* 12 ng/mL
+- 3 ng/mL
+- 25 ng/mL
+- 50 ng/mL
+- 100 ng/mL
+E: This limits toxicity such as TA-TMA.
+Q: Which second-line regimen produced a 62% response in steroid-refractory chronic GVHD?
+* Sirolimus plus tacrolimus
+- MMF plus tacrolimus
+- Ibrutinib
+- PUVA
+- Rituximab
+E: MMF + tacrolimus gave 46%.
+Q: A Schirmer test wetting of less than what length indicates ocular chronic GVHD?
+* 5 mm
+- 1 mm
+- 15 mm
+- 20 mm
+- 30 mm
+E: Keratoconjunctivitis sicca causes burning, photophobia and pain.
