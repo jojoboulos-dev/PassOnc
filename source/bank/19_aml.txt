@@ -5,6 +5,7 @@ N: Predisposition: Fanconi anaemia (about 50% lifetime AML/MDS), severe congenit
 N: Therapy-related AML: alkylators → 5–10 years later, preceded by MDS, monosomy 5/7; epipodophyllotoxins/topoisomerase II inhibitors → 1–3 years, no MDS phase, FAB M4/M5 with 11q23 (KMT2A).
 N: Identical twins: concordance about double the general twin rate overall, approaching 100% when the first twin is an infant (shared placental clone).
 N: Multi-hit model: a preleukaemic initiating lesion plus a cooperating proliferative mutation (e.g. FLT3, RAS, KIT).
+N: Lanzkowsky second pass: two-hit model (preleukaemic initiating mutation then a promoting event); epipodophyllotoxin-related AML is usually FAB M4/M5 with KMT2A (11q23) rearrangement after a short latency; shared fusion sequences in twins prove common clonal origin.
 Q: Which inherited marrow failure syndrome carries roughly a 50% risk of AML?
 * Fanconi anaemia
 - Diamond–Blackfan anaemia
@@ -49,6 +50,7 @@ N: CNS involvement at diagnosis in 5–10% (high WBC, M4/M5, infants, inv(16), K
 N: Coagulopathy: DIC is classic in APL but also occurs in M4/M5; low fibrinogen and factors V, IX, X.
 N: Tumour lysis is less common than in ALL, more in M4/M5 with high WBC.
 N: Early deaths (first 2 weeks) come from leukostasis and haemorrhage; later deaths mainly from bacterial infection.
+N: Lanzkowsky second pass: extramedullary disease can precede marrow involvement; baseline — CMP with LDH/urate, CSF as for ALL, blood cultures and empirical antibiotics for fever, viral serologies (VZV, CMV, HSV, hepatitis); t(8;21) in ~15% (FAB M2).
 Q: Which cytogenetic abnormality allows a diagnosis of AML even if marrow blasts are below 20%?
 * t(8;21)
 - Monosomy 7
@@ -193,6 +195,7 @@ N: Dexrazoxane: iron chelator/topoisomerase IIβ inhibitor, 10:1 ratio to doxoru
 N: G-CSF 5 µg/kg after each course until ANC >1000 shortens neutropenia (protocol dependent).
 N: Lanzkowsky gap-fill: during AML therapy check CBC, electrolytes, creatinine, LFTs, protein, uric acid, LDH and coagulation daily with blood cultures for fever; transfuse red cells when Hb <8 g/dL or symptomatic (3–5 mL/kg raises Hb ~1 g/dL); PJP prophylaxis continues ≥3 months after therapy.
 N: APL coagulopathy: heparin only for marked/persistent rise in fibrin degradation products; ε-aminocaproic acid only for life-threatening haemorrhage.
+N: Lanzkowsky second pass: PJP prophylaxis (co-trimoxazole, or pentamidine if contraindicated) from the start; echocardiogram before each anthracycline cycle; disease status at HSCT predicts relapse and OS.
 Q: What is the most common cause of death in the first 2 weeks after AML diagnosis?
 * Leukostasis and haemorrhage
 - Bacterial sepsis
@@ -299,6 +302,8 @@ N: Targets: CD33 (gemtuzumab), CD123 (flotetuzumab bispecific, CAR-T), mesotheli
 N: Bortezomib added frontline (AAML1031) gave no benefit.
 N: Pediatric AML genomics (TARGET): fewer than 40 genes mutated in >2% of cases; young children show focal deletions of MBNL1, ZEB2 and ELF1 and novel fusions; deletions, mutations and promoter hypermethylation converge on Wnt signalling, Polycomb repression and KMT2A-related zinc-finger gene clusters.
 N: Investigational AML approaches in Lanzkowsky: MDM2 antagonists (MDM2 overexpressed in up to 50%), APR-246 (p53 reactivation), NEDD8 inhibitor pevonedistat, HDAC inhibitors (vorinostat, panobinostat), CD33/CD123 CAR-T (myeloablative — bridge to HSCT), CD33 CAR-NK and KIR-mismatched NK cells (tumour MHC-I loss makes them NK targets).
+N: Lanzkowsky second pass: targets under study — DOT1L (H3K79 methylation in KMT2A-r), MDM2 (overexpressed in up to 50%, inactivates TP53), MAPK/MEK, proteasome inhibitors (deplete leukaemia-initiating cells), anetumab ravtansine (anti-mesothelin ADC), venetoclax + azacitidine (adults unfit for chemo), CAR-T (myeloablative — needs HSCT rescue), KIR-mismatched/cytokine-primed NK cells; TARGET genomics underpins personalised therapy.
+N: Update beyond Lanzkowsky: menin inhibitors — revumenib was FDA-approved in 2024 for relapsed/refractory KMT2A-rearranged acute leukaemia in patients ≥1 year (later extended to NPM1-mutant AML); this goes beyond the book's DOT1L discussion.
 Q: What is the most important prognostic factor for overall survival in relapsed AML?
 * Achieving a second complete remission
 - WBC at relapse

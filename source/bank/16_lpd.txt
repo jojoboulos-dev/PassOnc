@@ -10,6 +10,8 @@ N: Unicentric: resection curative (prednisone to shrink, RT if unresectable; som
 N: Lanzkowsky gap-fill: angioimmunoblastic lymphadenopathy shows nonrandom cytogenetic changes (+3, +5, 14q+, del(8)(p21)) and is thought to be a clonal EBV-driven T-cell process.
 N: Angiocentric immunoproliferative lesions (lymphomatoid granulomatosis): cough, dyspnoea, chest pain or incidental CXR nodules, consolidation or reticulonodular infiltrates; purplish skin nodules with central necrosis; kidney, CNS, muscle, nasopharynx and nerve involvement.
 N: Castleman disease: hyaline-vascular type (localised mass, vascular hyperplasia from a humoral vasoproliferative factor) vs plasma cell/multicentric type (fever, weight loss, anaemia, thrombocytopenia, hypoalbuminaemia, hypergammaglobulinaemia, anasarca, neuropathy).
+N: Lanzkowsky second pass: AILD — cytogenetics +3, +5, del(8p21); now regarded as T-cell lymphoma (angioimmunoblastic); ocular adnexal lymphoma associated with Chlamydia psittaci — doxycycline may work; angiocentric (NK/T) lesions often with long-standing foul nasal discharge/sinusitis, NK antigens CD16/CD56/CD57.
+N: Castleman: unicentric (single node/chain, cervical/mediastinal; hypergammaglobulinaemia, microcytic anaemia, high ESR, amyloid, polyclonal plasma cells, IL-6) vs multicentric (constitutional symptoms, cytopenias, hypoalbuminaemia, anasarca, effusions, neurological signs; minority progress rapidly with haemolysis and fatal infection).
 Q: Angioimmunoblastic lymphadenopathy with dysproteinaemia is now classified as:
 * A peripheral T-cell lymphoma
 - A benign reactive hyperplasia
@@ -82,6 +84,9 @@ N: Lanzkowsky gap-fill: PTLD after HSCT relates to donor-derived immune reconsti
 N: PTLD prevention/treatment ladder: monitoring EBV load → pre-emptive rituximab → reduce immunosuppression → rituximab ± chemotherapy → EBV-specific CTLs (autologous or allogeneic, high success); antivirals ± IVIG may prevent PTLD after SOT; cytogenetic/molecular profiling detects transformation.
 N: XLP: SAP (SH2D1A) binds SLAM on T, B and dendritic cells; mutations give absent/truncated/altered SAP; sporadic XLP-like disease lacks SAP mutations; several phenotypes can occur sequentially in one patient; diagnosis by SH2D1A/XIAP sequencing and SAP protein flow.
 N: Virus-associated haemophagocytosis: steroids, etoposide (reduces macrophage activity), ciclosporin (reduces T-cell activity), rituximab.
+N: Lanzkowsky second pass: EBV control by CD8/CD4 T cells against EBNA3/4/6 and LMP1 plus NK cells; imbalance → chronic active EBV, HLH, LPD; seronegative recipient of seropositive donor at highest PTLD risk; PTLD 6–12% after HLA-mismatched HSCT (T-cell depletion, ATG, alemtuzumab); T- plus B-cell depletion lowers risk; even reported after autologous CD34-selected grafts.
+N: PTLD diagnosis: biopsy (immunophenotype, cytogenetics, molecular, EBER), EBV qPCR in plasma; serology high anti-VCA without anti-EBNA (inconsistent); treatment — reduce immunosuppression, switch to mTOR inhibitor, rituximab 375 mg/m² weekly ×4, antivirals usually ineffective (some SOT data), IVIG may prevent PTLD after SOT, EBV-specific CTLs (update beyond Lanzkowsky: tabelecleucel approved in EU 2022 and in the US as of late 2025 for EBV+ PTLD after rituximab failure — verify current local status); avoid RT/certain chemo in DNA-repair defects.
+N: XLP (SH2D1A/SAP — deletion, nonsense, missense, splice mutations): absent/truncated SAP impairs T/NK signalling; phenotypes include dysgammaglobulinaemia, lymphoma and marrow aplasia.
 Q: EBV infects B lymphocytes by binding which viral glycoprotein to CD21?
 * gp350/220
 - gp120
@@ -170,6 +175,7 @@ N: Treatment: lymphoproliferation rarely needs treatment; steroids short-term fo
 N: Lanzkowsky gap-fill: Fas–FasL binding triggers the caspase cascade; heterozygous FAS mutations act dominant-negatively (or by haploinsufficiency); no genotype–phenotype correlation by mutation type.
 N: 2009 NIH consensus introduced gene-based nomenclature (ALPS-FAS, ALPS-sFAS, ALPS-CASP10, ALPS-FASL, ALPS-U); ALPS-FASL resembles SLE and may hide among SLE diagnoses; ALPS-U needs NGS/exome profiling; RAS-associated ALPS-like disease overlaps with JMML.
 N: Chronic therapy third-line options: azathioprine, tacrolimus, 6-MP, methotrexate, vincristine, ciclosporin (first/second line steroids, IVIG, mycophenolate, sirolimus); ALPS-FAS carries higher risk of Burkitt, T-cell-rich B-cell lymphoma and NLPHL.
+N: Lanzkowsky second pass: DNTs normally <1% of circulating T cells; supportive markers — raised γδ DNTs, CD57+ T cells, CD5+ B cells, CD8+ and HLA-DR+ T cells, autoantibodies (DAT, anti-platelet, anti-neutrophil, ANA, RF, antiphospholipid); heterozygous FAS mutants act dominant-negatively; autoimmunity of almost any organ (hepatitis, nephritis, gastritis, colitis, uveitis); FASLG defects may resemble SLE.
 Q: The characteristic laboratory finding in ALPS is an increase in:
 * TCRαβ+ CD4−CD8− double-negative T cells
 - CD19+CD5+ B cells
