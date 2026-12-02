@@ -1,5 +1,12 @@
 @T h-liver | Hepatic tumors | Advanced evaluation of paediatric liver tumours (Pizzo) | hard | Pizzo ch. 31
 R: Differential: hepatoblastoma, HCC (second commonest; median age 12 y), rhabdoid tumour, undifferentiated embryonal sarcoma of liver (UESL), RMS (biliary), angiosarcoma, GCT, metastases (the commonest liver malignancy overall: neuroblastoma, Wilms, pancreatoblastoma). Benign: mesenchymal hamartoma (multicystic with septa; can raise AFP), focal nodular hyperplasia (central stellate scar), infantile hepatic haemangioma (peripheral enhancement; can raise AFP). AFP also rises in regenerating/ischaemic liver, tyrosinaemia and viral hepatitis; healthy infants have high AFP declining until 6–8 months. Imaging: contrast MRI liver, non-contrast CT lungs. Biopsy recommended unless unequivocally benign imaging (US/CT-guided coaxial). High AFP: distinguish HB vs transitional liver cell tumour vs HCC. Normal AFP: distinguish benign lesions from rhabdoid tumour, fibrolamellar HCC, sarcomas, metastases.
+N: CHIC risk stratification (2017) for hepatoblastoma: PRETEXT group, age (<3, 3–7, ≥8), AFP (≤100, 101–1000, >1000), metastases (M), and VPEFR annotation factors — very low, low, intermediate and high risk backbones.
+N: Imaging: MRI with hepatobiliary contrast (gadoxetate) or contrast CT; chest CT for metastases (lung nodules ≥5 mm or ≥3 nodules ≥3 mm count as metastases in PHITT).
+N: Biopsy recommended in most (SIOPEL) to confirm histology and exclude HCC/other, especially in children <6 months or >3 years, or AFP not raised — avoid in clearly resectable PRETEXT I/II in some protocols.
+N: Histological subtypes: well-differentiated fetal (pure fetal low mitotic — surgery alone), crowded fetal, embryonal, pleomorphic, macrotrabecular, small cell undifferentiated (SMARCB1-deficient = rhabdoid — treat as rhabdoid), cholangioblastic, mixed epithelial–mesenchymal (teratoid).
+N: HCC in children: fibrolamellar (DNAJB1–PRKACA), hepatocellular neoplasm NOS (CTNNB1 + TERT), HCC with underlying disease; PHITT treats resected HCC with surveillance or PLADO (cisplatin/doxorubicin).
+N: Liver transplant indications: unresectable PRETEXT IV or central PRETEXT III with V/P involvement after chemotherapy; lung metastases must be cleared first ("rescue" transplant for residual tumour after partial resection has worse outcome).
+N: Mesenchymal hamartoma (cystic, chromosome 19q13.4 rearrangement) can progress to undifferentiated embryonal sarcoma (shares 19q13 alteration).
 Q: What is the median age at diagnosis of paediatric hepatocellular carcinoma?
 * 12 years
 - 1 year
@@ -38,6 +45,13 @@ E: Pizzo notes metastases outnumber primary liver tumours.
 
 @T h-embryonal | Central nervous system tumors | Infant medulloblastoma, SHH subtypes and CNS embryonal tumours (Pizzo) | hard | Pizzo ch. 22B
 R: Medulloblastoma >60% of CNS embryonal tumours; remainder ATRT, former sPNETs, ETMR and others. SHH subtypes: SHHα (3–16 y; TP53 mutations, GLI2/MYCN amplification — TP53 adversity confined here), SHHβ (infants; metastases, focal PTEN deletions, amplifications — worse), SHHγ (infants; MBEN histology, quiet genome — better), SHHδ (adults, TERT promoter). Infant SHH also split iSHH-I/iSHH-II (both PTCH1). Up to 35% of MB occur <3 y. Surgery typically the day after high-dose steroids unless obtunded. 23.4 Gy CSI + 54 Gy boost with cisplatin/vincristine/CCNU gave >80% control (pilot and COG). Proton CSI reduces dose to heart, thyroid and GI tract; hippocampal/temporal sparing planned. Infant chemo-only era: Baby POG first showed RT delay; CCG 9921 5-y PFS for MB 32%; young children with M0 desmoplastic/MBEN do well with chemo alone (including IT/IV methotrexate).
+N: Infant medulloblastoma: predominantly SHH (desmoplastic/MBEN — SHH-β/γ with good outcome without RT; SHH-β more metastatic) and group 3/4; HIT-SKK showed desmoplastic/MBEN infants cured with chemotherapy + intraventricular MTX (~90% survival).
+N: SHH subgroups: SHH-α (children 3–16, TP53 mutation, MYCN/GLI2 amplification — poor), SHH-β (infants, metastatic, worse), SHH-γ (infants, MBEN, good), SHH-δ (adults, TERT promoter).
+N: Germline in SHH: PTCH1/SUFU (infants — SUFU especially; Gorlin), TP53 (children with SHH-α — about half germline), ELP1 (children, most common germline predisposition in SHH), BRCA2/PALB2.
+N: Embryonal tumours (WHO CNS5): ETMR (C19MC amplification or DICER1), CNS neuroblastoma FOXR2-activated, CNS tumour with BCOR ITD, ATRT (SHH, TYR, MYC subgroups) — "CNS PNET" term abandoned.
+N: AT/RT molecular groups: ATRT-TYR (infratentorial infants, better), ATRT-SHH (supratentorial/infratentorial, young), ATRT-MYC (older children, supratentorial, worse); germline SMARCB1 in ~25–35%.
+N: Pineoblastoma: DICER1/DROSHA/DGCR8 (miRNA processing), RB1 (trilateral), MYC/FOXR2 groups; very poor in infants.
+N: SMO inhibitors (vismodegib/sonidegib) are ineffective for SUFU/GLI2/MYCN-driven (downstream) SHH tumours and cause growth plate fusion in children.
 Q: Which SHH medulloblastoma subtype occurs in children 3–16 years and harbours TP53 mutations with GLI2/MYCN amplification?
 * SHHα
 - SHHβ
@@ -83,6 +97,13 @@ E: Later trials (CCG 9921, Head Start, HIT-SKK) built on it.
 
 @T h-transfusion | Oncologic emergencies and supportive care | Transfusion support in paediatric oncology (Pizzo) | hard | Pizzo ch. 35
 R: Cancer anaemia: marrow infiltration, chemo/RT suppression, inflammatory cytokines and blunted EPO response, occult bleeding, parvovirus B19 red cell aplasia. Leukoreduction: <5 × 10⁶ leukocytes per RBC unit (AABB); universal in Canada/much of Europe, ~85% of products at US children's hospitals; reduces febrile non-haemolytic reactions and CMV transmission (and HLA alloimmunisation). Irradiation (caesium-137/cobalt-60 gamma or x-ray; minimum 25 Gy/2500 cGy) prevents TA-GVHD by stopping donor T-cell proliferation; many TA-GVHD cases occurred in non-immunocompromised recipients of fresh (<10 days), non-leukoreduced, non-irradiated components. Directed donors: similar infection marker rates when first-time donor status is considered; concern about undisclosed health info; parental donation can sensitise a child who may later need a family HSCT donor. Chronic stable severe thrombocytopenia (MDS, aplastic anaemia, refractoriness) often has little bleeding; delays obtaining HLA-matched platelets in alloimmunised patients were linked to severe haemorrhage.
+N: Irradiation of cellular products is indicated for all patients on intensive chemotherapy in many centres, and mandatory for HSCT recipients, Hodgkin lymphoma, purine analogue/ATG/alemtuzumab exposure, and HLA-selected or family-donor products.
+N: CMV-safe: leukoreduced products are considered equivalent to CMV-seronegative for most; seronegative preferred for seronegative HSCT recipients by some centres.
+N: Platelet thresholds in oncology: prophylactic 10 × 10⁹/L (TOPPS trial — no-prophylaxis increased bleeding), 20 for fever/sepsis/mucositis, higher for LP per protocol, 50–100 for neurosurgery.
+N: Red cell transfusion threshold Hb 7 g/dL in stable oncology/HSCT patients (restrictive) is safe; higher for cardiac compromise.
+N: HLA alloimmunisation and platelet refractoriness: HLA class I antibody screen → HLA-matched, crossmatch-compatible or epitope-matched platelets.
+N: Granulocyte transfusions (RING trial in adults) showed no overall benefit; possibly useful with adequate doses for refractory fungal infections in profound neutropenia.
+N: ABO-incompatible HSCT: major (recipient anti-donor isohaemagglutinins → delayed red cell engraftment, PRCA), minor (passenger lymphocyte syndrome haemolysis 1–2 weeks post-HSCT); transfuse group O red cells and AB plasma during transition.
 Q: The minimum irradiation dose that inactivates T lymphocytes in blood products is:
 * 25 Gy (2500 cGy)
 - 2.5 Gy

@@ -1,5 +1,12 @@
 @T h-celltx | Principles of therapy | Cellular immunotherapy principles (Pizzo) | hard | Pizzo ch. 11
 R: T-cell activation needs signal 1 (TCR or CAR antigen recognition), signal 2 (costimulation, e.g., CD28–CD80/86; CARs can supply it via CD28 or 4-1BB endodomains), signal 3 (cytokines IL-2, IL-7, IL-15). Checkpoints CTLA4 and PD-1 deliver negative signals. Tumours rarely express costimulatory ligands and convert APCs into MDSCs/TAMs. Lymphodepletion before infusion frees homeostatic IL-7 and IL-15, supporting expansion; high-dose IL-2 (used with TILs) is too toxic. Virus-specific T cells (VSTs) after HSCT treat CMV, EBV, adenovirus, BK, HHV-6, RSV, hMPV; Riddell pioneered donor CD8+ CMV clones; CD4+ and CD8+ both needed. Faster selection: multimer-selected (needs known TCR epitope) or activation-marker capture (cytokine capture). Toxicities: CRS and ICANS. Antigen escape (antigen-loss variants) seen even in early melanoma TCR-clone trials.
+N: CAR structure: scFv (antigen binding) + hinge + transmembrane + costimulatory (CD28 — rapid expansion, shorter persistence; 4-1BB — slower, longer persistence) + CD3ζ signalling.
+N: Tisagenlecleucel (CD19, 4-1BB): ELIANA — ~81% remission at 3 months in R/R pediatric B-ALL, ~50% relapse-free at 1 year; persistence (B-cell aplasia) correlates with durable remission.
+N: CRS grading (ASTCT): fever ± hypotension ± hypoxia; tocilizumab (IL-6 receptor blockade) ± steroids; ICANS graded by ICE/CAPD score, treated with steroids (not tocilizumab alone); HLH-like toxicity (IEC-HS) — anakinra.
+N: Relapse mechanisms: CD19-negative (alternative splicing, lineage switch in KMT2A-R ALL) and CD19-positive (loss of CAR T persistence); remedies — CD22 CAR, bispecific CD19/CD22 CAR, consolidative HSCT.
+N: Solid tumour CARs: GD2 (neuroblastoma — third-generation GD2-CART01 showed CRs; DIPG), B7-H3, HER2, GPC3 — challenges: trafficking, antigen heterogeneity, immunosuppressive microenvironment.
+N: Other cellular therapies: virus-specific T cells (EBV, CMV, adenovirus, BK — from donors or third-party banks), NK cells, donor lymphocyte infusion (graft-versus-leukaemia), tumour-infiltrating lymphocytes, TCR therapy (afamitresgene for MAGE-A4 synovial sarcoma).
+N: Bispecifics: blinatumomab (CD19×CD3), and in development CD3×GD2, CD123×CD3.
 Q: In CAR design, costimulatory "signal 2" is supplied by endodomains such as:
 * CD28 or 4-1BB
 - CD3ζ only
@@ -38,6 +45,13 @@ E: Later work showed both CD4+ and CD8+ CMV-specific T cells are needed.
 
 @T h-targeted | Principles of therapy | Targeted therapy principles in paediatric oncology (Pizzo) | hard | Pizzo ch. 12
 R: ATRA in APL (late 1980s) validated targeted differentiation therapy; imatinib approval for CML in 2001 marks modern targeted therapy. Imatinib inhibits BCR-ABL, KIT and PDGFR (GIST, PDGFR-fusion MPN). Validated paediatric targets: ABL-class fusions (ALL), ALK fusions (ALCL, inflammatory myofibroblastic tumour), BRAF (gliomas), NTRK fusions (tumour-agnostic: larotrectinib 2018 for adults and children; entrectinib 2019 ≥12 y, also ROS1 NSCLC). Everolimus: SEGA in tuberous sclerosis (2010), TS seizures/SEGA/angiomyolipoma ≥2 y (2018). Paediatric cancers have far fewer genomic alterations than adult cancers; actionable alterations explain a small subset. NCI–COG Pediatric MATCH (NCT03155620) sequences tumours and assigns patients with an "actionable mutation of interest" to matched phase 2 arms. Synthetic lethality: SMARCB1 loss (rhabdoid tumour — sole recurrent alteration; epithelioid sarcoma; chordoma) creates EZH2 dependence → tazemetostat reduces H3K27me3.
+N: Tumour-agnostic approvals relevant to children: larotrectinib and entrectinib (NTRK fusions — infantile fibrosarcoma, CMN, IHG, secretory carcinoma), pembrolizumab (MSI-H/dMMR, TMB-high), dabrafenib + trametinib (BRAF V600E solid tumours), selpercatinib (RET fusions).
+N: Pediatric precision oncology programmes (MATCH, MAPPYACTS, INFORM, ZERO): ~50–70% have potentially actionable alterations, but only ~10–30% receive matched therapy; true benefit highest for fusions with strong drivers (NTRK, ALK, BRAF, RET).
+N: Kinase inhibitors in children: imatinib/dasatinib (Ph+ ALL, CML), crizotinib/lorlatinib (ALK — ALCL, IMT, neuroblastoma), MEK inhibitors (selumetinib — NF1 plexiform neurofibroma; trametinib — LGG, LCH, JMML), BRAF inhibitors (LGG, LCH), mTOR (everolimus — SEGA, vascular anomalies via sirolimus), menin inhibitors (KMT2A-R leukaemia), FLT3 inhibitors.
+N: Pediatric-specific toxicities: growth plate effects (SMO inhibitors, TKIs), growth deceleration, hair/skin (MEK), paronychia, cardiac (MEK), endocrine.
+N: RACE for Children Act (2017, US) and EU paediatric regulation require pediatric studies of adult cancer drugs targeting relevant molecular mechanisms.
+N: Resistance: on-target mutations (ALK F1174L, BCR–ABL1 T315I, NTRK solvent-front G595R — selitrectinib/repotrectinib), bypass signalling, lineage plasticity.
+N: Antibody–drug conjugates: gemtuzumab (CD33), inotuzumab (CD22), brentuximab (CD30); immune checkpoint inhibitors have limited activity in most pediatric tumours (low mutational burden) except cHL, CMMRD, MSI-high.
 Q: Which event is considered the beginning of modern molecularly targeted cancer therapy?
 * FDA approval of imatinib for CML in 2001
 - ATRA for APL in 1988

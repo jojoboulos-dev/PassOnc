@@ -1,5 +1,12 @@
 @T h-emerg | Oncologic emergencies and supportive care | Advanced cardiothoracic oncologic emergencies (Pizzo) | hard | Pizzo ch. 34
 R: SVCS = compression/thrombosis of the SVC; superior mediastinal syndrome (SMS) when the trachea is also compressed — in children they usually coexist. Commonest cause is a malignant mediastinal mass; second commonest is thrombosis of intravascular devices; others: congenital heart disease, TB/histoplasmosis granulomas. The SVC carries ~one-third of venous return; children's trachea and right main bronchus are more compressible. Effusions are commoner in NHL than HL. Masses >45% of transthoracic diameter are more often symptomatic than those <30%. Tracheal area <50% predicted and PEFR <50% predicted = high anaesthetic risk; anaesthesia reduces respiratory muscle tone, removes diaphragmatic caudal movement, relaxes bronchial smooth muscle, lowers lung volume; some patients need ECMO. Stepwise least-invasive diagnosis (blood flow cytometry, marrow under local, thoracentesis/pericardiocentesis, peripheral node). Empiric IV steroids then chemo (cyclophosphamide, vincristine, anthracycline) have replaced emergency RT. Tamponade: pulsus paradoxus >10 mmHg. Massive haemoptysis: commonest cause invasive pulmonary aspergillosis during neutrophil recovery (halo sign, air-crescent sign); lie on bleeding side; embolisation rarely works for Aspergillus (collaterals). Mild haemoptysis: usually aspirated epistaxis. Pneumothorax may be the first sign of pleuropulmonary blastoma. Most paediatric GI emergencies result from treatment rather than the tumour itself.
+N: Anterior mediastinal mass physiology: general anaesthesia relaxes airway smooth muscle and abolishes spontaneous negative pressure, reduces lung volumes — extrinsic compression worsens → collapse; maintain spontaneous ventilation, sitting position, rigid bronchoscopy/ECMO standby if anaesthesia unavoidable.
+N: Pericardial effusion/tamponade: Beck triad, pulsus paradoxus, electrical alternans; echocardiographic RV diastolic collapse; pericardiocentesis (diagnostic and therapeutic) before anaesthesia.
+N: SVC syndrome in children usually from NHL (T-LBL) — onset rapid; also thrombosis of central lines.
+N: Massive haemoptysis (fungal infection eroding vessels — Aspergillus during neutrophil recovery, Mucor) — bronchial artery embolisation/surgery.
+N: Pulmonary leukostasis in AML hyperleukocytosis; differentiation syndrome in APL; CRS after CAR-T/blinatumomab (tocilizumab).
+N: Pulmonary embolism with central lines and asparaginase; pleural effusions (chylothorax after thoracic surgery — medium-chain triglyceride diet, octreotide).
+N: Pneumothorax with lung metastases (osteosarcoma — peripheral metastases can rupture).
 Q: According to Pizzo, the second most common cause of SVC syndrome in children (after malignant mediastinal mass) is:
 * Thrombosis related to intravascular devices
 - Tuberculous mediastinitis
@@ -59,6 +66,13 @@ E: Other signs: tachycardia, hypotension, cyanosis; symptoms may mimic heart fai
 
 @T h-hsct | Hematopoietic stem cell transplantation | Advanced HSCT donor selection and outcomes (Pizzo) | hard | Pizzo ch. 13
 R: Minor histocompatibility antigens influence GVHD and also mediate graft-versus-leukaemia. Cord blood: less stringent HLA matching (limited in utero antigen exposure); traditional ≥4/6 (HLA-A, -B intermediate, DRB1 allele level); 5/6–6/6 better; allele-level 8-antigen matching (A, B, C, DRB1) improves outcome. Haploidentical HSCT now approaches matched-donor survival using TCRαβ/CD19-depleted grafts or post-transplant cyclophosphamide. Rising recipient chimerism or MRD post-HSCT predicts relapse → rapid immunosuppression withdrawal ± DLI (DLI weak in ALL). CIBMTR refractory AML at HSCT (n=1673): 3-y OS 19%; adverse factors CR1 <6 months, circulating blasts, non-sibling donor, Karnofsky/Lansky <90, poor cytogenetics; no risk factors 42%. JMML: intensive busulfan regimens, survival 50–55%, relapse 35%; reduced-toxicity Flu/Bu caused high rejection (COG). Lymphoma: allogeneic (EBMT 4-y OS ~40% NHL, 25% HL) inferior to autologous because of non-relapse mortality.
+N: HLA matching: 8/8 (HLA-A, -B, -C, -DRB1 at high resolution) or 10/10 (+DQB1) for unrelated donors; each mismatch lowers survival ~5–10%; DPB1 permissive vs non-permissive mismatches.
+N: Sibling HLA-identity probability 25%; haploidentical (parents, siblings, children) almost always available — PTCy (post-transplant cyclophosphamide) or αβ T-cell/CD19 depletion makes haplo comparable to MUD.
+N: Cord blood: tolerates 4–6/6 (or 4–8/8) match, lower GVHD, slower engraftment (cell dose ≥3 × 10⁷ TNC/kg), higher graft failure and infections.
+N: Donor-specific anti-HLA antibodies (DSA) increase graft failure in mismatched transplants — desensitise or choose another donor.
+N: Donor factors beyond HLA: younger male donors preferred, CMV serostatus matching, ABO (major incompatibility → pure red cell aplasia/delayed RBC engraftment), parity of female donors (GVHD).
+N: Outcomes depend on disease status: CR1 vs CR2 vs active disease; MRD before HSCT strongly predicts relapse in ALL (MRD ≥10⁻⁴ adverse).
+N: FORUM trial: TBI-based conditioning (TBI + etoposide) superior to chemotherapy-only conditioning for ALL in children ≥4 years.
 Q: Which two haploidentical HSCT approaches are most commonly used in paediatrics?
 * TCRαβ/CD19+ depletion and post-transplant cyclophosphamide
 - CD34 selection and ATG only
@@ -111,6 +125,13 @@ E: Mismatched minor antigens can drive both GVHD and GVL.
 
 @T h-mpn | MDS and myeloproliferative disorders | CML and other myeloproliferative neoplasms in children (Pizzo) | hard | Pizzo ch. 17B
 R: CML <5% (~3%) of childhood leukaemia; 1–2 per million <20 y; almost never <4 y; slight male predominance; ionising radiation only known cause (mean 8-year latency after atomic bomb). Normal ABL1 (145 kDa) shuttles between nucleus and cytoplasm. BCR-ABL1: constitutive tyrosine kinase activity, autophosphorylation, cytoplasmic relocation, F-actin binding. In chronic phase colony growth is qualitatively normal — defect is discordant maturation with progenitor expansion. Ph-negative MPN with eosinophilia: PDGFRB t(5;12) (imatinib-responsive), FGFR1 t(8;13), PCM1-JAK2 t(8;9) (JAK inhibitors). Atypical CML (BCR-ABL1−): WBC ≥13,000, ≥10% neutrophil precursors, basophils <2%, dysplasia; trisomy 8, del(20q); CSF3R ~40%, SETBP1 ~25%, JAK2 V617F ~10%. Paediatric CML on long-term TKI: growth deceleration is a key toxicity.
+N: Pediatric CML: higher WBC and splenomegaly at diagnosis than adults; similar BCR–ABL1 biology; TKI growth effects (GH–IGF-1 axis disruption, decreased height SDS especially pre-pubertal) — monitor height and bone health.
+N: Treatment-free remission in children: pilot studies show molecular relapse ~50% after stopping, similar to adults.
+N: Essential thrombocythaemia in children: JAK2/CALR/MPL less common (~25–40%); familial thrombocytosis (MPL S505N, THPO) must be excluded; low thrombosis risk — aspirin selectively; hydroxyurea only for high-risk.
+N: Polycythaemia vera is very rare in children; JAK2 V617F or exon 12.
+N: Myeloproliferative features in infants: transient (Down syndrome TAM, Noonan MPN) vs JMML.
+N: Hereditary thrombocytosis and hereditary erythrocytosis genes: THPO, MPL, JAK2 germline; EPOR, VHL, EGLN1, EPAS1.
+N: Chronic eosinophilic leukaemia/myeloid neoplasms with PDGFRA/PDGFRB fusions — exquisitely imatinib-sensitive; FGFR1 (8p11 myeloproliferative syndrome) poor.
 Q: In which age group is CML almost never diagnosed?
 * Children younger than 4 years
 - Adolescents

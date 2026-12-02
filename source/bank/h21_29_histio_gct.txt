@@ -1,5 +1,12 @@
 @T h-lch | Histiocytic disorders | Advanced LCH biology and trial data (Pizzo) | hard | Pizzo ch. 21
 R: LCH clonality shown in 1994 by non-random X-inactivation; LCH cells are not dysplastic, rarely mitotic, chromosomes intact. BRAF V600E discovered 2010 — associated with treatment failure and LCH-neurodegeneration. Risk organs (risk of death): liver, spleen, bone marrow; lung is no longer high risk (pulmonary + low-risk organs 5-y survival 91% vs 94%). Neonatal LCH: ~60% multisystem, 72% of those with risk-organ involvement; ~50% of "skin-limited" cases are multisystem on staging. Skin-limited: observe; hydroxyurea, methotrexate or thalidomide if persistent. LCH-ND (1–4%): previously thought paraneoplastic (CD8+ T cells, no CD207+ cells) but BRAF V600E+ perivascular cells shown; MRI T2 hyperintensity of dentate nucleus and cerebellar white matter, T1 hyperintense basal ganglia, cerebellar atrophy. Pulmonary LCH in children can recover; adults linked to smoking; HRCT shows cysts/nodules; pneumothorax may be first sign. LCH-III high-risk arms (VBL/Pred/6-MP ± MTX): 6-week response 70%, DI 8%, 5-y OS 87% vs 82%, relapses 25–29% — MTX adds nothing; PFS <50%. LCH-IV randomises 1 vs 2 years ± mercaptopurine.
+N: Origin: MAPK-activated myeloid dendritic cell precursors (misguided myeloid differentiation model); BRAF V600E in circulating CD11c⁺/CD14⁺ cells and CD34⁺ progenitors marks high-risk disease and predicts reactivation.
+N: Cell-free BRAF V600E in plasma correlates with disease extent and response — potential MRD marker.
+N: Histiocyte Society trials: LCH-I (vinblastine vs etoposide equivalent), LCH-II (etoposide addition — no benefit), LCH-III (MTX no benefit; 12 months > 6 months for MS-LR), LCH-IV (ongoing: therapy duration, 6-MP, cytarabine for CNS).
+N: Response at 6 weeks in risk-organ disease predicts survival: non-responders ~30–40% mortality historically.
+N: Salvage: cladribine + high-dose cytarabine (Bernard/Donadieu) — 85% survival in refractory RO+ disease with high toxicity; RIC HSCT for refractory disease.
+N: BRAF/MEK inhibitors: high response including in LCH-ND (stabilisation), but most relapse on discontinuation; combination with chemotherapy under study.
+N: Adult LCH and LCH in older patients may coexist with myeloid neoplasms (clonal haematopoiesis — TET2, ASXL1).
 Q: In 1994, clonality of LCH was first supported by:
 * Non-random X-chromosome inactivation in lesions
 - BRAF V600E sequencing
@@ -45,6 +52,12 @@ E: Skin-limited LCH may regress spontaneously and needs only mild therapy if per
 
 @T h-gct | Extracranial germ cell tumors | Advanced germ cell tumour biology (Pizzo) | hard | Pizzo ch. 29
 R: PGCs appear in the yolk sac by week 4 and migrate via hindgut mesentery to the gonadal ridge by week 5, guided by KIT–KITLG (stem cell factor gradient). KITLG is a strong TGCT GWAS locus; ~40 susceptibility loci; familial TGCT 1.5–2% of adult cases, polygenic. Gonadal dysgenesis 46,XY and 45,X/46,XY: 10–50% GCT risk. Adolescent/adult GCT: 12p overrepresentation universal; i(12p) pathognomonic, cytogenetically visible in 80%; 12p11–p12.1 amplicon (KRAS, CCND2, NANOG, DPPA3); losses of 4, 5, 11, 13, 18, Y; gains 7, 8, 12, X; somatic KIT, KRAS, NRAS mutations. Ovarian immature teratomas: meiotic or mitotic origins; karyotypically abnormal ones recur, normal ones stay disease-free. Malignant ovarian GCT ~75% i(12p). Mediastinal GCT in adolescents: i(12p) and associated haematologic malignancies (e.g., megakaryoblastic). Infant and adolescent GCTs differ in expression and imprinting, though CCLG found 12p gain in >1/3 of children <5.
+N: Two biological classes: type I (prepubertal) — teratoma and yolk sac tumour from early PGCs, no i(12p), gains 1q/12p13/20q and loss 1p/4/6q, often extragonadal (sacrococcygeal) — good prognosis; type II (postpubertal) — i(12p) gain, from germ cell neoplasia in situ (GCNIS), seminoma/dysgerminoma and non-seminoma.
+N: KIT/RAS mutations in seminoma/dysgerminoma; 12p gain contains NANOG, KRAS, CCND2.
+N: Markers by histology: AFP (yolk sac, also embryonal hepatoid), β-hCG (choriocarcinoma, syncytiotrophoblasts in seminoma), LDH (seminoma burden), PLAP; serum miR-371a-3p is a sensitive biomarker (not for teratoma).
+N: MaGIC risk (AGCT1531): standard risk 1 (pediatric stage I non-seminomatous — surveillance), standard risk 2 (stage II–IV <11 years and low-risk ≥11), poor risk (age ≥11 with stage IV ovarian/extragonadal or IGCCC poor) — carboplatin vs cisplatin randomisation (carboplatin non-inferiority in children; adolescents keep BEP).
+N: Bleomycin pulmonary toxicity (avoid in young children — JEb/carboplatin regimens in UK), cisplatin ototoxicity/nephrotoxicity, etoposide secondary AML.
+N: Testicular microlithiasis and cryptorchidism raise risk of type II GCT; orchidopexy before 18 months reduces risk.
 Q: Migration of primordial germ cells to the gonadal ridge is guided by:
 * KIT and its ligand KITLG (stem cell factor)
 - WNT and FZD

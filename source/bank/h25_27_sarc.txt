@@ -1,5 +1,12 @@
 @T h-rms-bio | Rhabdomyosarcoma and soft-tissue sarcomas | Advanced rhabdomyosarcoma biology (Pizzo) | hard | Pizzo ch. 25
 R: Germline TP53 mutations were found in 3 of 13 children <3 y with sporadic RMS (none of 20 older children). Familial predisposition risk among STS families estimated 7–33%. Costello (de novo HRAS): ~10 RMS among ~100 known patients; NF1: 5 of 1025 IRS-IV patients. FGFR4/RAS/PIK3CA pathway is a common targetable axis. Fusion-positive (PAX3/7-FOXO1) tumours have lower mutational burden than fusion-negative; FP tumours frequently amplify MYCN and CDK4; PAX3-FOXO1 upregulates MET, MYOD1, FGFR4, IGF1R and establishes de novo myogenic super-enhancers with MYOG, MYOD and MYCN. RAS (NRAS/KRAS) mutations ~35% of ERMS, associated with high-risk ERMS. Other FN mutations: BCOR, CTNNB1, DICER1, FBXW7, FGFR4, NF1, PIK3CA, TP53. MYOD1 L122R (~10% of ERMS sequenced; spindle/sclerosing) blocks wild-type MYOD1 → poor outcome at any age. Models: Pax3:Foxo1 knock-in in Myf6-expressing cells with Tp53/Cdkn2 loss; Ptch1+/− mice develop RMS (Hedgehog).
+N: Fusion-positive RMS: PAX3/7–FOXO1 act as pioneer transcription factors activating myogenic super-enhancers (MYCN, MYOD1); PAX3–FOXO1 tumours frequently have MYCN/CDK4 amplification.
+N: Fusion-negative RMS: RAS pathway mutations (NRAS, KRAS, HRAS, NF1 ~40%), FGFR4, PIK3CA, CTNNB1, BCOR; TP53 mutations (often germline in young children with anaplasia), MYOD1 L122R.
+N: Embryonal RMS shows 11p15.5 LOH (IGF2 overexpression) — linked to Beckwith–Wiedemann.
+N: Approximately 7% of RMS patients carry germline predisposition (TP53, NF1, HRAS, DICER1); anaplastic embryonal RMS under 3 years strongly suggests Li–Fraumeni.
+N: Myogenin positivity >50% of cells strongly correlates with fusion-positive status.
+N: Circulating tumour DNA and fusion transcripts in marrow/blood are being studied as MRD markers.
+N: Targets in trials: IGF-1R (cixutumumab), mTOR (temsirolimus — ARST1431 no EFS gain), WEE1, FGFR4, MEK/RAS.
 Q: In Pizzo, germline TP53 mutations were found in sporadic RMS mainly in children:
 * Younger than 3 years
 - Older than 10 years
@@ -45,6 +52,12 @@ E: PTCH1 is the SHH receptor; Ptch1+/− mice develop ERMS.
 
 @T h-ewing-bio | Malignant bone tumors | Advanced Ewing sarcoma biology (Pizzo) | hard | Pizzo ch. 27
 R: WHO now uses "Ewing sarcoma" for all former terms (Askin, pPNET, EFT). Lower incidence in African ancestry is not due to EWSR1 SNPs; fewer Alu elements in EWSR1 intron 6 may contribute; GGAA microsatellite polymorphisms near EWSR1-FLI1 targets differ between European and African populations; GWAS risk loci are race-differential. FET-ETS fusions define Ewing sarcoma (EWSR1-FLI1, EWSR1-ERG, rarely FUS-ETS). Ewing-like sarcomas are separate: CIC-DUX4, BCOR-CCNB3, EWSR1-NFATC2, EWSR1-non-ETS. Commonest fusions: EWSR1 exon 7–FLI1 exon 6 (51%) and exon 5 (27%); one-third have exon 8/intron 8 breakpoints with reading frame restored by splicing out exon 8. Minimum transforming: EWSR1 first 82 aa + ETS DNA-binding domain; full transformation requires EWSR1 exons 1–7. EWSR1-FLI1 binds high-affinity ETS sites and GGAA microsatellites (activation optimal at 18–26 repeats, e.g., NR0B1), acting as a pioneer factor; interacts with RHA, CREBBP/EP300, PARP, DNA-PK, AP-1, E2F3. Secondary mutations: STAG2 15–21% (cohesin; aggressive with TP53), CDKN2A 12–14%, TP53 5–9%.
+N: EWSR1–FLI1 is an aberrant transcription factor binding GGAA microsatellites, converting them into neo-enhancers (e.g. NR0B1, NKX2-2) — germline EGR2 GGAA microsatellite length explains ancestry-related risk.
+N: Cell of origin thought to be mesenchymal stem/neural crest-like progenitor; very low mutational burden besides the fusion.
+N: Secondary alterations: STAG2 loss (15–20%; cohesin; associated with TP53 mutation and poor outcome), CDKN2A deletion (~12%), TP53 (~5–7%), chromoplexy-generated fusions.
+N: Ewing-like round cell sarcomas: CIC–DUX4 (adults/adolescents, soft tissue, ETV4/WT1 positive, aggressive), BCOR–CCNB3 (boys, bone/soft tissue, BCOR/SATB2 positive), EWSR1–NFATC2 and FUS–NFATC2 (bone, older), EWSR1–PATZ1.
+N: Detection of fusion in blood/marrow (RT-PCR) and ctDNA (EWSR1 breakpoints) as MRD — prognostic in trials.
+N: Targets: LSD1, PARP (synthetic lethality with EWS–FLI1), IGF-1R (responses but short), CD99, GD2, TK216 (EWS–FLI1 inhibitor).
 Q: Which tumours are now classified by the WHO as "Ewing-like sarcomas" rather than Ewing sarcoma?
 * CIC-DUX4 and BCOR-CCNB3 sarcomas
 - EWSR1-FLI1 tumours of the chest wall

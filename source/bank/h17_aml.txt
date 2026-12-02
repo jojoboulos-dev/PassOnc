@@ -1,5 +1,12 @@
 @T h-aml-bio | Acute myeloid leukemia | Advanced paediatric AML genomics and predisposition (Pizzo) | hard | Pizzo ch. 17A
 R: Pizzo (Bolouri/TARGET): paediatric AML is dominated by structural variants; <40 genes mutated in >2%; DNMT3A/IDH1/IDH2 rare. Paediatric-specific cryptic fusions: CBFA2T3-GLIS2 (infant non-DS AMKL; may be sufficient alone, very poor), NUP98-NSD1, NUP98-KDM5A. Frequencies: CBF leukaemias ~20%, t(15;17) ~12%, KMT2A ~18% (mostly <2 y), other abnormalities ~31%. t(6;9) DEK-NUP214: median age ~13 y, basophilia ~50%, FLT3-ITD ~70%, poor. NPM1: ~20% of normal-karyotype, 2–8% overall, cytoplasmic NPM1 staining, ~30% co-occur with FLT3-ITD. CEBPA: 4–9%, mostly biallelic (N-terminal + bZIP); germline CEBPA familial AML (autosomal dominant) — Auer rods, CD7 expression. GATA2 deficiency/MonoMAC: monocytopenia, B/NK lymphopenia, pulmonary alveolar proteinosis, opportunistic infections, median onset 32 y. SAMD9L: familial monosomy 7. Copy-neutral LOH (acquired UPD) duplicates FLT3-ITD or CEBPA mutations. Alkylator t-MDS/AML >5 y latency with monosomy 7. Pure erythroid leukaemia (2017 WHO): ≥80% erythroid with ≥30% proerythroblasts; former M6a now MDS. Myeloid sarcoma commoner in infants; associated with t(8;21), KMT2A, NPM1.
+N: Pediatric AML (TARGET/AAML1031): ~75% have a fusion; frequent fusions — RUNX1–RUNX1T1, CBFB–MYH11, KMT2A partners (MLLT3/AF9 commonest), NUP98–NSD1, NUP98–KDM5A, CBFA2T3–GLIS2, ETV6–MNX1, DEK–NUP214, RBM15–MKL1, FUS–ERG.
+N: Cryptic fusions (NUP98–NSD1, CBFA2T3–GLIS2) are missed on karyotype — RNA sequencing/targeted assays essential.
+N: Mutations: FLT3-ITD (with NUP98–NSD1 and WT1 → very poor), NPM1 (favourable, older children), CEBPA bZIP in-frame (favourable), KIT (with CBF AML — exon 17 may be adverse), WT1, NRAS/KRAS, GATA2, CBL, MYC-ITD (rare, poor).
+N: CBFA2T3–GLIS2 AML: infants, non-DS AMKL, "RAM" immunophenotype (CD56 bright, CD45 dim, HLA-DR negative), very poor; targets — CD56, FOLR1 CAR-T.
+N: Germline predisposition: GATA2, RUNX1 (familial platelet disorder), CEBPA, DDX41 (adults), ETV6, SAMD9/SAMD9L, Fanconi, telomere genes, ANKRD26; check before donor choice.
+N: Leukaemic stem cell burden (LSC17 score) and CD123 expression correlate with outcome.
+N: Down syndrome: GATA1s (short form lacking N-terminal) + trisomy 21 → TAM; additional cohesin/CTCF/EZH2/JAK mutations → ML-DS.
 Q: Which paediatric-specific cryptic fusion occurs in infant non-Down megakaryoblastic AML and may be sufficient for transformation?
 * CBFA2T3-GLIS2
 - RUNX1-RUNX1T1

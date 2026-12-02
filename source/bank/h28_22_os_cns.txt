@@ -1,5 +1,12 @@
 @T h-os | Malignant bone tumors | Advanced osteosarcoma epidemiology, staging and predisposition (Pizzo) | hard | Pizzo ch. 28
 R: Pizzo: metastases at diagnosis in ~25%; lungs involved in 81–88% of metastatic cases, lung-only in 61–70%; distant bone second commonest (with lung in at least half). CT and MRI equally accurate for local staging; CT better for small mineralised matrix. FDG-PET (head-to-toe) or bone scan for skip lesions/bone metastases; PET more sensitive, less specific. MSTS (Enneking) staging: T1 intracompartmental vs T2 extracompartmental, A low grade vs B high grade, T3 metastatic — most paediatric OS are stage IIB because cortical breach to periosteum = extracompartmental. Incidence rare <5 y, peak at 15 y (13 y girls, 15–17 y boys), falls to 1–2/million, second peak (half magnitude) in 6th–7th decades with Paget disease/prior RT (half have neither). Height association controversial. Rothmund–Thomson (homozygous RECQL4) ~30% OS risk; heterozygous RECQL4 enriched in OS; Werner (WRN) and Bloom (BLM) — DNA helicases. Most patients with somatic RB1 alterations have no history of RB despite RB1's high penetrance.
+N: Osteosarcoma incidence peaks during growth spurt; also a second peak >60 years (Paget, radiation); pediatric OS often arises in the metaphysis of growth plates with highest proliferation.
+N: Germline predisposition in ~18–28% (TP53 most common, RB1, RECQL4, BLM, WRN, MSH2/6, plus DBA ribosomal genes).
+N: Genomics: high structural complexity (chromothripsis/kataegis), TP53 structural rearrangements (intron 1), RB1, CDKN2A, ATRX, DLG2, MYC and CCNE1 amplification; MDM2 amplification in parosteal OS.
+N: Staging: Enneking/MSTS (grade, compartment, metastases) or AJCC; skip metastases in same bone count as metastatic disease; lung metastases in ~15–20% at diagnosis, bone ~5%.
+N: Extraosseous and craniofacial OS: jaw OS (older, local control dominates, lower metastatic risk); RT-associated OS after retinoblastoma or Ewing therapy.
+N: Imaging response (dynamic contrast MRI, PET SUV decline) correlates with histological necrosis.
+N: Lung nodule interpretation: calcified nodules or ≥5 mm/multiple are suspicious; indeterminate small nodules often biopsied/resected.
 Q: In the MSTS (Enneking) staging system, most localised paediatric high-grade osteosarcomas are stage:
 * IIB
 - IA
@@ -45,6 +52,13 @@ E: The adult peak occurs in the 6th–7th decades.
 
 @T h-mb | Central nervous system tumors | Advanced medulloblastoma predisposition and subgroup biology (Pizzo) | hard | Pizzo ch. 22B
 R: Medulloblastoma >60% of CNS embryonal tumours; ~10% of paediatric CNS tumours; M:F 1.6:1. ~5% have germline predisposition (higher in SHH: up to 20%). FAP (APC; Turcot type II) → CTNNB1-wild-type WNT medulloblastoma. Germline PTCH1/SUFU → SHH MB in infancy (<3 y); SUFU → desmoplastic/nodular. Gorlin syndrome (PTCH1, less often SUFU): macrocrania, odontogenic keratocysts, multiple BCCs (in RT fields — avoid RT when possible); MB risk ~2% with PTCH1 vs ~30% with SUFU; Gorlin MB has worse PFS (44% vs >70%) from local recurrence. Li–Fraumeni → SHH MB in older children (TP53-mutant SHH, poor). Germline predisposition overall: 5-y PFS 52%, OS 65%. MRI clues: WNT in cerebellopontine angle/cerebellar peduncle, SHH in cerebellar hemispheres, groups 3/4 midline; group 4 often non-enhancing; MRS taurine high in groups 3/4. MBEN (extensive nodularity) in very young children. WNT/SHH/non-WNT-non-SHH can be distinguished by IHC; primary and metastases retain subgroup.
+N: Consensus subgroups (2012) now subdivided: WNT; SHH α–δ; group 3/4 subtypes I–VIII (methylation); WNT tumours in children have leaky blood–brain barrier → chemosensitive.
+N: Germline predisposition in ~6% of medulloblastoma: APC (WNT, FAP — colon surveillance), PTCH1/SUFU (SHH infants), TP53 (SHH-α), ELP1 (SHH-α, ~15% of SHH children), BRCA2/PALB2 (SHH or group 3/4), GPR161.
+N: SHH-TP53 mutant: chromothripsis, very poor (survival <40%); all SHH patients should have TP53 germline testing (RT remains necessary for cure despite second-cancer risk in Li–Fraumeni).
+N: Group 3: MYC amplification, OTX2 gain, GFI1/GFI1B enhancer hijacking; metastatic infants; worst outcome with MYC amplification and i17q.
+N: Group 4: commonest, KDM6A, PRDM6/SNCAIP enhancer hijacking, i17q, MYCN/CDK6 amplification; chromosome 11 loss and 17 gain favourable subsets.
+N: De-escalation trials for WNT (reduced CSI 18 Gy, reduced chemotherapy) — SJMB12, ACNS1422 and SIOP PNET5 — outcomes of de-escalation are still being assessed.
+N: Craniospinal RT technique: proton therapy reduces vertebral body, cardiac, gonadal and thyroid dose; hearing-sparing IMRT.
 Q: Patients with familial adenomatous polyposis (APC) are predisposed to which medulloblastoma subgroup?
 * WNT (CTNNB1 wild-type)
 - SHH

@@ -1,5 +1,12 @@
 @T h-ewing-tx | Malignant bone tumors | Advanced Ewing sarcoma local therapy and metastatic trials (Pizzo) | hard | Pizzo ch. 27
 R: Example proton plan for pelvic Ewing: 45 Gy to prechemotherapy volume, 55.8 Gy to postchemotherapy volume + 1 cm, boost to residual tumour (~62 Gy); bowel displaced with laparoscopic spacer. Whole-lung irradiation (WLI) 12–18 Gy for lung metastases (derived from IESS-I). Euro-EWING 99 R2Pulm (lung mets): standard chemo + WLI vs BuMel HDT — no significant difference; 3-y EFS ~53%, OS ~68%; WLI more effective than BuMel for poor histologic responders and less toxic → WLI recommended standard. After busulfan, limit spinal cord to 36 Gy (myelopathy reported at 50 Gy to vertebrae). AEWS1221: definitive local therapy to metastatic sites; SBRT 5 × 8 Gy for bone lesions. Irradiating >50% of marrow volume causes significant myelosuppression. Omit dactinomycin and doxorubicin during RT (radiosensitisers); post-busulfan patients have additive lung, cord and gut toxicity.
+N: Local control: surgery and RT give similar local control in most series, but resection allows histological response assessment; definitive RT 55.8 Gy for unresectable (pelvis, spine); post-operative RT 50.4 Gy for close/positive margins or poor response.
+N: Pelvic Ewing: higher local failure; combined surgery + RT used for poor responders.
+N: Histological response (good = <10% viable cells) predicts EFS; poor responders in Euro-EWING 99/EWING 2008 benefited from busulfan-melphalan HDT (R2loc: 3-year EFS 69% vs 57% with VAI).
+N: Lung-only metastases: whole-lung RT (15 Gy <14 years, 18 Gy ≥14 years) after chemotherapy; HDT with busulfan-melphalan did not improve EFS vs whole-lung RT (R2pulm) and is not used together with lung RT (toxicity).
+N: Disseminated bone/marrow metastases: 3-year EFS ~20%; Oberlin-type factors (age >14, bone marrow involvement, >1 bone lesion, large primary).
+N: rEECur trial for relapsed/refractory Ewing: high-dose ifosfamide superior to topotecan/cyclophosphamide, irinotecan/temozolomide and gemcitabine/docetaxel for EFS.
+N: Maintenance and new agents under study: vincristine/irinotecan/temozolomide maintenance, IGF-1R + mTOR, cabozantinib.
 Q: In the Euro-EWING 99 R2Pulm comparison for pulmonary metastatic Ewing sarcoma, whole-lung irradiation versus BuMel:
 * Showed no significant difference overall, with WLI less toxic and better for poor histologic responders
 - Showed BuMel was clearly superior
@@ -38,6 +45,13 @@ E: This matters when treating multiple metastatic bone sites.
 
 @T h-os-tx | Malignant bone tumors | Advanced osteosarcoma chemotherapy trials (Pizzo) | hard | Pizzo ch. 28
 R: OS is ~3% of childhood cancer; randomised trials take >5 years to accrue and ~10 years for follow-up. Rizzoli (Bologna): adding preoperative ifosfamide to cisplatin/doxorubicin/HD-MTX increased good histologic responses but not survival. EOI BO06/80931: giving 2 vs 3 of 6 cisplatin/doxorubicin cycles preoperatively raised good response from 36% to 50% without changing PFS/OS. Lesson: increasing histologic response by changing preoperative therapy does not improve survival; histologic response is prognostic, not a surrogate to optimise. EURAMOS-1: MAPIE for poor responders no benefit, more toxicity; MAP + pegylated interferon-α2b maintenance for good responders no significant benefit. L-MTP-PE (mifamurtide) improved OS (INT-0133) but not EFS; approved in Europe.
+N: MAP: methotrexate 12 g/m² (leucovorin rescue), doxorubicin 75 mg/m² per cycle (cumulative 450 mg/m², dexrazoxane), cisplatin 120 mg/m²; 10 weeks pre-op, 18–20 weeks post-op.
+N: EURAMOS-1 (>2000 patients): poor responders — MAPIE no benefit, more toxicity and second cancers; good responders — MAP + pegylated interferon-α2b no significant benefit; 5-year EFS ~59% overall.
+N: INT-0133: adding ifosfamide to MAP did not help; mifamurtide (MTP-PE) improved OS (78% vs 70%) — approved in Europe, debated in US due to interaction analysis.
+N: Prognostic factors: metastases at diagnosis (strongest), histological response, axial/pelvic site, tumour size, raised ALP/LDH, inadequate margins; age/sex minor.
+N: Pathological fracture does not mandate amputation if good response to neoadjuvant chemotherapy.
+N: Multi-TKIs: regorafenib, cabozantinib, sorafenib ± everolimus prolong PFS in relapse; no curative systemic salvage — surgery is key.
+N: Surface osteosarcomas: parosteal (low grade, MDM2 amplification — wide excision alone), periosteal (intermediate, chemo controversial).
 Q: In the EOI BO06/80931 trial, increasing preoperative chemotherapy raised the good-histologic-response rate from 36% to 50%, which resulted in:
 * No difference in progression-free or overall survival
 - A 20% improvement in OS
