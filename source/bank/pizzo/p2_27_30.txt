@@ -1,0 +1,69 @@
+@T pz2-bone | Malignant bone tumors | Pizzo scan II: Ewing genetics and osteosarcoma biology and staging | hard | Pizzo ch. 27–28
+R: Pizzo, second scan of the bone chapters. EWSR1–FLI1 is the commonest Ewing fusion, and variant fusions join EWSR1 to other ETS genes, such as ERG via t(21;22). The ERG fusion is often cytogenetically cryptic (interstitial or complex rearrangements), so FISH, RT-PCR or NGS is needed. A meta-analysis found 503 genes induced and 293 repressed by EWSR1–FLI1. GWAS have identified several Ewing risk loci (including the EGR2 GGAA microsatellite). Ewing sarcoma may be human-restricted because only humans have GGAA microsatellites placed near critical targets, and deleting them abolishes oncogenic expression. STAG2 loss (with TP53 mutation) marks a poorer subset. CESS 86 and EI-CESS 92 used hyperfractionated RT of 1.6 Gy twice daily with a 10-day break after 22.4 Gy. Allograft fracture occurs in about 20%.
+N: Pizzo osteosarcoma: MRI is the imaging study of choice for the primary (contrast, no radiation); FDG-PET may be more sensitive but less specific for bone metastases; order the chest CT component of PET-CT at diagnostic resolution; COSS (1,276 evaluable patients) linked good histologic response to outcome; Enneking/MSTS surgical staging; IGF1R abundant (mRNA correlates with amplification); HER2 (17q12) CAR-T feasible in phase 1; FOS–JUN (AP1); ALT telomere maintenance common in osteosarcoma; checkpoint inhibitors disappointing; high-dose chemotherapy with stem cell rescue did not help recurrent osteosarcoma; COG biobank of more than 2,000 osteosarcoma patients; mifamurtide not FDA-approved.
+Q: Why is EWSR1–ERG Ewing sarcoma sometimes missed by karyotyping?
+* EWSR1 (22q12) and ERG (21q22) have opposite orientations, so the fusion often needs complex or interstitial rearrangements that are cytogenetically cryptic
+- ERG is on the Y chromosome
+- The fusion is never present in tumour cells
+- It is always a small point mutation
+- Karyotyping cannot see chromosome 22
+E: Molecular confirmation (FISH break-apart, RT-PCR, NGS) is essential.
+Q: What may explain why Ewing sarcoma is largely restricted to humans?
+* Only humans have GGAA microsatellites positioned near critical EWSR1–FLI1 target genes
+- Only humans express FLI1
+- Mice lack EWSR1
+- Human cells lack TP53
+- Only humans have CD99
+E: Deleting these microsatellites in Ewing cell lines abolishes oncogenic target expression.
+Q: Which fractionation did CESS 86 and EI-CESS 92 use for Ewing sarcoma?
+* Hyperfractionated 1.6 Gy twice daily, with a 10-day break after 22.4 Gy
+- Single 8 Gy fraction
+- 2 Gy once daily to 70 Gy
+- Stereotactic 3 × 10 Gy
+- Brachytherapy only
+E: The split-course design reduced toxicity. Later trials returned to conventional 1.8 Gy fractions.
+Q: Which telomere-maintenance mechanism is especially common in osteosarcoma?
+* Alternative lengthening of telomeres (ALT), often with ATRX loss
+- TERT promoter mutation in all cases
+- MYCN-driven TERT expression
+- Telomerase gene amplification
+- No telomere maintenance
+E: Most cancers use telomerase, but a large fraction of osteosarcomas use ALT.
+@T pz2-gct-endo | Extracranial germ cell tumors | Pizzo scan II: GCT management details and endocrine tumours | hard | Pizzo ch. 29–30
+R: Pizzo, second scan of the GCT and endocrine chapters. Sacrococcygeal teratoma is the commonest prepubertal GCT site, and 75% of patients are female. Long-term national studies report bowel and urinary incontinence after SCT surgery. About 20% of testicular tumours present with a hydrocele, and ultrasound separates simple from tumour-associated hydrocele. For stage I seminoma in young adults, active surveillance is the expert-preferred option (relapse 15–20% after orchiectomy). Gonadoblastoma, made of PLAP/OCT4-positive germ cells mixed with sex cord cells, often gives rise to germinoma (dysgenetic gonads). Microscopic yolk sac foci in immature teratoma (30% on central review) did not worsen outcome. Morcellation of ovarian tumours prevents assessment of the capsule. In a trial of 3 cycles of BEP versus 4 of PEb, reduced bleomycin gave inferior EFS and OS. Choriocarcinoma in infants is often accompanied by metastatic choriocarcinoma in the mother (60%).
+N: Pizzo endocrine: TSH-secreting adenomas — high α-subunit:TSH ratio; GEP-NET supportive care with octreotide/lanreotide (antitumour activity, prolong PFS); VIPoma — fasting VIP >75 pg/mL with watery diarrhoea; PHEO = adrenal medulla chromaffin tumour, PGL = extra-adrenal; preoperative α-blockade then β-blockade with an experienced anaesthetist; clonidine suppression and glucagon stimulation not validated in children; metastatic PHEO/PGL may appear ~9 years later (long follow-up); pediatric DTC — Bethesda V/VI → surgery, PTC spreads to neck nodes then lung, FTC haematogenous; parathyroid carcinoma <1% of hyperparathyroidism (CDC73/parafibromin); ACC — mitotane, EDP, gemcitabine/capecitabine salvage.
+Q: What is the sex ratio of sacrococcygeal teratoma?
+* About 75% female
+- About 75% male
+- Equal
+- Almost exclusively male
+- About 95% female
+E: SCT is the commonest prepubertal GCT site. Late recurrence (often YST) needs AFP monitoring, and long-term bowel and bladder dysfunction is reported.
+Q: In the 3BEP versus 4PEb trial, what was the effect of reducing bleomycin?
+* EFS and OS were significantly inferior with reduced bleomycin
+- Equal outcomes with less lung toxicity
+- Better outcomes with 4PEb
+- No difference in EFS but worse toxicity
+- The trial stopped for cardiotoxicity
+E: Bleomycin contributes meaningfully to cure in GCT, despite its pulmonary risk.
+Q: What is the significance of microscopic yolk sac foci in immature teratoma?
+* Found in about 30% on central review, without adverse impact on outcome in the pediatric series
+- They always require 6 cycles of BEP
+- They mean the diagnosis is choriocarcinoma
+- They predict 100% relapse
+- They are never found in children
+E: This supports surgery and observation for many pediatric immature teratomas.
+Q: Which test result helps diagnose a TSH-secreting pituitary adenoma?
+* A high ratio of α-subunit to TSH
+- Suppressed TSH with high T4
+- Low prolactin
+- High calcitonin
+- Low IGF-1
+E: Inappropriately normal or high TSH with high T4/T3 points to a TSH-oma rather than thyroid disease.
+Q: Why do PHEO/PGL patients need prolonged follow-up even after apparently curative surgery?
+* Metastases can be confirmed on average about 9 years after diagnosis
+- Recurrence always occurs within 1 month
+- Surgery never removes the tumour
+- Malignancy is defined at surgery only
+- Catecholamines rise permanently after surgery
+E: Malignancy is defined by metastasis to sites lacking chromaffin tissue. SDHB carriers are at the highest risk.
