@@ -1,0 +1,46 @@
+@T hz-basics | Advanced genomics across paediatric cancers | Pizzo gap-fill: epidemiology, predisposition, cancer biology, cell therapy and surgery | hard | Pizzo ch. 1–4, 11, 15
+R: Pizzo second pass on the general chapters. Hispanic children have about 20% higher ALL incidence than white children, rising to 80% higher in adolescence. Childhood cancer incidence is rising worldwide except in sub-Saharan Africa. COG's Childhood Cancer Research Network registered more than 52,000 cases from over 200 centres between 2007 and 2018. Pregnancies from assisted reproduction carry a higher risk of BWS, and 4 of 16 hepatoblastoma patients conceived by ART had BWS. Infants with aniridia need array CGH to see whether the PAX6 deletion extends to WT1 (WAGR). Ataxia-telangiectasia cells are hypersensitive to ionising radiation. NF1 guidelines on MRI surveillance for OPG remain debated, and 15–20% of children with NF1 develop OPG.
+N: Pizzo biology: CDKN2A encodes p16INK4A (CDK4/6 inhibitor) and, in an alternative reading frame, p14/p19ARF (MDM2 inhibitor); H3K27M inhibits PRC2/EZH2 → global loss of H3K27me3; SS18–SSX incorporates into SWI/SNF, evicting PRC1; p53 responds to hypoxia, oxidative stress, nucleotide depletion and starvation; RAS-MAPK, PI3K-AKT-mTOR, MYC and WNT pathways all upregulate translation via eIF4F; methylation profiling defines AML subsets; whole-genome AML sequencing found FLT3/NPM1 plus novel drivers.
+N: Pizzo cell therapy/surgery: CMV proteins pp65/IE1 reported in 80–100% of GBM (contentious) — target for CMV-specific T cells; third-party virus-specific T cells chosen by shared HLA alleles; TIL activity correlates with telomere length and CD27; costimulation tiers — CD80/CD86 via CD28 (first tier) vs 4-1BB, OX40, CD40 ligands (second tier, proliferation); AHEP0731 — percutaneous image-guided biopsy had fewest complications; ICG fluorescence helps find pulmonary metastases in HB/sarcoma via MIS; COG observation-only trial for small low-stage adrenal masses in infants (high stage 1, 7% rupture).
+Q: How does the excess ALL incidence in Hispanic children change with age?
+* About 20% higher in childhood, rising to about 80% higher in adolescence
+- Higher only in infancy
+- Equal to white children at all ages
+- Lower than white children
+- About 200% higher in infancy
+E: The excess tracks Native American ancestry and risk alleles such as GATA3 and ARID5B.
+Q: Why should an infant with aniridia have array CGH?
+* To determine whether the PAX6 deletion extends to WT1 (WAGR), which indicates Wilms tumour risk
+- To diagnose retinoblastoma
+- To screen for Fanconi anaemia
+- To detect MYCN amplification
+- To find BWS methylation changes
+E: WT1 deletion carries a high Wilms risk, so these children need renal ultrasound surveillance.
+Q: What dual products does CDKN2A encode?
+* p16INK4A (CDK4/6 inhibitor) and, via an alternative reading frame, p14/p19ARF (MDM2 inhibitor)
+- p53 and MDM2
+- RB1 and E2F1
+- p21 and p27
+- Cyclin D1 and CDK4
+E: A single 9p21 deletion therefore disables both the RB and p53 pathways.
+Q: How does the H3K27M mutation alter chromatin?
+* It inhibits PRC2/EZH2, causing global loss of H3K27 trimethylation
+- It increases H3K27me3 globally
+- It activates DNMT3A
+- It deletes SMARCB1
+- It blocks histone acetylation by EP300
+E: H3K27M defines diffuse midline glioma, H3 K27-altered (DIPG).
+Q: Which assisted-reproduction association does Pizzo describe?
+* Increased BWS risk, with 4 of 16 hepatoblastoma patients conceived by ART having BWS
+- Increased retinoblastoma in all IVF children
+- Decreased Wilms risk
+- No association with imprinting disorders
+- Increased Down syndrome only
+E: ART is linked to imprinting disorders (BWS from IC2 loss of methylation), which carry embryonal tumour risks.
+Q: In COG AHEP0731, which biopsy approach had the fewest complications?
+* Percutaneous image-guided biopsy
+- Open wedge biopsy
+- Laparoscopic biopsy
+- Fine-needle aspiration only
+- Excisional biopsy
+E: Core needle biopsy gives enough tissue for histology and biology with less morbidity.
