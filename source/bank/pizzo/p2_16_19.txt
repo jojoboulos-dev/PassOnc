@@ -1,0 +1,108 @@
+@T pz2-all | Acute lymphoblastic leukemia | Pizzo scan II: ALL risk factors, CNS therapy and relapse | hard | Pizzo ch. 16
+R: Pizzo, second scan of the ALL chapter. Children with ataxia-telangiectasia are at increased risk of T-ALL, so A-T should be considered in a child with T-ALL and suggestive features (and needs reduced-intensity therapy). Above 100 cGy, the leukaemia risk among atomic-bomb survivors rose linearly with dose. HTLV-I and II are retroviruses linked to adult T-cell and hairy cell leukaemia. A traumatic diagnostic LP can seed blasts into the CSF and predicts a worse outcome, so the first LP should be done by an experienced operator, often under sedation with platelets above a safe threshold. Fewer than 10% of patients now receive cranial RT. Hypereosinophilia can precede ALL by months.
+N: Pizzo: DNA index — diploid/pseudodiploid = 1.0, high hyperdiploid ≥1.16; T-ALL mostly diploid/pseudodiploid; IT MTX alone or IT triple (cytarabine, hydrocortisone, MTX); children <10 years at higher risk of IQ/processing-speed deficits regardless of MTX dose or steroid; ALL vs lymphoblastic lymphoma distinguished by marrow blast % (≥25% = leukaemia); omitting testicular RT gave similar 5-year OS (73–77%), so salvage works; 6-MP metabolites — 6-TGN (myelosuppression) vs 6-MMP (hepatotoxicity); old prognostic factors (organomegaly, mediastinal mass, Hb, platelets) have been superseded by genetics and MRD.
+Q: A child with T-ALL has telangiectasias and ataxia. Why does this matter?
+* Ataxia-telangiectasia predisposes to T-ALL and requires reduced-intensity therapy (radiation and alkylator sensitivity)
+- It indicates CNS leukaemia
+- It suggests Down syndrome
+- It is caused by vincristine toxicity
+- It excludes T-ALL
+E: ATM deficiency causes hypersensitivity to radiation and DNA damage, so standard therapy is very toxic.
+Q: Why should the diagnostic lumbar puncture in ALL be done by an experienced operator?
+* A traumatic LP with circulating blasts can seed the CSF and predicts poorer outcome
+- It is the only route for MRD testing
+- LP causes tumour lysis
+- Traumatic LP prevents IT chemotherapy forever
+- LP must be done before marrow examination
+E: Correct coagulopathy and thrombocytopenia first and consider sedation. Give IT chemotherapy at the first LP.
+Q: What DNA index corresponds to normal diploid or pseudodiploid leukaemic cells?
+* 1.0
+- 0.5
+- 1.16 or more
+- 2.0
+- 1.5
+E: A DNA index ≥1.16 indicates high hyperdiploidy, which is favourable.
+Q: Which 6-mercaptopurine metabolite is associated with hepatotoxicity rather than myelosuppression?
+* 6-methylmercaptopurine (6-MMP)
+- 6-thioguanine nucleotides (6-TGN)
+- Thiouric acid
+- 6-thioinosine monophosphate
+- Thioguanosine triphosphate
+E: High TPMT activity shunts toward 6-MMP (hepatotoxic), and low activity toward 6-TGN (myelotoxic).
+Q: What proportion of newly diagnosed ALL patients now receive cranial radiotherapy?
+* Fewer than 10%
+- About 50%
+- About 30%
+- About 90%
+- None at all
+E: CRT has been replaced by intensified IT and systemic therapy. It is reserved for selected CNS3 or relapsed disease in some protocols.
+@T pz2-aml-mpn | Acute myeloid leukemia | Pizzo scan II: AML genetics, CNS and MPN details | hard | Pizzo ch. 17A–17B
+R: Pizzo, second scan of the AML and MPN chapters. KMT2A (11q23) has more than 20 AML partners. t(9;11) (KMT2A–MLLT3/AF9) is a distinct WHO entity, and KMT2A translocations dominate in infants. Cryptic pediatric fusions include NUP98–NSD1, NUP98–KDM5A and CBFA2T3–GLIS2, plus RBM15–MKL1 t(1;22) in infant AMKL. In inv(3)/t(3;3), RPN1 (3q21) acts as an enhancer driving EVI1/MECOM (3q26). AMKL blasts stain for CD61 and CD42b, which are more sensitive than factor VIIIR. DIC can occur outside APL through release of procoagulants from blasts. Because of falling EFS, COG adopted triple IT therapy from 2019, and CNS-positive patients get 4–6 IT doses. TBI has not been studied prospectively in AML. In the NCI cohort, AML occurred in FA and DC patients but in none of 17 SDS patients.
+N: Pizzo MPN: CML distinguished by disproportionate granulocytic involvement and Ph/BCR-ABL1 (P210); additional clonal changes at progression +Ph, +8, +19, i(17q); ponatinib accelerated approval 2012 for resistant CML; iBFM/COG guidelines for TKI endocrinopathies (growth failure, bone); most patients with molecular relapse after stopping TKI remain TKI-sensitive.
+N: JMML: 90% have a RAS-pathway lesion; DNA methylation (Illumina 450K) defines high-methylation poor-prognosis group — azacitidine tested (EWOG-MDS); relapse after HSCT — rapid withdrawal of immunosuppression may help; blast transformation can be B, T or stem-cell type; pediatric ET — hydroxyurea 50–75 mg/kg/day, antiplatelets, apheresis, anagrelide; HSCT for thrombosis or AML transformation.
+Q: Which fusion is characteristic of infant acute megakaryoblastic leukaemia without Down syndrome?
+* RBM15–MKL1, t(1;22)
+- PML–RARA, t(15;17)
+- RUNX1–RUNX1T1, t(8;21)
+- BCR–ABL1, t(9;22)
+- CBFB–MYH11, inv(16)
+E: CBFA2T3–GLIS2 is another (poor-prognosis) cryptic AMKL fusion. CD61 and CD42b are the sensitive markers.
+Q: In inv(3)/t(3;3) AML, what drives EVI1 (MECOM) overexpression?
+* Repositioning of the RPN1/GATA2 enhancer at 3q21 next to EVI1 at 3q26
+- EVI1 point mutation
+- EVI1 deletion
+- EVI1 fusion with BCR
+- Promoter hypomethylation only
+E: Enhancer hijacking activates EVI1, which carries a very poor prognosis.
+Q: Why did COG adopt triple intrathecal chemotherapy in AML from 2019?
+* Because of decreased EFS observed in recent COG data
+- Because cytarabine was unavailable
+- Because CNS relapse was zero
+- To replace cranial RT
+- Because of new FDA labelling
+E: Approaches differ (IT cytarabine for all, versus risk-based). CNS-positive patients receive 4–6 IT doses.
+Q: Which clonal changes accompany progression of CML to accelerated or blast phase?
+* Additional Ph, +8, +19 and i(17q)
+- Loss of the Ph chromosome
+- t(15;17)
+- Monosomy 21
+- inv(16)
+E: These are "major route" abnormalities and indicate clonal evolution.
+Q: What does Pizzo report about pediatric patients who relapse molecularly after stopping TKIs?
+* Most remain TKI-sensitive on re-treatment
+- Most progress to blast phase
+- They become T315I-positive in all cases
+- They need immediate HSCT
+- They never respond again
+E: This is why discontinuation trials are considered relatively safe, though pediatric experience is limited.
+@T pz2-lymph | Non-Hodgkin lymphoma | Pizzo scan II: NHL emergencies, relapse and follicular lymphoma | hard | Pizzo ch. 19
+R: Pizzo, second scan of the NHL chapter. Emergencies before diagnosis include SVC/IVC obstruction, airway obstruction, cord compression, TLS (especially BL and LBL), pleural or pericardial effusions and intestinal obstruction or intussusception. MYC deregulation is present in all Burkitt lymphoma, and more than half also carry additional cytogenetic changes. Mature B-NHL is now one of the most curable pediatric cancers, but salvage after relapse stays below 20%. Relapsed LBL has an OS below 30%, and autologous transplant does not succeed. ALCL usually involves 5q35 (NPM–ALK), and variant translocations show cytoplasmic-only ALK staining.
+N: Pizzo: pediatric-type follicular lymphoma usually lacks BCL2 overexpression and t(14;18) (adult FL almost always has cytogenetic abnormalities and BCL2); pediatric nodal MZL has monocytoid cells; PMBL hard to separate from HL/DLBCL on small mediastinal biopsies; pediatric mature B-NHL is highly proliferative; NHL in children behaves systemically (haematological dissemination) unlike HL.
+Q: What is the salvage rate for children with relapsed mature B-NHL according to Pizzo?
+* Below 20%
+- About 80%
+- About 50%
+- 100% with rituximab
+- About 60%
+E: Frontline cure exceeds 90%, but relapse is rarely salvageable, so palliation is a reasonable option.
+Q: In ALCL with a variant (non-NPM) ALK translocation, how does the ALK stain look?
+* Cytoplasmic-only staining (no nuclear staining)
+- Nuclear and cytoplasmic staining
+- Negative
+- Membranous CD20 pattern
+- Nucleolar only
+E: The NPM–ALK t(2;5) gives nuclear plus cytoplasmic staining because NPM shuttles to the nucleus.
+Q: How does pediatric-type follicular lymphoma differ from adult FL?
+* It usually lacks BCL2 overexpression and t(14;18)
+- It always has t(14;18)
+- It is always disseminated
+- It transforms in most cases
+- It expresses CD30
+E: It is typically localised (head and neck, testis) with an excellent prognosis, often after excision alone.
+Q: What OS does Pizzo quote for relapsed lymphoblastic lymphoma?
+* Less than 30%
+- About 90%
+- About 60%
+- Under 1%
+- About 75%
+E: Allogeneic HSCT after re-induction is the main option, as autologous HSCT fails.

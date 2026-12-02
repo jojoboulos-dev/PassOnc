@@ -24,4 +24,5 @@ for s in re.split(r'(?<=[.;])\s+(?=[A-Z])',t):
     if cov<thr and yld>=1: out.append((yld,cov,s))
 out.sort(key=lambda x:(-x[0],x[1]))
 print('flagged',len(out))
-for y,cov,s in out[:n]: print(f'[{y}|{cov:.2f}] {s[:260]}')
+st=int(sys.argv[4]) if len(sys.argv)>4 else 0
+for y,cov,s in out[st:n]: print(f'[{y}|{cov:.2f}] {s[:260]}')

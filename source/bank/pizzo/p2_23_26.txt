@@ -1,0 +1,77 @@
+@T pz2-nb-wt | Neuroblastoma | Pizzo scan II: neuroblastoma drivers and observation; Wilms surgery and RT | hard | Pizzo ch. 23–24
+R: Pizzo, second scan of the neuroblastoma and Wilms chapters. Loss-of-function ARID1A (1p35.3) or ARID1B mutations carry an exceptionally poor outcome. MYCN amplification appears as double minutes or homogeneously staining regions. Native ALK protein is on the surface of most neuroblastomas but absent from normal tissue, which makes it a target for antibodies and CAR-T. About 5–10% of tumours neither produce catecholamines nor take up MIBG. In a German trial, 93 asymptomatic infants with MYCN non-amplified localised tumours were observed without therapy, with 3-year OS of 99%: 42% of tumours grew and 11% were unchanged, and most of the rest regressed. Without MYCN amplification, most unresected L2/stage 3 tumours with favourable histology do well.
+N: Pizzo Wilms: hypertension in >25% from renin; complete abdominal exploration (liver, peritoneum, renal vein, IVC); caval/atrial thrombus extension = stage III, not IV; abdominal RT within 14 days of surgery; whole-lung field to bottom of T12; whole-lung IMRT dosimetric advantages; CT and MRI equivalent for nodes/capsule (MRI finds more tiny contralateral lesions <1 cm); SIOP 2001 MIS series (24 patients) comparable to open; cystic partially differentiated nephroblastoma — septa only, no solid nodules; rhabdoid named for acidophilic rhabdoid-like cytoplasm; regimen RTK not better for MRT; miRNA-processing genes (DROSHA, DGCR8, DICER1) and SIX1/2 mutations in WT (TARGET).
+Q: Which mutations does Pizzo associate with exceptionally poor outcome in neuroblastoma?
+* Loss-of-function ARID1A or ARID1B mutations
+- ATRX deletions only in infants
+- PHOX2B germline variants
+- ALK F1174L in all cases
+- LIN28B polymorphisms
+E: ARID1A maps to 1p35.3 and is often biallelically inactivated via 1p deletion plus mutation.
+Q: What happened to 93 asymptomatic infants with localised MYCN non-amplified neuroblastoma who were observed without therapy (German trial)?
+* 3-year OS was 99%; many tumours regressed, though 42% grew
+- Most died of progression
+- All needed chemotherapy
+- 3-year OS was 50%
+- All tumours became MYCN-amplified
+E: Observation is safe for selected infants, and growth alone did not mean poor outcome.
+Q: How is intracaval tumour thrombus extending into the right atrium staged in Wilms tumour?
+* Stage III (not stage IV), despite being outside the abdomen
+- Stage IV
+- Stage V
+- Stage I if completely resected
+- Stage II
+E: Contiguous intravascular extension is not haematogenous metastasis. The thrombus is removed piecemeal or en bloc.
+Q: How soon after nephrectomy should abdominal RT be delivered in COG Wilms protocols?
+* No later than 14 days after surgery
+- Within 24 hours
+- After 3 months of chemotherapy
+- At least 6 weeks after surgery
+- Only after lung RT
+E: Delayed flank RT is associated with higher abdominal relapse.
+Q: What fraction of Wilms tumour patients are hypertensive at presentation?
+* Over 25%, due to renin secretion
+- About 1%
+- About 75%
+- None
+- About 50%, due to catecholamines
+E: Hypertension usually resolves after nephrectomy. Catecholamine-driven hypertension suggests neuroblastoma.
+@T pz2-sarcoma | Rhabdomyosarcoma and soft-tissue sarcomas | Pizzo scan II: RMS trial history and NRSTS entities | hard | Pizzo ch. 25–26
+R: Pizzo, second scan of the RMS and NRSTS chapters. Outcomes improved from IRS-III to IRS-IV but have not improved further since IRS-IV ended in 1997. IRS-IV randomised VAC versus VAI versus VIE (all equivalent) and conventional versus hyperfractionated RT. D9602 treated low-risk RMS with VA or VAC for 44 weeks. ARST0121 and ARST0921 suggested that less intensive treatment can be equally effective. Postrelapse survival was analysed in 605 children from IRS-III and IV. CWS-2007-HR explored low-dose maintenance, and the EpSSG RMS 2005 trial showed a benefit for maintenance with vinorelbine and cyclophosphamide. Fusion-negative ERMS shows LOH at 11p15 with paternal disomy and biallelic IGF2 expression. Ptch1-heterozygous mice develop RMS, which links Gorlin syndrome to RMS.
+N: Pizzo: 67 SMNs in IRS cohorts (1972–1997); etoposide-related AML concern not substantiated; irinotecan active alone or with vincristine; PAX7-FOXO1 prognostic advantage unproven; PD-L1 expression reported variably.
+N: NRSTS: ASPS — thigh commonest, mimics vascular malformation, PAS-positive diastase-resistant crystals; MPNST from nerve trunks (sciatic, brachial/sacral plexus) can be painful; DSRCT responds to chemo but outcome very poor (polyphenotypic: keratin, desmin, WT1 C-terminus); IMT — spindle cells with plasma cells, lymphocytes, eosinophils, ALK fusions; COG ARST1321 (2014) — chemoradiation ± pazopanib; EpSSG NRSTS 2005 had separate synovial sarcoma and adult-type STS arms; eribulin phase III in liposarcoma/leiomyosarcoma; preoperative RT favoured in children to reduce dose/volume.
+Q: Since which IRS study has RMS event-free survival not improved?
+* IRS-IV (completed 1997)
+- IRS-I (1978)
+- D9803 (2005)
+- ARST0531 (2013)
+- It improves with every study
+E: IRS-IV showed VAC, VAI and VIE to be equivalent. Later trials focused on reducing therapy or adding maintenance.
+Q: What molecular change is typical of fusion-negative (embryonal) RMS at 11p15?
+* LOH with paternal disomy, leading to biallelic IGF2 expression
+- MYCN amplification
+- PAX3–FOXO1 fusion
+- Maternal duplication silencing IGF2
+- 11p15 amplification of HRAS only
+E: IGF2 is paternally expressed (imprinted), so paternal disomy doubles its expression.
+Q: Which mouse model linked the hedgehog pathway and Gorlin syndrome to RMS?
+* Ptch1-heterozygous knockout mice, which develop RMS at high frequency
+- Nf1 knockout mice
+- Trp53 knock-in mice only
+- Myod-null mice
+- Rb1 conditional mice
+E: Germline PTCH1 mutation (Gorlin) predisposes to medulloblastoma, BCC and, rarely, RMS.
+Q: What is characteristic on staining in alveolar soft-part sarcoma?
+* PAS-positive, diastase-resistant rod-like or rhomboid cytoplasmic crystals
+- Schiller–Duval bodies
+- Homer Wright rosettes
+- Birbeck granules
+- Psammoma bodies
+E: ASPS (ASPSCR1–TFE3) favours the thigh and can mimic a vascular malformation.
+Q: Which immunostain pattern fits desmoplastic small round cell tumour?
+* Polyphenotypic: cytokeratin, desmin (dot-like) and WT1 C-terminus
+- CD99 only
+- Myogenin strongly positive
+- S100 and HMB-45
+- CD45 positive
+E: DSRCT (EWSR1–WT1) responds to sarcoma chemotherapy, but outcome remains very poor despite multimodal therapy.
