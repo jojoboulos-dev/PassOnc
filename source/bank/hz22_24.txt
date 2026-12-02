@@ -1,0 +1,116 @@
+@T hz-cns | Central nervous system tumors | Pizzo gap-fill: CNS imaging, glioma/ependymoma trials and rare embryonal tumours | hard | Pizzo ch. 22A–B
+R: Pizzo second pass on CNS tumours. Routine brain MRI combines DWI/DTI, blood-sensitive sequences (GRE T2*/SWI) and 2D T1 FSE plus 3D T1 SPGR after contrast. DWI is more sensitive than contrast MRI for non-enhancing leptomeningeal recurrence. Perfusion imaging can use non-contrast ASL or contrast-based DSC/DCE. On MRS, lactate is more prominent in malignant than in low-grade gliomas. DIPG shows high ADC and low fractional anisotropy at presentation, and ADC falls after RT. Pilocytic astrocytoma makes up 15–20% of pediatric CNS tumours. NF1-associated OPG involves homozygous NF1 inactivation, whereas sporadic OPG involves other MAPK lesions.
+N: Pizzo: ACNS0121 — 61% 5-year EFS for classic supratentorial ependymoma after GTR without adjuvant therapy; chemotherapy has no demonstrated role in recurrent ependymoma; COG A9952 (401 children with progressive LGG) — Pizzo quotes 5-year rates of 57% (non-NF1) and 61% (NF1) for CV vs 58% for TPCV, both delaying RT (differs from the primary publication [Ater, JCO 2012]: 5-year EFS in non-NF1 39% CV vs 52% TPCV, OS ~86–87%); ACNS0126 — temozolomide with/after RT for HGG/DIPG did not improve on historical outcome.
+N: Embryonal/pineal: ETMR mostly C19MC-amplified (10–20% lack it — some DICER1-altered); LIN28A drives ETMR via insulin/mTOR; 20–30% metastatic at diagnosis (Rare Brain Tumor Consortium, n = 160); germline DICER1 and DNA damage response genes (TP53) reported; ATRT/rhabdoid predisposition — abdominal ultrasound for renal rhabdoid; pineoblastoma subgroups include KBTBD4-mutant and miRNA-processing (DICER1/DROSHA/DGCR8); CCG-99701 — 36 Gy CSI with concurrent carboplatin for pineoblastoma ≥3 years.
+N: Germ cell tumours are <4% of intracranial tumours in the US vs up to 15% of pediatric brain tumours in East Asia; GCTs are up to 75% of pineal neoplasms; NGGCT standard is CSI plus chemotherapy; PPTID median age 33 years; papillary tumour of pineal region (PTPR) is a distinct methylation class (SPDEF, KRT18, RFX3).
+Q: Which MRI technique is more sensitive than post-contrast imaging for non-enhancing leptomeningeal recurrence?
+* Diffusion-weighted imaging (DWI/DTI)
+- T1 without contrast
+- MR angiography
+- Arterial spin labelling
+- MR spectroscopy for lactate
+E: Pizzo notes that DWI improves detection of non-enhancing leptomeningeal disease. Diffusion also helps grade tumours and assess response.
+Q: In COG ACNS0121, what 5-year EFS was achieved for classic supratentorial ependymoma after gross total resection without adjuvant therapy?
+* About 61%
+- About 95%
+- About 20%
+- About 85%
+- About 40%
+E: Observation after GTR was feasible for selected supratentorial classic ependymomas, but many relapsed.
+Q: What was the main conclusion of COG A9952 (CV versus TPCV for progressive LGG)?
+* Both regimens controlled LGG and delayed radiotherapy; TPCV had a modestly better EFS in non-NF1 patients but carries alkylator toxicity
+- CV was clearly superior in EFS and OS
+- Neither regimen had any activity
+- TPCV was superior in NF1 patients and is preferred for them
+- RT was found to be better than both
+E: The primary publication reported 5-year EFS of 39% (CV) versus 52% (TPCV) in non-NF1 patients, with similar OS. Pizzo's quoted rates differ, which the note flags. CV stays first choice, especially in NF1, because of TPCV's leukaemogenic and gonadal toxicity.
+Q: Which DIPG diffusion pattern is seen at presentation?
+* Increased ADC and reduced fractional anisotropy
+- Restricted diffusion with low ADC
+- Normal ADC and high FA
+- No diffusion change until progression
+- Low ADC with haemorrhage
+E: ADC falls after RT begins. These metrics are explored as response biomarkers.
+Q: About what proportion of ETMRs are metastatic at diagnosis (Rare Brain Tumor Consortium)?
+* 20–30%
+- Under 5%
+- About 60%
+- About 90%
+- Exactly 50%
+E: ETMR is a C19MC-amplified (or DICER1-altered) embryonal tumour of infants with a poor prognosis.
+Q: How common are intracranial germ cell tumours in East Asia compared with the US?
+* Up to 15% of pediatric brain tumours versus under 4% of intracranial tumours in the US
+- Equal frequency
+- Rarer in East Asia
+- Only seen in adults in East Asia
+- About 50% of pediatric brain tumours in East Asia
+E: GCTs make up up to 75% of pineal neoplasms.
+Q: What should be added to the work-up of a young child with ATRT?
+* Abdominal ultrasound for a synchronous renal rhabdoid tumour (rhabdoid predisposition syndrome)
+- Bone marrow aspirate in all cases
+- Testicular ultrasound
+- Echocardiogram only
+- Chest CT for lung metastases
+E: Germline SMARCB1 (or SMARCA4) alterations cause multifocal rhabdoid tumours. Spine MRI and CSF cytology are also needed.
+@T hz-nb | Neuroblastoma | Pizzo gap-fill: neuroblastoma genomics, OMAS and immunotherapy | hard | Pizzo ch. 23
+R: Pizzo second pass on neuroblastoma. About 75% of primaries are abdominal, and adrenal primaries are commoner in children (40%) than in infants (25%). TERT is a MYCN target, so MYCN-amplified tumours also express TERT highly, and TERT rearrangements are another route to telomere maintenance. Chromothripsis is seen in ~20% of high-risk tumours. CHK1 and WEE1 are highly expressed in MYCN-amplified tumours and are therapeutic targets. Circulating tumour DNA is readily detectable, especially in metastatic disease. In stage 2B disease, hyperdiploid tumours had an EFS/OS of 89%/99%, versus 75%/84% for diploid tumours.
+N: Pizzo: OMAS — full work-up with ¹²³I-MIBG and high-resolution cross-sectional imaging; randomised trial: IVIG added to prednisone and risk-adapted chemo improved neurological response; dinutuximab long-term follow-up showed fewer late relapses; GD2-directed immunotherapy and ALK inhibitors tested in induction (COG); INRGSS L2 may involve contiguous compartments on one side; INPC uses stroma, differentiation, MKI and age.
+Q: Why do MYCN-amplified neuroblastomas usually express TERT highly?
+* TERT is a transcriptional target of MYCN
+- They always carry TERT promoter mutations
+- They have ATRX deletions
+- TERT is amplified with MYCN on 2p
+- They lack telomeres
+E: Telomere maintenance runs via MYCN-driven TERT, TERT rearrangement, or ATRX loss (ALT), and is a defining feature of high-risk disease.
+Q: In the randomised OMAS trial, what was the effect of adding IVIG to prednisone and risk-adapted chemotherapy?
+* Improved neurological response rate
+- No benefit
+- Worse tumour outcome
+- Increased relapse
+- Benefit only in MYCN-amplified tumours
+E: IVIG plus steroids (± rituximab) is standard for neuroblastoma-associated OMAS.
+Q: Which kinases are highly expressed in MYCN-amplified neuroblastoma and are therapeutic targets?
+* CHK1 and WEE1
+- BTK and SYK
+- FLT3 and KIT
+- BRAF and MEK only
+- JAK2 and TYK2
+E: Replication stress from MYCN makes tumours dependent on checkpoint kinases.
+Q: How often is chromothripsis found in high-risk neuroblastoma?
+* About 20%
+- About 1%
+- About 60%
+- About 90%
+- Never
+E: Chromothripsis is massive rearrangement of a chromosomal region in a single event, and it is associated with poor outcome.
+@T hz-renal | Renal tumors | Pizzo gap-fill: Wilms genetics, imaging and non-Wilms pathology | hard | Pizzo ch. 24
+R: Pizzo second pass on renal tumours. Wilms tumours are initiated by changes at imprinting centre 1 (IC1, IGF2/H19). Loss of imprinting leads to biallelic expression of IGF2, an embryonal growth factor. BWS arises from aberrations in IC1 or IC2 at 11p15. A single WT1 mutation causes the Denys–Drash genitourinary phenotype, but tumour formation needs biallelic loss. 1q gain is present in ~30%, correlates with 1p/16q LOH and is more useful clinically. Gadolinium should be avoided when GFR is <60 mL/min/1.73 m² (risk of nephrogenic systemic fibrosis).
+N: Pizzo: COG recommends upfront nephrectomy, SIOP preoperative chemo; COG does not recommend nephron-sparing surgery for unilateral WT except syndromic/bilateral-risk cases; 45–65% of lung lesions resolve with chemo; pain in ~40% (poorly correlated with rupture); peritoneal "soiling" = any biopsy, preoperative rupture, intraoperative spill; IVC thrombus removed piecemeal; CCSK histology diverse (sclerosing, myxoid, epithelioid, cellular); a fibrous pseudocapsule favours WT over infiltrative CMN, CCSK, MRT and lymphoma; translocation RCC shows TFE3/TFEB IHC.
+Q: What is the significance of 1q gain in favourable-histology Wilms tumour, per Pizzo?
+* Present in ~30%, correlated with 1p/16q LOH, and more clinically relevant because of its prevalence
+- Present in 1%, so it is irrelevant
+- Protective marker
+- Found only in anaplastic tumours
+- Seen only in bilateral tumours
+E: 1q gain is now used in COG risk stratification (AREN1921/AREN2231).
+Q: Which gross feature helps distinguish Wilms tumour from CMN, CCSK, rhabdoid tumour and renal lymphoma?
+* A fibrous pseudocapsule (the others have infiltrative borders)
+- Haemorrhagic necrosis
+- Calcification
+- Cystic change
+- Lobulated surface
+E: The pseudocapsule reflects the expansile growth of Wilms tumour.
+Q: Below what GFR should gadolinium be avoided because of nephrogenic systemic fibrosis risk?
+* 60 mL/min/1.73 m²
+- 120 mL/min/1.73 m²
+- 15 mL/min/1.73 m²
+- 90 mL/min/1.73 m²
+- Gadolinium is safe at any GFR
+E: This matters especially after nephrectomy or in bilateral disease.
+Q: What does Pizzo say about the genetics of Denys–Drash syndrome?
+* One mutant WT1 allele causes the genitourinary phenotype, but tumour formation needs biallelic WT1 loss
+- Both phenotypes need only one allele
+- WT1 is an oncogene
+- WT1 mutations never cause tumours
+- It is caused by IC2 hypomethylation
+E: Dominant-negative WT1 missense mutations (zinc-finger) disrupt gonadal and renal development.
