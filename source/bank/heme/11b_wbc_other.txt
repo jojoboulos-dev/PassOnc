@@ -7,6 +7,7 @@ N: Autoimmune neutropenia of infancy: antineutrophil antibodies (false positives
 N: Alloimmune neonatal neutropenia resolves by about 2 months as maternal IgG decays.
 N: Drug-induced neutropenia: β-lactams, co-trimoxazole, chloramphenicol, antithyroid drugs, valproate, clozapine; immune or direct toxicity; resolves on withdrawal.
 N: Nutritional neutropenia: copper, B12, folate deficiency, anorexia nervosa; co-trimoxazole and phenytoin interfere with folate.
+N: Lanzkowsky second pass: GATA2 blood counts — monocytopenia 78%, B lymphopenia 86%, NK lymphopenia 82%, neutropenia 47%, lymphopenia 51%; give varicella and early HPV vaccination, compression for lymphoedema, hearing screening (ototoxic antimicrobials), dermatological and gynaecological surveillance; HSCT corrects immunodeficiency and leukaemia risk.
 Q: What absolute monocyte count defines monocytosis by WHO criteria?
 * Above 1000/µL
 - Above 300/µL
@@ -68,6 +69,9 @@ N: Treatment of non-clonal HES: corticosteroids first line; mepolizumab (anti-IL
 N: Before steroids, exclude Strongyloides (hyperinfection risk) — empirical ivermectin if exposure possible.
 N: Eosinophil granule proteins: major basic protein, eosinophil cationic protein, eosinophil peroxidase (hypobromous acid), eosinophil-derived neurotoxin; IL-5 drives production and release.
 N: Basophilia: absolute >100/µL; reactive causes — allergy, urticaria, iron deficiency, hypothyroidism, inflammation; neoplastic — CML, other MPNs, AML (t(6;9)), MDS; hyperbasophilia >1000/µL for ≥8 weeks.
+N: Lanzkowsky second pass: eosinophils — GATA1-driven, IL-3/IL-5/GM-CSF; IL-5 drives marrow egress; eotaxins recruit; piecemeal degranulation; eosinophil peroxidase makes hypobromous acid; extracellular traps of mitochondrial DNA with MBP/ECP; antiviral roles (RSV, parainfluenza); also tissue repair; anti-IL-5 depletion is well tolerated, questioning their essential role.
+N: Lymphocytic HES (CD3−CD4+, often CD5 bright, CD7 loss) is indolent but can progress to angioimmunoblastic T-cell lymphoma; familial HES maps to 5q31–33; EGPA is an "overlap" HES; tryptase and B12 are non-specific but often raised in myeloproliferative HES.
+N: Basophils: C/EBPα and GATA2 balance determines basophil vs mast cell fate; survive ~2–3 days; IgE–FcεRI cross-linking releases histamine and leukotriene C4 and IL-4/IL-13 (immediate and late-phase allergy, delayed hypersensitivity at 2–3 days); basopenia hard to measure (use flow); treat the underlying cause of basophilia; malignant causes need TKIs/chemotherapy/HSCT.
 Q: What defines hypereosinophilia?
 * AEC over 1500/µL on two occasions at least 1 month apart or tissue eosinophilia
 - AEC over 500/µL once
@@ -156,6 +160,9 @@ N: Leaky SCID: T cells >300/µL but poor mitogen responses (10–30% of normal).
 N: XLA: BTK, absent B cells, pan-hypogammaglobulinaemia, bacterial infections after 6 months (maternal IgG wanes), enteroviral meningoencephalitis; not usually transplanted.
 N: Thymic output peaks at birth, declines after puberty and is minimal after ~40 years.
 N: Secondary lymphopenia: viral infections (HIV — CD4 loss, measles, RSV, SARS-CoV-2 severity marker), steroids, chemotherapy, ATG, protein-losing enteropathy, chylothorax, lymphangiectasia, malnutrition, SLE.
+N: Lanzkowsky second pass: T cells are the most numerous blood lymphocytes, then B and NK; thymocytes are double-positive (CD4+CD8+), positively selected on cortical self-MHC (class I → CD8, class II → CD4) and negatively selected in the medulla; thymic output falls after puberty and essentially stops after ~40.
+N: CD4 helper subsets: Th1, Th2, Th17, Tfh, Tregs (absent in IPEX); CD8 cytotoxicity via perforin/granzyme and Fas–FasL (defects → HLH and ALPS respectively); naïve T-cell activation needs TCR–MHC, costimulation and cytokines; memory cells accumulate through childhood.
+N: B cells rearrange heavy then light chains in marrow, express IgM BCR, undergo selection, then germinal-centre class switching and somatic hypermutation with Tfh help (CD40–CD40L; defects → hyper-IgM); T-independent TLR activation gives short-lived IgM.
 Q: What does a low TREC on newborn screening indicate?
 * Poor thymic output of naïve T cells, as in SCID
 - B-cell deficiency
