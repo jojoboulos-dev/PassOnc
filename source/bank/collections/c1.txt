@@ -1,0 +1,308 @@
+@C col-risk | Risk stratification across diseases
+D: The variables each disease uses to assign risk, side by side. Learn the pattern: almost every system mixes age, extent (stage/metastasis), biology (genetics/histology) and response to therapy.
+S: Leukaemias
+I: B-ALL (NCI/COG) :: Standard risk = age 1–9.99 years and WBC under 50×10^9/L; high risk otherwise. Then modified by cytogenetics (favourable: hyperdiploidy with trisomy 4 and 10, ETV6-RUNX1; unfavourable: KMT2A-r, hypodiploidy, iAMP21, BCR-ABL1, Ph-like, TCF3-HLF), CNS status (CNS3 worse), and end-induction MRD (the strongest predictor; 0.01% or more = poor).
+I: T-ALL :: Treated as high risk from the start; risk then driven by MRD at end of induction and consolidation; CNS involvement; ETP phenotype mainly matters through slow response.
+I: Infant ALL (Interfant) :: High: KMT2A-r plus age under 6 months plus WBC 300 or more or poor prednisone response. Medium: other KMT2A-r. Low: KMT2A germline.
+I: AML (COG/AIEOP-BFM) :: Low risk: t(8;21), inv(16)/t(16;16), NPM1, biallelic/bZIP CEBPA, t(15;17), ML-DS. High risk: monosomy 7, -5/5q-, FLT3-ITD high allelic ratio, KMT2A adverse partners, NUP98-NSD1, CBFA2T3-GLIS2, t(6;9), inv(3), complex karyotype, MRD 0.1% or more after induction.
+I: APL :: Sanz: standard (WBC 10×10^9/L or less) vs high (WBC over 10).
+I: CML (paediatric) :: Phase (chronic, accelerated, blast) rather than Sokal/ELTS in practice; response milestones on TKI.
+I: JMML :: Poor: age over 2, platelets under 33×10^9/L, high HbF, PTPN11/NF1 somatic, monosomy 7 less important; Noonan/CBL germline may regress.
+S: Lymphomas and histiocytoses
+I: Hodgkin (EuroNet-PHL-C2) :: Treatment levels by Ann Arbor stage plus risk factors (ESR 30 mm/h or more, bulk 200 mL or more): TL1 early, TL2 intermediate, TL3 advanced; then PET response (early response assessment) decides radiotherapy.
+I: Burkitt / mature B-NHL (FAB/LMB) :: Group A resected stage I/abdominal II; Group B unresected; Group C CNS involvement or marrow blasts 25% or more. Poor response to COP prophase also important.
+I: Lymphoblastic lymphoma :: Stage (St Jude/IPNHLSS) III–IV and minimal disseminated disease; CNS status; response.
+I: ALCL :: Standard vs high risk by mediastinal, skin and visceral (lung, liver, spleen) involvement; biology: MDD/MRD by NPM-ALK PCR and anti-ALK antibody titre; histology (small cell / lymphohistiocytic worse).
+I: LCH (Histiocyte Society) :: Single-system vs multisystem; risk organs = liver, spleen, haematopoietic system (lung no longer); CNS-risk lesions (craniofacial bones); response at 6 weeks.
+I: HLH :: Not a risk system but prognosis worse with CNS involvement, high bilirubin, persistent disease at 2 weeks.
+S: CNS tumours
+I: Medulloblastoma :: Standard: over 3 years, residual under 1.5 cm², M0, non-LCA, no MYC/MYCN amplification. High: residual over 1.5 cm², M+, LCA, MYC-amp group 3, TP53-mutant SHH. WNT = low (de-escalation trials).
+I: Ependymoma :: Extent of resection, location/molecular group (PFA, ZFTA fusion worse; YAP1 and PFB better), 1q gain, metastasis, age.
+I: Low-grade glioma :: Extent of resection, location (optic pathway, hypothalamic), age, NF1 (better), BRAF V600E plus CDKN2A deletion (worse transformation risk).
+I: Germ cell (CNS) :: Germinoma (excellent) vs NGGCT; markers (AFP over 10 or hCG over 50–100 = NGGCT); metastasis; response.
+I: DIPG/DMG :: Uniformly poor (H3 K27M); no risk groups.
+S: Solid tumours
+I: Neuroblastoma (INRG/COG) :: INRGSS stage (L1, L2, M, MS), age (18 months), histology (INPC), MYCN amplification, 11q aberration, ploidy → very low, low, intermediate, high risk. High risk: MYCN-amp (except L1 resected) or M over 18 months.
+I: Wilms (COG) :: Age, tumour weight (under 550 g and under 2 years = very low risk), stage, histology (anaplasia focal/diffuse), LOH 1p/16q, 1q gain (adverse), rapid lung response.
+I: Wilms (SIOP/UMBRELLA) :: Post-chemotherapy histology: low (completely necrotic), intermediate, high (blastemal type, diffuse anaplasia) plus stage and tumour volume; 1q gain under study.
+I: Rhabdomyosarcoma (COG) :: Fusion status (PAX3/7-FOXO1), stage (site, size, nodes, metastases), IRS group (extent of resection): low, intermediate, high.
+I: Rhabdomyosarcoma (EpSSG) :: Pathology (fusion), IRS group, site, nodes, size and age (under 10 years and 5 cm or less favourable) → low, standard, high, very high.
+I: Ewing sarcoma :: Metastases (lung-only better than bone/marrow), histological response (over 10% viable = poor), tumour volume (over 200 mL), axial/pelvic site, age over 15, high LDH.
+I: Osteosarcoma :: Metastasis at diagnosis, necrosis after neoadjuvant chemo (90% or more good), axial site, size, resection margins, ALP/LDH.
+I: Hepatoblastoma (CHIC/PHITT) :: PRETEXT group, annotation factors V, P, E, F, R, M, AFP (under 100 poor), age (over 8 years poor), histology (pure fetal good, SCUD poor) → very low, low, intermediate, high.
+I: Retinoblastoma :: Intraocular: IIRC/ICRB groups A–E (eye salvage); extraocular: IRSS stage; high-risk pathology after enucleation (post-laminar optic nerve, massive choroidal, scleral, anterior segment).
+I: Germ cell (extracranial, COG/MaGIC) :: Age, site (ovarian/testicular vs extragonadal), stage (COG), AFP level; older adolescents with extragonadal disease and high AFP worse.
+I: Adrenocortical carcinoma :: Stage (tumour weight over 200 g, volume, spillage, nodes, metastasis), Ki-67, age over 4.
+I: NRSTS (ARST0332) :: Grade, size over 5 cm, margins, metastasis, resectability → low, intermediate, high.
+
+@C col-markers | Pathology and tumour markers: how to think
+D: Two layers of markers — the stains a pathologist uses to name a small round cell tumour, and the serum/urine markers you follow clinically. Think: lineage first (blood? nerve? muscle? germ cell?), then the specific driver.
+S: How to reason
+I: Step 1 lineage :: CD45 (LCA) positive = haematolymphoid. Negative: think of keratin (epithelial), desmin/myogenin/MyoD1 (muscle), synaptophysin/chromogranin/PHOX2B (neural), CD99/NKX2.2 (Ewing), WT1 (Wilms, DSRCT), SALL4/OCT3/4 (germ cell), S100/SOX10 (neural crest/melanoma), INI1 loss (rhabdoid).
+I: Step 2 specificity :: Confirm with a molecular test whenever a translocation defines the entity (EWSR1-FLI1, PAX-FOXO1, SS18-SSX, ETV6-NTRK3, NPM-ALK).
+I: Step 3 serum markers :: Use for diagnosis (when biopsy is risky), response and relapse surveillance; know half-lives (AFP about 5–7 days; beta-hCG about 1–2 days).
+S: Haematolymphoid
+I: B-ALL :: CD19, CD22, CD79a, CD10 (absent in KMT2A-r infants), TdT, CD34.
+I: T-ALL :: Cytoplasmic CD3 (lineage-defining), CD7, CD1a (cortical), CD5, CD2; ETP: CD1a−, CD8−, CD5 weak plus stem/myeloid marker.
+I: AML :: MPO, CD13, CD33, CD117; monocytic CD14, CD64, CD11b; megakaryoblastic CD41, CD61 (AMKL); erythroid CD71, glycophorin.
+I: Hodgkin (classic) :: Reed–Sternberg cells CD15+, CD30+, PAX5 weak, CD45−, CD20 usually −.
+I: NLPHL :: LP cells CD20+, CD45+, BCL6+, CD15−, CD30−.
+I: Burkitt :: CD20, CD10, BCL6, Ki-67 near 100%, BCL2 negative, MYC rearrangement.
+I: ALCL :: CD30 strong, ALK (nuclear and cytoplasmic with NPM-ALK), EMA, often T-cell markers lost.
+I: LCH :: CD1a, langerin (CD207), S100; BRAF V600E IHC (VE1).
+I: Rosai–Dorfman :: S100+, CD68+, CD163+, CD1a−, emperipolesis.
+S: Solid tumours
+I: Neuroblastoma :: Synaptophysin, chromogranin, PHOX2B, NB84; serum/urine VMA and HVA (catecholamine metabolites), NSE, ferritin, LDH; MIBG avidity.
+I: Ewing sarcoma :: CD99 (membranous), NKX2.2, FLI1; EWSR1 rearrangement. CIC-DUX4 and BCOR sarcomas: CD99 patchy, WT1/ETV4 (CIC), BCOR/SATB2 (BCOR).
+I: Rhabdomyosarcoma :: Desmin, myogenin, MyoD1 (diffuse strong myogenin in alveolar); PAX3/7-FOXO1 fusion.
+I: Wilms :: WT1 (nuclear), triphasic histology (blastema, epithelium, stroma); TP53 staining for anaplasia.
+I: Rhabdoid tumour / AT-RT :: Loss of INI1 (SMARCB1) staining.
+I: Desmoplastic small round cell tumour :: Desmin (dot-like), keratin, EMA, WT1 (C-terminus); EWSR1-WT1.
+I: Synovial sarcoma :: TLE1, SS18-SSX fusion-specific antibody, keratin/EMA focal.
+I: Germ cell tumours :: Yolk sac — AFP, glypican-3, SALL4; germinoma/dysgerminoma — OCT3/4, PLAP, CD117, D2-40; choriocarcinoma — beta-hCG; embryonal carcinoma — CD30, OCT3/4. Serum: AFP, beta-hCG, LDH.
+I: Hepatoblastoma :: AFP serum (very low under 100 = poor biology), beta-catenin nuclear, glypican-3; SCUD is INI1-negative.
+I: HCC :: AFP (normal in fibrolamellar), HepPar-1, glypican-3.
+I: Medulloblastoma subgroups :: WNT — nuclear beta-catenin; SHH — GAB1, YAP1; group 3/4 — non-WNT/non-SHH; p53 for TP53 status.
+I: Adrenocortical carcinoma :: Steroidogenic factor 1 (SF-1), inhibin, Melan-A; urine/serum steroids (DHEAS, testosterone, cortisol) as markers.
+I: Thyroid :: Thyroglobulin (papillary/follicular), calcitonin and CEA (medullary).
+I: Pheochromocytoma :: Plasma free metanephrines.
+
+@C col-targeted | Targeted therapy by target
+D: Group drugs by what they hit. If you know the lesion, you know the drug.
+S: Kinases
+I: BCR-ABL1 (Ph+ ALL, CML) :: Imatinib, dasatinib (crosses BBB), nilotinib, bosutinib, ponatinib (T315I), asciminib (allosteric).
+I: ABL-class Ph-like ALL :: Dasatinib/imatinib (ABL1, ABL2, PDGFRB, CSF1R fusions).
+I: JAK-STAT (Ph-like CRLF2/JAK2, GVHD, HLH) :: Ruxolitinib.
+I: FLT3 (AML) :: Midostaurin, sorafenib, gilteritinib, quizartinib.
+I: ALK (ALCL, IMT, neuroblastoma ALK mutations) :: Crizotinib, ceritinib, alectinib, brigatinib, lorlatinib (best for NB F1174L-type resistance).
+I: NTRK fusions (infantile fibrosarcoma, CMN, gliomas, secretory carcinoma) :: Larotrectinib, entrectinib, repotrectinib.
+I: BRAF V600E (LGG, LCH, PXA, melanoma, papillary thyroid) :: Dabrafenib (+ trametinib), vemurafenib.
+I: BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML) :: MEK inhibitors selumetinib, trametinib, binimetinib; type II RAF inhibitor tovorafenib.
+I: KIT/PDGFRA (GIST, mastocytosis, HES) :: Imatinib, avapritinib (D816V, PDGFRA D842V).
+I: VEGFR multikinase (sarcomas, HCC, desmoid, thyroid) :: Pazopanib, sorafenib, regorafenib, cabozantinib, lenvatinib.
+I: RET (MEN2 thyroid) :: Selpercatinib, pralsetinib.
+I: FGFR :: Erdafitinib, pemigatinib (gliomas, trials).
+I: mTOR (SEGA/TSC, vascular anomalies, KHE, ALPS) :: Sirolimus, everolimus.
+I: PI3K (PIK3CA overgrowth/vascular malformations) :: Alpelisib.
+S: Epigenetic, apoptosis and differentiation
+I: BCL2 (AML, ETP/T-ALL, KMT2A-r) :: Venetoclax.
+I: Menin–KMT2A (KMT2A-r, NPM1 leukaemia) :: Revumenib, ziftomenib.
+I: IDH1/IDH2 (AML, gliomas) :: Ivosidenib, enasidenib, vorasidenib (IDH glioma).
+I: EZH2 (INI1-deficient tumours, epithelioid sarcoma) :: Tazemetostat.
+I: DNA methylation (MDS, JMML, AML) :: Azacitidine, decitabine.
+I: PML-RARA (APL) :: ATRA, arsenic trioxide.
+I: Gamma-secretase/Notch (desmoid) :: Nirogacestat.
+I: Hedgehog SMO (SHH medulloblastoma in adults; closed growth plates only) :: Vismodegib, sonidegib (premature growth plate fusion in children).
+I: H3K27M DMG :: ONC201 (dordaviprone; DRD2 antagonist/ClpP agonist) — accelerated approval 2025.
+I: GD2 (neuroblastoma, osteosarcoma trials) :: Dinutuximab, naxitamab.
+S: Antibodies, conjugates and cells
+I: CD19 :: Blinatumomab (BiTE), tisagenlecleucel and other CAR-T, loncastuximab (ADC).
+I: CD22 :: Inotuzumab ozogamicin (ADC; VOD risk), CD22 CAR-T.
+I: CD20 :: Rituximab, obinutuzumab, glofitamab/epcoritamab (bispecifics).
+I: CD30 :: Brentuximab vedotin.
+I: CD33 :: Gemtuzumab ozogamicin.
+I: CD38 :: Daratumumab (relapsed T-ALL trials).
+I: CD52 :: Alemtuzumab (T-PLL, conditioning, HLH).
+I: PD-1/PD-L1 :: Nivolumab, pembrolizumab (HL, PMBCL, hypermutant/CMMRD tumours, MSI-high, NPC, melanoma).
+I: CTLA-4 :: Ipilimumab.
+I: Complement C5 :: Eculizumab, ravulizumab (PNH, aHUS, TA-TMA).
+I: IFN-gamma :: Emapalumab (primary HLH).
+I: IL-6 / IL-6R :: Siltuximab (Castleman), tocilizumab (CRS).
+I: RANKL :: Denosumab (giant cell tumour of bone, ABC).
+
+@C col-age | Age statistics: who gets what, when
+D: Age is the cheapest diagnostic clue. These are typical peaks, not rules.
+S: Neonate and infant (under 1 year)
+I: Neuroblastoma :: Commonest malignancy in infants; median age at diagnosis about 18 months; MS stage under 18 months; perinatal adrenal masses often regress.
+I: Infant leukaemia :: KMT2A-r ALL (under 1 year, worst under 6 months); congenital AML; TAM in Down syndrome newborns.
+I: Renal :: Congenital mesoblastic nephroma (first 3 months); malignant rhabdoid tumour (under 2 years).
+I: Germ cell :: Sacrococcygeal teratoma (neonates; girls 3–4:1); yolk sac tumour of testis/vagina under 3 years.
+I: Liver :: Infantile haemangioma, mesenchymal hamartoma, hepatoblastoma (under 3 years).
+I: Retinoblastoma :: Bilateral at median about 12 months; unilateral about 24 months; rare after 5 years.
+I: AT/RT :: Under 3 years.
+I: Infantile fibrosarcoma :: First year (ETV6-NTRK3).
+I: JMML :: Median about 2 years (under 6 years).
+S: Early childhood (1–5 years)
+I: ALL :: Peak 2–5 years (B-ALL).
+I: Wilms tumour :: Median about 3–4 years (bilateral earlier, about 2–3).
+I: Embryonal RMS :: Under 10 years (head/neck, GU); botryoid in infants.
+I: Hepatoblastoma :: Under 3 years.
+I: Medulloblastoma :: Peak 5–7 years (SHH bimodal: infants and adults; WNT 7–14; group 3 young; group 4 childhood).
+I: LCH :: Peak 1–3 years.
+I: ITP :: Peak 2–5 years.
+I: Ependymoma :: PFA in infants/young children; median about 5 years.
+I: Pilocytic astrocytoma / OPG :: 5–14 years; OPG with NF1 under 6.
+S: Later childhood and adolescence
+I: Hodgkin lymphoma :: Adolescents/young adults (bimodal in adults; young children in low-income countries, EBV mixed cellularity).
+I: Burkitt lymphoma :: 5–10 years; sporadic abdominal.
+I: Osteosarcoma :: Adolescent growth spurt (13–16 years).
+I: Ewing sarcoma :: 10–20 years.
+I: Alveolar RMS :: Adolescents, extremities.
+I: Synovial sarcoma :: Adolescents/young adults.
+I: Germ cell (gonadal malignant) :: Post-pubertal testis/ovary; dysgerminoma in teens.
+I: CNS germ cell tumours :: 10–20 years; pineal (boys), suprasellar.
+I: Nasopharyngeal carcinoma, thyroid carcinoma, melanoma, HCC, fibrolamellar :: Adolescents.
+I: AML :: Peaks in infancy and adolescence.
+I: DSRCT :: Adolescent and young adult males.
+
+@C col-ddx | Presentations and their differential diagnoses
+D: Start from the presenting problem, not the disease. Each line lists the main paediatric oncology causes and the first discriminating test.
+S: Masses
+I: Abdominal mass in an infant/young child :: Wilms (intrarenal, claw sign, does not cross midline), neuroblastoma (calcification, crosses midline, encases vessels, raised catecholamines), hepatoblastoma (liver, high AFP), mesoblastic nephroma (under 3 months), GCT/teratoma, hydronephrosis/MCDK, Burkitt (older, rapid, ascites). Tests: ultrasound, CT/MRI, urine VMA/HVA, AFP/beta-hCG.
+I: Anterior mediastinal mass :: "Four Ts": T-cell lymphoma/leukaemia, Hodgkin, teratoma/GCT, thymic (thymoma rare, thymic hyperplasia), thyroid. Middle: lymphoma, TB nodes, cysts. Posterior: neuroblastoma, ganglioneuroma, Ewing, neurogenic tumours.
+I: Neck mass :: Reactive lymphadenitis, Hodgkin (supraclavicular), NHL, RMS, thyroid carcinoma, nasopharyngeal carcinoma (cervical nodes), neuroblastoma (Horner syndrome), LCH, Rosai–Dorfman, Castleman, atypical mycobacteria.
+I: Pelvic/sacral mass :: Sacrococcygeal teratoma, RMS (bladder/prostate/vaginal botryoid), neuroblastoma, Ewing (pelvis), ovarian GCT, lymphoma.
+I: Testicular mass :: Yolk sac tumour, teratoma, paratesticular RMS, leukaemia/lymphoma infiltration, gonadal stromal tumours; vs torsion, hydrocele, epididymitis, hernia.
+I: Soft tissue limb mass :: Alveolar RMS, synovial sarcoma, NRSTS, Ewing extraosseous, infantile fibrosarcoma, desmoid, vascular anomaly/KHE, myositis ossificans.
+S: Bone, eye, head
+I: Bone pain/limping :: ALL (night pain, cytopenias, normal X-ray early), neuroblastoma metastases, Ewing (diaphysis, onion skin), osteosarcoma (metaphysis, sunburst), LCH (punched-out lytic), osteomyelitis, benign tumours (osteoid osteoma — night pain relieved by NSAIDs), JIA.
+I: Leukocoria :: Retinoblastoma, Coats disease, persistent fetal vasculature, toxocariasis, cataract, retinopathy of prematurity, retinal detachment.
+I: Proptosis :: Orbital RMS, neuroblastoma metastases (raccoon eyes), AML/chloroma, LCH, Burkitt, optic glioma, plexiform neurofibroma, orbital cellulitis, haemangioma/lymphatic malformation.
+I: Posterior fossa mass :: Medulloblastoma (midline, enhancing, restricted diffusion), pilocytic astrocytoma (cyst with mural nodule), ependymoma (fourth ventricle, extends through foramina, calcification), AT/RT (infants), DIPG (pons, expansile).
+I: Suprasellar region :: Craniopharyngioma (calcified, cystic, adamantinomatous), germinoma (DI, raised hCG), optic pathway glioma (NF1), hypothalamic hamartoma, LCH (DI, pituitary stalk thickening).
+I: Pineal region :: Germinoma, NGGCT, pineoblastoma, pineocytoma, glioma, pineal cyst.
+I: Diabetes insipidus :: LCH, germinoma, craniopharyngioma, post-surgery/trauma.
+S: Blood and systemic
+I: Pancytopenia :: Leukaemia, aplastic anaemia, inherited marrow failure (FA, DC, SDS), marrow infiltration (neuroblastoma, lymphoma, storage disease), megaloblastic anaemia, HLH, hypersplenism, viral infections (parvovirus in immunodeficiency), PNH, drugs.
+I: Hepatosplenomegaly :: Leukaemia, lymphoma, HLH, LCH, storage diseases (Gaucher, Niemann–Pick), infections (EBV, CMV, malaria, leishmaniasis), haemolytic anaemia, portal hypertension.
+I: Generalised lymphadenopathy :: Infection (EBV, CMV, HIV, TB), leukaemia/lymphoma, ALPS, Castleman, Rosai–Dorfman, Kikuchi, SLE, drug reactions.
+I: Fever of unknown origin with cancer suspicion :: Leukaemia, lymphoma (Hodgkin B symptoms), neuroblastoma, LCH, HLH; also infections and rheumatic disease (do marrow before steroids).
+I: Hypercalcaemia :: ALL, rhabdoid tumour, NHL, Ewing, RMS, bone metastases, immobilisation.
+I: Precocious puberty :: hCG-secreting GCT or hepatoblastoma (boys), granulosa cell tumour, adrenocortical tumour (virilisation), hypothalamic hamartoma, optic glioma (NF1), McCune–Albright.
+I: Hypertension :: Neuroblastoma, Wilms (renin), pheochromocytoma, ACC, renal artery compression.
+I: Opsoclonus–myoclonus :: Neuroblastoma (50% of paediatric OMAS), post-infectious.
+I: Watery diarrhoea with hypokalaemia :: VIP-secreting ganglioneuroblastoma/neuroblastoma.
+
+@C col-srbct | Small round blue cell tumours
+D: The classic differential of a "small round blue cell tumour" on H&E. The answer is always immunohistochemistry plus molecular confirmation.
+S: The list and the clinching tests
+I: Neuroblastoma :: Infants/young children; adrenal/paraspinal; Homer Wright rosettes, neuropil; synaptophysin, PHOX2B; CD99 negative; raised catecholamines; MYCN status.
+I: Ewing sarcoma :: Adolescents; bone (diaphysis) or soft tissue; CD99 membranous, NKX2.2; EWSR1-FLI1 t(11;22) (85%), EWSR1-ERG.
+I: Rhabdomyosarcoma :: Desmin, myogenin, MyoD1; alveolar: PAX3/7-FOXO1 t(2;13)/t(1;13).
+I: Lymphoma / leukaemia (Burkitt, lymphoblastic) :: CD45, CD20/CD10 or TdT/CD3; Burkitt MYC t(8;14).
+I: Wilms tumour (blastemal) :: Kidney; WT1 nuclear; triphasic.
+I: Desmoplastic small round cell tumour :: Abdomen, adolescent males; polyphenotypic (desmin dot, keratin, WT1); EWSR1-WT1.
+I: Medulloblastoma/embryonal CNS tumours :: Posterior fossa; synaptophysin; subgrouping by IHC/methylation.
+I: Retinoblastoma :: Eye; Flexner–Wintersteiner rosettes.
+I: Hepatoblastoma (small cell undifferentiated) :: Liver; INI1 loss in SCUD.
+I: Rhabdoid tumour :: INI1 (SMARCB1) loss.
+I: Small cell osteosarcoma :: Osteoid production; SATB2.
+I: Mesenchymal chondrosarcoma, CIC-DUX4 and BCOR-rearranged sarcomas :: Ewing-like; NKX2.2/CD99 patchy; CIC (WT1, ETV4), BCOR (BCOR, SATB2, cyclin D1); HEY1-NCOA2 in mesenchymal chondrosarcoma.
+I: Olfactory neuroblastoma, PNET-like tumours, synovial sarcoma (poorly differentiated), Merkel cell, small cell carcinoma :: Rare in children; specific stains (TLE1/SS18-SSX for synovial).
+I: Memory trick :: "LEMON-W" = Lymphoma/Leukaemia, Ewing, Medulloblastoma, Osteosarcoma (small cell)/Others, Neuroblastoma, Wilms (+ RMS, DSRCT, RB).
+
+@C col-lung | Lung infiltrates in children with cancer
+D: Pattern + timing + immune deficit narrows it. Always ask: neutropenic? on steroids/lymphopenic? post-HSCT phase? what prophylaxis?
+S: Infectious
+I: Bacterial pneumonia :: Lobar consolidation, acute; gram-negatives (Pseudomonas, Klebsiella), S. aureus, pneumococcus; empiric FN antibiotics.
+I: Invasive aspergillosis :: Prolonged neutropenia, HSCT; nodules with halo sign early, air-crescent on recovery; galactomannan (serum/BAL); voriconazole/isavuconazole.
+I: Mucormycosis :: Breakthrough on voriconazole, steroids, diabetes, deferoxamine; reverse halo sign, many nodules (over 10), effusion; liposomal amphotericin + surgery.
+I: Candida (hepatosplenic with lung) :: Recovering neutrophils; nodules in liver/spleen; echinocandin/fluconazole.
+I: Pneumocystis jirovecii :: No prophylaxis, steroids, lymphopenia; diffuse bilateral ground-glass, hypoxaemia, high LDH, beta-D-glucan; high-dose co-trimoxazole ± steroids.
+I: Viral :: RSV, influenza, parainfluenza, adenovirus, hMPV, SARS-CoV-2; CMV pneumonitis post-HSCT (interstitial); PCR on nasopharyngeal/BAL.
+I: Atypical bacteria / mycobacteria / Nocardia :: Macrolide for Mycoplasma/Chlamydia; TB in endemic areas; Nocardia nodules/abscess (co-trimoxazole).
+I: Toxoplasma, Strongyloides hyperinfection :: Rare; post-HSCT or steroids.
+S: Non-infectious
+I: Drug pneumonitis :: Bleomycin (fibrosis), methotrexate (hypersensitivity), busulfan, BCNU, cytarabine (capillary leak), ATRA/ATO differentiation syndrome, checkpoint inhibitor pneumonitis.
+I: Radiation pneumonitis :: 1–3 months after chest RT; infiltrate matches the field.
+I: Pulmonary oedema/TACO, capillary leak, ARDS :: Fluids, sepsis, dinutuximab, IL-2, engraftment syndrome.
+I: Haemorrhage :: Diffuse alveolar haemorrhage post-HSCT, thrombocytopenia, DIC.
+I: Leukaemic/lymphomatous infiltration, leukostasis :: Hyperleukocytosis (AML); relapse.
+I: Metastases :: Wilms, osteosarcoma (calcified), Ewing, RMS, HCC, GCT.
+I: Post-HSCT specific :: Idiopathic pneumonia syndrome, bronchiolitis obliterans (chronic GVHD), PERDS, cryptogenic organising pneumonia.
+I: Approach :: CT chest early, cultures, viral PCR, galactomannan/beta-D-glucan, BAL within 24–48 h if no response; empiric antifungal for nodules in high-risk patients; consider co-trimoxazole if diffuse ground-glass.
+
+@C col-molecular | Molecular and cytogenetic hallmarks
+D: The translocations, fusions and mutations that define or stratify paediatric cancers. Learn them in families.
+S: Leukaemia
+I: B-ALL favourable :: High hyperdiploidy (51–67 chromosomes, trisomies 4/10/17); ETV6-RUNX1 t(12;21) (cryptic, needs FISH); DUX4-r.
+I: B-ALL unfavourable :: BCR-ABL1 t(9;22); Ph-like (CRLF2, JAK2, ABL-class fusions); KMT2A-r t(4;11) AFF1; hypodiploidy (TP53 in low-hypodiploid); iAMP21; TCF3-HLF t(17;19) (fatal; blinatumomab/HSCT); IKZF1 deletion (plus).
+I: B-ALL intermediate :: TCF3-PBX1 t(1;19) (CNS relapse risk), PAX5alt, ZNF384.
+I: T-ALL :: NOTCH1/FBXW7 (common), CDKN2A deletion, TAL1, TLX1/TLX3, LMO2, ETP (FLT3, RAS, DNMT3A).
+I: AML favourable :: RUNX1-RUNX1T1 t(8;21); CBFB-MYH11 inv(16); PML-RARA t(15;17); NPM1; CEBPA bZIP; GATA1s (ML-DS).
+I: AML unfavourable :: Monosomy 7, -5/5q-; FLT3-ITD high ratio; NUP98-NSD1 t(5;11) (cryptic); CBFA2T3-GLIS2 (inv(16)(p13q24), infant AMKL); KMT2A-MLLT10, KMT2A-MLLT4; DEK-NUP214 t(6;9); MECOM inv(3).
+I: AMKL non-DS :: RBM15-MKL1 t(1;22) (infants), CBFA2T3-GLIS2, NUP98-KDM5A.
+I: CML :: BCR-ABL1 p210.
+I: JMML :: RAS pathway: PTPN11, NRAS, KRAS, NF1, CBL.
+S: Lymphoma and histiocytosis
+I: Burkitt :: MYC t(8;14), t(2;8), t(8;22).
+I: ALCL :: NPM-ALK t(2;5); other ALK partners.
+I: Lymphoblastic lymphoma :: Like T-ALL (NOTCH1).
+I: Follicular lymphoma, paediatric-type :: No BCL2 rearrangement (TNFRSF14, MAP2K1).
+I: Large B-cell lymphoma with IRF4 rearrangement :: IRF4-IGH; head and neck.
+I: Hodgkin :: 9p24.1 (PD-L1/PD-L2) amplification; EBV in mixed cellularity.
+I: LCH / ECD :: BRAF V600E (about 50–60%), MAP2K1.
+I: Primary HLH :: PRF1, UNC13D, STX11, STXBP2; RAB27A (Griscelli), LYST (Chédiak–Higashi), SH2D1A and XIAP (XLP).
+S: CNS
+I: Medulloblastoma :: WNT (CTNNB1, monosomy 6); SHH (PTCH1, SUFU, SMO, TP53, MYCN, GLI2); group 3 (MYC amplification, isochromosome 17q); group 4 (MYCN, CDK6, isochromosome 17q, KBTBD4).
+I: Ependymoma :: ZFTA-RELA, YAP1-MAMLD1 (supratentorial); PFA (H3K27me3 loss, EZHIP, 1q gain) vs PFB; MYCN-amplified spinal.
+I: LGG :: KIAA1549-BRAF (pilocytic, cerebellar), BRAF V600E (ganglioglioma, PXA), NF1, FGFR1, MYB/MYBL1, NTRK.
+I: High-grade glioma / DMG :: H3 K27M (DMG, midline), H3 G34R/V (hemispheric), IDH-mutant in adolescents, infant-type hemispheric glioma (ALK/ROS1/NTRK/MET fusions), CMMRD hypermutation.
+I: AT/RT :: SMARCB1 loss (rarely SMARCA4).
+I: ETMR :: C19MC amplification (or DICER1).
+I: Craniopharyngioma :: Adamantinomatous CTNNB1; papillary BRAF V600E (adults).
+I: Choroid plexus carcinoma :: TP53 (Li–Fraumeni).
+S: Solid tumours
+I: Neuroblastoma :: MYCN amplification, 11q loss, 1p loss, 17q gain, ALK mutation (F1174L, R1275Q; germline in familial), PHOX2B (germline with Hirschsprung/CCHS), ATRX (older, indolent), TERT rearrangement.
+I: Wilms :: WT1 (WAGR, Denys–Drash, Frasier), 11p15 imprinting (BWS), CTNNB1, WTX (AMER1), DROSHA/DICER1 (microRNA), TP53 (anaplasia), 1q gain, LOH 1p/16q.
+I: Clear cell sarcoma of kidney :: BCOR internal tandem duplication (or YWHAE-NUTM2).
+I: Congenital mesoblastic nephroma (cellular) / infantile fibrosarcoma :: ETV6-NTRK3 t(12;15).
+I: Rhabdomyosarcoma :: Alveolar PAX3-FOXO1 t(2;13), PAX7-FOXO1 t(1;13); embryonal RAS mutations, 11p15 LOH; spindle cell VGLL2/NCOA2 fusions (infants, good) or MYOD1 (adolescents, poor).
+I: Ewing family :: EWSR1-FLI1 t(11;22), EWSR1-ERG t(21;22), FUS-ERG; STAG2 and TP53 mutations adverse; CIC-DUX4, BCOR-CCNB3 (Ewing-like).
+I: Synovial sarcoma :: SS18-SSX t(X;18).
+I: DSRCT :: EWSR1-WT1 t(11;22)(p13;q12).
+I: Alveolar soft part sarcoma :: ASPSCR1-TFE3 t(X;17).
+I: Myxoid liposarcoma :: FUS-DDIT3 t(12;16).
+I: IMT :: ALK, ROS1, NTRK fusions.
+I: Osteosarcoma :: Complex karyotype, TP53, RB1; Li–Fraumeni, hereditary RB, Rothmund–Thomson (RECQL4).
+I: Hepatoblastoma :: CTNNB1 (beta-catenin) in most; APC (FAP), 11p15 (BWS), trisomies 2/8/20.
+I: Retinoblastoma :: RB1 biallelic (13q14); MYCN amplification in RB1-wildtype infant tumours.
+I: Germ cell tumours (post-pubertal) :: Isochromosome 12p; KIT mutations in seminoma/dysgerminoma.
+I: Pleuropulmonary blastoma, cystic nephroma, ovarian Sertoli–Leydig :: DICER1.
+I: Adrenocortical carcinoma :: TP53 (R337H founder in Brazil), 11p15.
+I: Renal medullary carcinoma :: SMARCB1 loss (sickle trait).
+I: Translocation RCC :: TFE3 Xp11.2, TFEB t(6;11).
+I: GIST (paediatric) :: SDH deficiency (KIT/PDGFRA wild-type).
+I: Desmoid :: CTNNB1 or APC.
+
+@C col-pathognomonic | Pathognomonic and near-pathognomonic signs
+D: Signs and findings that point strongly to one diagnosis. Use them as triggers, then confirm.
+S: Clinical signs
+I: Raccoon eyes (periorbital ecchymoses) :: Metastatic neuroblastoma to the orbits.
+I: Blueberry muffin rash :: Neonatal neuroblastoma (MS), congenital leukaemia (leukaemia cutis), TORCH extramedullary haemopoiesis, LCH.
+I: Opsoclonus–myoclonus–ataxia :: Neuroblastoma.
+I: Horner syndrome (with heterochromia if congenital) :: Cervical/thoracic neuroblastoma.
+I: Leukocoria / new strabismus in infant :: Retinoblastoma.
+I: Parinaud syndrome :: Pineal region tumour.
+I: Diabetes insipidus with bone lesions :: LCH; DI with suprasellar mass and raised hCG: germinoma.
+I: Botryoid "bunch of grapes" vaginal mass :: Embryonal (botryoid) RMS.
+I: Gum hypertrophy :: Monocytic AML (M4/M5).
+I: Chloroma (green orbital/skin mass) :: AML (myeloid sarcoma), often t(8;21).
+I: Seborrhoeic-like scalp rash with otorrhoea :: LCH.
+I: Hemihypertrophy, macroglossia, omphalocele :: Beckwith–Wiedemann (Wilms, hepatoblastoma, adrenal carcinoma risk — screening ultrasound and AFP).
+I: Aniridia :: WAGR (WT1) — Wilms risk.
+I: Absent radii with thumbs present :: TAR syndrome; absent thumbs with radial defect: Fanconi anaemia.
+I: Café-au-lait spots + optic glioma / plexiform neurofibroma :: NF1 (also JMML, MPNST risk).
+I: Abdominal mass crossing the midline with fever and calcification :: Neuroblastoma.
+I: Virilisation in young child with abdominal mass :: Adrenocortical carcinoma.
+I: Watery diarrhoea and hypokalaemia :: VIP-secreting neuroblastoma.
+I: Sunburst periosteal reaction + Codman triangle :: Osteosarcoma.
+I: Onion-skin periosteal reaction in a diaphysis :: Ewing sarcoma.
+I: "Hair-on-end" skull :: Marrow expansion (thalassaemia, SCD) — also metastatic neuroblastoma.
+I: Punched-out lytic skull lesion with bevelled edge :: LCH.
+I: Massive splenomegaly + monocytosis under 6 years :: JMML.
+S: Laboratory and pathology
+I: Auer rods :: AML (bundles = faggot cells in APL).
+I: Starry-sky pattern, Ki-67 near 100% :: Burkitt lymphoma.
+I: Homer Wright rosettes :: Neuroblastoma/medulloblastoma; Flexner–Wintersteiner rosettes: retinoblastoma.
+I: Birbeck granules (tennis racket) :: LCH.
+I: Reed–Sternberg cells :: Classic Hodgkin lymphoma; popcorn cells: NLPHL.
+I: Hallmark cells (horseshoe nuclei) :: ALCL.
+I: Schiller–Duval bodies :: Yolk sac tumour.
+I: Emperipolesis :: Rosai–Dorfman disease.
+I: Haemophagocytosis + ferritin over 10,000 :: HLH (strongly suggestive).
+I: Triphasic histology :: Wilms tumour.
+I: Cross-striations / strap cells :: Rhabdomyosarcoma.
+I: Teardrop cells + leukoerythroblastic film :: Marrow infiltration/fibrosis.
+I: Hypersegmented neutrophils :: Megaloblastic anaemia.
+I: Raised AFP over 1000 in infant liver mass :: Hepatoblastoma (normal infant values are high — interpret for age).

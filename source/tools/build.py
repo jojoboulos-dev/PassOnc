@@ -51,5 +51,18 @@ for f in sorted(glob.glob(root+'/written/*.txt')):
         else: E.append((f,ln[:60]))
 wids=[w['id'] for w in W]
 print('written',len(W),'dupW',set(i for i in wids if wids.count(i)>1),'noQ',[w['id'] for w in W if not w['q'] or not w['o']], E[-5:])
+C=[];cc=None
+for f in sorted(glob.glob(root+'/collections/*.txt')):
+    for ln in open(f,encoding='utf8'):
+        ln=ln.rstrip('\n')
+        if not ln.strip(): continue
+        if ln.startswith('@C '):
+            p=[x.strip() for x in ln[3:].split('|')]; cc={'id':p[0],'title':p[1],'d':'','s':[]}; C.append(cc)
+        elif ln.startswith('D: '): cc['d']=ln[3:]
+        elif ln.startswith('S: '): cc['s'].append({'h':ln[3:],'i':[]})
+        elif ln.startswith('I: '):
+            a,b=ln[3:].split(' :: ',1); cc['s'][-1]['i'].append([a,b])
+        else: E.append((f,ln[:60]))
+print('collections',len(C),sum(len(x['i']) for c in C for x in c['s']),'items')
 if len(sys.argv)>2:
-    json.dump({'topics':T,'questions':Q,'legacy':legacy,'written':W},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))
+    json.dump({'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))

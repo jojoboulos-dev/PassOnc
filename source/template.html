@@ -113,6 +113,10 @@ footer{color:var(--muted);font-size:13px;margin:40px 0 0;text-align:center}
 .wq ul{margin:8px 0 4px;padding-left:20px}.wq li{margin:0 0 7px;font-size:14.5px}
 .wq .row{display:flex;gap:14px;align-items:center}
 .wq.done .wt{color:var(--muted)}
+.ci{padding:11px 16px;border-top:1px solid var(--line)}
+.ci b{display:block;font-size:14.5px;color:var(--brand-2);margin-bottom:2px}
+.ci span{font-size:14.5px}
+mark{background:color-mix(in srgb,var(--accent) 35%,transparent);color:inherit;border-radius:3px}
 .subjsw{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;background:var(--surface)}
 .subjsw button{border:0;background:none;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--muted)}
 .subjsw button.on{background:var(--brand);color:#fff}
@@ -171,6 +175,7 @@ function go(view, arg) {
   if (view === 'pick') return pick(arg);
   if (view === 'about') return about();
   if (view === 'written') return written();
+  if (view === 'collections') return collections(arg);
 }
 
 function home() {
@@ -200,6 +205,7 @@ function home() {
     <button class="mode" onclick="go('pick','study')"><span class="tag">Study mode</span><h3>Learn the topic</h3><p>Read the topic summary, then step through every question with the answer revealed on tap.</p></button>
     <button class="mode" onclick="startMistakes()" ${wrong ? '' : 'disabled style="opacity:.5"'}><span class="tag">Mistakes</span><h3>Redo what you missed</h3><p>${wrong ? wrong + ' questions you last answered wrong.' : 'Nothing yet — answer some questions first.'}</p></button>
     <button class="mode" onclick="startRandom()"><span class="tag">Quick 20</span><h3>Random mix</h3><p>20 random questions from the current level.</p></button>
+    ${store.subj === 'onc' ? `<button class="mode" onclick="go('collections')"><span class="tag">Collections</span><h3>Compare across diseases</h3><p>${(BANK.collections || []).map(c => c.title).slice(0, 4).join(' · ')} and more.</p></button>` : ''}
     ${store.subj === 'onc' ? `<button class="mode" onclick="go('written')"><span class="tag">Written exam</span><h3>Essay questions</h3><p>${(BANK.written || []).length} past NCI Cairo MSc essay questions with answer outlines. ${Object.keys(store.wdone || {}).length} practised.</p></button>` : ''}
   </div>
   <footer>Progress is saved in this browser only. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
@@ -335,6 +341,33 @@ function revealStudy() {
 }
 function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
 
+function collections(id) {
+  session = null; const C = BANK.collections || [];
+  const hl = (t, f) => { const e = esc(t); if (!f) return e; const i = e.toLowerCase().indexOf(f); return i < 0 ? e : e.slice(0, i) + '<mark>' + e.slice(i, i + f.length) + '</mark>' + e.slice(i + f.length); };
+  if (!id) {
+    setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+    $('#app').innerHTML = `<h1>Collections</h1><p class="lead">Cross-disease study sheets: the same question asked across every tumour. Search finds a term in all collections at once.</p>
+      <input class="search" id="q" placeholder="Search all collections, e.g. MYCN, CD99, halo sign" oninput="window._cs(this.value)">
+      <div id="clist"></div>`;
+    const render = f => {
+      f = (f || '').toLowerCase().trim();
+      if (!f) { $('#clist').innerHTML = `<div class="grid">${C.map(c => `<button class="mode" onclick="go('collections','${c.id}')"><span class="tag">${c.s.reduce((n, x) => n + x.i.length, 0)} entries</span><h3>${esc(c.title)}</h3><p>${esc(c.d)}</p></button>`).join('')}</div>`; return; }
+      const hits = []; C.forEach(c => c.s.forEach(x => x.i.forEach(([a, b]) => { if ((a + ' ' + b).toLowerCase().includes(f)) hits.push([c, x, a, b]); })));
+      $('#clist').innerHTML = hits.length ? `<div class="card" style="padding:0">${hits.map(([c, x, a, b]) => `<div class="ci"><div class="hint">${esc(c.title)} · ${esc(x.h)}</div><b>${hl(a, f)}</b><span>${hl(b, f)}</span></div>`).join('')}</div>` : '<p class="hint">Nothing found.</p>';
+    };
+    window._cs = render; render(''); return;
+  }
+  const c = C.find(x => x.id === id);
+  setActions(`<button class="btn ghost" onclick="go('collections')">All collections</button><button class="btn ghost full" onclick="home()">Home</button>`);
+  $('#app').innerHTML = `<h1>${esc(c.title)}</h1><p class="lead">${esc(c.d)}</p>
+    <input class="search" id="q" placeholder="Filter this collection" oninput="window._cf(this.value)"><div id="cbody"></div>`;
+  const render = f => {
+    f = (f || '').toLowerCase().trim();
+    $('#cbody').innerHTML = c.s.map(x => { const it = x.i.filter(([a, b]) => !f || (a + ' ' + b).toLowerCase().includes(f)); if (!it.length) return '';
+      return `<details class="group" open><summary><span class="chev">▸</span>${esc(x.h)}<span class="count">${it.length}</span></summary>${it.map(([a, b]) => `<div class="ci"><b>${hl(a, f)}</b><span>${hl(b, f)}</span></div>`).join('')}</details>`; }).join('') || '<p class="hint">Nothing matches.</p>';
+  };
+  window._cf = render; render('');
+}
 function written() {
   session = null;
   const W = BANK.written || []; store.wdone = store.wdone || {};
