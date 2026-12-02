@@ -90,6 +90,20 @@ Q: What is the approximate incidence of acquired aplastic anaemia in Western cou
 - About 1 per billion per year
 E: Incidence is about 2 per million per year in the West and higher in parts of Asia.
 
+
+Q: In suspected acquired aplastic anaemia, which finding helps exclude hypocellular MDS?
+* A normal karyotype, with expert review of morphology
+- A raised HbF
+- A positive DAT
+- Splenomegaly
+E: Clonal cytogenetic abnormalities and dysplasia favour MDS. AA has a normal karyotype, and expert haematopathology helps.
+Q: Which cytokines mediate marrow suppression in acquired aplastic anaemia?
+* IFN-γ and TNF-α, mainly by Fas-mediated apoptosis of progenitors
+- IL-6 and IL-1
+- TPO and EPO
+- IL-10 and TGF-β only
+E: Activated T cells release IFN-γ and TNF-α, which induce Fas on CD34+ cells and apoptosis. This is why immunosuppression works.
+
 @T hm-aa-supp | Bone marrow failure | Aplastic anaemia: supportive care | easy | Lanzkowsky 7e, Ch 6
 R: Minimise but do not withhold transfusions. Do extended red cell typing before transfusing, avoid family donors, use leukodepleted (CMV-safe) products and single-donor platelets, and irradiate products after immunosuppression. Suppress menses, avoid aspirin, use soft toothbrushes, avoid rectal temperatures, and use aminocaproic acid for mucosal bleeding (not with haematuria). Treat fever with neutropenia with broad-spectrum antibiotics and add antifungals after 4–7 days of fever. Patients on IST need Pneumocystis prophylaxis.
 N: Extended typing before any transfusion lowers sensitisation to minor antigens and helps identify later antibodies.
@@ -158,6 +172,20 @@ Q: What type of platelet product is preferred in aplastic anaemia when available
 - Fresh frozen plasma
 - Cryoprecipitate
 E: Single-donor platelets reduce donor exposures and sensitisation.
+
+
+Q: How is the ATG skin test interpreted?
+* Read at 10 minutes; a wheal ≥3 mm suggests sensitivity
+- Read at 48 hours; any redness is positive
+- Read at 1 minute; a wheal <1 mm is positive
+- It is not used with horse ATG
+E: A positive test prompts desensitisation or another product. Premedicate with diphenhydramine and paracetamol.
+Q: Which antibiotic interaction with ciclosporin does Lanzkowsky highlight?
+* IV trimethoprim–sulfamethoxazole lowers ciclosporin levels
+- Fluconazole lowers ciclosporin levels
+- Vancomycin lowers ciclosporin levels
+- Penicillin raises ciclosporin levels
+E: TMP-SMX IV decreases ciclosporin levels, whereas azoles raise them. Levels guide dosing.
 
 @T hm-aa-ist | Bone marrow failure | Aplastic anaemia: ATG, ciclosporin and eltrombopag | easy | Lanzkowsky 7e, Ch 6
 R: Without a matched sibling, give IST: horse ATG 40 mg/kg/day (or rabbit 5 mg/kg/day) on days 1–4 with methylprednisolone and a prednisone taper to prevent serum sickness, plus ciclosporin 10 mg/kg/day aiming for trough 200–400 ng/mL for 6–12 months, then a slow taper. Eltrombopag is approved first-line with ATG/CSA (over 2 years). Response is 75–85% in children at 3–6 months. Partial response means transfusion independence with ANC 500, platelets 20,000 and retics 20,000 or more. G-CSF is no longer routine.
@@ -538,6 +566,14 @@ Q: How often should bone marrow be examined in FA with mild-to-moderate cytopeni
 - Never
 E: Counts every 3–4 months and marrow yearly; intervals shorten with clonal or dysplastic changes.
 
+
+Q: How often does Lanzkowsky advise bone marrow surveillance in Fanconi anaemia?
+* Yearly, with morphology, cytogenetics and FISH for MDS/AML
+- Every 5 years
+- Only when counts fall
+- Monthly
+E: Annual marrow studies detect clonal evolution (for example, 1q gain, 3q, −7). HLA typing should be done at diagnosis.
+
 @T hm-dc | Bone marrow failure | Dyskeratosis congenita and telomere biology disorders | easy | Lanzkowsky 7e, Ch 6
 R: Dyskeratosis congenita (DC) is a telomere biology disorder with the triad of reticulated skin pigmentation (upper chest/neck), nail dystrophy and oral leukoplakia, plus marrow failure, cancer predisposition and pulmonary fibrosis. Very short telomeres support the diagnosis. Inheritance is most often X-linked (DKC1, dyskerin), but also AD (TERC, TERT, TINF2) or AR. Median diagnosis is about 15 years and pancytopenia about 10 years. HSCT results are poor because of organ damage, and IST does not work.
 N: Other features: epiphora, blepharitis, developmental delay, short stature, oesophageal webs, liver fibrosis, dental caries, early grey hair and alopecia, immunodeficiency.
@@ -615,6 +651,14 @@ Q: What is the median survival in DC?
 - About 70 years
 - Normal life expectancy
 E: Median survival is about 40–45 years, but only about 5 years in Hoyeraal–Hreidarsson syndrome.
+
+
+Q: About how many patients with dyskeratosis congenita develop progressive pulmonary fibrosis?
+* About 1 in 5
+- About 1 in 100
+- Nearly all
+- None
+E: Type II alveolar cells express telomerase, so short telomeres cause lung fibrosis. Pulmonary toxicity of HSCT conditioning must be minimised.
 
 @T hm-dba | Bone marrow failure | Diamond–Blackfan anaemia: genetics, features and diagnosis | easy | Lanzkowsky 7e, Ch 6
 R: Diamond–Blackfan anaemia (DBA) is a ribosomopathy: haploinsufficiency of ribosomal proteins (RPS19 in 20–25%, also RPL5, RPL11, RPS10, RPS26) makes erythroid progenitors prone to apoptosis. It is autosomal dominant (GATA1 and TSR2 are X-linked). Over 90% present in the first year (median anaemia at 2 months) with macrocytic anaemia, reticulocytopenia and a normocellular marrow lacking erythroid precursors. About half have anomalies (craniofacial, thumb including triphalangeal, GU, cardiac). eADA is raised in 80–85% and HbF is raised. Cancer risk is about 14% by 45 years.
@@ -773,6 +817,14 @@ Q: Which steroid complication is most significant in DBA?
 - Peptic ulcer
 - Avascular necrosis in all patients
 E: Poor growth is the major complication; patients with significant toxicity should switch to transfusions.
+
+
+Q: In DBA, when should prednisone be tapered?
+* Once Hb reaches about 10 g/dL, tapering to the minimum dose that maintains it
+- After 2 years regardless of Hb
+- Only after HSCT
+- Never; full dose is lifelong
+E: The goal is the lowest effective steroid dose to limit growth and bone toxicity. Steroid dependence above safe doses calls for transfusion or HSCT.
 
 @T hm-tec | Bone marrow failure | Transient erythroblastopenia of childhood | easy | Lanzkowsky 7e, Ch 6
 R: TEC is an acquired, self-limited red cell aplasia of previously healthy children aged 6 months to 4 years, often 1–2 months after a viral illness. Hb falls to 3–8 g/dL with 0% reticulocytes; WBC and platelets are usually normal. Unlike DBA, MCV, HbF and eADA are normal at diagnosis and there are no anomalies or family history. It is thought to be IgG-mediated suppression of erythroid progenitors. Most recover within 1 month; it rarely recurs. Transfuse only for cardiovascular compromise; steroids are not indicated.
@@ -1069,3 +1121,10 @@ Q: Which gene is mutated in about 90% of patients with Shwachman–Diamond syndr
 - DKC1
 - MPL
 E: About 90% have biallelic SBDS mutations; SDS combines neutropenia and pancreatic insufficiency.
+
+Q: In severe congenital neutropenia, acquired mutations in which gene correlate with progression to MDS/AML?
+* CSF3R (G-CSF receptor)
+- ELANE
+- HAX1
+- G6PC3
+E: Acquired CSF3R truncating mutations herald leukaemic transformation. Once MDS/AML develops, HSCT is mandatory.

@@ -72,6 +72,32 @@ Q: Which drug is approved for PV resistant or intolerant to hydroxyurea?
 - Eltrombopag
 E: The JAK1/2 inhibitor controls Hct, spleen size and pruritus.
 
+
+Q: Red cell mass isotope studies are no longer available in the US. How does Lanzkowsky define erythrocytosis instead?
+* Hb above the 99th centile of method-, age-, sex- and altitude-adjusted reference ranges
+- Hct above 50% at any age
+- Hb more than 2 g/dL above the population mean
+- Red cell count above 6 ×10¹²/L
+E: Erythrocytosis is defined statistically, as Hb above the 99th centile of an age-, sex-, method- and altitude-adjusted range. Spurious (relative) erythrocytosis comes from low plasma volume.
+Q: How often is JAK2 V617F found in children with polycythaemia vera, according to Lanzkowsky?
+* About 25–40%, far less often than in adults
+- About 95%, the same as in adults
+- Never; pediatric PV is always JAK2 exon 12
+- About 5%, because CALR mutations predominate
+E: Pediatric series report JAK2 V617F in only ~25–40%. Many children labelled as PV probably had an inherited erythrocytosis instead.
+Q: In PV, which problem does phlebotomy NOT control?
+* Leukocytosis, thrombocytosis and thrombosis risk
+- The haematocrit
+- Hyperviscosity symptoms
+- Red cell mass
+E: Phlebotomy controls only the haematocrit. Leukocytosis is an independent thrombosis risk factor, so low-dose aspirin, and cytoreduction when needed, are added.
+Q: A cyanotic child has an SaO₂ of 89%, a raised Hb and a raised EPO. Which category of erythrocytosis is this?
+* Secondary, appropriate (hypoxic) erythrocytosis
+- Primary erythrocytosis
+- Secondary, inappropriate EPO production
+- Relative (spurious) erythrocytosis
+E: Hypoxia is the commonest cause, and SaO₂ <92% points to a cardiopulmonary cause. Inappropriate EPO comes from tumours, renal cysts or hydronephrosis.
+
 @T hm-ery-congenital | Erythrocytosis | Congenital erythrocytosis: EPOR, hypoxia sensing, high-affinity Hb | easy | Lanzkowsky 7e, Ch 10
 R: Primary familial and congenital erythrocytosis (PFCP) is autosomal dominant, due to truncating EPOR mutations (exon 8, losing the negative regulatory domain); EPO is low, haemopoiesis polyclonal, and there is no splenomegaly or leukaemic risk. Hypoxia-sensing defects raise EPO: Chuvash erythrocytosis (homozygous VHL R200W) with thrombosis and pulmonary hypertension, PHD2 (EGLN1) loss and HIF-2alpha (EPAS1) gain-of-function. High-oxygen-affinity haemoglobins and 2,3-BPG deficiency lower the P50; they are found by P50 measurement and globin sequencing. Phlebotomy is unhelpful or harmful in compensatory erythrocytosis.
 N: PFCP: phlebotomy only for hyperviscosity symptoms.
@@ -133,6 +159,26 @@ Q: What is the normal range of P50?
 - About 100 mmHg
 E: P50 is the oxygen tension at which Hb is 50% saturated.
 
+
+Q: Why does phlebotomy harm patients with Chuvash erythrocytosis?
+* It raises the risk of arterial and venous thrombosis and stroke
+- It causes iron overload
+- It triggers malignant transformation
+- It suppresses EPO production
+E: Chuvash erythrocytosis (homozygous VHL R200W) has thrombosis from childhood, and phlebotomy increases that risk.
+Q: Which test is the only reliable screen for a high-oxygen-affinity haemoglobin?
+* P50 measurement
+- Hb electrophoresis
+- Serum EPO
+- Red cell 2,3-BPG level
+E: Many high-affinity variants are electrophoretically silent. P50 (from a Hemox analyser or calculated from venous gas) is the screen, and phlebotomy should be avoided because the erythrocytosis is compensatory.
+Q: Why can a somatic EPAS1 (HIF2A) mutation causing erythrocytosis be missed on blood testing?
+* The mutation sits in non-haematopoietic tissues such as paragangliomas and is absent from blood cells
+- EPAS1 is not covered by any NGS panel
+- The variant is always mosaic in the germline at less than 1%
+- The mutation affects only reticulocytes, which are lost in sample processing
+E: In Pacak–Zhuang syndrome (paraganglioma, somatostatinoma, erythrocytosis), the mutation is in non-haematopoietic tissue, so peripheral blood testing is negative.
+
 @T hm-ery-neonate | Erythrocytosis | Neonatal polycythaemia | easy | Lanzkowsky 7e, Ch 10
 R: Neonatal polycythaemia (venous Hct 65% or more) affects 0.4–4% of births, more at altitude. Causes are intrauterine hypoxia (SGA, placental insufficiency, maternal hypertension, smoking, maternal diabetes), hypertransfusion (twin-to-twin, maternofetal, delayed cord clamping), endocrine (CAH, thyroid disease), trisomies 13, 18 and 21 and Beckwith–Wiedemann syndrome. Viscosity rises exponentially above Hct 65%. Complications include hyperbilirubinaemia (20–30%), hypoglycaemia (about 40%), hypocalcaemia, NEC, renal vein thrombosis and seizures. Partial exchange transfusion is for symptomatic infants with Hct over 65% or asymptomatic over 70%, but long-term benefit is unproven.
 N: Hct peaks at birth and falls over 2 weeks; physiological due to fetal hypoxia and high-affinity HbF.
@@ -184,3 +230,16 @@ Q: Which fluid is used for partial exchange transfusion in neonatal polycythaemi
 - Packed red cells
 - Dextrose 50%
 E: Crystalloid is as effective as plasma products and avoids transfusion risks.
+
+Q: Which fluid does Lanzkowsky recommend for partial exchange transfusion in neonatal polycythaemia?
+* Normal saline or Ringer's lactate
+- Fresh frozen plasma
+- 5% albumin only
+- Packed red cells diluted in saline
+E: Crystalloids are as effective, cheap and available. FFP adds infection risk with no benefit. There is little evidence that exchange improves long-term outcome.
+Q: Why are capillary samples unreliable for diagnosing neonatal polycythaemia?
+* They overestimate Hb and Hct compared with venous samples
+- They underestimate Hb because of tissue fluid dilution
+- They clot too quickly to measure
+- They miss nucleated red cells
+E: Capillary Hct reads significantly higher than venous, so a venous Hct is needed for the diagnosis.

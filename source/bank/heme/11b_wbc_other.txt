@@ -58,6 +58,20 @@ Q: Which cells can be misclassified as monocytes by automated counters?
 - Platelets
 E: Smear review prevents missing a malignancy.
 
+
+Q: Which blood-count abnormality is most frequent in GATA2 deficiency?
+* B lymphopenia (~86%)
+- Neutropenia (~90%)
+- Thrombocytosis (~70%)
+- Eosinophilia (~60%)
+E: The figures are B lymphopenia ~86%, NK lymphopenia ~82%, monocytopenia ~78% and neutropenia ~47%.
+Q: Which preventive measure does Lanzkowsky recommend in GATA2 deficiency?
+* Early HPV vaccination
+- Lifelong G-CSF
+- Splenectomy
+- Annual bronchoscopy
+E: GATA2 patients get severe HPV disease and dysplasia, so early HPV and varicella vaccination, hearing screening and compression for lymphoedema are advised.
+
 @T hm-eos-baso | White cell disorders | Eosinophilia, hypereosinophilic syndromes and basophilia | easy | Lanzkowsky 7e, Ch 11
 R: Blood eosinophilia is an AEC over 500/µL (mild 500–1500, moderate 1500–5000, severe over 5000). Hypereosinophilia is AEC over 1500/µL on two occasions at least a month apart, or tissue eosinophilia; hypereosinophilic syndrome adds eosinophil-mediated organ damage. Most pediatric eosinophilia is secondary — helminths (Toxocara in young children, Strongyloides), allergy, drugs (DRESS), immunodeficiency (hyper-IgE, DOCK8, WAS, IPEX, Omenn) and malignancy (Hodgkin, T-cell lymphoma, ALL with t(5;14)). Myeloid neoplasms with PDGFRA (FIP1L1–PDGFRA), PDGFRB, FGFR1 or PCM1–JAK2 rearrangements cause clonal HES; PDGFRA/B forms respond dramatically to imatinib. Basophilia over 1000/µL persisting should prompt evaluation for CML.
 N: HES categories: myeloproliferative (clonal), lymphocytic (aberrant CD3−CD4+ T cells secreting IL-5), overlap (e.g. EGPA), associated (secondary), familial, idiopathic (commonest).
@@ -150,6 +164,26 @@ Q: What proportion of pediatric HES is idiopathic?
 - None
 E: Myeloproliferative HES is about 8% in children.
 
+
+Q: Which cytokine mainly drives eosinophil release from the marrow?
+* IL-5
+- IL-3
+- IL-4
+- G-CSF
+E: IL-5 drives eosinophil production and marrow egress, and eotaxins recruit them into tissue. Anti-IL-5 depletion is well tolerated.
+Q: Lymphocytic HES carries a T-cell clone with which immunophenotype, and what can it progress to?
+* CD3−CD4+ (often CD5 bright, CD7 loss); can progress to angioimmunoblastic T-cell lymphoma
+- CD3+CD8+; progresses to T-LGL leukaemia
+- CD3+CD4−CD8−; progresses to ALPS
+- CD19+CD5+; progresses to CLL
+E: L-HES is driven by IL-5 from an aberrant T-cell clone. It is usually indolent but can transform to angioimmunoblastic T-cell lymphoma.
+Q: What is the approximate lifespan of a circulating basophil?
+* 2–3 days
+- 6–8 hours
+- 2–3 weeks
+- 120 days
+E: Basophils survive about 2–3 days. The C/EBPα versus GATA2 balance decides basophil versus mast-cell fate.
+
 @T hm-lymph | White cell disorders | Lymphocytosis, lymphopenia, SCID and newborn TREC screening | easy | Lanzkowsky 7e, Ch 11
 R: Reactive lymphocytosis is far commoner than malignancy: EBV and CMV (atypical CD8 lymphocytes), pertussis (small cleaved lymphocytes; toxin blocks lymphocyte homing), toxoplasma, acute HIV, DRESS and post-splenectomy states. Monomorphic lymphocytosis, cytopenias or blasts demand flow cytometry and marrow. Germline CARD11 gain-of-function causes BENTA (B-cell expansion with NF-κB and T-cell anergy). Lymphopenia is mainly T-cell loss; newborn screening for T-cell receptor excision circles (TRECs) detects SCID. Typical SCID has CD3 <300/µL or absent naïve (CD45RA+) T cells; Omenn syndrome has oligoclonal autoreactive T cells with rash, lymphadenopathy and eosinophilia. SCID requires isolation, prophylaxis and HSCT (or gene therapy for ADA/X-SCID); XLA (BTK) needs lifelong IVIG.
 N: TRECs are excised TCRα locus circles that do not replicate — a direct measure of thymic output; maternal engraftment or oligoclonal expansion does not raise TRECs.
@@ -240,3 +274,16 @@ Q: Which lymphocytes expand in EBV infectious mononucleosis?
 - CD4 T cells only
 - Plasma cells
 E: These are the atypical lymphocytes on the smear.
+
+Q: During thymic selection, what determines whether a double-positive thymocyte becomes CD4 or CD8?
+* The class of self-MHC it binds in the cortex: class II → CD4, class I → CD8
+- The cytokine milieu in the medulla
+- Whether it expresses γδ or αβ TCR
+- Its affinity for Fas ligand
+E: Positive selection on cortical epithelial self-MHC sets the lineage. Negative selection in the medulla removes autoreactive cells.
+Q: Defective CD40–CD40L interaction between Tfh cells and B cells causes which disease?
+* Hyper-IgM syndrome
+- ALPS
+- IPEX
+- Familial HLH
+E: CD40L is needed for class switching, so its absence gives high IgM with low IgG and IgA. Fas defects cause ALPS, perforin defects HLH, and FOXP3 (Treg) defects IPEX.

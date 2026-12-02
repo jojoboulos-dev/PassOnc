@@ -85,6 +85,20 @@ Q: A 12-year-old boy has iron-deficiency anaemia and eats a normal diet. What is
 - Reassurance and oral iron without further evaluation
 E: IDA outside the usual high-risk groups (young children, adolescent girls) should prompt a search for GI blood loss or malabsorption, such as IBD or celiac disease.
 
+
+Q: How does gastric acid affect dietary iron?
+* It converts insoluble environmental iron salts to an absorbable form
+- It inactivates haem iron
+- It blocks ferroportin
+- It degrades hepcidin
+E: Achlorhydria, PPIs and H. pylori impair non-haem iron absorption.
+Q: Iron deficiency with hypoalbuminaemia and oedema in a toddler suggests what?
+* Cow's milk protein-induced exudative enteropathy with low transferrin
+- Nephrotic syndrome from iron deficiency
+- Kwashiorkor without iron deficiency
+- Hereditary atransferrinaemia
+E: Enteric protein and blood loss from cow's milk cause hypoalbuminaemia and hypotransferrinaemia.
+
 @T hm-ida-cowmilk | Nutritional anemias | Cow's milk, enteropathy and blood-loss causes of IDA | easy | Lanzkowsky 7e, Ch 4
 R: Excess whole cow's milk is a classic cause of IDA in toddlers. It displaces iron-rich food, and a heat-labile milk protein can cause occult GI bleeding and an exudative enteropathy ("leaky gut") with loss of albumin, transferrin, immunoglobulin, copper and calcium. Severe chronic IDA from any cause can itself cause enteropathy and malabsorption. Other blood-loss causes include menstrual loss, parasites (hookworm, whipworm), epistaxis, idiopathic pulmonary hemosiderosis, Goodpasture, hematuria/hemoglobinuria and dialysis.
 N: Suspect cow's milk as the cause when: intake is at least 24 oz/day; there is hypoalbuminaemia (± oedema) with hypotransferrinaemia; IDA is not explained by LBW, poor intake or rapid growth; response to oral iron is poor or IDA recurs; stools are guaiac-positive without visible bleeding.
@@ -567,6 +581,14 @@ Q: What is the recommended dietary allowance of vitamin B12 for children?
 - 1000 µg/day
 E: The paediatric RDA is 0.9–2.4 µg/day, which is why deficiency takes a long time to develop once stores are adequate.
 
+
+Q: In congenital intrinsic factor deficiency, which statement is true?
+* Some patients have no detectable IF, while others have immunologically detectable but non-functional IF
+- Antibodies to parietal cells are always present
+- The gastric mucosa is atrophic
+- It presents in adolescence only
+E: Congenital IF deficiency has normal gastric mucosa and acid and no autoantibodies, unlike juvenile pernicious anaemia.
+
 @T hm-cbl-inborn | Nutritional anemias | Inborn errors of cobalamin and folate metabolism | easy | Lanzkowsky 7e, Ch 4
 R: Intracellular B12 must be converted to adenosylcobalamin (cofactor for methylmalonyl-CoA mutase, so deficiency raises MMA) and methylcobalamin (cofactor for methionine synthase, so deficiency raises homocysteine). The cbl disorders are autosomal recessive (about 1 in 61,000): cblA/cblB (AdoCbl only: methylmalonic aciduria), cblE/cblG (MeCbl only: homocystinuria with megaloblastic anaemia), cblC/D/F (both). Folate inborn errors include hereditary folate malabsorption (PCFT/SLC46A1), MTHFR deficiency and glutamate formiminotransferase deficiency.
 N: Methylmalonyl-CoA mutase (needs AdoCbl): methylmalonyl-CoA to succinyl-CoA; deficiency gives raised MMA, severe metabolic acidosis.
@@ -798,6 +820,14 @@ Q: What is the thrombosis-related risk of B12 or folate deficiency?
 - Reduced protein C synthesis
 - Antiphospholipid antibodies are always induced
 E: Both deficiencies raise homocysteine, which is associated with vascular thrombosis.
+
+
+Q: Which clinical feature points to B12 rather than folate deficiency in a child with megaloblastic anaemia?
+* Peripheral neuropathy with paraesthesia and gait difficulty
+- Glossitis
+- Pallor
+- Diarrhoea
+E: Neurological involvement suggests B12 deficiency. Both deficiencies cause glossitis, pallor and GI symptoms.
 
 @T hm-mega-tx | Nutritional anemias | Treatment of B12 and folate deficiency; rare megaloblastic anaemias | easy | Lanzkowsky 7e, Ch 4
 R: B12 deficiency: cyanocobalamin 25–100 µg daily (oral, IM or deep SC) for a week, then weekly, then monthly, or monthly IM 200–1000 µg maintenance; lifelong if the cause persists. Reticulocytes rise by day 3–4 and peak day 6–8; the marrow becomes normoblastic within about 3 days. Folic acid must not be given alone in B12 deficiency because it can precipitate neurological damage. Folate deficiency: exclude B12 deficiency, then oral folic acid 1–5 mg/day. Folinic acid is reserved for DHFR-inhibitor toxicity.

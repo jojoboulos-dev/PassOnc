@@ -108,6 +108,20 @@ Q: A woman has mild thrombocytopenia (80,000) in late pregnancy with normal coun
 - The baby needs prophylactic IVIG
 E: Gestational thrombocytopenia (5–10% of pregnancies) is benign for the baby.
 
+
+Q: Which maternal HLA type raises the risk of HPA-1a alloimmunisation about 25-fold?
+* HLA-DRB3*01:01
+- HLA-B27
+- HLA-DQ2
+- HLA-A2
+E: HPA-1a-negative mothers who carry HLA-DRB3*01:01 are the ones who usually make anti-HPA-1a.
+Q: After a NAIT-related intracranial haemorrhage, what follow-up does Lanzkowsky advise?
+* Repeat cranial imaging monthly for 3 months to detect hydrocephalus
+- MRI only if seizures occur
+- Weekly platelet counts for 1 year
+- EEG at 6 months
+E: Post-haemorrhagic hydrocephalus can evolve, so serial imaging for 3 months is advised.
+
 @T hm-plt-kmp | Platelet disorders | Kasabach–Merritt phenomenon and secondary neonatal causes | easy | Lanzkowsky 7e, Ch 12
 R: Kasabach–Merritt phenomenon (KMP) is platelet trapping and consumptive coagulopathy within kaposiform haemangioendothelioma (KHE) or tufted angioma: severe thrombocytopenia, hypofibrinogenaemia and raised D-dimer. It occurs in about 70% of KHE and never with common infantile haemangioma. Prophylactic platelets are avoided (they enlarge the tumour). Treatment is steroids with vincristine or sirolimus; MRI defines extent.
 N: KHE: infants, red-purple indurated plaque over 5 cm, extremities/trunk/retroperitoneum; risk rises with size (over 5–8 cm) and deep infiltration.
@@ -152,6 +166,14 @@ Q: An infant has lethargy, ketosis, neutropenia and thrombocytopenia with a swea
 - Maple syrup urine disease
 - Galactosaemia
 E: Isovaleric acidaemia has a sweaty-feet odour and marrow suppression.
+
+
+Q: Kasabach–Merritt phenomenon never occurs with which lesion?
+* Common infantile haemangioma
+- Kaposiform haemangioendothelioma
+- Tufted angioma
+- KHE with lymphatic component
+E: KMP is a localised consumptive coagulopathy within KHE or tufted angioma. Infantile haemangiomas (GLUT1+) do not cause it.
 
 @T hm-plt-inherited | Platelet disorders | Inherited thrombocytopenias | easy | Lanzkowsky 7e, Ch 12
 R: Inherited thrombocytopenias are classified by platelet size: large (Bernard–Soulier, MYH9-related disease, gray platelet, GATA1, Paris–Trousseau), normal (CAMT, TAR, RUNX1, ANKRD26, ETV6) and small (Wiskott–Aldrich/XLT). Bernard–Soulier lacks GPIb-IX-V (vWF receptor), giving giant platelets and absent ristocetin agglutination. MYH9-RD (the commonest) has Döhle-like inclusions with risks of nephropathy, deafness and cataracts. WAS has microthrombocytes, eczema, immunodeficiency and lymphoma risk. CAMT (MPL) progresses to aplasia; TAR has absent radii with thumbs present and improves after the first year.
@@ -288,6 +310,32 @@ Q: Which deletion causes Paris–Trousseau/Jacobsen syndrome?
 - 7q deletion
 - 17p deletion
 E: Loss of FLI1 impairs platelet granule development; Jacobsen syndrome adds dysmorphism and heart defects.
+
+
+Q: In Bernard–Soulier syndrome, which markers are reduced on platelet flow cytometry?
+* CD42a (GPIX) and CD42b (GPIbα)
+- CD41 and CD61 (GPIIb/IIIa)
+- CD62P
+- CD36
+E: BSS lacks the GPIb–IX–V complex. Loss of CD41/CD61 means Glanzmann thrombasthenia.
+Q: Why does gray platelet syndrome cause myelofibrosis?
+* Absent α-granules let growth factors such as TGF-β leak into the marrow
+- MPL mutation drives megakaryocyte proliferation
+- Immune destruction of megakaryocytes causes scarring
+- Dense-granule serotonin activates fibroblasts
+E: Without α-granules to store them, cytokines leak from megakaryocytes and drive marrow fibrosis.
+Q: How does a fingerstick drop placed directly on a slide help with platelet clumps?
+* Clumps disappear in EDTA-induced pseudothrombocytopenia but persist in VWD 2B and platelet-type VWD
+- Clumps disappear in VWD 2B but persist in pseudothrombocytopenia
+- It measures platelet size accurately
+- It detects antiplatelet antibodies
+E: The fingerstick sample avoids EDTA, so true in-vivo aggregation (type 2B or platelet-type VWD) still shows clumps.
+Q: Which inherited thrombocytopenia typically progresses to aplastic anaemia by about age 5?
+* Congenital amegakaryocytic thrombocytopenia (MPL)
+- TAR syndrome
+- MYH9-related disorder
+- Bernard–Soulier syndrome
+E: CAMT lacks the TPO receptor, so stem cells fail and trilineage aplasia follows. HSCT is curative.
 
 @T hm-itp-dx | Platelet disorders | Immune thrombocytopenia: pathogenesis and diagnosis | easy | Lanzkowsky 7e, Ch 12
 R: ITP is the commonest cause of thrombocytopenia in children (peak 2–5 years, late winter/spring), often 1–3 weeks after a viral illness or live vaccine. Autoantibodies (mainly against GPIIb/IIIa and GPIb/IX) cause splenic clearance (or hepatic clearance after desialylation) and also suppress platelet production. It is a diagnosis of exclusion: isolated thrombocytopenia under 100,000 with a normal smear and examination. About 80% resolve within 12 months. ICH occurs in about 0.5%. Phases: newly diagnosed (under 3 months), persistent (3–12 months), chronic (over 12 months).
@@ -487,6 +535,20 @@ Q: Which platelet threshold suggests avoiding competitive contact sports in ITP?
 - There is no restriction
 E: Contact sports are avoided under 30,000/µL, and treatment can be discussed to permit participation.
 
+
+Q: Why is IVIG made today unlikely to cause thrombosis from factor XIa?
+* FXIa is now removed during manufacture
+- IVIG is given only with heparin
+- FXIa is inactivated by solvent–detergent treatment
+- Modern IVIG is recombinant
+E: Lanzkowsky notes FXIa contamination (a thrombosis cause) has been removed. Products have ≥2 viral inactivation steps.
+Q: In children with chronic ITP, which TPO receptor agonist has more long-term pediatric data according to Lanzkowsky?
+* Romiplostim
+- Eltrombopag
+- Avatrombopag
+- Lusutrombopag
+E: Lanzkowsky notes more long-term pediatric experience with romiplostim. Both romiplostim and eltrombopag are approved for children.
+
 @T hm-tma | Platelet disorders | TTP, HUS and complement-mediated TMA | easy | Lanzkowsky 7e, Ch 12
 R: Thrombotic microangiopathies share microangiopathic haemolysis (schistocytes), thrombocytopenia and organ injury. TTP results from severe ADAMTS13 deficiency (activity under 10%), so ultralarge vWF multimers cause platelet microthrombi; acquired TTP (anti-ADAMTS13 IgG) is treated urgently with plasma exchange, steroids and rituximab ± caplacizumab, while congenital TTP (ADAMTS13 gene, 9q34) is treated with plasma infusion. STEC-HUS follows bloody diarrhoea (E. coli O157:H7) and is managed supportively. Complement-mediated (atypical) HUS responds to eculizumab.
 N: Acquired TTP: 4–11 per million, mostly adults/adolescents; female, African-American, autoimmunity, pregnancy; relapse in a third, mortality 10–20%.
@@ -562,6 +624,20 @@ Q: To which receptor does Shiga toxin bind on endothelial and renal cells?
 - C5a receptor
 - CD20
 E: Binding to Gb3 causes endothelial apoptosis and a prothrombotic state.
+
+
+Q: When should rituximab be given relative to plasma exchange in immune TTP?
+* Ideally not within 48 h before the next exchange, so the drug is not removed
+- Immediately before each exchange
+- Only after exchange is stopped for 4 weeks
+- Mixed into the replacement plasma
+E: Plasma exchange removes rituximab, so it is timed to avoid an exchange within the next ~48 hours. Caplacizumab is an update beyond the book.
+Q: In children, essential thrombocythaemia is less often JAK2-positive than in adults. Which other mutations are relatively more frequent?
+* MPL and CALR
+- BCR-ABL1
+- KIT D816V
+- PDGFRA
+E: Pediatric ET is often triple-negative or MPL/CALR. Reactive thrombocytosis (infection, iron deficiency, asplenia) is far more common.
 
 @T hm-plt-function | Platelet disorders | Platelet function disorders and thrombocytosis | easy | Lanzkowsky 7e, Ch 12
 R: Glanzmann thrombasthenia is absence or dysfunction of GPIIb/IIIa: normal count and morphology, no aggregation with any agonist except ristocetin, severe mucocutaneous bleeding; DDAVP does not help, platelets (HLA-matched) and rFVIIa are used. Storage pool deficiencies include dense-granule defects (Hermansky–Pudlak with albinism, Chédiak–Higashi) and alpha-granule defects (gray platelets). Treatment of mild defects: DDAVP, antifibrinolytics, hormones. Thrombocytosis in children is nearly always reactive (infection, inflammation, iron deficiency, post-splenectomy); essential thrombocythaemia is rare.

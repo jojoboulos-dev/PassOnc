@@ -84,6 +84,20 @@ Q: Which is a correct statement about granulocyte transfusions?
 - They need no ABO crossmatch
 E: High red cell content needs crossmatching; donors are primed with steroids ± G-CSF.
 
+
+Q: Why might a CMV-seronegative granulocyte product be requested?
+* Granulocytes cannot be leukoreduced, so leukoreduction cannot be used to make them CMV-safe
+- Granulocytes are irradiated, which activates CMV
+- CMV-positive donors cannot receive G-CSF
+- It reduces febrile reactions
+E: Leukoreduction makes other components CMV-safe, but granulocytes are the leukocytes, so seronegative donors are used for at-risk recipients.
+Q: Which statement about directed blood donations is correct?
+* They are not safer than volunteer donations and are impractical in emergencies
+- They carry lower infection risk because donors are known
+- They prevent alloimmunisation
+- They are preferred for neonates in all cases
+E: First-time directed donors may have higher marker rates, and testing/ABO confirmation takes time.
+
 @T hm-tx-modify | Transfusion medicine | Leukoreduction, irradiation, washing and pathogen inactivation | easy | Lanzkowsky 7e, Ch 35
 R: Leukoreduction (filtering to under 5 × 10⁶ white cells per unit, retaining 85% of red cells) reduces febrile non-haemolytic reactions, HLA alloimmunisation and cell-associated viruses such as CMV ("CMV-safe"). Irradiation (25–50 Gy, gamma or X-ray) stops donor T-lymphocytes from proliferating and prevents transfusion-associated GVHD — leukoreduction does not. Irradiated red cells leak potassium, so irradiate close to issue for neonates and large transfusions. Washing removes plasma (IgA deficiency with anti-IgA, recurrent severe allergy, removal of maternal antibody in NAIT platelets) but shortens expiry to 24 h (RBC) or 4 h (platelets). Volume reduction concentrates units for fluid-sensitive patients. Pathogen inactivation (psoralen plus UV light) is approved for platelets and does not inactivate prions.
 N: Irradiation indications: HSCT recipients, congenital T-cell immunodeficiency, intrauterine and neonatal exchange transfusions, premature neonates, Hodgkin lymphoma, purine analogues (fludarabine, clofarabine), ATG/alemtuzumab, HLA-matched or directed donations from relatives, granulocytes.
@@ -221,6 +235,14 @@ Q: What is the mortality of transfusion-associated GVHD?
 - About 30%
 - It is always self-limited
 E: Donor T cells attack recipient marrow as well, causing pancytopenia.
+
+
+Q: How does TRALI differ from TACO?
+* TRALI does not respond to diuretics and can be fatal within 48–72 h; TACO responds to diuresis
+- TRALI causes hypertension; TACO causes hypotension
+- TRALI occurs days after transfusion; TACO within minutes
+- TRALI is IgE-mediated
+E: TRALI is non-cardiogenic lung injury (donor anti-HLA/HNA antibodies), whereas TACO is volume overload with hypertension that responds to diuretics.
 
 @T hm-tx-special | Transfusion medicine | Neonates, haemoglobinopathies and therapeutic apheresis | easy | Lanzkowsky 7e, Ch 35
 R: Anaemia of prematurity results from low iron stores, inadequate erythropoietin response, short red cell survival and phlebotomy losses. Stable preterm infants are commonly transfused at Hb ≤8 g/dL with leukoreduced, irradiated aliquots from one dedicated unit. PlaNeT-2 showed that a platelet threshold of 25 × 10⁹/L was safer than 50 × 10⁹/L in non-bleeding preterm neonates. In sickle cell disease, simple transfusion targets about Hb 10 g/dL (avoid hyperviscosity) while exchange lowers HbS (target under 30% for stroke). Extended matching (at least Rh C/E and Kell) reduces alloimmunisation. Therapeutic apheresis removes or exchanges a component (plasma exchange for TTP, red cell exchange for SCD) via central access, with albumin or saline replacement and calcium for citrate toxicity.

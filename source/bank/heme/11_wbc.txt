@@ -61,6 +61,20 @@ Q: Which smear finding suggests Chédiak–Higashi syndrome?
 - Auer rods
 E: Giant granules occur in all granule-containing cells in Chédiak–Higashi syndrome.
 
+
+Q: In a child with hyperleukocytosis (WBC >100,000/µL), which statement fits Lanzkowsky?
+* It is almost always neoplastic and is a medical emergency
+- It is usually a leukaemoid reaction to infection
+- It is benign unless the WBC exceeds 300,000/µL
+- It mainly reflects spurious counting from platelet clumps
+E: Hyperleukocytosis is almost always due to leukaemia or another myeloproliferative process and needs urgent management.
+Q: In unexplained neutropenia, which test screens for Shwachman–Diamond syndrome?
+* Faecal elastase and serum isoamylase (with pancreatic ultrasound)
+- Dihydrorhodamine flow cytometry
+- Antineutrophil antibodies
+- Serial counts three times weekly for 6 weeks
+E: Pancreatic insufficiency marks SDS. Serial counts screen for cyclic neutropenia, and DHR is the test for CGD.
+
 @T hm-neutropenia-cong | White cell disorders | Congenital neutropenias: ELANE (SCN, cyclic), SDS, WHIM | easy | Lanzkowsky 7e, Ch 11
 R: ELANE mutations cause both severe congenital neutropenia (persistent ANC under 500, promyelocyte arrest, early deep infections, high MDS/AML risk) and cyclic neutropenia (nadirs every 21 days with mouth ulcers and fevers). G-CSF works for both but SCN needs higher doses (start about 5 µg/kg/day) than cyclic neutropenia (about 2.5 µg/kg/day). Shwachman–Diamond syndrome (SBDS, autosomal recessive ribosomopathy) combines neutropenia, exocrine pancreatic insufficiency and skeletal anomalies with an 8% 10-year MDS/AML risk. WHIM syndrome (CXCR4 gain-of-function) gives warts, hypogammaglobulinaemia, infections and myelokathexis (neutrophils trapped in the marrow).
 N: ELANE: misfolded elastase triggers the unfolded protein response and apoptosis; 45–60% of SCN.
@@ -126,6 +140,20 @@ Q: What is the 10-year incidence of MDS/AML in Shwachman–Diamond syndrome?
 - About 80%
 - None
 E: Transformation is common enough to warrant marrow surveillance.
+
+
+Q: A child has refractory, extensive warts, bronchiectasis and neutropenia, and the marrow neutrophils have hypersegmented pyknotic nuclei. What is the diagnosis?
+* WHIM syndrome
+- Chédiak–Higashi syndrome
+- Shwachman–Diamond syndrome
+- GATA2 deficiency
+E: WHIM (CXCR4 gain-of-function) gives warts, hypogammaglobulinaemia, infections and myelokathexis, with apoptotic hypersegmented neutrophils retained in the marrow.
+Q: Which gene is NOT among those Lanzkowsky lists as causing an SDS-like phenotype?
+* ELANE
+- DNAJC21
+- EFL1
+- SRP54
+E: DNAJC21, EFL1 and SRP54 cause SDS-like phenotypes. ELANE causes severe congenital and cyclic neutropenia.
 
 @T hm-phagocyte | White cell disorders | Phagocyte function disorders: LAD-1, Chédiak–Higashi, CGD | easy | Lanzkowsky 7e, Ch 11
 R: Leukocyte adhesion deficiency type 1 (ITGB2, defective CD18) causes neutrophilia with no pus, delayed umbilical cord separation, severe periodontitis, non-healing ulcers and poor wound healing; diagnose by flow for CD11b/CD18. Chédiak–Higashi syndrome (LYST) causes partial albinism, giant granules, infections, bleeding, neurodegeneration and an accelerated HLH phase. Chronic granulomatous disease (NADPH oxidase defects, about 1 in 200,000; X-linked CYBB commonest) causes catalase-positive infections (S. aureus, Serratia, Burkholderia, Nocardia, Aspergillus) and granulomatous inflammation; screen with dihydrorhodamine (DHR) flow. CGD needs lifelong co-trimoxazole and azole prophylaxis; HSCT is curative.
@@ -222,3 +250,22 @@ Q: How do corticosteroids cause neutrophilia?
 - By preventing apoptosis in the marrow only
 - By splenic release
 E: Steroids raise the count without increasing production.
+
+Q: In the DHR test for CGD, what produces the fluorescence?
+* Phagocyte hydrogen peroxide oxidising dihydrorhodamine to rhodamine 123
+- Superoxide reducing nitroblue tetrazolium to formazan
+- Myeloperoxidase converting chloride to hypochlorous acid
+- Complement fixation on opsonised bacteria
+E: Activated NADPH oxidase makes H₂O₂, which oxidises DHR to fluorescent rhodamine 123. NBT is the older slide test.
+Q: Which biologic improved periodontitis and wound healing in LAD-1?
+* Ustekinumab (anti-IL-12/23 p40)
+- Tocilizumab (anti-IL-6R)
+- Anakinra (IL-1R antagonist)
+- Emapalumab (anti-IFN-γ)
+E: In LAD-1, the IL-23/IL-17 axis drives periodontitis, and blocking it with ustekinumab improved lesions.
+Q: Which clinical association is described in female carriers of X-linked CGD?
+* Autoimmune and rheumatological features (lupus-like)
+- Progressive myopathy
+- Severe Aspergillus infections in most
+- Neutropenia
+E: X-linked CGD carriers often have autoimmune/lupus-like features. Low DHR-positive fractions may also predispose them to infection.
