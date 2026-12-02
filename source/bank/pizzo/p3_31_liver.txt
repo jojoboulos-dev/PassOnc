@@ -1,0 +1,61 @@
+@T pz3-liver | Hepatic tumors | Pizzo: hepatoblastoma biology, CHIC risk, trials and HCC | hard | Pizzo ch. 31
+R: Pizzo's liver tumour chapter. CHIC (the Children's Hepatic tumors International Collaboration) pooled 1,605 hepatoblastoma patients from eight trials run by four study groups (with CINECA) to build the risk stratification now used in PHITT. EFS was adversely associated with advanced PRETEXT group, major vessel involvement (portal or hepatic veins/IVC), multifocality, tumour rupture, metastases, low AFP and older age. PRETEXT describes four liver sections, whereas Couinaud describes segments, and anatomical resections follow Couinaud/Bismuth. Hepatocyte-specific MRI contrast (gadoxetate, gadobenate) is now the imaging gold standard. When resection isn't possible at diagnosis, percutaneous or laparoscopic biopsy is safe. A large solitary PRETEXT IV tumour can downstage to POST-TEXT III after neoadjuvant chemotherapy.
+N: Pizzo HB biology: CTNNB1 is the commonest mutation, NFE2L2 (NRF2) second (<10%, chemo-resistant aggressive subset); high-risk molecular signature — high NFE2L2, LIN28B, HMGA2, SALL4, AFP, low let-7, HNF1A activity; PIK3CA mutations with p-AKT/p-mTOR; hedgehog and Notch (cholangiocytic differentiation) pathways; INI1 (BAF47) staining is essential for liver tumours with low AFP (rhabdoid).
+N: Pizzo trials: SIOPEL 6 — cisplatin ± sodium thiosulfate in standard-risk HB (STS reduced hearing loss without hurting EFS/OS); AHEP0731 — low-risk VI ± C5VD, intermediate C5VD (plus doxorubicin), high-risk window then C5VD; SIOPEL 4 weekly dose-dense cisplatin + doxorubicin/carboplatin cures more metastatic HB (overall EFS/OS ~65%/69%, metastatic 57%/63%); non-responders — alternative chemo and resection of lung metastases; AHEP0731 set surgical guidelines.
+N: Pizzo HCC and others: HCC NOS vs fibrolamellar (gains 1q, 8q, loss 18q, DNAJB1–PRKACA fusion) vs HC-NOS (intermediate HB/HCC features in older children); sorafenib + PLADO — 4 of 7 unresectable HCC achieved PR (2 then resected); TACE/TARE and ablation (RFA, ethanol, cryotherapy; tumours <4 cm) for unresectable HCC; PHITT HCC surgical guidelines; hepatocellular neoplasm NOS provisional category; FNH — hyperechoic, central scar, radiating septa; NRH vs large regenerative nodules; undifferentiated embryonal sarcoma — pseudocapsule rim enhancement; one rare tumour series ~65% female with ectopic ACTH Cushing syndrome; AFP also raised in HCC, GCT, mesenchymal hamartoma, infantile haemangioma, hepatitis, tyrosinaemia.
+Q: What dataset underlies the CHIC hepatoblastoma risk stratification used in PHITT?
+* 1,605 patients from eight trials run by the four major HB study groups (COG, SIOPEL, GPOH, JPLT)
+- A single-institution cohort of 100 patients
+- SEER registry data only
+- Adult HCC trials
+- Only SIOPEL 1
+E: CHIC combined PRETEXT, metastases, AFP, age and annotation factors (V, P, E, F, R) into backbone risk groups.
+Q: Which agent reduced cisplatin-induced hearing loss in standard-risk hepatoblastoma in SIOPEL 6?
+* Sodium thiosulfate
+- Amifostine
+- Dexrazoxane
+- Mesna
+- Leucovorin
+E: Sodium thiosulfate given 6 hours after cisplatin reduced ototoxicity without compromising EFS or OS. It is now FDA-approved (Pedmark) for this use.
+Q: Which test is essential for a liver tumour with a low AFP, according to Pizzo?
+* INI1 (BAF47/SMARCB1) immunohistochemistry to exclude rhabdoid tumour
+- CD99
+- Myogenin
+- Synaptophysin
+- β-hCG staining
+E: Low-AFP "hepatoblastoma" may be malignant rhabdoid tumour (SMARCB1 loss) or small cell undifferentiated HB, both with poor prognosis.
+Q: Which fusion is characteristic of fibrolamellar carcinoma?
+* DNAJB1–PRKACA
+- ETV6–NTRK3
+- EWSR1–FLI1
+- PAX3–FOXO1
+- KIAA1549–BRAF
+E: Fibrolamellar HCC affects adolescents with normal livers and has normal AFP. Surgery is the main treatment.
+Q: What did SIOPEL 4 show in high-risk hepatoblastoma?
+* Weekly dose-dense cisplatin with doxorubicin and carboplatin, though toxic, cured more children with metastatic disease (metastatic EFS/OS ~57%/63%)
+- Cisplatin alone was sufficient for metastatic disease
+- Liver transplant was contraindicated
+- Outcomes were worse than SIOPEL 3
+- No patients with lung metastases survived
+E: Non-responders should get alternative chemotherapy and resection of residual pulmonary metastases.
+Q: Which molecular profile marks high-risk hepatoblastoma?
+* High NFE2L2, LIN28B, HMGA2, SALL4 and AFP, with low let-7
+- Low AFP with high let-7
+- Isolated CTNNB1 deletion with fetal histology
+- High HNF4A and normal AFP
+- TERT promoter wild-type with NRAS mutation
+E: NFE2L2 activation (<10%) marks a chemoresistant β-catenin-mutant subset.
+Q: Which interventional option suits small unresectable HCC lesions (generally <4 cm)?
+* Percutaneous ablation (RFA, ethanol injection or cryotherapy)
+- External beam whole-liver RT
+- Hepatic artery ligation
+- Intrathecal chemotherapy
+- Splenectomy
+E: TACE and TARE are options for larger unresectable HCC or as a bridge to transplant.
+Q: What did Pizzo report for sorafenib with PLADO in unresectable pediatric HCC?
+* 4 of 7 had a partial response, and 2 were subsequently resected
+- No responses
+- All achieved CR
+- The combination was abandoned for cardiac toxicity
+- Responses occurred only in fibrolamellar HCC
+E: Responses are modest. Complete resection, or transplant within criteria, remains key to cure.
