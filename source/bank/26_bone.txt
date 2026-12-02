@@ -4,6 +4,7 @@ N: Osteosarcoma is the commonest primary malignant bone tumour in children/adole
 N: Sites: metaphyses of long bones with fastest growth — distal femur (~40%), proximal tibia (~20%), proximal humerus (~10%); axial/pelvic rarer and worse.
 N: Predisposition: hereditary retinoblastoma (RB1 — especially in RT field), Li–Fraumeni (TP53), Rothmund–Thomson (RECQL4, poikiloderma), Werner, Bloom, Diamond–Blackfan; Paget disease and prior radiation in adults.
 N: Biology: complex karyotype, chromothripsis; TP53 and RB1 pathway loss in most.
+N: Lanzkowsky gap-fill: Werner syndrome (progeria adultorum — scleroderma-like skin, loss of subcutaneous fat, premature greying, cataracts) predisposes to osteosarcoma; murine OS models involve p53, Rb, Wnt, Notch, IGF, mTOR, MYC, FOS and chronic PTH exposure.
 Q: The peak incidence of osteosarcoma in girls is at about age:
 * 12 years
 - 5 years
@@ -93,6 +94,9 @@ N: Osteosarcoma is relatively radioresistant — RT only for unresectable sites 
 N: High-dose MTX toxicity: delayed clearance with AKI → hydration, urine alkalinisation (pH >7), leucovorin, glucarpidase; avoid NSAIDs, PPIs, penicillins, trimethoprim, IV contrast.
 N: Mifamurtide (L-MTP-PE) is approved in Europe with chemotherapy for localised resectable osteosarcoma (not FDA).
 N: Late effects: cisplatin ototoxicity/nephrotoxicity, doxorubicin cardiotoxicity, infertility, prosthesis complications, second malignancies.
+N: Goals of neoadjuvant chemotherapy: shrink tumour and oedema for less radical surgery, treat micrometastases early, and allow assessment of histological response; alkalinising fluids continue with HD-MTX until levels fall adequately.
+N: Joint effusion on imaging may suggest tumour extension into the joint; lung metastases are increasingly removed by less invasive (thoracoscopic) approaches, though thoracotomy with palpation is traditional.
+N: MTP-PE improved OS but not EFS (with interpretation concerns), so it is not standard in the US.
 Q: What are the three core drugs of standard osteosarcoma chemotherapy?
 * High-dose methotrexate, doxorubicin, cisplatin (MAP)
 - Vincristine, doxorubicin, cyclophosphamide
@@ -185,6 +189,7 @@ N: Fusions: EWSR1–FLI1 t(11;22)(q24;q12) ~85%, EWSR1–ERG t(21;22) ~10%; rare
 N: Ewing-like round cell sarcomas are now separate entities: CIC–DUX4 (worse, CD99 patchy, WT1/ETV4+), BCOR–CCNB3 (young boys, bone), EWSR1–non-ETS fusions (e.g. EWSR1–NFATC2).
 N: Very rare in children of African and East Asian ancestry (protective EGR2 GGAA microsatellite polymorphism); peak 10–20 years; M>F.
 N: Secondary mutations: STAG2 loss (~15–20%), TP53 (~5–7%), CDKN2A deletion — STAG2/TP53 adverse.
+N: Epidemiological links to inguinal hernia history and farmworker parents have been reported for Ewing sarcoma but are unproven; tumour cells have round/oval nuclei with indistinct nucleoli.
 Q: What is the most common translocation in Ewing sarcoma?
 * t(11;22)(q24;q12) EWSR1-FLI1
 - t(21;22) EWSR1-ERG
@@ -266,6 +271,7 @@ N: AEWS1031: adding vincristine/topotecan/cyclophosphamide to VDC/IE did not imp
 N: Relapse: within 2 years poor (<10%); late relapse better (~20–30%); salvage — irinotecan/temozolomide, cyclophosphamide/topotecan, high-dose ifosfamide, gemcitabine/docetaxel; rEECur trial favoured high-dose ifosfamide.
 N: Maintenance vincristine/irinotecan/temozolomide, IGF-1R antibodies and PARP inhibitors are under study.
 N: Late effects: second malignancies (AML/MDS from etoposide/alkylators, RT-induced sarcoma), infertility, cardiomyopathy, renal tubulopathy (ifosfamide Fanconi syndrome), pelvic growth problems.
+N: Filgrastim is essential for 2-weekly interval compression; dexrazoxane is added once cumulative doxorubicin exceeds 225 mg/m²; local control decisions are made by a multidisciplinary musculoskeletal team balancing function and late effects; FDG PET/CT is more accurate than bone scan for staging.
 Q: The standard chemotherapy for localised Ewing sarcoma in North America is:
 * VDC alternating with IE given every 2 weeks (interval compressed)
 - MAP
@@ -315,6 +321,7 @@ N: Chondrosarcoma is rare in children (secondary to osteochondromas — heredita
 N: Giant cell tumour of bone: epiphyseal (after physeal closure — young adults), eccentric lytic "soap bubble" lesion, H3F3A G34W mutation; curettage with adjuvants or resection; denosumab (RANKL inhibitor) for unresectable; can metastasise to lung (benign implants).
 N: Benign mimics: osteoid osteoma (night pain relieved by NSAIDs, nidus <1.5 cm, RFA), aneurysmal bone cyst (USP6 rearrangement, fluid–fluid levels — vs telangiectatic OS), unicameral bone cyst (fallen fragment sign), osteochondroma, LCH, chondroblastoma (epiphyseal before physeal closure).
 N: Adamantinoma and osteofibrous dysplasia: tibial diaphysis; chordoma (brachyury, clivus/sacrum; poorly differentiated SMARCB1-deficient chordoma in children).
+N: Chondrosarcoma research targets: PTHrP signalling in enchondromas, PDGFR antibodies and HDAC inhibitors (promising); TKIs and aromatase inhibitors disappointed; combination therapy likely needed.
 Q: Hereditary multiple exostoses, a precursor of secondary chondrosarcoma, is caused by mutations in:
 * EXT1 or EXT2
 - IDH1
