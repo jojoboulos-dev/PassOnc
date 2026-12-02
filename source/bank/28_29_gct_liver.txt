@@ -1,5 +1,11 @@
 @T gct-bio | Extracranial germ cell tumors | Biology, histology and tumour markers of germ cell tumours | easy | Lanzkowsky ch. 28
 R: GCTs arise from primordial germ cells (yolk sac endoderm → migrate around hindgut to gonads). Bimodal: 0–4 y and puberty onwards; 3.5% of childhood cancers but 13.9% at 15–19 y. Germinomatous (seminoma/dysgerminoma/germinoma) vs non-germinomatous: teratoma (mature/immature, graded 1–3 by neuroepithelium), yolk sac tumour (Schiller–Duval bodies; commonest malignant histology in young children), embryonal carcinoma, choriocarcinoma (syncytiotrophoblast, β-hCG), mixed. Childhood GCT: gains 1q, 20q, losses 1p, 6q; adult/adolescent: isochromosome 12p (80% of adult testicular). miR-371–373 and miR-302 cluster overexpressed in all malignant GCT (serum marker). Markers: AFP high in YST (~70% of NGGCT; interpret with age-specific infant norms), β-hCG high in choriocarcinoma (also ~20% of germinomas mildly), LDH-1. Pure teratoma secretes neither — raised marker implies malignant elements.
+N: GCTs arise from primordial germ cells that migrate along the midline (yolk sac → gonadal ridge) — hence midline extragonadal sites (sacrococcygeal, mediastinal, retroperitoneal, pineal/suprasellar).
+N: Bimodal: infants (sacrococcygeal teratoma, yolk sac tumour of testis/sacrum) and adolescents (gonadal, mediastinal); ~3% of cancers under 15 and ~14% at 15–19.
+N: Histology: germinoma/seminoma/dysgerminoma (PLAP, OCT3/4, SALL4, CD117, D2-40; β-hCG may be mildly raised from syncytiotrophoblasts), embryonal carcinoma (CD30, OCT3/4), yolk sac tumour (AFP, glypican-3, SALL4; Schiller–Duval bodies), choriocarcinoma (β-hCG, cytotrophoblast + syncytiotrophoblast), teratoma (mature/immature, graded by immature neuroepithelium), mixed.
+N: Markers: AFP half-life 5–7 days (physiologically very high in neonates — falls to adult levels by ~8–12 months; use age-specific normals); β-hCG half-life 24–36 hours; LDH nonspecific.
+N: Isochromosome 12p in adolescent/adult-type GCTs (not in infant yolk sac tumours or teratomas, which show 1p/6q/1q changes).
+N: Predisposition: Klinefelter (mediastinal GCT), DSD with Y material (gonadoblastoma → dysgerminoma — prophylactic gonadectomy), cryptorchidism (testicular), Down syndrome, Currarino triad (sacral defect, anorectal malformation, presacral mass).
 Q: Schiller–Duval bodies are characteristic of:
 * Yolk sac (endodermal sinus) tumour
 - Embryonal carcinoma
@@ -45,6 +51,13 @@ E: Normal neonatal AFP levels are high and decline to adult levels by ~8–12 mo
 
 @T gct-clin | Extracranial germ cell tumors | Sites, presentation and management of extracranial germ cell tumours | easy | Lanzkowsky ch. 28
 R: Sites: sacrococcygeal 42% (commonest extragonadal), ovary 24%, testis 9%, mediastinum 7%, retroperitoneum 4%. ~20% metastatic (lungs, liver, nodes). Sacrococcygeal teratoma: neonatal, mostly benign — complete excision INCLUDING the coccyx (recurrence, often as YST, if coccyx left); malignancy risk rises with delayed resection. Ovarian: abdominal pain/mass, torsion; dysgerminoma 10–20% bilateral; gliomatosis peritonei doesn't affect prognosis. Testis: prepubertal YST (85% stage I), surgery via inguinal orchiectomy with high ligation — never transscrotal (upstages). Mediastinal NGGCT in adolescent males — associated with Klinefelter. Gonadoblastoma/dysgerminoma in phenotypic females with Y chromosome (gonadal dysgenesis) → prophylactic gonadectomy. Treatment: surgery; stage I gonadal tumours observed with marker monitoring; others PEB (cisplatin, etoposide, bleomycin) — 3 vs 4 cycles by risk; carboplatin substitution (UK) to reduce ototoxicity; mature/immature teratomas surgery alone (immature teratoma in children: surgery even with microscopic YST foci per COG). Overall survival >90% for most.
+N: Sacrococcygeal teratoma: commonest neonatal tumour (~1 in 35,000 births, F:M ~3–4:1); Altman types I (mostly external) to IV (presacral only — later diagnosis, higher malignancy); malignancy risk rises after 2 months (yolk sac tumour); complete excision including coccyx (recurrence if coccyx retained); monitor AFP for 3 years.
+N: Fetal SCT: high-output cardiac failure, hydrops, polyhydramnios, dystocia, haemorrhage.
+N: Ovarian GCT: abdominal pain/torsion, mass, precocious puberty (hCG); mature cystic teratoma (dermoid) commonest benign; dysgerminoma commonest malignant; immature teratoma; mixed.
+N: Testicular GCT: painless scrotal mass; infants — yolk sac tumour/teratoma (prepubertal type, good prognosis); adolescents — mixed non-seminomatous; inguinal orchidectomy with high ligation of the cord — never scrotal approach (alters lymphatic drainage).
+N: Mediastinal GCT (anterior): adolescent boys, airway compression; Klinefelter; worst prognosis of malignant extracranial GCT in adolescents (>12 years) — associated haematological malignancy (AMKL) in some.
+N: Growing teratoma syndrome: enlarging mass with normalising markers during chemotherapy — mature teratoma; resect, do not escalate chemotherapy.
+N: Management principles: complete resection for teratomas; observation (watch-and-wait with marker/imaging surveillance) for completely resected stage I malignant gonadal GCT; cisplatin-based chemotherapy (PEB/JEB) for higher stages.
 Q: What is the most common site of extragonadal germ cell tumours in children?
 * Sacrococcygeal region
 - Mediastinum
@@ -104,6 +117,14 @@ E: Contralateral ovary should be assessed.
 
 @T hb | Hepatic tumors | Hepatoblastoma | easy | Lanzkowsky ch. 29
 R: Liver tumours 1–2% of childhood cancers; hepatoblastoma ~two-thirds, 80% <3 y; incidence doubling (survival of very low birth weight infants is a risk). Risks: Beckwith–Wiedemann/hemihyperplasia (screen AFP + ultrasound every 3 months to 4 y), FAP/Gardner (APC), trisomy 18, prematurity. CTNNB1 mutations ~70%. Histology: pure fetal (well-differentiated; very low risk if resected), embryonal, macrotrabecular, small cell undifferentiated (must be INI1+, else rhabdoid; poor), mixed epithelial–mesenchymal. AFP raised in ~90%; AFP <100 ng/mL is a poor prognostic sign; serial AFP tracks response. Thrombocytosis (>500,000) is the commonest blood abnormality. β-hCG causing precocious puberty occasionally. 10–20% lung metastases. PRETEXT I–IV = number of liver sections involved. Complete resection is essential (transplant if unresectable after chemo). Cisplatin-based chemotherapy (cisplatin monotherapy for standard risk; C5VD; ± doxorubicin for high risk); sodium thiosulfate reduces cisplatin ototoxicity (SIOPEL-6, non-metastatic). RT not curative (liver tolerance).
+N: Hepatoblastoma: commonest pediatric liver malignancy (~2/3 of liver cancers), median age ~18 months, almost all <5 years; incidence rising (prematurity/very low birth weight is a major risk factor).
+N: Predisposition: Beckwith–Wiedemann (AFP screening every 3 months to age 4), FAP (APC), trisomy 18, VLBW (<1000 g), Simpson–Golabi–Behmel; CTNNB1 (β-catenin) activating mutations in ~80%.
+N: Presentation: asymptomatic abdominal mass/hepatomegaly, anorexia, weight loss; isosexual precocity (β-hCG) in boys; thrombocytosis (IL-6/TPO); AFP raised in ~90% (AFP <100 ng/mL is adverse — small cell undifferentiated, SMARCB1 loss).
+N: Histology: epithelial (fetal, embryonal, small cell undifferentiated, macrotrabecular) and mixed epithelial–mesenchymal (osteoid); pure fetal with low mitoses = most favourable (surgery alone if completely resected).
+N: PRETEXT (pre-treatment extent): I–IV by number of contiguous liver sections free of tumour (I: 3 free; II: 2 free; III: 1 free; IV: none) plus annotation factors V (hepatic veins/IVC), P (portal vein), E (extrahepatic), M (metastases — lung ~20%), F (multifocal), R (rupture), C (caudate), N (nodes).
+N: CHIC/PHITT risk: very low (PRETEXT I/II resectable, AFP >100), standard risk (cisplatin monotherapy — SIOPEL-6: sodium thiosulfate halved hearing loss), intermediate (C5VD — cisplatin, 5-FU, vincristine, doxorubicin, or cisplatin + doxorubicin), high risk (metastatic, AFP <100, age >8 — SIOPEL-4 dose-dense cisplatin + doxorubicin/carboplatin).
+N: Surgery is essential for cure: resection after neoadjuvant chemotherapy (POST-TEXT); unresectable PRETEXT IV or central tumours → primary liver transplantation (~80% survival); resection of lung metastases.
+N: Outcomes: overall ~80%; standard risk >90%; metastatic ~60–70%.
 Q: What is the most common primary malignant liver tumour in young children?
 * Hepatoblastoma
 - Hepatocellular carcinoma
@@ -184,6 +205,11 @@ E: WNT pathway activation (CTNNB1, also APC in FAP) is the hallmark.
 
 @T hcc | Hepatic tumors | Hepatocellular carcinoma and fibrolamellar carcinoma in children | easy | Lanzkowsky ch. 29
 R: HCC: older children/adolescents; associated with hepatitis B (geographic variation, Asia/Africa), tyrosinaemia, biliary atresia/cirrhosis, glycogen storage disease, PFIC. AFP raised in ~50% (lower than hepatoblastoma). Surgery is the mainstay; chemotherapy less effective; sorafenib. Fibrolamellar carcinoma: adolescents, non-cirrhotic liver, normal AFP, DNAJB1-PRKACA fusion from a ~400 kb deletion on chromosome 19.
+N: Pediatric HCC: older children/adolescents (>10 years); background liver disease in ~1/3 (hepatitis B — vaccination reduced incidence in Taiwan; tyrosinaemia type 1, PFIC/BSEP deficiency, glycogen storage disease, Alagille, Wilson, biliary atresia).
+N: Fibrolamellar carcinoma: adolescents/young adults without cirrhosis, DNAJB1–PRKACA fusion, normal AFP, raised vitamin B12-binding capacity/neurotensin, central scar with calcification; resection is the only cure; poor chemosensitivity.
+N: HCC is poorly chemosensitive; complete resection or transplant (Milan criteria extended in children) determines survival; sorafenib/atezolizumab–bevacizumab for advanced disease (adult data).
+N: Hepatocellular neoplasm NOS (HB/HCC features) in older children behaves aggressively.
+N: Benign liver tumours: infantile haemangioma (multifocal/diffuse — hypothyroidism), mesenchymal hamartoma (cystic, infants, 19q13 rearrangement — risk of undifferentiated embryonal sarcoma), focal nodular hyperplasia (after chemotherapy/RT), hepatic adenoma (GSD, steroids). Undifferentiated embryonal sarcoma of liver: 6–10 years, cystic on imaging, AFP normal.
 Q: Fibrolamellar carcinoma is characterised by:
 * DNAJB1-PRKACA fusion from a chromosome 19 deletion, normal AFP, adolescents
 - CTNNB1 mutation in infants
