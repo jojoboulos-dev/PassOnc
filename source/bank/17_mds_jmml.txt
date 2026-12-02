@@ -1,5 +1,16 @@
 @T mds | MDS and myeloproliferative disorders | Paediatric myelodysplastic syndromes | easy | Lanzkowsky ch. 17
 R: Paediatric MDS differs from adult: refractory cytopenia of childhood (RCC: blood blasts <2%, marrow <5%, often hypocellular — distinguish from aplastic anaemia by trephine) and MDS with excess blasts (marrow 5–19%). Germline predisposition in >30%: GATA2 deficiency (MonoMac/Emberger; monocytopenia, B/NK lymphopenia, warts, lymphoedema), SAMD9/SAMD9L (monosomy 7, may revert), ETV6, RUNX1, CEBPA, IBMFS (Fanconi, SDS, SCN, DBA, dyskeratosis congenita). Monosomy 7 is the commonest cytogenetic abnormality (then trisomy 8); monosomy 7 and complex karyotype predict progression. Adult splicing/epigenetic mutations are rare. Allogeneic HSCT is the only cure; RCC without monosomy 7/complex karyotype, transfusion needs or severe neutropenia may be watched; hypomethylating agents (azacitidine) as bridge.
+N: Pediatric MDS is usually hypocellular (unlike adult hypercellular MDS) and must be distinguished from aplastic anaemia and inherited marrow failure.
+N: Refractory cytopenia of childhood (RCC, provisional WHO entity) is >50% of pediatric MDS: <2% blood and <5% marrow blasts, dysplasia in ≥2 lineages or ≥10% of one; mostly normal karyotype.
+N: Higher grade: MDS with excess blasts (blood 2–19% or marrow 5–19%); 20–29% (old RAEB-T) is now treated per AML/MDS-EB criteria; children with ≥20% blasts and MDS-type genetics may behave like MDS.
+N: Germline predisposition in >30%: GATA2 (MonoMAC: monocytopenia, NK/B lymphopenia, warts, MAC, lymphoedema), SAMD9/SAMD9L (MIRAGE, ataxia-pancytopenia; monosomy 7 may be lost spontaneously), RUNX1, ETV6, Fanconi, SDS, DBA, telomere disorders.
+N: Monosomy 7 is the commonest cytogenetic lesion, then trisomy 8; 5q− is rare in children; monosomy 7 and complex karyotype predict progression.
+N: Adult MDS mutations (splicing factors SF3B1, U2AF1; epigenetic TET2, DNMT3A) are rare in children.
+N: Work-up: chromosome breakage (Fanconi) in every child before HSCT, telomere length, PNH flow, B12/folate/copper, viral studies, marrow trephine with CD34/CD61 IHC, FISH for 7, 8, 20.
+N: Mimics of dysplasia: copper deficiency, B12/folate deficiency, Pearson syndrome (ring sideroblasts, vacuolated precursors, pancreatic insufficiency), viral infection, drugs (valproate, MMF), GATA2.
+N: Therapy-related MDS: about 1–3% of treated children; alkylators/radiation → −5/−7; topoisomerase II → balanced 11q23/21q22; lower remission rates.
+N: HSCT (bone marrow, myeloablative, best available donor) is the only cure; no pre-HSCT chemotherapy for RCC; RCC with ANC >1000, no transfusions and normal karyotype may be watched; IST (ATG/ciclosporin) for hypocellular RCC without donor.
+N: RCC progresses to MDS-EB in about 30% over 5 years.
 Q: What is the most common cytogenetic abnormality in childhood MDS?
 * Monosomy 7
 - Trisomy 8
@@ -38,6 +49,15 @@ E: Hypomethylating agents are not curative; HSCT is the definitive therapy.
 
 @T jmml | MDS and myeloproliferative disorders | Juvenile myelomonocytic leukaemia (JMML) | easy | Lanzkowsky ch. 17
 R: JMML: MDS/MPN overlap of early childhood (median ~2 y); hepatosplenomegaly, lymphadenopathy, skin rash (eczema, JXG, café-au-lait), monocytosis >1000/μL (required), WBC usually >25,000 (median 33,000), circulating myeloid precursors, raised HbF for age, marrow blasts <20%, no BCR-ABL1. GM-CSF hypersensitivity. 85–90% have RAS-pathway mutations: PTPN11 (somatic, commonest), NRAS, KRAS, NF1 (200–500-fold risk in NF1), CBL (germline CBL — often spontaneous regression). Noonan syndrome (germline PTPN11) can cause a transient JMML-like disorder that resolves. Monosomy 7 in ~25%. Allogeneic HSCT is the only cure (~50–60%), relapse common; azacitidine as bridge; some NRAS/CBL cases regress.
+N: JMML: MDS/MPN overlap of early childhood (median ~2 years, boys more), 1.2 per million/year, ~2% of pediatric haematological malignancy.
+N: Diagnosis: monocytes >1000/µL, blood and marrow blasts <20%, splenomegaly (absent in 7–10%), no BCR–ABL1, plus a RAS-pathway mutation (PTPN11, NRAS, KRAS, CBL, NF1) or monosomy 7/other criteria (raised HbF for age, myeloid precursors on smear, GM-CSF hypersensitivity, STAT5 hyperphosphorylation).
+N: Clinical: hepatosplenomegaly, lymphadenopathy, skin rash (eczema, xanthomas, café-au-lait with NF1), pulmonary infiltrates; WBC usually >25,000 (median 33,000); thrombocytopenia.
+N: Genes: somatic PTPN11 ~35% (strongest gain of function, worst), NRAS/KRAS ~25%, NF1 ~10–15% (older, higher platelets), CBL ~15% (germline with LOH — often regresses, vasculitis risk), secondary SETBP1/JAK3 → poor.
+N: Noonan syndrome (germline PTPN11) may cause a transient JMML-like MPN that resolves; some germline/somatic NRAS cases also regress (normal HbF, higher platelets).
+N: Prognosis: median survival <1 year without HSCT; poor factors — age >2, platelets <33,000 (strongest), high HbF, PTPN11 somatic, DNA hypermethylation; death usually from respiratory failure.
+N: HSCT (busulfan-cyclophosphamide-melphalan) is the only cure: EFS ~52%; relapse is the main failure (~35%) — taper immunosuppression early (graft-versus-leukaemia); second HSCT salvages ~50%.
+N: Azacitidine produces responses and is used as bridge to HSCT (now FDA approved for JMML — update beyond Lanzkowsky); 6-MP/low-dose cytarabine for symptom control; MEK inhibitors (trametinib) under study.
+N: Mimics: viral infection (CMV, EBV, HHV-6), Wiskott–Aldrich, LAD, HLH, infantile malignant osteopetrosis, RALD, CML.
 Q: Which finding is REQUIRED for the diagnosis of JMML?
 * Absolute monocytosis >1000/μL
 - BCR-ABL1 fusion
