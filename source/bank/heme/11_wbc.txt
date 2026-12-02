@@ -1,0 +1,216 @@
+@T hm-wbc-basics | White cell disorders | Neutrophil kinetics, neutropenia grades and benign ethnic neutropenia | easy | Lanzkowsky 7e, Ch 11
+R: About 90% of neutrophils sit in marrow reserve pools, so the blood ANC reflects production, release, margination and tissue egress. Maturation takes 12–14 days (myeloblast, promyelocyte and myelocyte divide; metamyelocyte, band and segmented cell do not). Neutropenia: mild 1001–1500, moderate 501–1000, severe 500/µL or less; under 200 is agranulocytosis. Normal ranges depend on age and ancestry: many people of African and Middle Eastern descent have a lower ANC from the Duffy-null (DARC) polymorphism (benign ethnic neutropenia) with no infection or malignancy risk. A leukaemoid reaction is a non-malignant WBC over 50,000 with left shift.
+N: Marrow produces about 1.6 billion leukocytes/kg/day, over half neutrophils; only 2–3% of neutrophils circulate.
+N: Granules: primary (azurophilic, promyelocytes) — elastase, MPO; secondary (myelocytes) — lactoferrin, CD11b/CD18, NADPH oxidase components; tertiary/secretory — alkaline phosphatase.
+N: Neutrophils live hours to 5 days; release depends on G-CSF and CXCL12–CXCR4.
+N: Neonatal lower limits: ANC 5000 in the first 24 h, 1500 in the first 2 weeks.
+N: Spurious leukocytosis: platelet clumping, nucleated red cells, cryoglobulins.
+N: Duffy-null red cells resist Plasmodium vivax invasion; heterozygotes have normal counts.
+N: Leukaemoid reactions: severe bacterial infection, Kawasaki disease, Down syndrome neonates; distinguish from leukaemia/JMML.
+N: Neutrophil dysfunction categories (IUIS): congenital neutropenias, motility defects (LAD), respiratory burst defects (CGD); smear clues — giant granules (Chédiak–Higashi), bilobed agranular neutrophils (specific granule deficiency).
+Q: What ANC defines severe neutropenia?
+* 500/µL or less
+- 1500/µL or less
+- 1000/µL or less
+- 2000/µL or less
+- 100/µL or less only
+E: Mild 1001–1500, moderate 501–1000, severe 500 or less; under 200 is agranulocytosis.
+Q: Which polymorphism explains benign ethnic neutropenia?
+* Duffy antigen (DARC) null polymorphism
+- ELANE mutation
+- HAX1 mutation
+- G6PD deficiency
+- CSF3R activating mutation
+E: Homozygous Duffy-null individuals have lower baseline ANC without increased infections.
+Q: What proportion of neutrophils are in the circulating blood at any time?
+* About 2–3%
+- About 50%
+- About 25%
+- About 90%
+- About 10%
+E: About 90% remain in marrow reserves and most of the rest are in tissues.
+Q: What defines a leukaemoid reaction?
+* Non-malignant leukocytosis over 50,000/µL with mature neutrophils and left shift
+- Any WBC over 11,000/µL
+- Blast count over 20%
+- Lymphocytosis over 10,000/µL
+- Eosinophilia over 1500/µL
+E: Leukaemoid reactions occur with severe infection, Kawasaki disease and other stresses.
+Q: Which neutrophil granules contain myeloperoxidase and elastase?
+* Primary (azurophilic) granules
+- Secondary granules
+- Tertiary granules
+- Secretory vesicles
+- Dense granules
+E: Primary granules appear at the promyelocyte stage.
+Q: What is the lower limit of normal ANC during the first 24 hours of life?
+* 5000/µL
+- 500/µL
+- 1500/µL
+- 10,000/µL
+- 20,000/µL
+E: Birth stress releases neutrophils; the limit then falls to about 1500 over the first 2 weeks.
+Q: Which smear finding suggests Chédiak–Higashi syndrome?
+* Giant azurophilic granules in neutrophils
+- Bilobed neutrophils without granules
+- Döhle bodies alone
+- Hypersegmented neutrophils
+- Auer rods
+E: Giant granules occur in all granule-containing cells in Chédiak–Higashi syndrome.
+
+@T hm-neutropenia-cong | White cell disorders | Congenital neutropenias: ELANE (SCN, cyclic), SDS, WHIM | easy | Lanzkowsky 7e, Ch 11
+R: ELANE mutations cause both severe congenital neutropenia (persistent ANC under 500, promyelocyte arrest, early deep infections, high MDS/AML risk) and cyclic neutropenia (nadirs every 21 days with mouth ulcers and fevers). G-CSF works for both but SCN needs higher doses (start about 5 µg/kg/day) than cyclic neutropenia (about 2.5 µg/kg/day). Shwachman–Diamond syndrome (SBDS, autosomal recessive ribosomopathy) combines neutropenia, exocrine pancreatic insufficiency and skeletal anomalies with an 8% 10-year MDS/AML risk. WHIM syndrome (CXCR4 gain-of-function) gives warts, hypogammaglobulinaemia, infections and myelokathexis (neutrophils trapped in the marrow).
+N: ELANE: misfolded elastase triggers the unfolded protein response and apoptosis; 45–60% of SCN.
+N: Cyclic neutropenia: G-CSF does not abolish the nadir but shortens it (from 7–10 to 1–3 days); pre-G-CSF clostridial and gram-negative infections.
+N: SCN: annual marrow and quarterly counts; dental care; osteopenia; HSCT for poor G-CSF response or transformation; elastase inhibitors and gene editing in development.
+N: SDS: neutropenia in the first year, may fluctuate or progress to aplasia; pancreatic and skeletal features can be subtle; also chemotactic and lymphocyte defects; other genes DNAJC21, EFL1, SRP54; HSCT for refractory cytopenias or transformation.
+N: WHIM: 0.23 per million; hypercellular marrow with apoptotic hypersegmented neutrophils joined by long filaments; IVIG, prophylactic antibiotics, G-CSF for infections/surgery, CXCR4 antagonists (plerixafor, mavorixafor).
+Q: Which gene causes both severe congenital neutropenia and cyclic neutropenia?
+* ELANE
+- HAX1
+- SBDS
+- CXCR4
+- G6PC3
+E: ELANE encodes neutrophil elastase; different variants give the SCN or cyclic phenotype.
+Q: What is the typical period of cyclic neutropenia?
+* About 21 days
+- About 7 days
+- About 60 days
+- About 6 months
+- About 1 year
+E: Fevers, mouth ulcers and infections recur at roughly 3-week intervals.
+Q: How does G-CSF affect cyclic neutropenia?
+* It shortens the neutropenic nadir but does not abolish cycling
+- It abolishes the cycle completely
+- It worsens the nadir
+- It has no effect
+- It causes permanent neutrophilia
+E: The nadir shrinks from 7–10 days to 1–3 days.
+Q: Which G-CSF starting dose is typical for SCN?
+* About 5 µg/kg/day
+- About 0.5 µg/kg/day
+- About 50 µg/kg/day in all
+- About 2.5 µg/kg weekly
+- G-CSF is ineffective in SCN
+E: Most SCN patients respond to 3–10 µg/kg/day, refractory cases need much more; cyclic neutropenia starts around 2.5 µg/kg/day.
+Q: Which triad characterises Shwachman–Diamond syndrome?
+* Neutropenia, exocrine pancreatic insufficiency and skeletal anomalies
+- Neutropenia, eczema and thrombocytopenia
+- Neutropenia, albinism and neuropathy
+- Neutropenia, warts and hypogammaglobulinaemia
+- Neutropenia, cardiomyopathy and myopathy
+E: SDS is an SBDS ribosomopathy; pancreatic and skeletal signs may be subtle.
+Q: What is myelokathexis?
+* Retention of mature neutrophils in the bone marrow
+- Absence of myeloid precursors
+- Maturation arrest at the promyelocyte stage
+- Giant granules in neutrophils
+- Excess eosinophils in marrow
+E: In WHIM syndrome, gain-of-function CXCR4 keeps neutrophils in the marrow.
+Q: Which therapy class targets the cause of WHIM syndrome?
+* CXCR4 antagonists
+- JAK inhibitors
+- Anti-IL-5 antibodies
+- Interferon-gamma
+- Elastase inhibitors only
+E: CXCR4 antagonists release neutrophils and lymphocytes; IVIG and antibiotics are supportive.
+Q: What is the 10-year incidence of MDS/AML in Shwachman–Diamond syndrome?
+* About 8%
+- About 0.1%
+- About 50%
+- About 80%
+- None
+E: Transformation is common enough to warrant marrow surveillance.
+
+@T hm-phagocyte | White cell disorders | Phagocyte function disorders: LAD-1, Chédiak–Higashi, CGD | easy | Lanzkowsky 7e, Ch 11
+R: Leukocyte adhesion deficiency type 1 (ITGB2, defective CD18) causes neutrophilia with no pus, delayed umbilical cord separation, severe periodontitis, non-healing ulcers and poor wound healing; diagnose by flow for CD11b/CD18. Chédiak–Higashi syndrome (LYST) causes partial albinism, giant granules, infections, bleeding, neurodegeneration and an accelerated HLH phase. Chronic granulomatous disease (NADPH oxidase defects, about 1 in 200,000; X-linked CYBB commonest) causes catalase-positive infections (S. aureus, Serratia, Burkholderia, Nocardia, Aspergillus) and granulomatous inflammation; screen with dihydrorhodamine (DHR) flow. CGD needs lifelong co-trimoxazole and azole prophylaxis; HSCT is curative.
+N: LAD-1: autosomal recessive, about 1 per million; IL-17/IL-23 dysregulation drives periodontitis (tooth loss by adolescence); "cigarette paper" scars, pyoderma-like lesions, IBD; ustekinumab helped periodontitis; HSCT for severe disease.
+N: CHS: autosomal recessive; neutropenia, abnormal platelet aggregation; neurological decline in third decade even after HSCT; HSCT corrects haematological/immune disease.
+N: CGD: skin, lung, liver (abscess), GI, nodes; IBD and lupus-like disease; X-linked CGD may have McLeod phenotype (Kell); genes CYBB, CYBA, NCF1, NCF2, NCF4, CYBC1 (EROS).
+N: CGD: avoid BCG and live bacterial vaccines (live viral vaccines allowed); interferon-gamma prophylaxis used in some; early imaging for subtle signs.
+N: Secondary neutrophilia: infection (toxic granulation, Döhle bodies, vacuoles), stress, steroids (release reserve, block egress), G-CSF, Kawasaki, JIA, Sweet syndrome, asplenia, MPNs; hereditary neutrophilia from activating CSF3R is very rare.
+N: Secondary neutropenia: viral (commonest; days 1–2 through recovery), drugs (antibiotics, antithyroid, anticonvulsants; only 10% of drug cases are in the young), nutritional (copper, B12, folate, anorexia), immune (autoimmune neutropenia of infancy; alloimmune neonatal neutropenia — can affect the first pregnancy).
+Q: Which clinical sign in a neonate suggests leukocyte adhesion deficiency type 1?
+* Delayed separation of the umbilical cord with neutrophilia and no pus formation
+- Umbilical stump bleeding with normal PT
+- Giant platelet granules
+- Absent thymus
+- Hypocalcaemic seizures
+E: Neutrophils cannot adhere and migrate into tissues, so infections lack pus despite high blood counts.
+Q: Which test confirms LAD-1?
+* Flow cytometry showing absent or dysfunctional CD18/CD11b
+- DHR flow cytometry
+- Nitroblue tetrazolium test
+- Chromosome breakage test
+- Bone marrow biopsy
+E: LAD-1 is due to ITGB2 mutations affecting the beta-2 integrin CD18.
+Q: Which oral complication dominates LAD-1 in adolescence?
+* Severe periodontitis with loss of teeth
+- Oral thrush only
+- Macroglossia
+- Cleft palate
+- Gingival hyperplasia from leukaemia
+E: IL-17/IL-23 axis dysregulation causes destructive periodontitis.
+Q: Which screening test is used for chronic granulomatous disease?
+* Dihydrorhodamine (DHR) flow cytometry
+- CD18 flow cytometry
+- Sweat chloride
+- DAT
+- Nitroblue tetrazolium on a blood smear only after HSCT
+E: DHR measures the respiratory burst; abnormal results lead to genetic testing.
+Q: Which organisms are typical in CGD?
+* Catalase-positive organisms such as S. aureus, Serratia, Burkholderia, Nocardia and Aspergillus
+- Encapsulated bacteria only
+- Neisseria species only
+- Pseudomonas only
+- Mycoplasma only
+E: Catalase-positive organisms degrade their own peroxide, so phagocytes cannot borrow it.
+Q: Which vaccine must be avoided in CGD?
+* BCG
+- Measles–mumps–rubella
+- Varicella
+- Influenza (inactivated)
+- Hepatitis B
+E: Live bacterial vaccines are avoided; live viral vaccines are recommended.
+Q: What is the lifelong prophylaxis for CGD?
+* Co-trimoxazole plus an azole antifungal
+- Penicillin V only
+- IVIG only
+- Acyclovir only
+- No prophylaxis is needed
+E: Antibacterial and antifungal prophylaxis prevents most serious infections; HSCT is curative.
+Q: Which complication marks the accelerated phase of Chédiak–Higashi syndrome?
+* Haemophagocytic lymphohistiocytosis
+- Pulmonary fibrosis
+- Nephrotic syndrome
+- Myelofibrosis
+- Iron overload
+E: The accelerated HLH-like phase is the main cause of death; HSCT does not prevent later neurological decline.
+Q: Which inheritance pattern is most common in CGD?
+* X-linked (CYBB)
+- Autosomal dominant
+- Mitochondrial
+- Y-linked
+- Autosomal recessive only
+E: About two-thirds are X-linked gp91phox defects; others are autosomal recessive.
+Q: What is the most common cause of transient neutropenia in children?
+* Viral infection
+- Drug reaction
+- Copper deficiency
+- Cyclic neutropenia
+- Leukaemia
+E: Neutropenia begins early in viral illness and can last through marrow recovery.
+Q: How does alloimmune neonatal neutropenia differ from Rh disease?
+* It can affect the first pregnancy
+- It only affects third pregnancies
+- It is caused by IgM antibodies
+- It never causes infection
+- It is caused by maternal neutropenia
+E: Maternal antibodies against fetal neutrophil antigens cross the placenta, even in a first pregnancy.
+Q: How do corticosteroids cause neutrophilia?
+* By releasing marrow reserve neutrophils and reducing their egress into tissues
+- By stimulating G-CSF receptor mutations
+- By causing leukaemia
+- By preventing apoptosis in the marrow only
+- By splenic release
+E: Steroids raise the count without increasing production.

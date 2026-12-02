@@ -1,0 +1,171 @@
+@T hm-ery-class | Erythrocytosis | Classification of erythrocytosis and polycythaemia vera | easy | Lanzkowsky 7e, Ch 10
+R: Erythrocytosis is a true increase in red cell mass (relative erythrocytosis from low plasma volume must be excluded). Primary forms arise in erythroid progenitors that are hypersensitive to or independent of EPO, so EPO is low: congenital EPOR mutations (PFCP, polyclonal) or acquired polycythaemia vera (clonal, JAK2). Secondary forms have normal progenitors driven by EPO: appropriate (hypoxia — altitude, cyanotic heart or lung disease, high-affinity Hb, 2,3-BPG deficiency, hypoxia-sensing defects) or inappropriate (EPO-secreting tumours such as Wilms, hepatoma, cerebellar haemangioblastoma, renal lesions, androgens, EPO doping). PV is extremely rare in children, who have JAK2 V617F in only about 25–40%.
+N: WHO 2016 PV major criteria: Hb over 16.5 g/dL (men) or 16.0 (women) or raised red cell mass; hypercellular marrow with panmyelosis; JAK2 V617F or exon 12 mutation. Minor: subnormal EPO. Diagnosis = all three major, or first two plus minor.
+N: JAK2 V617F in over 98% of adult PV and about half of ET and myelofibrosis; 9p uniparental disomy in about 50%; exon 12 mutations in about 2% (isolated erythrocytosis).
+N: PV incidence 10–20 per 100,000 adults; only 0.1% present before age 20; children less symptomatic.
+N: Adult PV: a third present with thrombosis or bleeding; Budd–Chiari and mesenteric thrombosis in younger patients; erythromelalgia responds to aspirin; aquagenic pruritus; gout.
+N: Treatment (extrapolated from adults): phlebotomy to Hct under 45% (watch symptomatic iron deficiency), low-dose aspirin, cytoreduction (hydroxyurea 20–30 mg/kg/day; interferon-alpha/peg-interferon) for thrombosis, platelets over 1.5 million, symptomatic splenomegaly; ruxolitinib if HU-resistant/intolerant; anagrelide 0.5 mg twice daily for thrombocytosis.
+N: Hydroxyurea leukaemogenicity not proven (unlike alkylators and radioactive phosphorus).
+Q: What distinguishes primary from secondary erythrocytosis?
+* Primary has low EPO because progenitors are hypersensitive or independent of EPO; secondary has normal progenitors driven by increased EPO
+- Primary always has high EPO
+- Secondary is always clonal
+- Primary is always acquired
+- Secondary never involves hypoxia
+E: Serum EPO separates them: low in PV and EPOR mutations, normal-high in secondary causes.
+Q: Which mutation is present in over 98% of adult polycythaemia vera?
+* JAK2 V617F
+- CALR exon 9
+- MPL W515L
+- BCR-ABL1
+- EPOR truncation
+E: The gain-of-function JAK2 mutation drives EPO independence; children with PV have it far less often (25–40%).
+Q: Which Hb threshold for women is used in WHO 2016 PV criteria?
+* Over 16.0 g/dL
+- Over 18.0 g/dL
+- Over 14.0 g/dL
+- Over 20.0 g/dL
+- Over 12.0 g/dL
+E: Thresholds were lowered to 16.5 g/dL (men) and 16.0 g/dL (women) to improve sensitivity.
+Q: Which tumour is a classic cause of inappropriate (EPO-driven) erythrocytosis in children?
+* Wilms tumour
+- Neuroblastoma
+- Rhabdomyosarcoma
+- Ewing sarcoma
+- Hodgkin lymphoma
+E: Renal tumours, hepatoma and cerebellar haemangioblastoma can secrete EPO.
+Q: Which thrombosis site is particularly characteristic of PV in younger patients?
+* Budd–Chiari syndrome (hepatic vein thrombosis)
+- Cerebral venous sinus only
+- Renal vein
+- Retinal artery
+- Radial artery
+E: Hepatic and mesenteric vein thromboses are relatively specific for PV.
+Q: Which symptom of PV responds within hours to aspirin?
+* Erythromelalgia
+- Aquagenic pruritus
+- Gout
+- Splenomegaly
+- Headache from hyperviscosity in all cases
+E: Burning red extremities result from platelet activation and respond to aspirin.
+Q: What haematocrit target is used for phlebotomy in PV?
+* Under 45%
+- Under 30%
+- Under 55%
+- Under 60%
+- Under 70%
+E: Phlebotomy aims for Hct under 45%; iron deficiency eventually makes control easier.
+Q: Which drug is approved for PV resistant or intolerant to hydroxyurea?
+* Ruxolitinib
+- Imatinib
+- Anagrelide
+- Danazol
+- Eltrombopag
+E: The JAK1/2 inhibitor controls Hct, spleen size and pruritus.
+
+@T hm-ery-congenital | Erythrocytosis | Congenital erythrocytosis: EPOR, hypoxia sensing, high-affinity Hb | easy | Lanzkowsky 7e, Ch 10
+R: Primary familial and congenital erythrocytosis (PFCP) is autosomal dominant, due to truncating EPOR mutations (exon 8, losing the negative regulatory domain); EPO is low, haemopoiesis polyclonal, and there is no splenomegaly or leukaemic risk. Hypoxia-sensing defects raise EPO: Chuvash erythrocytosis (homozygous VHL R200W) with thrombosis and pulmonary hypertension, PHD2 (EGLN1) loss and HIF-2alpha (EPAS1) gain-of-function. High-oxygen-affinity haemoglobins and 2,3-BPG deficiency lower the P50; they are found by P50 measurement and globin sequencing. Phlebotomy is unhelpful or harmful in compensatory erythrocytosis.
+N: PFCP: phlebotomy only for hyperviscosity symptoms.
+N: Chuvash: autosomal recessive VHL loss-of-function; endemic in Chuvashia (Volga) and Ischia; normal P50; low blood pressure, varicose veins, vascular anomalies; thrombosis and strokes increased by phlebotomy; no VHL tumours.
+N: EPAS1 mosaicism: erythrocytosis with later paraganglioma/phaeochromocytoma and somatostatinoma.
+N: Normal P50 22–28 mmHg; high-affinity Hb shows low P50; electrophoresis may miss variants.
+N: Hypoxia-inducible factors: HIF-alpha hydroxylated by PHDs, bound by VHL and degraded; hypoxia stabilises HIF, inducing EPO.
+Q: What is the molecular basis of primary familial and congenital erythrocytosis (PFCP)?
+* Truncating mutations of the EPO receptor removing its negative regulatory domain
+- JAK2 V617F
+- VHL R200W homozygosity
+- Beta-globin high-affinity mutation
+- PHD2 loss
+E: Truncated EPOR is hypersensitive to EPO, so EPO levels are low; haemopoiesis is polyclonal.
+Q: How does PFCP differ from PV?
+* PFCP is polyclonal with no leukocytosis, thrombocytosis, splenomegaly or transformation
+- PFCP is clonal and transforms to AML
+- PFCP has high EPO
+- PFCP affects only platelets
+- PFCP responds to JAK inhibitors only
+E: PFCP is a benign congenital erythroid disorder.
+Q: Which mutation causes Chuvash erythrocytosis?
+* Homozygous VHL R200W
+- Heterozygous EPOR truncation
+- JAK2 exon 12
+- EPAS1 gain-of-function
+- HBB high-affinity variant
+E: Loss of VHL function stabilises HIF, raising EPO in normoxia.
+Q: Which screening test identifies high-oxygen-affinity haemoglobins?
+* P50 measurement
+- Hb electrophoresis
+- Serum EPO only
+- JAK2 testing
+- Bone marrow biopsy
+E: Electrophoresis can miss variants; low P50 is the reliable screen, then globin sequencing.
+Q: Why is phlebotomy detrimental in high-oxygen-affinity haemoglobinopathies?
+* The erythrocytosis is compensatory, so phlebotomy worsens tissue hypoxia (EPO rises further)
+- It causes thrombosis in all patients
+- It triggers leukaemia
+- It is technically impossible
+- It lowers P50
+E: The red cell mass is a physiological response to poor oxygen unloading.
+Q: Which complication is increased in Chuvash erythrocytosis, especially with phlebotomy?
+* Arterial and venous thrombosis and stroke
+- Renal cell carcinoma
+- Haemangioblastoma
+- AML
+- Iron overload
+E: Chuvash patients do not get VHL tumours but have more thromboses and pulmonary hypertension.
+Q: What is the normal range of P50?
+* About 22–28 mmHg
+- About 5–10 mmHg
+- About 40–50 mmHg
+- About 60–80 mmHg
+- About 100 mmHg
+E: P50 is the oxygen tension at which Hb is 50% saturated.
+
+@T hm-ery-neonate | Erythrocytosis | Neonatal polycythaemia | easy | Lanzkowsky 7e, Ch 10
+R: Neonatal polycythaemia (venous Hct 65% or more) affects 0.4–4% of births, more at altitude. Causes are intrauterine hypoxia (SGA, placental insufficiency, maternal hypertension, smoking, maternal diabetes), hypertransfusion (twin-to-twin, maternofetal, delayed cord clamping), endocrine (CAH, thyroid disease), trisomies 13, 18 and 21 and Beckwith–Wiedemann syndrome. Viscosity rises exponentially above Hct 65%. Complications include hyperbilirubinaemia (20–30%), hypoglycaemia (about 40%), hypocalcaemia, NEC, renal vein thrombosis and seizures. Partial exchange transfusion is for symptomatic infants with Hct over 65% or asymptomatic over 70%, but long-term benefit is unproven.
+N: Hct peaks at birth and falls over 2 weeks; physiological due to fetal hypoxia and high-affinity HbF.
+N: Intrauterine hypoxia raises NRBCs (over 1000/mm³ or 10–20 per 100 WBC abnormal), lymphocytes, and lowers platelets.
+N: Maternofetal transfusion: maternal blood group antigens or XX cells in a male infant.
+N: Exchange volume = blood volume × (observed − desired Hct) / observed Hct, using saline; target Hct about 55%.
+N: Rule out dehydration first.
+Q: Above which venous haematocrit is a neonate defined as polycythaemic?
+* 65%
+- 45%
+- 55%
+- 75%
+- 85%
+E: Viscosity rises linearly up to 65% and exponentially above it.
+Q: When is partial exchange transfusion indicated in neonatal polycythaemia?
+* Symptomatic infants with Hct over 65%, or asymptomatic infants with Hct over 70%
+- All infants with Hct over 55%
+- Only infants with Hct over 85%
+- Only if bilirubin is high
+- Never
+E: Benefit on long-term outcome is unproven, so treatment is reserved for these groups.
+Q: What metabolic complication occurs in about 40% of polycythaemic neonates?
+* Hypoglycaemia
+- Hyperkalaemia
+- Hypernatraemia
+- Hypercalcaemia
+- Metabolic alkalosis
+E: Increased red cell mass consumes glucose; hypocalcaemia and hyperbilirubinaemia also occur.
+Q: Which syndrome is associated with neonatal polycythaemia?
+* Beckwith–Wiedemann syndrome
+- Turner syndrome
+- Noonan syndrome
+- Prader–Willi syndrome
+- Fragile X syndrome
+E: BWS, trisomies 13, 18 and 21, and maternal diabetes are recognised associations.
+Q: Which finding suggests polycythaemia from intrauterine hypoxia?
+* Raised nucleated red blood cells at birth
+- Low nucleated red cells
+- High platelet count
+- Low lymphocyte count
+- Raised HbA2
+E: Over 1000 NRBC/mm³ (or over 10–20 per 100 WBC) suggests chronic fetal hypoxia.
+Q: Which fluid is used for partial exchange transfusion in neonatal polycythaemia?
+* Normal saline
+- Fresh frozen plasma as standard
+- Albumin 25%
+- Packed red cells
+- Dextrose 50%
+E: Crystalloid is as effective as plasma products and avoids transfusion risks.
