@@ -1,0 +1,997 @@
+@T coldrill-risk | Collections drills | Risk stratification across diseases — matching drill | easy | Built from the Collections section (Lanzkowsky-based)
+R: Matching drill generated from the "Risk stratification across diseases" collection: each question gives a description (with the answer's own name masked as …) and asks which item it belongs to. Open the Collections mode to revise the full comparison table.
+Q: [Risk stratification across diseases] Which disease matches: "Standard risk = age 1–9.99 years and WBC under 50×10^9/L; high risk otherwise. Then modified by cytogenetics (favourable: hyperdiploidy with trisomy 4 and 10, ETV6-RUNX1; unfavourable: KMT2A-r, hypodiploidy, iAMP21, BCR-ABL1, Ph-like, TCF3-HLF), CNS status…"
+* B-ALL (NCI/COG)
+- AML (COG/AIEOP-BFM)
+- Infant ALL (Interfant)
+- APL
+- JMML
+E: B-ALL (NCI/COG) — Standard risk = age 1–9.99 years and WBC under 50×10^9/L; high risk otherwise. Then modified by cytogenetics (favourable: hyperdiploidy with trisomy 4 and 10, ETV6-RUNX1; unfavourable: KMT2A-r, hypodiploidy, iAMP21, BCR-ABL1, Ph-like, TCF3-HLF), CNS status (CNS3 worse), and end-induction MRD (the strongest predictor; 0.01% or more = poor).
+Q: [Risk stratification across diseases] Which disease matches: "Treated as high risk from the start; risk then driven by MRD at end of induction and consolidation; CNS involvement; ETP phenotype mainly matters through slow response."
+* T-ALL
+- B-ALL (NCI/COG)
+- JMML
+- CML (paediatric)
+- Infant ALL (Interfant)
+E: T-ALL — Treated as high risk from the start; risk then driven by MRD at end of induction and consolidation; CNS involvement; ETP phenotype mainly matters through slow response.
+Q: [Risk stratification across diseases] Which disease matches: "High: KMT2A-r plus age under 6 months plus WBC 300 or more or poor prednisone response. Medium: other KMT2A-r. Low: KMT2A germline."
+* Infant ALL (Interfant)
+- CML (paediatric)
+- B-ALL (NCI/COG)
+- T-ALL
+- JMML
+E: Infant ALL (Interfant) — High: KMT2A-r plus age under 6 months plus WBC 300 or more or poor prednisone response. Medium: other KMT2A-r. Low: KMT2A germline.
+Q: [Risk stratification across diseases] Which disease matches: "Low risk: t(8;21), inv(16)/t(16;16), NPM1, biallelic/bZIP CEBPA, t(15;17), ML-DS. High risk: monosomy 7, -5/5q-, FLT3-ITD high allelic ratio, KMT2A adverse partners, NUP98-NSD1, CBFA2T3-GLIS2, t(6;9), inv(3), complex karyotype, MRD 0.1% or more after…"
+* AML (COG/AIEOP-BFM)
+- B-ALL (NCI/COG)
+- APL
+- CML (paediatric)
+- JMML
+E: AML (COG/AIEOP-BFM) — Low risk: t(8;21), inv(16)/t(16;16), NPM1, biallelic/bZIP CEBPA, t(15;17), ML-DS. High risk: monosomy 7, -5/5q-, FLT3-ITD high allelic ratio, KMT2A adverse partners, NUP98-NSD1, CBFA2T3-GLIS2, t(6;9), inv(3), complex karyotype, MRD 0.1% or more after induction.
+Q: [Risk stratification across diseases] Which disease matches: "Sanz: standard (WBC 10×10^9/L or less) vs high (WBC over 10)."
+* APL
+- T-ALL
+- B-ALL (NCI/COG)
+- AML (COG/AIEOP-BFM)
+- CML (paediatric)
+E: APL — Sanz: standard (WBC 10×10^9/L or less) vs high (WBC over 10).
+Q: [Risk stratification across diseases] Which disease matches: "Phase (chronic, accelerated, blast) rather than Sokal/ELTS in practice; response milestones on TKI."
+* CML (paediatric)
+- APL
+- B-ALL (NCI/COG)
+- T-ALL
+- Infant ALL (Interfant)
+E: CML (paediatric) — Phase (chronic, accelerated, blast) rather than Sokal/ELTS in practice; response milestones on TKI.
+Q: [Risk stratification across diseases] Which disease matches: "Poor: age over 2, platelets under 33×10^9/L, high HbF, PTPN11/NF1 somatic, monosomy 7 less important; Noonan/CBL germline may regress."
+* JMML
+- CML (paediatric)
+- APL
+- B-ALL (NCI/COG)
+- Infant ALL (Interfant)
+E: JMML — Poor: age over 2, platelets under 33×10^9/L, high HbF, PTPN11/NF1 somatic, monosomy 7 less important; Noonan/CBL germline may regress.
+Q: [Risk stratification across diseases] Which disease matches: "Treatment levels by Ann Arbor stage plus risk factors (ESR 30 mm/h or more, bulk 200 mL or more): TL1 early, TL2 intermediate, TL3 advanced; then PET response (early response assessment) decides radiotherapy."
+* Hodgkin (EuroNet-PHL-C2)
+- HLH
+- LCH (Histiocyte Society)
+- Burkitt / mature B-NHL (FAB/LMB)
+- ALCL
+E: Hodgkin (EuroNet-PHL-C2) — Treatment levels by Ann Arbor stage plus risk factors (ESR 30 mm/h or more, bulk 200 mL or more): TL1 early, TL2 intermediate, TL3 advanced; then PET response (early response assessment) decides radiotherapy.
+Q: [Risk stratification across diseases] Which disease matches: "Group A resected stage I/abdominal II; Group B unresected; Group C CNS involvement or marrow blasts 25% or more. Poor response to COP prophase also important."
+* Burkitt / mature B-NHL (FAB/LMB)
+- Hodgkin (EuroNet-PHL-C2)
+- Lymphoblastic lymphoma
+- LCH (Histiocyte Society)
+- ALCL
+E: Burkitt / mature B-NHL (FAB/LMB) — Group A resected stage I/abdominal II; Group B unresected; Group C CNS involvement or marrow blasts 25% or more. Poor response to COP prophase also important.
+Q: [Risk stratification across diseases] Which disease matches: "Stage (St Jude/IPNHLSS) III–IV and minimal disseminated disease; CNS status; response."
+* Lymphoblastic lymphoma
+- Burkitt / mature B-NHL (FAB/LMB)
+- Hodgkin (EuroNet-PHL-C2)
+- ALCL
+- HLH
+E: Lymphoblastic lymphoma — Stage (St Jude/IPNHLSS) III–IV and minimal disseminated disease; CNS status; response.
+Q: [Risk stratification across diseases] Which disease matches: "Standard vs high risk by mediastinal, skin and visceral (lung, liver, spleen) involvement; biology: MDD/MRD by NPM-ALK PCR and anti-ALK antibody titre; histology (small cell / lymphohistiocytic worse)."
+* ALCL
+- HLH
+- Burkitt / mature B-NHL (FAB/LMB)
+- Hodgkin (EuroNet-PHL-C2)
+- Lymphoblastic lymphoma
+E: ALCL — Standard vs high risk by mediastinal, skin and visceral (lung, liver, spleen) involvement; biology: MDD/MRD by NPM-ALK PCR and anti-ALK antibody titre; histology (small cell / lymphohistiocytic worse).
+Q: [Risk stratification across diseases] Which disease matches: "Single-system vs multisystem; risk organs = liver, spleen, haematopoietic system (lung no longer); CNS-risk lesions (craniofacial bones); response at 6 weeks."
+* LCH (Histiocyte Society)
+- Lymphoblastic lymphoma
+- Hodgkin (EuroNet-PHL-C2)
+- HLH
+- ALCL
+E: LCH (Histiocyte Society) — Single-system vs multisystem; risk organs = liver, spleen, haematopoietic system (lung no longer); CNS-risk lesions (craniofacial bones); response at 6 weeks.
+Q: [Risk stratification across diseases] Which disease matches: "Not a risk system but prognosis worse with CNS involvement, high bilirubin, persistent disease at 2 weeks."
+* HLH
+- LCH (Histiocyte Society)
+- Hodgkin (EuroNet-PHL-C2)
+- Lymphoblastic lymphoma
+- ALCL
+E: HLH — Not a risk system but prognosis worse with CNS involvement, high bilirubin, persistent disease at 2 weeks.
+Q: [Risk stratification across diseases] Which disease matches: "Standard: over 3 years, residual under 1.5 cm², M0, non-LCA, no MYC/MYCN amplification. High: residual over 1.5 cm², M+, LCA, MYC-amp group 3, TP53-mutant SHH. WNT = low (de-escalation trials)."
+* Medulloblastoma
+- DIPG/DMG
+- Germ cell (CNS)
+- Low-grade glioma
+- Ependymoma
+E: Medulloblastoma — Standard: over 3 years, residual under 1.5 cm², M0, non-LCA, no MYC/MYCN amplification. High: residual over 1.5 cm², M+, LCA, MYC-amp group 3, TP53-mutant SHH. WNT = low (de-escalation trials).
+Q: [Risk stratification across diseases] Which disease matches: "Extent of resection, location/molecular group (PFA, ZFTA fusion worse; YAP1 and PFB better), 1q gain, metastasis, age."
+* Ependymoma
+- DIPG/DMG
+- Germ cell (CNS)
+- Low-grade glioma
+- Medulloblastoma
+E: Ependymoma — Extent of resection, location/molecular group (PFA, ZFTA fusion worse; YAP1 and PFB better), 1q gain, metastasis, age.
+Q: [Risk stratification across diseases] Which disease matches: "Extent of resection, location (optic pathway, hypothalamic), age, NF1 (better), BRAF V600E plus CDKN2A deletion (worse transformation risk)."
+* Low-grade glioma
+- Germ cell (CNS)
+- Medulloblastoma
+- DIPG/DMG
+- Ependymoma
+E: Low-grade glioma — Extent of resection, location (optic pathway, hypothalamic), age, NF1 (better), BRAF V600E plus CDKN2A deletion (worse transformation risk).
+Q: [Risk stratification across diseases] Which disease matches: "…inoma (ex…ent) vs NGGCT; markers (AFP over 10 or hCG over 50–100 = NGGCT); metastasis; response."
+* Germ cell (CNS)
+- Medulloblastoma
+- Low-grade glioma
+- Ependymoma
+- DIPG/DMG
+E: Germ cell (CNS) — Germinoma (excellent) vs NGGCT; markers (AFP over 10 or hCG over 50–100 = NGGCT); metastasis; response.
+Q: [Risk stratification across diseases] Which disease matches: "Uniformly poor (H3 K27M); no risk groups."
+* DIPG/DMG
+- Low-grade glioma
+- Germ cell (CNS)
+- Ependymoma
+- Medulloblastoma
+E: DIPG/DMG — Uniformly poor (H3 K27M); no risk groups.
+Q: [Risk stratification across diseases] Which disease matches: "…SS stage (L1, L2, M, MS), age (18 months), histology (INPC), MYCN amplification, 11q aberration, ploidy → very low, low, intermediate, high risk. High risk: MYCN-amp (except L1 resected) or M over 18 months."
+* Neuroblastoma (INRG/COG)
+- Adrenocortical carcinoma
+- Wilms (SIOP/UMBRELLA)
+- NRSTS (ARST0332)
+- Hepatoblastoma (CHIC/PHITT)
+E: Neuroblastoma (INRG/COG) — INRGSS stage (L1, L2, M, MS), age (18 months), histology (INPC), MYCN amplification, 11q aberration, ploidy → very low, low, intermediate, high risk. High risk: MYCN-amp (except L1 resected) or M over 18 months.
+Q: [Risk stratification across diseases] Which disease matches: "Age, tumour weight (under 550 g and under 2 years = very low risk), stage, histology (anaplasia focal/diffuse), LOH 1p/16q, 1q gain (adverse), rapid lung response."
+* Wilms (COG)
+- Rhabdomyosarcoma (COG)
+- Osteosarcoma
+- NRSTS (ARST0332)
+- Retinoblastoma
+E: Wilms (COG) — Age, tumour weight (under 550 g and under 2 years = very low risk), stage, histology (anaplasia focal/diffuse), LOH 1p/16q, 1q gain (adverse), rapid lung response.
+Q: [Risk stratification across diseases] Which disease matches: "Post-chemotherapy histology: low (completely necrotic), intermediate, high (blastemal type, diffuse anaplasia) plus stage and tumour volume; 1q gain under study."
+* Wilms (SIOP/UMBRELLA)
+- Hepatoblastoma (CHIC/PHITT)
+- Neuroblastoma (INRG/COG)
+- Wilms (COG)
+- Osteosarcoma
+E: Wilms (SIOP/UMBRELLA) — Post-chemotherapy histology: low (completely necrotic), intermediate, high (blastemal type, diffuse anaplasia) plus stage and tumour volume; 1q gain under study.
+Q: [Risk stratification across diseases] Which disease matches: "Fusion status (PAX3/7-FOXO1), stage (site, size, nodes, metastases), IRS group (extent of resection): low, intermediate, high."
+* Rhabdomyosarcoma (COG)
+- Osteosarcoma
+- NRSTS (ARST0332)
+- Retinoblastoma
+- Germ cell (extracranial, COG/MaGIC)
+E: Rhabdomyosarcoma (COG) — Fusion status (PAX3/7-FOXO1), stage (site, size, nodes, metastases), IRS group (extent of resection): low, intermediate, high.
+Q: [Risk stratification across diseases] Which disease matches: "Pathology (fusion), IRS group, site, nodes, size and age (under 10 years and 5 cm or less favourable) → low, standard, high, very high."
+* Rhabdomyosarcoma (EpSSG)
+- Wilms (COG)
+- NRSTS (ARST0332)
+- Ewing sarcoma
+- Retinoblastoma
+E: Rhabdomyosarcoma (EpSSG) — Pathology (fusion), IRS group, site, nodes, size and age (under 10 years and 5 cm or less favourable) → low, standard, high, very high.
+Q: [Risk stratification across diseases] Which disease matches: "Metastases (lung-only better than bone/marrow), histological response (over 10% viable = poor), tumour volume (over 200 mL), axial/pelvic site, age over 15, high LDH."
+* Ewing sarcoma
+- NRSTS (ARST0332)
+- Wilms (COG)
+- Neuroblastoma (INRG/COG)
+- Rhabdomyosarcoma (EpSSG)
+E: Ewing sarcoma — Metastases (lung-only better than bone/marrow), histological response (over 10% viable = poor), tumour volume (over 200 mL), axial/pelvic site, age over 15, high LDH.
+Q: [Risk stratification across diseases] Which disease matches: "Metastasis at diagnosis, necrosis after neoadjuvant chemo (90% or more good), axial site, size, resection margins, ALP/LDH."
+* Osteosarcoma
+- NRSTS (ARST0332)
+- Adrenocortical carcinoma
+- Retinoblastoma
+- Rhabdomyosarcoma (EpSSG)
+E: Osteosarcoma — Metastasis at diagnosis, necrosis after neoadjuvant chemo (90% or more good), axial site, size, resection margins, ALP/LDH.
+Q: [Risk stratification across diseases] Which disease matches: "PRETEXT group, annotation factors V, P, E, F, R, M, AFP (under 100 poor), age (over 8 years poor), histology (pure fetal good, SCUD poor) → very low, low, intermediate, high."
+* Hepatoblastoma (CHIC/PHITT)
+- Osteosarcoma
+- Ewing sarcoma
+- Neuroblastoma (INRG/COG)
+- Retinoblastoma
+E: Hepatoblastoma (CHIC/PHITT) — PRETEXT group, annotation factors V, P, E, F, R, M, AFP (under 100 poor), age (over 8 years poor), histology (pure fetal good, SCUD poor) → very low, low, intermediate, high.
+Q: [Risk stratification across diseases] Which disease matches: "Intraocular: IIRC/ICRB groups A–E (eye salvage); extraocular: IRSS stage; high-risk pathology after enucleation (post-laminar optic nerve, massive choroidal, scleral, anterior segment)."
+* Retinoblastoma
+- Ewing sarcoma
+- Wilms (SIOP/UMBRELLA)
+- Wilms (COG)
+- Hepatoblastoma (CHIC/PHITT)
+E: Retinoblastoma — Intraocular: IIRC/ICRB groups A–E (eye salvage); extraocular: IRSS stage; high-risk pathology after enucleation (post-laminar optic nerve, massive choroidal, scleral, anterior segment).
+Q: [Risk stratification across diseases] Which disease matches: "Age, site (ovarian/testicular vs extragonadal), stage (COG), AFP level; older adolescents with extragonadal disease and high AFP worse."
+* Germ cell (extracranial, COG/MaGIC)
+- Neuroblastoma (INRG/COG)
+- Rhabdomyosarcoma (COG)
+- Rhabdomyosarcoma (EpSSG)
+- Wilms (SIOP/UMBRELLA)
+E: Germ cell (extracranial, COG/MaGIC) — Age, site (ovarian/testicular vs extragonadal), stage (COG), AFP level; older adolescents with extragonadal disease and high AFP worse.
+Q: [Risk stratification across diseases] Which disease matches: "Stage (tumour weight over 200 g, volume, spillage, nodes, metastasis), Ki-67, age over 4."
+* Adrenocortical carcinoma
+- Rhabdomyosarcoma (COG)
+- Osteosarcoma
+- Germ cell (extracranial, COG/MaGIC)
+- Hepatoblastoma (CHIC/PHITT)
+E: Adrenocortical carcinoma — Stage (tumour weight over 200 g, volume, spillage, nodes, metastasis), Ki-67, age over 4.
+Q: [Risk stratification across diseases] Which disease matches: "Grade, size over 5 cm, margins, metastasis, resectability → low, intermediate, high."
+* NRSTS (ARST0332)
+- Wilms (COG)
+- Wilms (SIOP/UMBRELLA)
+- Hepatoblastoma (CHIC/PHITT)
+- Osteosarcoma
+E: NRSTS (ARST0332) — Grade, size over 5 cm, margins, metastasis, resectability → low, intermediate, high.
+
+@T coldrill-targeted | Collections drills | Targeted therapy by target — matching drill | easy | Built from the Collections section (Lanzkowsky-based)
+R: Matching drill generated from the "Targeted therapy by target" collection: each question gives a description (with the answer's own name masked as …) and asks which item it belongs to. Open the Collections mode to revise the full comparison table.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Imatinib, dasatinib (crosses BBB), nilotinib, bosutinib, ponatinib (T315I), asciminib (allosteric)."
+* BCR-ABL1 (Ph+ ALL, CML)
+- VEGFR multikinase (sarcomas, HCC, desmoid, thyroid)
+- NTRK fusions (infantile fibrosarcoma, CMN, gliomas, secretory carcinoma)
+- FLT3 (AML)
+- BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML)
+E: BCR-ABL1 (Ph+ ALL, CML) — Imatinib, dasatinib (crosses BBB), nilotinib, bosutinib, ponatinib (T315I), asciminib (allosteric).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Dasatinib/imatinib (ABL1, ABL2, PDGFRB, CSF1R fusions)."
+* ABL-class Ph-like ALL
+- VEGFR multikinase (sarcomas, HCC, desmoid, thyroid)
+- NTRK fusions (infantile fibrosarcoma, CMN, gliomas, secretory carcinoma)
+- BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML)
+- BRAF V600E (LGG, LCH, PXA, melanoma, papillary thyroid)
+E: ABL-class Ph-like ALL — Dasatinib/imatinib (ABL1, ABL2, PDGFRB, CSF1R fusions).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Midostaurin, sorafenib, gilteritinib, quizartinib."
+* FLT3 (AML)
+- FGFR
+- BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML)
+- ALK (ALCL, IMT, neuroblastoma ALK mutations)
+- JAK-STAT (Ph-like CRLF2/JAK2, GVHD, HLH)
+E: FLT3 (AML) — Midostaurin, sorafenib, gilteritinib, quizartinib.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Crizotinib, ceritinib, alectinib, brigatinib, lorlatinib (best for NB F1174L-type resistance)."
+* ALK (ALCL, IMT, neuroblastoma ALK mutations)
+- ABL-class Ph-like ALL
+- JAK-STAT (Ph-like CRLF2/JAK2, GVHD, HLH)
+- mTOR (SEGA/TSC, vascular anomalies, KHE, ALPS)
+- FLT3 (AML)
+E: ALK (ALCL, IMT, neuroblastoma ALK mutations) — Crizotinib, ceritinib, alectinib, brigatinib, lorlatinib (best for NB F1174L-type resistance).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Larotrectinib, entrectinib, repotrectinib."
+* NTRK fusions (infantile fibrosarcoma, CMN, gliomas, secretory carcinoma)
+- FGFR
+- FLT3 (AML)
+- BCR-ABL1 (Ph+ ALL, CML)
+- KIT/PDGFRA (GIST, mastocytosis, HES)
+E: NTRK fusions (infantile fibrosarcoma, CMN, gliomas, secretory carcinoma) — Larotrectinib, entrectinib, repotrectinib.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Da…enib (+ trametinib), vemurafenib."
+* BRAF V600E (LGG, LCH, PXA, melanoma, papillary thyroid)
+- RET (MEN2 thyroid)
+- JAK-STAT (Ph-like CRLF2/JAK2, GVHD, HLH)
+- ALK (ALCL, IMT, neuroblastoma ALK mutations)
+- FGFR
+E: BRAF V600E (LGG, LCH, PXA, melanoma, papillary thyroid) — Dabrafenib (+ trametinib), vemurafenib.
+Q: [Targeted therapy by target] Which drug or drug class matches: "MEK inhibitors selumetinib, trametinib, binimetinib; type II RAF inhibitor tovorafenib."
+* BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML)
+- BCR-ABL1 (Ph+ ALL, CML)
+- JAK-STAT (Ph-like CRLF2/JAK2, GVHD, HLH)
+- BRAF V600E (LGG, LCH, PXA, melanoma, papillary thyroid)
+- VEGFR multikinase (sarcomas, HCC, desmoid, thyroid)
+E: BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML) — MEK inhibitors selumetinib, trametinib, binimetinib; type II RAF inhibitor tovorafenib.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Imatinib, avapritinib (D816V, … D842V)."
+* KIT/PDGFRA (GIST, mastocytosis, HES)
+- NTRK fusions (infantile fibrosarcoma, CMN, gliomas, secretory carcinoma)
+- RET (MEN2 thyroid)
+- mTOR (SEGA/TSC, vascular anomalies, KHE, ALPS)
+- PI3K (PIK3CA overgrowth/vascular malformations)
+E: KIT/PDGFRA (GIST, mastocytosis, HES) — Imatinib, avapritinib (D816V, PDGFRA D842V).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Pazopanib, sorafenib, regorafenib, cabozantinib, lenvatinib."
+* VEGFR multikinase (sarcomas, HCC, desmoid, thyroid)
+- JAK-STAT (Ph-like CRLF2/JAK2, GVHD, HLH)
+- mTOR (SEGA/TSC, vascular anomalies, KHE, ALPS)
+- KIT/PDGFRA (GIST, mastocytosis, HES)
+- RET (MEN2 thyroid)
+E: VEGFR multikinase (sarcomas, HCC, desmoid, thyroid) — Pazopanib, sorafenib, regorafenib, cabozantinib, lenvatinib.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Selpercatinib, pralsetinib."
+* RET (MEN2 thyroid)
+- FGFR
+- PI3K (PIK3CA overgrowth/vascular malformations)
+- BCR-ABL1 (Ph+ ALL, CML)
+- BRAF fusion / NF1 / RAS-MAPK (LGG, plexiform neurofibroma, JMML)
+E: RET (MEN2 thyroid) — Selpercatinib, pralsetinib.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Erdafitinib, pemigatinib (gliomas, trials)."
+* FGFR
+- PI3K (PIK3CA overgrowth/vascular malformations)
+- RET (MEN2 thyroid)
+- KIT/PDGFRA (GIST, mastocytosis, HES)
+- BRAF V600E (LGG, LCH, PXA, melanoma, papillary thyroid)
+E: FGFR — Erdafitinib, pemigatinib (gliomas, trials).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Ivosidenib, enasidenib, vorasidenib (IDH glioma)."
+* IDH1/IDH2 (AML, gliomas)
+- Hedgehog SMO (SHH medulloblastoma in adults; closed growth plates only)
+- GD2 (neuroblastoma, osteosarcoma trials)
+- DNA methylation (MDS, JMML, AML)
+- BCL2 (AML, ETP/T-ALL, KMT2A-r)
+E: IDH1/IDH2 (AML, gliomas) — Ivosidenib, enasidenib, vorasidenib (IDH glioma).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Vismodegib, sonidegib (premature … plate fusion in children)."
+* Hedgehog SMO (SHH medulloblastoma in adults; closed growth plates only)
+- H3K27M DMG
+- Gamma-secretase/Notch (desmoid)
+- BCL2 (AML, ETP/T-ALL, KMT2A-r)
+- Menin–KMT2A (KMT2A-r, NPM1 leukaemia)
+E: Hedgehog SMO (SHH medulloblastoma in adults; closed growth plates only) — Vismodegib, sonidegib (premature growth plate fusion in children).
+Q: [Targeted therapy by target] Which drug or drug class matches: "ONC201 (dordaviprone; DRD2 antagonist/ClpP agonist) — accelerated approval 2025."
+* H3K27M DMG
+- Menin–KMT2A (KMT2A-r, NPM1 leukaemia)
+- EZH2 (INI1-deficient tumours, epithelioid sarcoma)
+- Hedgehog SMO (SHH medulloblastoma in adults; closed growth plates only)
+- GD2 (neuroblastoma, osteosarcoma trials)
+E: H3K27M DMG — ONC201 (dordaviprone; DRD2 antagonist/ClpP agonist) — accelerated approval 2025.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Blinatumomab (BiTE), tisagenlecleucel and other CAR-T, loncastuximab (ADC)."
+* CD19
+- CD20
+- CD52
+- IFN-gamma
+- CD22
+E: CD19 — Blinatumomab (BiTE), tisagenlecleucel and other CAR-T, loncastuximab (ADC).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Inotuzumab ozogamicin (ADC; VOD risk), … CAR-T."
+* CD22
+- CD20
+- CD19
+- IFN-gamma
+- CD30
+E: CD22 — Inotuzumab ozogamicin (ADC; VOD risk), CD22 CAR-T.
+Q: [Targeted therapy by target] Which drug or drug class matches: "Rituximab, obinutuzumab, glofitamab/epcoritamab (bispecifics)."
+* CD20
+- Complement C5
+- CD22
+- CD52
+- CD19
+E: CD20 — Rituximab, obinutuzumab, glofitamab/epcoritamab (bispecifics).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Daratumumab (relapsed T-ALL trials)."
+* CD38
+- CD22
+- CD30
+- IFN-gamma
+- PD-1/PD-L1
+E: CD38 — Daratumumab (relapsed T-ALL trials).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Alemtuzumab (T-PLL, conditioning, HLH)."
+* CD52
+- CD20
+- IL-6 / IL-6R
+- CD33
+- CD38
+E: CD52 — Alemtuzumab (T-PLL, conditioning, HLH).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Nivolumab, pembrolizumab (HL, PMBCL, hypermutant/CMMRD tumours, MSI-high, NPC, melanoma)."
+* PD-1/PD-L1
+- IFN-gamma
+- CD38
+- CTLA-4
+- CD22
+E: PD-1/PD-L1 — Nivolumab, pembrolizumab (HL, PMBCL, hypermutant/CMMRD tumours, MSI-high, NPC, melanoma).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Eculizumab, ravulizumab (PNH, aHUS, TA-TMA)."
+* Complement C5
+- CD22
+- PD-1/PD-L1
+- IL-6 / IL-6R
+- IFN-gamma
+E: Complement C5 — Eculizumab, ravulizumab (PNH, aHUS, TA-TMA).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Emapalumab (primary HLH)."
+* IFN-gamma
+- PD-1/PD-L1
+- CD33
+- CD22
+- CD20
+E: IFN-gamma — Emapalumab (primary HLH).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Siltuximab (Castleman), tocilizumab (CRS)."
+* IL-6 / IL-6R
+- CD22
+- CD38
+- CD33
+- PD-1/PD-L1
+E: IL-6 / IL-6R — Siltuximab (Castleman), tocilizumab (CRS).
+Q: [Targeted therapy by target] Which drug or drug class matches: "Denosumab (giant cell tumour of bone, ABC)."
+* RANKL
+- IL-6 / IL-6R
+- CD20
+- CTLA-4
+- CD19
+E: RANKL — Denosumab (giant cell tumour of bone, ABC).
+
+@T coldrill-age | Collections drills | Age statistics: who gets what, when — matching drill | easy | Built from the Collections section (Lanzkowsky-based)
+R: Matching drill generated from the "Age statistics: who gets what, when" collection: each question gives a description (with the answer's own name masked as …) and asks which item it belongs to. Open the Collections mode to revise the full comparison table.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Commonest malignancy in infants; median age at diagnosis about 18 months; MS stage under 18 months; perinatal adrenal masses often regress."
+* Neuroblastoma
+- Liver
+- Retinoblastoma
+- Germ cell
+- Renal
+E: Neuroblastoma — Commonest malignancy in infants; median age at diagnosis about 18 months; MS stage under 18 months; perinatal adrenal masses often regress.
+Q: [Age statistics: who gets what, when] Which tumour matches: "KMT2A-r ALL (under 1 year, worst under 6 months); congenital AML; TAM in Down syndrome newborns."
+* Infant leukaemia
+- Neuroblastoma
+- Infantile fibrosarcoma
+- Retinoblastoma
+- Germ cell
+E: Infant leukaemia — KMT2A-r ALL (under 1 year, worst under 6 months); congenital AML; TAM in Down syndrome newborns.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Congenital mesoblastic nephroma (first 3 months); malignant rhabdoid tumour (under 2 years)."
+* Renal
+- Infant leukaemia
+- AT/RT
+- Germ cell
+- Retinoblastoma
+E: Renal — Congenital mesoblastic nephroma (first 3 months); malignant rhabdoid tumour (under 2 years).
+Q: [Age statistics: who gets what, when] Which tumour matches: "Sacrococcygeal teratoma (neonates; girls 3–4:1); yolk sac tumour of testis/vagina under 3 years."
+* Germ cell
+- AT/RT
+- Infant leukaemia
+- Renal
+- Infantile fibrosarcoma
+E: Germ cell — Sacrococcygeal teratoma (neonates; girls 3–4:1); yolk sac tumour of testis/vagina under 3 years.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Infantile haemangioma, mesenchymal hamartoma, hepatoblastoma (under 3 years)."
+* Liver
+- AT/RT
+- JMML
+- Infant leukaemia
+- Retinoblastoma
+E: Liver — Infantile haemangioma, mesenchymal hamartoma, hepatoblastoma (under 3 years).
+Q: [Age statistics: who gets what, when] Which tumour matches: "Bilateral at median about 12 months; unilateral about 24 months; rare after 5 years."
+* Retinoblastoma
+- Germ cell
+- Infantile fibrosarcoma
+- Infant leukaemia
+- JMML
+E: Retinoblastoma — Bilateral at median about 12 months; unilateral about 24 months; rare after 5 years.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Median about 2 years (under 6 years)."
+* JMML
+- Germ cell
+- Infant leukaemia
+- Liver
+- Infantile fibrosarcoma
+E: JMML — Median about 2 years (under 6 years).
+Q: [Age statistics: who gets what, when] Which tumour matches: "Median about 3–4 years (bilateral earlier, about 2–3)."
+* Wilms tumour
+- ITP
+- Pilocytic astrocytoma / OPG
+- ALL
+- Ependymoma
+E: Wilms tumour — Median about 3–4 years (bilateral earlier, about 2–3).
+Q: [Age statistics: who gets what, when] Which tumour matches: "Under 10 years (head/neck, GU); botryoid in infants."
+* Embryonal RMS
+- LCH
+- Medulloblastoma
+- Hepatoblastoma
+- Wilms tumour
+E: Embryonal RMS — Under 10 years (head/neck, GU); botryoid in infants.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Peak 5–7 years (SHH bimodal: infants and adults; WNT 7–14; group 3 young; group 4 childhood)."
+* Medulloblastoma
+- ITP
+- Hepatoblastoma
+- Pilocytic astrocytoma / OPG
+- Embryonal RMS
+E: Medulloblastoma — Peak 5–7 years (SHH bimodal: infants and adults; WNT 7–14; group 3 young; group 4 childhood).
+Q: [Age statistics: who gets what, when] Which tumour matches: "PFA in infants/young children; median about 5 years."
+* Ependymoma
+- LCH
+- ALL
+- Wilms tumour
+- ITP
+E: Ependymoma — PFA in infants/young children; median about 5 years.
+Q: [Age statistics: who gets what, when] Which tumour matches: "5–14 years; OPG with NF1 under 6."
+* Pilocytic astrocytoma / OPG
+- Hepatoblastoma
+- Ependymoma
+- Wilms tumour
+- Embryonal RMS
+E: Pilocytic astrocytoma / OPG — 5–14 years; OPG with NF1 under 6.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Adolescents/young adults (bimodal in adults; young children in low-income countries, EBV mixed cellularity)."
+* Hodgkin lymphoma
+- Alveolar RMS
+- Nasopharyngeal carcinoma, thyroid carcinoma, melanoma, HCC, fibrolamellar
+- Burkitt lymphoma
+- DSRCT
+E: Hodgkin lymphoma — Adolescents/young adults (bimodal in adults; young children in low-income countries, EBV mixed cellularity).
+Q: [Age statistics: who gets what, when] Which tumour matches: "5–10 years; sporadic abdominal."
+* Burkitt lymphoma
+- Germ cell (gonadal malignant)
+- Osteosarcoma
+- AML
+- Alveolar RMS
+E: Burkitt lymphoma — 5–10 years; sporadic abdominal.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Adolescent growth spurt (13–16 years)."
+* Osteosarcoma
+- Alveolar RMS
+- Nasopharyngeal carcinoma, thyroid carcinoma, melanoma, HCC, fibrolamellar
+- Ewing sarcoma
+- DSRCT
+E: Osteosarcoma — Adolescent growth spurt (13–16 years).
+Q: [Age statistics: who gets what, when] Which tumour matches: "Adolescents, extremities."
+* Alveolar RMS
+- Germ cell (gonadal malignant)
+- Burkitt lymphoma
+- CNS germ cell tumours
+- Ewing sarcoma
+E: Alveolar RMS — Adolescents, extremities.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Adolescents/young adults."
+* Synovial sarcoma
+- CNS germ cell tumours
+- Burkitt lymphoma
+- Osteosarcoma
+- AML
+E: Synovial sarcoma — Adolescents/young adults.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Post-pubertal testis/ovary; dys…inoma in teens."
+* Germ cell (gonadal malignant)
+- Osteosarcoma
+- Hodgkin lymphoma
+- DSRCT
+- Alveolar RMS
+E: Germ cell (gonadal malignant) — Post-pubertal testis/ovary; dysgerminoma in teens.
+Q: [Age statistics: who gets what, when] Which tumour matches: "10–20 years; pineal (boys), suprasellar."
+* CNS germ cell tumours
+- Nasopharyngeal carcinoma, thyroid carcinoma, melanoma, HCC, fibrolamellar
+- Osteosarcoma
+- DSRCT
+- Synovial sarcoma
+E: CNS germ cell tumours — 10–20 years; pineal (boys), suprasellar.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Peaks in infancy and adolescence."
+* AML
+- Synovial sarcoma
+- Osteosarcoma
+- Nasopharyngeal carcinoma, thyroid carcinoma, melanoma, HCC, fibrolamellar
+- Hodgkin lymphoma
+E: AML — Peaks in infancy and adolescence.
+Q: [Age statistics: who gets what, when] Which tumour matches: "Adolescent and young adult males."
+* DSRCT
+- Hodgkin lymphoma
+- Burkitt lymphoma
+- Osteosarcoma
+- Ewing sarcoma
+E: DSRCT — Adolescent and young adult males.
+
+@T coldrill-srbct | Collections drills | Small round blue cell tumours — matching drill | easy | Built from the Collections section (Lanzkowsky-based)
+R: Matching drill generated from the "Small round blue cell tumours" collection: each question gives a description (with the answer's own name masked as …) and asks which item it belongs to. Open the Collections mode to revise the full comparison table.
+Q: [Small round blue cell tumours] Which tumour matches: "Infants/young children; adrenal/paraspinal; Homer Wright rosettes, neuropil; synaptophysin, PHOX2B; CD99 negative; raised catecholamines; MYCN status."
+* Neuroblastoma
+- Wilms tumour (blastemal)
+- Memory trick
+- Ewing sarcoma
+- Desmoplastic small round cell tumour
+E: Neuroblastoma — Infants/young children; adrenal/paraspinal; Homer Wright rosettes, neuropil; synaptophysin, PHOX2B; CD99 negative; raised catecholamines; MYCN status.
+Q: [Small round blue cell tumours] Which tumour matches: "Adolescents; bone (diaphysis) or soft tissue; CD99 membranous, NKX2.2; EWSR1-FLI1 t(11;22) (85%), EWSR1-ERG."
+* Ewing sarcoma
+- Wilms tumour (blastemal)
+- Desmoplastic small round cell tumour
+- Rhabdoid tumour
+- Memory trick
+E: Ewing sarcoma — Adolescents; bone (diaphysis) or soft tissue; CD99 membranous, NKX2.2; EWSR1-FLI1 t(11;22) (85%), EWSR1-ERG.
+Q: [Small round blue cell tumours] Which tumour matches: "Desmin, myogenin, MyoD1; alveolar: PAX3/7-FOXO1 t(2;13)/t(1;13)."
+* Rhabdomyosarcoma
+- Memory trick
+- Small cell osteosarcoma
+- Medulloblastoma/embryonal CNS tumours
+- Desmoplastic small round cell tumour
+E: Rhabdomyosarcoma — Desmin, myogenin, MyoD1; alveolar: PAX3/7-FOXO1 t(2;13)/t(1;13).
+Q: [Small round blue cell tumours] Which tumour matches: "CD45, CD20/CD10 or TdT/CD3; … MYC t(8;14)."
+* Lymphoma / leukaemia (Burkitt, lymphoblastic)
+- Rhabdoid tumour
+- Retinoblastoma
+- Rhabdomyosarcoma
+- Neuroblastoma
+E: Lymphoma / leukaemia (Burkitt, lymphoblastic) — CD45, CD20/CD10 or TdT/CD3; Burkitt MYC t(8;14).
+Q: [Small round blue cell tumours] Which tumour matches: "Kidney; WT1 nuclear; triphasic."
+* Wilms tumour (blastemal)
+- Olfactory neuroblastoma, PNET-like tumours, synovial sarcoma (poorly differentiated), Merkel cell, small cell carcinoma
+- Medulloblastoma/embryonal CNS tumours
+- Hepatoblastoma (small cell undifferentiated)
+- Small cell osteosarcoma
+E: Wilms tumour (blastemal) — Kidney; WT1 nuclear; triphasic.
+Q: [Small round blue cell tumours] Which tumour matches: "Abdomen, adolescent males; polyphenotypic (desmin dot, keratin, WT1); EWSR1-WT1."
+* Desmoplastic small round cell tumour
+- Rhabdoid tumour
+- Retinoblastoma
+- Memory trick
+- Rhabdomyosarcoma
+E: Desmoplastic small round cell tumour — Abdomen, adolescent males; polyphenotypic (desmin dot, keratin, WT1); EWSR1-WT1.
+Q: [Small round blue cell tumours] Which tumour matches: "Posterior fossa; synaptophysin; subgrouping by IHC/methylation."
+* Medulloblastoma/embryonal CNS tumours
+- Rhabdoid tumour
+- Rhabdomyosarcoma
+- Memory trick
+- Mesenchymal chondrosarcoma, CIC-DUX4 and BCOR-rearranged sarcomas
+E: Medulloblastoma/embryonal CNS tumours — Posterior fossa; synaptophysin; subgrouping by IHC/methylation.
+Q: [Small round blue cell tumours] Which tumour matches: "Eye; Flexner–Wintersteiner rosettes."
+* Retinoblastoma
+- Neuroblastoma
+- Hepatoblastoma (small cell undifferentiated)
+- Rhabdomyosarcoma
+- Small cell osteosarcoma
+E: Retinoblastoma — Eye; Flexner–Wintersteiner rosettes.
+Q: [Small round blue cell tumours] Which tumour matches: "Liver; INI1 loss in SCUD."
+* Hepatoblastoma (small cell undifferentiated)
+- Neuroblastoma
+- Rhabdomyosarcoma
+- Olfactory neuroblastoma, PNET-like tumours, synovial sarcoma (poorly differentiated), Merkel cell, small cell carcinoma
+- Mesenchymal chondrosarcoma, CIC-DUX4 and BCOR-rearranged sarcomas
+E: Hepatoblastoma (small cell undifferentiated) — Liver; INI1 loss in SCUD.
+Q: [Small round blue cell tumours] Which tumour matches: "Osteoid production; SATB2."
+* Small cell osteosarcoma
+- Retinoblastoma
+- Rhabdoid tumour
+- Ewing sarcoma
+- Hepatoblastoma (small cell undifferentiated)
+E: Small cell osteosarcoma — Osteoid production; SATB2.
+Q: [Small round blue cell tumours] Which tumour matches: "Ewing-like; NKX2.2/CD99 patchy; CIC (WT1, ETV4), BCOR (BCOR, SATB2, cyclin D1); HEY1-NCOA2 in … …."
+* Mesenchymal chondrosarcoma, CIC-DUX4 and BCOR-rearranged sarcomas
+- Neuroblastoma
+- Desmoplastic small round cell tumour
+- Small cell osteosarcoma
+- Hepatoblastoma (small cell undifferentiated)
+E: Mesenchymal chondrosarcoma, CIC-DUX4 and BCOR-rearranged sarcomas — Ewing-like; NKX2.2/CD99 patchy; CIC (WT1, ETV4), BCOR (BCOR, SATB2, cyclin D1); HEY1-NCOA2 in mesenchymal chondrosarcoma.
+Q: [Small round blue cell tumours] Which tumour matches: "Rare in children; specific stains (TLE1/SS18-SSX for …)."
+* Olfactory neuroblastoma, PNET-like tumours, synovial sarcoma (poorly differentiated), Merkel cell, small cell carcinoma
+- Hepatoblastoma (small cell undifferentiated)
+- Memory trick
+- Retinoblastoma
+- Ewing sarcoma
+E: Olfactory neuroblastoma, PNET-like tumours, synovial sarcoma (poorly differentiated), Merkel cell, small cell carcinoma — Rare in children; specific stains (TLE1/SS18-SSX for synovial).
+Q: [Small round blue cell tumours] Which tumour matches: ""LEMON-W" = Lymphoma/Leukaemia, Ewing, Medulloblastoma, Osteosarcoma (small cell)/Others, Neuroblastoma, Wilms (+ RMS, DSRCT, RB)."
+* Memory trick
+- Hepatoblastoma (small cell undifferentiated)
+- Neuroblastoma
+- Lymphoma / leukaemia (Burkitt, lymphoblastic)
+- Small cell osteosarcoma
+E: Memory trick — "LEMON-W" = Lymphoma/Leukaemia, Ewing, Medulloblastoma, Osteosarcoma (small cell)/Others, Neuroblastoma, Wilms (+ RMS, DSRCT, RB).
+
+@T coldrill-molecular | Collections drills | Molecular and cytogenetic hallmarks — matching drill | easy | Built from the Collections section (Lanzkowsky-based)
+R: Matching drill generated from the "Molecular and cytogenetic hallmarks" collection: each question gives a description (with the answer's own name masked as …) and asks which item it belongs to. Open the Collections mode to revise the full comparison table.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "High hyperdiploidy (51–67 chromosomes, trisomies 4/10/17); ETV6-RUNX1 t(12;21) (cryptic, needs FISH); DUX4-r."
+* B-ALL favourable
+- AML unfavourable
+- B-ALL unfavourable
+- CML
+- JMML
+E: B-ALL favourable — High hyperdiploidy (51–67 chromosomes, trisomies 4/10/17); ETV6-RUNX1 t(12;21) (cryptic, needs FISH); DUX4-r.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "BCR-ABL1 t(9;22); Ph-like (CRLF2, JAK2, ABL-class fusions); KMT2A-r t(4;11) AFF1; hypodiploidy (TP53 in low-hypodiploid); iAMP21; TCF3-HLF t(17;19) (fatal; blinatumomab/HSCT); IKZF1 deletion (plus)."
+* B-ALL unfavourable
+- JMML
+- AML unfavourable
+- B-ALL favourable
+- AMKL non-DS
+E: B-ALL unfavourable — BCR-ABL1 t(9;22); Ph-like (CRLF2, JAK2, ABL-class fusions); KMT2A-r t(4;11) AFF1; hypodiploidy (TP53 in low-hypodiploid); iAMP21; TCF3-HLF t(17;19) (fatal; blinatumomab/HSCT); IKZF1 deletion (plus).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "TCF3-PBX1 t(1;19) (CNS relapse risk), PAX5alt, ZNF384."
+* B-ALL intermediate
+- JMML
+- T-ALL
+- AML unfavourable
+- AMKL non-DS
+E: B-ALL intermediate — TCF3-PBX1 t(1;19) (CNS relapse risk), PAX5alt, ZNF384.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "NOTCH1/FBXW7 (common), CDKN2A deletion, TAL1, TLX1/TLX3, LMO2, ETP (FLT3, RAS, DNMT3A)."
+* T-ALL
+- AML favourable
+- AMKL non-DS
+- B-ALL intermediate
+- JMML
+E: T-ALL — NOTCH1/FBXW7 (common), CDKN2A deletion, TAL1, TLX1/TLX3, LMO2, ETP (FLT3, RAS, DNMT3A).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "RUNX1-RUNX1T1 t(8;21); CBFB-MYH11 inv(16); PML-RARA t(15;17); NPM1; CEBPA bZIP; GATA1s (ML-DS)."
+* AML favourable
+- JMML
+- AML unfavourable
+- B-ALL unfavourable
+- CML
+E: AML favourable — RUNX1-RUNX1T1 t(8;21); CBFB-MYH11 inv(16); PML-RARA t(15;17); NPM1; CEBPA bZIP; GATA1s (ML-DS).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "Monosomy 7, -5/5q-; FLT3-ITD high ratio; NUP98-NSD1 t(5;11) (cryptic); CBFA2T3-GLIS2 (inv(16)(p13q24), infant AMKL); KMT2A-MLLT10, KMT2A-MLLT4; DEK-NUP214 t(6;9); MECOM inv(3)."
+* AML unfavourable
+- AML favourable
+- JMML
+- B-ALL unfavourable
+- T-ALL
+E: AML unfavourable — Monosomy 7, -5/5q-; FLT3-ITD high ratio; NUP98-NSD1 t(5;11) (cryptic); CBFA2T3-GLIS2 (inv(16)(p13q24), infant AMKL); KMT2A-MLLT10, KMT2A-MLLT4; DEK-NUP214 t(6;9); MECOM inv(3).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "RBM15-MKL1 t(1;22) (infants), CBFA2T3-GLIS2, NUP98-KDM5A."
+* AMKL non-DS
+- B-ALL intermediate
+- T-ALL
+- B-ALL favourable
+- CML
+E: AMKL non-DS — RBM15-MKL1 t(1;22) (infants), CBFA2T3-GLIS2, NUP98-KDM5A.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "RAS pathway: PTPN11, NRAS, KRAS, NF1, CBL."
+* JMML
+- CML
+- B-ALL intermediate
+- B-ALL favourable
+- B-ALL unfavourable
+E: JMML — RAS pathway: PTPN11, NRAS, KRAS, NF1, CBL.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "MYC t(8;14), t(2;8), t(8;22)."
+* Burkitt
+- Large B-cell lymphoma with IRF4 rearrangement
+- ALCL
+- Lymphoblastic lymphoma
+- Follicular lymphoma, paediatric-type
+E: Burkitt — MYC t(8;14), t(2;8), t(8;22).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "NPM-ALK t(2;5); other ALK partners."
+* ALCL
+- Primary HLH
+- Burkitt
+- Lymphoblastic lymphoma
+- Follicular lymphoma, paediatric-type
+E: ALCL — NPM-ALK t(2;5); other ALK partners.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "No BCL2 rearrangement (TNFRSF14, MAP2K1)."
+* Follicular lymphoma, paediatric-type
+- ALCL
+- Lymphoblastic lymphoma
+- Primary HLH
+- Large B-cell lymphoma with IRF4 rearrangement
+E: Follicular lymphoma, paediatric-type — No BCL2 rearrangement (TNFRSF14, MAP2K1).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "9p24.1 (PD-L1/PD-L2) amplification; EBV in mixed cellularity."
+* Hodgkin
+- ALCL
+- LCH / ECD
+- Burkitt
+- Follicular lymphoma, paediatric-type
+E: Hodgkin — 9p24.1 (PD-L1/PD-L2) amplification; EBV in mixed cellularity.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "BRAF V600E (about 50–60%), MAP2K1."
+* LCH / ECD
+- Follicular lymphoma, paediatric-type
+- ALCL
+- Hodgkin
+- Large B-cell lymphoma with IRF4 rearrangement
+E: LCH / ECD — BRAF V600E (about 50–60%), MAP2K1.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "PRF1, UNC13D, STX11, STXBP2; RAB27A (Griscelli), LYST (Chédiak–Higashi), SH2D1A and XIAP (XLP)."
+* Primary HLH
+- Hodgkin
+- Follicular lymphoma, paediatric-type
+- Large B-cell lymphoma with IRF4 rearrangement
+- LCH / ECD
+E: Primary HLH — PRF1, UNC13D, STX11, STXBP2; RAB27A (Griscelli), LYST (Chédiak–Higashi), SH2D1A and XIAP (XLP).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "WNT (CTNNB1, monosomy 6); SHH (PTCH1, SUFU, SMO, TP53, MYCN, GLI2); group 3 (MYC amplification, isochromosome 17q); group 4 (MYCN, CDK6, isochromosome 17q, KBTBD4)."
+* Medulloblastoma
+- High-grade glioma / DMG
+- AT/RT
+- LGG
+- Choroid plexus carcinoma
+E: Medulloblastoma — WNT (CTNNB1, monosomy 6); SHH (PTCH1, SUFU, SMO, TP53, MYCN, GLI2); group 3 (MYC amplification, isochromosome 17q); group 4 (MYCN, CDK6, isochromosome 17q, KBTBD4).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "ZFTA-RELA, YAP1-MAMLD1 (supratentorial); PFA (H3K27me3 loss, EZHIP, 1q gain) vs PFB; MYCN-amplified spinal."
+* Ependymoma
+- High-grade glioma / DMG
+- Medulloblastoma
+- Choroid plexus carcinoma
+- Craniopharyngioma
+E: Ependymoma — ZFTA-RELA, YAP1-MAMLD1 (supratentorial); PFA (H3K27me3 loss, EZHIP, 1q gain) vs PFB; MYCN-amplified spinal.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "KIAA1549-BRAF (pilocytic, cerebellar), BRAF V600E (ganglioglioma, PXA), NF1, FGFR1, MYB/MYBL1, NTRK."
+* LGG
+- High-grade glioma / DMG
+- ETMR
+- AT/RT
+- Craniopharyngioma
+E: LGG — KIAA1549-BRAF (pilocytic, cerebellar), BRAF V600E (ganglioglioma, PXA), NF1, FGFR1, MYB/MYBL1, NTRK.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "H3 K27M (DMG, midline), H3 G34R/V (hemispheric), IDH-mutant in adolescents, infant-type hemispheric … (ALK/ROS1/NTRK/MET fusions), CMMRD hypermutation."
+* High-grade glioma / DMG
+- Craniopharyngioma
+- Medulloblastoma
+- AT/RT
+- LGG
+E: High-grade glioma / DMG — H3 K27M (DMG, midline), H3 G34R/V (hemispheric), IDH-mutant in adolescents, infant-type hemispheric glioma (ALK/ROS1/NTRK/MET fusions), CMMRD hypermutation.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "SMARCB1 loss (rarely SMARCA4)."
+* AT/RT
+- ETMR
+- Choroid plexus carcinoma
+- LGG
+- Medulloblastoma
+E: AT/RT — SMARCB1 loss (rarely SMARCA4).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "C19MC amplification (or DICER1)."
+* ETMR
+- Medulloblastoma
+- Ependymoma
+- Choroid plexus carcinoma
+- AT/RT
+E: ETMR — C19MC amplification (or DICER1).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "Adamantinomatous CTNNB1; papillary BRAF V600E (adults)."
+* Craniopharyngioma
+- LGG
+- Choroid plexus carcinoma
+- Medulloblastoma
+- Ependymoma
+E: Craniopharyngioma — Adamantinomatous CTNNB1; papillary BRAF V600E (adults).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "MYCN amplification, 11q loss, 1p loss, 17q gain, ALK mutation (F1174L, R1275Q; germline in familial), PHOX2B (germline with Hirschsprung/CCHS), ATRX (older, indolent), TERT rearrangement."
+* Neuroblastoma
+- Myxoid liposarcoma
+- Ewing family
+- Germ cell tumours (post-pubertal)
+- Desmoid
+E: Neuroblastoma — MYCN amplification, 11q loss, 1p loss, 17q gain, ALK mutation (F1174L, R1275Q; germline in familial), PHOX2B (germline with Hirschsprung/CCHS), ATRX (older, indolent), TERT rearrangement.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "WT1 (WAGR, Denys–Drash, Frasier), 11p15 imprinting (BWS), CTNNB1, WTX (AMER1), DROSHA/DICER1 (microRNA), TP53 (anaplasia), 1q gain, LOH 1p/16q."
+* Wilms
+- Retinoblastoma
+- Ewing family
+- Translocation RCC
+- Renal medullary carcinoma
+E: Wilms — WT1 (WAGR, Denys–Drash, Frasier), 11p15 imprinting (BWS), CTNNB1, WTX (AMER1), DROSHA/DICER1 (microRNA), TP53 (anaplasia), 1q gain, LOH 1p/16q.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "BCOR internal tandem duplication (or YWHAE-NUTM2)."
+* Clear cell sarcoma of kidney
+- GIST (paediatric)
+- Adrenocortical carcinoma
+- Osteosarcoma
+- Congenital mesoblastic nephroma (cellular) / infantile fibrosarcoma
+E: Clear cell sarcoma of kidney — BCOR internal tandem duplication (or YWHAE-NUTM2).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "Alveolar PAX3-FOXO1 t(2;13), PAX7-FOXO1 t(1;13); embryonal RAS mutations, 11p15 LOH; spindle cell VGLL2/NCOA2 fusions (infants, good) or MYOD1 (adolescents, poor)."
+* Rhabdomyosarcoma
+- Myxoid liposarcoma
+- Wilms
+- Synovial sarcoma
+- Germ cell tumours (post-pubertal)
+E: Rhabdomyosarcoma — Alveolar PAX3-FOXO1 t(2;13), PAX7-FOXO1 t(1;13); embryonal RAS mutations, 11p15 LOH; spindle cell VGLL2/NCOA2 fusions (infants, good) or MYOD1 (adolescents, poor).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "EWSR1-FLI1 t(11;22), EWSR1-ERG t(21;22), FUS-ERG; STAG2 and TP53 mutations adverse; CIC-DUX4, BCOR-CCNB3 (…-like)."
+* Ewing family
+- Clear cell sarcoma of kidney
+- Myxoid liposarcoma
+- Neuroblastoma
+- Desmoid
+E: Ewing family — EWSR1-FLI1 t(11;22), EWSR1-ERG t(21;22), FUS-ERG; STAG2 and TP53 mutations adverse; CIC-DUX4, BCOR-CCNB3 (Ewing-like).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "EWSR1-WT1 t(11;22)(p13;q12)."
+* DSRCT
+- Myxoid liposarcoma
+- Clear cell sarcoma of kidney
+- Alveolar soft part sarcoma
+- GIST (paediatric)
+E: DSRCT — EWSR1-WT1 t(11;22)(p13;q12).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "Complex karyotype, TP53, RB1; Li–Fraumeni, hereditary RB, Rothmund–Thomson (RECQL4)."
+* Osteosarcoma
+- Alveolar soft part sarcoma
+- Congenital mesoblastic nephroma (cellular) / infantile fibrosarcoma
+- Pleuropulmonary blastoma, cystic nephroma, ovarian Sertoli–Leydig
+- Neuroblastoma
+E: Osteosarcoma — Complex karyotype, TP53, RB1; Li–Fraumeni, hereditary RB, Rothmund–Thomson (RECQL4).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "CTNNB1 (beta-catenin) in most; APC (FAP), 11p15 (BWS), trisomies 2/8/20."
+* Hepatoblastoma
+- IMT
+- Translocation RCC
+- Germ cell tumours (post-pubertal)
+- Alveolar soft part sarcoma
+E: Hepatoblastoma — CTNNB1 (beta-catenin) in most; APC (FAP), 11p15 (BWS), trisomies 2/8/20.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "RB1 biallelic (13q14); MYCN amplification in RB1-wildtype infant tumours."
+* Retinoblastoma
+- Desmoid
+- Rhabdomyosarcoma
+- Wilms
+- Renal medullary carcinoma
+E: Retinoblastoma — RB1 biallelic (13q14); MYCN amplification in RB1-wildtype infant tumours.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "Isochromosome 12p; KIT mutations in seminoma/dys…inoma."
+* Germ cell tumours (post-pubertal)
+- DSRCT
+- Congenital mesoblastic nephroma (cellular) / infantile fibrosarcoma
+- Ewing family
+- Alveolar soft part sarcoma
+E: Germ cell tumours (post-pubertal) — Isochromosome 12p; KIT mutations in seminoma/dysgerminoma.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "TP53 (R337H founder in Brazil), 11p15."
+* Adrenocortical carcinoma
+- Wilms
+- Ewing family
+- Synovial sarcoma
+- Myxoid liposarcoma
+E: Adrenocortical carcinoma — TP53 (R337H founder in Brazil), 11p15.
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "SMARCB1 loss (sickle trait)."
+* Renal medullary carcinoma
+- Myxoid liposarcoma
+- Adrenocortical carcinoma
+- Synovial sarcoma
+- Desmoid
+E: Renal medullary carcinoma — SMARCB1 loss (sickle trait).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "TFE3 Xp11.2, TFEB t(6;11)."
+* Translocation RCC
+- Germ cell tumours (post-pubertal)
+- Adrenocortical carcinoma
+- Ewing family
+- Alveolar soft part sarcoma
+E: Translocation RCC — TFE3 Xp11.2, TFEB t(6;11).
+Q: [Molecular and cytogenetic hallmarks] Which entity matches: "SDH deficiency (KIT/PDGFRA wild-type)."
+* GIST (paediatric)
+- Osteosarcoma
+- Neuroblastoma
+- Alveolar soft part sarcoma
+- Wilms
+E: GIST (paediatric) — SDH deficiency (KIT/PDGFRA wild-type).
+
+@T coldrill-pathognomonic | Collections drills | Pathognomonic and near-pathognomonic signs — matching drill | easy | Built from the Collections section (Lanzkowsky-based)
+R: Matching drill generated from the "Pathognomonic and near-pathognomonic signs" collection: each question gives a description (with the answer's own name masked as …) and asks which item it belongs to. Open the Collections mode to revise the full comparison table.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Metastatic neuroblastoma to the orbits."
+* Raccoon eyes (periorbital ecchymoses)
+- Blueberry muffin rash
+- Watery diarrhoea and hypokalaemia
+- Sunburst periosteal reaction + Codman triangle
+- Botryoid "bunch of grapes" vaginal mass
+E: Raccoon eyes (periorbital ecchymoses) — Metastatic neuroblastoma to the orbits.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Neonatal neuroblastoma (MS), congenital leukaemia (leukaemia cutis), TORCH extramedullary haemopoiesis, LCH."
+* Blueberry muffin rash
+- Watery diarrhoea and hypokalaemia
+- Virilisation in young child with abdominal mass
+- Gum hypertrophy
+- Abdominal mass crossing the midline with fever and calcification
+E: Blueberry muffin rash — Neonatal neuroblastoma (MS), congenital leukaemia (leukaemia cutis), TORCH extramedullary haemopoiesis, LCH.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Cervical/thoracic neuroblastoma."
+* Horner syndrome (with heterochromia if congenital)
+- Leukocoria / new strabismus in infant
+- Massive splenomegaly + monocytosis under 6 years
+- Punched-out lytic skull lesion with bevelled edge
+- Café-au-lait spots + optic glioma / plexiform neurofibroma
+E: Horner syndrome (with heterochromia if congenital) — Cervical/thoracic neuroblastoma.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "LCH; DI … suprasellar mass and raised hCG: germinoma."
+* Diabetes insipidus with bone lesions
+- Massive splenomegaly + monocytosis under 6 years
+- Virilisation in young child with abdominal mass
+- Sunburst periosteal reaction + Codman triangle
+- Absent radii with thumbs present
+E: Diabetes insipidus with bone lesions — LCH; DI with suprasellar mass and raised hCG: germinoma.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "AML (myeloid sarcoma), often t(8;21)."
+* Chloroma (green orbital/skin mass)
+- Watery diarrhoea and hypokalaemia
+- Seborrhoeic-like scalp rash with otorrhoea
+- Diabetes insipidus with bone lesions
+- Botryoid "bunch of grapes" vaginal mass
+E: Chloroma (green orbital/skin mass) — AML (myeloid sarcoma), often t(8;21).
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Beckwith–Wiedemann (Wilms, hepatoblastoma, adrenal carcinoma risk — screening ultrasound and AFP)."
+* Hemihypertrophy, macroglossia, omphalocele
+- Seborrhoeic-like scalp rash with otorrhoea
+- Diabetes insipidus with bone lesions
+- Punched-out lytic skull lesion with bevelled edge
+- Leukocoria / new strabismus in infant
+E: Hemihypertrophy, macroglossia, omphalocele — Beckwith–Wiedemann (Wilms, hepatoblastoma, adrenal carcinoma risk — screening ultrasound and AFP).
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "TAR syndrome; … … … radial defect: Fanconi anaemia."
+* Absent radii with thumbs present
+- Aniridia
+- Hemihypertrophy, macroglossia, omphalocele
+- Blueberry muffin rash
+- Leukocoria / new strabismus in infant
+E: Absent radii with thumbs present — TAR syndrome; absent thumbs with radial defect: Fanconi anaemia.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "NF1 (also JMML, MPNST risk)."
+* Café-au-lait spots + optic glioma / plexiform neurofibroma
+- Raccoon eyes (periorbital ecchymoses)
+- Opsoclonus–myoclonus–ataxia
+- Punched-out lytic skull lesion with bevelled edge
+- Gum hypertrophy
+E: Café-au-lait spots + optic glioma / plexiform neurofibroma — NF1 (also JMML, MPNST risk).
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Adrenocortical carcinoma."
+* Virilisation in young child with abdominal mass
+- Absent radii with thumbs present
+- Parinaud syndrome
+- Blueberry muffin rash
+- Opsoclonus–myoclonus–ataxia
+E: Virilisation in young child with abdominal mass — Adrenocortical carcinoma.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "VIP-secreting neuroblastoma."
+* Watery diarrhoea and hypokalaemia
+- Massive splenomegaly + monocytosis under 6 years
+- Aniridia
+- Virilisation in young child with abdominal mass
+- Chloroma (green orbital/skin mass)
+E: Watery diarrhoea and hypokalaemia — VIP-secreting neuroblastoma.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Marrow expansion (thalassaemia, SCD) — also metastatic neuroblastoma."
+* "Hair-on-end" skull
+- Onion-skin periosteal reaction in a diaphysis
+- Botryoid "bunch of grapes" vaginal mass
+- Chloroma (green orbital/skin mass)
+- Blueberry muffin rash
+E: "Hair-on-end" skull — Marrow expansion (thalassaemia, SCD) — also metastatic neuroblastoma.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "AML (bundles = faggot cells in APL)."
+* Auer rods
+- Haemophagocytosis + ferritin over 10,000
+- Birbeck granules (tennis racket)
+- Hypersegmented neutrophils
+- Hallmark cells (horseshoe nuclei)
+E: Auer rods — AML (bundles = faggot cells in APL).
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Neuroblastoma/medulloblastoma; Flexner–Wintersteiner …: retinoblastoma."
+* Homer Wright rosettes
+- Haemophagocytosis + ferritin over 10,000
+- Auer rods
+- Hallmark cells (horseshoe nuclei)
+- Schiller–Duval bodies
+E: Homer Wright rosettes — Neuroblastoma/medulloblastoma; Flexner–Wintersteiner rosettes: retinoblastoma.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Classic Hodgkin lymphoma; popcorn …: NLPHL."
+* Reed–Sternberg cells
+- Schiller–Duval bodies
+- Triphasic histology
+- Raised AFP over 1000 in infant liver mass
+- Birbeck granules (tennis racket)
+E: Reed–Sternberg cells — Classic Hodgkin lymphoma; popcorn cells: NLPHL.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "HLH (strongly suggestive)."
+* Haemophagocytosis + ferritin over 10,000
+- Auer rods
+- Reed–Sternberg cells
+- Birbeck granules (tennis racket)
+- Hallmark cells (horseshoe nuclei)
+E: Haemophagocytosis + ferritin over 10,000 — HLH (strongly suggestive).
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Marrow infiltration/fibrosis."
+* Teardrop cells + leukoerythroblastic film
+- Homer Wright rosettes
+- Auer rods
+- Hallmark cells (horseshoe nuclei)
+- Schiller–Duval bodies
+E: Teardrop cells + leukoerythroblastic film — Marrow infiltration/fibrosis.
+Q: [Pathognomonic and near-pathognomonic signs] Which sign or finding points most strongly to: "Hepatoblastoma (normal … values are high — interpret for age)."
+* Raised AFP over 1000 in infant liver mass
+- Starry-sky pattern, Ki-67 near 100%
+- Emperipolesis
+- Reed–Sternberg cells
+- Haemophagocytosis + ferritin over 10,000
+E: Raised AFP over 1000 in infant liver mass — Hepatoblastoma (normal infant values are high — interpret for age).
