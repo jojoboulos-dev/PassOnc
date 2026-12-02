@@ -9,6 +9,12 @@ N: Hydroxyurea leukaemogenicity not proven (unlike alkylators and radioactive ph
 N: Lanzkowsky gap-fill: "erythrocytosis" is the preferred term in children (increased red cell mass rather than all lineages); post-renal-transplant erythrocytosis is driven by EPO from the native diseased kidneys and angiotensin II (treat with ACE inhibitors/ARBs); TEMPI syndrome = telangiectasias, erythrocytosis (very high EPO), monoclonal gammopathy, perinephric fluid, intrapulmonary shunt.
 N: PV biology: clonal, EPO-independent; 9p uniparental disomy (copy-neutral LOH) makes JAK2 V617F (exon 14 pseudokinase) homozygous; many historical pediatric "PV" cases were probably inherited erythrocytoses.
 N: PV symptoms: erythromelalgia (<5%, responds within hours to aspirin), aquagenic pruritus (mast cells/histamine), facial plethora; thrombosis risk may rise briefly after phlebotomy; low-dose aspirin; cytoreduction with hydroxyurea (20–30 mg/kg/day; leukaemogenicity unproven) or interferon-α; ruxolitinib for hydroxyurea failure/intolerance (effective for pruritus and splenomegaly).
+N: Lanzkowsky second pass: relative (spurious/stress) erythrocytosis = high Hct from reduced plasma volume with normal red cell mass; red cell mass isotope studies are no longer available in the US — erythrocytosis is defined as Hb above the 99th centile of method-, age-, sex- and altitude-adjusted ranges.
+N: Classification: primary (erythroid progenitor hypersensitivity to EPO — PV, EPOR) vs secondary — appropriate (hypoxia: cardiopulmonary disease, high-affinity Hb [Chesapeake, Rainier, Yakima, Osler, Kempsey…], 2,3-BPG deficiency, methaemoglobinaemia/Hb M, carbon monoxide) or inappropriate EPO (renal cysts, hydronephrosis, polycystic kidneys, post-renal-transplant in 10–15%, tumours — HCC, RCC, cerebellar haemangioblastoma, uterine myoma, phaeochromocytoma, Cushing, CAH, aldosteronoma, Bartter, ovarian dermoid; Budd–Chiari).
+N: Approach: confirm with age-specific range, repeat; acquired vs congenital/familial; hypoxia is commonest — SaO₂ <92% suggests cardiopulmonary cause; then EPO level, P50 (Hemox analyser or calculated from venous gas), 2,3-BPG, genetics.
+N: PV in children: JAK2 V617F only in ~25–40% (many reported pediatric "PV" were probably inherited erythrocytosis); leukocytosis is an independent thrombosis risk; children may have better vascular integrity; EPO-independent colonies are specific but removed from WHO criteria (2016 lowered Hb/Hct thresholds to catch "masked" PV).
+N: PV management: phlebotomy to Hct <45% (induced iron deficiency eases control but can cause neurocognitive symptoms and poor exercise tolerance); phlebotomy does not control leukocytosis, thrombocytosis or thrombosis risk; low-dose aspirin; cytoreduction (hydroxyurea, interferon-α) — safety unclear under 18.
+N: Eisenmenger syndrome causes hypoxic erythrocytosis; Tibetan highlanders have adaptations (EPAS1/EGLN1 variants) protecting against high-altitude polycythaemia.
 Q: What distinguishes primary from secondary erythrocytosis?
 * Primary has low EPO because progenitors are hypersensitive or independent of EPO; secondary has normal progenitors driven by increased EPO
 - Primary always has high EPO
@@ -73,6 +79,10 @@ N: Chuvash: autosomal recessive VHL loss-of-function; endemic in Chuvashia (Volg
 N: EPAS1 mosaicism: erythrocytosis with later paraganglioma/phaeochromocytoma and somatostatinoma.
 N: Normal P50 22–28 mmHg; high-affinity Hb shows low P50; electrophoresis may miss variants.
 N: Hypoxia-inducible factors: HIF-alpha hydroxylated by PHDs, bound by VHL and degraded; hypoxia stabilises HIF, inducing EPO.
+N: Lanzkowsky second pass: oxygen sensing — HIF-1/2α are prolyl-hydroxylated (PHD2/EGLN1) in normoxia and degraded via VHL; HIF-2 is the main EPO regulator; mutations in HIF2A (EPAS1), PHD2 or VHL cause erythrocytosis.
+N: Chuvash erythrocytosis: autosomal recessive VHL R200W; arterial/venous thrombosis and strokes from childhood, made worse by phlebotomy; PFCP (EPOR, autosomal dominant) — early, mostly asymptomatic, low EPO; phlebotomy only if symptomatic, avoid dehydration, cardiology follow-up, genetic counselling.
+N: Somatic EPAS1 mutations (Pacak–Zhuang syndrome — paraganglioma, somatostatinoma, erythrocytosis) are in non-haematopoietic tissue and missed in blood; phlebotomy doesn't change thrombotic course.
+N: High-affinity haemoglobins: compensatory erythrocytosis — avoid phlebotomy; 2,3-BPG deficiency from BPGM mutations (low P50 with normal Hb, low 2,3-BPG); Hb M variants cause cyanosis (autosomal dominant).
 Q: What is the molecular basis of primary familial and congenital erythrocytosis (PFCP)?
 * Truncating mutations of the EPO receptor removing its negative regulatory domain
 - JAK2 V617F
@@ -130,6 +140,8 @@ N: Intrauterine hypoxia raises NRBCs (over 1000/mm³ or 10–20 per 100 WBC abno
 N: Maternofetal transfusion: maternal blood group antigens or XX cells in a male infant.
 N: Exchange volume = blood volume × (observed − desired Hct) / observed Hct, using saline; target Hct about 55%.
 N: Rule out dehydration first.
+N: Lanzkowsky second pass: Hct is highest at birth and falls over 2 weeks; capillary samples overestimate Hb/Hct — use venous; placental transfusion (delayed clamping, cord milking, holding baby below placenta) raises Hct; viscosity rises linearly up to Hct 65% and exponentially above.
+N: Partial exchange uses normal saline or Ringer lactate (avoid FFP — infection risk, no advantage); little evidence of improved long-term outcome; NEC reported after exchange but causation unproven; consider total blood volume — lowering Hct in a hypovolaemic infant may harm oxygen delivery.
 Q: Above which venous haematocrit is a neonate defined as polycythaemic?
 * 65%
 - 45%
