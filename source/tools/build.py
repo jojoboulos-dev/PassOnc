@@ -22,7 +22,7 @@ def parse(path,subj):
 def key(q): return hashlib.sha1((q['t']+'|'+q['q']).encode()).hexdigest()[:10]
 T=[];Q=[];E=[]
 root=sys.argv[1]
-for subj,pat in (('onc',root+'/*.txt'),('heme',root+'/heme/*.txt')):
+for subj,pat in (('onc',root+'/*.txt'),('heme',root+'/heme/*.txt'),('pizzo',root+'/pizzo/*.txt')):
     for f in sorted(glob.glob(pat)):
         t,q,e=parse(f,subj);T+=t;Q+=q;E+=e
 for q in Q: q['k']=key(q)

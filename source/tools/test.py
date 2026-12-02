@@ -19,10 +19,10 @@ async def main():
         await pg.click('#nextBtn')
         for i in range(3):
             await pg.keyboard.press('B'); await pg.keyboard.press('Enter')
-        await pg.click('text=End')
+        await pg.click('#actions button:has-text("End")')
         await pg.screenshot(path='/home/claude/work/s3.png',full_page=False)
-        await pg.click('text=Home')
-        await pg.click('.seg button:nth-child(2)')
+        await pg.click('#actions button:has-text("Home")')
+        await pg.click('#subjSw button[data-s=pizzo]')
         await pg.click('text=Learn the topic')
         await pg.click('details.group summary')
         await pg.click('text=Select whole group')

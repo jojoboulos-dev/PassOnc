@@ -11,7 +11,7 @@ open('/home/claude/work/PassOnc/index.html','w').write(t)
 PY
 python3 tools/test2.py 2>&1 | tail -1
 rm -rf PassOnc/source/bank && cp -r bank PassOnc/source/bank && cp data.json PassOnc/source/data.json && cp tools/*.py tools/*.sh PassOnc/source/tools/
-cd /home/claude/passonc && cp -r /home/claude/work/PassOnc/. . && git add -A
+cd /home/claude/passonc && rm -rf source/bank && cp -r /home/claude/work/PassOnc/. . && git add -A
 git -c user.name="jojoboulos-dev" -c user.email="jojoboulos-dev@users.noreply.github.com" commit -qm "$1
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
