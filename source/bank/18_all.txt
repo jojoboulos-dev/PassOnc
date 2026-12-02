@@ -56,6 +56,10 @@ N: Typhlitis (neutropenic enterocolitis) involves the caecum; priapism rarely fr
 N: Over 90% have thrombocytopenia; marrow usually 80–100% blasts; blasts may be absent from blood when WBC is low.
 N: Work-up: CBC/smear, marrow with flow/cytogenetics/FISH/molecular, chemistry including uric acid, phosphate, LDH, coagulation, CSF cytospin, chest X-ray, echocardiogram, viral serologies.
 N: CNS status: CNS1 no blasts; CNS2 <5 WBC/µL with blasts; CNS3 ≥5 WBC/µL with blasts (or cranial nerve palsy/mass). Traumatic tap with blasts is treated as CNS2 or more by protocol.
+N: Lanzkowsky gap-fill: serious GI or intracranial haemorrhage may occur when platelets fall below 20,000/mm³; CNS haemorrhage is commoner in AML than ALL; leukostasis in cerebral vessels causes leukothrombi, infarcts and bleeding.
+N: Spinal cord chloromas are very rare in ALL (back/leg pain, numbness, weakness, Brown-Séquard syndrome, sphincter problems).
+N: GI infiltration is usually silent until late necrotising enteropathy; lung involvement (infiltrates or haemorrhage) is uncommon and mostly with very high WBC.
+N: Baseline infectious screen at diagnosis: varicella, CMV and HSV antibody titres and hepatitis serology.
 Q: A CSF sample shows 3 WBC/μL with blasts on cytospin. The CNS status is:
 * CNS2
 - CNS1
@@ -106,6 +110,8 @@ N: Mature B-ALL (Burkitt leukaemia): surface immunoglobulin positive, TdT negati
 N: ETP-ALL: CD1a−, CD8−, CD5 weak, with stem/myeloid markers (CD34, CD117, HLA-DR, CD13, CD33, CD11b, CD65); MAPK/RAS and haematopoietic gene lesions; with intensified therapy outcome is no longer clearly inferior, though MRD clears slowly.
 N: MPAL (biphenotypic or bilineal) now fares better with ALL-type therapy and is included in COG ALL trials.
 N: FAB L1/L2/L3 morphology is largely historical; WHO classifies by genetics.
+N: FAB morphology (historical): L1 — small uniform cells, scant cytoplasm, inconspicuous nucleoli (most childhood ALL); L2 — larger heterogeneous cells, irregular clefted nuclei, prominent nucleoli; L3 — large homogeneous cells, deeply basophilic vacuolated cytoplasm (mature B/Burkitt — the only morphologically recognisable immunological type, sIgM+).
+N: Lineage assignment uses weighted markers (WHO 2016): the panel must include at least one highly lineage-specific marker (CD19, cytoplasmic CD3, MPO).
 Q: Which marker is considered highly specific for T lineage in the WHO classification of acute leukaemia?
 * Cytoplasmic CD3
 - CD7
@@ -149,6 +155,7 @@ N: iAMP21 (≥4 extra RUNX1 copies on one chromosome 21) about 2%, older childre
 N: Mature B: t(8;14) in 80%, t(2;8) and t(8;22) in the rest — MYC driven by immunoglobulin loci.
 N: T-ALL: NOTCH1 activating mutations in over 50%, FBXW7 in about 20%; no lesion is consistently prognostic once MRD is considered.
 N: Newer subtypes: DUX4-rearranged (excellent, ERG deletions, AYA), MEF2D and ZNF384 fusions, PAX5alt, IKZF1 deletion (poor, often Ph/Ph-like).
+N: NOTCH1 activation: ligand binding triggers proteolytic cleavages releasing intracellular NOTCH1, which enters the nucleus and drives MYC and RAS activation; small-molecule (γ-secretase) inhibition of NOTCH signalling is a potential therapy.
 Q: Which cytogenetic abnormality is cryptic on conventional karyotype but found by FISH in about 25% of B-ALL?
 * ETV6-RUNX1 t(12;21)
 - BCR-ABL1 t(9;22)
@@ -589,6 +596,7 @@ N: Tisagenlecleucel (CD19 CAR-T): CR up to ~90% in relapsed/refractory B-ALL; up
 N: CRS (fever, hypotension, hypoxia) → tocilizumab (anti-IL-6) ± steroids; ICANS (neurotoxicity) → steroids.
 N: B-cell aplasia after CD19-targeted therapy needs IVIG replacement.
 N: CD19-negative relapse after CAR-T may respond to CD22 CAR-T; lineage switch to AML can occur in KMT2A-R ALL.
+N: CAR-T manufacture: patient T cells are collected, transduced with a retroviral/lentiviral vector encoding the CAR, expanded and reinfused; because up to 50% relapse, many recommend consolidative HSCT.
 Q: Blinatumomab is given as a continuous 28-day infusion because:
 * It has a very short half-life
 - It is cardiotoxic as a bolus

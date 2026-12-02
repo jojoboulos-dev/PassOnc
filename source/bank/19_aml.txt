@@ -100,6 +100,8 @@ N: FAB: M0 minimal differentiation (MPO−, CD13/33+), M1 without maturation, M2
 N: Young children: M5 and M7 commoner; older children: M1–M3.
 N: Markers: MPO, CD13, CD33, CD117 (myeloid); CD14, CD64, CD11b/c, non-specific esterase (monocytic); glycophorin (M6); CD41, CD61 (M7).
 N: Pediatric AML genomics differ from adult: DNMT3A and TP53 rare; fusions, FLT3, NRAS/KRAS, KIT, WT1, GATA2, CBL, MYC-ITD commoner.
+N: AMKL (M7) blasts resemble L1/L2 lymphoblasts with cytoplasmic blebs and 1–3 nucleoli; electron microscopy shows platelet peroxidase confined to the nuclear membrane and endoplasmic reticulum; marrow fibrosis often causes a dry tap.
+N: FLT3-ITD in the juxtamembrane domain causes ligand-independent constitutive kinase activation.
 Q: Which immunophenotype is characteristic of acute megakaryoblastic leukaemia (FAB M7)?
 * CD41, CD42 and CD61 positive
 - CD14 and CD64 positive
@@ -189,6 +191,8 @@ N: Leukapheresis or exchange (if <10 kg) reduces blasts rapidly but does not fix
 N: Platelets kept above 10,000 (higher if bleeding/DIC); red cells 3–5 mL/kg raises Hb about 1 g/dL.
 N: Dexrazoxane: iron chelator/topoisomerase IIβ inhibitor, 10:1 ratio to doxorubicin-equivalent dose, given before anthracycline; baseline and per-cycle echocardiogram.
 N: G-CSF 5 µg/kg after each course until ANC >1000 shortens neutropenia (protocol dependent).
+N: Lanzkowsky gap-fill: during AML therapy check CBC, electrolytes, creatinine, LFTs, protein, uric acid, LDH and coagulation daily with blood cultures for fever; transfuse red cells when Hb <8 g/dL or symptomatic (3–5 mL/kg raises Hb ~1 g/dL); PJP prophylaxis continues ≥3 months after therapy.
+N: APL coagulopathy: heparin only for marked/persistent rise in fibrin degradation products; ε-aminocaproic acid only for life-threatening haemorrhage.
 Q: What is the most common cause of death in the first 2 weeks after AML diagnosis?
 * Leukostasis and haemorrhage
 - Bacterial sepsis
@@ -293,6 +297,8 @@ N: Reinduction: FLAG-Ida (fludarabine, high-dose cytarabine, G-CSF, idarubicin) 
 N: Post-HSCT relapse: about 85% die; second HSCT only for MRD-negative remission.
 N: Targets: CD33 (gemtuzumab), CD123 (flotetuzumab bispecific, CAR-T), mesothelin (anetumab ravtansine), FLT3 (gilteritinib), menin inhibitors for KMT2A-R and NPM1 (revumenib approved 2024 — update beyond Lanzkowsky), DOT1L inhibitor (pinometostat), MEK (trametinib) for RAS-mutated, BCL-2 (venetoclax), hypomethylating agents (azacitidine, decitabine), HDAC inhibitors.
 N: Bortezomib added frontline (AAML1031) gave no benefit.
+N: Pediatric AML genomics (TARGET): fewer than 40 genes mutated in >2% of cases; young children show focal deletions of MBNL1, ZEB2 and ELF1 and novel fusions; deletions, mutations and promoter hypermethylation converge on Wnt signalling, Polycomb repression and KMT2A-related zinc-finger gene clusters.
+N: Investigational AML approaches in Lanzkowsky: MDM2 antagonists (MDM2 overexpressed in up to 50%), APR-246 (p53 reactivation), NEDD8 inhibitor pevonedistat, HDAC inhibitors (vorinostat, panobinostat), CD33/CD123 CAR-T (myeloablative — bridge to HSCT), CD33 CAR-NK and KIR-mismatched NK cells (tumour MHC-I loss makes them NK targets).
 Q: What is the most important prognostic factor for overall survival in relapsed AML?
 * Achieving a second complete remission
 - WBC at relapse
