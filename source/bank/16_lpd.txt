@@ -7,6 +7,9 @@ N: Castleman histology: hyaline-vascular (~80%; usually unicentric, mediastinal,
 N: HHV8 DNA found in B cells (and T cells in multicentric disease); HHV8-positive MCD usually with HIV; children with MCD are usually HHV8-negative and have a good prognosis.
 N: TAFRO variant of HHV8-negative MCD: thrombocytopenia, anasarca, fever, reticulin myelofibrosis, organomegaly; normal immunoglobulins.
 N: Unicentric: resection curative (prednisone to shrink, RT if unresectable; some regress). Multicentric: first line siltuximab (anti-IL-6) ± steroids; second line rituximab ± sirolimus, bortezomib, anakinra, thalidomide, cyclosporine; critically ill → chemotherapy.
+N: Lanzkowsky gap-fill: angioimmunoblastic lymphadenopathy shows nonrandom cytogenetic changes (+3, +5, 14q+, del(8)(p21)) and is thought to be a clonal EBV-driven T-cell process.
+N: Angiocentric immunoproliferative lesions (lymphomatoid granulomatosis): cough, dyspnoea, chest pain or incidental CXR nodules, consolidation or reticulonodular infiltrates; purplish skin nodules with central necrosis; kidney, CNS, muscle, nasopharynx and nerve involvement.
+N: Castleman disease: hyaline-vascular type (localised mass, vascular hyperplasia from a humoral vasoproliferative factor) vs plasma cell/multicentric type (fever, weight loss, anaemia, thrombocytopenia, hypoalbuminaemia, hypergammaglobulinaemia, anasarca, neuropathy).
 Q: Angioimmunoblastic lymphadenopathy with dysproteinaemia is now classified as:
 * A peripheral T-cell lymphoma
 - A benign reactive hyperplasia
@@ -75,6 +78,10 @@ N: Organ involvement: liver 50% after HSCT; lung 54% after heart transplant, 38%
 N: Diagnosis: biopsy with EBER in situ hybridisation; high anti-VCA without anti-EBNA (inconsistent); quantitative EBV PCR allows pre-emptive treatment.
 N: Pre-emptive rituximab 375 mg/m² for asymptomatic EBV reactivation ≥1000 copies/mL post-HSCT; rituximab ×4 weekly gives CR 50–65% after SOT; antivirals usually ineffective (some SOT benefit); switching to mTOR inhibitors may help.
 N: XLP: allogeneic HSCT is the only cure; 70% die before age 10 without it. Avoid RT and some chemo in DNA-repair defects.
+N: Lanzkowsky gap-fill: PTLD after HSCT relates to donor-derived immune reconstitution (6 months–2 years); ATG or alemtuzumab conditioning and T-cell–depleted grafts raise risk, whereas depleting both T and B cells (removing latent EBV) lowers it; PTLD also follows CD34-selected autologous HSCT.
+N: PTLD prevention/treatment ladder: monitoring EBV load → pre-emptive rituximab → reduce immunosuppression → rituximab ± chemotherapy → EBV-specific CTLs (autologous or allogeneic, high success); antivirals ± IVIG may prevent PTLD after SOT; cytogenetic/molecular profiling detects transformation.
+N: XLP: SAP (SH2D1A) binds SLAM on T, B and dendritic cells; mutations give absent/truncated/altered SAP; sporadic XLP-like disease lacks SAP mutations; several phenotypes can occur sequentially in one patient; diagnosis by SH2D1A/XIAP sequencing and SAP protein flow.
+N: Virus-associated haemophagocytosis: steroids, etoposide (reduces macrophage activity), ciclosporin (reduces T-cell activity), rituximab.
 Q: EBV infects B lymphocytes by binding which viral glycoprotein to CD21?
 * gp350/220
 - gp120
@@ -160,6 +167,9 @@ N: Dominant-negative FAS death-domain (exon 9) mutations predispose to secondary
 N: ALPS-like disorders: RALD (somatic NRAS/KRAS — JMML-like), CHAI (CTLA4 haploinsufficiency), LATAIE (LRBA), PASLI (PI3Kδ activation), caspase-8 deficiency (now separate).
 N: 2010 criteria — required: chronic lymphoproliferation >6 months + DNT ≥1.5% of total lymphocytes (or ≥2.5% of T cells) with normal/raised lymphocytes. Primary accessory: defective Fas apoptosis (×2) or causative mutation. Secondary: sFASL >200 pg/mL, IL-10 >20 pg/mL, vitamin B12 >1500 ng/L, IL-18 >500 pg/mL, family history, typical histology, autoimmune cytopenias with polyclonal hypergammaglobulinaemia. Required + primary = definitive; + secondary = probable.
 N: Treatment: lymphoproliferation rarely needs treatment; steroids short-term for flares; sirolimus (trough 5–15) first-line chronic therapy (also MMF); splenectomy only for refractory hypersplenism (high post-splenectomy sepsis risk); HSCT for severe cases.
+N: Lanzkowsky gap-fill: Fas–FasL binding triggers the caspase cascade; heterozygous FAS mutations act dominant-negatively (or by haploinsufficiency); no genotype–phenotype correlation by mutation type.
+N: 2009 NIH consensus introduced gene-based nomenclature (ALPS-FAS, ALPS-sFAS, ALPS-CASP10, ALPS-FASL, ALPS-U); ALPS-FASL resembles SLE and may hide among SLE diagnoses; ALPS-U needs NGS/exome profiling; RAS-associated ALPS-like disease overlaps with JMML.
+N: Chronic therapy third-line options: azathioprine, tacrolimus, 6-MP, methotrexate, vincristine, ciclosporin (first/second line steroids, IVIG, mycophenolate, sirolimus); ALPS-FAS carries higher risk of Burkitt, T-cell-rich B-cell lymphoma and NLPHL.
 Q: The characteristic laboratory finding in ALPS is an increase in:
 * TCRαβ+ CD4−CD8− double-negative T cells
 - CD19+CD5+ B cells

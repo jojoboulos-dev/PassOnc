@@ -7,6 +7,7 @@ N: EBV genome in RS cells in 30–50%: commonest in mixed cellularity, boys <10,
 N: Socioeconomic pattern: childhood HL with lower SES/large households; AYA HL with higher SES/small households (delayed infection hypothesis).
 N: EBV latency II in HL: EBNA-1, LMP-1 (mimics CD40, activates NF-κB via TRAF1), LMP-2A.
 N: Risk factors: immunodeficiency (HIV, post-transplant, ataxia–telangiectasia, ALPS), autoimmune disease.
+N: HL incidence is increased among consanguineous family members and siblings of patients.
 Q: In monozygotic twins of adolescents/young adults with Hodgkin lymphoma, the risk is increased approximately:
 * 99-fold
 - 2-fold
@@ -44,6 +45,9 @@ N: cHL: CD30+ (virtually all), CD15+ (~70%), PAX5 weak+, CD45−, CD20 usually �
 N: NLPHL: CD20+, CD79a+, CD45+, OCT2/BOB1+, BCL6+, EMA often +, CD30−, CD15−; rosettes of CD3+/CD57+ (and PD-1+) T cells; strong male predominance, peripheral nodes, indolent, late relapses, risk of transformation to DLBCL/THRLBCL (now renamed nodular lymphocyte-predominant B-cell lymphoma in WHO-5 — update beyond Lanzkowsky).
 N: Subtypes: nodular sclerosis (~74% of 15–19-year-olds; birefringent collagen bands from capsule, mediastinal), mixed cellularity (~32% under 10, EBV+), lymphocyte-rich, lymphocyte-depleted (rare, HIV, advanced).
 N: Spread is contiguous (NS most); non-contiguous spread commoner in MC/LD; left supraclavicular nodes link to abdominal para-aortic disease (thoracic duct), right supraclavicular to mediastinum; spleen involvement precedes liver/marrow.
+N: Lanzkowsky gap-fill: RS-cell immunoglobulin variable-region genes carry crippling rearrangements (no Ig production); RS cells escape apoptosis via NF-κB — normally held inactive by IκB, released when IκB kinase (IKK) phosphorylates IκB and targets it for proteasomal degradation; NF-κB activation is the final common pathway of costimulation (CD40/CD40L), genetic lesions and EBV LMP1.
+N: Mixed cellularity: heterogeneous background (small lymphocytes, eosinophils, neutrophils, histiocytes, plasma cells, fibroblasts) with easily found RS cells; lymphocyte-depleted: reticulin fibrosis around single cells.
+N: NLPHL popcorn cells resemble germinal-centre centroblasts ultrastructurally; epithelioid histiocytes gather at the rim of nodules.
 Q: Reed–Sternberg cells of classical HL typically express:
 * CD30 and CD15, but not CD45
 - CD20 and CD45, but not CD30
@@ -91,6 +95,7 @@ N: PET-CT stages disease and replaces routine marrow biopsy (patchy uptake = inv
 N: Ann Arbor/Cotswolds (Lugano): I single region; II ≥2 regions same side; III both sides (S spleen); IV disseminated extranodal; A/B symptoms; E = contiguous extranodal extension.
 N: 80–85% stage I–III; 15–20% stage IV (lung, marrow, bone, liver).
 N: Adverse factors: stage IV, B symptoms, bulk, extranodal disease, high ESR, anaemia, low albumin, male sex, slow early response on interim PET (Deauville score).
+N: Lung lesions may cavitate (exclude infection); a positive DAT may occur with or without haemolysis; neurological dysfunction is late and extremely rare; FDG-PET evaluates bone pain/raised alkaline phosphatase.
 Q: Which symptom is NOT a "B" symptom in Hodgkin lymphoma?
 * Pruritus
 - Drenching night sweats
@@ -145,6 +150,7 @@ N: Relapse: salvage (ICE, IGEV, GV, brentuximab-bendamustine, brentuximab + nivo
 N: Late effects: secondary breast cancer (chest RT in females — start annual MRI/mammography 8 years after RT or at 25), thyroid (hypothyroidism, nodules, cancer), cardiac (anthracycline, mediastinal RT — coronary/valvular), pulmonary fibrosis (bleomycin), infertility (alkylators, procarbazine), secondary AML (alkylators/etoposide), asplenia if splenectomy/spleen RT.
 N: Oophoropexy before pelvic RT; testicular shielding.
 N: Overall survival >95% for early stage, ~90% for advanced stage.
+N: Testicular shielding with frog-leg position and fitted shield reduces scatter; coronary risk after mediastinal RT rises with time and with family history, obesity, smoking, hypertension, diabetes and hypercholesterolaemia (COG survivorship guidelines).
 Q: Brentuximab vedotin targets which antigen?
 * CD30
 - CD20
@@ -268,6 +274,7 @@ N: Newer International Pediatric NHL Staging System (IPNHLSS) incorporates skin,
 N: FAB/LMB groups: A completely resected stage I/abdominal II; B unresected (not A or C); C marrow >25% blasts (B-AL) and/or CNS disease.
 N: Diagnosis: tissue or fluid with flow, cytogenetics (MYC FISH), molecular; LDH (≥2× normal adverse), uric acid; marrow and CSF; CT/PET.
 N: Outcomes: stage I–II 85–98%; stage III 85–90%; stage IV with marrow 85–90%; BL with CNS ~80% (better with rituximab).
+N: Lanzkowsky gap-fill: before any procedure with a mediastinal mass obtain chest CT with airway measurements; baseline labs include electrolytes, uric acid, LDH, calcium, phosphorus and creatinine; PET/CT may help staging and response but its role is less established than in HL.
 Q: In the Murphy (St Jude) staging system, any primary mediastinal NHL is at least stage:
 * III
 - I
@@ -315,6 +322,7 @@ N: LBL: treated on ALL protocols (BFM-type, ~2 years) with DFS 80–90%; cranial
 N: ALCL: ALCL99 (BFM-type 6 courses, MTX 3 g/m² without IT was as good as 1 g/m² + IT) ~70–75% EFS; APO maintenance regimen; vinblastine weekly highly active in relapse (single agent); brentuximab vedotin and crizotinib (ALK inhibitor) in trials and approved for relapsed ALK+ ALCL; adverse factors — minimal disseminated disease (NPM1–ALK PCR in blood/marrow), low anti-ALK antibody titre, small-cell/lymphohistiocytic pattern.
 N: Relapse: B-NHL relapse has poor salvage (~30%) — R-ICE then autologous/allogeneic HSCT, CAR-T for relapsed large B-cell; LBL relapse very poor; ALCL relapse often salvageable (vinblastine, allogeneic HSCT, crizotinib/brentuximab).
 N: Emergency steroids or low-dose RT (6–7.5 Gy) for airway/SVC compromise may be needed before diagnosis — obtain tissue within 48 h.
+N: Optimal CNS prophylaxis for lymphoblastic lymphoma remains unclear; US LBL patients enrol on COG ALL protocols; other ALCL regimens modelled on B-cell protocols give similar results; integrating vinblastine differently into frontline ALCL therapy may help.
 Q: Paediatric lymphoblastic lymphoma is treated with:
 * ALL-type (BFM-based) therapy including maintenance
 - Short intensive Burkitt-type courses

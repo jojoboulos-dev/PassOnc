@@ -15,6 +15,14 @@ N: Work-up: CBC, LFTs, albumin, coagulation, skeletal survey/PET-CT, chest X-ray
 N: Treatment: single bone — curettage, intralesional steroid, or observation; multifocal/multisystem — vinblastine 6 mg/m² weekly + prednisone 40 mg/m²/day for 6 weeks (repeat for poor response), then maintenance pulses (+6-MP for high risk) to 12 months total (LCH-III: 12 months reduced reactivation vs 6; methotrexate added nothing).
 N: Refractory/relapsed: cytarabine, cladribine (2-CdA), clofarabine, cladribine + cytarabine for risk-organ refractory disease (high toxicity); BRAF inhibitors (dabrafenib, vemurafenib) and MEK inhibitors (trametinib, cobimetinib) induce high responses but relapse is common on stopping.
 N: Prognosis: low-risk LCH almost never fatal but reactivates in ~30–50%; risk-organ disease failing to respond by 6–12 weeks carries the highest mortality.
+N: Lanzkowsky gap-fill: LCH can occur in identical twins (shared fetal haematopoietic precursors); isolated lung LCH in older children/adults relates to heavy cigarette or marijuana smoking.
+N: Bone lesions: inability to bear weight, tender warm soft-tissue swelling; bone scan or PET-CT shows uptake (PET-CT generally replaces technetium bone scan); differential — osteomyelitis, malignant bone tumours, bone cysts.
+N: Normal LC biology: epidermal LCs derive from yolk-sac/fetal-liver precursors maintained locally; CCR7 is needed for migration to nodes — MAPK activation in LCH cells abolishes CCR7 (impaired migration), drives LC phenotype and resists apoptosis.
+N: Pretreatment liver biopsy most often shows portal triaditis; reactive nodes normally contain CD207+ trafficking cells (can be mistaken for LCH); ~10% have biopsy-proven GI involvement (diarrhoea, malabsorption, haematochezia).
+N: Endocrine: short stature in up to 40% (steroids, chronic illness, GH deficiency), hyperprolactinaemia and hypogonadism from hypothalamic infiltration; DI treated with DDAVP; early systemic chemotherapy may prevent DI.
+N: ~30% have meningeal and/or choroid plexus involvement on MRI; space-occupying CNS lesions cause raised ICP; LCH-ND starts with reflex abnormality, gait disturbance or nystagmus and may appear radiologically years after remission.
+N: Baseline work-up extras: hearing evaluation if ear/temporal bone involved; dental panoramic films every 6 months if oral disease; HRCT for pulmonary symptoms; endoscopy and 72-h stool fat for malabsorption/failure to thrive.
+N: Long-term sequelae: pulmonary fibrosis/cysts/pneumothoraces, sclerosing cholangitis, spinal deformity, neuropsychiatric problems (not always therapy-related), endocrinopathy, second malignancies.
 Q: Which immunohistochemical markers define Langerhans cell histiocytosis?
 * CD1a and CD207 (langerin)
 - CD68 and CD163 only
@@ -92,6 +100,7 @@ N: JXG: CD163+, CD68+, factor XIIIa+, CD1a−, CD207−; Touton giant cells; MAP
 N: Erdheim–Chester disease (mainly adults): xanthomatous foamy histiocytes, bilateral symmetrical long-bone osteosclerosis, "hairy kidney" perirenal infiltration, coated aorta, DI; BRAF V600E in ~50%; vemurafenib FDA approved; interferon-α, cobimetinib.
 N: Rosai–Dorfman disease (sinus histiocytosis with massive lymphadenopathy): massive painless bilateral cervical nodes, fever, high ESR, hypergammaglobulinaemia; S100+, CD163+, CD1a−; emperipolesis; often self-limited; steroids, clofarabine or MEK inhibitors for systemic disease; associations with ALPS and IgG4 disease (and SLC29A3 H syndrome).
 N: Histiocytic and dendritic cell sarcomas: CD68, CD163, lysozyme (histiocytic) or CD1a/CD21/CD35 (dendritic); treat as haematological malignancy (lymphoma-type regimens), allogeneic HSCT for marrow disease; survival 30–50%.
+N: Rosai–Dorfman lymph nodes show massively expanded sinusoids and interfollicular areas filled with CD1a−/CD163+ histiocytes; RDD likely represents several mechanisms converging on one histology; localised histiocytic/dendritic sarcoma usually needs no adjuvant chemotherapy.
 Q: Emperipolesis (lymphocytes within histiocyte cytoplasm) is characteristic of:
 * Rosai–Dorfman disease
 - LCH
@@ -127,6 +136,8 @@ N: Emapalumab (anti-IFN-γ) approved for refractory/recurrent primary HLH; ruxol
 N: Untreated familial HLH median survival ~2 months; HSCT (reduced-intensity conditioning improves survival but mixed chimerism) is curative; screen related donors.
 N: Secondary HLH: EBV (add rituximab), other infections, malignancy (lymphoma, especially T/NK, ALCL), rheumatic disease (MAS in systemic JIA — steroids, ciclosporin, anakinra).
 N: Macrophage activation syndrome: relatively falling counts and ESR (fibrinogen consumption) in a febrile sJIA patient are early clues.
+N: Lanzkowsky gap-fill: haemophagocytosis on marrow is neither sensitive nor specific for HLH; whole-exome sequencing helps young children with HLH of unclear cause; neurological signs include irritability, bulging fontanelle, neck stiffness, tone changes, seizures, cranial nerve palsies, ataxia, hemiplegia and blindness.
+N: Malignancy-associated HLH occurs either during treatment of a malignancy (ALL, AML, germ cell tumours) — often infection-triggered — or with a masked lymphoid malignancy at presentation; MAS treatment — optimise underlying disease, steroids after marrow examination, IVIG.
 Q: Which of the following is one of the eight HLH-2004 diagnostic criteria?
 * Ferritin ≥500 ng/mL
 - Lymphadenopathy
