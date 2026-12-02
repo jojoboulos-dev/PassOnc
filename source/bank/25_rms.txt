@@ -1,5 +1,9 @@
 @T rms-epi | Rhabdomyosarcoma and soft-tissue sarcomas | Epidemiology and predisposition to rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: Soft-tissue sarcomas are 7% of childhood cancers; RMS is 40% of STS (commonest), 3% of all childhood cancers (~400 US cases/year), third commonest extracranial solid tumour after neuroblastoma and Wilms. One-third <5 y, 60% <10 y; M:F 1.4:1. NRSTS ≈ 60% of STS (synovial sarcoma, MPNST, DFSP etc.). Up to 30% have a predisposition: Li–Fraumeni (TP53), NF1 (MPNST lifetime risk up to 15%), Beckwith–Wiedemann, Costello (HRAS; RMS commonest tumour), DICER1 syndrome (embryonal RMS, pleuropulmonary blastoma), prenatal X-ray, parental marijuana/cocaine use.
+N: RMS is the commonest soft-tissue sarcoma of childhood (~3–4% of childhood cancers, ~50% of pediatric soft-tissue sarcomas); ~4.5 per million.
+N: Bimodal age: embryonal peaks 2–6 years (head/neck, GU); alveolar peaks in adolescence (extremities, trunk, perineum); slight male predominance.
+N: Predisposition: Li–Fraumeni (TP53 — especially anaplastic embryonal RMS in young children), NF1, Costello (HRAS), Noonan, Beckwith–Wiedemann, DICER1 (botryoid cervical RMS, pleuropulmonary blastoma), CMMRD, Gorlin.
+N: Fusion-positive (alveolar) RMS is not associated with predisposition syndromes.
 Q: Rhabdomyosarcoma accounts for approximately what proportion of paediatric soft-tissue sarcomas?
 * 40%
 - 10%
@@ -31,6 +35,11 @@ E: MPNST risk in NF1 is up to ~15%.
 
 @T rms-path | Rhabdomyosarcoma and soft-tissue sarcomas | Histology and molecular biology of rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: Embryonal RMS (ERMS): resembles 7–10-week fetal muscle; young children, head/neck and GU; LOH 11p15.5 with loss of maternal imprinted alleles → IGF-II overexpression. Botryoid variant: grape-like mass in hollow viscera (bladder, vagina, nasopharynx, bile duct); diagnosed by one cambium layer — excellent prognosis. Spindle cell/sclerosing: paratesticular in children (favourable), NCOA2 fusions in infants (excellent), MYOD1 L122R mutation (aggressive). Alveolar RMS (ARMS): adolescents, extremity/trunk/perineum; diffuse myogenin; PAX3-FOXO1 t(2;13) (~75%) or PAX7-FOXO1 t(1;13) (~25%); fusion-negative ARMS behaves like ERMS. Fusion status (PAX-FOXO1) is now used in risk assignment; PAX7 better than PAX3. Markers: desmin, actin, myogenin, MyoD1.
+N: Small round blue cell tumour with skeletal muscle differentiation: desmin, MyoD1 and myogenin (nuclear) positive; myogenin diffuse/strong in alveolar, patchy in embryonal.
+N: Embryonal (~70%): spindle/rhabdoid "strap" cells, rhabdomyoblasts; botryoid variant (grape-like, cambium layer beneath epithelium — vagina, bladder, biliary tract, nasopharynx) and spindle-cell variant (paratesticular) are favourable; 11p15 LOH; RAS pathway mutations.
+N: Alveolar (~20–25%): fibrous septa with discohesive cells in "alveolar" spaces; PAX3–FOXO1 t(2;13) (~60%, worse) or PAX7–FOXO1 t(1;13) (~20%, better, younger, extremity); fusion status now replaces histology for risk (fusion-negative alveolar behaves like embryonal).
+N: Spindle cell/sclerosing RMS: infant type with VGLL2/NCOA2 fusions (good), MYOD1 L122R in older children/adolescents (very poor, head and neck).
+N: Pleomorphic RMS is an adult tumour.
 Q: What is the characteristic translocation of most alveolar rhabdomyosarcomas?
 * t(2;13) PAX3-FOXO1
 - t(11;22) EWSR1-FLI1
@@ -76,6 +85,13 @@ E: PAX7-FOXO1 has a better outcome; in metastatic disease, fusion status is not 
 
 @T rms-clin | Rhabdomyosarcoma and soft-tissue sarcomas | Clinical presentation and sites of rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: Children <10 y: head/neck and GU; adolescents: extremity, trunk, paratesticular. Parameningeal sites (nasopharynx, middle ear, paranasal sinuses, infratemporal and pterygopalatine fossae) — ~50% have skull-base erosion with intracranial extension (cranial nerve palsies). Orbit: proptosis; middle ear: chronic otitis media with bloody discharge; vagina: grape-like mass (botryoides); bladder/prostate: urinary obstruction; paratesticular: painless scrotal mass (retroperitoneal nodes in up to 50% of boys ≥10 y); extremity: nodes in up to 50%. Biliary: obstructive jaundice. ~20% metastatic at diagnosis (lung, marrow, nodes, bone). Advanced ARMS may cause DIC.
+N: Sites: head and neck ~35–40% (orbit ~10%, parameningeal ~25%, non-parameningeal), genitourinary ~25% (bladder/prostate, paratesticular, vagina/vulva/uterus), extremities ~20%, trunk/retroperitoneum/other.
+N: Orbital: rapidly progressive painless proptosis — excellent prognosis (rarely nodes/metastases).
+N: Parameningeal (nasopharynx, nasal cavity, paranasal sinuses, middle ear/mastoid, infratemporal/pterygopalatine fossa): nasal obstruction, epistaxis, chronic otitis/aural polyp, cranial nerve palsies; risk of meningeal extension.
+N: Bladder/prostate: urinary retention, haematuria; vaginal botryoid in infant girls with grape-like mass protruding from vagina.
+N: Paratesticular: painless scrotal mass in boys — retroperitoneal nodes involved in up to ~30–40% of those ≥10 years (staging nerve-sparing ipsilateral RPLND for ≥10 years).
+N: Extremity: painless mass, often alveolar, frequent regional nodal spread.
+N: Metastases in ~15–20% at diagnosis: lung (commonest), bone marrow (alveolar can mimic leukaemia), bone.
 Q: Which is a parameningeal site of rhabdomyosarcoma?
 * Middle ear
 - Orbit
@@ -114,6 +130,10 @@ E: Middle ear RMS mimics chronic otitis media with polypoid mass and cranial ner
 
 @T rms-dx | Rhabdomyosarcoma and soft-tissue sarcomas | Diagnostic work-up and nodal evaluation in rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: MRI of the primary (ultrasound for paratesticular, bladder/prostate, biliary); chest CT; FDG-PET has replaced bone scan; bilateral marrow aspirates/biopsies (may be omitted in node-negative non-invasive or node-negative invasive ERMS with negative chest CT; not needed for NRSTS); LP for parameningeal; dental Panorex for jaw primaries; cystoscopy/vaginoscopy for GU. Biopsy: incisional biopsy is gold standard; multiple cores may suffice; FNA is NOT acceptable; biopsy tracks resected later. Sentinel node evaluation mandatory for extremity RMS (and epithelioid and clear cell sarcoma). Ipsilateral retroperitoneal lymph node dissection mandatory for paratesticular RMS in boys ≥10 y. Nodes outside the regional basin = metastatic.
+N: Work-up: MRI/CT primary, CT chest, PET-CT (nodes, distant), bilateral bone marrow aspirates/biopsies, bone scan (if no PET), CSF cytology for parameningeal with intracranial extension.
+N: Biopsy (open or core) for histology and fusion testing (FOXO1 FISH/RT-PCR); avoid fine-needle aspiration alone.
+N: Nodal evaluation: clinically/radiologically suspicious nodes biopsied; sentinel lymph node biopsy for extremity and trunk tumours; ipsilateral retroperitoneal node dissection for paratesticular RMS ≥10 years.
+N: Differential of small round blue cell tumours: neuroblastoma, Ewing, lymphoma, Wilms (blastemal), desmoplastic small round cell tumour, synovial sarcoma (poorly differentiated), mesenchymal chondrosarcoma.
 Q: Which lymph node procedure is mandatory for boys aged 10 years or older with paratesticular RMS?
 * Ipsilateral retroperitoneal lymph node dissection
 - Sentinel node biopsy of the inguinal nodes
@@ -145,6 +165,10 @@ E: FDG-PET is more sensitive and specific and also monitors response.
 
 @T rms-stage | Rhabdomyosarcoma and soft-tissue sarcomas | Staging, clinical group and risk group in rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: Pretreatment TNM stage: favourable sites = orbit, non-parameningeal head/neck, non-bladder/prostate GU, biliary. Stage 1 = favourable site any size/nodes; Stage 2 = unfavourable site ≤5 cm, N0; Stage 3 = unfavourable site >5 cm or N1; Stage 4 = metastatic. IRS clinical group (post-surgery): I complete resection; II microscopic residual (IIA margins+, IIB nodes+ resected, IIC both); III gross residual/biopsy only (~48%); IV metastatic (~16%). Risk: Low = favourable-site ERMS (stage 1, any group) and unfavourable-site ERMS groups I–II; Intermediate (~55%) = unfavourable-site ERMS group III and all non-metastatic ARMS; High = metastatic (except ERMS <10 y with lung-only mets, now intermediate). Girls with non-bladder GU ERMS treated without local RT do worse — now intermediate.
+N: TNM-based pretreatment stage (site-based): stage 1 — favourable sites (orbit, non-parameningeal head/neck, GU non-bladder/prostate, biliary) any size/nodes; stage 2 — unfavourable site, ≤5 cm, N0; stage 3 — unfavourable site, >5 cm or N1; stage 4 — distant metastases.
+N: Clinical group (post-surgical): I complete resection; II gross resection with microscopic residual (IIA), resected involved nodes (IIB), or both (IIC); III gross residual (biopsy only); IV distant metastases.
+N: COG risk groups: low risk — fusion-negative stage 1 group I–III or stage 2–3 group I–II; intermediate — fusion-negative stage 2–3 group III, and fusion-positive non-metastatic; high risk — metastatic (stage 4/group IV) except fusion-negative <10 years with lung only.
+N: Oberlin risk factors for metastatic disease: age <1 or >10, unfavourable site, bone/marrow involvement, ≥3 metastatic sites — 3-year EFS roughly 50% with 0–1 factor versus under 10% with 3–4 factors.
 Q: Which is a "favourable" site in RMS staging?
 * Orbit
 - Bladder/prostate
@@ -183,6 +207,9 @@ E: Nonmetastatic ARMS (fusion-positive) is intermediate risk regardless of site 
 
 @T rms-prog | Rhabdomyosarcoma and soft-tissue sarcomas | Prognostic factors in rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: Overall 5-y survival ~70%. Extent of disease is the most important factor. FFS: group I 83%, II 86%, III 73%. Size ≤5 cm better; age 1–9 y better than >9 y (3-y FFS 83% vs 68%). Alveolar histology/fusion-positive worse; regional nodes in IR approach metastatic outcome. Metastatic: ≤2 metastatic sites better (Oberlin factors: age <1 or >10, unfavourable site, bone/marrow involvement, ≥3 sites); ERMS <10 y lung-only ~50% EFS; bone/marrow involvement OS <10%. Failure pattern: local for non-metastatic ERMS, regional/distant for ARMS, distant for metastatic.
+N: Favourable: fusion-negative (embryonal/botryoid/spindle), favourable site, age 1–9 years, small tumour (≤5 cm), no nodal spread, complete resection, no metastases.
+N: Unfavourable: PAX3–FOXO1 fusion, age <1 or >10, parameningeal/extremity/bladder-prostate site, nodal involvement, metastases (except lung-only in young embryonal), MYOD1 mutation, TP53 mutation in fusion-negative.
+N: Outcomes: low risk 5-year EFS ~85–90%; intermediate ~65–75%; high risk ~20–30% (PAX3–FOXO1 metastatic <10%).
 Q: What is the most important prognostic factor in rhabdomyosarcoma?
 * Extent of disease (metastatic status and resection)
 - Sex
@@ -214,6 +241,14 @@ E: Bone/marrow involvement is very adverse.
 
 @T rms-tx | Rhabdomyosarcoma and soft-tissue sarcomas | Treatment of rhabdomyosarcoma (VAC, surgery, radiotherapy) | easy | Lanzkowsky ch. 25
 R: Standard backbone VAC: vincristine weekly, dactinomycin (radiosensitiser — omitted during RT; age-adjusted for SOS risk <3 y) and cyclophosphamide every 3 weeks with mesna; 12–14 cycles over 8–10 months. Cyclophosphamide 1.2 g/m² vs 2.2 g/m²: lower dose less toxic but possibly more local failure. Low risk: 4 VAC + 4 VA (cumulative CPM 4.8 g/m²); group I ERMS gets no RT. Intermediate: ARST0531 VAC vs VAC/VI — no difference in outcome; EpSSG RMS2005 maintenance with vinorelbine + oral cyclophosphamide for 24 weeks improved OS. High risk: ARST0431 dose-compressed VI/VDC/IE — EFS only 38%; HDCT/SCT, cixutumumab, temozolomide no benefit. Surgery: complete excision if feasible without mutilation; no enucleation/amputation/radical neck upfront; bladder/prostate function preservation. RT for all ARMS and residual ERMS: gross residual 50.4 Gy (orbit 45 Gy); second-look resection can lower dose to 36–41.4 Gy. RT usually starts at week 13.
+N: Multimodal: chemotherapy for all, plus local control by surgery and/or RT; primary re-excision for unplanned positive-margin excisions (e.g. extremity/trunk).
+N: Chemotherapy: VAC (vincristine, actinomycin-D, cyclophosphamide 1.2 g/m²) is COG standard; VA alone for low-risk subset 1; Europe: IVA (ifosfamide in place of cyclophosphamide) — equivalent; vinorelbine + oral cyclophosphamide maintenance for 6 months (EpSSG RMS 2005) improved OS in high-risk localised disease.
+N: ARST0531: VAC vs VAC alternating with vincristine/irinotecan (VI) — similar EFS, less haematological toxicity with VAC/VI (lower cyclophosphamide); ARST1431 added temsirolimus (mTOR) — no clear benefit overall.
+N: RT doses: 36 Gy for microscopic residual (group II), 41.4 Gy nodal, 50.4 Gy for gross residual (group III; 45 Gy for orbit); timing week 4 (parameningeal with intracranial extension earlier); brachytherapy for bladder/prostate and vaginal tumours.
+N: Vaginal botryoid: chemotherapy and delayed local control (avoid hysterectomy); orbital RMS: biopsy + chemotherapy + RT (no exenteration).
+N: Local control is critical — local failure is the commonest pattern of relapse.
+N: Relapse: poor salvage (~20–30%; better for embryonal low-risk); regimens — vincristine/irinotecan ± temozolomide, ifosfamide/etoposide/carboplatin, vinorelbine/cyclophosphamide.
+N: Late effects: infertility (cyclophosphamide; ovarian/testicular RT), orbital hypoplasia, cataract, dry eye (orbit RT), bladder dysfunction, growth abnormalities, haemorrhagic cystitis, VOD with actinomycin in young children.
 Q: Why is dactinomycin omitted during radiotherapy in RMS?
 * It is a radiosensitiser
 - It is cardiotoxic with RT
@@ -273,6 +308,14 @@ E: Resection with negative margins can reduce RT from 50.4 Gy to 36 Gy (or 41.4 
 
 @T nrsts | Rhabdomyosarcoma and soft-tissue sarcomas | Non-rhabdomyosarcoma soft-tissue sarcomas (NRSTS) | easy | Lanzkowsky ch. 25
 R: Key translocations: synovial sarcoma t(X;18) SS18-SSX (>90%), adolescent extremity, chemosensitive (ifosfamide); DFSP t(17;22) COL1A1-PDGFB (imatinib); infantile fibrosarcoma t(12;15) ETV6-NTRK3 (larotrectinib first-line; often surgery alone); alveolar soft part sarcoma t(X;17) ASPSCR1-TFE3 (brain metastases, VEGF inhibitors); clear cell sarcoma t(12;22) EWSR1-ATF1 (nodal spread, melanin); epithelioid sarcoma INI1 loss (tazemetostat; nodal spread); myxoid liposarcoma t(12;16) FUS-DDIT3; MPNST (NF1). Prognosis driven by resection, grade, size >5 cm. COG ARST0332 risk: low (~50%) grossly resected non-metastatic low-grade, or high-grade ≤5 cm — surgery ± RT (5-y EFS 89%); intermediate (~35%) high-grade >5 cm or unresectable — chemoradiotherapy (ifosfamide/doxorubicin); high (~15%) metastatic — EFS 21%. Low-grade resected: observe; high-grade ≤5 cm negative margins: observe; RT for positive margins or >5 cm.
+N: NRSTS (~4% of childhood cancers): adolescents mostly; heterogeneous — synovial sarcoma (commonest NRSTS in adolescents), MPNST (NF1), infantile fibrosarcoma, desmoid fibromatosis, DSRCT, alveolar soft part sarcoma, epithelioid sarcoma, clear cell sarcoma, inflammatory myofibroblastic tumour, undifferentiated sarcoma.
+N: Translocations: synovial SS18–SSX t(X;18); infantile fibrosarcoma ETV6–NTRK3 t(12;15); DSRCT EWSR1–WT1 t(11;22)(p13;q12); alveolar soft part ASPSCR1–TFE3 t(X;17); clear cell sarcoma EWSR1–ATF1 t(12;22); myxoid liposarcoma FUS–DDIT3; dermatofibrosarcoma protuberans COL1A1–PDGFB (imatinib); IMT ALK fusions (crizotinib); epithelioid sarcoma INI1 loss (tazemetostat).
+N: ARST0332 risk: low (resected, low grade or ≤5 cm high grade) — surgery alone (± RT for marginal margins), 5-year EFS ~89%; intermediate (unresected or >5 cm high grade) — ifosfamide/doxorubicin + RT ± surgery; high risk (metastatic) — poor.
+N: Grade (FNCLCC/POG), size >5 cm, depth, margins and metastases determine prognosis; complete resection with negative margins is the mainstay.
+N: Infantile fibrosarcoma: neonates/infants, large extremity mass, good prognosis — conservative surgery after chemotherapy (VA) or larotrectinib (NTRK); avoid amputation.
+N: Desmoid tumour (CTNNB1 or APC/Gardner): locally aggressive, no metastasis — observation, then low-dose methotrexate/vinblastine, NSAIDs/sorafenib/nirogacestat (γ-secretase inhibitor approved 2023 — update).
+N: Synovial sarcoma: adolescents, around the knee, may calcify; chemosensitive (ifosfamide); lung metastases; afami-cel (MAGE-A4 TCR therapy) approved 2024 in adults — update.
+N: MPNST: NF1 (lifetime risk ~10%), painful enlarging plexiform neurofibroma — PET to assess; wide resection; poor chemosensitivity.
 Q: Synovial sarcoma is characterised by which translocation?
 * t(X;18) SS18-SSX
 - t(11;22) EWSR1-FLI1

@@ -1,5 +1,9 @@
 @T os-epi | Malignant bone tumors | Epidemiology and predisposition to osteosarcoma | easy | Lanzkowsky ch. 26
 R: Malignant bone tumours ~6% of childhood cancers: osteosarcoma 56%, Ewing family 34%, chondrosarcoma 6%; bone cancer incidence peaks at ~15 y. Osteosarcoma links to growth: peak at the pubertal spurt (12 y girls, 16 y boys), affected patients are taller, metaphyses of fastest-growing bones (distal femur, proximal tibia, proximal humerus). Bimodal (adolescence and >60 y, Paget). Slightly commoner in males and in Black, Asian and Hispanic children. Predisposition: hereditary RB (40% develop secondary sarcoma by 40 y, independent of RT field), Li–Fraumeni (~3% of sporadic OS have germline TP53), Rothmund–Thomson (RECQL4), Werner, Bloom, Diamond–Blackfan. Somatic: TP53 point mutations 25%, RB LOH 60%; complex karyotypes, no characteristic translocation. Radiation (latency typically 10–20 y) and Paget disease.
+N: Osteosarcoma is the commonest primary malignant bone tumour in children/adolescents (~5 per million under 20); peak during the adolescent growth spurt (girls slightly earlier), taller adolescents; M>F.
+N: Sites: metaphyses of long bones with fastest growth — distal femur (~40%), proximal tibia (~20%), proximal humerus (~10%); axial/pelvic rarer and worse.
+N: Predisposition: hereditary retinoblastoma (RB1 — especially in RT field), Li–Fraumeni (TP53), Rothmund–Thomson (RECQL4, poikiloderma), Werner, Bloom, Diamond–Blackfan; Paget disease and prior radiation in adults.
+N: Biology: complex karyotype, chromothripsis; TP53 and RB1 pathway loss in most.
 Q: The peak incidence of osteosarcoma in girls is at about age:
 * 12 years
 - 5 years
@@ -38,6 +42,12 @@ E: OS is genetically chaotic; TP53 and RB pathway alterations are common.
 
 @T os-dx | Malignant bone tumors | Clinical features, imaging and work-up of osteosarcoma | easy | Lanzkowsky ch. 26
 R: Pain (90%) for ~3 months, swelling, reduced range of motion (45%). 10–20% metastatic at diagnosis (lungs, then bone). Alkaline phosphatase raised in 30–50% (worse prognosis); LDH. X-ray: metaphyseal destruction, soft-tissue mass (75%), sunburst calcification (60%), Codman triangle, sclerosis. MRI of entire bone (skip lesions, neurovascular involvement); chest CT; bone scan (still standard; ~10% bone mets) and/or FDG PET. Baseline echo, audiogram, GFR; sperm banking/oocyte cryopreservation. Biopsy by experienced team, tract planned for en bloc resection. Hallmark: malignant osteoid production; subtypes osteoblastic, chondroblastic, fibroblastic, telangiectatic, small cell; parosteal OS is low grade — surgery alone.
+N: Presentation: pain (often night pain, attributed to injury) for weeks–months, swelling, limp; pathological fracture ~5–10%.
+N: X-ray: mixed lytic/sclerotic metaphyseal lesion, cortical destruction, "sunburst" spiculation, Codman triangle, soft-tissue mass with ossification.
+N: Work-up: MRI of the whole bone (skip metastases, extent, neurovascular), CT chest (lungs — ~15–20% have detectable metastases, 80% have micrometastases), bone scan or PET-CT (bone metastases), alkaline phosphatase and LDH (high = adverse), baseline audiogram, echocardiogram, renal function (GFR) and fertility counselling.
+N: Biopsy by the surgeon who will perform the definitive resection (biopsy tract excised en bloc) — core needle at a sarcoma centre.
+N: Subtypes: conventional (osteoblastic, chondroblastic, fibroblastic, ~75%), telangiectatic (lytic, fluid levels — mimics ABC), small cell, parosteal (low grade, posterior distal femur — surgery alone), periosteal (intermediate), high-grade surface.
+N: Histology: malignant spindle cells producing osteoid; SATB2 positive.
 Q: What is the pathological hallmark of osteosarcoma?
 * Production of osteoid by malignant cells
 - EWSR1 rearrangement
@@ -76,6 +86,13 @@ E: Clinically detectable metastases in 10–20%, but micrometastases in 80–90%
 
 @T os-tx | Malignant bone tumors | Treatment of osteosarcoma (MAP, surgery, histologic response) | easy | Lanzkowsky ch. 26
 R: Without chemo >80–90% develop metastases (micrometastases). Standard: neoadjuvant MAP (high-dose methotrexate 12 g/m², doxorubicin, cisplatin) → surgery (limb salvage ~85%) → adjuvant MAP. Contraindications to limb salvage: neurovascular involvement, pathological fracture with compartment seeding, inadequate soft tissue. OS is radioresistant; RT only for unresectable sites (e.g., head/neck). Histologic response (Huvos): grade I ≤50%, II >50%, III >90%, IV 100% necrosis; ≥90% = good response, independent predictor of EFS/OS. EURAMOS-1: intensifying post-op therapy for poor responders (adding IE) failed; adding interferon for good responders failed. MTP-PE (mifamurtide) improved OS 70→78% but not EFS (approved in Europe only). HDMTX: alkalinised hydration, levels monitored, leucovorin rescue; glucarpidase 50 U/kg for toxic levels with renal dysfunction (no leucovorin within 2 h). Non-metastatic survival ~70%; metastatic 10–50% (lung-only resectable better).
+N: Neoadjuvant MAP (high-dose methotrexate 12 g/m² with leucovorin, doxorubicin, cisplatin) ×10 weeks → wide resection (limb salvage in ~85–90%; amputation/rotationplasty if needed) → adjuvant MAP to ~29 weeks total.
+N: Histological response (Huvos): ≥90% necrosis = good response — strongest prognostic factor in localised disease; EURAMOS-1: intensifying poor responders with ifosfamide/etoposide (MAPIE) did not help and added toxicity; adding interferon to good responders did not help.
+N: 5-year EFS ~65–70% localised; ~20–30% metastatic at diagnosis (better with lung-only resectable metastases).
+N: Osteosarcoma is relatively radioresistant — RT only for unresectable sites (axial, skull) or palliation.
+N: High-dose MTX toxicity: delayed clearance with AKI → hydration, urine alkalinisation (pH >7), leucovorin, glucarpidase; avoid NSAIDs, PPIs, penicillins, trimethoprim, IV contrast.
+N: Mifamurtide (L-MTP-PE) is approved in Europe with chemotherapy for localised resectable osteosarcoma (not FDA).
+N: Late effects: cisplatin ototoxicity/nephrotoxicity, doxorubicin cardiotoxicity, infertility, prosthesis complications, second malignancies.
 Q: What are the three core drugs of standard osteosarcoma chemotherapy?
 * High-dose methotrexate, doxorubicin, cisplatin (MAP)
 - Vincristine, doxorubicin, cyclophosphamide
@@ -135,6 +152,10 @@ E: About 70% for non-metastatic disease; metastatic disease is 10–50%.
 
 @T os-relapse | Malignant bone tumors | Metastatic and relapsed osteosarcoma | easy | Lanzkowsky ch. 26
 R: ~20% metastatic at presentation (survival 10–50%). Complete surgical resection of all metastases is essential; ~one-third have nodules not visible on CT found by palpation at thoracotomy. >85% of relapses occur in the lung, often lung only. Complete resection of relapse is the only proven option. Adverse factors at relapse: early relapse (<2 y), incomplete resection, >1–2 nodules, bilateral lung involvement, pleural disruption. Agents under study: dinutuximab, denosumab, regorafenib (TKIs), trastuzumab (controversial), gemcitabine/docetaxel salvage.
+N: Relapse in ~30–40% localised; lungs (~80%) commonest, then bone; most within 2–3 years.
+N: Complete surgical resection of all metastatic disease (thoracotomy with palpation — CT underestimates nodules) is essential for cure: ~20–40% survival if completely resected vs near 0% if not.
+N: Second-line agents: ifosfamide ± etoposide, high-dose ifosfamide, gemcitabine–docetaxel, cyclophosphamide–topotecan; regorafenib and cabozantinib (multi-TKIs) prolong PFS; samarium-153 EDTMP for bone metastases.
+N: Late relapse (>2 years) and solitary lung nodules have the best salvage.
 Q: What is the most common site of osteosarcoma relapse?
 * Lung
 - Bone
@@ -159,6 +180,11 @@ E: Early relapse, incomplete resection, multiple/bilateral nodules and pleural d
 
 @T ewing-bio | Malignant bone tumors | Biology and pathology of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Ewing sarcoma family: osseous and extraosseous Ewing, PNET, Askin tumour (chest wall). Second commonest bone malignancy; 80% <20 y; rare in Black and Asian children; not usually familial. Small round blue cells, ground-glass chromatin, PAS+ glycogen. CD99 (MIC2) shows membranous "honeycomb" staining (also in T-lymphoblastic lymphoma, but cytoplasmic in others). Translocations: t(11;22)(q24;q12) EWSR1-FLI1 (~85%), t(21;22) EWSR1-ERG (~10%), others with ETS partners; detected by RT-PCR/FISH. Fusion type no longer prognostic with modern therapy.
+N: Ewing sarcoma family (bone ~80%, extraosseous ~20%): small round blue cells with strong membranous CD99 (MIC2), NKX2.2 nuclear positivity, PAS-positive glycogen.
+N: Fusions: EWSR1–FLI1 t(11;22)(q24;q12) ~85%, EWSR1–ERG t(21;22) ~10%; rare FUS–ERG; fusion type no longer prognostic with modern therapy.
+N: Ewing-like round cell sarcomas are now separate entities: CIC–DUX4 (worse, CD99 patchy, WT1/ETV4+), BCOR–CCNB3 (young boys, bone), EWSR1–non-ETS fusions (e.g. EWSR1–NFATC2).
+N: Very rare in children of African and East Asian ancestry (protective EGR2 GGAA microsatellite polymorphism); peak 10–20 years; M>F.
+N: Secondary mutations: STAG2 loss (~15–20%), TP53 (~5–7%), CDKN2A deletion — STAG2/TP53 adverse.
 Q: What is the most common translocation in Ewing sarcoma?
 * t(11;22)(q24;q12) EWSR1-FLI1
 - t(21;22) EWSR1-ERG
@@ -197,6 +223,11 @@ E: Re-examination showed no independent prognostic effect.
 
 @T ewing-clin | Malignant bone tumors | Clinical features and work-up of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Pain (96%), swelling (61%), fever (mimics osteomyelitis); symptoms 3–6 months; duration doesn't affect survival. Lower extremity commonest, then pelvis; diaphyseal in long bones. X-ray: permeative/moth-eaten destruction, onion-peel periosteal reaction, large soft-tissue mass. Work-up: LDH (adverse), MRI primary, chest CT, FDG-PET/CT (better than bone scan), bilateral marrow aspirates/biopsies. ~25% metastatic at diagnosis (lung, bone, marrow). Adverse factors: metastases (most important), pelvic/axial site, large volume (>200 mL), age >15, raised LDH, poor response.
+N: Sites: pelvis (~25%), femur (diaphysis/metadiaphysis), tibia, fibula, chest wall (Askin tumour), spine; flat bones more often than osteosarcoma.
+N: Pain, swelling, fever, raised ESR/WBC/LDH — mimics osteomyelitis; pathological fracture less common.
+N: X-ray: permeative "moth-eaten" lytic diaphyseal lesion, "onion-skin" lamellated periosteal reaction, large soft-tissue mass (often larger than bony lesion), Codman triangle.
+N: Metastases in ~25% at diagnosis: lungs, bone, bone marrow — work-up: MRI primary, CT chest, PET-CT or bone scan, bilateral marrow aspirates/biopsies (may be omitted if PET negative per newer protocols).
+N: Prognostic: metastases (bone/marrow worse than lung-only), large tumour volume (>200 mL), pelvic/axial site, age >15, high LDH, poor histological response, STAG2/TP53.
 Q: Which radiographic pattern is typical of Ewing sarcoma?
 * Permeative diaphyseal lesion with onion-peel periosteal reaction
 - Metaphyseal sunburst pattern
@@ -228,6 +259,13 @@ E: PET/CT appears more accurate than bone scan; marrow biopsy is still performed
 
 @T ewing-tx | Malignant bone tumors | Treatment of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Localised: interval-compressed (every 2 weeks, with G-CSF) VDC alternating with IE — superior to 3-weekly; 6 cycles induction → local control (surgery or RT) → consolidation VDC/IE/VC to complete ~14 cycles. AEWS1031 tested adding VTC (vincristine/topotecan/cyclophosphamide). Ewing sarcoma is radiosensitive: definitive RT 45–60 Gy (55.8 Gy for gross disease; 45–50.4 Gy for microscopic residual); surgery preferred when feasible (avoids secondary sarcomas); whole-lung RT 12–21 Gy for pulmonary metastases. Localised 5-y EFS 60–70%; metastatic 10–30% (lung-only better). IE added to VDC did not help metastatic disease. Euro-EWING 99/R2pulm: BuMel HDT benefit for poor responders localised disease (not for lung mets). Relapse: early (<2 y) poor; salvage irinotecan/temozolomide, topotecan/cyclophosphamide, high-dose IE.
+N: COG: interval-compressed VDC/IE (vincristine, doxorubicin, cyclophosphamide alternating with ifosfamide/etoposide every 2 weeks, AEWS0031) — 5-year EFS ~73% localised; Europe (Euro Ewing 2012): VDC/IE superior to VIDE induction.
+N: Local control after ~12 weeks: surgery preferred when wide margins achievable without excessive morbidity; RT (45 Gy + boost to 55.8 Gy) for unresectable sites or close/positive margins; Ewing is radiosensitive.
+N: Metastatic: lung-only — whole-lung RT 15–18 Gy improves outcome; bone/marrow metastatic EFS <20–30%; high-dose busulfan-melphalan with autologous rescue benefited high-risk localised poor responders (Euro-EWING 99 R2loc) but not pulmonary metastases (R2pulm).
+N: AEWS1031: adding vincristine/topotecan/cyclophosphamide to VDC/IE did not improve EFS.
+N: Relapse: within 2 years poor (<10%); late relapse better (~20–30%); salvage — irinotecan/temozolomide, cyclophosphamide/topotecan, high-dose ifosfamide, gemcitabine/docetaxel; rEECur trial favoured high-dose ifosfamide.
+N: Maintenance vincristine/irinotecan/temozolomide, IGF-1R antibodies and PARP inhibitors are under study.
+N: Late effects: second malignancies (AML/MDS from etoposide/alkylators, RT-induced sarcoma), infertility, cardiomyopathy, renal tubulopathy (ifosfamide Fanconi syndrome), pelvic growth problems.
 Q: The standard chemotherapy for localised Ewing sarcoma in North America is:
 * VDC alternating with IE given every 2 weeks (interval compressed)
 - MAP
@@ -273,6 +311,10 @@ E: Early relapse, high LDH and combined local plus distant relapse are adverse.
 
 @T chondro-gctb | Malignant bone tumors | Chondrosarcoma and giant cell tumour of bone | easy | Lanzkowsky ch. 26
 R: Chondrosarcoma: <10% in children; >90% low grade/slow; arises de novo or from osteochondromas (hereditary multiple exostoses — EXT1/EXT2) or enchondromas (Ollier, Maffucci). IDH1/IDH2 mutations in 40–56%; mesenchymal chondrosarcoma (HEY1-NCOA2) is the commonest in youth, axial, one-third extraosseous, chemo-responsive. X-ray: ring-and-arc calcification. Surgery is standard; radio- and chemoresistant (except mesenchymal/dedifferentiated). Giant cell tumour of bone: young adults after physeal closure, epiphyseal, female predominance; denosumab (RANKL inhibitor) for unresectable disease.
+N: Chondrosarcoma is rare in children (secondary to osteochondromas — hereditary multiple exostoses EXT1/EXT2, Ollier/Maffucci IDH1/2); resistant to chemo/RT — wide resection; mesenchymal chondrosarcoma (HEY1–NCOA2) is small round cell, chemosensitive.
+N: Giant cell tumour of bone: epiphyseal (after physeal closure — young adults), eccentric lytic "soap bubble" lesion, H3F3A G34W mutation; curettage with adjuvants or resection; denosumab (RANKL inhibitor) for unresectable; can metastasise to lung (benign implants).
+N: Benign mimics: osteoid osteoma (night pain relieved by NSAIDs, nidus <1.5 cm, RFA), aneurysmal bone cyst (USP6 rearrangement, fluid–fluid levels — vs telangiectatic OS), unicameral bone cyst (fallen fragment sign), osteochondroma, LCH, chondroblastoma (epiphyseal before physeal closure).
+N: Adamantinoma and osteofibrous dysplasia: tibial diaphysis; chordoma (brachyury, clivus/sacrum; poorly differentiated SMARCB1-deficient chordoma in children).
 Q: Hereditary multiple exostoses, a precursor of secondary chondrosarcoma, is caused by mutations in:
 * EXT1 or EXT2
 - IDH1
