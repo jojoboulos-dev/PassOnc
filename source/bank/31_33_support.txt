@@ -62,6 +62,20 @@ Q: Which lymphoma is at the highest risk of spontaneous tumour lysis syndrome?
 - ALCL
 E: Burkitt has an extremely high proliferation rate and tumour burden.
 
+
+Q: In TLS, how effective are oral phosphate binders?
+* They block intestinal absorption but have little direct effect on serum phosphate
+- They rapidly lower serum phosphate
+- They correct hypocalcaemia
+- They replace dialysis
+E: Severe hyperphosphataemia (calcium–phosphate deposition) may need dialysis.
+Q: Which potassium finding mandates urgent dialysis in TLS?
+* Persistent hyperkalaemia >6 mEq/L with QRS widening
+- K 5.0 mEq/L without ECG change
+- Any K above 4.5 mEq/L
+- Hypokalaemia
+E: Arrhythmia risk drives the decision. Calcium, insulin–glucose and binders are temporising.
+
 @T em-svc | Oncologic emergencies and supportive care | SVC syndrome, mediastinal mass and other oncologic emergencies | easy | Lanzkowsky ch. 31
 R: Superior mediastinal syndrome: anterior mediastinal mass (NHL — T-LL, HL, T-ALL, GCT, thymoma, thyroid) compressing SVC and trachea. Danger with supine position, sedation and general anaesthesia (loss of muscle tone, airway collapse, cardiovascular collapse). Assess: CXR, CT if tolerated, echo, PFTs; tracheal cross-sectional area <50% predicted or peak flow <50% = high anaesthetic risk. Diagnose by least invasive method (peripheral blood flow, marrow, pleural fluid, node under local), AFP/β-hCG. If unstable, empiric high-dose steroids (methylprednisolone) or low-dose RT; biopsy ideally within 48 h. Spinal cord compression: back pain (80%), dexamethasone, urgent MRI; chemo for chemosensitive tumours, surgery/RT otherwise. Typhlitis: neutropenic caecal necrotising enterocolitis; RLQ pain; US/CT bowel wall thickening; bowel rest, broad-spectrum antibiotics (Gram-negative, anaerobes) ± antifungal; surgery for perforation/bleeding. Haemorrhagic cystitis (cyclophosphamide/ifosfamide acrolein; BK virus post-HSCT): hydration, mesna. PRES: hypertension, seizures, cortical blindness; posterior white matter oedema.
 N: Superior mediastinal/SVC syndrome: anterior mediastinal mass (T-LBL/T-ALL, Hodgkin, PMBL, GCT, thymoma) — cough, orthopnoea, stridor, facial plethora/swelling, distended neck veins, headache; children's compliant trachea makes airway compression the main danger.
@@ -127,6 +141,14 @@ Q: The first step in managing suspected malignant spinal cord compression is:
 - Immediate laminectomy without imaging
 E: Steroids reduce oedema; MRI defines the level; definitive therapy depends on tumour type.
 
+
+Q: Why do children develop superior mediastinal syndrome more readily than adults?
+* Their trachea and main bronchi are more compressible
+- Their SVC is thicker-walled
+- Mediastinal tumours are rarer in adults
+- Children have more collateral veins
+E: SVC syndrome and airway compression often coexist in children, so they are grouped as superior mediastinal syndrome.
+
 @T sc-fn | Oncologic emergencies and supportive care | Fever and neutropenia and infection prophylaxis | easy | Lanzkowsky ch. 32
 R: Fever: single oral temperature ≥38.3°C or ≥38.0°C sustained over 1 hour (or twice in 24 h); neutropenia ANC <500 (or expected to fall). Rectal temperatures discouraged. Empiric monotherapy with an antipseudomonal β-lactam (cefepime, piperacillin–tazobactam, carbapenem) within 1 hour. Add vancomycin for haemodynamic instability, suspected catheter/skin infection, MRSA colonisation, pneumonia, or recent high-dose cytarabine/AML (viridans streptococci). Add anaerobic cover for typhlitis, perianal disease, mucositis. Persistent fever 96 h (4–7 days) in high-risk patients → empiric antifungal (echinocandin or azole) and imaging. PJP prophylaxis with TMP-SMX (alternatives pentamidine, atovaquone, dapsone). Varicella exposure in seronegative child: VZIG within 10 days (or IVIG), or acyclovir/valacyclovir post-exposure; household contacts should be vaccinated. Platelets transfuse <10,000 (prophylactic); irradiated (prevent TA-GVHD) and leukoreduced (CMV-safe, fewer febrile reactions, less alloimmunisation) products.
 N: Fever: single temperature ≥38.3°C or ≥38.0°C sustained over 1 hour; neutropenia: ANC <500 or expected to fall below 500 within 48 h.
@@ -188,6 +210,20 @@ Q: The threshold for prophylactic platelet transfusion in stable oncology patien
 - <1,000/μL
 - <30,000/μL
 E: Higher thresholds apply for bleeding, procedures, APL or hyperleukocytosis (20,000–50,000).
+
+
+Q: When does a rising ANC signal impending count recovery in febrile neutropenia?
+* ANC ≥0.2 ×10⁹/L and rising on two consecutive days
+- ANC ≥1.5 on one day
+- Monocytes appearing alone
+- Platelets rising
+E: This is a marker of bacterial protection used to de-escalate antibiotics.
+Q: Why is clindamycin used less often in febrile neutropenia?
+* Risk of C. difficile infection
+- Poor anaerobic cover
+- Nephrotoxicity
+- Ototoxicity
+E: Metronidazole is preferred for anaerobes and for treating C. difficile.
 
 @T sc-cinv | Oncologic emergencies and supportive care | Chemotherapy-induced nausea and vomiting and mucositis | easy | Lanzkowsky ch. 32
 R: 5-HT3 antagonists (ondansetron, granisetron, palonosetron) are the backbone. For highly emetogenic chemotherapy add an NK1 antagonist (aprepitant/fosaprepitant; adult dosing ≥12 y) ± dexamethasone (halve dexamethasone with aprepitant — CYP3A4 inhibition; avoid in brain tumours and steroid-containing regimens). Olanzapine for breakthrough. Oral mucositis risk: HD-MTX, anthracyclines, HSCT conditioning, RT to head/neck; palifermin (KGF) prevents mucositis in HSCT (adult data); photobiomodulation (low-level laser); good oral care.
@@ -302,3 +338,11 @@ Q: Which agent is most associated with late pulmonary fibrosis in survivors?
 - Methotrexate
 - Cytarabine
 E: Bleomycin (and nitrosoureas, busulfan, chest RT) cause fibrosis with reduced DLCO.
+
+Q: Why do survivorship models stress structured follow-up?
+* Follow-up attendance falls over time while late-effect risk rises
+- Late effects disappear after 5 years
+- Survivors need oncology visits weekly
+- Primary care cannot see survivors
+E: Specialised clinics, shared care and transition models (Table 33.1) aim to keep survivors under risk-based surveillance.
+

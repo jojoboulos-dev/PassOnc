@@ -62,6 +62,14 @@ Q: What percentage of ALL patients present with bone pain?
 - About 5%
 E: Bone pain can mimic arthritis or osteomyelitis.
 
+
+Q: Which marrow picture defines morphological remission in ALL?
+* Moderately cellular marrow with normal granulocytic and erythroid precursors, adequate megakaryocytes and <5% blasts
+- Aplastic marrow with no blasts
+- Any marrow with <25% blasts
+- MRD <0.01% regardless of cellularity
+E: Morphological CR (M1 marrow) is <5% blasts with recovering haematopoiesis. MRD refines prognosis further.
+
 @T all-asp | Acute lymphoblastic leukemia | Asparaginase and steroid toxicities in ALL therapy | easy | Lanzkowsky ch. 18, 33
 R: Asparaginase depletes serum asparagine, which lymphoblasts cannot synthesise. PEG-asparaginase (E. coli derived) is standard; hypersensitivity or silent inactivation (antibodies without clinical reaction) is detected by serum asparaginase activity and managed by switching to Erwinia asparaginase. Its toxicities are pancreatitis, thrombosis (especially cerebral venous sinus thrombosis), hyperglycaemia, hepatotoxicity with hyperbilirubinaemia, hypertriglyceridaemia and hypofibrinogenaemia. Steroids cause hyperglycaemia, hypertension, myopathy, mood change, infection and osteonecrosis — dexamethasone in adolescents carries the highest osteonecrosis risk.
 N: Asparaginase thrombosis: reduced antithrombin, protein C/S and plasminogen synthesis; consider antithrombin replacement/LMWH per protocol.
@@ -188,3 +196,10 @@ Q: Which genetic lesion is common in near-haploid ALL?
 - MYC translocation
 - FLT3-ITD
 E: Near-haploid ALL harbours RAS and IKZF3 lesions; low-hypodiploid harbours TP53.
+
+Q: A child has low-hypodiploid ALL. What additional testing is critical?
+* Germline TP53 testing (Li–Fraumeni)
+- Germline BRCA1 testing
+- HLA-B27 typing
+- G6PD level
+E: About half of low-hypodiploid ALL cases carry germline TP53 mutations, which affects family counselling and the choice of HSCT conditioning.

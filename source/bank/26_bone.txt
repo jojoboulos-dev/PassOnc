@@ -42,6 +42,14 @@ Q: Which cytogenetic feature characterises osteosarcoma?
 - Isochromosome 12p
 E: OS is genetically chaotic; TP53 and RB pathway alterations are common.
 
+
+Q: Which inherited syndrome with poikiloderma and skeletal defects predisposes to osteosarcoma?
+* Rothmund–Thomson syndrome (RECQL4)
+- Gorlin syndrome
+- Neurofibromatosis type 1
+- Costello syndrome
+E: Rothmund–Thomson, Li–Fraumeni, hereditary RB, Bloom, Werner and DBA all raise osteosarcoma risk.
+
 @T os-dx | Malignant bone tumors | Clinical features, imaging and work-up of osteosarcoma | easy | Lanzkowsky ch. 26
 R: Pain (90%) for ~3 months, swelling, reduced range of motion (45%). 10–20% metastatic at diagnosis (lungs, then bone). Alkaline phosphatase raised in 30–50% (worse prognosis); LDH. X-ray: metaphyseal destruction, soft-tissue mass (75%), sunburst calcification (60%), Codman triangle, sclerosis. MRI of entire bone (skip lesions, neurovascular involvement); chest CT; bone scan (still standard; ~10% bone mets) and/or FDG PET. Baseline echo, audiogram, GFR; sperm banking/oocyte cryopreservation. Biopsy by experienced team, tract planned for en bloc resection. Hallmark: malignant osteoid production; subtypes osteoblastic, chondroblastic, fibroblastic, telangiectatic, small cell; parosteal OS is low grade — surgery alone.
 N: Presentation: pain (often night pain, attributed to injury) for weeks–months, swelling, limp; pathological fracture ~5–10%.
@@ -157,6 +165,20 @@ Q: The 5-year survival for localised osteosarcoma is approximately:
 - 15%
 E: About 70% for non-metastatic disease; metastatic disease is 10–50%.
 
+
+Q: What is the status of mifamurtide (liposomal MTP-PE) in osteosarcoma?
+* Approved in Europe but not the US; it improved OS without a clear EFS gain
+- FDA-approved and standard worldwide
+- Withdrawn for toxicity
+- Used only in Ewing sarcoma
+E: The INT-0133 data were contested. Mifamurtide is an innate immune stimulant.
+Q: When should HDMTX levels first be checked in osteosarcoma?
+* From 4 hours after the start of infusion, then every 24 hours with alkalinised fluids
+- Only at 72 hours
+- Before the dose only
+- Only if creatinine rises
+E: Early levels detect delayed clearance so leucovorin and glucarpidase can be adjusted. Urine alkalinisation is continued until levels fall.
+
 @T os-relapse | Malignant bone tumors | Metastatic and relapsed osteosarcoma | easy | Lanzkowsky ch. 26
 R: ~20% metastatic at presentation (survival 10–50%). Complete surgical resection of all metastases is essential; ~one-third have nodules not visible on CT found by palpation at thoracotomy. >85% of relapses occur in the lung, often lung only. Complete resection of relapse is the only proven option. Adverse factors at relapse: early relapse (<2 y), incomplete resection, >1–2 nodules, bilateral lung involvement, pleural disruption. Agents under study: dinutuximab, denosumab, regorafenib (TKIs), trastuzumab (controversial), gemcitabine/docetaxel salvage.
 N: Relapse in ~30–40% localised; lungs (~80%) commonest, then bone; most within 2–3 years.
@@ -230,6 +252,14 @@ Q: With current therapy, does the EWSR1 fusion type (FLI1 vs ERG) affect prognos
 - Only in extraosseous tumours
 E: Re-examination showed no independent prognostic effect.
 
+
+Q: Which immunostain is most useful in supporting a diagnosis of Ewing sarcoma?
+* CD99 (MIC2)
+- Desmin
+- Synaptophysin
+- WT1
+E: CD99 is strongly membranous but not specific. Fusion testing (EWSR1–FLI1) confirms the diagnosis.
+
 @T ewing-clin | Malignant bone tumors | Clinical features and work-up of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Pain (96%), swelling (61%), fever (mimics osteomyelitis); symptoms 3–6 months; duration doesn't affect survival. Lower extremity commonest, then pelvis; diaphyseal in long bones. X-ray: permeative/moth-eaten destruction, onion-peel periosteal reaction, large soft-tissue mass. Work-up: LDH (adverse), MRI primary, chest CT, FDG-PET/CT (better than bone scan), bilateral marrow aspirates/biopsies. ~25% metastatic at diagnosis (lung, bone, marrow). Adverse factors: metastases (most important), pelvic/axial site, large volume (>200 mL), age >15, raised LDH, poor response.
 N: Sites: pelvis (~25%), femur (diaphysis/metadiaphysis), tibia, fibula, chest wall (Askin tumour), spine; flat bones more often than osteosarcoma.
@@ -266,6 +296,14 @@ Q: Which imaging modality appears most accurate for detecting osseous and marrow
 - Ultrasound
 - Gallium scan
 E: PET/CT appears more accurate than bone scan; marrow biopsy is still performed.
+
+
+Q: Where should a Ewing sarcoma biopsy preferably be taken?
+* From the extraosseous soft-tissue component, to avoid pathological fracture
+- Through the cortex at the centre of the lesion
+- From the marrow cavity distant from the mass
+- From the lungs if nodules are present
+E: The biopsy tract must fit the planned resection, so it should be planned by the musculoskeletal oncology team.
 
 @T ewing-tx | Malignant bone tumors | Treatment of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Localised: interval-compressed (every 2 weeks, with G-CSF) VDC alternating with IE — superior to 3-weekly; 6 cycles induction → local control (surgery or RT) → consolidation VDC/IE/VC to complete ~14 cycles. AEWS1031 tested adding VTC (vincristine/topotecan/cyclophosphamide). Ewing sarcoma is radiosensitive: definitive RT 45–60 Gy (55.8 Gy for gross disease; 45–50.4 Gy for microscopic residual); surgery preferred when feasible (avoids secondary sarcomas); whole-lung RT 12–21 Gy for pulmonary metastases. Localised 5-y EFS 60–70%; metastatic 10–30% (lung-only better). IE added to VDC did not help metastatic disease. Euro-EWING 99/R2pulm: BuMel HDT benefit for poor responders localised disease (not for lung mets). Relapse: early (<2 y) poor; salvage irinotecan/temozolomide, topotecan/cyclophosphamide, high-dose IE.
@@ -322,6 +360,20 @@ Q: Which is a poor prognostic factor at relapse of Ewing sarcoma?
 - Younger age
 E: Early relapse, high LDH and combined local plus distant relapse are adverse.
 
+
+Q: Lanzkowsky says BuMel/PBSC added no survival benefit in Ewing sarcoma. Which nuance applies?
+* For localised poor responders (Euro-EWING R2Loc), BuMel improved EFS and OS; there was no benefit for pulmonary metastases (R2pulm)
+- BuMel was harmful in all groups
+- BuMel helped only with bone metastases
+- No randomised data exist
+E: The app flags this difference from Lanzkowsky. Interpretation depends on the patient group.
+Q: How do checkpoint inhibitors perform in Ewing sarcoma?
+* No responses were seen in SARC028
+- They produce high response rates
+- They are standard first-line therapy
+- They work only in EWSR1–ERG tumours
+E: Ewing sarcoma has a low mutational burden. PARP inhibitors and other targeted agents remain investigational.
+
 @T chondro-gctb | Malignant bone tumors | Chondrosarcoma and giant cell tumour of bone | easy | Lanzkowsky ch. 26
 R: Chondrosarcoma: <10% in children; >90% low grade/slow; arises de novo or from osteochondromas (hereditary multiple exostoses — EXT1/EXT2) or enchondromas (Ollier, Maffucci). IDH1/IDH2 mutations in 40–56%; mesenchymal chondrosarcoma (HEY1-NCOA2) is the commonest in youth, axial, one-third extraosseous, chemo-responsive. X-ray: ring-and-arc calcification. Surgery is standard; radio- and chemoresistant (except mesenchymal/dedifferentiated). Giant cell tumour of bone: young adults after physeal closure, epiphyseal, female predominance; denosumab (RANKL inhibitor) for unresectable disease.
 N: Chondrosarcoma is rare in children (secondary to osteochondromas — hereditary multiple exostoses EXT1/EXT2, Ollier/Maffucci IDH1/2); resistant to chemo/RT — wide resection; mesenchymal chondrosarcoma (HEY1–NCOA2) is small round cell, chemosensitive.
@@ -358,3 +410,10 @@ Q: Unresectable giant cell tumour of bone is treated with which targeted agent?
 - Bevacizumab
 - Larotrectinib
 E: GCTB osteoclast-like giant cells depend on RANKL signalling.
+
+Q: What fraction of giant cell tumours of bone present with pathological fracture?
+* 10–35%
+- Under 2%
+- About 75%
+- 100%
+E: GCTB is epiphyseal, extending to subchondral bone. It is treated with curettage plus adjuvants, and denosumab is used for unresectable disease.

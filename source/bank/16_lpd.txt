@@ -69,6 +69,20 @@ Q: Children with multicentric Castleman disease are usually:
 - Asymptomatic
 E: HHV8-positive MCD is mostly an adult, HIV-associated disease.
 
+
+Q: Which infection is linked to ocular adnexal (orbital) lymphoma, which may respond to doxycycline?
+* Chlamydia psittaci
+- Helicobacter pylori
+- Borrelia burgdorferi
+- Campylobacter jejuni
+E: C. psittaci DNA is found in many orbital MALT lymphomas, and antibiotic therapy can induce regression.
+Q: Which feature favours multicentric over unicentric Castleman disease?
+* Anasarca, effusions, cytopenias and constitutional symptoms
+- A single mediastinal mass
+- Cure by excision alone
+- Absence of IL-6 elevation
+E: Multicentric disease is systemic, and a minority progress rapidly with haemolysis and fatal infection. Unicentric disease is usually cured by surgery.
+
 @T lpd-ebv | Lymphoproliferative disorders | EBV biology and post-transplant lymphoproliferative disorder (PTLD) | easy | Lanzkowsky ch. 16
 R: EBV enters via the oropharynx and infects resting B cells by binding gp350/220 to CD21 (C3d receptor). Latency persists because of few neutralising anti-gp350 antibodies and no CTL response to EBNA1. Immunosuppression upsets the balance → chronic active EBV, HLH, LPD, lymphoma. PTLD after SOT arises from recipient B cells; after HSCT from donor B cells; peak 6–12 months. Treatment: reduce immunosuppression, rituximab, low-intensity CPR (cyclophosphamide, prednisone, rituximab; ANHL0221), EBV-specific CTLs.
 N: Latent proteins: EBNA1 maintains the episome; LMP1 activates NF-κB/MAPK, anti-apoptosis (bcl-2), immortalisation and invasiveness; lytic vIL-10 and BHRF1 promote survival of nearby latently infected cells. Lifelong IgG to VCA and EBNA1.
@@ -85,7 +99,7 @@ N: PTLD prevention/treatment ladder: monitoring EBV load → pre-emptive rituxim
 N: XLP: SAP (SH2D1A) binds SLAM on T, B and dendritic cells; mutations give absent/truncated/altered SAP; sporadic XLP-like disease lacks SAP mutations; several phenotypes can occur sequentially in one patient; diagnosis by SH2D1A/XIAP sequencing and SAP protein flow.
 N: Virus-associated haemophagocytosis: steroids, etoposide (reduces macrophage activity), ciclosporin (reduces T-cell activity), rituximab.
 N: Lanzkowsky second pass: EBV control by CD8/CD4 T cells against EBNA3/4/6 and LMP1 plus NK cells; imbalance → chronic active EBV, HLH, LPD; seronegative recipient of seropositive donor at highest PTLD risk; PTLD 6–12% after HLA-mismatched HSCT (T-cell depletion, ATG, alemtuzumab); T- plus B-cell depletion lowers risk; even reported after autologous CD34-selected grafts.
-N: PTLD diagnosis: biopsy (immunophenotype, cytogenetics, molecular, EBER), EBV qPCR in plasma; serology high anti-VCA without anti-EBNA (inconsistent); treatment — reduce immunosuppression, switch to mTOR inhibitor, rituximab 375 mg/m² weekly ×4, antivirals usually ineffective (some SOT data), IVIG may prevent PTLD after SOT, EBV-specific CTLs (update beyond Lanzkowsky: tabelecleucel approved in EU 2022 and in the US as of late 2025 for EBV+ PTLD after rituximab failure — verify current local status); avoid RT/certain chemo in DNA-repair defects.
+N: PTLD diagnosis: biopsy (immunophenotype, cytogenetics, molecular, EBER), EBV qPCR in plasma; serology high anti-VCA without anti-EBNA (inconsistent); treatment — reduce immunosuppression, switch to mTOR inhibitor, rituximab 375 mg/m² weekly ×4, antivirals usually ineffective (some SOT data), IVIG may prevent PTLD after SOT, EBV-specific CTLs (update beyond Lanzkowsky: tabelecleucel approved in the EU (2022) for EBV+ PTLD after rituximab failure; US approval status should be checked locally); avoid RT/certain chemo in DNA-repair defects.
 N: XLP (SH2D1A/SAP — deletion, nonsense, missense, splice mutations): absent/truncated SAP impairs T/NK signalling; phenotypes include dysgammaglobulinaemia, lymphoma and marrow aplasia.
 Q: EBV infects B lymphocytes by binding which viral glycoprotein to CD21?
 * gp350/220
@@ -165,6 +179,26 @@ Q: After HSCT, PTLD involves the liver in approximately what proportion of cases
 - 100%
 E: Organ involvement varies with the type of transplant.
 
+
+Q: Which PTLD risk factor is highest in HSCT?
+* HLA-mismatched or T-cell-depleted grafts, ATG or alemtuzumab conditioning
+- Autologous unmanipulated grafts
+- Matched sibling bone marrow without serotherapy
+- Recipient EBV seropositivity with seronegative donor
+E: T-cell depletion removes EBV-specific immunity (PTLD 6–12% after mismatched HSCT). Depleting B cells as well lowers the risk.
+Q: Which agent was approved in the EU (2022) for EBV+ PTLD after rituximab failure, beyond what Lanzkowsky describes?
+* Tabelecleucel (off-the-shelf EBV-specific T cells)
+- Brentuximab vedotin
+- Ganciclovir
+- Blinatumomab
+E: Lanzkowsky describes donor or third-party EBV-CTLs as investigational. Tabelecleucel is the approved off-the-shelf product, and its status varies by region.
+Q: Which immunosuppressant switch may help treat PTLD after solid organ transplant?
+* Changing from calcineurin inhibitors to an mTOR inhibitor (sirolimus/everolimus)
+- Adding tacrolimus
+- Adding mycophenolate
+- Adding high-dose steroids alone
+E: mTOR inhibitors keep graft protection while having anti-proliferative effects on EBV-driven B cells.
+
 @T alps | Lymphoproliferative disorders | Autoimmune lymphoproliferative syndrome (ALPS) | easy | Lanzkowsky ch. 16
 R: ALPS = defective FAS-mediated lymphocyte apoptosis → chronic (>6 months) non-malignant lymphadenopathy/splenomegaly, autoimmunity (>80%, mostly cytopenias) and lymphoma risk (<10%, mostly FAS). Hallmark: raised TCRαβ+ CD4−CD8− double-negative T cells (DNTs, normally <1%). Gold standard: genetic testing (FAS, FASLG, CASP10). Sirolimus is the chronic drug of choice; avoid splenectomy.
 N: Subtypes: ALPS-FAS 60–70% (germline; homozygous = former ALPS-0, heterozygous = 1a; presents ~18 months); ALPS-sFAS ~10% (somatic FAS limited to DNTs; presents >5 y; Fas apoptosis assay falsely normal because DNTs die in culture — sequence sorted DNTs); ALPS-FASL (SLE-like, often no DNT/splenomegaly); ALPS-CASP10 ~2%; ALPS-U 20–30% (unknown).
@@ -239,3 +273,16 @@ Q: More than 80% of ALPS patients develop autoimmunity, most commonly:
 - Uveitis
 - Glomerulonephritis
 E: Urticaria occurs in ~10%.
+
+Q: What fraction of circulating T cells are normally TCRαβ+ double-negative T cells?
+* Less than 1%
+- About 10%
+- About 25%
+- About 50%
+E: An elevated DNT count (≥1.5% of total lymphocytes, or ≥2.5% of T cells) is a required ALPS criterion.
+Q: Why can a heterozygous FAS mutation cause ALPS?
+* The mutant protein acts dominant-negatively on wild-type Fas
+- It causes complete gene deletion on both alleles
+- It increases Fas ligand
+- It blocks perforin
+E: The Fas receptor is a trimer, so one mutant subunit impairs signalling. Penetrance still varies.

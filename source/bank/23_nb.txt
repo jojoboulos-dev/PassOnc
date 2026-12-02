@@ -137,6 +137,20 @@ Q: A cervical neuroblastoma in an infant may present with which ocular finding?
 - Aniridia
 E: Involvement of the cervical sympathetic chain causes ptosis, miosis, anhidrosis and heterochromia.
 
+
+Q: In OMAS, what do the autoantibodies bind?
+* The cytoplasm of cerebellar Purkinje cells
+- Acetylcholine receptors
+- Myelin basic protein
+- NMDA receptors only
+E: Serum and CSF IgG/IgM anti-Purkinje antibodies are found. Neurological sequelae often persist despite tumour cure.
+Q: In neuroblastoma, what usually happens to VIP-secreting tumour diarrhoea after the primary is resected?
+* It improves
+- It worsens
+- It persists unchanged for life
+- It converts to constipation from opioids
+E: Removing the source of VIP relieves the secretory diarrhoea. Fluid and electrolyte management is needed until then.
+
 @T nb-dx | Neuroblastoma | Diagnosis and staging (INRGSS, IDRFs, MIBG) of neuroblastoma | easy | Lanzkowsky ch. 23
 R: Diagnosis: characteristic histology, or tumour cells in marrow plus raised urinary catecholamines (HVA, VMA). Catecholamines are no longer used in response criteria. MRI preferred (paraspinal/intraforaminal, neck). ¹²³I-MIBG detects bone and soft tissue disease (~90% avid); FDG-PET for non-avid. Bilateral marrow aspirates and trephines. INRGSS (pre-treatment, imaging-based): L1 — localised without image-defined risk factors (IDRF); L2 — locoregional with ≥1 IDRF; M — distant metastases; MS — <18 months with metastases confined to skin, liver and/or marrow (<10%). INSS (surgical): stage 4S was <12 months. IDRFs include vessel encasement (carotid, aorta, SMA, coeliac, renal pedicle), tracheal compression, dumbbell intraspinal extension, base of skull, infiltration of adjacent organs.
 N: Diagnosis: tumour histology, OR marrow aspirate/biopsy with tumour cells plus raised urinary catecholamine metabolites (HVA and/or VMA >2× upper limit/creatinine) — raised in ~90%.
@@ -199,6 +213,20 @@ Q: Which urinary metabolites support the diagnosis of neuroblastoma?
 - Cortisol
 - β-hCG
 E: Raised HVA/VMA with marrow tumour cells can establish the diagnosis; they are no longer used in response criteria.
+
+
+Q: In the revised INRC, how is primary-tumour progression defined?
+* A ≥20% increase in longest dimension and a ≥5 mm absolute increase
+- Any increase of 1 mm
+- A 50% increase in volume
+- A rise in urinary catecholamines
+E: Serial catecholamines are no longer used for response. MIBG (or FDG-PET for non-avid tumours) assesses metastases.
+Q: When is FDG-PET used in neuroblastoma?
+* For the small proportion of MIBG non-avid tumours
+- For all patients instead of MIBG
+- Never in neuroblastoma
+- Only for CNS relapse
+E: About 10% of neuroblastomas are MIBG non-avid. FDG-PET stages them and assesses response.
 
 @T nb-bio | Neuroblastoma | Biologic prognostic factors in neuroblastoma (MYCN, ploidy, SCA) | easy | Lanzkowsky ch. 23
 R: Prognostic factors: histology (INPC, MKI), age (<18 vs ≥18 months), stage, MYCN amplification, DNA index, segmental chromosomal aberrations. MYCN amplification occurs in ~20% of primary tumours, correlates with advanced stage and treatment failure, and makes L2, M or MS high risk regardless of age. Hyperdiploidy (DI >1) is favourable, but only significant in infants (<12 months). SCAs — 1p LOH, 11q LOH, 17q gain — increase recurrence risk; 11q loss patients appear at increased relapse risk.
@@ -292,6 +320,14 @@ Q: ANBL0531 showed that for intermediate-risk patients with favourable biology t
 - Complete surgical resection
 E: PR as endpoint reduced therapy without compromising survival; best safe resection is preferred.
 
+
+Q: Which INRG stage MS patients are treated as intermediate risk?
+* MYCN non-amplified tumours with unfavourable histology and/or diploidy
+- All MS patients
+- MYCN-amplified tumours
+- Only those with hepatomegaly
+E: Favourable-biology MS often regresses. Unfavourable histology or diploidy needs chemotherapy.
+
 @T nb-hr | Neuroblastoma | Treatment of high-risk neuroblastoma | easy | Lanzkowsky ch. 23
 R: High risk: age >18 months with stage M; MYCN-amplified L2/M/MS at any age; 12–18 months stage M with unfavourable features. Long-term survival just over 50%. Induction (~6 months, COG ANBL0532): topotecan/cyclophosphamide ×2 (PBSC harvest after cycle 2), cisplatin/etoposide, cyclophosphamide/doxorubicin/vincristine, with surgery; <75% CR at end of induction, ~10% progress. Europe: rapid COJEC. Consolidation: tandem myeloablative chemo with autologous rescue (thiotepa/cyclophosphamide then CEM) improved EFS vs single (ANBL0532); HR-NBL1 showed busulfan–melphalan > CEM; purging no benefit (A3973); TBI abandoned. EBRT 21.6 Gy to primary site regardless of resection extent, plus MIBG-avid residual sites. Post-consolidation: isotretinoin (CCG3891) and dinutuximab (anti-GD2) + GM-CSF (ANBL0032); IL-2 dropped. Dinutuximab toxicities: neuropathic pain, fever, anaphylaxis, capillary leak. ¹³¹I-MIBG in induction studied in ANBL1531. Relapse mostly bone/marrow within 2 years.
 N: High risk: M stage >18 months, any MYCN-amplified (except some resected L1), L2 >18 months with unfavourable histology/biology; EFS historically ~50%, now ~60% with modern therapy.
@@ -368,6 +404,14 @@ Q: In COG high-risk neuroblastoma induction, when are peripheral blood stem cell
 - After consolidation
 - From bone marrow harvest only
 E: COG collects early (after 2 cycles of topotecan/cyclophosphamide); European trials delay collection until marrow clearance.
+
+
+Q: What is the approximate long-term survival of high-risk neuroblastoma after modern multimodal therapy, according to Lanzkowsky?
+* Just over 50%
+- About 90%
+- About 10%
+- About 75%
+E: This is after induction, surgery, tandem transplant, RT and anti-GD2 immunotherapy. Relapse remains the main problem.
 
 @T nb-cord | Neuroblastoma | Spinal cord compression and special situations in neuroblastoma | easy | Lanzkowsky ch. 23
 R: Cord compression from dumbbell tumours is an emergency: give dexamethasone immediately and start chemotherapy promptly (even before full staging). Chemo is the standard initial intervention; laminectomy is reserved for non-responders (risk of kyphoscoliosis), and RT is no longer used for initial decompression. Complete neurologic recovery in 30–40%, improvement in 60–70%. Adolescents/young adults have more indolent but chemoresistant disease.

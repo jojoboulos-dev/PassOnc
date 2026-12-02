@@ -85,6 +85,20 @@ Q: Involvement of the left supraclavicular nodes in HL often follows:
 - Cervical spread from the tonsil
 E: Right supraclavicular disease associates with mediastinal adenopathy; left with para-aortic spread.
 
+
+Q: What keeps NF-κB constitutively active in Reed–Sternberg cells?
+* IKK phosphorylates IκB, targeting it for proteasomal degradation and freeing NF-κB
+- NF-κB is permanently bound to IκB
+- RS cells lack the NF-κB gene
+- PD-L1 amplification degrades NF-κB
+E: RS cells depend on NF-κB signalling for survival, often through NFKBIA or TNFAIP3 mutations or EBV LMP1.
+Q: In NLPHL, what surrounds the LP ("popcorn") cells?
+* Rosettes of CD3+/CD57+ T cells
+- Eosinophil abscesses
+- Fibrous collagen bands
+- CD15+ granulocytes
+E: LP cells are CD20+ and CD15/CD30-negative, resemble germinal-centre centroblasts and are ringed by T-cell rosettes.
+
 @T hl-clin | Hodgkin lymphoma | Clinical features, staging and prognosis of Hodgkin lymphoma | easy | Lanzkowsky ch. 20
 R: Painless cervical lymphadenopathy most common. Mediastinal mass in 75% of adolescents vs 35% <10 y; bulky mediastinum (>1/3 thoracic diameter) ~20%; SVC syndrome uncommon. B symptoms (~20%): fever >38°C for >3 days, weight loss >10% in 6 months, drenching night sweats; pruritus is NOT a B symptom. Spleen size doesn't predict involvement; PET is sensitive. Marrow: patchy PET uptake suggests involvement (diffuse does not); focal disease needs multiple biopsies. Immune cytopenias, eosinophilia (IL-5). Ann Arbor staging with A/B, E, S, bulk (extramediastinal >6 cm). 80–85% stage I–III. Biopsy by excision or core; avoid FNA. Adverse factors: advanced stage, B symptoms, bulk, extranodal extension, male sex, high ESR, Hb <10, WBC >11,500, albumin <3.5; early response is a key prognostic tool.
 N: Painless firm rubbery cervical/supraclavicular nodes (~80%); mediastinal mass in ~75% of adolescents vs ~35% under 10.
@@ -211,6 +225,14 @@ Q: The standard approach for relapsed/refractory HL after reinduction is:
 - Rituximab maintenance
 E: Autologous HSCT is most commonly used; brentuximab and PD-1 inhibitors increasingly bridge or consolidate.
 
+
+Q: Which agents are in early trials for relapsed HL according to Lanzkowsky?
+* AFM13 (CD30/CD16A bispecific) and anti-CD30 CAR-T cells
+- Rituximab monotherapy
+- Imatinib
+- Blinatumomab
+E: These are investigational CD30-directed therapies. Brentuximab vedotin and checkpoint inhibitors are already established.
+
 @T nhl-class | Non-Hodgkin lymphoma | Epidemiology and classification of paediatric NHL | easy | Lanzkowsky ch. 21
 R: NHL is 6–8% of cancers <20 y; median age 10 y; rare <3 y. >95% high grade, four main types: lymphoblastic (~20%; mostly T), Burkitt (~19%), DLBCL + PMBL (~22%), ALCL (~10%, >90% ALK+). Endemic (African) BL ~50% of childhood cancers there, almost always EBV+, jaw masses; sporadic BL ~10% EBV+, abdominal. Risk: primary immunodeficiencies (Wiskott–Aldrich, AT, SCID, CVID, XLA, Bloom, ALPS), post-transplant, HIV, EBV, infliximab. Cytogenetics: BL t(8;14) MYC-IGH (also t(2;8), t(8;22)); ALCL t(2;5) NPM-ALK; T-LL TAL1, NOTCH1; paediatric DLBCL mostly germinal-centre type, IRF4 rearrangement; PMBL 9p (JAK2/PD-L1) and 2p16 REL; paediatric follicular lymphoma lacks BCL2 rearrangement (MAP2K1 mutations).
 N: NHL is ~6–8% of cancers under 20; US ~750–800 cases/year; median age ~10, rare under 3; male predominance (~2–3:1).
@@ -316,6 +338,20 @@ Q: A teenager with a large anterior mediastinal mass and orthopnoea needs a tiss
 - CT-guided core under deep sedation without assessment
 E: General anaesthesia can cause fatal airway/cardiovascular collapse.
 
+
+Q: An adolescent with lymphoblastic lymphoma has a large mediastinal mass. What should precede any procedure or sedation?
+* Chest CT with airway measurement to assess anaesthetic risk
+- Bone marrow biopsy under general anaesthesia
+- Immediate mediastinoscopy
+- Echocardiogram only
+E: Airway and SVC compression can cause collapse under anaesthesia, so use the least invasive diagnostic approach.
+Q: Which NHL subtype classically disseminates non-contiguously and may become leukaemic or involve the CNS?
+* ALCL
+- Follicular lymphoma
+- Nodular lymphocyte-predominant HL
+- MALT lymphoma
+E: Lanzkowsky notes ALCL's non-contiguous dissemination and its potential leukaemic phase.
+
 @T nhl-tx | Non-Hodgkin lymphoma | Treatment of paediatric NHL by subtype | easy | Lanzkowsky ch. 21
 R: All high-grade NHL receive combination chemo regardless of stage. Lymphoblastic lymphoma: ALL-type (BFM) therapy, 85–90% DFS (advanced 80–85%); mediastinal RT adds nothing. Burkitt/DLBCL: short intensive LMB/FAB or BFM courses (cyclophosphamide, HD-MTX, cytarabine, doxorubicin, vincristine, steroid; no maintenance) + IT; rituximab improves high-risk mature B-NHL (EFS >90%); BL CNS+ EFS ~80%. PMBL: historically 60–70% EFS; DA-EPOCH-R up to ~85%; PET-positive residual may get mediastinal RT. ALCL: ALCL99 regimens; brentuximab and ALK inhibitors (crizotinib) moving front-line. Stage I–II DFS 85–98%. RT has a minimal role; emergency RT for SVC/cord compression gives relief within 48 h. Relapse: transplant in CR2 (~50% DFS); refractory 5–20%.
 N: All high-grade NHL needs systemic chemotherapy regardless of stage; surgery is limited to biopsy or complete resection of localised abdominal BL; radiotherapy has almost no frontline role (emergencies only).
@@ -371,3 +407,16 @@ Q: How quickly does emergency radiotherapy usually relieve SVC syndrome from lym
 - It is ineffective
 - Within 6 hours always
 E: LL is very radiosensitive; low doses (~6–7.5 Gy) relieve symptoms quickly, though steroids/chemo are usually preferred.
+
+Q: Which agent has significant single-agent activity in relapsed ALCL?
+* Vinblastine
+- Rituximab
+- Asparaginase
+- Imatinib
+E: Weekly vinblastine produces durable responses. Crizotinib and brentuximab are also used.
+Q: How did the BFM group change cranial radiotherapy for lymphoblastic lymphoma?
+* Reduced it to 12 Gy for LL and eliminated it for most other NHL
+- Increased it to 24 Gy
+- Replaced it with craniospinal irradiation
+- Kept 18 Gy for all
+E: This was part of the effort to cut neurocognitive late effects.

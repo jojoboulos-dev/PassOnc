@@ -209,6 +209,14 @@ Q: All non-metastatic alveolar RMS are classified as:
 - Unclassified
 E: Nonmetastatic ARMS (fusion-positive) is intermediate risk regardless of site and resection.
 
+
+Q: What did COG ARST1431 add to the RMS risk-group classification?
+* FOXO1 fusion status
+- Tumour size
+- Age
+- Histology
+E: Fusion status supersedes alveolar histology for prognosis. Fusion-negative alveolar RMS behaves like embryonal RMS.
+
 @T rms-prog | Rhabdomyosarcoma and soft-tissue sarcomas | Prognostic factors in rhabdomyosarcoma | easy | Lanzkowsky ch. 25
 R: Overall 5-y survival ~70%. Extent of disease is the most important factor. FFS: group I 83%, II 86%, III 73%. Size ≤5 cm better; age 1–9 y better than >9 y (3-y FFS 83% vs 68%). Alveolar histology/fusion-positive worse; regional nodes in IR approach metastatic outcome. Metastatic: ≤2 metastatic sites better (Oberlin factors: age <1 or >10, unfavourable site, bone/marrow involvement, ≥3 sites); ERMS <10 y lung-only ~50% EFS; bone/marrow involvement OS <10%. Failure pattern: local for non-metastatic ERMS, regional/distant for ARMS, distant for metastatic.
 N: Favourable: fusion-negative (embryonal/botryoid/spindle), favourable site, age 1–9 years, small tumour (≤5 cm), no nodal spread, complete resection, no metastases.
@@ -312,6 +320,20 @@ Q: Second-look surgery after induction chemotherapy is mainly valuable because i
 - Allow omission of vincristine
 E: Resection with negative margins can reduce RT from 50.4 Gy to 36 Gy (or 41.4 Gy if margins positive).
 
+
+Q: What has Lanzkowsky found about hyperfractionated RT in RMS?
+* No added benefit; conventional daily fractions (~1.8 Gy) are recommended
+- It doubles local control
+- It is mandatory for parameningeal tumours
+- It reduces late effects to zero
+E: The IRS-IV comparison showed no advantage to hyperfractionation.
+Q: What is the main downside of preoperative radiotherapy in sarcoma?
+* More wound complications
+- Higher local recurrence
+- More late fibrosis than postoperative RT
+- Need for higher doses
+E: Preoperative RT uses lower doses and smaller fields but impairs wound healing.
+
 @T nrsts | Rhabdomyosarcoma and soft-tissue sarcomas | Non-rhabdomyosarcoma soft-tissue sarcomas (NRSTS) | easy | Lanzkowsky ch. 25
 R: Key translocations: synovial sarcoma t(X;18) SS18-SSX (>90%), adolescent extremity, chemosensitive (ifosfamide); DFSP t(17;22) COL1A1-PDGFB (imatinib); infantile fibrosarcoma t(12;15) ETV6-NTRK3 (larotrectinib first-line; often surgery alone); alveolar soft part sarcoma t(X;17) ASPSCR1-TFE3 (brain metastases, VEGF inhibitors); clear cell sarcoma t(12;22) EWSR1-ATF1 (nodal spread, melanin); epithelioid sarcoma INI1 loss (tazemetostat; nodal spread); myxoid liposarcoma t(12;16) FUS-DDIT3; MPNST (NF1). Prognosis driven by resection, grade, size >5 cm. COG ARST0332 risk: low (~50%) grossly resected non-metastatic low-grade, or high-grade ≤5 cm — surgery ± RT (5-y EFS 89%); intermediate (~35%) high-grade >5 cm or unresectable — chemoradiotherapy (ifosfamide/doxorubicin); high (~15%) metastatic — EFS 21%. Low-grade resected: observe; high-grade ≤5 cm negative margins: observe; RT for positive margins or >5 cm.
 N: NRSTS (~4% of childhood cancers): adolescents mostly; heterogeneous — synovial sarcoma (commonest NRSTS in adolescents), MPNST (NF1), infantile fibrosarcoma, desmoid fibromatosis, DSRCT, alveolar soft part sarcoma, epithelioid sarcoma, clear cell sarcoma, inflammatory myofibroblastic tumour, undifferentiated sarcoma.
@@ -380,3 +402,10 @@ Q: Clear cell sarcoma (melanoma of soft parts) is characterised by:
 - COL1A1-PDGFB
 - Bone marrow metastases
 E: Clear cell sarcoma arises from tendons/aponeuroses and requires sentinel node biopsy.
+
+Q: Which multitargeted TKI improved PFS in NRSTS trials, including with chemoradiation?
+* Pazopanib
+- Imatinib
+- Sorafenib
+- Larotrectinib
+E: Pazopanib targets VEGFR, PDGFR and KIT. Larotrectinib is reserved for NTRK-fusion tumours.

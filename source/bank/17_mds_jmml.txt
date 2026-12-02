@@ -57,6 +57,32 @@ Q: The only curative therapy for advanced paediatric MDS is:
 - ATG and cyclosporine
 E: Hypomethylating agents are not curative; HSCT is the definitive therapy.
 
+
+Q: Every child with MDS should be tested for what?
+* Chromosomal breakage (DEB/MMC) to exclude Fanconi anaemia
+- JAK2 V617F
+- BCR-ABL1
+- PML-RARA
+E: Fanconi anaemia can present as MDS, and its conditioning must be dose-reduced.
+Q: Which cytogenetic pattern characterises MDS after topoisomerase II inhibitors?
+* Balanced translocations involving 11q23 (KMT2A), with short latency
+- Monosomy 5/7 with long latency
+- Trisomy 8 alone
+- Hyperdiploidy
+E: Alkylators and radiation cause −5/−7/complex karyotypes after a longer latency, often with an MDS phase.
+Q: A child's marrow shows ring sideroblasts and there is concern for MDS. What should be sought first?
+* Other causes: copper deficiency, zinc toxicity, drugs (isoniazid), alcohol and congenital sideroblastic anaemia
+- Immediate HSCT
+- BCR-ABL1 testing
+- Iron overload treatment
+E: Ring sideroblasts are rarely from MDS in children, so reversible causes come first.
+Q: What 4-year DFS does Lanzkowsky quote for Down syndrome myeloid leukaemia, despite reduced-intensity therapy?
+* About 88%
+- About 40%
+- About 60%
+- About 25%
+E: ML-DS blasts are very chemosensitive (GATA1s, cytarabine sensitivity), so less intensive therapy is both needed and tolerated.
+
 @T jmml | MDS and myeloproliferative disorders | Juvenile myelomonocytic leukaemia (JMML) | easy | Lanzkowsky ch. 17
 R: JMML: MDS/MPN overlap of early childhood (median ~2 y); hepatosplenomegaly, lymphadenopathy, skin rash (eczema, JXG, café-au-lait), monocytosis >1000/μL (required), WBC usually >25,000 (median 33,000), circulating myeloid precursors, raised HbF for age, marrow blasts <20%, no BCR-ABL1. GM-CSF hypersensitivity. 85–90% have RAS-pathway mutations: PTPN11 (somatic, commonest), NRAS, KRAS, NF1 (200–500-fold risk in NF1), CBL (germline CBL — often spontaneous regression). Noonan syndrome (germline PTPN11) can cause a transient JMML-like disorder that resolves. Monosomy 7 in ~25%. Allogeneic HSCT is the only cure (~50–60%), relapse common; azacitidine as bridge; some NRAS/CBL cases regress.
 N: JMML: MDS/MPN overlap of early childhood (median ~2 years, boys more), 1.2 per million/year, ~2% of pediatric haematological malignancy.
@@ -124,3 +150,16 @@ Q: Which JMML genotype is associated with possible spontaneous regression?
 - Monosomy 7 with KRAS
 - Somatic KRAS with high HbF
 E: Germline CBL syndrome and some NRAS cases can regress without HSCT.
+
+Q: Which viral infection can mimic JMML in young infants?
+* HHV-6, EBV or CMV
+- Influenza
+- Rotavirus
+- Hepatitis A
+E: Viral infections can give monocytosis and hepatosplenomegaly. Haemophagocytosis on marrow favours infection or HLH.
+Q: Which targeted approach showed responses in relapsed/refractory JMML in a COG phase 2 trial (an update beyond Lanzkowsky)?
+* Trametinib (MEK inhibitor)
+- Imatinib
+- Ruxolitinib alone
+- Venetoclax
+E: Lanzkowsky calls MEK inhibitors promising preclinically, and trametinib has since shown clinical activity. HSCT remains the only cure.

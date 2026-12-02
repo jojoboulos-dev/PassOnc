@@ -92,6 +92,14 @@ Q: The Beckwith–Wiedemann locus (11p15.5) is often referred to as:
 - PAX6
 E: The imprinted 11p15.5 cluster (IGF2, H19, CDKN1C, KCNQ1OT1) is designated WT2.
 
+
+Q: A child has unexplained polycythaemia. Which tumour does Lanzkowsky say should be sought?
+* Wilms tumour
+- Neuroblastoma
+- Hepatoblastoma
+- Osteosarcoma
+E: Some Wilms tumours secrete erythropoietin. Renal cell carcinoma, cerebellar haemangioblastoma and hepatoma can do the same.
+
 @T wt-clin | Renal tumors | Presentation and diagnostic evaluation of Wilms tumour | easy | Lanzkowsky ch. 24
 R: Commonest presentation: asymptomatic abdominal mass; also pain (haemorrhage after trauma), hypertension, haematuria, fever. Polycythaemia (erythropoietin; male, older, low stage). Acquired von Willebrand disease in ~4% — check vWF antigen, ristocetin cofactor, FVIII before surgery. Pre-nephrectomy, define: functioning contralateral kidney; lung/liver metastases; tumour thrombus in renal vein/IVC (Doppler US, echo for right atrium). Chest CT for all. Bone scan and brain MRI only for CCSK and rhabdoid tumour.
 N: Asymptomatic abdominal mass found by a parent (~75–90%); smooth, firm, rarely crossing midline (vs neuroblastoma — irregular, crosses midline, calcified).
@@ -166,6 +174,14 @@ Q: Which agents are used to shrink nephroblastomatosis?
 - Carboplatin and etoposide
 - Ifosfamide
 E: VA may shrink rests; growing lesions get nephron-sparing surgery.
+
+
+Q: Which renal tumours are distinct entities, not Wilms variants?
+* Clear cell sarcoma, rhabdoid tumour, congenital mesoblastic nephroma and RCC
+- Blastemal-predominant and epithelial-predominant Wilms
+- Focal and diffuse anaplastic Wilms
+- Perilobar and intralobar nephrogenic rests
+E: Each has its own biology: CCSK (BCOR ITD), MRT (SMARCB1), CMN (ETV6–NTRK3), RCC (TFE3).
 
 @T wt-stage | Renal tumors | COG staging of Wilms tumour | easy | Lanzkowsky ch. 24
 R: Stage I: limited to kidney, intact capsule, completely resected, no biopsy/rupture, no sinus vessel involvement, nodes negative. Stage II: completely resected but capsule penetration or vascular invasion beyond renal parenchyma (renal sinus vessels). Stage III: residual abdominal disease — positive regional nodes, peritoneal implants, gross residual or positive margins, any spillage (including biopsy), removal in >1 piece; tumours given preoperative chemo are stage III. Stage IV: haematogenous metastases (lung, liver, bone, brain) or nodes outside abdomen/pelvis. Stage V: bilateral. Lymph node sampling (hilar, para-aortic) is mandatory.
@@ -321,6 +337,14 @@ Q: Which prophylaxis is required for patients receiving whole-lung irradiation?
 - Dexrazoxane
 - Mesna
 E: TMP-SMX or pentamidine is given during lung RT.
+
+
+Q: Which minimum lymph node sampling does Lanzkowsky require at Wilms nephrectomy?
+* Perihilar and para-aortic/paracaval nodes, plus any suspicious nodes
+- None if CT is negative
+- Only nodes larger than 2 cm
+- Inguinal nodes
+E: Lymph node status changes the stage (III), so node sampling is mandatory even when imaging is negative.
 
 @T wt-relapse | Renal tumors | Relapsed Wilms tumour | easy | Lanzkowsky ch. 24
 R: Standard-risk relapse: FH, stage I–II, treated with VA only, no RT → vincristine/doxorubicin/cyclophosphamide alternating with cyclophosphamide/etoposide: ~70% RFS, 80% OS. High-risk relapse: FH treated with 3 drugs ± RT → cyclophosphamide/etoposide alternating with carboplatin/etoposide (EFS 42%), ICE (82% response); HDSCT no clear benefit. Very high risk: ≥4 drugs, multiple relapses, or anaplastic → HDSCT may help; camptothecins; phase I/II. Local: whole-lung RT for pulmonary relapse; surgery ± RT for liver; excision + RT for tumour bed.

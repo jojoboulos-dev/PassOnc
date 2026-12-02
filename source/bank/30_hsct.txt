@@ -155,6 +155,20 @@ Q: Which is a disadvantage of umbilical cord blood as a graft source?
 - Long search time in all cases
 E: Advantages include immediate availability, less GVHD and tolerance of mismatch.
 
+
+Q: Why is purging of autologous PBSC grafts rarely done now?
+* Studies showed no clear benefit, since relapse comes mainly from residual disease in the patient
+- It is technically impossible
+- It increases GVHD
+- It is mandatory only in neuroblastoma
+E: CD34 selection or purging did not improve outcome in trials, for example in neuroblastoma.
+Q: Which HLA typing method has recently become routine?
+* Next-generation sequencing-based typing
+- Serological typing only
+- Mixed lymphocyte culture
+- Flow cytometric crossmatch
+E: NGS gives high-resolution allele-level typing and resolves ambiguities from SSP/SSO methods.
+
 @T hsct-cond | Hematopoietic stem cell transplantation | Conditioning, engraftment and supportive care in HSCT | easy | Lanzkowsky ch. 30
 R: Myeloablative conditioning uses TBI or busulfan plus one or two drugs (TBI/cyclophosphamide or etoposide for ALL; Bu/Cy or TBI/Cy for AML, CML, MDS, JMML). Reduced-intensity regimens rely on donor T cells (graft-versus-tumour) with less toxicity but strong immunosuppression to prevent rejection. Neutrophil engraftment = first of 3 consecutive days with ANC >500; platelet engraftment = first of 3 consecutive values >50,000 (per Lanzkowsky) transfusion independent; usually within 3 weeks. Early mortality can reach 20%.
 N: Lymphoma conditioning: CBV (cyclophosphamide, BCNU, etoposide) or BEAM (BCNU, etoposide, cytarabine, melphalan).
@@ -245,6 +259,14 @@ Q: After which transplant types should G-CSF routinely be given?
 - Haploidentical only
 - Only if ANC <100 at day 30
 E: Its role in other allogeneic HSCT is less established.
+
+
+Q: What is the typical busulfan exposure target for myeloablative conditioning quoted by Lanzkowsky?
+* AUC about 900–1,500 µmol·min/L per dose (or a cumulative exposure target)
+- Trough level <1 µg/mL
+- Peak level >10 µg/mL
+- Fixed dose with no monitoring
+E: Targeting busulfan exposure lowers SOS and graft failure and improves efficacy.
 
 @T hsct-gvhd | Hematopoietic stem cell transplantation | Graft-versus-host disease | easy | Lanzkowsky ch. 30
 R: GVHD results from donor T cells recognising host alloantigens. Acute GVHD typically appears in the first 100 days (often days 30–50) and chronic GVHD from days 80–180, but diagnosis rests on clinical features, not timing. aGVHD affects 20–80% (more with mismatch/unrelated donors); grade II–IV aGVHD lowers relapse 2.5-fold (graft-versus-leukaemia). Prophylaxis: calcineurin inhibitor + methotrexate (± MMF, sirolimus, steroids), ATG, post-transplant cyclophosphamide or graft T-cell depletion. Treatment: methylprednisolone 2 mg/kg/day; steroid-refractory = progression by day 3 or no improvement by day 7; ruxolitinib approved ≥12 y.
