@@ -11,6 +11,7 @@ N: Immune: transfusion-associated GVHD, XLP, eosinophilic fasciitis, hypogammagl
 N: Labs: normocytic or macrocytic anaemia; low absolute retic count; granulocytes often under 1500; platelets often under 30,000; HbF may be raised; marrow fatty with lymphocytes, plasma cells and mast cells; dyserythropoiesis common; karyotype normal.
 N: Biopsy is essential to assess cellularity and exclude poor sampling, granulomas, fibrosis, leukaemia.
 N: Work-up: chromosome breakage (DEB/MMC) for FA, telomere length for DC, CD59 flow for PNH, marrow cytogenetics and FISH (5, 7, 8, 22) for MDS, viral serology, B12/folate, autoimmune screen, immunoglobulins, imaging for anomalies, SDS tests, IBMFS gene panel, and HLA typing of patient and family at diagnosis.
+N: Lanzkowsky second pass: causes include insecticides (organochlorines, parathion, chlordane), transfusion-associated GVHD in immunoincompetent hosts, autoimmune disease (SLE); IFN-γ/TNF-α suppress haematopoiesis via Fas-mediated apoptosis; work-up — ANA, dsDNA, DAT, RF, CH50/C3/C4, LFT, tuberculin; normal karyotype helps exclude MDS; expert pathology distinguishes SAA from hypocellular MDS.
 Q: Which criteria define severe aplastic anaemia?
 * Marrow cellularity under 25% plus at least two of: neutrophils under 500/µL, platelets under 20,000/µL, reticulocytes under 20,000/µL
 - Marrow cellularity under 50% with any single cytopenia
@@ -100,6 +101,7 @@ N: Epsilon-aminocaproic acid 100 mg/kg/dose every 6 hours (max 24 g/day) for muc
 N: Infection prevention: keep out of hospital when possible, dental care, no rectal temperatures, keep the perianal area clean.
 N: Fever: culture blood, sputum, urine, stool, skin, sometimes CSF and marrow (aerobes, anaerobes, fungi, TB).
 N: After IST: irradiated cellular products to prevent TA-GVHD; Pneumocystis prophylaxis with co-trimoxazole or pentamidine.
+N: Lanzkowsky second pass: IM injections with care plus ice; soft toothbrush; fever management depends on central line and neutrophil count; ATG premedication with diphenhydramine and paracetamol; ATG skin test read at 10 min (wheal ≥3 mm = sensitised); TMP-SMX IV lowers ciclosporin levels; G-CSF used for faster neutrophil recovery but without survival benefit.
 Q: Why should blood relatives not be used as transfusion donors in aplastic anaemia?
 * To avoid sensitisation to antigens of potential stem cell donors
 - Because related blood carries more infection
@@ -471,6 +473,7 @@ N: Transfusions: minimise; irradiated, leukodepleted, single-donor; never from r
 N: HSCT: every patient should be evaluated; MDS or AML is a clear indication; donors from the family must be tested to exclude FA; increased later head and neck SCC after HSCT (conditioning and cGVHD).
 N: GH: up to 50% are GH deficient; use with awareness of theoretical leukaemia risk.
 N: Gene therapy: lentiviral FANCA correction of autologous CD34+ cells (trials in Spain and US); limited by low stem cell collections.
+N: Lanzkowsky second pass: diagnosis by DEB/MMC chromosome breakage in cultured T cells; annual marrow (morphology, cytogenetics, FISH); HLA typing at diagnosis; MRI T2* for iron; non-haematological cancer risk rises after HSCT conditioning and with age; registries collect long-term data.
 Q: What is the only curative treatment for marrow failure in Fanconi anaemia?
 * Haematopoietic stem cell transplantation
 - Androgens
@@ -548,6 +551,7 @@ N: Hoyeraal–Hreidarsson: severe form with cerebellar hypoplasia, microcephaly,
 N: Median survival 40–45 years.
 N: HSCT: 5-year OS 59%, EFS 51%, chronic GVHD 35% at 3 years; high risk of interstitial lung disease; immunoablative rather than myeloablative regimens being tried.
 N: Androgens, G-CSF, EPO and splenectomy give only transient responses.
+N: Lanzkowsky second pass: ~1 in 5 develop progressive pulmonary fibrosis (type II alveolar cells express telomerase); Hoyeraal–Hreidarsson involves multiple DC genes; Revesz syndrome from TINF2.
 Q: What is the classic triad of dyskeratosis congenita?
 * Reticulated skin pigmentation, nail dystrophy and oral leukoplakia
 - Absent radii, thrombocytopenia and normal thumbs
@@ -705,6 +709,7 @@ N: MUD HSCT survival now about 80%; best if no iron overload or allosensitisatio
 N: 67% of deaths are treatment-related (iron, infection, HSCT) rather than disease-related.
 N: Ineffective therapies: EPO, IVIG, megadose steroids, androgens; anecdotal: ciclosporin, IL-3, metoclopramide. L-leucine trial: erythroid response 16%, better weight and growth. Sotatercept and trifluoperazine trials in adults.
 N: Pregnancy can worsen anaemia (hormonal); oestrogen contraceptives do the same; progesterone-only contraception is safe.
+N: Lanzkowsky second pass: DBA — high MCV and HbF; most cases RP small- or large-subunit genes; taper prednisone once Hb ~10 g/dL to the minimum effective dose.
 Q: Until what age should an infant with DBA be supported with red cell transfusions before starting steroids, if possible?
 * About 1 year
 - About 1 month
@@ -979,6 +984,7 @@ N: HSCT: G-CSF need over about 8 µg/kg/day, refractoriness, MDS/AML; any patien
 N: Reticular dysgenesis: stem cell defect of myeloid and lymphoid lineages; severe neutropenia, lymphopenia, absent lymphoid tissue; high early mortality; HSCT curative.
 N: SDS: neutropenia with pancreatic insufficiency; about 90% biallelic SBDS.
 N: SAMD9L: ataxia–pancytopenia syndrome (AD), MDS/AML with monosomy 7, ataxia, nystagmus, cerebellar atrophy. SAMD9: MIRAGE syndrome (MDS, infection, restricted growth, adrenal hypoplasia, genital anomalies, enteropathy). Both can revert by loss of the mutant allele (e.g., copy-neutral LOH of 7q); test non-haemopoietic DNA too.
+N: Lanzkowsky second pass: SCN marrow cultures — fewer GM colonies and CD34+/Kit+/G-CSFR+ progenitors; G-CSF overcomes this via alternative anti-apoptotic pathways; acquired CSF3R mutations correlate with MDS/AML — then HSCT is mandatory though comorbidities complicate it.
 Q: Which gene is mutated in about 60% of patients with severe congenital neutropenia?
 * ELANE (neutrophil elastase)
 - HAX1
