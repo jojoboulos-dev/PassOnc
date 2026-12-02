@@ -1,0 +1,46 @@
+@T pz2-basics | Advanced genomics across paediatric cancers | Pizzo scan II: epidemiology, predisposition syndromes, genomics and cell therapy | hard | Pizzo ch. 1–4, 11
+R: Pizzo, second scan of the opening chapters. Known environmental factors such as ionising radiation explain less than 10% of childhood cancers. SEER began in 1973 and now covers 17 state and metropolitan registries plus Alaska Native registries. Childhood cancer GWAS lagged behind adult GWAS because of small sample sizes, yet have succeeded because effect sizes are large. Asian/Pacific Islander children have leukaemia rates similar to white children but lower CNS tumour rates. Childhood cancer types are coded by the International Classification of Childhood Cancer (ICCC). Alternative splicing affects 95% of multiexon genes. Bisulfite converts unmethylated cytosine to uracil but leaves 5-methylcytosine unchanged, which allows methylation mapping. TARGET is the pediatric arm of TCGA, covering ALL, AML, kidney tumours, neuroblastoma and osteosarcoma.
+N: Pizzo predisposition: SDHD is maternally imprinted — paragangliomas arise only when the mutation is inherited from the father; WAGR — Wilms, aniridia, genital anomalies, range of developmental delay (11p13 WT1/PAX6), ~2% of WT in France; BWS from paternal UPD carries <1% recurrence risk for parents; xeroderma pigmentosum — 24% neurological abnormalities (De Sanctis–Cacchione); VHL — endolymphatic sac tumours (any hearing change, tinnitus or vertigo → inner-ear CT/MRI), antiangiogenic trials unsuccessful; NF1 — GIST, phaeochromocytoma, RMS, JMML risk; Gorlin — PTCH1 (Drosophila patched homologue); FAP (APC) — thousands of colonic polyps, hepatoblastoma; SMARCA4 germline rhabdoid predisposition; Simpson–Golabi–Behmel type 2 (CXORF5).
+N: Pizzo biology/cell therapy: PTEN dephosphorylates PIP3 → PIP2 (PI3K off-switch); BH3-only BID and BIM directly activate BAX/BAK; BCR-ABL recruits SOS to activate RAS; AML epigenetic mutations — DNMT3A, TET2, IDH1/2; Polycomb (BMI1, EZH2) represses HOX via H3K27me3; BET inhibitors (JQ1) suppress core regulatory circuit enhancers; EBV-specific T cells induced CR in 11 of 13 patients with active PTLD; minor histocompatibility antigen-specific T-cell clones (7 HSCT recipients) — GVL with targeted expression; lymphodepletion frees IL-7 and IL-15 to drive adoptive T-cell expansion; HSV-tk suicide gene can be immunogenic.
+Q: Why do SDHD mutation carriers develop paragangliomas only when the mutation is paternally inherited?
+* SDHD is maternally imprinted
+- SDHD is on the Y chromosome
+- Maternal mitochondria compensate
+- The maternal allele is always deleted
+- SDHD is X-linked
+E: A carrier who inherited SDHD from the mother is at low risk, but can pass it to children, who are at risk if it comes through that carrier as their father.
+Q: Which symptom in a VHL patient should prompt imaging for an endolymphatic sac tumour?
+* Any change in hearing, tinnitus or balance
+- Polyuria
+- Hypertension alone
+- Haematuria
+- Headache alone
+E: Endolymphatic sac tumours can cause irreversible deafness, so early detection by inner-ear MRI/CT matters.
+Q: What recurrence risk do parents face after a child with BWS caused by paternal uniparental disomy?
+* Very low (well under 1%)
+- 50%
+- 25%
+- 100%
+- About 10%
+E: Paternal UPD is a post-zygotic mosaic event. Familial CDKN1C mutations or imprinting-centre deletions carry higher recurrence risks.
+Q: What do known environmental risk factors (such as ionising radiation) explain?
+* Less than 10% of childhood cancer cases
+- About 50%
+- Most childhood cancers
+- About 30% of ALL only
+- All embryonal tumours
+E: Germline predisposition (8–10%) and stochastic developmental events explain more.
+Q: How does bisulfite sequencing identify DNA methylation?
+* Bisulfite deaminates unmethylated cytosine to uracil but leaves 5-methylcytosine unchanged
+- It cuts methylated DNA
+- It converts methylcytosine to thymine
+- It only detects histone marks
+- It amplifies methylated DNA selectively
+E: Methylation profiling (for example, the CNS tumour classifier) is built on this chemistry or on arrays.
+Q: What happened when EBV-specific T cells were given to 13 patients with active EBV-PTLD?
+* 11 achieved complete remission without recurrence
+- None responded
+- All developed GVHD
+- Responses occurred only with rituximab
+- Half died of CRS
+E: The two non-responders had extensive CNS disease or a tumour with EBNA3B deletion (antigen escape).
