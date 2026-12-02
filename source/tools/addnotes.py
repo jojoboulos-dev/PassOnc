@@ -5,7 +5,7 @@ for l in open(sys.argv[1]):
     l=l.rstrip('\n')
     if l.startswith('@N '): cur=l[3:].strip(); blocks[cur]=[]
     elif l.startswith('N:') and cur: blocks[cur].append(l)
-files=glob.glob('/home/claude/work/bank/*.txt')
+files=glob.glob('/home/claude/work/bank/**/*.txt',recursive=True)
 done=set()
 for f in files:
     L=open(f).read().split('\n'); out=[]; tid=None; inserted=False
