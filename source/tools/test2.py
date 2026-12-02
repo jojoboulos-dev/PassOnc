@@ -1,0 +1,30 @@
+import asyncio,json
+from playwright.async_api import async_playwright
+async def main():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
+        pg=await b.new_page(viewport={'width':390,'height':844})
+        errs=[]; pg.on('pageerror',lambda e:errs.append(str(e))); pg.on('console',lambda m: errs.append(m.text) if m.type=='error' else None)
+        await pg.goto('file:///home/claude/work/PassOnc/index.html')
+        # simulate v1 progress keyed by index
+        await pg.evaluate("localStorage.setItem('passonc.v1', JSON.stringify({ans:{'0':{c:false,t:1},'5':{c:true,t:1}},level:'easy',sel:[]}))")
+        await pg.reload()
+        st=await pg.evaluate("JSON.parse(localStorage.getItem('passonc.v1')||'{}')")
+        print('home stats', await pg.inner_text('.stats'))
+        await pg.click('#subjSw button[data-s=heme]')
+        print('logo', await pg.inner_text('.logo'), '| seg', await pg.locator('.seg').count())
+        print(await pg.inner_text('.stats'))
+        await pg.screenshot(path='/home/claude/work/s5.png')
+        await pg.click('text=Test yourself')
+        await pg.click('details.group summary'); await pg.click('text=Select whole group')
+        await pg.click('#actions .btn.full'); await pg.wait_for_selector('.opt')
+        await (await pg.query_selector_all('.opt'))[0].click()
+        await pg.screenshot(path='/home/claude/work/s6.png',full_page=True)
+        await pg.click('#actions button:has-text("End")'); await pg.click('#actions button:has-text("Home")')
+        print('heme stats', await pg.inner_text('.stats'))
+        await pg.click('#subjSw button[data-s=onc]')
+        print('onc stats', await pg.inner_text('.stats'))
+        await pg.click('text=About'); print((await pg.inner_text('#app'))[:900])
+        print('errors',errs)
+        await b.close()
+asyncio.run(main())
