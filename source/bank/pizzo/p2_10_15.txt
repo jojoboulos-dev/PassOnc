@@ -1,0 +1,47 @@
+@T pz2-principles | Principles of therapy | Pizzo scan II: drug details, targeted agents, HSCT late effects and radiobiology | hard | Pizzo ch. 10–15
+R: Pizzo, second scan of the principles chapters. Despite alkalinisation and hydration, HDMTX nephrotoxicity still occurs in almost 2%. Food reduces oral MTX bioavailability. IT MTX is dosed by age rather than BSA, because CSF volume reaches adult size by about age 3, and this is less neurotoxic. Exposure to vincristine at 1.5 mg/m² varies widely between children. ABCC2 variants impair MTX elimination. Cytarabine enters cells via nucleoside transporters, is activated to ara-CTP and inhibits DNA polymerase. Ifosfamide encephalopathy (somnolence, disorientation) occurs in 10–40%. Humanised antibodies are about 95% human, keeping only the murine hypervariable regions. The bleomycin hydrolase A1450G G/G genotype was associated with outcome in testicular cancer.
+N: Pizzo targeted: KRAS G12C inhibitors (AMG 510/sotorasib, MRTX849/adagrasib) lock KRAS-GDP via the mutant cysteine; SOS1 inhibitors (BI 1701963); ERK phosphorylates TSC2 → mTOR (PI3K–MAPK crosstalk); class I HDACs (1, 2, 3, 8) ubiquitous; dasatinib + steroids induce CR in adult Ph+ ALL; EsPhALL2010 continuous imatinib; JAK–STAT signalling basics; in a pediatric phase 1 relapsed-leukaemia combination, CR2 rate 92% with MRD-negativity 82% at the RP2D.
+N: Pizzo HSCT late effects: growth failure depends on conditioning (TBI, age, cranial RT, GVHD steroids); metabolic syndrome and insulin resistance — dyslipidaemia 18%, diabetes 7%; HLA haplotype/genotype terminology (WHO nomenclature, A*02:01 notation); minor histocompatibility antigens cause GVHD despite HLA matching; relapse after auto vs allo HSCT for relapsed Burkitt ~65% either way; pre-HSCT MRD by flow, qPCR or NGS predicts relapse; plerixafor rescue mobilisation.
+N: Pizzo radiobiology: radiation interacts within picoseconds producing free radicals; dose–response 15–60 Gy; protons enter at 20–30% of max dose and peak at depth (spread-out Bragg peak; dose in CGE); heavy ions — high LET, little oxygen dependence; somnolence syndrome 4–8 weeks after cranial RT; kidney shielding during TBI reduces nephropathy; surgery — core-needle biopsy of osteosarcoma 94% accurate; preoperative α-blockade with high-salt, high-fluid diet for PCC; ultrasound-guided CVL insertion; most CVL removals due to infection.
+Q: Why is intrathecal methotrexate dosed by age rather than body surface area?
+* CSF volume reaches near-adult size by about age 3, so BSA dosing would overdose older children's CSF and underdose infants'
+- Age dosing is cheaper
+- BSA cannot be calculated in infants
+- Methotrexate is not distributed in CSF
+- Age dosing allows a higher total dose
+E: Age-based IT dosing gives more consistent CSF exposure and less neurotoxicity.
+Q: How do KRAS G12C inhibitors such as sotorasib work?
+* They covalently bind the mutant cysteine and lock KRAS in its inactive GDP-bound state
+- They block farnesylation
+- They inhibit MEK
+- They degrade wild-type KRAS
+- They activate GAP proteins
+E: Wild-type KRAS is spared. G12C is rare in pediatric tumours.
+Q: How often does HDMTX cause nephrotoxicity despite hydration and alkalinisation?
+* In almost 2% of infusions
+- In 50%
+- Never
+- In about 20%
+- Only with doses below 1 g/m²
+E: Delayed clearance is treated with high-dose leucovorin, more hydration and glucarpidase.
+Q: How does proton dose deposition differ from photon dose deposition?
+* Protons enter at about 20–30% of the maximal dose and deposit most of it at a set depth (Bragg peak), with little exit dose
+- Protons deposit maximal dose at the skin
+- Protons have a larger exit dose
+- Protons and photons are identical
+- Protons only treat superficial tumours
+E: Spreading the Bragg peak (SOBP) covers the target. Proton dose is expressed in cobalt gray equivalents.
+Q: When does post-cranial-RT somnolence syndrome typically occur?
+* About 4–8 weeks after irradiation
+- During the first fraction
+- After 5 years
+- Within 24 hours
+- Only after spinal RT
+E: Somnolence, anorexia and low-grade fever from transient demyelination are usually self-limited.
+Q: How often were dyslipidaemia and diabetes found in HSCT survivors in Pizzo's cited cohort?
+* Dyslipidaemia 18% and diabetes 7%
+- Both under 1%
+- Dyslipidaemia 70% and diabetes 50%
+- Neither is increased
+- Diabetes 30% and dyslipidaemia 2%
+E: Metabolic syndrome risk (TBI, abdominal RT, steroids) needs lifelong screening.
