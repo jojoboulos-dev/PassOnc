@@ -1,5 +1,20 @@
 @T lch | Histiocytic disorders | Langerhans cell histiocytosis | easy | Lanzkowsky ch. 15
 R: LCH is a clonal myeloid neoplasm driven by MAPK activation (BRAF V600E in ~50–60%, MAP2K1 in many others); the stage of myeloid differentiation at which the mutation arises determines extent (high-risk disease from marrow progenitors). Incidence 2–10/million <15 y, peak 1–4 y, M>F. Histology: bean-shaped folded nuclei, eosinophils, giant cells; CD1a+ and CD207 (langerin)+ (Birbeck granules); BRAF V600E by PCR or VE-1 IHC. Presentations: bone (skull punched-out lytic lesions, vertebra plana, jaw "floating teeth"), skin (seborrhoeic-like scaly papules, commonest), lungs (cysts/nodules, pneumothorax; adult smokers), liver (hypoalbuminaemia, sclerosing cholangitis), marrow/spleen, pituitary (DI 5–35%, most common endocrinopathy; thick stalk >2.5 mm, loss of posterior bright spot), GH deficiency. "CNS-risk" lesions: mastoid, orbit, sphenoid, temporal bones — risk of DI and neurodegeneration (LCH-ND ~5%; pons, cerebellum, basal ganglia; BRAF V600E microglia-like cells). Risk organs: haematopoietic system, liver, spleen. Work-up: skeletal survey, CBC, LFTs, urine osmolality. Treatment (LCH-III): vinblastine + prednisone; 12 months better than 6 months (fewer reactivations) for multisystem low risk; methotrexate and etoposide add nothing; cytarabine/cladribine/clofarabine for refractory; BRAF/MEK inhibitors effective but relapse after stopping. Single bone lesion: curettage/biopsy (complete excision not needed) ± intralesional steroid.
+N: LCH: 2–10 per million children/year, peak 1–4 years, M:F about 1.5:1; commoner in Hispanic children; isolated pulmonary LCH is an adult smokers' disease (>90%).
+N: A myeloid neoplasm: activating MAPK mutations in almost all — BRAF V600E 50–60%, MAP2K1 next, also ARAF and other BRAF variants; V600E in circulating cells and progenitors marks high-risk/refractory disease and LCH-neurodegeneration.
+N: Diagnosis: CD1a and CD207 (langerin) positive cells (Birbeck granules on EM, historically), S100+, with eosinophils and giant cells; CD207 may be dim/absent in marrow, liver and brain; VE-1 IHC or PCR for BRAF V600E.
+N: Historical names: eosinophilic granuloma (single bone), Hand–Schüller–Christian (skull lesions, DI, exophthalmos), Letterer–Siwe (disseminated infant disease).
+N: Risk organs: liver, spleen, haematopoietic system (lung no longer a risk organ). ~50% single system; ~15% of multisystem patients are high risk.
+N: CNS-risk lesions: skull base sites — orbit, mastoid, temporal bone, sphenoid, clivus, sinuses — predict DI and neurodegeneration; even solitary, these get systemic therapy.
+N: Bone: punched-out skull lesions with bevelled edges, vertebra plana, mandible ("floating teeth"), pathological fractures.
+N: Skin: seborrhoeic-like scalp rash, intertriginous erosions, petechial papules; congenital self-healing (Hashimoto–Pritzker) may resolve in ~50% but needs full staging and follow-up.
+N: Liver: hypoalbuminaemia (<2.5 g/dL), hyperbilirubinaemia; sclerosing cholangitis may need transplant.
+N: DI in 5–35% (most within 4 years): thickened pituitary stalk (>2.5–3 mm) and loss of posterior bright spot on MRI; DI rarely reverses; 50–60% later develop anterior pituitary deficiency (GH deficiency commonest).
+N: LCH-neurodegeneration (~5%): years after systemic disease; ataxia, dysarthria, behaviour change; MRI T2 changes in pons, cerebellar dentate nuclei, basal ganglia; driven by BRAF V600E microglia-like cells.
+N: Work-up: CBC, LFTs, albumin, coagulation, skeletal survey/PET-CT, chest X-ray (HRCT if abnormal), urine osmolality, and MRI brain for CNS-risk or neurological signs.
+N: Treatment: single bone — curettage, intralesional steroid, or observation; multifocal/multisystem — vinblastine 6 mg/m² weekly + prednisone 40 mg/m²/day for 6 weeks (repeat for poor response), then maintenance pulses (+6-MP for high risk) to 12 months total (LCH-III: 12 months reduced reactivation vs 6; methotrexate added nothing).
+N: Refractory/relapsed: cytarabine, cladribine (2-CdA), clofarabine, cladribine + cytarabine for risk-organ refractory disease (high toxicity); BRAF inhibitors (dabrafenib, vemurafenib) and MEK inhibitors (trametinib, cobimetinib) induce high responses but relapse is common on stopping.
+N: Prognosis: low-risk LCH almost never fatal but reactivates in ~30–50%; risk-organ disease failing to respond by 6–12 weeks carries the highest mortality.
 Q: Which immunohistochemical markers define Langerhans cell histiocytosis?
 * CD1a and CD207 (langerin)
 - CD68 and CD163 only
@@ -73,6 +88,10 @@ E: Prolonged therapy reduced recurrences.
 
 @T other-histio | Histiocytic disorders | Juvenile xanthogranuloma, Rosai–Dorfman and Erdheim–Chester disease | easy | Lanzkowsky ch. 15
 R: JXG: cutaneous yellow nodules of CD163+, CD1a− histiocytes; MAPK-driven; often involute spontaneously; systemic JXG treated with vinblastine/prednisone, clofarabine or targeted therapy; association with NF1 and JMML. Rosai–Dorfman (sinus histiocytosis with massive lymphadenopathy): young boys, massive painless cervical nodes; S100+, CD1a−, CD163+ histiocytes with emperipolesis. Erdheim–Chester: adults; xanthomatous histiocytes in retroperitoneum ("hairy kidney"), bilateral long bone sclerosis, BRAF V600E.
+N: JXG: CD163+, CD68+, factor XIIIa+, CD1a−, CD207−; Touton giant cells; MAPK and CSF1R mutations; associated with NF1 (and JMML triad: NF1 + JXG → JMML risk); ocular JXG (iris) causes hyphaema/glaucoma; skin lesions involute.
+N: Erdheim–Chester disease (mainly adults): xanthomatous foamy histiocytes, bilateral symmetrical long-bone osteosclerosis, "hairy kidney" perirenal infiltration, coated aorta, DI; BRAF V600E in ~50%; vemurafenib FDA approved; interferon-α, cobimetinib.
+N: Rosai–Dorfman disease (sinus histiocytosis with massive lymphadenopathy): massive painless bilateral cervical nodes, fever, high ESR, hypergammaglobulinaemia; S100+, CD163+, CD1a−; emperipolesis; often self-limited; steroids, clofarabine or MEK inhibitors for systemic disease; associations with ALPS and IgG4 disease (and SLC29A3 H syndrome).
+N: Histiocytic and dendritic cell sarcomas: CD68, CD163, lysozyme (histiocytic) or CD1a/CD21/CD35 (dendritic); treat as haematological malignancy (lymphoma-type regimens), allogeneic HSCT for marrow disease; survival 30–50%.
 Q: Emperipolesis (lymphocytes within histiocyte cytoplasm) is characteristic of:
 * Rosai–Dorfman disease
 - LCH
@@ -97,6 +116,17 @@ E: ECD is mostly adult, with perirenal infiltration and symmetrical long-bone sc
 
 @T hlh | Histiocytic disorders | Haemophagocytic lymphohistiocytosis (HLH) | easy | Lanzkowsky ch. 15
 R: HLH is pathologic immune activation from defective cytotoxic lymphocyte function (primary/familial: PRF1, UNC13D, STX11, STXBP2; immunodeficiency syndromes: RAB27A Griscelli, LYST Chédiak–Higashi, SH2D1A/BIRC4 XLP) or secondary (EBV, other infections, malignancy, rheumatologic — MAS). HLH-2004 diagnosis: molecular diagnosis OR 5 of 8: fever; splenomegaly; cytopenias ≥2 lines; hypertriglyceridaemia (≥265 mg/dL) and/or hypofibrinogenaemia (≤150 mg/dL); haemophagocytosis; low/absent NK activity; ferritin ≥500 ng/mL (>3000 concerning, >10,000 highly suspicious); soluble CD25 ≥2400 U/mL. Perforin flow and CD107a degranulation assays screen for familial forms. Treatment (HLH-94): etoposide + dexamethasone (± cyclosporine, IT methotrexate for CNS); emapalumab (anti-IFN-γ) for refractory; ruxolitinib; anakinra for MAS; rituximab for EBV-HLH; HSCT for familial/persistent disease.
+N: HLH is a hyperinflammatory syndrome of uncontrolled CTL/NK activation with IFN-γ driven macrophage activation — not a clonal neoplasm.
+N: HLH-2004: molecular diagnosis OR 5 of 8 — fever; splenomegaly; cytopenias in ≥2 lines (Hb <9, platelets <100,000, ANC <1000); hypertriglyceridaemia (fasting ≥265 mg/dL) and/or hypofibrinogenaemia (≤150 mg/dL); haemophagocytosis; low/absent NK activity; ferritin ≥500; soluble CD25 (sIL-2R) ≥2400 U/mL (age-adjusted better).
+N: Ferritin >3000 is concerning and >10,000 highly suggestive (in children).
+N: Familial HLH genes: PRF1 (FHL2), UNC13D (FHL3), STX11 (FHL4), STXBP2 (FHL5); with albinism — RAB27A (Griscelli 2), LYST (Chédiak–Higashi); X-linked — SH2D1A (XLP1, EBV), XIAP/BIRC4 (XLP2, colitis).
+N: Screening: perforin flow (absent → PRF1), CD107a degranulation (impaired → UNC13D, STXBP2, RAB27A, LYST), SAP and XIAP flow.
+N: Clinical: fever, hepatosplenomegaly, cytopenias, liver dysfunction, coagulopathy, rash, CNS (irritability, seizures, CSF pleocytosis/protein) in ~20–30%.
+N: HLH-94: etoposide 150 mg/m² twice weekly for 2 weeks then weekly + dexamethasone 10 mg/m² tapering over 8 weeks; IT methotrexate/hydrocortisone for CNS disease; adding early ciclosporin (HLH-2004) did not help.
+N: Emapalumab (anti-IFN-γ) approved for refractory/recurrent primary HLH; ruxolitinib (JAK1/2) and alemtuzumab used as salvage; anakinra for MAS.
+N: Untreated familial HLH median survival ~2 months; HSCT (reduced-intensity conditioning improves survival but mixed chimerism) is curative; screen related donors.
+N: Secondary HLH: EBV (add rituximab), other infections, malignancy (lymphoma, especially T/NK, ALCL), rheumatic disease (MAS in systemic JIA — steroids, ciclosporin, anakinra).
+N: Macrophage activation syndrome: relatively falling counts and ESR (fibrinogen consumption) in a febrile sJIA patient are early clues.
 Q: Which of the following is one of the eight HLH-2004 diagnostic criteria?
 * Ferritin ≥500 ng/mL
 - Lymphadenopathy
