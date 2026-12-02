@@ -56,3 +56,8 @@ EOF
 ## Disclaimer
 
 PassOnc is a study aid, not a clinical reference. All questions and summaries are paraphrased from the source textbooks for self-assessment. Check doses and protocols against current trial documents and your institution's guidance.
+
+
+## Hematology section
+
+A separate hematology bank (Heme switch in the header) is built from Lanzkowsky's hematology chapters. Its bank files live in `source/bank/heme/`; files directly in `source/bank/` are oncology. Progress is stored per question using a stable hash of topic and stem, so adding questions never scrambles saved progress. `data_v1.json` is kept only to migrate progress saved by the first version of the app.

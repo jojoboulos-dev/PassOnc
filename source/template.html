@@ -107,6 +107,10 @@ select.num{padding:10px;border-radius:10px;border:1px solid var(--line);backgrou
 .pill{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--surface-2);font-size:13px;margin:0 6px 6px 0}
 footer{color:var(--muted);font-size:13px;margin:40px 0 0;text-align:center}
 .hidden{display:none!important}
+.subjsw{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;background:var(--surface)}
+.subjsw button{border:0;background:none;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--muted)}
+.subjsw button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.subjsw button.on{color:#0d1413}}
 kbd{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:var(--surface-2)}
 .sources li{margin:0 0 8px}
 .notes{margin:12px 0 0;padding-left:20px}.notes li{margin:0 0 8px;font-size:15px}
@@ -115,8 +119,9 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--bra
 </head>
 <body>
 <header class="top"><div class="bar">
-  <button class="logo" onclick="go('home')" aria-label="PassOnc home">Pass<b>Onc</b></button>
+  <button class="logo" onclick="go('home')" aria-label="Home">Pass<b id="logoSub">Onc</b></button>
   <div class="spacer"></div>
+  <div class="subjsw" id="subjSw" role="tablist" aria-label="Subject"><button data-s="onc" onclick="setSubj('onc')">Onc</button><button data-s="heme" onclick="setSubj('heme')">Heme</button></div>
   <button class="iconbtn" onclick="go('about')">About</button>
 </div></header>
 <main class="wrap" id="app"></main>
@@ -126,15 +131,23 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--bra
 "use strict";
 const BANK = JSON.parse(document.getElementById('bank').textContent);
 const T = {}; BANK.topics.forEach(t => { t.qs = []; T[t.id] = t; });
-BANK.questions.forEach((q, i) => { q.id = i; T[q.t].qs.push(q); });
+BANK.questions.forEach(q => { q.id = q.k; T[q.t].qs.push(q); });
 const LS = 'passonc.v1';
-let store = { ans: {}, level: 'easy', sel: [] };
-try { const s = JSON.parse(localStorage.getItem(LS) || 'null'); if (s) store = Object.assign(store, s); } catch (e) {}
+let store = { ans: {}, level: 'easy', sel: [], subj: 'onc', v: 2 };
+try { const s = JSON.parse(localStorage.getItem(LS) || 'null'); if (s) {
+  if (!s.v) { const a = {}; Object.entries(s.ans || {}).forEach(([i, v]) => { const k = (BANK.legacy || [])[+i]; if (k) a[k] = v; }); s.ans = a; s.v = 2; s.subj = 'onc'; }
+  store = Object.assign(store, s); } } catch (e) {}
+const SUBJ = { onc: { name: 'Oncology', logo: 'Onc', title: 'Pediatric oncology, one small topic at a time.' }, heme: { name: 'Hematology', logo: 'Heme', title: 'Pediatric hematology, one small topic at a time.' } };
+function levelsOf(subj) { return ['easy', 'hard'].filter(l => BANK.topics.some(t => t.subj === subj && t.level === l)); }
+function fixLevel() { const ls = levelsOf(store.subj); if (store.level !== 'both' && !ls.includes(store.level)) store.level = ls[0] || 'easy'; if (store.level === 'both' && ls.length < 2) store.level = ls[0] || 'easy'; }
+fixLevel();
+function setSubj(x) { if (store.subj === x) return; store.subj = x; store.sel = []; fixLevel(); save(); paintHeader(); session = null; home(); window.scrollTo(0, 0); }
+function paintHeader() { $('#logoSub').textContent = SUBJ[store.subj].logo; document.querySelectorAll('#subjSw button').forEach(b => b.classList.toggle('on', b.dataset.s === store.subj)); document.title = 'Pass' + SUBJ[store.subj].logo + ' — Pediatric ' + SUBJ[store.subj].name + ' Question Bank'; }
 function save() { try { localStorage.setItem(LS, JSON.stringify(store)); } catch (e) {} }
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function topicsFor(level) { return BANK.topics.filter(t => level === 'both' || t.level === level); }
+function topicsFor(level) { return BANK.topics.filter(t => t.subj === store.subj && (level === 'both' || t.level === level)); }
 function groups(level) {
   const g = {}; topicsFor(level).forEach(t => { (g[t.group] = g[t.group] || []).push(t); });
   return Object.entries(g);
@@ -157,15 +170,18 @@ function home() {
   setActions('');
   const lv = store.level;
   const tq = topicsFor(lv).reduce((s, t) => s + t.qs.length, 0);
+  const allT = topicsFor('both'), allQ = allT.flatMap(t => t.qs);
   let seen = 0, ok = 0, wrong = 0;
   topicsFor(lv).forEach(t => t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; a.c ? ok++ : wrong++; } }));
   $('#app').innerHTML = `
-  <h1>Pediatric oncology, one small topic at a time.</h1>
-  <p class="lead">${BANK.questions.length} five-option MCQs across ${BANK.topics.length} focused topics. Easy is built from <i>Lanzkowsky's Manual</i>; Hard is built from <i>Pizzo &amp; Poplack</i> and covers what Lanzkowsky doesn't.</p>
-  <div class="seg" role="tablist">
+  <h1>${SUBJ[store.subj].title}</h1>
+  ${store.subj === 'onc'
+    ? `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} focused topics. Easy is built from <i>Lanzkowsky's Manual</i>; Hard is built from <i>Pizzo &amp; Poplack</i> and covers what Lanzkowsky doesn't.</p>`
+    : `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} focused topics, built from the hematology chapters of <i>Lanzkowsky's Manual</i>. Progress here is kept separate from oncology.</p>`}
+  ${levelsOf(store.subj).length > 1 ? `<div class="seg" role="tablist">
     ${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy' : l === 'hard' ? 'Hard' : 'Both'}</button>`).join('')}
   </div>
-  <p class="hint" style="margin:0">${lv === 'easy' ? 'Easy: questions from Lanzkowsky\'s Manual (7th ed.)' : lv === 'hard' ? 'Hard: Pizzo &amp; Poplack (8th ed.) content beyond Lanzkowsky' : 'Both levels mixed'}</p>
+  <p class="hint" style="margin:0">${lv === 'easy' ? 'Easy: questions from Lanzkowsky\'s Manual (7th ed.)' : lv === 'hard' ? 'Hard: Pizzo &amp; Poplack (8th ed.) content beyond Lanzkowsky' : 'Both levels mixed'}</p>` : ''}
   <div class="stats">
     <div class="stat"><b>${tq}</b><span>questions in level</span></div>
     <div class="stat"><b>${seen ? Math.round(ok / seen * 100) + '%' : '—'}</b><span>accuracy (${seen} answered)</span></div>
@@ -226,15 +242,15 @@ function pick(mode) {
   };
   window.startStudy = () => runStudy([...sel]);
   $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'Questions mode' : 'Study mode'}</h1>
-   <p class="lead">${mode === 'quiz' ? 'Pick one or more topics, then start.' : 'Pick topics to study — you will see the summary, then each question.'} Level: <b>${lv === 'both' ? 'Both' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
-   <input class="search" id="q" placeholder="Search topics, e.g. retinoblastoma genetics" oninput="window._r(this.value)">
+   <p class="lead">${mode === 'quiz' ? 'Pick one or more topics, then start.' : 'Pick topics to study — you will see the summary, then each question.'} ${SUBJ[store.subj].name} · <b>${lv === 'both' ? 'Both levels' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
+   <input class="search" id="q" placeholder="${store.subj === 'onc' ? 'Search topics, e.g. retinoblastoma genetics' : 'Search topics, e.g. hereditary spherocytosis'}" oninput="window._r(this.value)">
    <div id="list"></div>`;
   window._r = render; render();
 }
 
 function startRandom() { runQuiz(shuffle(topicsFor(store.level).flatMap(t => t.qs)).slice(0, 20), 'Quick 20'); }
 function startMistakes() {
-  const pool = BANK.questions.filter(q => store.ans[q.id] && !store.ans[q.id].c && (store.level === 'both' || T[q.t].level === store.level));
+  const pool = topicsFor(store.level).flatMap(t => t.qs).filter(q => store.ans[q.id] && !store.ans[q.id].c);
   runQuiz(shuffle(pool), 'Mistakes');
 }
 
@@ -312,10 +328,10 @@ function revealStudy() {
 function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
 
 function notesHtml(t) { return t.notes && t.notes.length ? `<ul class="notes">${t.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''; }
-function resetProgress() { if (confirm('Reset all saved progress on this device?')) { store.ans = {}; save(); home(); } }
+function resetProgress() { if (confirm('Reset your ' + SUBJ[store.subj].name.toLowerCase() + ' progress on this device?')) { topicsFor('both').forEach(t => t.qs.forEach(q => delete store.ans[q.id])); save(); home(); } }
 
 function about() {
-  setActions(`<button class="btn full" onclick="home()">Back to PassOnc</button>`);
+  setActions(`<button class="btn full" onclick="home()">Back</button>`);
   $('#app').innerHTML = `<h1>About PassOnc</h1>
   <p>PassOnc is a question bank for pediatric oncology, organized into small topics (for example, <i>Genetics of retinoblastoma</i> rather than all of retinoblastoma).</p>
   <h2>Levels</h2>
@@ -323,7 +339,9 @@ function about() {
   <p><span class="lvl hard">HARD</span> Built from <i>Pizzo &amp; Poplack's Pediatric Oncology</i>, 8th ed. (Wolters Kluwer, 2020): molecular, trial-level and mechanistic detail beyond Lanzkowsky.</p>
   <p class="hint">Every question and summary was written for this app as paraphrase, not copied text. It's a study aid, not a clinical reference: check doses and protocols against current trial documents and your institution's guidance.</p>
   <h2>Counts</h2>
-  <p>${BANK.topics.filter(t => t.level === 'easy').length} easy topics · ${BANK.questions.filter(q => T[q.t].level === 'easy').length} easy questions<br>${BANK.topics.filter(t => t.level === 'hard').length} hard topics · ${BANK.questions.filter(q => T[q.t].level === 'hard').length} hard questions</p>
+  <p>${['onc', 'heme'].map(sj => { const ts = BANK.topics.filter(t => t.subj === sj); return `<b>${SUBJ[sj].name}:</b> ${ts.length} topics · ${ts.reduce((n, t) => n + t.qs.length, 0)} questions (${['easy', 'hard'].map(l => ts.filter(t => t.level === l).reduce((n, t) => n + t.qs.length, 0) + ' ' + l).join(', ')})`; }).join('<br>')}</p>
+  <h2>Hematology section</h2>
+  <p>The <b>Heme</b> switch at the top opens a separate hematology bank built from the hematology chapters of Lanzkowsky (anemias, marrow failure, hemoglobinopathies, white cells, platelets, coagulation, vascular anomalies, transfusion). It has its own topics, stats and progress.</p>
   <h2>Other good sources for pediatric oncology questions</h2>
   <ul class="sources">
    <li><b>ASPHO Board Review</b> and the ASPHO annual board-review course question sets</li>
@@ -343,6 +361,7 @@ document.addEventListener('keydown', e => {
   if (i >= 0 && !session.done) { const q = session.pool[session.i]; answer(q._ord[i]); }
   else if (e.key === 'Enter' && session.done) nextQ();
 });
+paintHeader();
 home();
 </script>
 </body>
