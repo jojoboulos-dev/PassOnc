@@ -1,0 +1,77 @@
+@T hz-gct-endo | Extracranial germ cell tumors | Pizzo gap-fill: GCT surgery and trials, endocrine tumours | hard | Pizzo ch. 29–30
+R: Pizzo second pass on GCT and endocrine tumours. After INT0098, COG revised its surgical guidelines for scrotal violation and gonadal staging. RPLND carries a 5–10% risk of retrograde ejaculation and should be done only in expert centres. The French TGM90 trial substituted carboplatin for cisplatin and did worse than the earlier cisplatin-based TGM85-89. The 1987 landmark PVB (cisplatin, vinblastine, bleomycin) study achieved CR in most men with metastatic testicular cancer. MaGIC pools pediatric and adult trial data (COG, NRG, MRC and others) to build pediatric risk models comparable to the IGCCC. AFP needs gestational-age-specific interpretation in infants.
+N: Pizzo endocrine: medullary thyroid cancer doesn't trap iodine (no ¹³¹I); FDG-PET of limited value in MTC follow-up; hereditary MTC needs lifelong genetic counselling; NETs express somatostatin receptors — ¹¹¹In-octreotide and now ⁶⁸Ga-DOTATATE PET; GEP-NET surgery by size/site/type; PI3K/mTOR, PTEN, MEN1, ATRX/DAXX, KIT alterations in pancreatic NET.
+N: Carney complex — primary pigmented nodular adrenocortical disease (PPNAD); adrenocortical tumours with isolated hemihypertrophy (BWS spectrum); pediatric Cushing disease usually microadenomas not seen on MRI (petrosal sinus sampling); TSH-secreting adenomas — high T4/T3 with non-suppressed TSH; parathyroid localisation — ultrasound, sestamibi SPECT, MRI, 4D-CT; hereditary PCC/PGL often multifocal and bilateral (EPAS1/HIF2A among genes); parasympathetic head-and-neck PGL — hearing loss, pulsatile tinnitus, neck mass, hoarseness.
+Q: What is the main risk of retroperitoneal lymph node dissection in boys with testicular GCT?
+* Retrograde ejaculation in 5–10%
+- Renal failure in 50%
+- Spinal cord infarction in 20%
+- Lymphoedema of both legs in most patients
+- Infertility from orchiectomy of the other testis
+E: Nerve-sparing RPLND should be done only in expert centres. Pediatric staging uses surgical guidelines revised after INT0098.
+Q: What did the French TGM90 trial show when carboplatin replaced cisplatin?
+* Inferior results compared with the earlier cisplatin-based TGM85-89
+- Equal outcomes with less toxicity
+- Superior outcomes
+- No patients relapsed
+- Lower hearing loss with better EFS
+E: This is why cisplatin stays standard in pediatric malignant GCT, and why carboplatin substitution (AGCT1531) is being tested only in low-risk groups.
+Q: Why can't metastatic medullary thyroid carcinoma be treated with radioiodine?
+* MTC arises from parafollicular C cells, which do not trap iodine
+- Radioiodine is too toxic in children
+- MTC is always localised
+- It secretes thyroglobulin that blocks iodine uptake
+- MTC is RAS-driven
+E: Hereditary MTC (RET, MEN2) is managed by prophylactic thyroidectomy timed to the RET codon. Vandetanib or selpercatinib treat advanced disease.
+Q: Which adrenocortical lesion is unique to Carney complex?
+* Primary pigmented nodular adrenocortical disease (PPNAD)
+- Adrenocortical carcinoma with TP53 R337H
+- Bilateral phaeochromocytoma
+- Adrenal neuroblastoma
+- Macronodular hyperplasia from GNAS
+E: Carney complex (PRKAR1A) also causes myxomas, spotty pigmentation and endocrine overactivity.
+Q: Which tracer class is used to image neuroendocrine tumours?
+* Somatostatin receptor analogues (¹¹¹In-octreotide, ⁶⁸Ga-DOTATATE PET)
+- ¹³¹I-sodium iodide
+- ¹⁸F-fluciclovine
+- ⁹⁹ᵐTc-sestamibi only
+- ¹²³I-ioflupane
+E: SSTR imaging also selects patients for peptide receptor radionuclide therapy (¹⁷⁷Lu-DOTATATE).
+@T hz-rb-rare | Retinoblastoma | Pizzo gap-fill: RB biology and vision outcomes; rare carcinomas | hard | Pizzo ch. 32–33
+R: Pizzo second pass on retinoblastoma and rare tumours. Hypophosphorylated RB binds E2F1, masks its transactivation domain and recruits histone deacetylase. CDK phosphorylation releases E2F, and phosphatases reset RB at the end of the cycle. Intraocular retinoblastoma has a >90% control and cure rate, which falls to <80% with extraocular extension. Bilateral macular tumours cause legal blindness in ~40%. Final vision after IAC is not yet known, and fluoroscopy during IAC has caused cataracts. Aqueous humour contains tumour cfDNA ("liquid biopsy") that can be used for genetic analysis. The oncolytic adenovirus VCN-01 targets the RB pathway, and the RIVERBOAT consortium studies visual outcomes.
+N: Pizzo rare tumours: NPC types I (keratinising SCC), II (non-keratinising) and III (undifferentiated, EBV-associated, clonal EBV DNA, high EBV IgA/IgG) — endemic types II/III; NUT midline carcinoma responded to BET inhibitor OTX015 (3 of 4 patients), International NMC Registry; mucoepidermoid carcinoma MAML2 rearrangement (EGFR pathway); KRAS testing predicts EGFR-therapy response in colorectal cancer; SCCOHT (SMARCA4) overexpresses EZH2; neurocutaneous melanosis — leptomeningeal melanoma in 64%, only 18% long-term survivors; breast sarcomas in youth mostly phyllodes (85%); ~70% of young cervicovaginal adenocarcinomas are clear-cell (in utero DES exposure); cervical SCC rises through adolescence (HPV 16/18).
+Q: What is the cure/control rate of intraocular-confined RB, compared with extraocular extension?
+* Over 90% versus under 80% at best
+- About 50% versus 10%
+- 100% versus 95%
+- About 70% versus 70%
+- Under 50% versus over 90%
+E: Extraocular extension needs intensive multimodal therapy, including high-dose chemotherapy with stem-cell rescue for metastatic disease.
+Q: What is the significance of aqueous humour sampling in retinoblastoma?
+* It contains tumour-derived cfDNA that allows genetic analysis without enucleation
+- It measures intraocular pressure only
+- It is used to give intravitreal chemotherapy
+- It detects bacterial endophthalmitis
+- It always spreads tumour
+E: This "liquid biopsy" can identify RB1 mutations and prognostic markers (for example, 6p gain) in eyes treated conservatively.
+Q: Which BET bromodomain inhibitor produced responses in NUT midline carcinoma?
+* OTX015 (MK-8628)
+- Vorinostat only
+- Tazemetostat
+- Larotrectinib
+- Imatinib
+E: NUT carcinoma (BRD4–NUTM1) is aggressive. Pizzo reports responses in 3 of 4 patients.
+Q: What is the prognosis of neurocutaneous melanosis once leptomeningeal melanoma develops?
+* Poor: leptomeningeal melanoma occurs in 64% and only 18% survive long term
+- Excellent with surgery
+- Most regress spontaneously
+- About 90% survive
+- It does not progress
+E: Large congenital melanocytic naevi with CNS melanosis carry this risk. MRI screening is advised for children with large or multiple naevi.
+Q: Which NPC subtype is most strongly linked to EBV and endemic in high-risk regions?
+* Type III (undifferentiated)
+- Type I (keratinising SCC)
+- Adenoid cystic carcinoma
+- Mucoepidermoid carcinoma
+- Sinonasal undifferentiated carcinoma
+E: Pediatric NPC is mostly type II/III, EBV-positive (clonal EBV DNA), with high EBV IgA titres.

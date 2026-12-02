@@ -1,0 +1,70 @@
+@T hz-pharm | Principles of therapy | Pizzo gap-fill: chemotherapy pharmacology and pharmacogenetics | hard | Pizzo ch. 10
+R: Pizzo second pass on chemotherapy pharmacology. CYP3A accounts for the metabolism of nearly half of all drugs. CYP3A4/5 metabolise vinca alkaloids. About 70% of African Americans carry functional CYP3A5*1, whereas the commonest alleles in Caucasians are non-functional (*3, *6, *7), so vincristine clearance differs. Clinically relevant CYP polymorphisms include CYP2A6, 2B6, 2C9, 2C19 and 2D6. NUDT15 converts thioguanosine triphosphate (TGTP) to the inactive monophosphate. Patients heterozygous for both TPMT and NUDT15 tolerated lower mercaptopurine doses than single heterozygotes.
+N: Pizzo: dacarbazine is a prodrug activated by hepatic N-demethylation (mainly CYP1A2); MTX binds DHFR tightly so uptake is effectively unidirectional until DHFR is saturated; MTX leaves CSF by diffusion, bulk resorption and active transport — delayed with obstruction/hydrocephalus; nephrotoxins (aminoglycosides, vancomycin, cisplatin) delay MTX clearance; lumbar CSF levels exceed ventricular after LP dosing (Ommaya gives more uniform ventricular levels); imatinib inhibits mutant KIT (GIST).
+Q: Why is vincristine clearance often higher in African-American children?
+* About 70% carry the functional CYP3A5*1 allele
+- They lack CYP3A4
+- They have more P-glycoprotein deficiency
+- TPMT activity is higher
+- They have lower albumin
+E: Caucasians mostly carry non-functional CYP3A5 alleles (*3), which leads to higher vincristine exposure and more neuropathy.
+Q: What reaction does NUDT15 catalyse?
+* Conversion of TGTP to the inactive TGMP, preventing incorporation into DNA
+- Methylation of 6-MP to 6-MMP
+- Conversion of 6-MP to thioinosine monophosphate
+- Oxidation of 6-MP by xanthine oxidase
+- Glucuronidation of thioguanine
+E: Loss-of-function NUDT15 alleles (common in East Asian and Hispanic populations) raise active TGTP and cause myelosuppression.
+Q: Which enzyme mainly activates dacarbazine?
+* CYP1A2 (hepatic N-demethylation)
+- Aldehyde dehydrogenase
+- Carboxylesterase
+- Thymidine phosphorylase
+- Glutathione S-transferase
+E: Temozolomide, by contrast, converts spontaneously to the same active metabolite, MTIC, without needing hepatic activation.
+Q: After lumbar intrathecal methotrexate, how do lumbar and ventricular CSF levels compare?
+* Lumbar levels are higher than ventricular levels
+- Ventricular levels are higher
+- They are identical
+- MTX never reaches the ventricles
+- Ventricular levels exceed plasma levels
+E: Intraventricular (Ommaya) dosing gives more uniform distribution. CSF obstruction delays MTX clearance and raises neurotoxicity.
+@T hz-targeted-hsct-rt | Principles of therapy | Pizzo gap-fill: targeted pathways, HSCT indications and radiotherapy physics | hard | Pizzo ch. 12–14
+R: Pizzo second pass on targeted therapy, HSCT and radiotherapy. Apoptosis follows when BAX and BAK oligomerise and permeabilise the mitochondrial outer membrane (MOMP), releasing cytochrome C. Arsenic targets the PML moiety of PML–RARA, causing SUMOylation and proteasomal degradation, while ATRA targets RARA. Up to 90% of JMML carries a PTPN11, KRAS, NRAS, CBL or NF1 lesion, and MEK inhibition is under study (NCT03190915). Entrectinib is an ALK/ROS1 inhibitor developed for its NTRK cross-reactivity. The RACE for Children Act (FDARA 2017) requires pediatric studies of adult cancer drugs aimed at targets relevant to children. Hedgehog signalling runs from PTCH1 de-repression of SMO to GLI activation.
+N: Pizzo HSCT: infant KMT2A-r ALL — 29 of 44 transplanted in CR1, 3-year EFS 64%; relapse after autologous vs allogeneic HSCT 86% vs 23% (GVL); pre-HSCT MRD is the most important determinant in ALL; in relapsed AML before modern immunotherapy only ~30% of the 40% achieving CR survived HSCT; AAML03P1 showed MRD by flow predicted relapse in standard-risk patients; NPM1 and CEBPA mutations now favourable; plerixafor plus G-CSF for poor mobilisers; VZIG promptly after varicella exposure post-HSCT.
+N: Pizzo RT: spinal cord myelopathy risk ~0.03% at 45 Gy and ~5% at 59 Gy; focal brain necrosis typically 6–24 months post-RT; low-dose CBCT protocols for children; DVH target goal — >90% of prescription to the volume; heavy ions — higher LET/RBE and narrower Bragg peak; tomotherapy/VMAT deliver IMRT in arcs; proton therapy reaches deeper targets than electrons; radiosensitisers include ATM/ATR and WEE1 inhibitors.
+Q: How does arsenic trioxide act on PML–RARA?
+* It targets the PML moiety, triggering SUMOylation and proteasomal degradation
+- It binds the RARA ligand-binding domain
+- It inhibits FLT3
+- It blocks DNA methyltransferase
+- It activates caspase-8 via Fas
+E: ATRA targets RARA, so the two agents degrade the fusion protein through different moieties, which explains their synergy.
+Q: In the study comparing relapse after autologous versus allogeneic HSCT, what were the 5-year relapse probabilities?
+* 86% after autologous versus 23% after allogeneic, attributed to GVL
+- 23% versus 86%
+- Equal at 50%
+- 10% versus 5%
+- 60% versus 60%
+E: The graft-versus-leukaemia effect is the main reason allogeneic HSCT is preferred in leukaemia.
+Q: What is the estimated risk of radiation myelopathy at 59 Gy to the spinal cord?
+* About 5% (versus about 0.03% at 45 Gy)
+- About 50%
+- About 0.001%
+- About 25%
+- Zero below 70 Gy
+E: Classical teaching put myelopathy at ≥50 Gy, but newer data refine the dose–risk relationship.
+Q: What did the RACE for Children Act (FDARA 2017) change?
+* It requires pediatric investigation of new adult cancer drugs whose molecular targets are relevant to pediatric cancers
+- It banned off-label oncology drug use in children
+- It funded all pediatric trials publicly
+- It removed orphan drug exemptions for adults only
+- It mandated proton therapy coverage
+E: It closed the PREA orphan-drug loophole that let many adult cancer drugs avoid pediatric study.
+Q: When does focal radiation necrosis of the brain typically present?
+* 6–24 months after irradiation, within the high-dose volume
+- Within 2 weeks
+- After 10 years only
+- Only during treatment
+- At 3 months, in the low-dose volume
+E: It must be distinguished from progression using diffusion and perfusion MRI, MRS or PET.
