@@ -7,6 +7,7 @@ N: ALL CR2 indications: Ph+; marrow relapse <36 months from induction; T-lineage
 N: Non-malignant: SCID, WAS, CGD, familial HLH, X-linked hyper-IgM (CD40L), IPEX; sickle cell disease, thalassaemia; Fanconi, Shwachman–Diamond, dyskeratosis congenita (with failure/MDS); Kostmann failing G-CSF (≥10 μg/kg/day) or MDS; DBA steroid-unresponsive; CAMT; Chédiak–Higashi; LAD-I (CD11b/CD18 ≤1%); metabolic (ALD with early MRI changes, MLD, infantile Krabbe asymptomatic, Hurler); malignant infantile osteopetrosis; PNH failing complement blockade.
 N: Autologous indications: relapsed chemosensitive lymphoma; high-risk neuroblastoma; some brain tumours to avoid RT in infants; Ewing with lung-only metastases (Europe; controversial in North America).
 N: The role of HSCT after CAR-T: some data show relapse 14% with consolidative HSCT vs 50% without (benefit mainly in transplant-naive); early loss of B-cell aplasia (<6 months) and lack of NGS-MRD negativity predict relapse; up to 50% cured with tisagenlecleucel alone.
+N: Lanzkowsky second pass: dose–response is log-linear then plateaus — myeloablation with stem-cell rescue exploits the steep part; timing of HSCT in pediatric CML remains controversial.
 Q: What proportion of allogeneic HSCTs in patients under 20 years are performed for acute leukaemia?
 * 43%
 - 10%
@@ -75,6 +76,7 @@ N: PBSC: G-CSF 10 μg/kg/day mobilisation; >5 × 10⁶ CD34/kg engraft well, min
 N: Cord blood: high proliferative capacity, lower alloreactivity and GVHD, immediately available, no donor risk; drawbacks — limited cell dose, slow engraftment, no donor lymphocytes for later DLI, unknown genetic history.
 N: ABO mismatch in 25–30%; major (recipient anti-donor isohaemagglutinins, e.g., O recipient/A donor) → red cell depletion; minor (donor anti-recipient, e.g., A recipient/O donor) → plasma depletion. ABO mismatch is not a contraindication.
 N: Purging autologous PBSC did not improve outcome in a phase 3 neuroblastoma trial.
+N: Lanzkowsky second pass: HLA typing — serological, SSP/SSO PCR, sequencing to resolve ambiguity; NGS-based typing now routine; donor evaluation protects donor and recipient — PBSC donors checked for central-line and G-CSF contraindications; infectious markers (HIV, hepatitis, HTLV, syphilis, herpes viruses, West Nile/Zika/T. cruzi as required); post-transplant chimerism and donor-derived RBC antigens track engraftment; tumour purging of autologous PBSC is rarely done (no proven benefit).
 Q: HLA genes are located on:
 * The short arm of chromosome 6
 - The long arm of chromosome 6
@@ -165,6 +167,7 @@ N: CMV: weekly PCR surveillance to day 120; pre-emptive ganciclovir (foscarnet b
 N: Interstitial pneumonitis mortality ~40%; TMP-SMX has cut PJP to <2%.
 N: G-CSF is given after all cord blood and autologous transplants.
 N: Immune reconstitution: NK cells first, then T and B cells — functional recovery takes ≥1 year; penicillin prophylaxis for encapsulated organisms with cGVHD; vaccine responses poor during cGVHD.
+N: Lanzkowsky second pass: conditioning eradicates disease and provides immunosuppression for engraftment (varies by centre/protocol); pre-HSCT work-up includes growth, BSA, CBC, CMP, organ function; all recipients need a CVL; busulfan targeted to AUC ~900–1,500 µmol·min/L (or cumulative exposure); horse ATG 15 mg/kg/day ×3 in some regimens.
 Q: Neutrophil engraftment after HSCT is defined as:
 * The first of 3 consecutive days with ANC >500/μL
 - A single ANC >1000/μL
