@@ -1,5 +1,9 @@
 @T wt-epi | Renal tumors | Epidemiology of Wilms tumour | easy | Lanzkowsky ch. 24
 R: Wilms tumour (nephroblastoma) is the commonest childhood renal tumour, ~6% of childhood cancers. M:F 0.92:1 unilateral, 0.6:1 bilateral. 78% diagnosed at 1–5 y, peak 3–4 y; median age 44 months unilateral vs 32 months bilateral. Familial in 1%. Congenital anomalies in ~10% (up to 30%): GU anomalies (most), hemihypertrophy/overgrowth, aniridia, cardiovascular. Renal tumours in adolescents are mostly renal cell carcinoma. Synchronous bilateral Wilms ~5%.
+N: Wilms tumour (nephroblastoma) is ~5–6% of childhood cancers and >90% of pediatric renal tumours; ~7–8 per million under 15.
+N: Median age ~3–4 years (unilateral ~42 months; bilateral ~30 months; syndromic earlier); slightly commoner in girls and in children of African ancestry, less in East Asians.
+N: Bilateral (synchronous) in ~5–7%; familial ~1–2% (WT1, FAM/WTX, CTR9, REST, TRIM28, DIS3L2 in Perlman).
+N: Arises from persistent metanephric blastema; nephrogenic rests are precursors (found in ~1% of infant autopsies and ~40% of Wilms kidneys).
 Q: What is the median age at presentation of unilateral Wilms tumour?
 * 44 months
 - 12 months
@@ -24,6 +28,12 @@ E: Earlier onset reflects predisposition (WT1, 11p15 etc.), consistent with the 
 
 @T wt-syndromes | Renal tumors | Wilms tumour predisposition syndromes and screening | easy | Lanzkowsky ch. 24
 R: WAGR (11p13 deletion: WT1 + PAX6): Wilms, aniridia, GU malformations, developmental disorders; Wilms risk 45–57%; renal failure (FSGS) in 30–40% by 20 y. Denys–Drash (WT1 point mutation): ambiguous genitalia, diffuse mesangial sclerosis, early renal failure; risk >70%. Frasier (WT1 intron 9 splice): streak gonads, FSGS. Beckwith–Wiedemann (11p15.5 imprinted cluster IGF2, H19, CDKN1C, KCNQ1OT1; "WT2"): overgrowth, macroglossia, omphalocele, hemihypertrophy, ear pits, neonatal hypoglycaemia; Wilms risk ~5% (higher with IGF2 alterations); also hepatoblastoma, neuroblastoma, RMS, adrenocortical carcinoma. Others: Perlman (DIS3L2), mosaic variegated aneuploidy (BUB1B), Fanconi D1 (BRCA2), Simpson–Golabi–Behmel (GPC3). Screening: BWS — abdominal US every 3 months to 8 y plus AFP in infancy; WAGR/Denys–Drash — US every 3 months to 5 y. Sporadic aniridia → FISH for WT1 deletion; if intact, risk = population risk.
+N: WAGR (11p13 deletion incl. WT1 and PAX6): Wilms, aniridia, genitourinary anomalies, intellectual disability (obesity with BDNF deletion) — ~50% Wilms risk; also late renal failure.
+N: Denys–Drash (WT1 missense, exon 8/9): early nephrotic syndrome (diffuse mesangial sclerosis), 46,XY DSD/pseudohermaphroditism, >90% Wilms risk, intralobar rests; Frasier syndrome (WT1 intron 9 KTS splice): FSGS, gonadoblastoma, low Wilms risk.
+N: Beckwith–Wiedemann (11p15 imprinting: IC1 gain of methylation/paternal UPD — highest Wilms risk; IC2 loss of methylation — lowest Wilms risk but hepatoblastoma): macroglossia, omphalocele, hemihypertrophy, neonatal hypoglycaemia, organomegaly; overall ~5–10% embryonal tumours.
+N: Isolated hemihypertrophy (~3–5% risk), Perlman (DIS3L2, very high risk), Simpson–Golabi–Behmel (GPC3), trisomy 18, Bloom, Fanconi (BRCA2/PALB2 — Wilms with brain tumours), Li–Fraumeni, DICER1, Sotos, mosaic variegated aneuploidy.
+N: Screening (>1–5% risk): renal ultrasound every 3 months until age 7–8 (Lanzkowsky: until 8 years for BWS, with serum AFP every 3 months until 4 years for hepatoblastoma); WAGR and Denys–Drash 90% develop Wilms by age 4, 98% by 7.
+N: Screening detects smaller, lower-stage tumours that permit nephron-sparing surgery.
 Q: A child with WAGR syndrome has which approximate lifetime risk of Wilms tumour?
 * 45–57%
 - 5%
@@ -83,6 +93,12 @@ E: The imprinted 11p15.5 cluster (IGF2, H19, CDKN1C, KCNQ1OT1) is designated WT2
 
 @T wt-clin | Renal tumors | Presentation and diagnostic evaluation of Wilms tumour | easy | Lanzkowsky ch. 24
 R: Commonest presentation: asymptomatic abdominal mass; also pain (haemorrhage after trauma), hypertension, haematuria, fever. Polycythaemia (erythropoietin; male, older, low stage). Acquired von Willebrand disease in ~4% — check vWF antigen, ristocetin cofactor, FVIII before surgery. Pre-nephrectomy, define: functioning contralateral kidney; lung/liver metastases; tumour thrombus in renal vein/IVC (Doppler US, echo for right atrium). Chest CT for all. Bone scan and brain MRI only for CCSK and rhabdoid tumour.
+N: Asymptomatic abdominal mass found by a parent (~75–90%); smooth, firm, rarely crossing midline (vs neuroblastoma — irregular, crosses midline, calcified).
+N: Abdominal pain (~30%), haematuria (~15–25%), hypertension (~25%, renin), fever; acquired von Willebrand disease (~4–8%); varicocele or hepatomegaly from IVC/renal vein tumour thrombus; rupture with acute abdomen.
+N: Imaging: ultrasound with Doppler (IVC/renal vein thrombus), CT or MRI abdomen (contralateral kidney, liver), CT chest (lung metastases — commonest metastatic site, then liver); claw sign arising from kidney.
+N: Labs: CBC, renal function, urinalysis, calcium (rhabdoid tumour hypercalcaemia; CMN), coagulation (acquired VWD — check before surgery), LFTs.
+N: COG: upfront nephrectomy (no biopsy — biopsy upstages to stage III); SIOP: preoperative chemotherapy (vincristine + actinomycin 4 weeks) without biopsy in typical cases (age 6 months–6 years).
+N: Bone scan and brain MRI only for clear cell sarcoma (bone) and rhabdoid tumour (brain) respectively.
 Q: Which haemostatic abnormality occurs in about 4% of children with Wilms tumour?
 * Acquired von Willebrand disease
 - Factor IX deficiency
@@ -114,6 +130,11 @@ E: Doppler US/CT define the contralateral kidney, IVC thrombus and metastases; u
 
 @T wt-path | Renal tumors | Pathology of Wilms tumour, anaplasia and nephrogenic rests | easy | Lanzkowsky ch. 24
 R: Classic triphasic histology: blastema, epithelium (tubules), stroma. Favourable histology = no anaplasia. Anaplasia: nuclear enlargement, hyperchromasia, atypical (multipolar) mitoses; focal vs diffuse. Diffuse anaplasia if anaplasia in any extrarenal site (renal sinus vessels, extracapsular, nodes, metastases), in a random biopsy, with extreme nuclear unrest elsewhere, or in >1 slide unless all from one focus. Prognosis: FH > focal > diffuse. Nephrogenic rests: persistent embryonal tissue, precursor lesions without a pseudocapsule; nephroblastomatosis = multiple/diffuse rests (rind-like); manage with surveillance (MRI preferred), nephron-sparing surgery for growth, vincristine/dactinomycin may shrink them.
+N: Classic triphasic histology: blastemal, epithelial (tubules, glomeruloid structures) and stromal elements; WT1 positive.
+N: Anaplasia (unfavourable histology, ~5–10%, older children, TP53 mutation): nuclear enlargement ≥3×, hyperchromasia, atypical multipolar mitoses; focal (confined to defined foci within primary) vs diffuse (worse); marker of chemoresistance more than aggressiveness.
+N: Nephrogenic rests: perilobar (BWS, hemihypertrophy, peripheral, metachronous bilateral) vs intralobar (WAGR, Denys–Drash, central, earlier tumours); nephroblastomatosis (diffuse hyperplastic perilobar) is a precursor — treated with vincristine/actinomycin and close imaging.
+N: SIOP post-chemotherapy categories: completely necrotic (low risk), regressive/epithelial/stromal/mixed (intermediate), blastemal-type after chemotherapy and diffuse anaplasia (high risk).
+N: Distinguish from mesoblastic nephroma (infants <6 months), clear cell sarcoma (bone metastases), rhabdoid tumour (INI1 loss), RCC (TFE3), metanephric adenoma.
 Q: Classic Wilms tumour is described as "triphasic" because it contains:
 * Blastemal, epithelial and stromal elements
 - Small, medium and large cells
@@ -145,6 +166,12 @@ E: VA may shrink rests; growing lesions get nephron-sparing surgery.
 
 @T wt-stage | Renal tumors | COG staging of Wilms tumour | easy | Lanzkowsky ch. 24
 R: Stage I: limited to kidney, intact capsule, completely resected, no biopsy/rupture, no sinus vessel involvement, nodes negative. Stage II: completely resected but capsule penetration or vascular invasion beyond renal parenchyma (renal sinus vessels). Stage III: residual abdominal disease — positive regional nodes, peritoneal implants, gross residual or positive margins, any spillage (including biopsy), removal in >1 piece; tumours given preoperative chemo are stage III. Stage IV: haematogenous metastases (lung, liver, bone, brain) or nodes outside abdomen/pelvis. Stage V: bilateral. Lymph node sampling (hilar, para-aortic) is mandatory.
+N: COG stage I: confined to kidney, completely resected, capsule intact, no rupture/biopsy, renal sinus vessels uninvolved, margins negative.
+N: Stage II: extends beyond kidney (perirenal fat, renal sinus vessels) but completely resected, margins negative.
+N: Stage III (residual abdominal disease): positive abdominal/pelvic lymph nodes, positive margins, tumour spill (any pre- or intraoperative rupture), biopsy before removal, peritoneal implants, piecemeal removal, tumour thrombus transected.
+N: Stage IV: haematogenous metastases (lung, liver, bone, brain) or nodes beyond abdomen/pelvis.
+N: Stage V: bilateral at diagnosis — each kidney staged separately.
+N: Lymph node sampling is mandatory in COG (absent sampling → understaging and inadequate therapy).
 Q: A Wilms tumour was biopsied preoperatively, then completely resected with negative nodes. The COG local stage is:
 * Stage III
 - Stage I
@@ -176,6 +203,11 @@ E: Failure to sample nodes leads to understaging and undertreatment.
 
 @T wt-bio | Renal tumors | Molecular prognostic markers in favourable-histology Wilms (LOH 1p/16q, 1q gain) | easy | Lanzkowsky ch. 24
 R: Combined LOH at 1p and 16q (~5%) predicts inferior RFS/OS in FH Wilms; COG AREN0532/0533 augmented therapy (I–II: EE4A→DD4A; III–IV: DD4A→regimen M) improving EFS. 1q gain is one of the commonest cytogenetic findings and independently predicts poorer outcome (8-y EFS 77% vs 90%); it strongly predicted relapse in stage IV lung-only patients who omitted lung RT, and future studies will incorporate it.
+N: LOH at both 1p and 16q (~5%) adverse in FH Wilms: augmented therapy (DD4A for stage I/II, regimen M for III/IV) improved EFS in AREN0532/0533.
+N: 1q gain (~25–30% of FH Wilms) independently adverse (8-year EFS ~75% vs ~90%), being incorporated into newer COG risk stratification (AREN03B2 → current trials).
+N: TP53 mutation is linked to anaplasia; WT1 mutation (~10–20%) with CTNNB1 and rests; miRNA processing genes (DROSHA, DGCR8, DICER1), SIX1/2 (blastemal, adverse), MYCN.
+N: Very low risk FH Wilms: age <2 years, tumour <550 g, stage I, with negative nodes sampled — nephrectomy alone (EFS ~90%, OS ~100%); loss of 11p15 heterozygosity/WT1 status predicts relapse in this group.
+N: Rapid response of lung metastases at week 6 (AREN0533) allows omission of whole-lung RT in stage IV FH without LOH.
 Q: Combined loss of heterozygosity at which chromosomes is used to augment therapy in favourable-histology Wilms tumour?
 * 1p and 16q
 - 11p and 13q
@@ -200,6 +232,13 @@ E: LOH upgrades stage I–II FH from EE4A to DD4A.
 
 @T wt-tx | Renal tumors | Treatment of Wilms tumour (COG approach, radiotherapy, bilateral disease) | easy | Lanzkowsky ch. 24
 R: COG: upfront nephrectomy then therapy by stage/histology/LOH/age; SIOP: preoperative chemo (vincristine/dactinomycin ± doxorubicin) then surgery — identifies chemoresistant blastemal subtype. Very low risk: stage I FH, age <24 months, tumour <550 g, nodes sampled — nephrectomy alone. Stage I–II FH: EE4A (vincristine + dactinomycin), no RT. Stage III FH: DD4A + flank RT 10.8 Gy. Stage IV lung-only with CR at 6 weeks: DD4A without lung RT (EFS 79.5%, OS 96%); incomplete response or LOH: regimen M (+ cyclophosphamide/etoposide) + lung RT 12 Gy. Diffuse anaplasia II–IV: UH-1 (VCR/DOX/CTX/ETOP/CARBO), UH-2 adds irinotecan; stage IV DA EFS ~42%. RT within 10–14 days; flank 10.8 Gy (19.8 Gy diffuse anaplasia); whole abdomen 10.5 Gy for peritoneal seeding or diffuse spill; halve dactinomycin/doxorubicin within 6 weeks of RT; PJP prophylaxis with lung RT. Preoperative chemo indications: bilateral, IVC thrombus above hepatic veins, invasion of adjacent organs, excessive surgical morbidity — surgery by week 12; counted stage III. Bilateral (stage V): 3-drug chemo then nephron-sparing surgery by 12 weeks (AREN0534, EFS 84%); ESRD 11.5% vs 0.6%. Follow-up CXR and abdominal US every 3 months for 2 y.
+N: COG regimens: EE4A = vincristine + actinomycin-D (stage I/II FH ≥2 years or ≥550 g); DD4A = vincristine + actinomycin + doxorubicin (stage III/IV FH, or I/II with LOH); regimen M = DD4A + cyclophosphamide/etoposide (slow responders/LOH III–IV); UH-1/UH-2 (cyclophosphamide, carboplatin, etoposide, doxorubicin ± irinotecan) for diffuse anaplasia.
+N: Flank RT 10.8 Gy for stage III FH (whole abdomen for diffuse spill/peritoneal disease); whole-lung RT 12 Gy for lung metastases not in rapid CR; anaplasia stage I–III gets RT (doses ~19.8 Gy for diffuse anaplasia per protocol).
+N: Outcomes: FH stage I–II 4-year OS ~95–98%; stage III ~95%; stage IV ~90%; diffuse anaplasia stage IV ~40–50% (improved with UH-2 irinotecan).
+N: Bilateral (AREN0534): 3-drug pre-operative chemotherapy (VAD) for ≤12 weeks then bilateral nephron-sparing surgery; 4-year EFS ~82%; avoid upfront nephrectomy; risk of ESRD (higher in syndromes).
+N: Unilateral nephron-sparing surgery for syndromic children (WAGR, Denys–Drash, BWS) due to bilateral/metachronous risk.
+N: Late effects: renal impairment (higher in WT1 syndromes, bilateral), hypertension, doxorubicin cardiotoxicity (whole-lung RT adds risk), scoliosis/muscle hypoplasia after flank RT, infertility (abdominal RT/ovaries), second cancers; vincristine/actinomycin hepatotoxicity (SOS) especially in young infants — dose by weight under 1 year (and halve actinomycin under 1 year in COG).
+N: SIOP approach: pre-op chemo reduces rupture and allows histological response stratification; results comparable to COG.
 Q: Which patients with Wilms tumour may be treated with nephrectomy alone?
 * Stage I FH, age <24 months, tumour weight <550 g, with lymph nodes sampled
 - All stage I tumours
@@ -280,6 +319,10 @@ E: TMP-SMX or pentamidine is given during lung RT.
 
 @T wt-relapse | Renal tumors | Relapsed Wilms tumour | easy | Lanzkowsky ch. 24
 R: Standard-risk relapse: FH, stage I–II, treated with VA only, no RT → vincristine/doxorubicin/cyclophosphamide alternating with cyclophosphamide/etoposide: ~70% RFS, 80% OS. High-risk relapse: FH treated with 3 drugs ± RT → cyclophosphamide/etoposide alternating with carboplatin/etoposide (EFS 42%), ICE (82% response); HDSCT no clear benefit. Very high risk: ≥4 drugs, multiple relapses, or anaplastic → HDSCT may help; camptothecins; phase I/II. Local: whole-lung RT for pulmonary relapse; surgery ± RT for liver; excision + RT for tumour bed.
+N: ~10–15% of FH and ~50% of anaplastic Wilms relapse, mostly within 2 years; lungs commonest site, then tumour bed and liver.
+N: Prognosis after relapse depends on initial therapy: relapse after vincristine/actinomycin only (standard-risk relapse) — salvage ~70–80% with regimen I/ICE-based therapy ± RT; relapse after DD4A or with RT (high-risk relapse) — ~40–50% with alternating cyclophosphamide/etoposide and carboplatin/etoposide ± autologous HSCT; very high risk (anaplasia, blastemal) <10–20%.
+N: Resection of isolated pulmonary nodules plus chemotherapy and whole-lung RT is standard.
+N: Agents for relapse: irinotecan, topotecan, ICE, high-dose melphalan/carboplatin/etoposide with autologous rescue (no clear benefit over chemotherapy).
 Q: A child with stage I FH Wilms treated with vincristine and dactinomycin only relapses in the lungs. The expected post-relapse survival is about:
 * 80%
 - 20%
@@ -297,6 +340,11 @@ E: HDSCT may help very high-risk patients with chemosensitive disease; no benefi
 
 @T renal-other | Renal tumors | Non-Wilms renal tumours (CMN, CCSK, rhabdoid, RCC) | easy | Lanzkowsky ch. 24
 R: Congenital mesoblastic nephroma: commonest renal tumour in the first 3 months; classic type (EGFR ITD) vs cellular type (t(12;15) ETV6-NTRK3, like infantile fibrosarcoma); nephrectomy usually curative; larotrectinib for unresectable NTRK-fusion disease. Clear cell sarcoma of kidney: 3–5% of renal tumours, peak 3–5 y, M:F 2:1; BCOR ITD (80–90%) or YWHAE-NUTM2 t(10;17); metastases to bone (at diagnosis) and brain (commonest at relapse); 24 weeks VCR/DOX/CTX/ETOP + RT; EFS ~100% stage I, 29% stage IV. Malignant rhabdoid tumour: 2%, median age 1 y, SMARCB1/INI1 loss (22q), germline in some with synchronous ATRT; EFS ~25%. RCC: 5–6% of renal tumours <21 y; translocation RCC (TFE3, Xp11) commonest in children; surgery mainstay; stage IV <15%; axitinib + nivolumab trial.
+N: Congenital mesoblastic nephroma: commonest renal tumour under 3 months (median ~1 month); classic (infantile fibromatosis-like) vs cellular (ETV6–NTRK3 — same as infantile fibrosarcoma); polyhydramnios, hypertension, hypercalcaemia; nephrectomy alone cures most; larotrectinib for NTRK-fusion relapses.
+N: Clear cell sarcoma of the kidney (CCSK): ~3–5%, boys 2–4 years, bone metastases ("bone-metastasising renal tumour"), also brain; BCOR internal tandem duplication or YWHAE–NUTM2; late relapses; treat with regimen I (vincristine, doxorubicin, cyclophosphamide, etoposide) + RT; check bone scan and brain MRI.
+N: Malignant rhabdoid tumour of kidney: infants (<2 years), SMARCB1 (INI1) loss, hypercalcaemia (PTHrP), synchronous brain AT/RT, germline SMARCB1 in ~1/3; dismal (~20–30% survival); intensive multiagent chemotherapy + RT.
+N: Renal cell carcinoma: commonest renal malignancy in adolescents (exceeds Wilms after ~15 years); translocation (MiT family: TFE3 Xp11.2 or TFEB t(6;11)) predominates in children (prior chemotherapy association); haematuria, flank pain; nephrectomy with lymph node dissection; poor response to chemotherapy; immunotherapy/TKIs for metastatic.
+N: Other: renal medullary carcinoma (sickle cell trait, aggressive, SMARCB1 loss), cystic partially differentiated nephroblastoma and cystic nephroma (DICER1), metanephric adenoma (BRAF V600E), angiomyolipoma (TSC).
 Q: Cellular congenital mesoblastic nephroma carries which fusion?
 * ETV6-NTRK3 from t(12;15)
 - EWSR1-FLI1

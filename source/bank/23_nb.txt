@@ -1,5 +1,11 @@
 @T nb-epi | Neuroblastoma | Epidemiology and predisposition to neuroblastoma | easy | Lanzkowsky ch. 23
 R: Neuroblastoma arises from neural crest (adrenal medulla, sympathetic ganglia). Commonest extracranial solid tumour (6% of childhood cancers) and commonest malignancy in infants (10 per million). 50% <2 y, 75% <4 y, 90% <10 y; peak 2 y. In situ neuroblastoma in 1 in 259 infant autopsies (400-fold clinical incidence) — spontaneous regression is common. Familial in 1–2%: germline ALK (most) and PHOX2B mutations. Associations: Beckwith–Wiedemann, congenital central hypoventilation (Ondine curse, PHOX2B), ROHHAD, Costello, familial pheochromocytoma/paraganglioma, NF1, Noonan, Turner, Fanconi.
+N: Commonest extracranial solid tumour of childhood (~6–7% of cancers, ~15% of cancer deaths) and the commonest malignancy of infancy (~10 per million live births).
+N: Age: 50% under 2, 75% under 4, 90% under 10; median ~18 months.
+N: In situ neuroblastoma at autopsy in ~1 in 259 infants <3 months (~400× clinical incidence) — evidence for spontaneous regression; mass screening by urinary catecholamines (Japan, Quebec, Germany) increased detection without reducing mortality.
+N: Familial ~1–2%: germline ALK (activating, most familial cases) and PHOX2B (with Hirschsprung disease, congenital central hypoventilation syndrome — "neurocristopathy").
+N: Other associations: Beckwith–Wiedemann, Li–Fraumeni, NF1, Costello/Noonan (RAS), ROHHAD; low-penetrance GWAS loci (LIN28B, LMO1, BARD1).
+N: Familial cases are younger and may be bilateral/multifocal adrenal.
 Q: Neuroblastoma accounts for what proportion of childhood malignancies?
 * 6%
 - 1%
@@ -38,6 +44,10 @@ E: PHOX2B regulates autonomic nervous system development; mutations cause CCHS, 
 
 @T nb-path | Neuroblastoma | Pathology and INPC (Shimada) classification of neuroblastoma | easy | Lanzkowsky ch. 23
 R: Small round blue cell tumour; Homer Wright rosettes. INPC: ≥50% Schwannian stroma — ganglioneuroma and ganglioneuroblastoma intermixed (favourable), ganglioneuroblastoma nodular (favourable or unfavourable by nodule). <50% stroma (neuroblastoma) — graded undifferentiated / poorly differentiated / differentiating with mitosis–karyorrhexis index (MKI: low <2%, intermediate 2–4%, high >4%) and age. Undifferentiated = always unfavourable; high MKI = always unfavourable; >5 y = unfavourable for all neuroblastoma; <1.5 y poorly differentiated/differentiating with low or intermediate MKI = favourable.
+N: Small round blue cell tumour of neural crest origin (sympathoadrenal lineage); Homer Wright rosettes with neuropil; IHC: PHOX2B (most specific), synaptophysin, chromogranin, NSE, CD56, GD2; negative for CD99, desmin, CD45.
+N: Peripheral neuroblastic tumours: neuroblastoma (Schwannian stroma-poor), ganglioneuroblastoma intermixed (stroma-rich, favourable), ganglioneuroblastoma nodular (composite, prognosis by nodule), ganglioneuroma (stroma-dominant, benign).
+N: INPC (Shimada) favourable histology depends on age, differentiation grade and mitosis–karyorrhexis index (MKI): <1.5 years — poorly differentiated or differentiating with MKI low/intermediate; 1.5–5 years — differentiating with low MKI; >5 years — always unfavourable if stroma-poor.
+N: Undifferentiated histology or high MKI is unfavourable at any age.
 Q: In the INPC, which tumour is always classified as favourable histology?
 * Ganglioneuroblastoma, intermixed
 - Undifferentiated neuroblastoma
@@ -69,6 +79,12 @@ E: 18 months is used in INPC and current risk schemas; age is a continuous varia
 
 @T nb-clin | Neuroblastoma | Clinical presentation and paraneoplastic syndromes of neuroblastoma | easy | Lanzkowsky ch. 23
 R: Usually an adrenal mass; commonest presentation is an asymptomatic abdominal mass; 75% metastatic at diagnosis. Head/neck: Horner syndrome, heterochromia iridis, periorbital ecchymoses (raccoon eyes) from orbital metastases, proptosis. Paraspinal dumbbell tumours: cord compression. Hypertension usually renovascular rather than catecholamine-mediated. Kerner–Morrison syndrome: VIP secretion with intractable watery diarrhoea, hypokalaemia — favourable tumours, resolves after resection. OMAS (dancing eyes–dancing feet): opsoclonus, myoclonus, ataxia; immune-mediated (anti-Purkinje antibodies, lymphocytic infiltrate); occurs with low-stage, biologically favourable tumours; long-term neurodevelopmental deficits common. Treatment of OMAS: steroids, IVIG, rituximab.
+N: Primary sites: adrenal (~40%), abdominal paraspinal ganglia (~25%), thoracic (~15%, posterior mediastinum — better prognosis), pelvic, cervical (Horner syndrome).
+N: Metastases in ~50% at diagnosis: bone marrow, cortical bone (pain, limp, irritability), orbit ("raccoon eyes" — periorbital ecchymosis and proptosis), liver (stage MS hepatomegaly — respiratory compromise), skin ("blueberry muffin" bluish nodules in infants, blanch on rubbing due to catecholamine release).
+N: Hutchinson presentation: bone pain/limp from skeletal metastases; Pepper syndrome: massive hepatic infiltration in infants.
+N: Paraspinal dumbbell tumours through intervertebral foramina → cord compression (paraplegia, bladder/bowel dysfunction).
+N: Paraneoplastic: opsoclonus–myoclonus–ataxia ("dancing eyes, dancing feet", 2–3% — usually low-stage favourable tumours, immune-mediated; long-term neurocognitive deficits; treat with ACTH/steroids, IVIG, rituximab, cyclophosphamide) and VIP secretion (Kerner–Morrison: watery diarrhoea, hypokalaemia, achlorhydria — resolves after resection).
+N: Hypertension from catecholamines or renal artery compression; constitutional symptoms (fever, weight loss) with metastatic disease; anaemia from marrow infiltration.
 Q: Periorbital ecchymoses ("raccoon eyes") in neuroblastoma result from:
 * Orbital (retro-orbital bone) metastases
 - Thrombocytopenia alone
@@ -121,6 +137,13 @@ E: Involvement of the cervical sympathetic chain causes ptosis, miosis, anhidros
 
 @T nb-dx | Neuroblastoma | Diagnosis and staging (INRGSS, IDRFs, MIBG) of neuroblastoma | easy | Lanzkowsky ch. 23
 R: Diagnosis: characteristic histology, or tumour cells in marrow plus raised urinary catecholamines (HVA, VMA). Catecholamines are no longer used in response criteria. MRI preferred (paraspinal/intraforaminal, neck). ¹²³I-MIBG detects bone and soft tissue disease (~90% avid); FDG-PET for non-avid. Bilateral marrow aspirates and trephines. INRGSS (pre-treatment, imaging-based): L1 — localised without image-defined risk factors (IDRF); L2 — locoregional with ≥1 IDRF; M — distant metastases; MS — <18 months with metastases confined to skin, liver and/or marrow (<10%). INSS (surgical): stage 4S was <12 months. IDRFs include vessel encasement (carotid, aorta, SMA, coeliac, renal pedicle), tracheal compression, dumbbell intraspinal extension, base of skull, infiltration of adjacent organs.
+N: Diagnosis: tumour histology, OR marrow aspirate/biopsy with tumour cells plus raised urinary catecholamine metabolites (HVA and/or VMA >2× upper limit/creatinine) — raised in ~90%.
+N: Work-up: CT/MRI primary (MRI for paraspinal/intraspinal), 123I-MIBG scan (~90% avid; FDG-PET if MIBG non-avid), bilateral bone marrow aspirates and trephines, urine HVA/VMA, LDH and ferritin, tumour biology (MYCN FISH, ploidy, 1p/11q, ALK).
+N: INRGSS (pre-treatment, imaging-defined): L1 localised without image-defined risk factors (IDRFs); L2 localised with ≥1 IDRF; M distant metastases; MS metastatic <18 months with L1/L2 primary and metastases confined to skin, liver and marrow (<10%).
+N: IDRFs: encasement of major vessels (aorta, coeliac, SMA, renal pedicle), airway compression, skull base/cervical extension, intraspinal extension >1/3 of canal, infiltration of adjacent organs, crossing compartments (thoracoabdominal).
+N: INSS (post-surgical): 1 complete excision; 2A incomplete excision, nodes negative; 2B ipsilateral nodes positive; 3 unresectable crossing midline or contralateral nodes; 4 distant; 4S <1 year, localised primary (1/2) with skin, liver, marrow <10% (no MIBG-avid bone).
+N: Response assessment (revised INRC 2017) integrates primary, soft-tissue/bone metastases (MIBG Curie score) and marrow; catecholamines no longer used for response.
+N: Curie score (MIBG) after induction >2 predicts poor EFS in high-risk disease.
 Q: In the INRG staging system, a locoregional tumour with one or more image-defined risk factors is stage:
 * L2
 - L1
@@ -173,6 +196,13 @@ E: Raised HVA/VMA with marrow tumour cells can establish the diagnosis; they are
 
 @T nb-bio | Neuroblastoma | Biologic prognostic factors in neuroblastoma (MYCN, ploidy, SCA) | easy | Lanzkowsky ch. 23
 R: Prognostic factors: histology (INPC, MKI), age (<18 vs ≥18 months), stage, MYCN amplification, DNA index, segmental chromosomal aberrations. MYCN amplification occurs in ~20% of primary tumours, correlates with advanced stage and treatment failure, and makes L2, M or MS high risk regardless of age. Hyperdiploidy (DI >1) is favourable, but only significant in infants (<12 months). SCAs — 1p LOH, 11q LOH, 17q gain — increase recurrence risk; 11q loss patients appear at increased relapse risk.
+N: MYCN amplification (>4-fold or >10 copies; ~20–25% overall, ~40% of high-risk): strongest adverse biological marker — high-risk regardless of age/stage (except L1 resected in some protocols).
+N: Ploidy: hyperdiploid (DNA index >1) favourable in infants <18 months; diploid adverse; loses significance over ~2 years.
+N: Segmental chromosome aberrations (11q loss, 1p loss/LOH, 17q gain) adverse; whole-chromosome gains favourable; 11q loss is commonest in MYCN-non-amplified high-risk tumours.
+N: ALK mutations (F1174L, R1275Q, F1245) in ~10% sporadic (≈14% of high-risk); targeted by crizotinib and lorlatinib (lorlatinib now being added to frontline high-risk therapy — update).
+N: Telomere maintenance (TERT rearrangement, ATRX loss, MYCN) defines ultra-high-risk biology; ATRX loss in older children/adolescents — indolent but chemoresistant.
+N: Age at diagnosis: <18 months favourable (INRG cutoff moved from 12 to 18 months for stage 4 non-MYCN-amplified with favourable biology).
+N: High LDH (>1500), high ferritin (>120 ng/mL), high NSE are adverse.
 Q: MYCN amplification is found in approximately what proportion of primary neuroblastomas?
 * 20%
 - 5%
@@ -204,6 +234,13 @@ E: MYCN amplification makes L2, M or MS disease high risk regardless of age.
 
 @T nb-lowint | Neuroblastoma | Treatment of low- and intermediate-risk neuroblastoma and stage MS | easy | Lanzkowsky ch. 23
 R: Low risk: surgery alone is the mainstay (CCG3881, P9641); residual tumour does not affect prognosis if biology favourable. ANBL00P2: infants <6 months with small adrenal masses (<16 mL) can be observed — most regress. Chemo for tumours not safely resectable or with life-threatening symptoms. Intermediate risk: moderate-dose carboplatin, etoposide, cyclophosphamide, doxorubicin (2–8 cycles). ANBL0531: response target reduced from VGPR (≥90%) to PR (≥50%); toddlers 12–18 months with stage 4, favourable biology (FH, MYCN-NA, hyperdiploid) did well with intermediate therapy; "best safe resection" preferred. Stage MS: EFS >85%, OS >90%; spontaneous regression; treat only for life-threatening complications (massive hepatomegaly with respiratory compromise, especially <2 months) with chemo; low-dose hepatic RT if chemo fails. RT has very limited role outside high risk.
+N: Low risk: L1/INSS 1 (non-MYCN) — surgery alone, EFS >90%; OS ~98%; chemotherapy only for symptomatic residual/relapse.
+N: Small adrenal masses in infants <6 months (<3.1 cm solid, <5 cm cystic): observation alone with serial imaging and catecholamines — most regress (COG ANBL00P2; ~80% avoided surgery).
+N: MS/4S: spontaneous regression is common — observation unless symptomatic (hepatomegaly with respiratory compromise, IVC/renal compression, DIC, very young <2 months); then low-dose chemotherapy (carboplatin/etoposide or cyclophosphamide) or low-dose liver RT (4.5 Gy); MYCN-amplified MS is high risk.
+N: Intermediate risk (COG ANBL0531): carboplatin, etoposide, cyclophosphamide, doxorubicin for 2–8 cycles by biology and response; partial response (≥50%) instead of VGPR as endpoint; OS >95%; SCA (1p/11q LOH) → longer therapy.
+N: Surgery: incomplete resection is acceptable in non-high-risk disease — avoid mutilating resection (nephrectomy, vascular injury).
+N: Radiotherapy rarely needed in non-high-risk disease (only life-threatening symptoms not responding to chemotherapy).
+N: OMA patients usually have favourable-risk tumours but need immunotherapy for the neurological syndrome.
 Q: For an infant under 6 months with a small (<16 mL) isolated adrenal mass suspected to be neuroblastoma, COG ANBL00P2 supports:
 * Observation with serial imaging
 - Immediate adrenalectomy
@@ -249,6 +286,16 @@ E: PR as endpoint reduced therapy without compromising survival; best safe resec
 
 @T nb-hr | Neuroblastoma | Treatment of high-risk neuroblastoma | easy | Lanzkowsky ch. 23
 R: High risk: age >18 months with stage M; MYCN-amplified L2/M/MS at any age; 12–18 months stage M with unfavourable features. Long-term survival just over 50%. Induction (~6 months, COG ANBL0532): topotecan/cyclophosphamide ×2 (PBSC harvest after cycle 2), cisplatin/etoposide, cyclophosphamide/doxorubicin/vincristine, with surgery; <75% CR at end of induction, ~10% progress. Europe: rapid COJEC. Consolidation: tandem myeloablative chemo with autologous rescue (thiotepa/cyclophosphamide then CEM) improved EFS vs single (ANBL0532); HR-NBL1 showed busulfan–melphalan > CEM; purging no benefit (A3973); TBI abandoned. EBRT 21.6 Gy to primary site regardless of resection extent, plus MIBG-avid residual sites. Post-consolidation: isotretinoin (CCG3891) and dinutuximab (anti-GD2) + GM-CSF (ANBL0032); IL-2 dropped. Dinutuximab toxicities: neuropathic pain, fever, anaphylaxis, capillary leak. ¹³¹I-MIBG in induction studied in ANBL1531. Relapse mostly bone/marrow within 2 years.
+N: High risk: M stage >18 months, any MYCN-amplified (except some resected L1), L2 >18 months with unfavourable histology/biology; EFS historically ~50%, now ~60% with modern therapy.
+N: Phases: induction (5–6 cycles — COG: cyclophosphamide/topotecan ×2, cisplatin/etoposide, cyclophosphamide/doxorubicin/vincristine; SIOPEN rapid COJEC; GPOH N5/N6), PBSC harvest after cycle 2, resection of primary after cycle 5, consolidation (myeloablative chemotherapy with autologous rescue), local RT, post-consolidation immunotherapy.
+N: Consolidation: tandem transplant (thiotepa/cyclophosphamide then CEM) beat single CEM (ANBL0532: 3-year EFS 61.6% vs 48.4%); Europe uses busulfan-melphalan (superior to CEM in HR-NBL1).
+N: Radiotherapy to primary tumour bed 21.6 Gy (boost for residual) and persistent MIBG-avid metastases.
+N: Post-consolidation: dinutuximab (anti-GD2 chimeric antibody) + GM-CSF + IL-2 + isotretinoin (13-cis-retinoic acid) — ANBL0032 improved 2-year EFS (66% vs 46%); IL-2 not needed (more toxicity, no gain in SIOPEN); dinutuximab beta in Europe.
+N: Anti-GD2 toxicities: neuropathic pain (needs opioids), capillary leak, hypotension, allergic reactions, fever, hyponatraemia, transverse myelitis/PRES rarely, mydriasis.
+N: Induction additions: 131I-MIBG therapy and dinutuximab in induction (ANBL1531, update: chemo-immunotherapy in induction showed high responses); lorlatinib for ALK-aberrant tumours.
+N: Eflornithine (DFMO, ODC inhibitor) maintenance after immunotherapy reduced relapse — FDA approved 2023 (update beyond Lanzkowsky).
+N: Relapse/refractory: irinotecan–temozolomide ± dinutuximab (high response rates), topotecan–cyclophosphamide, 131I-MIBG therapy, naxitamab, ALK inhibitors; relapsed high-risk long-term survival <10–20%.
+N: Late effects: hearing loss (cisplatin), renal dysfunction, growth/endocrine (TBI-free now), dental, cardiac, infertility, secondary AML/MDS and solid tumours.
 Q: Which antibody target is used in postconsolidation immunotherapy for high-risk neuroblastoma?
 * GD2
 - CD20
@@ -315,6 +362,12 @@ E: COG collects early (after 2 cycles of topotecan/cyclophosphamide); European t
 
 @T nb-cord | Neuroblastoma | Spinal cord compression and special situations in neuroblastoma | easy | Lanzkowsky ch. 23
 R: Cord compression from dumbbell tumours is an emergency: give dexamethasone immediately and start chemotherapy promptly (even before full staging). Chemo is the standard initial intervention; laminectomy is reserved for non-responders (risk of kyphoscoliosis), and RT is no longer used for initial decompression. Complete neurologic recovery in 30–40%, improvement in 60–70%. Adolescents/young adults have more indolent but chemoresistant disease.
+N: Epidural/intraspinal extension occurs in ~5–15%; symptomatic cord compression is an emergency.
+N: Treatment of choice in most: immediate chemotherapy (fastest and least late-effect causing) with dexamethasone; laminectomy/laminotomy if rapid neurological deterioration or chemotherapy contraindicated — laminectomy causes kyphoscoliosis (~50%).
+N: Radiotherapy causes growth abnormalities and is reserved for failure of other options.
+N: Neurological outcome correlates with severity and duration of deficits before treatment — motor deficit lasting >1 week rarely recovers fully.
+N: Special situations: neonatal adrenal masses (observe), MS with massive hepatomegaly (respiratory failure, abdominal compartment syndrome — low-dose RT/chemo, silo), OMA (immunotherapy), VIP syndrome (resection), ganglioneuroma (surgery alone).
+N: Differential of an infant adrenal mass: adrenal haemorrhage (shrinks and liquefies on serial US, no Doppler flow, catecholamines normal) vs neuroblastoma.
 Q: What is the preferred initial treatment for neuroblastoma-related spinal cord compression?
 * Dexamethasone and prompt chemotherapy
 - Emergency laminectomy
