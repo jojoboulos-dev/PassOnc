@@ -1,0 +1,46 @@
+@T pz2-diag | Principles of therapy | Pizzo scan II: immunology, presentation, pathology and imaging details | hard | Pizzo ch. 5–9
+R: Pizzo, second scan of chapters 5–9. TCR recognition is MHC-restricted, and thymic selection favours intermediate affinity for self-MHC. Tregs constitutively express CD25 (IL-2Rα), whereas activated helper T cells express it only transiently. CTLA4 binds B7-1/B7-2 with high affinity, outcompeting CD28, and CTLA4-knockout mice die of lymphoproliferation. NK cells are restrained by inhibitory KIRs and CD94/NKG2A, and NK alloreactivity in HSCT gives GVL without GVHD. Cancer-associated fibroblasts trap T cells at the tumour margin. B-ALL with t(5;14) produces excess IL-3 and eosinophilia. DIC also occurs with large necrotic solid tumours. Isolated thrombocytosis without bone pain or organomegaly is very unlikely to be leukaemia.
+N: Pizzo pathology: cHL HRS cells lack OCT2 and BOB.1 but keep dim PAX5; sporadic BL is EBV+ in 20–30%, immunodeficiency BL often EBV+ with CNS spread; Burkitt-like lymphoma with 11q aberration — 11q23 gain with subtelomeric loss; SNP arrays detect copy-neutral LOH; APL — CD45 brighter than most AML, high side scatter; ALCL — ALK fusion prevalence varies 12–100% in series (~90% pediatric); ARMS expresses only PAX3/PAX7–FOXO1; RMS may express CD99, CD19, CD20 and NSE (diagnostic pitfall); SHH MB amplifies MYCN, GLI2, YAP1, MIR17HG; ETMR/C19MC tumours — gain of chromosome 2 (75%), 7q, 1q, 11q, loss of 6q; EWSR1–FLI1 enhancer loops contact NKX2-2; TPM3–NTRK1 fusions mimic ETV6–NTRK3 phenotype; OncoScan arrays on FFPE.
+N: Pizzo imaging: FDG-PET less accurate than MIBG for neuroblastoma metastases (but better than bone scan for bone/marrow in many tumours); FDG distinguishes viable tumour from scar in residual masses; brown fat causes false-positive FDG; Cho:NAA ratio predicts outcome in recurrent brain tumours; asparaginase → cerebral sinus thrombosis (MRV); radiation-induced cavernomas — multiple, incomplete rim, often shrink; SPECT less sensitive than PET; MRI often needs sedation in young children.
+Q: Which immune checkpoint knockout in mice causes lethal lymphoproliferation?
+* CTLA4
+- PD-1 alone
+- CD28
+- IL-2
+- FOXP3 overexpression
+E: CTLA4 binds B7-1/B7-2 with higher affinity than CD28 and dampens costimulation, so its blockade amplifies T-cell responses.
+Q: Which B-ALL translocation causes eosinophilia through IL-3 overproduction?
+* t(5;14)(q31;q32), IGH–IL3
+- t(12;21)
+- t(1;19)
+- t(9;22)
+- t(4;11)
+E: The eosinophilia can dominate the picture and cause cardiac damage, even with few blasts.
+Q: Which transcription factors are typically absent from cHL Hodgkin/Reed–Sternberg cells?
+* OCT2 and BOB.1 (with dim PAX5 retained)
+- PAX5 and CD15
+- CD30 and IRF4
+- MUM1 and CD15
+- BCL6 and CD10
+E: Weak PAX5 with loss of OCT2/BOB.1 supports cHL over PMBL or DLBCL.
+Q: Which markers can make RMS a diagnostic pitfall among small round blue cell tumours?
+* Aberrant CD99, CD19, CD20 and NSE expression
+- Myogenin negativity in all cases
+- Cytokeratin in every tumour
+- CD45 positivity
+- S100 diffuse positivity
+E: Myogenin, MyoD1 and desmin, plus FOXO1 fusion testing, confirm RMS.
+Q: How does FDG-PET compare with MIBG for detecting neuroblastoma metastases?
+* FDG-PET is less accurate than MIBG for most neuroblastomas
+- FDG-PET is always superior
+- They are identical
+- MIBG cannot detect bone metastases
+- FDG-PET is contraindicated
+E: FDG-PET is used for MIBG non-avid tumours. In other tumours FDG-PET beats bone scan for bone and marrow disease.
+Q: In which BL subtype is EBV present in only about 20–30% of cases?
+* Sporadic Burkitt lymphoma (the commonest form in the US)
+- Endemic (African) Burkitt
+- Immunodeficiency-associated Burkitt in all cases
+- Post-transplant Burkitt-like PTLD
+- None; EBV is always present
+E: Endemic BL is almost always EBV-positive. Immunodeficiency BL is frequently EBV-positive and often involves the CNS.
