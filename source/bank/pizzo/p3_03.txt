@@ -1,0 +1,45 @@
+@T pz3-molbio | Advanced genomics across paediatric cancers | Pizzo: oncogenic fusions and signalling in childhood cancer | hard | Pizzo ch. 3
+R: Pizzo's molecular basis chapter, which earlier extraction had truncated. In BCR-ABL1, BCR sequences replace the amino-terminal part of ABL while the carboxy-terminal kinase domain is retained. E2A-PBX1 keeps the E2A transactivation domain but swaps its DNA-binding region for the PBX1 homeobox; transgenic mice develop both T- and myeloid leukaemias despite the fusion being restricted to pre-B ALL in humans. SCL/TAL1 activation can arise from a cryptic heptamer/nonamer recombination event at the SCL locus, and SCL may act partly by sequestering E2A. LMO1 causes thymic lymphoma in mice, accelerated by SCL co-expression. EWSR1-FLI1 is necessary for the Ewing phenotype: antisense or siRNA knockdown reduces proliferation and tumourigenicity. PAX3-FOXO1 is a pioneer factor that locks cells in a myoblastic state, and cryptic PAX3 partners (NCOA1, INO80D) behave similarly.
+N: Pizzo: SS18-SSX needs the SSX-derived region (wild-type SS18 overexpression does not transform); FGFR4 activating mutation was the first RTK mutation found in RMS (STAT3 downstream), and RMS converges on an RTK/RAS/PI3K axis; ACVR1 (ALK2) mutations in 32% of DIPG; medulloblastoma sequencing found CTNNB1 and chromatin genes SMARCA4, CREBBP, TRRAP, MED13 and DDX3X; CDKN2A also encodes p14ARF (p53 stability) and neighbouring CDKN2B/p15; MYB duplication and ALK amplification in neuroblastoma; adult glioma pathways — PTEN loss, EGFR, PDGFR, IDH1/2; rodent cells transform with MYC plus mutant RAS, human cells need more (including telomerase); apoptosis — mitochondrial cytochrome c release, targets BCL2, AKT, NF-κB; CML blast crisis acquires further changes including NUP98 rearrangements.
+Q: What distinguishes the E2A-PBX1 fusion protein?
+* It keeps the E2A transactivation domain but replaces E2A's DNA-binding region with the PBX1 homeodomain
+- It keeps both DNA-binding domains
+- It is a tyrosine kinase
+- It deletes PBX1 entirely
+- It is identical to E2A-HLF
+E: t(1;19) occurs in pre-B ALL. In transgenic mice the same fusion causes T-cell and myeloid leukaemias, showing that cell context matters.
+Q: Which receptor mutation did Pizzo describe as the first receptor tyrosine kinase mutation found in rhabdomyosarcoma?
+* FGFR4
+- ALK
+- KIT
+- MET
+- NTRK1
+E: FGFR4 and its downstream STAT3 became candidate targets. RMS generally converges on an RTK/RAS/PI3K axis.
+Q: In what proportion of DIPG did Pizzo report ACVR1 (ALK2) mutations?
+* About 32%
+- About 2%
+- About 80%
+- None
+- About 60%
+E: ACVR1 encodes a BMP type I receptor and is mutated in the same gene as fibrodysplasia ossificans progressiva. It usually co-occurs with H3.1 K27M.
+Q: What evidence shows EWSR1-FLI1 is required for the Ewing sarcoma phenotype?
+* Antisense DNA or siRNA knockdown reduces proliferation and tumourigenicity
+- Knockout mice develop Ewing sarcoma
+- The fusion is absent from tumour cells
+- Overexpression of wild-type FLI1 is sufficient
+- It is only found after chemotherapy
+E: Knockdown reverses the transcriptional programme, which is why degraders and transcription-targeting agents are being pursued.
+Q: What does the second protein encoded at the CDKN2A locus (p14ARF) do?
+* It regulates TP53 stability by inhibiting MDM2
+- It phosphorylates RB
+- It activates CDK4
+- It repairs double-strand breaks
+- It is a transcription factor for MYC
+E: A 9p21 deletion therefore disables both the RB (p16INK4A) and p53 (p14ARF) pathways, and often CDKN2B/p15 too.
+Q: Why does overexpression of wild-type SS18 fail to transform cells, unlike SS18-SSX?
+* The SSX-derived portion is required for transformation
+- Wild-type SS18 is not expressed in humans
+- SS18 is a tyrosine kinase that needs activation
+- SSX is a tumour suppressor
+- Wild-type SS18 is degraded immediately
+E: SS18-SSX inserts into the SWI/SNF complex and evicts PRC1, redirecting chromatin occupancy.

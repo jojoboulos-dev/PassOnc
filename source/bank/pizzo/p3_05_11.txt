@@ -1,0 +1,46 @@
+@T pz3-immuno | Principles of therapy | Pizzo: tumour immunology and cellular immunotherapy | hard | Pizzo ch. 5, 11
+R: Pizzo's immunology and cellular therapy chapters, recovered after incomplete extraction. In the ANBL0032 trial, 2-year EFS with anti-GD2 immunotherapy was 66% versus 46% with cis-retinoic acid alone. KIR families bind defined HLA ligands: KIR2DL2/3 to HLA-C group 1, KIR2DL1 to HLA-C group 2, and KIR3DL1 to HLA-Bw4. Anti-CTLA4 antibodies produce responses in about 15% of melanoma patients. CD22-directed CAR-T worked in CD19-negative, CAR-resistant leukaemia, which validated alternative targets. Lymphodepletion with fludarabine and cyclophosphamide improves CAR-T expansion and the chance of complete response.
+N: Pizzo CAR design: specificity from an scFv; costimulatory endodomains from CD28, 4-1BB (CD137), OX40 (CD134) or ICOS; second-generation CD28 CARs outperformed first-generation ones infused simultaneously in the same patient; CR rates in B-ALL appear similar for 4-1BB and CD28, but CRS starts earlier with CD28; CRS and ICANS are graded separately, with different pediatric ICANS tools; ICANS can be biphasic (within 5 days with CRS, or later); IFN-γ, sgp130 and sIL-1Rα within 3 days predict CRS.
+N: Pizzo other cell therapy: off-the-shelf allogeneic CAR-T and CAR-iNKT (ANCHOR study) under investigation; CD7-edited CAR-T planned to be followed by allogeneic HSCT; defined 1:1 CD4:CD8 ratio products (CD19, L1CAM); donor LMP-specific T cells prevent post-HSCT relapse; MAGE-A3 HLA-A1-restricted TCR caused fatal cardiac toxicity through cross-recognition of a titin peptide; a CEA-specific murine TCR caused colitis; GD2, L1CAM and HER2 are the pediatric solid tumour CAR targets tested so far.
+Q: What 2-year EFS did anti-GD2 immunotherapy achieve versus cis-retinoic acid alone in high-risk neuroblastoma?
+* 66% versus 46%
+- 90% versus 80%
+- 50% versus 48%
+- 30% versus 20%
+- 80% versus 40%
+E: ANBL0032 established dinutuximab with GM-CSF, IL-2 and isotretinoin as standard post-consolidation therapy.
+Q: Why did an HLA-A1-restricted MAGE-A3 TCR cause fatal cardiac toxicity?
+* It cross-recognised a similar peptide from titin in cardiac muscle
+- MAGE-A3 is expressed on cardiomyocytes
+- The vector integrated into a cardiac gene
+- It caused CRS only
+- The patients had pre-existing cardiomyopathy
+E: This is on-target, off-tumour cross-reactivity. TCR candidates are now screened against peptide-similarity databases and beating cardiomyocytes.
+Q: Which costimulatory domain is associated with earlier onset of cytokine release syndrome in CD19 CAR-T?
+* CD28
+- 4-1BB (CD137)
+- OX40
+- ICOS
+- None; onset is identical
+E: CD28 CARs expand faster, whereas 4-1BB CARs persist longer. CR rates in B-ALL appear similar.
+Q: Which HLA ligand does the KIR3DL1 family recognise?
+* HLA-Bw4
+- HLA-C group 1
+- HLA-C group 2
+- HLA-DR
+- HLA-E
+E: KIR2DL2/3 binds HLA-C group 1 and KIR2DL1 binds group 2. Missing-ligand mismatch underlies NK alloreactivity in haploidentical HSCT.
+Q: Which biomarkers within 3 days of CD19 CAR-T infusion predicted cytokine release syndrome?
+* IFN-γ, sgp130 and soluble IL-1 receptor alpha
+- Procalcitonin and D-dimer alone
+- CRP alone
+- Ferritin below normal
+- Absolute neutrophil count
+E: Early prediction allows pre-emptive tocilizumab in high-risk patients.
+Q: Why is lymphodepletion with fludarabine and cyclophosphamide given before CAR-T infusion?
+* It improves CAR-T expansion and increases the chance of complete response
+- It prevents tumour lysis
+- It is required to insert the vector
+- It treats CRS pre-emptively
+- It prevents ICANS
+E: Lymphodepletion frees homeostatic cytokines (IL-7 and IL-15) and removes competing lymphocytes.
