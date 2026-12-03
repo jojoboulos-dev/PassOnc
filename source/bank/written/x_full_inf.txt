@@ -1,0 +1,543 @@
+@F w-fn-approach
+F: ## Background
+F: Chemotherapy damages innate barriers (skin, mucosa, catheters) and adaptive immunity. Risk depends on the underlying disease (haematological malignancy, advanced lymphoma, progressive disease, HSCT), the type of therapy (AML induction, high-dose cytarabine), the depth and duration of neutropenia (ANC 0.1 × 10⁹/L or less is profound; over 7–10 days is prolonged), humoral and cellular defects, and foreign bodies (CVCs, VP shunts, Ommaya). Febrile neutropenia (FN) is a medical emergency: start antibiotics within 60 minutes.
+F: ## Definitions
+F: - Fever: a single oral temperature of 38.3°C or more, or 38.0°C or more sustained over 1 hour (or twice in 12 hours). Avoid rectal temperatures. Fever over 39°C is an independent risk factor for serious bacterial infection.
+F: - Neutropenia: ANC under 0.5 × 10⁹/L, or under 1.0 × 10⁹/L and expected to fall below 0.5 within 48 hours.
+F: ## Initial assessment
+F: - History: rigors or chills, especially temporally related to CVC flushing; exposures; recent chemotherapy (high-dose cytarabine means risk of viridans streptococci); antibiotic prophylaxis; prior colonisation or infection with MRSA, ESBL or other MDR organisms; symptoms.
+F: - Examination: vital signs (shock), oral mucosa (mucositis), perineum and perianal area (no rectal examination), CVC exit and tunnel sites, skin, lungs, abdomen (typhlitis), sinuses.
+F: - Investigations:
+F: - Blood count and differential, renal and liver function, CRP or procalcitonin, lactate if unwell.
+F: - Blood cultures from every CVC lumen. A peripheral culture can help distinguish CRBSI (not routinely recommended).
+F: - Clean-catch urine culture (no catheterisation).
+F: - Cultures from suspicious sites (skin, throat, CVC exit site).
+F: - Stool for culture, rotavirus and C. difficile if diarrhoea.
+F: - Respiratory viral PCR (RSV, influenza, SARS-CoV-2).
+F: - Chest X-ray only with respiratory signs. Sinus CT for sinus tenderness. Endoscopy for oesophagitis (HSV, Candida).
+F: - LP only with CNS signs (after head CT). Shunt or Ommaya fluid when indicated.
+F: ## Risk stratification
+F: No pediatric model has been validated across cohorts, but consensus supports outpatient or step-down management for low-risk patients.
+F: - High risk: AML, relapsed ALL, high-risk ALL in intensive phases, Burkitt induction, HSCT (especially early allogeneic), infants; expected neutropenia over 7 days or profound (ANC under 0.1); haemodynamic instability (hypotension, tachypnoea, hypoxia, altered mental state); pneumonia, cellulitis, abdominal pain or diarrhoea, mucositis, CVC tunnel infection; ill appearance; recent high-dose cytarabine; MRSA colonisation; uncontrolled cancer.
+F: - Low risk: ALL in maintenance or solid tumours or NHL in remission; expected neutropenia under 7 days; well-appearing, haemodynamically stable; no focus or comorbidities; reliable family close to hospital.
+F: ## Initial empirical therapy
+F: - High risk: monotherapy with an anti-pseudomonal β-lactam (cefepime 150 mg/kg/day in 3 doses, piperacillin–tazobactam 240–300 mg/kg/day, or a carbapenem: meropenem 60 mg/kg/day, or 120 for CNS). Choose by local antibiogram. Monotherapy is non-inferior to dual therapy in meta-analyses.
+F: - Add a second Gram-negative agent (aminoglycoside) for instability or shock, suspected resistant organisms (ESBL Serratia, Pseudomonas, Acinetobacter, Citrobacter, Enterobacter), or synergy needs (Enterococcus, endocarditis, mycobacteria). Use a carbapenem if ESBL colonisation or septic shock.
+F: - Add a glycopeptide (vancomycin 60 mg/kg/day in 3 doses, AUC/trough monitoring) only for: haemodynamic instability; suspected CVC infection (exit-site or tunnel); skin or soft-tissue infection; pneumonia; MRSA colonisation or resistant Gram-positive organisms; Gram-positive cocci in blood culture before identification; recent high-dose cytarabine or severe mucositis with fluoroquinolone prophylaxis (viridans streptococcal shock and ARDS risk). Empirical vancomycin otherwise doesn't improve outcome.
+F: - Anaerobic cover (piperacillin–tazobactam, carbapenem, or metronidazole 30 mg/kg/day) for abdominal pain, diarrhoea, typhlitis, perianal infection, necrotising gingivitis. Clindamycin is used less because of C. difficile.
+F: - Low-risk patients: oral or outpatient regimens (ciprofloxacin plus amoxicillin–clavulanate, or IV ceftriaxone at home), or early discharge after 24–48 hours of IV therapy if afebrile and cultures negative, under close supervision.
+F: - Sepsis or shock: fluid resuscitation (20 mL/kg boluses), vasopressors, PICU, stress-dose hydrocortisone if on steroids. Remove the CVC if it's the likely source with instability.
+F: - Monitor aminoglycoside and vancomycin levels (nephro- and ototoxicity). Once-daily aminoglycoside dosing may be better. Adjust for renal impairment.
+F: ## Perianal infection
+F: - Common in AML and in deep, prolonged neutropenia. Present with pain on defecation, perianal erythema or induration (often without fluctuance or pus during neutropenia), fissures, cellulitis, abscess, necrotising fasciitis (Ecthyma gangrenosum: Pseudomonas). Organisms: Gram-negative bacilli (Pseudomonas, E. coli), enterococci, anaerobes.
+F: - Management:
+F: - Broad-spectrum antibiotics with anaerobic cover (piperacillin–tazobactam or carbapenem, or add metronidazole). Add enterococcal cover (vancomycin) if not responding.
+F: - Avoid rectal examination, temperatures, suppositories and enemas.
+F: - Stool softeners, sitz baths, meticulous hygiene, barrier creams, analgesia.
+F: - Imaging (MRI pelvis or CT) for suspected abscess or fistula.
+F: - Surgical drainage once neutrophils recover (earlier only for necrotising fasciitis or a large tense abscess). Defer chemotherapy until healed where possible. G-CSF can be considered.
+F: ## Pneumonia in FN
+F: - Add atypical cover (azithromycin) for community-acquired pattern; vancomycin or linezolid for MRSA risk or necrotising pneumonia.
+F: - Respiratory viral PCR.
+F: - CT chest early for persistent fever or infiltrates (fungal: nodules, halo; PCP: ground-glass). Serum galactomannan and β-D-glucan.
+F: - Bronchoscopy with BAL (culture, galactomannan, PCR for PCP, viruses and fungi, AFB) when there's no response or infiltrates are diffuse or nodular.
+F: - Empirical co-trimoxazole for diffuse interstitial pattern with hypoxia, LDH rise or lack of prophylaxis.
+F: - Empirical mould-active antifungal (voriconazole or liposomal amphotericin B) for nodular infiltrates in high-risk patients.
+F: ## Modifications and duration
+F: - Daily reassessment and blood counts. Repeat cultures beyond 48 hours have limited yield.
+F: - Narrow to culture-directed therapy. Stop the second agent or vancomycin at 24–72 hours if cultures are negative and the patient is stable.
+F: - Stopping antibiotics:
+F: - Culture-negative patients who are afebrile for 24–48 hours with marrow recovery (ANC 0.5 or more, or 0.2 or more and rising on 2 consecutive days) can stop antibiotics and go home.
+F: - Low-risk patients without recovery who are afebrile for 24 hours with cultures negative for 48 hours can stop, per institutional guidelines. 2023 international pediatric guidelines support discontinuation in clinically well patients regardless of ANC after 72 hours when cultures are negative.
+F: - Documented infections: complete the appropriate course (7–10 days for Gram-positive organisms, 10–14 days for Gram-negative organisms; longer for S. aureus or complicated infections).
+F: - Persistent fever over 96 hours in high-risk patients: see the next answer (empirical or pre-emptive antifungal, imaging).
+F: ## Fever in non-neutropenic patients
+F: CVC and asplenia risks remain. Blood cultures and ceftriaxone while awaiting results. Outpatient management if well and reliable follow-up.
+F: ## Prevention
+F: - Levofloxacin prophylaxis in AML and relapsed ALL reduces bacteraemia, with concerns about resistance and C. difficile.
+F: - Antifungal prophylaxis (posaconazole, voriconazole or micafungin) in high-risk groups.
+F: - PCP prophylaxis.
+F: - CVC care bundles; hand hygiene; G-CSF in selected regimens.
+@F w-fn-96h
+F: ## Context
+F: Persistent fever is common in high-risk febrile neutropenia. Fever alone in a stable patient on appropriate broad-spectrum therapy is not an indication to change or add antibiotics. Over 96 hours (4 days) in high-risk patients with expected ongoing neutropenia, invasive fungal infection (IFI) becomes the main concern. The approach balances adequate cover against antimicrobial stewardship (resistance, C. difficile, toxicity, cost).
+F: ## Reassessment at 72–96 hours
+F: - History and full examination daily: mucositis, perianal area, CVC exit and tunnel, skin (nodules, eschars: ecthyma, fungal), sinuses (nasal eschar, periorbital swelling, palate perforation), lungs, abdomen (typhlitis, hepatosplenic candidiasis), neurology.
+F: - Repeat blood cultures (all lumens) if clinically indicated; respiratory viral PCR; urine fungal culture and cytospin for hyphae; stool C. difficile.
+F: - Imaging (even without localising signs in high-risk patients):
+F: - CT chest: nodules, halo, cavitation, air-crescent (less typical in children), reverse halo (mucor).
+F: - Abdominal ultrasound: hepatosplenic lesions, typhlitis.
+F: - CT sinuses if symptomatic; CT or MRI brain with neurological signs.
+F: - Echocardiogram for persistent bacteraemia.
+F: - Biomarkers: serum galactomannan (twice weekly if not on mould-active prophylaxis; false positives with some β-lactams and blood products; reduced sensitivity on prophylaxis), β-D-glucan (not for mucor or cryptococcus; false positives with IVIG and albumin), fungal PCR.
+F: - BAL for pulmonary lesions (galactomannan, culture, PCR); biopsy of accessible lesions.
+F: - Consider non-infectious causes: drugs (cytarabine, ATRA), transfusion, tumour fever, thrombosis, engraftment, HLH, IRIS.
+F: ## Antibacterial modification
+F: - Don't modify for fever alone if stable.
+F: - Escalate for clinical deterioration, haemodynamic instability or new focus:
+F: - Broaden from cefepime or piperacillin–tazobactam to a carbapenem (meropenem).
+F: - Add aminoglycoside cover for resistant Gram-negative organisms.
+F: - Add a glycopeptide (vancomycin) for Gram-positive risk (CVC, skin, MRSA, viridans).
+F: - Add colistin or a novel β-lactam/β-lactamase inhibitor for CRE or MDR Pseudomonas (based on colonisation and local data).
+F: - Add anaerobic cover for abdominal or perianal signs.
+F: - Escalation is guided by MDR risk factors: colonisation with ESBL, CRE, MDR Pseudomonas or VRE; previous infection with resistant organisms; high local prevalence; prior broad-spectrum use; septic shock; nosocomial setting.
+F: - Lanzkowsky's continued-FN algorithm: continue antibiotics until neutrophil recovery; if fever recurs, re-examine, re-culture, broaden antibiotics and consider antifungal therapy; image if neutropenia is expected to continue.
+F: ## Antifungal strategies after 96 hours
+F: - Empirical strategy: start an antifungal after 96 hours of persistent fever in high-risk patients (AML, relapsed ALL, HSCT, expected prolonged neutropenia).
+F: - Caspofungin (70 mg/m² load then 50 mg/m²; max 70 mg) or liposomal amphotericin B (3 mg/kg/day).
+F: - If on mould-active azole prophylaxis, switch class (to liposomal amphotericin B or an echinocandin).
+F: - Pre-emptive (diagnostics-driven) strategy: start antifungals only for positive CT findings or biomarkers in clinically stable patients. It reduces antifungal use without worsening survival where diagnostics (CT, galactomannan) are rapidly available, and is increasingly preferred (2023 pediatric FN guidelines).
+F: - Once IFI is identified, switch to directed therapy (voriconazole or isavuconazole for aspergillosis; liposomal amphotericin B for mucormycosis; echinocandin then fluconazole for candidaemia).
+F: - Watch azole interactions (vincristine neurotoxicity, cyclosporine/tacrolimus, venetoclax). Use therapeutic drug monitoring for azoles.
+F: ## De-escalation
+F: - Narrow to culture-directed therapy once susceptibilities are known; use the narrowest agent.
+F: - Stop the glycopeptide at 48–72 hours if no Gram-positive organism is isolated and there's no ongoing indication.
+F: - Stop aminoglycosides after 24–72 hours if cultures are negative and the patient is stable.
+F: - Carbapenem-sparing: step down from meropenem to cefepime or piperacillin–tazobactam when stable and cultures are negative.
+F: - Stop empirical therapy when criteria are met (afebrile 24–48 hours, cultures negative, signs of marrow recovery; or clinically well in low risk even without recovery), rather than continuing until ANC recovery in all.
+F: - IV-to-oral switch where possible.
+F: - Benefits: lower resistance selection (ESBL, CRE, VRE), less C. difficile, less nephrotoxicity and ototoxicity, less fungal superinfection, lower cost and shorter admission.
+F: ## Other adjuncts
+F: - G-CSF isn't routinely recommended for established FN, but can be considered in septic shock, severe infection or IFI with expected prolonged neutropenia.
+F: - Granulocyte transfusions: selected refractory infections.
+F: - CVC removal for persistent bacteraemia, fungaemia, tunnel infection, or S. aureus or Pseudomonas.
+F: - Infectious diseases consultation; antimicrobial stewardship programmes.
+@F w-mdr
+F: ## Background
+F: Multidrug-resistant Gram-negative (MDR-GN) organisms are a growing cause of morbidity and mortality in paediatric oncology and HSCT, especially in Egypt and other LMICs with high carbapenem-resistance rates. Definitions:
+F: - MDR: non-susceptible to at least one agent in 3 or more antimicrobial classes.
+F: - XDR: susceptible to only 1–2 classes.
+F: - PDR: non-susceptible to all agents.
+F: - DTR (difficult-to-treat resistance) Pseudomonas: resistant to all first-line β-lactams and fluoroquinolones.
+F: Lanzkowsky only notes adding a second agent (aminoglycoside) for suspected resistant pathogens (ESBL Serratia, Pseudomonas, Acinetobacter, Citrobacter, Enterobacter). The novel agents below are updates beyond Lanzkowsky (IDSA AMR guidance 2023–2024).
+F: ## Risk factors
+F: Prior colonisation or infection, previous broad-spectrum antibiotics (especially carbapenems or fluoroquinolone prophylaxis), prolonged hospitalisation, ICU stay, HSCT, travel or transfer from high-prevalence settings, devices (CVC, urinary catheter, ventilation), and high local prevalence.
+F: ## Diagnosis advances
+F: - Rapid molecular diagnostics: blood culture PCR panels (BioFire BCID2), detection of resistance genes (CTX-M, KPC, NDM, VIM, IMP, OXA-48), MALDI-TOF identification, immunochromatographic carbapenemase tests (NG-Test CARBA 5), mCIM/eCIM phenotypic tests. These guide early targeted therapy.
+F: - Rectal surveillance cultures for colonisation (guides empirical choice and isolation).
+F: ## ESBL-producing Enterobacterales
+F: - Carbapenems (meropenem, imipenem, ertapenem when stable) are preferred for serious or bloodstream infection (MERINO trial: piperacillin–tazobactam inferior).
+F: - Cystitis: nitrofurantoin, co-trimoxazole, fosfomycin, aminoglycoside.
+F: - Oral step-down (fluoroquinolone or co-trimoxazole) when stable and susceptible.
+F: - AmpC producers (Enterobacter, Citrobacter freundii, Klebsiella aerogenes): cefepime if MIC 2 or less; carbapenem for higher MICs.
+F: ## Carbapenem-resistant Enterobacterales (CRE)
+F: Identify the carbapenemase:
+F: - KPC: ceftazidime–avibactam (paediatric approval), meropenem–vaborbactam, imipenem–cilastatin–relebactam. Cefiderocol as an alternative.
+F: - Metallo-β-lactamases (NDM, VIM, IMP; common in Egypt and South Asia): ceftazidime–avibactam plus aztreonam (aztreonam escapes MBL; avibactam protects it from co-produced ESBL/AmpC), aztreonam–avibactam (approved in the EU 2024), or cefiderocol.
+F: - OXA-48-like: ceftazidime–avibactam (preferred) or cefiderocol.
+F: - Non-carbapenemase CRE: meropenem extended infusion if MIC allows, or novel agents.
+F: - Older options when novel agents are unavailable: polymyxins (colistin; nephrotoxic and neurotoxic; loading dose), tigecycline (not for bacteraemia; low serum levels), aminoglycosides, fosfomycin IV. Combination therapy is used, though monotherapy with a novel agent is preferred.
+F: ## Difficult-to-treat Pseudomonas aeruginosa
+F: - Ceftolozane–tazobactam (paediatric approval), ceftazidime–avibactam, imipenem–relebactam, cefiderocol.
+F: - MBL-producing Pseudomonas: cefiderocol.
+F: - Aminoglycoside or polymyxin combinations for salvage. Inhaled antibiotics for VAP adjunct.
+F: - Optimise pharmacokinetics: extended or continuous infusion of β-lactams, TDM.
+F: ## Carbapenem-resistant Acinetobacter baumannii (CRAB)
+F: - Sulbactam-based: high-dose ampicillin–sulbactam (sulbactam 6–9 g/day in adults), and sulbactam–durlobactam (FDA 2023), in combination with at least one other active agent (polymyxin B, minocycline or tigecycline, cefiderocol).
+F: - Cefiderocol (inferior mortality signal in CREDIBLE-CR for Acinetobacter, so use within combinations).
+F: - Source control and infection control are critical.
+F: ## Stenotrophomonas maltophilia
+F: Co-trimoxazole, minocycline, levofloxacin, cefiderocol, or ceftazidime–avibactam plus aztreonam.
+F: ## Supporting principles
+F: - Source control: remove infected CVCs, drain collections.
+F: - Antimicrobial stewardship: de-escalation, avoiding unnecessary carbapenems (carbapenem-sparing), short courses, avoiding fluoroquinolone prophylaxis in high-CRE settings.
+F: - Therapeutic drug monitoring and PK/PD optimisation (extended infusions in critically ill children).
+F: - Infection prevention: hand hygiene, contact precautions, cohorting and isolation, environmental cleaning, rectal screening of high-risk admissions, care bundles (CVC, ventilator), outbreak investigation.
+F: - Decolonisation is not established (faecal microbiota transplant is investigational).
+F: - Paediatric dosing data are limited for novel agents (ceftazidime–avibactam and ceftolozane–tazobactam have paediatric approval; others are extrapolated). Infectious diseases consultation is essential.
+F: - Novel pipeline: cefepime–taniborbactam, cefepime–enmetazobactam, zosurabalpin (CRAB), phage therapy.
+@F w-mrsa
+F: ## Definitions
+F: - Colonisation: MRSA present on body sites (anterior nares, axilla, groin, perineum, wounds, throat) without tissue invasion or host response.
+F: - Carriage: persistent carriers (about 20%) always carry the organism, with higher loads and higher infection risk; intermittent carriers (about 30%) carry it sometimes; non-carriers never.
+F: - Infection: tissue invasion with clinical and inflammatory response (SSTI, bacteraemia, pneumonia, osteomyelitis, CRBSI, endocarditis).
+F: - Healthcare-associated MRSA versus community-associated MRSA (often Panton–Valentine leukocidin positive; SCCmec type IV; skin abscesses, necrotising pneumonia).
+F: - Mechanism: mecA gene (SCCmec) encodes PBP2a with low β-lactam affinity.
+F: ## Importance in oncology
+F: Colonisation precedes infection (CVC-related, SSTI). Lanzkowsky lists known MRSA colonisation as an indication for vancomycin in febrile neutropenia.
+F: ## Screening
+F: - Active surveillance cultures (nares ± axilla, groin, wounds; PCR or chromogenic agar) on admission to high-risk units (oncology, HSCT, PICU, NICU), and periodically, according to local epidemiology.
+F: - Benefits: early contact precautions, guides empirical therapy (negative nasal MRSA PCR has high negative predictive value for MRSA pneumonia, allowing vancomycin de-escalation), and decolonisation before high-risk procedures.
+F: ## Infection prevention and control
+F: - Contact precautions (gown and gloves) for colonised or infected patients; single room or cohorting; dedicated equipment; flagging.
+F: - Decolonisation for selected patients (recurrent infections, before surgery or HSCT, outbreaks): intranasal mupirocin twice daily for 5 days plus chlorhexidine gluconate body washes (daily, or 5 days). Mupirocin resistance is a concern.
+F: - Daily chlorhexidine bathing in ICU and oncology units (reduces CLABSI and MRSA acquisition).
+F: - CVC bundles, environmental cleaning, staff education, audit and feedback, antimicrobial stewardship.
+F: ## Hand hygiene
+F: - The single most important measure.
+F: - WHO "My 5 moments": before patient contact; before aseptic procedures; after body fluid exposure; after patient contact; after touching patient surroundings.
+F: - Alcohol-based hand rub (60–80% alcohol) is preferred: faster (20–30 seconds), more effective against most bacteria and enveloped viruses, better compliance, less skin damage, and available at the point of care.
+F: - Soap and water (40–60 seconds) when hands are visibly soiled, after contact with C. difficile (alcohol doesn't kill spores), norovirus or other non-enveloped viruses, and before eating or after the toilet.
+F: - No artificial nails or jewellery; gloves don't replace hand hygiene; compliance monitoring.
+F: ## Treatment
+F: - Source control is key: drain abscesses (incision and drainage alone may suffice for small abscesses), remove infected CVCs (S. aureus CRBSI means removal), debride.
+F: - Vancomycin is first line for serious infection: AUC-guided dosing (AUC/MIC 400–600) rather than trough targets (15–20 mg/L troughs are nephrotoxic). Watch for nephrotoxicity (especially with piperacillin–tazobactam or aminoglycosides) and red man syndrome (infusion rate).
+F: - Alternatives:
+F: - Linezolid: pneumonia, SSTI, bone (good oral bioavailability). Myelosuppression (thrombocytopenia beyond 2 weeks), serotonin syndrome, neuropathy, lactic acidosis.
+F: - Daptomycin: bacteraemia, endocarditis, osteomyelitis; not for pneumonia (inactivated by surfactant). Monitor CK. Paediatric dosing by age.
+F: - Ceftaroline: fifth-generation cephalosporin with MRSA activity; SSTI, pneumonia; paediatric approval.
+F: - Clindamycin (if D-test negative; good for SSTI, bone, toxin suppression in necrotising infections), co-trimoxazole, doxycycline or minocycline (over 8 years, or short courses): mild SSTI, oral step-down.
+F: - Telavancin, dalbavancin and oritavancin (long-acting lipoglycopeptides), tedizolid.
+F: - Persistent MRSA bacteraemia: echocardiogram, look for foci, combination therapy (daptomycin plus ceftaroline).
+F: - Duration: uncomplicated bacteraemia at least 14 days after first negative culture (with CVC removed, no endocarditis or metastatic foci, defervescence within 72 hours). Complicated infection 4–6 weeks. Repeat blood cultures every 24–48 hours until negative.
+F: - Hospital-acquired infection rates are monitored as quality indicators.
+@F w-crbsi
+F: ## Definitions
+F: - Central line-associated bloodstream infection (CLABSI): a surveillance definition (CVC in place over 48 hours with no other source).
+F: - Catheter-related bloodstream infection (CRBSI): a clinical definition requiring microbiological proof that the catheter is the source.
+F: - Local infections: exit-site infection (erythema, induration or pus within 2 cm of the exit site); tunnel infection (over 2 cm along the subcutaneous tract); port-pocket infection; septic thrombophlebitis.
+F: ## Pathogenesis and organisms
+F: - Extraluminal migration from skin (early, under 10 days) or intraluminal contamination of hubs (later; long-term lines).
+F: - Organisms: coagulase-negative staphylococci (commonest), S. aureus (including MRSA), enterococci, Gram-negative bacilli (Klebsiella, E. coli, Pseudomonas, Enterobacter, Acinetobacter, Stenotrophomonas), Candida, Bacillus, Corynebacterium jeikeium, Micrococcus, rapidly growing mycobacteria.
+F: - Biofilm formation protects organisms from antibiotics.
+F: ## Diagnosis
+F: - Clinical: fever, rigors related to line flushing (Lanzkowsky), hypotension, local signs.
+F: - Paired blood cultures from the catheter (all lumens) and a peripheral vein before antibiotics.
+F: - Differential time to positivity (DTP): the catheter culture positive at least 2 hours before the peripheral one.
+F: - Quantitative cultures: colony count from the catheter 3 times or more that of the peripheral culture.
+F: - If the catheter is removed: tip culture (semiquantitative 15 CFU or more, or quantitative 10² CFU or more) with the same organism in peripheral blood.
+F: - Exit-site swab if discharge. Echocardiogram (S. aureus, persistent bacteraemia, Candida). Doppler ultrasound for thrombosis. Ophthalmology for candidaemia.
+F: ## Empirical management
+F: - In neutropenic or unstable patients, use broad-spectrum Gram-negative cover (cefepime, piperacillin–tazobactam or meropenem) plus vancomycin (Gram-positive and MRSA cover). Add an echinocandin if candidaemia risk (TPN, femoral line, prior colonisation, broad-spectrum antibiotics).
+F: - Give antibiotics through all lumens in rotation.
+F: - De-escalate based on cultures.
+F: ## Catheter removal indications
+F: - Organisms: S. aureus, Pseudomonas aeruginosa, Candida and other fungi, mycobacteria, Bacillus, Micrococcus, Propionibacterium (cultures more than once), CRE or other MDR organisms difficult to eradicate.
+F: - Tunnel or port-pocket infection.
+F: - Septic thrombophlebitis, endocarditis, osteomyelitis or metastatic infection.
+F: - Haemodynamic instability or severe sepsis attributed to the line.
+F: - Persistent bacteraemia or fever over 48–72 hours despite appropriate antibiotics.
+F: - Relapse with the same organism after a completed course.
+F: - Short-term non-tunnelled catheters (remove anyway).
+F: ## Catheter salvage
+F: When the catheter is needed, venous access is difficult (thrombocytopenia, few sites), and the patient is stable with uncomplicated infection by low-virulence organisms (CoNS, enterococci, some Gram-negative bacilli).
+F: - Systemic antibiotics through the line, plus antibiotic lock therapy (high-concentration vancomycin, gentamicin or ciprofloxacin in heparin, dwelling 12 hours or more) or 70% ethanol locks (watch for catheter integrity and thrombosis).
+F: - Repeat cultures at 72 hours; remove the catheter if still positive.
+F: ## Duration
+F: - CoNS: 5–7 days if the catheter is removed; 10–14 days with lock therapy if retained.
+F: - S. aureus: at least 14 days after first negative culture if uncomplicated with the catheter removed and no endocarditis; 4–6 weeks if complicated or persistent.
+F: - Gram-negative bacilli: 7–14 days.
+F: - Enterococci: 7–14 days.
+F: - Candida: 14 days after first negative culture and symptom resolution, with the catheter removed. Echinocandin first, then fluconazole step-down if susceptible. Ophthalmological and echocardiographic assessment.
+F: - Septic thrombosis or endocarditis: 4–6 weeks. Anticoagulation for thrombosis.
+F: ## Exit-site infections
+F: Local care and topical or oral antibiotics; systemic antibiotics if not resolving.
+F: ## Prevention
+F: - Insertion bundle: hand hygiene, maximal sterile barriers, 2% chlorhexidine–alcohol skin antisepsis, ultrasound guidance, avoiding the femoral site, insertion checklists.
+F: - Maintenance bundle: daily review of line necessity, chlorhexidine-impregnated dressings or sponges, scrubbing the hub ("scrub the hub" 15 seconds), closed connector systems, scheduled changes of dressings and administration sets, minimising line access, chlorhexidine bathing.
+F: - Ethanol or antibiotic locks for prophylaxis in selected high-risk patients (recurrent CRBSI).
+F: - Staff education, surveillance and feedback of CLABSI rates (Lanzkowsky emphasises standardised central-line care bundles with institutional systems).
+F: - Limiting TPN, early removal of unneeded lines.
+@F w-ifi
+F: ## Risk factors
+F: - Host and disease: AML (especially induction and relapse), relapsed or refractory ALL, high-risk ALL in intensive phases (dexamethasone in induction), allogeneic HSCT (especially before engraftment and with GVHD on steroids), severe aplastic anaemia, CGD, older age (adolescents).
+F: - Treatment: prolonged (over 10 days) and profound (ANC under 0.1) neutropenia; high-dose corticosteroids; T-cell-depleting agents (ATG, alemtuzumab, fludarabine); mucositis; CVCs; TPN; broad-spectrum antibiotics; ICU stay.
+F: - Environmental: construction work (Aspergillus spores), contaminated air or water.
+F: - Mucormycosis: also iron overload or deferoxamine, hyperglycaemia or ketoacidosis, voriconazole breakthrough.
+F: - Candida: colonisation, GI translocation, CVC, TPN.
+F: ## Prophylaxis
+F: - Primary antifungal prophylaxis (Lanzkowsky; pediatric consensus): extended-spectrum azoles or echinocandins for AML, relapsed ALL and allogeneic HSCT.
+F: - Posaconazole (over 13 years in Lanzkowsky; now down to 2 years with delayed-release suspension or powder): AML and MDS induction, GVHD on steroids. TDM trough 0.7 mg/L or more.
+F: - Voriconazole: alternative, with TDM.
+F: - Micafungin or caspofungin (IV): when azoles interact (vincristine during ALL induction or consolidation, venetoclax), or with liver dysfunction.
+F: - Fluconazole: allogeneic HSCT without mould risk, low-risk settings (Candida only).
+F: - Liposomal amphotericin B intermittently: alternative.
+F: - Secondary prophylaxis after prior IFI, before further chemotherapy or HSCT.
+F: - Environmental: HEPA-filtered rooms for HSCT, avoid construction areas, plants, soil.
+F: ## Diagnosis (EORTC/MSGERC 2020 definitions: proven, probable, possible)
+F: - Host factors, clinical features and mycological evidence.
+F: - Imaging: CT chest (nodules, halo sign, air crescent, cavitation, wedge-shaped infarcts; in children, often non-specific nodules), CT sinuses, abdominal ultrasound or MRI (hepatosplenic candidiasis "bull's eye" lesions, often visible only after neutrophil recovery), brain MRI.
+F: - Biomarkers:
+F: - Galactomannan (serum, BAL; ODI 0.5 serum, 1.0 BAL). Useful for Aspergillus; less sensitive on mould-active prophylaxis.
+F: - β-D-glucan: most fungi except Mucorales and Cryptococcus.
+F: - Aspergillus or Mucorales PCR (blood, BAL).
+F: - Cryptococcal antigen.
+F: - Cultures; histopathology with special stains from biopsies (proven IFI); MALDI-TOF; susceptibility testing.
+F: - Clinical signs (Lanzkowsky): lower respiratory symptoms (cough, pleuritic chest pain, haemoptysis); new focal papulonodular rash or eschar; nasal discharge or eschar, periorbital swelling, palatal perforation; sinus erosion on CT; neurological signs with a mass lesion.
+F: ## Treatment by organism
+F: - Invasive aspergillosis:
+F: - Voriconazole first line. IV loading 9 mg/kg 12-hourly ×2 then 8 mg/kg 12-hourly (2–12 years; Lanzkowsky gives 7 mg/kg); oral 9 mg/kg 12-hourly (max 350 mg). TDM trough 1–5.5 mg/L. CYP2C19 polymorphism. Toxicity: visual disturbance, hepatotoxicity, photosensitivity, periostitis, QT.
+F: - Isavuconazole: alternative, better tolerated, fewer interactions; paediatric approval (6 years and older, 2023).
+F: - Liposomal amphotericin B (3–5 mg/kg): alternative or when azole-resistant.
+F: - Combination voriconazole plus anidulafungin or micafungin for severe disease (Lanzkowsky notes synergy data are limited).
+F: - Duration: at least 6–12 weeks and until lesions resolve and immunosuppression recovers.
+F: - Invasive candidiasis or candidaemia:
+F: - Echinocandin first (micafungin 2–4 mg/kg, caspofungin), then step-down to fluconazole (12 mg/kg load, then 6–12 mg/kg) when stable and susceptible (C. albicans, C. tropicalis, C. parapsilosis).
+F: - C. krusei and C. glabrata: echinocandin or amphotericin B.
+F: - C. auris (emerging, multidrug-resistant): echinocandin, strict infection control.
+F: - Remove the CVC. Ophthalmological examination, echocardiogram, imaging for dissemination.
+F: - Treat for 14 days after first negative culture. Chronic disseminated (hepatosplenic) candidiasis: fluconazole for months, and chemotherapy can continue.
+F: - Mucormycosis: liposomal amphotericin B 5–10 mg/kg plus urgent surgical debridement; isavuconazole or posaconazole for step-down or salvage.
+F: - Cryptococcus: liposomal amphotericin B plus flucytosine, then fluconazole.
+F: - Fusarium: voriconazole or liposomal amphotericin B. Scedosporium: voriconazole. Lomentospora: voriconazole plus terbinafine.
+F: ## Adjusting therapy
+F: - Therapeutic drug monitoring: voriconazole and posaconazole (and itraconazole) because of variable pharmacokinetics. Adjust for subtherapeutic levels or toxicity.
+F: - Breakthrough IFI on prophylaxis: switch class (from azole prophylaxis to liposomal amphotericin B), suspect mucor or resistant species, get tissue diagnosis.
+F: - Refractory disease: confirm diagnosis, check levels, imaging, consider combination or class change, surgery, reduce immunosuppression.
+F: - Drug interactions: azoles (strong CYP3A4 inhibitors) with vincristine (neurotoxicity, paralytic ileus; avoid or switch to echinocandin), calcineurin inhibitors (reduce doses, monitor levels), venetoclax (reduce dose), sirolimus, cyclophosphamide, anthracyclines; QT prolongation.
+F: - Renal or hepatic impairment: adjust doses (avoid IV voriconazole cyclodextrin in renal failure).
+F: - IRIS during neutrophil recovery is not treatment failure. Avoid unnecessary switches.
+F: ## Adjuncts
+F: - G-CSF or GM-CSF to shorten neutropenia; granulocyte transfusions in refractory cases with expected recovery.
+F: - Reduce steroids and immunosuppression; continue chemotherapy where possible with effective antifungal cover (delay can be harmful).
+F: ## Indications for surgery
+F: - Lesions near great vessels or the pericardium (risk of fatal haemorrhage).
+F: - Massive or recurrent haemoptysis.
+F: - Invasion of chest wall, bone, sinuses, orbit, brain abscess.
+F: - Endocarditis or infected vascular grafts.
+F: - Mucormycosis (debridement essential).
+F: - Persistent localised lesion before HSCT or intensive chemotherapy (to reduce reactivation).
+F: - Empyema, abscess drainage; diagnostic biopsy.
+F: - Skin or soft-tissue necrotic lesions; CVC removal.
+@F w-mucor
+F: ## Epidemiology and risk
+F: Mucormycosis is an angioinvasive mould infection by Mucorales (Rhizopus, Mucor, Rhizomucor, Lichtheimia, Cunninghamella). It is the third most common IFI in haematological malignancy after aspergillosis and candidiasis, with rising incidence (including COVID-associated mucormycosis in South Asia).
+F: - Risk factors:
+F: - AML or ALL with prolonged neutropenia; allogeneic HSCT with GVHD.
+F: - High-dose corticosteroids.
+F: - Breakthrough on voriconazole or echinocandin prophylaxis (no Mucorales activity).
+F: - Iron overload or deferoxamine (a siderophore for Rhizopus).
+F: - Hyperglycaemia or diabetic ketoacidosis (including steroid- or asparaginase-induced): acidosis impairs neutrophils and frees iron.
+F: - Malnutrition, trauma or burns, prematurity (GI and cutaneous forms), renal failure.
+F: - Lanzkowsky: patients with sinus disease are at increased risk.
+F: ## Pathogenesis
+F: Spores are inhaled or inoculated. Hyphae invade blood vessels (via CotH binding to GRP78 on endothelium), causing thrombosis, tissue infarction and necrosis (black eschar), with rapid spread and haematogenous dissemination.
+F: ## Clinical forms
+F: - Rhino-orbito-cerebral (sinus disease):
+F: - Facial pain or swelling, nasal congestion or discharge (bloody), fever.
+F: - Black necrotic eschar on the nasal turbinates or palate; palatal perforation.
+F: - Periorbital swelling, proptosis, ophthalmoplegia, vision loss (orbital apex syndrome), cranial nerve palsies (V, VII).
+F: - Cavernous sinus thrombosis, carotid occlusion, brain abscess, altered consciousness.
+F: - Pulmonary (commonest in neutropenia or HSCT): fever, cough, pleuritic chest pain, haemoptysis (can be massive). CT: reverse halo sign (central ground-glass with a ring of consolidation), more than 10 nodules, pleural effusion, cavitation, wedge-shaped infarcts. Can extend to the mediastinum and chest wall.
+F: - Cutaneous: trauma, catheter or adhesive sites; necrotic eschars; necrotising fasciitis.
+F: - Gastrointestinal: neonates (NEC-like), malnourished; gastric ulcers; perforation; bleeding.
+F: - Disseminated: brain, liver, spleen, heart; very high mortality.
+F: - Renal (isolated).
+F: ## Diagnosis
+F: - Have a high index of suspicion, especially with breakthrough on voriconazole, sinusitis plus neutropenia, or reverse halo.
+F: - Urgent biopsy or tissue sampling (endoscopy, BAL, skin, debridement):
+F: - Histopathology: broad (6–25 µm), ribbon-like, pauciseptate (aseptate) hyphae with irregular wide-angle (right-angle) branching; angioinvasion and necrosis. Calcofluor white or GMS stain.
+F: - Culture (often negative because hyphae are damaged during processing; don't grind tissue).
+F: - Molecular: Mucorales PCR on tissue, BAL or serum (circulating cell-free DNA; early detection). Species identification by MALDI-TOF or sequencing.
+F: - Galactomannan and β-D-glucan are negative (a clue when aspergillosis tests are negative).
+F: - Imaging: CT sinuses, orbit and brain plus MRI (extent, intracranial, cavernous sinus); CT chest; abdominal imaging.
+F: - Endoscopic nasal examination by ENT.
+F: ## Treatment (ECMM/MSG 2019 guidelines)
+F: Early treatment matters: delay of over 6 days doubles mortality.
+F: - Early, aggressive surgical debridement of all necrotic tissue, repeated as needed. Sinus and orbital debridement (orbital exenteration if needed), lung resection for localised lesions (near vessels or haemoptysis), skin debridement. Combined medical and surgical therapy improves survival.
+F: - Antifungal therapy:
+F: - First line: liposomal amphotericin B 5–10 mg/kg/day (10 mg/kg for CNS involvement). Monitor renal function and potassium. Lanzkowsky gives 5 mg/kg/day.
+F: - Isavuconazole (approved for mucormycosis; paediatric approval 2023) or posaconazole (delayed-release tablets or IV; TDM over 1 mg/L) as first line if amphotericin is contraindicated, and as step-down or salvage after response.
+F: - Combination (amphotericin B plus posaconazole or isavuconazole) is used in severe cases, though evidence is limited.
+F: - Duration: weeks to months, until resolution of clinical and radiological signs and reversal of immunosuppression.
+F: - Reverse predisposing factors:
+F: - Correct hyperglycaemia or ketoacidosis.
+F: - Taper steroids and immunosuppression.
+F: - Stop deferoxamine (use deferasirox or deferiprone if chelation needed).
+F: - G-CSF or GM-CSF; granulocyte transfusions in profound neutropenia.
+F: - Adjuncts (limited evidence): hyperbaric oxygen (rhino-cerebral), iron chelation with deferasirox (harmful in the DEFEAT trial in haematological malignancy).
+F: - Chemotherapy timing: delay or modify as needed; secondary prophylaxis (posaconazole or isavuconazole) during subsequent chemotherapy or HSCT.
+F: ## Prognosis
+F: Overall mortality 30–60% (higher with dissemination, CNS involvement, or persistent neutropenia). Survivors may have disfigurement (exenteration, maxillectomy) and need reconstruction.
+@F w-cns-fungal
+F: ## Background
+F: CNS fungal infections are uncommon but highly lethal complications in paediatric cancer patients, especially in AML, relapsed ALL, allogeneic HSCT, prolonged neutropenia, high-dose corticosteroids, and CVC/TPN use (Candida). They usually arise from haematogenous dissemination (lungs to brain) or direct extension (sinuses or orbit to the brain in mucor).
+F: ## Organisms and patterns
+F: - Aspergillus (the commonest CNS mould): disseminated from the lungs. Multiple abscesses at the grey–white junction and basal ganglia, haemorrhagic infarcts (angioinvasion), mycotic aneurysms, meningitis (rare). Focal deficits, seizures, altered consciousness.
+F: - Candida: neonates and HSCT recipients. Diffuse microabscesses (often small, multiple), meningitis (neonates), ventriculitis (shunts, Ommaya reservoirs), with disseminated candidiasis (eye, liver, spleen).
+F: - Mucorales: rhino-orbito-cerebral spread through the cribriform plate, orbital apex and cavernous sinus. Frontal lobe abscess, cavernous sinus thrombosis, carotid occlusion with infarction.
+F: - Cryptococcus neoformans: subacute meningitis or meningoencephalitis with raised ICP (headache, vomiting, visual and cranial nerve deficits), cryptococcomas (T-cell-deficient patients: steroids, fludarabine, HSCT, lymphoma).
+F: - Others: Fusarium, Scedosporium, Lomentospora (abscesses, resistance), dematiaceous moulds, endemic fungi (Histoplasma, Coccidioides).
+F: ## Diagnosis
+F: - MRI brain with gadolinium and DWI (abscesses with ring enhancement and restricted diffusion, infarcts, haemorrhage, meningeal enhancement, sinus or orbital extension, cerebritis) and MR angiography (aneurysms, thrombosis). CT if MRI is unavailable.
+F: - Search for the source: CT chest, sinuses, abdomen; ophthalmology (Candida endophthalmitis); echocardiogram.
+F: - CSF (after imaging excludes mass effect and coagulopathy is corrected): opening pressure (cryptococcus), cell count, glucose, protein, Gram stain and fungal culture, India ink, cryptococcal antigen (CrAg), galactomannan (CSF; high specificity for CNS aspergillosis), β-D-glucan, fungal PCR (Aspergillus, Mucorales, Candida), metagenomic sequencing.
+F: - Serum galactomannan, β-D-glucan, CrAg, blood cultures.
+F: - Stereotactic aspiration or biopsy for definitive diagnosis and culture (histopathology: hyphal morphology), especially if no other site is accessible.
+F: ## Treatment by organism
+F: - Aspergillus: voriconazole first line (excellent CNS and brain penetration; significantly better survival than amphotericin B in CNS aspergillosis). Loading then maintenance with TDM (trough 2–5.5 mg/L). Isavuconazole or posaconazole are alternatives; liposomal amphotericin B (5 mg/kg; higher doses) if azoles can't be used; combination with an echinocandin in refractory cases. Surgical drainage or excision of accessible abscesses improves outcome. Prolonged therapy (months).
+F: - Candida: liposomal amphotericin B (5 mg/kg) ± flucytosine (100 mg/kg/day in 4 doses; levels and blood counts) for induction, then fluconazole (high dose 12 mg/kg) step-down for susceptible isolates. Echinocandins have poor CNS penetration (not recommended). Remove infected devices (shunts, Ommaya, CVCs). Treat until resolution of CSF and radiological abnormalities.
+F: - Mucormycosis: liposomal amphotericin B 10 mg/kg/day plus urgent aggressive surgical debridement (sinuses, orbit, brain). Isavuconazole or posaconazole as step-down or salvage. Reverse risk factors (hyperglycaemia, steroids, deferoxamine).
+F: - Cryptococcus: induction with liposomal amphotericin B (3–4 mg/kg/day) plus flucytosine for at least 2 weeks (longer in non-HIV immunocompromised patients: 4–6 weeks), then consolidation with fluconazole (10–12 mg/kg/day for 8 weeks), then maintenance (6 mg/kg/day for 6–12 months). Manage raised ICP with repeated therapeutic LPs (reduce opening pressure by 50% or to under 20 cm H₂O) or a lumbar drain or shunt. Steroids aren't helpful (except for IRIS).
+F: - Scedosporium: voriconazole (± surgery). Fusarium: voriconazole or liposomal amphotericin B.
+F: ## Adjunctive measures
+F: - Neurosurgery: abscess drainage or excision, ventricular drainage for hydrocephalus, sinus debridement.
+F: - Control seizures; manage raised ICP; correct coagulopathy.
+F: - Reduce immunosuppression and corticosteroids; G-CSF; granulocyte transfusions.
+F: - Monitor drug interactions (azoles with vincristine, calcineurin inhibitors).
+F: - Defer chemotherapy or HSCT until infection is controlled; secondary prophylaxis afterwards.
+F: - Repeat imaging to monitor response (paradoxical worsening with neutrophil recovery or IRIS).
+F: ## Prognosis
+F: Historically, mortality is over 80–90% for CNS aspergillosis and mucormycosis. Survival has improved to about 40–60% with voriconazole and surgery for aspergillosis. Neurological sequelae are common.
+@F w-pcp
+F: ## Background
+F: Pneumocystis jirovecii is an atypical fungus (yeast-like; Lanzkowsky) that causes potentially fatal pneumonia (PCP or PJP) in immunocompromised hosts, with T-cell (CD4) deficiency the key defect. Lanzkowsky lists it under fungi. Without prophylaxis, the incidence in ALL is historically 20–25%; with co-trimoxazole prophylaxis it's almost zero. The β-D-glucan wall component and the lack of ergosterol explain why amphotericin and azoles are ineffective.
+F: ## Risk factors
+F: - ALL (all phases, especially prolonged maintenance with steroid pulses), lymphoma, brain tumours on prolonged dexamethasone, allogeneic and autologous HSCT, T-cell-depleting agents (fludarabine, ATG, alemtuzumab, temozolomide with RT), high-dose corticosteroids (20 mg/day prednisolone equivalent or more for 4 weeks or longer), lymphopenia (CD4 under 200), rituximab, idelalisib.
+F: - Non-adherence to or absence of prophylaxis, especially when co-trimoxazole is stopped for myelosuppression or replaced by less effective agents.
+F: - Steroid tapering may unmask PCP.
+F: ## Clinical presentation
+F: - In non-HIV patients: often acute or subacute (days), fever, dry non-productive cough, progressive dyspnoea and tachypnoea, hypoxaemia out of proportion to clinical and radiological signs (desaturation on exertion), few auscultatory findings.
+F: - Can progress rapidly to respiratory failure.
+F: - Pneumothorax (pneumatoceles).
+F: ## Investigations
+F: - Pulse oximetry or ABG: hypoxaemia, widened A–a gradient.
+F: - Raised LDH (non-specific; marker of severity).
+F: - Serum β-D-glucan: very high sensitivity; negative values make PCP unlikely.
+F: - Chest X-ray: bilateral perihilar interstitial or reticular infiltrates; may be normal early.
+F: - HRCT chest: bilateral ground-glass opacities (diffuse or perihilar, upper-lobe predominance; "crazy paving"), cysts or pneumatoceles; sensitive even with a normal X-ray.
+F: - Microbiology:
+F: - BAL (preferred; sensitivity over 90%) or induced sputum (older children), or nasopharyngeal aspirates or oral washes for PCR.
+F: - Direct immunofluorescence (DFA) or special stains (Grocott methenamine silver, Giemsa, toluidine blue) for cysts and trophic forms.
+F: - Quantitative PCR (very sensitive; high loads mean infection, low loads may mean colonisation).
+F: - Co-infections: CMV, bacteria, viruses, fungi (BAL multiplex).
+F: ## Treatment
+F: - First line: high-dose co-trimoxazole, TMP 15–20 mg/kg/day (SMX 75–100 mg/kg/day) IV in 3–4 divided doses, switching to oral when improving. 21 days (14–21 days in non-HIV; most use 21).
+F: - Adjunctive corticosteroids: proven in HIV with PaO₂ under 70 mmHg or A–a gradient over 35. In non-HIV patients the evidence is less clear (observational), but they're often used for moderate to severe hypoxaemia. Prednisolone 1 mg/kg twice daily for 5 days, then once daily for 5 days, then 0.5 mg/kg daily for 11 days. Start within 72 hours.
+F: - Alternatives for intolerance or treatment failure:
+F: - IV pentamidine (4 mg/kg/day): nephrotoxicity, hypo- or hyperglycaemia, pancreatitis, hypotension, QT.
+F: - Primaquine plus clindamycin: check G6PD (haemolysis).
+F: - Atovaquone (mild to moderate disease; less effective).
+F: - Trimetrexate (historical).
+F: - Treatment failure: lack of improvement after 4–8 days. Reconsider diagnosis and co-infection; switch (to pentamidine or primaquine–clindamycin). Caspofungin (in combination) in salvage reports.
+F: - Supportive: oxygen, high-flow nasal cannula, CPAP or non-invasive ventilation, mechanical ventilation (lung-protective), ECMO (rare).
+F: - Co-trimoxazole toxicities: myelosuppression, rash (including SJS/TEN), hepatitis, hyperkalaemia, renal impairment, nausea, MTX interaction (avoid around HD-MTX). Monitor blood counts and potassium.
+F: - Hold chemotherapy during acute illness; resume with prophylaxis.
+F: ## Prophylaxis (Lanzkowsky)
+F: - Co-trimoxazole is the standard of care: 5 mg/kg/day TMP (150 mg/m²/day; max 320 mg/day) divided twice daily on 2–3 consecutive days per week (or three times weekly). Continue throughout chemotherapy and for 3 (to 6) months after completion; after HSCT, until immune reconstitution (at least 6 months, and while on immunosuppression).
+F: - Second-line agents (all inferior; Lanzkowsky): dapsone (2 mg/kg daily; G6PD, methaemoglobinaemia), atovaquone (30 mg/kg daily for 1–3 months, 45 mg/kg for 4–24 months, 30 mg/kg over 24 months; expensive), IV pentamidine monthly (4 mg/kg) or inhaled pentamidine (over 5 years; upper-lobe breakthrough).
+F: - Myelosuppression is less common with co-trimoxazole in children than adults. Don't stop prophylaxis for mild cytopenias.
+F: ## Prognosis
+F: Mortality in non-HIV immunocompromised patients is 30–60% (higher than in HIV) and higher still with mechanical ventilation. Prevention is crucial.
+@F w-cmv
+F: ## Background
+F: Cytomegalovirus (CMV), a β-herpesvirus, is the most important viral infection after allogeneic HSCT. Most infections are reactivation of latent virus in seropositive recipients, so recipient serostatus is the main risk factor. Lanzkowsky's table puts CMV as a key infection at 30–120 days post-transplant. CMV can cause direct end-organ disease and indirect effects (GVHD, bacterial and fungal infections, graft failure, mortality).
+F: ## Risk factors
+F: - Recipient CMV-seropositive (R+), especially with a seronegative donor (D−/R+: no donor CMV-specific T cells). D+/R− risks primary infection from the graft.
+F: - T-cell depletion (ATG, alemtuzumab, ex vivo depletion, post-transplant cyclophosphamide), cord blood, haploidentical donors, mismatched unrelated donors.
+F: - Acute or chronic GVHD and high-dose steroids.
+F: - Delayed immune reconstitution, lymphopenia.
+F: - Also seen in intensive chemotherapy (ALL, rituximab, alemtuzumab), but routine prophylaxis isn't recommended outside transplant (Lanzkowsky).
+F: ## Definitions
+F: - CMV infection: virus detected (PCR DNAemia) in blood without symptoms.
+F: - CMV disease: end-organ involvement with symptoms. Pneumonitis (the most severe; mortality historically about 50%), GI disease (oesophagitis, gastritis, colitis: diarrhoea, bleeding; diagnosis needs biopsy with IHC since blood PCR may be negative), hepatitis, retinitis (rare in HSCT), encephalitis, nephritis, marrow suppression (graft failure).
+F: - Refractory infection: rising viral load (over 1 log) after 2 or more weeks of appropriate therapy. Resistance: genotypic mutations (UL97: ganciclovir; UL54: ganciclovir, foscarnet, cidofovir; UL56: letermovir).
+F: ## Prevention
+F: - Donor selection: CMV-seropositive donors for seropositive recipients where possible; CMV-negative donors for seronegative recipients.
+F: - CMV-safe blood products (leukoreduced or seronegative) for seronegative recipients.
+F: - Letermovir prophylaxis: a CMV terminase-complex (UL56) inhibitor with no myelosuppression. For CMV-seropositive allogeneic HSCT recipients from engraftment (day 0–28) to day 100. Extended to day 200 in high risk (GVHD, steroids, T-cell depletion). Reduces clinically significant CMV infection and all-cause mortality (adult phase III). Lanzkowsky says paediatric studies were ongoing; update beyond Lanzkowsky: FDA approved letermovir for paediatric HSCT recipients (2024). Interactions with cyclosporine (raise letermovir levels), tacrolimus, voriconazole (lowers voriconazole levels).
+F: - Pre-emptive strategy (still widely used, and where letermovir isn't available): weekly quantitative CMV PCR (plasma or whole blood) from engraftment to day 100 (and longer with GVHD or T-cell depletion). Start treatment when viral load exceeds an institutional threshold (e.g. over 1,000 IU/mL, or rising). Lanzkowsky notes pre-emptive therapy is as effective as ganciclovir prophylaxis with less myelosuppression.
+F: - Ganciclovir or valganciclovir prophylaxis: effective but myelosuppressive (delays engraftment); not preferred.
+F: - High-dose acyclovir or valacyclovir: weak CMV activity (historical).
+F: - Monitor for late CMV after stopping prophylaxis (day 100–200).
+F: ## Pre-emptive therapy and treatment
+F: - Ganciclovir IV 5 mg/kg twice daily (induction) for 1–2 weeks, then 5 mg/kg once daily (maintenance) until 2 negative PCRs (Lanzkowsky). Toxicity: neutropenia, thrombocytopenia (G-CSF support), renal dose adjustment.
+F: - Valganciclovir oral: maintenance or pre-emptive in children who can absorb (adjusted for BSA and creatinine clearance; good bioavailability).
+F: - Foscarnet (60–90 mg/kg twice daily, induction): when cytopenias preclude ganciclovir, before engraftment, or for ganciclovir resistance. Toxicity: nephrotoxicity, electrolyte wasting (Mg, Ca, K, PO₄), seizures. Hydrate and monitor.
+F: - Cidofovir (weekly, with probenecid and hydration): nephrotoxic. For resistance (also adenovirus).
+F: - Maribavir (UL97 kinase inhibitor; FDA 2021 for refractory or resistant CMV in patients aged 12 and over, 35 kg and over): fewer cytopenias and less nephrotoxicity than conventional therapy (SOLSTICE trial); dysgeusia.
+F: - Adoptive immunotherapy: CMV-specific cytotoxic T lymphocytes (donor-derived or third-party, e.g. posoleucel, viralym-M) for refractory infection (Lanzkowsky: being studied).
+F: - CMV pneumonia: ganciclovir (or foscarnet) plus IVIG or CMV-specific immunoglobulin (often used, though benefit is debated), plus supportive care.
+F: - Reduce immunosuppression where possible (taper steroids).
+F: - Genotypic resistance testing if viral load rises after 2 weeks of therapy.
+F: ## Monitoring and duration
+F: Weekly PCR. Treat until 1–2 consecutive negative or sub-threshold results (minimum 2–3 weeks for pre-emptive; longer for disease). Secondary prophylaxis or continued monitoring afterwards.
+F: ## Outcome
+F: Letermovir prophylaxis and pre-emptive strategies have greatly reduced CMV disease (from about 30% to under 5%). CMV pneumonia still carries 30–50% mortality.
+@F w-cdiff
+F: ## Background
+F: Clostridioides (formerly Clostridium) difficile is an anaerobic, spore-forming, toxin-producing (toxin A and B; binary toxin in hypervirulent NAP1/027) Gram-positive bacillus. It's the leading cause of healthcare-associated diarrhoea. Children with cancer are at high risk: frequent hospitalisation, broad-spectrum antibiotics (cephalosporins, clindamycin, carbapenems, fluoroquinolones), chemotherapy (mucosal injury), PPIs, neutropenia, HSCT, enteral feeds. Lanzkowsky lists C. difficile among anaerobic pathogens and notes the increased risk with antibacterial prophylaxis.
+F: ## Clinical spectrum
+F: Asymptomatic colonisation (very common in infants under 1 year: 30–70%, and in hospitalised oncology patients), mild to moderate diarrhoea, colitis (fever, abdominal pain, leukocytosis), pseudomembranous colitis, fulminant colitis (toxic megacolon, ileus, perforation, shock), and recurrence (20–30%).
+F: ## Diagnosis
+F: - Test only symptomatic patients with clinically significant diarrhoea (3 or more unformed stools in 24 hours) and no laxatives in the previous 48 hours. Don't test children under 1 year (colonisation), and avoid testing 1–2 year olds routinely unless other causes are excluded. Don't test for cure.
+F: - Multistep algorithm: GDH antigen plus toxin EIA, with arbitration by nucleic acid amplification testing (NAAT/PCR); or NAAT plus toxin. NAAT alone overdiagnoses colonisation.
+F: - Severity: in adults, WBC 15,000 or more or creatinine over 1.5 mg/dL is severe; fulminant is hypotension, shock, ileus or megacolon. In children, use clinical judgement, as WBC is unreliable in neutropenia. Abdominal imaging (CT) for severe disease.
+F: - Differential: chemotherapy-related diarrhoea or mucositis, typhlitis, GVHD, viral (norovirus, rotavirus, adenovirus, CMV), other bacteria, Giardia, Cryptosporidium.
+F: ## Treatment (IDSA/SHEA 2017 paediatric; 2021 adult update)
+F: - General: stop the inciting antibiotics if possible (or narrow them), stop PPIs, avoid antimotility agents, hydrate and correct electrolytes.
+F: - Initial episode, non-severe:
+F: - Children: oral metronidazole (7.5 mg/kg three or four times daily, max 500 mg) or oral vancomycin (10 mg/kg four times daily, max 125 mg) for 10 days. Lanzkowsky recommends oral metronidazole or oral vancomycin.
+F: - Fidaxomicin (oral 32 mg/kg/day in 2 doses, max 400 mg/day, for 10 days) is approved for children 6 months and older. It has a lower recurrence rate than vancomycin (SUNSHINE trial) and is increasingly preferred in high-risk patients (oncology, HSCT).
+F: - In adults, fidaxomicin or vancomycin is preferred and metronidazole is no longer recommended (except when these aren't available). Differs from Lanzkowsky / update: oral vancomycin or fidaxomicin is now favoured over metronidazole in immunocompromised children.
+F: - Severe: oral vancomycin or fidaxomicin (metronidazole not recommended).
+F: - Fulminant: high-dose oral or nasogastric vancomycin (500 mg four times daily in adults; 10 mg/kg four times daily, max 500 mg in children) plus IV metronidazole; rectal vancomycin enemas if ileus. Surgical consultation (subtotal colectomy or diverting loop ileostomy with colonic lavage) for toxic megacolon, perforation or refractory shock.
+F: - First recurrence: fidaxomicin (standard or extended-pulsed), or a vancomycin tapered and pulsed regimen, or vancomycin standard course if metronidazole was used first.
+F: - Second or subsequent recurrence: vancomycin taper/pulse, fidaxomicin, vancomycin followed by rifaximin, bezlotoxumab (anti-toxin B monoclonal antibody, adjunct to reduce recurrence; approved for 1 year and older; discontinued from market in 2025), and faecal microbiota transplantation (FMT) or approved microbiome products (Rebyota, Vowst; adults). Use FMT cautiously in neutropenic or immunosuppressed patients (case series show safety, but there's a risk of transmitting pathogens, including MDR organisms).
+F: ## Implications for chemotherapy
+F: Continue chemotherapy where possible with treatment. Consider secondary prophylaxis with oral vancomycin during subsequent broad-spectrum antibiotic courses in high-risk patients with recurrent CDI (limited evidence).
+F: ## Infection control
+F: - Contact precautions (gowns and gloves) in a single room with dedicated equipment for the duration of diarrhoea (and 48 hours after resolution, or until discharge in some institutions).
+F: - Hand hygiene with soap and water (alcohol doesn't kill spores) during outbreaks or after contact.
+F: - Environmental cleaning with sporicidal agents (chlorine-based, 1,000–5,000 ppm hypochlorite).
+F: - Antimicrobial stewardship: reduce high-risk antibiotics (clindamycin, cephalosporins, fluoroquinolones), shorter courses; limit PPIs.
+F: - Surveillance and education. Probiotics aren't recommended in immunocompromised patients (bacteraemia or fungaemia risk).
+@F w-pml
+F: ## Definition
+F: Progressive multifocal leukoencephalopathy (PML) is a demyelinating opportunistic infection of the CNS. It's caused by reactivation of JC polyomavirus (JCV), which infects and lyses oligodendrocytes (and astrocytes). It occurs almost exclusively with severe cellular immunosuppression. Rare in children.
+F: ## Epidemiology and risk
+F: - Most adults are seropositive (latent infection in kidneys, marrow, lymphoid tissue). Reactivation with a mutated, neurotropic rearranged regulatory region.
+F: - Settings: HIV/AIDS (CD4 under 200); haematological malignancies (CLL, lymphoma, ALL); HSCT; solid organ transplant; primary immunodeficiencies (DOCK8, CD40L, hyper-IgM, SCID).
+F: - Drugs: rituximab (boxed warning) and other anti-CD20 agents; brentuximab vedotin (boxed warning); natalizumab; fludarabine, bendamustine; alemtuzumab; mycophenolate; efalizumab; dimethyl fumarate; ibrutinib; CAR-T; long-term immunosuppression in GVHD.
+F: ## Clinical features
+F: Subacute progressive (weeks) multifocal neurological deficits:
+F: - Hemiparesis, limb weakness.
+F: - Cognitive and behavioural decline, dementia.
+F: - Visual deficits (homonymous hemianopia, cortical blindness).
+F: - Speech disturbances (aphasia, dysarthria).
+F: - Ataxia (cerebellar involvement), seizures (about 20%; juxtacortical lesions).
+F: - Typically no fever or raised ICP.
+F: ## Diagnosis
+F: - MRI brain: asymmetric, multifocal, bilateral subcortical white-matter lesions (involving U-fibres), T2/FLAIR hyperintense, T1 hypointense, without mass effect and usually non-enhancing (enhancement suggests PML-IRIS), with peripheral DWI restriction ("milky way" microcysts). Common in parieto-occipital, frontal, cerebellar peduncles and posterior fossa.
+F: - CSF JCV PCR: highly specific (sensitivity 70–90%; repeat if negative with high suspicion). CSF otherwise normal or mildly raised protein.
+F: - Brain biopsy if CSF is negative: demyelination, enlarged oligodendroglial nuclei with viral inclusions, bizarre astrocytes, JCV detection (IHC, ISH, PCR).
+F: - AAN criteria: definite (histology, or clinical plus imaging plus CSF PCR), probable, possible.
+F: - Differential: CNS lymphoma or leukaemia, chemotherapy or RT leukoencephalopathy (MTX), PRES, ADEM, other infections (toxoplasmosis, CMV, VZV, HHV-6, fungal), stroke, MS.
+F: ## Treatment
+F: There's no proven specific antiviral therapy. The cornerstone is restoring immune function:
+F: - Stop or reduce immunosuppressive agents (rituximab, brentuximab, mycophenolate, calcineurin inhibitors, steroids as possible); plasma exchange to remove natalizumab (MS).
+F: - HIV: start or optimise ART.
+F: - Recovery of T-cell function (G-CSF has no specific role).
+F: - Investigational or off-label options:
+F: - Immune checkpoint inhibitors (pembrolizumab, nivolumab) to reinvigorate JCV-specific T cells: responses in some patients (case series).
+F: - JCV-specific or BK-virus-specific (cross-reactive) T-cell therapy (allogeneic third-party polyomavirus-specific T cells): promising case series.
+F: - IL-7 (CYT107), IL-2.
+F: - Cidofovir, cytarabine, mefloquine and mirtazapine (5-HT2A receptor blockade, theoretically preventing viral entry): no proven benefit in trials.
+F: - IRIS (paradoxical inflammatory worsening with contrast enhancement, oedema and mass effect during immune recovery): corticosteroids for severe PML-IRIS.
+F: - Supportive and rehabilitative care; seizure control.
+F: ## Prognosis
+F: Poor: 1-year mortality 30–50% (higher in haematological malignancy, about 70–90%). Survivors often have severe neurological disability. Better prognosis with early immune reconstitution, low CSF JCV load and inflammatory (enhancing) lesions.
+F: ## Prevention
+F: Avoid unnecessary prolonged immunosuppression; be vigilant in high-risk drug use; JCV serostatus is used in MS natalizumab risk stratification.
+@F w-iris
+F: ## Definition
+F: Immune reconstitution inflammatory syndrome (IRIS) is a paradoxical clinical deterioration during recovery of immune function (neutrophil or lymphocyte recovery after chemotherapy or HSCT, steroid withdrawal, ART in HIV, TNF-inhibitor withdrawal). It results from an exaggerated inflammatory response to pathogens or antigens (viable or non-viable), not from treatment failure or new infection.
+F: - Paradoxical IRIS: worsening of a known, treated infection.
+F: - Unmasking IRIS: new presentation of a previously subclinical infection.
+F: ## Settings in haematological malignancy
+F: - Neutrophil recovery after AML or ALL induction or consolidation, or HSCT engraftment.
+F: - Invasive aspergillosis: enlargement of pulmonary nodules, cavitation (air-crescent sign appears with neutrophil recovery), new nodules, haemoptysis, fever, while galactomannan falls.
+F: - Chronic disseminated (hepatosplenic) candidiasis: the classic example. Fever, right upper quadrant pain, raised ALP and hepatosplenic lesions appearing only after neutrophil recovery (ultrasound or MRI "bull's eye" or target lesions), despite negative blood cultures.
+F: - Cryptococcal meningitis (IRIS with raised ICP).
+F: - Mycobacterial infections: tuberculosis, BCG (BCG-itis), non-tuberculous mycobacteria with lymphadenitis.
+F: - Viral: PML-IRIS (JCV: enhancing lesions), HSV or VZV, hepatitis B flare, CMV (vitritis).
+F: - Pneumocystis (after steroid taper).
+F: - Also: lymphoma or HLH flares, sarcoid-like reactions, autoimmune phenomena.
+F: ## Diagnosis
+F: There are no specific tests; it's a diagnosis of exclusion based on:
+F: - Temporal relation to immune recovery (neutrophil counts rising, ALC recovery, steroid taper, engraftment).
+F: - Paradoxical clinical or radiological worsening (fever, enlarging or new lesions, inflammatory signs) of a known infection that had been improving or appropriately treated, or new inflammatory presentation.
+F: - Raised inflammatory markers (CRP, ferritin, IL-6).
+F: - Negative or falling microbiological markers (sterile cultures, falling galactomannan or β-D-glucan, falling CMV/JCV loads), and adequate antimicrobial levels (TDM).
+F: - Exclusion of alternative causes: treatment failure (resistance, inadequate drug levels), new or secondary infection, drug toxicity or fever, relapse or progression of malignancy, GVHD, engraftment syndrome, HLH. Biopsy or BAL when possible (histology shows granulomatous or inflammatory reaction with few or no viable organisms; culture negative).
+F: - Imaging: CT chest, liver and spleen ultrasound or MRI, PET-CT (inflammatory activity).
+F: ## Management
+F: - Continue the appropriate antimicrobial therapy (don't stop). Avoid unnecessary switching of antifungals: switching for presumed failure leads to toxicity and cost.
+F: - Mild: observation, NSAIDs or antipyretics.
+F: - Moderate to severe or symptomatic IRIS (persistent fever, organ dysfunction, hepatosplenic candidiasis, pulmonary compromise, CNS involvement): corticosteroids, e.g. prednisone or prednisolone 0.5–1 mg/kg/day (or 1–2 mg/kg in severe cases), tapered over 2–8 weeks once symptoms resolve. In chronic disseminated candidiasis, steroids lead to rapid defervescence and symptom resolution, allowing continued chemotherapy.
+F: - Steroid-sparing or alternative agents for refractory cases: TNF-α inhibitors (infliximab, adalimumab), thalidomide, anakinra, tocilizumab (case reports).
+F: - Surgical drainage of abscesses (e.g. lymphadenitis, liver abscess).
+F: - Continue chemotherapy or HSCT if possible; IRIS isn't usually an indication to delay. Chronic disseminated candidiasis requires prolonged fluconazole (months) during continued therapy.
+F: - Monitor for true failure: repeat imaging and biomarkers, and biopsy if no improvement.
+F: ## Prognosis
+F: Usually self-limiting with good outcome when recognised. Misdiagnosis as treatment failure leads to unnecessary changes and delays in cancer therapy.
