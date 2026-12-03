@@ -19,6 +19,10 @@ Q: Schiller–Duval bodies are characteristic of:
 - Dysgerminoma
 - Mature teratoma
 E: Perivascular structures with a central capillary lined by columnar cells.
+W: Embryonal carcinoma shows sheets of primitive cells, not Schiller–Duval bodies.
+W: Choriocarcinoma shows syncytio- and cytotrophoblast.
+W: Dysgerminoma shows nests of clear cells with lymphocytic septa.
+W: Mature teratoma contains differentiated tissues of three germ layers.
 Q: Which serum marker is markedly elevated in choriocarcinoma?
 * β-hCG
 - AFP
@@ -26,6 +30,10 @@ Q: Which serum marker is markedly elevated in choriocarcinoma?
 - CEA
 - CA-125
 E: Syncytiotrophoblasts produce β-hCG.
+W: AFP marks yolk sac elements, not choriocarcinoma.
+W: LDH is non-specific.
+W: CEA is an adult GI marker.
+W: CA-125 is an ovarian epithelial marker.
 Q: A resected mature teratoma is associated with a raised AFP. What does this imply?
 * Malignant germ cell elements (e.g., yolk sac) are present; histology must be reviewed
 - Normal for teratomas
@@ -33,6 +41,10 @@ Q: A resected mature teratoma is associated with a raised AFP. What does this im
 - Laboratory error only
 - Immature grade 1 teratoma
 E: Pure teratomas do not secrete AFP or β-hCG.
+W: Pure mature teratomas do not secrete AFP.
+W: Liver metastases are not the explanation.
+W: A real AFP rise should not be dismissed as error.
+W: Low-grade immature teratoma does not secrete AFP.
 Q: Isochromosome 12p is characteristic of:
 * Adolescent/adult-type germ cell tumours
 - Infant sacrococcygeal yolk sac tumours
@@ -40,6 +52,10 @@ Q: Isochromosome 12p is characteristic of:
 - Neuroblastoma
 - Hepatoblastoma
 E: i(12p) is present in ~80% of adult testicular GCTs; childhood GCTs show 1q/20q gains and 1p/6q losses.
+W: Infant yolk sac tumours have 1p/6q loss, not i(12p).
+W: Neonatal mature teratomas have a normal karyotype.
+W: Neuroblastoma has MYCN/1p/11q changes.
+W: Hepatoblastoma has CTNNB1 mutations.
 Q: Which serum microRNA cluster is overexpressed in all malignant GCTs?
 * miR-371–373 (and miR-302)
 - miR-21
@@ -47,6 +63,10 @@ Q: Which serum microRNA cluster is overexpressed in all malignant GCTs?
 - miR-17–92
 - let-7
 E: These miRNAs are emerging universal serum markers.
+W: miR-21 is a general oncomiR, not GCT-specific.
+W: miR-155 is linked to lymphoma.
+W: miR-17–92 is linked to MYC-driven tumours.
+W: let-7 is a tumour-suppressor family.
 Q: Why must AFP in infants with suspected GCT be interpreted carefully?
 * Physiological AFP is very high at birth and falls over the first year, requiring age-specific norms
 - AFP is never produced by infants
@@ -54,6 +74,10 @@ Q: Why must AFP in infants with suspected GCT be interpreted carefully?
 - AFP rises with age
 - AFP is unreliable in girls
 E: Normal neonatal AFP levels are high and decline to adult levels by ~8–12 months.
+W: Infants produce large amounts of AFP.
+W: Many tumours secrete AFP, not only teratomas.
+W: AFP falls, not rises, with age in infancy.
+W: Sex does not affect AFP reliability.
 
 
 Q: Which structure is characteristic of yolk sac tumour?
@@ -61,15 +85,23 @@ Q: Which structure is characteristic of yolk sac tumour?
 - Call–Exner bodies
 - Homer Wright rosettes
 - Psammoma bodies
-- Rising β-hCG always means progression
+- Rosenthal fibres
 E: YST secretes AFP. Call–Exner bodies belong to granulosa cell tumours.
+W: Call–Exner bodies are granulosa cell tumour.
+W: Homer Wright rosettes are neuroblastoma/medulloblastoma.
+W: Psammoma bodies are meningioma/papillary carcinoma.
+W: Rosenthal fibres are pilocytic astrocytoma.
 Q: A boy's β-hCG rises sharply in the first days of chemotherapy for a choriocarcinoma-containing GCT. What is the likely explanation?
 * Tumour cell lysis releasing marker, not progression
 - Primary chemoresistance
 - Laboratory error only
 - A new second tumour
-- AFP is unrelated to tumour activity at any age
+- Contamination of the sample with maternal blood
 E: Transient surges from lysis are recognised, so judge markers by their decline after the first cycles.
+W: Chemoresistance shows as a plateau or rise after the first cycles, not a transient early surge.
+W: A real early rise from lysis is expected; it is not error.
+W: A second tumour is unlikely within days.
+W: Maternal contamination is not relevant in a boy on chemotherapy.
 
 @T gct-clin | Extracranial germ cell tumors | Sites, presentation and management of extracranial germ cell tumours | easy | Lanzkowsky ch. 28
 R: Sites: sacrococcygeal 42% (commonest extragonadal), ovary 24%, testis 9%, mediastinum 7%, retroperitoneum 4%. ~20% metastatic (lungs, liver, nodes). Sacrococcygeal teratoma: neonatal, mostly benign — complete excision INCLUDING the coccyx (recurrence, often as YST, if coccyx left); malignancy risk rises with delayed resection. Ovarian: abdominal pain/mass, torsion; dysgerminoma 10–20% bilateral; gliomatosis peritonei doesn't affect prognosis. Testis: prepubertal YST (85% stage I), surgery via inguinal orchiectomy with high ligation — never transscrotal (upstages). Mediastinal NGGCT in adolescent males — associated with Klinefelter. Gonadoblastoma/dysgerminoma in phenotypic females with Y chromosome (gonadal dysgenesis) → prophylactic gonadectomy. Treatment: surgery; stage I gonadal tumours observed with marker monitoring; others PEB (cisplatin, etoposide, bleomycin) — 3 vs 4 cycles by risk; carboplatin substitution (UK) to reduce ototoxicity; mature/immature teratomas surgery alone (immature teratoma in children: surgery even with microscopic YST foci per COG). Overall survival >90% for most.
@@ -87,6 +119,10 @@ Q: What is the most common site of extragonadal germ cell tumours in children?
 - Pineal gland
 - Neck
 E: Sacrococcygeal tumours account for ~42% of childhood GCTs.
+W: Mediastinum is second.
+W: Retroperitoneum is less common.
+W: Pineal is the main intracranial site, less common overall.
+W: Neck is rare.
 Q: Which surgical principle is essential for sacrococcygeal teratoma?
 * En bloc resection including the coccyx
 - Biopsy only
@@ -94,6 +130,10 @@ Q: Which surgical principle is essential for sacrococcygeal teratoma?
 - Radiotherapy instead of surgery
 - Delay surgery until age 2
 E: Failure to remove the coccyx leads to recurrence, frequently as malignant yolk sac tumour.
+W: Biopsy alone leaves tumour behind.
+W: Sparing the coccyx gives 30–40% recurrence.
+W: RT is not used for teratoma.
+W: Delay risks malignant change.
 Q: A suspected testicular tumour should be removed by:
 * Radical inguinal orchiectomy with high ligation of the cord
 - Transscrotal orchiectomy
@@ -101,6 +141,10 @@ Q: A suspected testicular tumour should be removed by:
 - Partial orchiectomy via scrotum
 - Laparoscopy
 E: The transscrotal approach risks scrotal contamination and upstages the tumour.
+W: Transscrotal surgery violates the scrotum and upstages.
+W: Scrotal biopsy causes spillage.
+W: Partial scrotal orchiectomy risks spillage.
+W: Laparoscopy is not used.
 Q: The standard chemotherapy for malignant germ cell tumours is:
 * Cisplatin, etoposide and bleomycin (PEB)
 - Vincristine, dactinomycin, cyclophosphamide
@@ -108,6 +152,10 @@ Q: The standard chemotherapy for malignant germ cell tumours is:
 - ABVD
 - Carboplatin and vincristine
 E: Platinum-based PEB; carboplatin (JEB) is used in UK protocols to reduce ototoxicity/nephrotoxicity.
+W: VAC is RMS therapy.
+W: MAP is osteosarcoma therapy.
+W: ABVD is Hodgkin therapy.
+W: Carboplatin/vincristine is LGG therapy.
 Q: Prepubertal boys with stage I testicular yolk sac tumour are managed with:
 * Orchiectomy then observation with serial AFP and imaging
 - PEB × 4
@@ -115,6 +163,10 @@ Q: Prepubertal boys with stage I testicular yolk sac tumour are managed with:
 - Retroperitoneal lymph node dissection
 - HSCT
 E: Surgery alone with close marker surveillance; chemotherapy is reserved for marker failure or recurrence.
+W: PEB is for recurrence or higher stage.
+W: RT is not used.
+W: RPLND is not needed in prepubertal boys.
+W: HSCT is not indicated.
 Q: Gonadoblastoma and dysgerminoma typically arise in:
 * Phenotypic females with a Y chromosome (gonadal dysgenesis)
 - Boys with Down syndrome
@@ -122,6 +174,10 @@ Q: Gonadoblastoma and dysgerminoma typically arise in:
 - Girls with Turner 45,X without Y material
 - Children with NF1
 E: Y-chromosome material in dysgenetic gonads warrants gonadectomy.
+W: Down syndrome is linked to testicular GCT but not gonadoblastoma.
+W: BWS is linked to embryonal tumours.
+W: 45,X without Y material carries no gonadoblastoma risk.
+W: NF1 is not linked.
 Q: Which syndrome is associated with mediastinal NGGCT in adolescent males?
 * Klinefelter syndrome
 - Turner syndrome
@@ -129,6 +185,10 @@ Q: Which syndrome is associated with mediastinal NGGCT in adolescent males?
 - Li–Fraumeni
 - Noonan
 E: Klinefelter (47,XXY) predisposes to mediastinal germ cell tumours.
+W: Turner is linked only with Y material.
+W: Down is linked to testicular GCT.
+W: Li–Fraumeni is not linked.
+W: Noonan is not linked.
 Q: Dysgerminoma is bilateral in approximately:
 * 10–20%
 - 0%
@@ -136,6 +196,10 @@ Q: Dysgerminoma is bilateral in approximately:
 - 80%
 - 100%
 E: Contralateral ovary should be assessed.
+W: Some are bilateral.
+W: 50% overestimates.
+W: 80% overestimates.
+W: Not all are bilateral.
 
 @T hb | Hepatic tumors | Hepatoblastoma | easy | Lanzkowsky ch. 29
 R: Liver tumours 1–2% of childhood cancers; hepatoblastoma ~two-thirds, 80% <3 y; incidence doubling (survival of very low birth weight infants is a risk). Risks: Beckwith–Wiedemann/hemihyperplasia (screen AFP + ultrasound every 3 months to 4 y), FAP/Gardner (APC), trisomy 18, prematurity. CTNNB1 mutations ~70%. Histology: pure fetal (well-differentiated; very low risk if resected), embryonal, macrotrabecular, small cell undifferentiated (must be INI1+, else rhabdoid; poor), mixed epithelial–mesenchymal. AFP raised in ~90%; AFP <100 ng/mL is a poor prognostic sign; serial AFP tracks response. Thrombocytosis (>500,000) is the commonest blood abnormality. β-hCG causing precocious puberty occasionally. 10–20% lung metastases. PRETEXT I–IV = number of liver sections involved. Complete resection is essential (transplant if unresectable after chemo). Cisplatin-based chemotherapy (cisplatin monotherapy for standard risk; C5VD; ± doxorubicin for high risk); sodium thiosulfate reduces cisplatin ototoxicity (SIOPEL-6, non-metastatic). RT not curative (liver tolerance).
@@ -157,6 +221,10 @@ Q: What is the most common primary malignant liver tumour in young children?
 - Fibrolamellar carcinoma
 - Infantile haemangioma
 E: Hepatoblastoma accounts for two-thirds of paediatric liver tumours; 80% occur before age 3.
+W: HCC occurs in older children.
+W: UESL is less common and older.
+W: Fibrolamellar is in adolescents.
+W: Infantile haemangioma is benign.
 Q: Which serum AFP finding at diagnosis indicates a poor prognosis in hepatoblastoma?
 * AFP <100 ng/mL
 - AFP >100,000 ng/mL
@@ -164,6 +232,10 @@ Q: Which serum AFP finding at diagnosis indicates a poor prognosis in hepatoblas
 - AFP decline after chemotherapy
 - AFP >1,000,000
 E: Low AFP is associated with aggressive small cell undifferentiated histology and poor outcome.
+W: Very high AFP is typical, not adverse.
+W: 100–1000 is intermediate, not the poor-prognosis cutoff.
+W: AFP decline is good.
+W: Very high AFP is not adverse.
 Q: The most frequent haematologic abnormality at diagnosis of hepatoblastoma is:
 * Thrombocytosis
 - Thrombocytopenia
@@ -171,6 +243,10 @@ Q: The most frequent haematologic abnormality at diagnosis of hepatoblastoma is:
 - Neutropenia
 - DIC
 E: Platelets >500,000/mm³ are common (thrombopoietin production).
+W: Thrombocytopenia is not typical.
+W: Polycythaemia is rare.
+W: Neutropenia is not typical.
+W: DIC is not typical.
 Q: PRETEXT staging of hepatoblastoma is based on:
 * The number of liver sections involved on pre-treatment imaging
 - Postsurgical margins
@@ -178,6 +254,10 @@ Q: PRETEXT staging of hepatoblastoma is based on:
 - Histologic subtype
 - Lymph node status
 E: PRETEXT I–IV reflects the number of involved sections and predicts resectability.
+W: Post-surgical margins are COG staging.
+W: AFP alone does not stage.
+W: Histology is separate.
+W: Node status is an annotation only.
 Q: Children with Beckwith–Wiedemann syndrome should be screened for hepatoblastoma with:
 * AFP and abdominal ultrasound every 3 months until age 4
 - Annual CT
@@ -185,6 +265,10 @@ Q: Children with Beckwith–Wiedemann syndrome should be screened for hepatoblas
 - Chest radiographs
 - No screening
 E: Screening is recommended to age 4 for hepatoblastoma (and to 8 for Wilms).
+W: CT exposes to radiation.
+W: Urine catecholamines screen neuroblastoma.
+W: Chest X-rays are not used.
+W: Screening is recommended.
 Q: Which histologic subtype of hepatoblastoma, if completely resected, requires no chemotherapy?
 * Pure fetal (well-differentiated)
 - Small cell undifferentiated
@@ -192,6 +276,10 @@ Q: Which histologic subtype of hepatoblastoma, if completely resected, requires 
 - Macrotrabecular
 - Mixed epithelial–mesenchymal with teratoid features
 E: Completely resected pure fetal histology is very low risk.
+W: SCU needs chemotherapy.
+W: Embryonal needs chemotherapy.
+W: Macrotrabecular needs chemotherapy.
+W: Teratoid needs chemotherapy.
 Q: The mainstay of chemotherapy for hepatoblastoma is:
 * Cisplatin
 - Ifosfamide
@@ -199,6 +287,10 @@ Q: The mainstay of chemotherapy for hepatoblastoma is:
 - Cytarabine
 - Temozolomide
 E: Platinum-based therapy; doxorubicin is added for high risk.
+W: Ifosfamide is not mainstay.
+W: MTX is not used.
+W: Cytarabine is not used.
+W: Temozolomide is not used.
 Q: Which agent reduces cisplatin-induced hearing loss in standard-risk hepatoblastoma?
 * Sodium thiosulfate
 - Amifostine is standard
@@ -206,6 +298,10 @@ Q: Which agent reduces cisplatin-induced hearing loss in standard-risk hepatobla
 - Mesna
 - Leucovorin
 E: SIOPEL-6 showed sodium thiosulfate reduces ototoxicity without compromising survival in non-metastatic disease.
+W: Amifostine is not standard.
+W: Dexrazoxane protects the heart.
+W: Mesna protects the bladder.
+W: Leucovorin rescues MTX.
 Q: Small cell undifferentiated hepatoblastoma must be distinguished from:
 * Rhabdoid tumour (INI1-negative)
 - Neuroblastoma
@@ -213,6 +309,10 @@ Q: Small cell undifferentiated hepatoblastoma must be distinguished from:
 - Hepatocellular carcinoma
 - Mesenchymal hamartoma
 E: True SCU hepatoblastoma retains INI1; INI1 loss indicates malignant rhabdoid tumour.
+W: NB is a different differential.
+W: Burkitt is not the key mimic.
+W: HCC is not small-cell.
+W: Mesenchymal hamartoma is benign cystic.
 Q: An unresectable hepatoblastoma confined to the liver after neoadjuvant chemotherapy should be treated with:
 * Orthotopic liver transplantation
 - Radiotherapy alone
@@ -220,6 +320,10 @@ Q: An unresectable hepatoblastoma confined to the liver after neoadjuvant chemot
 - Partial debulking
 - HSCT
 E: Complete resection is essential for cure; transplantation is used for unresectable intrahepatic disease.
+W: RT alone does not cure.
+W: Observation is not appropriate.
+W: Debulking is ineffective.
+W: HSCT is not used.
 Q: Hepatoblastoma is associated with mutations in which gene in about 70% of cases?
 * CTNNB1 (β-catenin)
 - TP53
@@ -227,6 +331,10 @@ Q: Hepatoblastoma is associated with mutations in which gene in about 70% of cas
 - SMARCB1
 - DICER1
 E: WNT pathway activation (CTNNB1, also APC in FAP) is the hallmark.
+W: TP53 is not typical.
+W: KRAS is not typical.
+W: SMARCB1 is rhabdoid.
+W: DICER1 is PPB.
 
 
 Q: Why must AFP be interpreted carefully in infants with hepatoblastoma?
@@ -234,8 +342,12 @@ Q: Why must AFP be interpreted carefully in infants with hepatoblastoma?
 - AFP is never raised in hepatoblastoma
 - AFP rises after resection
 - AFP is falsely low with jaundice
-- Number of mature tissue elements
+- AFP is only produced by teratomas
 E: Serial AFP is the most precise response marker. β-hCG doesn't track the disease course.
+W: AFP is raised in >90%.
+W: AFP falls after resection.
+W: Jaundice does not lower AFP.
+W: Hepatoblastoma secretes AFP; it is not teratoma-only.
 
 @T hcc | Hepatic tumors | Hepatocellular carcinoma and fibrolamellar carcinoma in children | easy | Lanzkowsky ch. 29
 R: HCC: older children/adolescents; associated with hepatitis B (geographic variation, Asia/Africa), tyrosinaemia, biliary atresia/cirrhosis, glycogen storage disease, PFIC. AFP raised in ~50% (lower than hepatoblastoma). Surgery is the mainstay; chemotherapy less effective; sorafenib. Fibrolamellar carcinoma: adolescents, non-cirrhotic liver, normal AFP, DNAJB1-PRKACA fusion from a ~400 kb deletion on chromosome 19.
@@ -252,6 +364,10 @@ Q: Fibrolamellar carcinoma is characterised by:
 - Hepatitis B infection in most
 - Cirrhotic background
 E: A ~400 kb deletion on chromosome 19 creates the fusion.
+W: CTNNB1 in infants is hepatoblastoma.
+W: AFP is usually normal.
+W: Most lack hepatitis B.
+W: Background liver is normal.
 Q: Compared with hepatoblastoma, paediatric HCC:
 * Responds poorly to chemotherapy; surgery is the mainstay
 - Has higher AFP in all cases
@@ -259,6 +375,10 @@ Q: Compared with hepatoblastoma, paediatric HCC:
 - Is cured by cisplatin alone
 - Never metastasises
 E: Complete resection is key; sorafenib is used for advanced disease.
+W: AFP is not always higher.
+W: HCC occurs in older children.
+W: Cisplatin alone does not cure.
+W: HCC metastasises.
 Q: The geographic variation of childhood HCC mainly reflects:
 * Endemic hepatitis B infection
 - Aflatoxin only
@@ -266,3 +386,7 @@ Q: The geographic variation of childhood HCC mainly reflects:
 - Radiation exposure
 - Prematurity rates
 E: Higher incidence in Asian and African children is linked to endemic HBV.
+W: Aflatoxin contributes but is not the main driver.
+W: BWS is linked to hepatoblastoma.
+W: Radiation is not the driver.
+W: Prematurity is linked to hepatoblastoma.

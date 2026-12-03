@@ -362,6 +362,10 @@ Q: What is the commonest malignant liver tumour in children?
 - Undifferentiated embryonal sarcoma
 - Fibrolamellar carcinoma
 E: It occurs mostly under 3 years of age.
+W: HCC is less common in young children.
+W: Angiosarcoma is rare.
+W: UESL is less common.
+W: Fibrolamellar is rare.
 Q: Which perinatal factor strongly increases hepatoblastoma risk?
 * Very low birth weight/extreme prematurity
 - Post-term delivery
@@ -369,6 +373,10 @@ Q: Which perinatal factor strongly increases hepatoblastoma risk?
 - Maternal diabetes only
 - Breastfeeding
 E: Incidence has risen with survival of very preterm infants.
+W: Post-term is not a risk.
+W: Macrosomia alone is not.
+W: Maternal diabetes alone is not.
+W: Breastfeeding is not.
 Q: How many contiguous liver sections are free of tumour in PRETEXT II?
 * Two
 - Three
@@ -376,6 +384,10 @@ Q: How many contiguous liver sections are free of tumour in PRETEXT II?
 - None
 - Four
 E: PRETEXT I has three free sections; IV has none.
+W: Three free sections is PRETEXT I.
+W: One free section is PRETEXT III.
+W: None free is PRETEXT IV.
+W: Four free means no tumour.
 Q: What does the PRETEXT annotation "V" denote?
 * Involvement of the hepatic veins/IVC
 - Portal vein involvement
@@ -383,6 +395,10 @@ Q: What does the PRETEXT annotation "V" denote?
 - Metastases
 - Tumour rupture
 E: P = portal vein, E = extrahepatic, M = metastases, F = multifocal, R = rupture.
+W: Portal vein is P.
+W: Extrahepatic spread is E.
+W: Metastases are M.
+W: Rupture is R.
 Q: What is the treatment for unresectable PRETEXT IV hepatoblastoma without metastases after chemotherapy?
 * Primary liver transplantation
 - Radiotherapy alone
@@ -390,6 +406,10 @@ Q: What is the treatment for unresectable PRETEXT IV hepatoblastoma without meta
 - Sorafenib alone
 - Observation
 E: Transplant achieves around 80% survival.
+W: RT alone does not cure.
+W: Palliation is not appropriate.
+W: Sorafenib is not effective.
+W: Observation is not appropriate.
 Q: Which chemotherapy is used for standard-risk hepatoblastoma in SIOPEL-6?
 * Cisplatin monotherapy with sodium thiosulfate otoprotection
 - Doxorubicin alone
@@ -397,6 +417,10 @@ Q: Which chemotherapy is used for standard-risk hepatoblastoma in SIOPEL-6?
 - Irinotecan
 - Carboplatin and vincristine
 E: Sodium thiosulfate roughly halved hearing loss without compromising survival.
+W: Doxorubicin alone is not standard.
+W: VAC is RMS therapy.
+W: Irinotecan is not first line.
+W: Carboplatin/VCR is LGG therapy.
 Q: Which laboratory finding is typical of hepatoblastoma besides raised AFP?
 * Thrombocytosis
 - Thrombocytopenia
@@ -404,6 +428,10 @@ Q: Which laboratory finding is typical of hepatoblastoma besides raised AFP?
 - Hypercalcaemia always
 - Low ferritin
 E: Tumour-derived thrombopoietin and IL-6 drive platelet counts up.
+W: Thrombocytopenia is not typical.
+W: Eosinopenia is not typical.
+W: Hypercalcaemia is not always present.
+W: Ferritin is not low.
 Q: Which fusion defines fibrolamellar carcinoma?
 * DNAJB1–PRKACA
 - CTNNB1 mutation
@@ -411,6 +439,10 @@ Q: Which fusion defines fibrolamellar carcinoma?
 - EWSR1–FLI1
 - PAX3–FOXO1
 E: It affects adolescents without cirrhosis and has normal AFP.
+W: CTNNB1 is hepatoblastoma.
+W: ETV6–NTRK3 is infantile fibrosarcoma.
+W: EWSR1–FLI1 is Ewing.
+W: PAX3–FOXO1 is RMS.
 Q: Which metabolic disease predisposes to pediatric HCC?
 * Tyrosinaemia type 1
 - Phenylketonuria
@@ -418,6 +450,10 @@ Q: Which metabolic disease predisposes to pediatric HCC?
 - Galactosaemia only in adults
 - Cystic fibrosis
 E: Nitisinone reduces the risk; PFIC and glycogen storage disease also predispose.
+W: PKU is not linked.
+W: Gaucher is not linked.
+W: Galactosaemia is not linked.
+W: CF is not linked.
 Q: Which liver tumour is cystic on imaging, arises at 6–10 years and has normal AFP?
 * Undifferentiated embryonal sarcoma of the liver
 - Hepatoblastoma
@@ -425,6 +461,10 @@ Q: Which liver tumour is cystic on imaging, arises at 6–10 years and has norma
 - Infantile haemangioma
 - Focal nodular hyperplasia
 E: It can arise from mesenchymal hamartoma.
+W: Hepatoblastoma is solid with high AFP.
+W: Fibrolamellar is in adolescents.
+W: Haemangioma is in infants.
+W: FNH is benign with a central scar.
 Q: Which mutation is present in about 80% of hepatoblastomas?
 * CTNNB1 (β-catenin)
 - TP53
@@ -432,3 +472,7 @@ Q: Which mutation is present in about 80% of hepatoblastomas?
 - BRAF
 - MYCN
 E: Wnt pathway activation is the central event, also seen with APC in FAP.
+W: TP53 is not typical.
+W: KRAS is not typical.
+W: BRAF is not typical.
+W: MYCN is not typical.
