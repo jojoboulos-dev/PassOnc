@@ -1,0 +1,62 @@
+@T pz3-pharm2 | Principles of therapy | Pizzo: antimetabolite, alkylator and targeted-drug pharmacology (third scan) | hard | Pizzo ch. 10
+R: Pizzo's pharmacology chapter, third scan. Cytarabine enters cells through nucleoside transporters, is phosphorylated to ara-CTP, inhibits DNA polymerase and is incorporated into DNA. MTX polyglutamates are retained in cells and inhibit DHFR and other folate enzymes more potently. Effective MTX activity needs intracellular levels above DHFR binding sites. Giving asparaginase before or with MTX antagonises it. A small MTX test dose predicts the kinetics of a high-dose infusion. Large extravascular fluid collections (third-space effusions or ascites) prolong MTX clearance, so levels need close monitoring. Oral MTX exposure varies widely (AUC 0.63–12 µM·h at 18–22 mg/m²). DPD deficiency greatly prolongs 5-FU half-life. CELF4 and RARG variants predispose to anthracycline cardiotoxicity.
+N: Pizzo: high-dose busulfan with cyclophosphamide — hepatic SOS in up to 40%, severe in a quarter of those, and the busulfan exposure linked to SOS or rejection depends on prior therapy and regimen; low-dose oral etoposide is better absorbed (~70% bioavailability); ifosfamide encephalopathy 10–40%; dinutuximab can cause transverse myelitis; bevacizumab is a humanised anti-VEGF antibody; ATRA resistance from mutations in the PML-RARα ligand-binding domain; differentiation syndrome prophylaxis — dexamethasone plus cytoreduction if WBC rises quickly; BBB penetration depends on lipophilicity, size, ionisation, protein binding and efflux pumps; intrathecal C×T (concentration × time) MTX/cytarabine schedules for recurrent leptomeningeal disease; asparaginase isn't detected in CSF, but CSF asparagine is still depleted.
+Q: Why must MTX levels be monitored closely in a child with a large pleural effusion or ascites?
+* Third-space fluid acts as a reservoir that slowly releases MTX and prolongs exposure
+- MTX is inactivated in effusions
+- Effusions speed up renal clearance
+- MTX cannot reach effusions
+- Effusions cause hypercalcaemia
+E: Drain the collection before HD-MTX where possible, give leucovorin by levels, and consider glucarpidase.
+Q: How does timing of asparaginase affect methotrexate?
+* Asparaginase given before or with MTX antagonises MTX's cytotoxicity
+- It increases MTX potency synergistically when given first
+- It has no interaction
+- It blocks MTX renal clearance
+- It converts MTX to polyglutamates
+E: Asparaginase stops protein synthesis and halts cells in G1, which reduces S-phase MTX killing. Giving asparaginase after MTX (Capizzi) is synergistic.
+Q: Which germline variants does Pizzo associate with chemotherapy-induced cardiotoxicity?
+* CELF4 and RARG
+- TPMT and NUDT15
+- DPYD and UGT1A1
+- CYP2D6 and CYP2C19
+- ABCB1 only
+E: RARG regulates topoisomerase IIβ expression. These variants may help identify children for dexrazoxane or lower anthracycline exposure.
+Q: How often does hepatic SOS occur with high-dose busulfan plus cyclophosphamide conditioning?
+* Up to about 40%, severe in about a quarter of affected patients
+- Under 1%
+- In all patients
+- About 5%, never severe
+- About 80%
+E: Targeted busulfan dosing (AUC monitoring) and defibrotide prophylaxis in high-risk children reduce SOS.
+@T pz3-infect2 | Oncologic emergencies and supportive care | Pizzo: antiviral, PCP and resistant Gram-positive therapy (third scan) | hard | Pizzo ch. 36
+R: Pizzo's infection chapter, third scan. Letermovir inhibits the CMV terminase complex, has no HSV or VZV activity and is used as CMV prophylaxis after HSCT. Maribavir inhibits pUL97 kinase and is active against CMV and EBV, including refractory/resistant CMV. Antigen- or PCR-guided pre-emptive therapy balances CMV prevention against ganciclovir myelosuppression. CMV antigenaemia can't be used in neutropenic patients, but PCR can. Ganciclovir is too myelotoxic for routine HSV or VZV treatment. Treatment-dose TMP-SMX for PCP is 20 mg/kg/day (TMP component) in four divided doses. If induced sputum is negative, do a BAL and start TMP-SMX empirically. Dapsone prophylaxis fails in 0–21% and causes rash, anaemia and methaemoglobinaemia. In a meta-analysis of 16 pediatric RCTs, prophylactic G-CSF/GM-CSF reduced febrile neutropenia episodes.
+N: Pizzo: vancomycin overuse drove the emergence of VRE (E. faecium, E. faecalis); daptomycin, linezolid and quinupristin–dalfopristin for resistant Gram-positives (linezolid covers MRSA and VRE); C. difficile toxin EIA sensitivity ~80%, specificity ~100%; HSV, CMV and bacteria can coexist with Candida oesophagitis; vesicle base scraping for DFA/PCR; fulminant hepatic necrosis with HSV, CMV and VZV; fungal biomarker performance less established in children; Nocardia (N. asteroides) — nodular pulmonary infiltrates, with brain abscess in some; voriconazole dose-limiting hepatotoxicity; ribavirin for RSV (aerosolised/oral); Hib conjugate vaccines immunogenic during or after ALL therapy; selective gut decontamination preserving anaerobes.
+Q: What is letermovir's mechanism and spectrum?
+* It inhibits the CMV terminase complex and is active only against CMV (not HSV or VZV)
+- It inhibits viral DNA polymerase across all herpesviruses
+- It inhibits pUL97 kinase with EBV activity
+- It is a neuraminidase inhibitor
+- It blocks viral entry
+E: Because it doesn't cover HSV/VZV, acyclovir prophylaxis must continue with letermovir after HSCT.
+Q: Why can CMV antigenaemia testing not be used in a neutropenic patient?
+* The pp65 antigenaemia assay needs circulating leukocytes; PCR does not
+- Antigenaemia is always falsely positive
+- G-CSF interferes with the assay
+- It only detects HSV
+- It requires a liver biopsy
+E: Quantitative CMV PCR is the standard for pre-emptive monitoring after HSCT.
+Q: What is the treatment dose of TMP-SMX for established Pneumocystis pneumonia?
+* 20 mg/kg/day of the trimethoprim component in four divided doses
+- 5 mg/kg/day three days a week
+- 2 mg/kg once daily
+- 50 mg/kg/day in one dose
+- 10 mg/kg once weekly
+E: Treat for 21 days. Adjunctive steroids help in hypoxic HIV-associated PCP, but evidence in cancer patients is mixed.
+Q: Which antibiotic covers both MRSA and vancomycin-resistant Enterococcus?
+* Linezolid
+- Cefazolin
+- Meropenem
+- Aztreonam
+- Ceftazidime
+E: Daptomycin is another option, though not for pneumonia. Linezolid causes myelosuppression with prolonged use.
