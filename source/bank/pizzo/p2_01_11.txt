@@ -16,6 +16,10 @@ Q: Which symptom in a VHL patient should prompt imaging for an endolymphatic sac
 - Haematuria
 - Headache alone
 E: Endolymphatic sac tumours can cause irreversible deafness, so early detection by inner-ear MRI/CT matters.
+W: Polyuria is not the clue.
+W: Hypertension suggests phaeochromocytoma.
+W: Haematuria suggests RCC.
+W: Headache alone suggests CNS haemangioblastoma.
 Q: What recurrence risk do parents face after a child with BWS caused by paternal uniparental disomy?
 * Very low (well under 1%)
 - 50%
@@ -23,6 +27,10 @@ Q: What recurrence risk do parents face after a child with BWS caused by paterna
 - 100%
 - About 10%
 E: Paternal UPD is a post-zygotic mosaic event. Familial CDKN1C mutations or imprinting-centre deletions carry higher recurrence risks.
+W: 50% is for maternal CDKN1C mutation.
+W: 25% is not it.
+W: Not 100%.
+W: 10% overestimates.
 Q: What do known environmental risk factors (such as ionising radiation) explain?
 * Less than 10% of childhood cancer cases
 - About 50%
@@ -30,6 +38,10 @@ Q: What do known environmental risk factors (such as ionising radiation) explain
 - About 30% of ALL only
 - All embryonal tumours
 E: Germline predisposition (8–10%) and stochastic developmental events explain more.
+W: 50% overestimates.
+W: They do not explain most.
+W: Not 30% of ALL.
+W: Not all embryonal tumours.
 Q: How does bisulfite sequencing identify DNA methylation?
 * Bisulfite deaminates unmethylated cytosine to uracil but leaves 5-methylcytosine unchanged
 - It cuts methylated DNA
@@ -37,6 +49,10 @@ Q: How does bisulfite sequencing identify DNA methylation?
 - It only detects histone marks
 - It amplifies methylated DNA selectively
 E: Methylation profiling (for example, the CNS tumour classifier) is built on this chemistry or on arrays.
+W: It does not cut DNA.
+W: Methylcytosine is protected.
+W: It does not detect histones.
+W: It does not amplify selectively.
 Q: What happened when EBV-specific T cells were given to 13 patients with active EBV-PTLD?
 * 11 achieved complete remission without recurrence
 - None responded
