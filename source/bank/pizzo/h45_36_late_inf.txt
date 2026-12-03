@@ -14,6 +14,10 @@ Q: In SJLIFE, the cumulative incidence of severe, life-threatening or fatal chro
 - 70%
 - 10%
 E: Survivors averaged 4.7 such conditions versus 2.3 in community controls.
+W: 25% underestimates.
+W: 50% underestimates.
+W: 70% underestimates.
+W: 10% underestimates.
 Q: Besides redox cycling, which molecular target has been proposed to mediate anthracycline cardiomyocyte injury?
 * Topoisomerase IIβ
 - Topoisomerase I
@@ -21,6 +25,10 @@ Q: Besides redox cycling, which molecular target has been proposed to mediate an
 - Tubulin
 - Ribonucleotide reductase
 E: Dexrazoxane binds topoisomerase IIβ and chelates iron.
+W: Topo I is irinotecan's target.
+W: HER2 is trastuzumab's target.
+W: Tubulin is vinca's target.
+W: RNR is hydroxyurea's target.
 Q: Which gene variants have been associated with anthracycline cardiotoxicity susceptibility?
 * RARG, SLC28A3, UGT1A6, CELF4, HAS3
 - TPMT and NUDT15
@@ -28,6 +36,10 @@ Q: Which gene variants have been associated with anthracycline cardiotoxicity su
 - BRCA1 and BRCA2
 - CYP2D6 only
 E: Transport/metabolism, cardiomyocyte injury and remodelling genes all contribute.
+W: TPMT/NUDT15 are thiopurine.
+W: DPYD/UGT1A1 are 5-FU/irinotecan.
+W: BRCA are cancer predisposition.
+W: CYP2D6 alone is not.
 Q: Which survivor groups had the highest risk of excess hospitalisation in Pizzo?
 * Neuroblastoma, hepatoblastoma, CNS tumour and Hodgkin lymphoma survivors
 - ALL and Wilms tumour survivors
@@ -35,6 +47,10 @@ Q: Which survivor groups had the highest risk of excess hospitalisation in Pizzo
 - Germ cell tumour survivors
 - Langerhans cell histiocytosis survivors
 E: Female sex, chronic conditions, SMN and prior RT also raise risk.
+W: ALL and Wilms had lower risk.
+W: RB alone is not the answer.
+W: GCT survivors had lower risk.
+W: LCH is not the answer.
 Q: What is the strongest predictor of neurocognitive impairment in childhood cancer survivors?
 * Cranial radiation
 - Vincristine
@@ -42,6 +58,10 @@ Q: What is the strongest predictor of neurocognitive impairment in childhood can
 - Asparaginase
 - G-CSF
 E: Risk is dose-dependent and worse with young age, shunts, seizures and stroke.
+W: Vincristine causes neuropathy.
+W: Anthracyclines cause cardiotoxicity.
+W: Asparaginase causes pancreatitis/thrombosis.
+W: G-CSF is not neurotoxic.
 Q: Frailty in childhood cancer survivors is hypothesised to arise from:
 * Early cellular senescence, a pro-inflammatory state and mitochondrial dysfunction
 - Vitamin D excess
@@ -49,6 +69,10 @@ Q: Frailty in childhood cancer survivors is hypothesised to arise from:
 - Hyperthyroidism
 - Growth hormone excess
 E: Frailty predicts later chronic conditions and mortality.
+W: Vitamin D excess is not it.
+W: Myositis is not it.
+W: Hyperthyroidism is not it.
+W: GH excess is not it.
 
 @T h-inf | Oncologic emergencies and supportive care | Advanced infectious complications (Pizzo) | hard | Pizzo ch. 36
 R: Stenotrophomonas maltophilia is intrinsically resistant to carbapenems — emerges in patients on imipenem/meropenem; TMP-SMX preferred (fluoroquinolone resistance may emerge). Fluoroquinolones: no anaerobic activity; juvenile animal chondrotoxicity; paediatric studies (including levofloxacin prophylaxis in leukaemia/HSCT) show no excess musculoskeletal toxicity at 2 or 12 months; watch Achilles tendinopathy. Posaconazole: triazole with Mucorales activity; FDA-approved prophylaxis ≥13 y; salvage for mucormycosis. Isavuconazole: aspergillosis approval, some Mucor activity, poor Fusarium, none against Scedosporium prolificans; CYP3A4 substrate. Viruses: JC virus → PML; BK virus → haemorrhagic cystitis (HSCT); adenovirus → pneumonia, diarrhoea, hepatitis. Cidofovir: cytidine nucleotide analogue independent of viral thymidine kinase — active against TK-deficient HSV, UL97-mutant ganciclovir-resistant CMV and adenovirus; 60-h intracellular half-life (weekly dosing, 5 mg/kg); nephrotoxicity (proximal tubulopathy) — hydration and probenecid.
@@ -66,6 +90,10 @@ Q: Which organism is intrinsically resistant to carbapenems and emerges in patie
 - Klebsiella pneumoniae (wild-type)
 - Enterobacter cloacae
 E: TMP-SMX is the preferred treatment.
+W: Pseudomonas can be susceptible.
+W: E. coli is susceptible.
+W: Wild-type Klebsiella is susceptible.
+W: Enterobacter is usually susceptible.
 Q: Which triazole has activity against Mucorales and is FDA-approved for prophylaxis in patients aged 13 and older?
 * Posaconazole
 - Fluconazole
@@ -73,6 +101,10 @@ Q: Which triazole has activity against Mucorales and is FDA-approved for prophyl
 - Itraconazole
 - Ketoconazole
 E: Voriconazole lacks Mucorales activity; isavuconazole also has some activity.
+W: Fluconazole lacks mould activity.
+W: Voriconazole lacks Mucorales activity.
+W: Itraconazole is not that agent.
+W: Ketoconazole is obsolete.
 Q: Cidofovir remains active against ganciclovir-resistant CMV because:
 * Its activation does not require viral phosphorylation (UL97/thymidine kinase)
 - It inhibits viral entry
@@ -80,6 +112,10 @@ Q: Cidofovir remains active against ganciclovir-resistant CMV because:
 - It boosts interferon
 - It is a monoclonal antibody
 E: It is also active against adenovirus and TK-deficient HSV; nephrotoxicity is mitigated by probenecid and hydration.
+W: It does not inhibit entry.
+W: It is not a protease inhibitor.
+W: It does not boost IFN.
+W: It is not an antibody.
 Q: Which polyomavirus causes haemorrhagic cystitis in HSCT recipients?
 * BK virus
 - JC virus
@@ -87,6 +123,10 @@ Q: Which polyomavirus causes haemorrhagic cystitis in HSCT recipients?
 - HHV-6
 - Parvovirus B19
 E: JC virus causes progressive multifocal leukoencephalopathy.
+W: JC causes PML.
+W: Adenovirus causes cystitis but is not a polyomavirus.
+W: HHV-6 causes encephalitis.
+W: Parvovirus causes aplasia.
 Q: Isavuconazole has no activity against:
 * Scedosporium prolificans
 - Aspergillus fumigatus
@@ -94,6 +134,10 @@ Q: Isavuconazole has no activity against:
 - Some Mucor species
 - Dimorphic fungi
 E: It also has limited activity against Fusarium.
+W: It covers Aspergillus.
+W: It covers Candida.
+W: It covers some Mucor.
+W: It covers dimorphic fungi.
 Q: Paediatric studies of levofloxacin prophylaxis during intensive chemotherapy showed:
 * No significant difference in musculoskeletal side effects at 2 or 12 months
 - Frequent arthropathy requiring discontinuation
@@ -101,3 +145,7 @@ Q: Paediatric studies of levofloxacin prophylaxis during intensive chemotherapy 
 - Achilles rupture in 10%
 - Increased mortality
 E: Benefits may outweigh theoretical chondrotoxicity; monitor for tendinopathy.
+W: Arthropathy was not frequent.
+W: Growth plates were not affected.
+W: Tendon rupture was not 10%.
+W: Mortality did not increase.

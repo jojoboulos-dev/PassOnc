@@ -14,6 +14,10 @@ Q: Germline mutations in ALK or PHOX2B account for approximately what proportion
 - 50%
 - 100%
 E: PHOX2B accounts for ~5%; ALK for most of the remainder; 15–20% remain unexplained.
+W: 10–15% underestimates.
+W: 30% underestimates.
+W: 50% underestimates.
+W: Not all.
 Q: MYCN amplification in neuroblastoma is defined by consensus as:
 * More than fourfold MYCN signals relative to a chromosome 2p reference probe
 - Any increase in MYCN mRNA
@@ -21,6 +25,10 @@ Q: MYCN amplification in neuroblastoma is defined by consensus as:
 - MYCN mutation
 - MYCN translocation to IGH
 E: Amplification is usually far above this threshold and is a truncal event.
+W: mRNA is not the definition.
+W: Twofold is gain.
+W: Mutation is not amplification.
+W: Translocation is not amplification.
 Q: Why is MYCN amplification considered a "truncal" event?
 * It is concordant across tumour sites and between diagnosis and relapse
 - It is acquired only at relapse
@@ -28,6 +36,10 @@ Q: Why is MYCN amplification considered a "truncal" event?
 - It is subclonal in most tumours
 - It is germline
 E: Near-complete concordance indicates an early intrinsic feature.
+W: It is present at diagnosis.
+W: It is in primaries too.
+W: It is clonal.
+W: It is somatic.
 Q: TERT rearrangements, MYCN amplification and ATRX mutations in high-risk neuroblastoma are:
 * Largely mutually exclusive mechanisms of telomere maintenance
 - Always co-occurring
@@ -35,6 +47,10 @@ Q: TERT rearrangements, MYCN amplification and ATRX mutations in high-risk neuro
 - Germline variants
 - Found only in stage MS
 E: TERT enhancer hijacking and MYCN-driven TERT expression activate telomerase; ATRX loss leads to alternative lengthening of telomeres.
+W: They are mutually exclusive.
+W: They are unfavourable.
+W: They are somatic.
+W: They are not MS-specific.
 Q: Approximately what proportion of neuroblastomas harbour an activating ALK alteration (mutation or amplification) at diagnosis?
 * 10–14%
 - <1%
@@ -42,6 +58,10 @@ Q: Approximately what proportion of neuroblastomas harbour an activating ALK alt
 - 50%
 - 80%
 E: Somatic mutations 8–10% plus amplification 2–4%; ALK alterations are enriched at relapse.
+W: <1% underestimates.
+W: 30% overestimates.
+W: 50% overestimates.
+W: 80% overestimates.
 Q: A near-triploid neuroblastoma with only whole-chromosome gains and losses typically has:
 * A favourable outcome
 - An unfavourable outcome
@@ -49,6 +69,10 @@ Q: A near-triploid neuroblastoma with only whole-chromosome gains and losses typ
 - Chromothripsis
 - ATRX deletion
 E: Numerical-only profiles are favourable; segmental alterations predict relapse.
+W: It is favourable.
+W: MYCN amplification is segmental biology.
+W: Chromothripsis is unfavourable.
+W: ATRX deletion is unfavourable.
 Q: Mutations in which pathway are particularly enriched in relapsed neuroblastoma?
 * RAS/MAPK pathway (including ALK)
 - WNT/β-catenin
@@ -56,6 +80,10 @@ Q: Mutations in which pathway are particularly enriched in relapsed neuroblastom
 - NOTCH
 - JAK/STAT
 E: Rare subclonal RAS-MAPK mutations are selected during therapy.
+W: WNT is not enriched.
+W: Hedgehog is not enriched.
+W: NOTCH is not enriched.
+W: JAK/STAT is not enriched.
 Q: Loss-of-function mutations in which chromatin-remodelling genes confer exceptionally poor outcome in neuroblastoma?
 * ARID1A and ARID1B (BAF complex)
 - EZH2 and SUZ12
@@ -63,6 +91,10 @@ Q: Loss-of-function mutations in which chromatin-remodelling genes confer except
 - CREBBP and EP300
 - SMARCB1 only
 E: BAF-complex loss disrupts the neural progenitor-to-neuron differentiation switch.
+W: EZH2/SUZ12 are PRC2.
+W: DNMT3A/TET2 are methylation.
+W: CREBBP/EP300 are acetyltransferases.
+W: SMARCB1 is rhabdoid.
 Q: Chromothripsis is observed in approximately what proportion of high-risk neuroblastomas?
 * 20%
 - 1%
@@ -70,6 +102,10 @@ Q: Chromothripsis is observed in approximately what proportion of high-risk neur
 - 50%
 - 80%
 E: Whole-genome studies show chromothripsis in ~20%, sometimes creating TERT rearrangements.
+W: 1% underestimates.
+W: 5% underestimates.
+W: 50% overestimates.
+W: 80% overestimates.
 Q: Which syndrome links germline EZH2 mutations with neuroblastoma risk?
 * Weaver syndrome
 - Sotos syndrome
@@ -77,6 +113,10 @@ Q: Which syndrome links germline EZH2 mutations with neuroblastoma risk?
 - Noonan syndrome
 - Gorlin syndrome
 E: Pizzo lists Weaver (EZH2) among broader predisposition syndromes.
+W: Sotos is NSD1.
+W: Costello is HRAS.
+W: Noonan is PTPN11.
+W: Gorlin is PTCH1.
 Q: Most neuroblastoma GWAS susceptibility polymorphisms are located in:
 * Regulatory (enhancer) regions of genes involved in sympathetic nervous system development
 - Coding regions of MYCN
@@ -84,3 +124,7 @@ Q: Most neuroblastoma GWAS susceptibility polymorphisms are located in:
 - Immunoglobulin loci
 - Telomeres
 E: Common variants have modest individual effects and influence the low- vs high-risk phenotype.
+W: Coding MYCN is not the site.
+W: mtDNA is not.
+W: Ig loci are not.
+W: Telomeres are not.

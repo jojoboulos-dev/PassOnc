@@ -14,6 +14,10 @@ Q: In 1994, clonality of LCH was first supported by:
 - Clonal TCR rearrangement
 - High mitotic rate
 E: BRAF V600E was discovered later, in 2010.
+W: BRAF was found in 2010.
+W: Karyotypes are usually normal.
+W: TCR rearrangement is T-cell.
+W: Mitotic rate is not clonality.
 Q: In LCH-III high-risk patients, adding methotrexate to vinblastine/prednisone/mercaptopurine:
 * Did not improve response, survival or relapse rates
 - Improved 5-year survival to >95%
@@ -21,6 +25,10 @@ Q: In LCH-III high-risk patients, adding methotrexate to vinblastine/prednisone/
 - Increased diabetes insipidus
 - Eliminated neurodegeneration
 E: 5-y OS 87% vs 82% and relapse 25% vs 29% — no significant difference; PFS remained <50%.
+W: Survival did not improve.
+W: Relapses were not reduced.
+W: DI did not increase.
+W: Neurodegeneration was not eliminated.
 Q: The lung was removed from the "high-risk organ" category in LCH because:
 * Pulmonary involvement with low-risk organs had survival similar to low-risk disease (91% vs 94%)
 - Lung LCH is always fatal
@@ -28,6 +36,10 @@ Q: The lung was removed from the "high-risk organ" category in LCH because:
 - HRCT cannot detect it
 - It responds to steroids only
 E: Risk organs now are liver, spleen and bone marrow.
+W: Lung LCH is not always fatal.
+W: It occurs in children.
+W: HRCT detects it.
+W: Steroid response is not the reason.
 Q: Among neonates with LCH in the Histiocyte Society database, approximately what proportion had multisystem disease?
 * About 60%
 - About 5%
@@ -35,6 +47,10 @@ Q: Among neonates with LCH in the Histiocyte Society database, approximately wha
 - About 90%
 - 100%
 E: 72% of these had risk-organ involvement; apparently skin-limited disease needs full staging.
+W: 5% underestimates.
+W: 20% underestimates.
+W: 90% overestimates.
+W: Not all.
 Q: Which MRI finding is characteristic of LCH-associated neurodegeneration?
 * T2 hyperintensity of the dentate nucleus and cerebellar white matter, with cerebellar atrophy
 - Ring-enhancing frontal lesions
@@ -42,6 +58,10 @@ Q: Which MRI finding is characteristic of LCH-associated neurodegeneration?
 - Diffuse cortical ribboning
 - Hydrocephalus only
 E: T1 hyperintense basal ganglia lesions also occur.
+W: Ring-enhancing lesions suggest abscess.
+W: Apoplexy is haemorrhage.
+W: Cortical ribboning is CJD/ischaemia.
+W: Hydrocephalus alone is not it.
 Q: Which therapy is described for persistent skin-limited LCH?
 * Oral hydroxyurea, methotrexate or thalidomide
 - Cladribine and cytarabine
@@ -49,6 +69,10 @@ Q: Which therapy is described for persistent skin-limited LCH?
 - Whole-body radiotherapy
 - Etoposide and dexamethasone
 E: Skin-limited LCH may regress spontaneously and needs only mild therapy if persistent.
+W: Cladribine/cytarabine is for refractory risk-organ disease.
+W: HSCT is not needed.
+W: Whole-body RT is not used.
+W: Etoposide/dex is HLH.
 
 @T h-gct | Extracranial germ cell tumors | Advanced germ cell tumour biology (Pizzo) | hard | Pizzo ch. 29
 R: PGCs appear in the yolk sac by week 4 and migrate via hindgut mesentery to the gonadal ridge by week 5, guided by KIT–KITLG (stem cell factor gradient). KITLG is a strong TGCT GWAS locus; ~40 susceptibility loci; familial TGCT 1.5–2% of adult cases, polygenic. Gonadal dysgenesis 46,XY and 45,X/46,XY: 10–50% GCT risk. Adolescent/adult GCT: 12p overrepresentation universal; i(12p) pathognomonic, cytogenetically visible in 80%; 12p11–p12.1 amplicon (KRAS, CCND2, NANOG, DPPA3); losses of 4, 5, 11, 13, 18, Y; gains 7, 8, 12, X; somatic KIT, KRAS, NRAS mutations. Ovarian immature teratomas: meiotic or mitotic origins; karyotypically abnormal ones recur, normal ones stay disease-free. Malignant ovarian GCT ~75% i(12p). Mediastinal GCT in adolescents: i(12p) and associated haematologic malignancies (e.g., megakaryoblastic). Infant and adolescent GCTs differ in expression and imprinting, though CCLG found 12p gain in >1/3 of children <5.
@@ -65,6 +89,10 @@ Q: Migration of primordial germ cells to the gonadal ridge is guided by:
 - NOTCH and DLL1
 - FGF and FGFR
 E: KITLG is also a major TGCT susceptibility locus.
+W: WNT is not the guide.
+W: SHH is not the guide.
+W: NOTCH is not the guide.
+W: FGF is not the guide.
 Q: What is the risk of gonadal GCT in individuals with 45,X/46,XY or 46,XY gonadal dysgenesis?
 * 10–50%
 - <1%
@@ -72,6 +100,10 @@ Q: What is the risk of gonadal GCT in individuals with 45,X/46,XY or 46,XY gonad
 - 80%
 - 100%
 E: Prophylactic gonadectomy is generally recommended.
+W: <1% underestimates.
+W: 5% underestimates.
+W: 80% overestimates.
+W: Not all.
 Q: Which genes lie within the recurrent 12p11–p12.1 amplicon of adolescent/adult GCTs?
 * KRAS, CCND2, NANOG and DPPA3
 - MYCN and ALK
@@ -79,6 +111,10 @@ Q: Which genes lie within the recurrent 12p11–p12.1 amplicon of adolescent/adu
 - TP53 and RB1
 - KIT and PDGFRA only
 E: Their exact contribution remains unclear.
+W: MYCN/ALK are NB.
+W: MDM2/CDK4 are liposarcoma.
+W: TP53/RB1 are suppressors.
+W: KIT/PDGFRA are on 4q.
 Q: Ovarian immature teratomas with abnormal karyotypes, compared with karyotypically normal ones, tend to:
 * Recur multiple times
 - Remain disease free
@@ -86,6 +122,10 @@ Q: Ovarian immature teratomas with abnormal karyotypes, compared with karyotypic
 - Respond to radiotherapy only
 - Secrete β-hCG
 E: Karyotypically normal immature teratomas have remained disease free.
+W: They do not remain disease-free.
+W: Not always choriocarcinoma.
+W: RT is not used.
+W: They do not secrete hCG typically.
 Q: Familial testicular GCT is best explained by:
 * Polygenic inheritance of common GWAS variants
 - A single high-penetrance gene
@@ -93,6 +133,10 @@ Q: Familial testicular GCT is best explained by:
 - Mitochondrial inheritance
 - Germline KIT mutations
 E: Large studies found no single high-penetrance gene.
+W: No single high-penetrance gene.
+W: TP53 is not the explanation.
+W: Not mitochondrial.
+W: KIT germline is not the explanation.
 Q: Mediastinal germ cell tumours in adolescents are associated with:
 * Haematologic malignancies arising from the same clone
 - Neuroblastoma
@@ -100,3 +144,7 @@ Q: Mediastinal germ cell tumours in adolescents are associated with:
 - Wilms tumour
 - Hepatoblastoma
 E: Malignant mediastinal GCTs carry i(12p) and can be associated with leukaemias (e.g., megakaryoblastic).
+W: NB is not linked.
+W: RB is not linked.
+W: Wilms is not linked.
+W: Hepatoblastoma is not linked.

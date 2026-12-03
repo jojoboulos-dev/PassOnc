@@ -502,33 +502,78 @@ function endQuiz() {
 
 function runStudy(ids) {
   const items = []; ids.forEach(id => { items.push({ kind: 'review', t: T[id] }); T[id].qs.forEach(q => items.push({ kind: 'q', q })); });
-  session = { study: true, items, i: 0 }; showStudy();
+  session = { study: true, items, i: 0, title: ids.length === 1 ? T[ids[0]].topic : ids.length + ' topics' }; showStudy();
 }
 function showStudy() {
   const s = session, it = s.items[s.i];
-  let html = `<div class="qhead"><span>${s.i + 1} / ${s.items.length}</span><div class="prog"><i style="width:${(s.i + 1) / s.items.length * 100}%"></i></div></div>`;
+  let html = `<div class="qhead"><span>${s.i + 1} / ${s.items.length}</span><div class="prog"><i style="width:${(s.i + 1) / s.items.length * 100}%"></i></div>${studyScore()}</div>`;
   if (it.kind === 'review') {
     html += `<div class="card flash"><p class="qtopic"><span class="lvl ${it.t.level}">${it.t.level.toUpperCase()}</span>${esc(it.t.group)}</p><h2 style="margin-top:4px">${esc(it.t.topic)}</h2><p>${esc(it.t.review)}</p>${notesHtml(it.t)}${figsFor(it.t.id)}<div class="src">Source: ${esc(it.t.src)} · ${it.t.qs.length} questions follow</div></div>`;
   } else {
     const q = it.q, t = T[q.t];
+    it.ord = it.ord || shuffle(q.o.map((_, i) => i));
     html += `<div class="card flash"><p class="qtopic">${esc(t.topic)}</p><p class="qtext">${esc(q.q)}</p>
-      <div id="opts">${shuffle(q.o.map((_, i) => i)).map((oi, k) => `<div class="opt" data-oi="${oi}"><span class="k">${'ABCDE'[k]}</span><span>${esc(q.o[oi])}</span></div>`).join('')}</div>
-      <div id="reveal" class="hidden"><div class="fb ok"><h4>Answer: ${esc(q.o[q.a])}</h4>${q.w ? '' : `<p>${esc(q.e)}</p>`}</div>${figsFor(t.id, true)}</div></div>`;
+      <div id="opts">${it.ord.map((oi, k) => `<button class="opt" data-oi="${oi}" onclick="studyPick(${oi})"><span class="k">${'ABCDE'[k]}</span><span>${esc(q.o[oi])}</span></button>`).join('')}</div>
+      <div id="reveal" class="hidden"><div class="fb" id="sfb"></div>${figsFor(t.id, true)}</div></div>`;
   }
   $('#app').innerHTML = html;
-  const isQ = it.kind === 'q';
+  const isQ = it.kind === 'q', last = s.i + 1 >= s.items.length;
   setActions(`<button class="btn ghost" ${s.i ? '' : 'disabled'} onclick="stepStudy(-1)">Back</button>
     ${isQ ? `<button class="btn ghost full" id="rv" onclick="revealStudy()">Show answer</button>` : '<div class="spacer"></div>'}
-    <button class="btn" onclick="stepStudy(1)">${s.i + 1 < s.items.length ? 'Next' : 'Done'}</button>`);
+    <button class="btn" onclick="stepStudy(1)">${last ? (studyHasQs() ? 'See result' : 'Done') : 'Next'}</button>`);
+  if (isQ && (it.pick !== undefined || it.shown)) paintStudy(it);
 }
-function revealStudy() {
-  const it = session.items[session.i]; if (it.kind !== 'q') return;
+function studyHasQs() { return session.items.some(x => x.kind === 'q'); }
+function studyScore() { const a = session.items.filter(x => x.pick !== undefined); return a.length ? `<span>${a.filter(x => x.ok).length}/${a.length} ✓</span>` : ''; }
+function paintStudy(it) {
+  const q = it.q, answered = it.pick !== undefined;
+  document.querySelectorAll('#opts .opt').forEach(b => { b.disabled = true; const v = +b.dataset.oi; if (v === q.a) b.classList.add('correct'); else if (answered && v === it.pick) b.classList.add('wrong'); });
+  annotateOpts(q, '#opts .opt');
+  const fb = $('#sfb');
+  fb.className = 'fb ' + (!answered ? 'ok' : it.ok ? 'ok' : 'bad');
+  fb.innerHTML = `<h4>${!answered ? 'Answer: ' + esc(q.o[q.a]) : it.ok ? 'Correct ✓' : 'Not quite — the answer is: ' + esc(q.o[q.a])}</h4>${q.w ? '' : `<p>${esc(q.e)}</p>`}${!answered ? '<p class="hint" style="margin:0">Shown without answering, so this one is not scored.</p>' : ''}`;
   $('#reveal').classList.remove('hidden');
-  document.querySelectorAll('#opts .opt').forEach(d => { if (+d.dataset.oi === it.q.a) d.classList.add('correct'); });
-  annotateOpts(it.q, '#opts .opt');
   const b = $('#rv'); if (b) b.disabled = true;
 }
-function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
+function studyPick(oi) {
+  const it = session.items[session.i]; if (it.kind !== 'q' || it.pick !== undefined || it.shown) return;
+  it.pick = oi; it.ok = oi === it.q.a;
+  store.ans[it.q.id] = { c: it.ok, t: Date.now() }; save();
+  paintStudy(it);
+  const h = $('.qhead'); if (h) { const sp = h.querySelector('span:last-child'); const sc = studyScore(); if (sp && sp !== h.firstElementChild) sp.outerHTML = sc; else h.insertAdjacentHTML('beforeend', sc); }
+  $('#reveal').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function revealStudy() {
+  const it = session.items[session.i]; if (it.kind !== 'q' || it.pick !== undefined) return;
+  it.shown = true; paintStudy(it);
+}
+function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) return studyResult(); if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
+function studyResult() {
+  const s = session; if (!s) return home();
+  const qs = s.items.filter(x => x.kind === 'q');
+  if (!qs.length) { session = null; return home(); }
+  const ans = qs.filter(x => x.pick !== undefined), right = ans.filter(x => x.ok).length, wrong = ans.filter(x => !x.ok);
+  const shown = qs.filter(x => x.shown && x.pick === undefined).length, skipped = qs.length - ans.length - shown;
+  const pct = ans.length ? Math.round(right / ans.length * 100) : 0;
+  const grade = !ans.length ? '' : pct >= 85 ? 'Excellent' : pct >= 70 ? 'Good' : pct >= 50 ? 'Pass — revise the misses' : 'Needs revision';
+  const tids = [...new Set(qs.map(x => x.q.t))];
+  $('#app').innerHTML = `<div class="card result"><div class="big">${ans.length ? right + ' / ' + ans.length : '—'}</div>
+     <p>${ans.length ? `<b>${pct}%</b> · ${grade}` : 'No questions answered'} · ${esc(s.title)}</p>
+     <p class="hint" style="margin:4px 0 0">${qs.length} questions${shown ? ` · ${shown} revealed without answering` : ''}${skipped ? ` · ${skipped} skipped` : ''} (not scored)</p></div>
+   ${wrong.length ? `<h2>Where you went wrong (${wrong.length})</h2><ul class="missed">${wrong.map(m => { const q = m.q;
+      return `<li><div><b>${esc(q.q)}</b></div>
+        <div class="hint" style="color:var(--bad)">✗ You chose: ${esc(q.o[m.pick])}</div>
+        ${q.w && q.w[m.pick] ? `<div class="hint"><b>Why that’s wrong:</b> ${esc(q.w[m.pick])}</div>` : ''}
+        <div class="a">✓ Correct: ${esc(q.o[q.a])}</div>
+        <div class="hint"><b>Why it’s right:</b> ${esc(q.e)}</div></li>`; }).join('')}</ul>`
+     : ans.length ? '<div class="card"><p style="margin:0">No mistakes — every answered question was correct. 🎉</p></div>' : ''}`;
+  const wrongIds = wrong.map(m => m.q.id);
+  setActions(`<button class="btn ghost" onclick="home()">Home</button>
+    ${wrongIds.length ? `<button class="btn ghost" onclick='retryStudyWrong(${JSON.stringify(wrongIds)})'>Retry wrong</button>` : ''}
+    <button class="btn full" onclick='runStudy(${JSON.stringify(tids)})'>Study again</button>`);
+  session = null; window.scrollTo(0, 0);
+}
+function retryStudyWrong(ids) { const set = new Set(ids); runQuiz(shuffle(Object.values(T).flatMap(t => t.qs).filter(q => set.has(q.id))), 'Retry mistakes'); }
 
 function collections(id) {
   session = null; const C = BANK.collections || [];
@@ -842,7 +887,7 @@ function figList() {
 
 document.addEventListener('keydown', e => {
   if (session && session.srs) { const k = e.key.toUpperCase(), i = 'ABCDE'.indexOf(k); if (!session.done && i >= 0) answer(session.pool[session.i]._ord[i]); else if (session.done && '1234'.includes(e.key)) { const ok = document.querySelectorAll('.rate').length > 1; if (ok || e.key === '1') srsRate(+e.key); } return; }
-  if (!session || session.study) { if (session && session.study) { if (e.key === 'ArrowRight' || e.key === 'Enter') stepStudy(1); if (e.key === 'ArrowLeft') stepStudy(-1); if (e.key === ' ') { e.preventDefault(); revealStudy(); } } return; }
+  if (!session || session.study) { if (session && session.study) { if (e.key === 'ArrowRight' || e.key === 'Enter') stepStudy(1); if (e.key === 'ArrowLeft') stepStudy(-1); if (e.key === ' ') { e.preventDefault(); revealStudy(); } const k = 'abcde'.indexOf(e.key.toLowerCase()), it = session.items[session.i]; if (k >= 0 && it.kind === 'q' && it.ord && it.ord[k] !== undefined) studyPick(it.ord[k]); } return; }
   const k = e.key.toUpperCase(); const i = 'ABCDE'.indexOf(k);
   if (i >= 0 && !session.done) { const q = session.pool[session.i]; answer(q._ord[i]); }
   else if (e.key === 'Enter' && session.done) nextQ();

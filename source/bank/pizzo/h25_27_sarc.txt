@@ -14,6 +14,10 @@ Q: In Pizzo, germline TP53 mutations were found in sporadic RMS mainly in childr
 - With orbital primaries
 - Of any age equally
 E: 3 of 13 children under 3 years had germline TP53 mutations versus none of 20 older children.
+W: Older children less often.
+W: Alveolar is fusion-driven.
+W: Orbital is not linked.
+W: Not equally.
 Q: Fusion-positive alveolar RMS frequently shows co-amplification of:
 * MYCN and CDK4
 - MDM2 and HER2
@@ -21,6 +25,10 @@ Q: Fusion-positive alveolar RMS frequently shows co-amplification of:
 - MYC and BCL2
 - ALK and ODC1
 E: MYCN overexpression with CDK4 amplification is a common feature of FP-RMS.
+W: MDM2/HER2 is not typical.
+W: EGFR/MET is not typical.
+W: MYC/BCL2 is lymphoma.
+W: ALK/ODC1 is not the typical pair.
 Q: Compared with fusion-negative RMS, fusion-positive RMS has:
 * A lower mutational burden
 - A higher mutational burden
@@ -28,6 +36,10 @@ Q: Compared with fusion-negative RMS, fusion-positive RMS has:
 - More TP53 mutations
 - More DICER1 mutations
 E: The PAX-FOXO1 fusion is the dominant driver, with few additional mutations.
+W: It is lower.
+W: RAS is FN-RMS.
+W: TP53 is FN-RMS.
+W: DICER1 is FN-RMS.
 Q: RAS mutations in embryonal RMS (about 35%) are associated with:
 * High-risk ERMS rather than low-risk disease
 - Alveolar histology
@@ -35,6 +47,10 @@ Q: RAS mutations in embryonal RMS (about 35%) are associated with:
 - Excellent outcome
 - Infancy only
 E: Early sequencing data showed RAS mutations are rare in low-risk ERMS.
+W: Alveolar is fusion-positive.
+W: Orbital is favourable.
+W: Not excellent outcome.
+W: Not infancy-only.
 Q: PAX3-FOXO1 drives tumorigenesis partly by establishing de novo super-enhancers together with:
 * MYOG, MYOD and MYCN
 - MYC and MAX
@@ -42,6 +58,10 @@ Q: PAX3-FOXO1 drives tumorigenesis partly by establishing de novo super-enhancer
 - GATA2 and RUNX1
 - PHOX2B and HAND2
 E: This myogenic reprogramming establishes a core regulatory circuit.
+W: MYC/MAX is not the partner.
+W: SOX2/OCT4 are pluripotency.
+W: GATA2/RUNX1 are haematopoietic.
+W: PHOX2B/HAND2 are NB.
 Q: Heterozygous knockout of which gene in mice produces RMS at high frequency, implicating Hedgehog signalling?
 * Ptch1
 - Pax3
@@ -49,6 +69,10 @@ Q: Heterozygous knockout of which gene in mice produces RMS at high frequency, i
 - Nf1
 - Myod1
 E: PTCH1 is the SHH receptor; Ptch1+/− mice develop ERMS.
+W: Pax3 is the fusion partner.
+W: Tp53 alone is not Hedgehog.
+W: Nf1 is RAS.
+W: Myod1 is myogenic.
 
 @T h-ewing-bio | Malignant bone tumors | Advanced Ewing sarcoma biology (Pizzo) | hard | Pizzo ch. 27
 R: WHO now uses "Ewing sarcoma" for all former terms (Askin, pPNET, EFT). Lower incidence in African ancestry is not due to EWSR1 SNPs; fewer Alu elements in EWSR1 intron 6 may contribute; GGAA microsatellite polymorphisms near EWSR1-FLI1 targets differ between European and African populations; GWAS risk loci are race-differential. FET-ETS fusions define Ewing sarcoma (EWSR1-FLI1, EWSR1-ERG, rarely FUS-ETS). Ewing-like sarcomas are separate: CIC-DUX4, BCOR-CCNB3, EWSR1-NFATC2, EWSR1-non-ETS. Commonest fusions: EWSR1 exon 7–FLI1 exon 6 (51%) and exon 5 (27%); one-third have exon 8/intron 8 breakpoints with reading frame restored by splicing out exon 8. Minimum transforming: EWSR1 first 82 aa + ETS DNA-binding domain; full transformation requires EWSR1 exons 1–7. EWSR1-FLI1 binds high-affinity ETS sites and GGAA microsatellites (activation optimal at 18–26 repeats, e.g., NR0B1), acting as a pioneer factor; interacts with RHA, CREBBP/EP300, PARP, DNA-PK, AP-1, E2F3. Secondary mutations: STAG2 15–21% (cohesin; aggressive with TP53), CDKN2A 12–14%, TP53 5–9%.
@@ -65,6 +89,10 @@ Q: Which tumours are now classified by the WHO as "Ewing-like sarcomas" rather t
 - FUS-ERG sarcomas
 - Extraskeletal EWSR1-FLI1 tumours
 E: These round cell sarcomas lack FET-ETS fusions and are distinct entities.
+W: Chest wall EWSR1-FLI1 is Ewing.
+W: EWSR1-ERG is Ewing.
+W: FUS-ERG is Ewing.
+W: Extraskeletal EWSR1-FLI1 is Ewing.
 Q: EWSR1-FLI1 activates target genes such as NR0B1 by binding to:
 * GGAA microsatellite repeats
 - CpG islands
@@ -72,6 +100,10 @@ Q: EWSR1-FLI1 activates target genes such as NR0B1 by binding to:
 - E-box sequences
 - Glucocorticoid response elements
 E: Only the fusion (not wild-type FLI1) activates transcription from GGAA repeats, optimally 18–26 repeats.
+W: CpG islands are not the site.
+W: TATA boxes are not.
+W: E-boxes are MYC.
+W: GREs are steroid receptors.
 Q: What is the most common recurrent secondary mutation in Ewing sarcoma?
 * STAG2 inactivation (15–21%)
 - TP53 mutation (50%)
@@ -79,6 +111,10 @@ Q: What is the most common recurrent secondary mutation in Ewing sarcoma?
 - MYCN amplification
 - IDH1 mutation
 E: STAG2 (cohesin) loss is commonest; with TP53 co-mutation it suggests a more aggressive phenotype.
+W: TP53 is ~7%.
+W: KRAS is rare.
+W: MYCN is rare.
+W: IDH1 is not involved.
 Q: The most frequent EWSR1-FLI1 fusion type joins:
 * EWSR1 exon 7 to FLI1 exon 6
 - EWSR1 exon 10 to FLI1 exon 9
@@ -86,6 +122,10 @@ Q: The most frequent EWSR1-FLI1 fusion type joins:
 - EWSR1 exon 7 to ERG exon 6 only
 - EWSR1 intron 8 to FLI1 intron 4 without splicing
 E: Exon 7–exon 6 in 51% and exon 7–exon 5 in 27%.
+W: Exon 10–9 is not the commonest.
+W: Exon 1–1 is not real.
+W: ERG is a different partner.
+W: Splicing occurs.
 Q: One proposed molecular explanation for lower Ewing sarcoma incidence in people of African ancestry is:
 * Differences in GGAA microsatellites near EWSR1-FLI1 target genes
 - Absence of the EWSR1 gene
@@ -93,6 +133,10 @@ Q: One proposed molecular explanation for lower Ewing sarcoma incidence in peopl
 - Different FLI1 alleles that cannot fuse
 - Universal STAG2 expression
 E: Fewer Alu elements in EWSR1 intron 6 may also contribute.
+W: EWSR1 is present.
+W: TP53 is not the reason.
+W: FLI1 alleles can fuse.
+W: STAG2 is not the reason.
 Q: Full transforming capacity of the EWSR1-ETS fusion requires:
 * EWSR1 exons 1–7 plus the ETS DNA-binding domain
 - Only the first 10 amino acids of EWSR1
@@ -100,3 +144,7 @@ Q: Full transforming capacity of the EWSR1-ETS fusion requires:
 - EWSR1 exons 8–17
 - The FLI1 activation domain without DNA binding
 E: The minimal transforming region is the first 82 amino acids, but exons 1–7 are always retained.
+W: 10 amino acids are insufficient.
+W: Wild-type FLI1 is not transforming.
+W: Exons 8–17 are lost.
+W: DNA binding is required.

@@ -14,6 +14,10 @@ Q: In a large exome study cited in Pizzo, which gene was among the most common c
 - PTCH1
 - RB1
 E: TRIM28, REST, WT1, CTR9 and H19 hypermethylation were common; TRIM28 tumours are epithelial and form expression subset 1.
+W: TP53 is not the cited gene.
+W: NF1 is not.
+W: PTCH1 is not.
+W: RB1 is not.
 Q: CTNNB1 mutations in Wilms tumour almost always co-occur with:
 * WT1 mutations
 - AMER1 (WTX) mutations
@@ -21,6 +25,10 @@ Q: CTNNB1 mutations in Wilms tumour almost always co-occur with:
 - TP53 mutations
 - 11p15 LOI
 E: WT1 loss and β-catenin activation cooperate; AMER1 mutations seldom overlap with WT1.
+W: AMER1 is a separate WNT hit.
+W: DROSHA is miRNA processing.
+W: TP53 is anaplasia.
+W: 11p15 LOI is separate.
 Q: Which microRNA-processing gene is most commonly mutated in Wilms tumour?
 * DROSHA
 - DICER1
@@ -28,6 +36,10 @@ Q: Which microRNA-processing gene is most commonly mutated in Wilms tumour?
 - AGO2
 - TARBP2
 E: miRNA processing mutations (10–15%) reduce Let-7 expression; with SIX1/SIX2 mutations they predict poor outcome.
+W: DICER1 is less common.
+W: XPO5 is less common.
+W: AGO2 is not common.
+W: TARBP2 is not common.
 Q: Within 11p15, Wilms tumour predisposition in Beckwith–Wiedemann syndrome is confined to alterations at:
 * Imprinting centre 1 (IGF2/H19)
 - Imprinting centre 2 (KCNQ1OT1)
@@ -35,6 +47,10 @@ Q: Within 11p15, Wilms tumour predisposition in Beckwith–Wiedemann syndrome is
 - KCNQ1 coding mutations
 - Paternal 11p13
 E: IGF2 overexpression from paternal UPD or loss of imprinting at IC1 drives WT.
+W: IC2 defects carry lower Wilms risk.
+W: CDKN1C mutations carry low Wilms risk.
+W: KCNQ1 coding is not.
+W: 11p13 is WT1.
 Q: Perilobar nephrogenic rests are characteristically associated with:
 * Beckwith–Wiedemann/11p15 overgrowth syndromes
 - WAGR and Denys–Drash (WT1)
@@ -42,6 +58,10 @@ Q: Perilobar nephrogenic rests are characteristically associated with:
 - Wilms tumour in adolescents only
 - DICER1 syndrome
 E: Perilobar rests are peripheral and blastemal; intralobar rests are deep, stroma-rich and linked to WT1 defects.
+W: WT1 syndromes have intralobar rests.
+W: LFS is not linked.
+W: Not adolescent-only.
+W: DICER1 is not linked.
 Q: Nephrogenic rests are found in nearly what proportion of kidneys with bilateral Wilms tumour?
 * ~100%
 - 1%
@@ -49,6 +69,10 @@ Q: Nephrogenic rests are found in nearly what proportion of kidneys with bilater
 - 35%
 - 60%
 E: ~1% of autopsies, 35% of unilateral WT and nearly all bilateral WT.
+W: 1% underestimates.
+W: 10% underestimates.
+W: 35% underestimates.
+W: 60% underestimates.
 Q: In the SIOP classification after preoperative chemotherapy, which subtype carries a high risk of recurrence?
 * Blastemal-predominant
 - Completely necrotic
@@ -56,6 +80,10 @@ Q: In the SIOP classification after preoperative chemotherapy, which subtype car
 - Epithelial-predominant
 - Cystic partially differentiated
 E: Persistent blastema after chemotherapy indicates chemoresistance.
+W: Completely necrotic is low risk.
+W: Regressive is intermediate.
+W: Epithelial is intermediate.
+W: CPDN is low risk.
 Q: Epithelial and rhabdomyomatous Wilms tumours typically:
 * Present at low stage but are relatively chemoresistant
 - Present at high stage but are very chemosensitive
@@ -63,6 +91,10 @@ Q: Epithelial and rhabdomyomatous Wilms tumours typically:
 - Are bilateral
 - Metastasise to bone
 E: Blastemal tumours are the opposite: invasive but chemosensitive before treatment.
+W: They are low stage.
+W: They are not always anaplastic.
+W: They are not typically bilateral.
+W: They do not metastasise to bone.
 Q: In AREN0533, patients with lung-only metastases achieving complete response who omitted lung RT had what EFS if their tumour carried 1q gain?
 * ~57%
 - ~86%
@@ -70,6 +102,10 @@ Q: In AREN0533, patients with lung-only metastases achieving complete response w
 - ~30%
 - ~75%
 E: Without 1q gain EFS was 86% (OS 97%); with 1q gain EFS fell to 57%.
+W: 86% is the 1q-normal group.
+W: 97% overestimates.
+W: 30% underestimates.
+W: 75% overestimates.
 Q: Very low-risk Wilms tumours treated with nephrectomy alone relapse more often if they show:
 * Loss of heterozygosity or loss of imprinting at 11p15
 - WT1 mutation
@@ -77,6 +113,10 @@ Q: Very low-risk Wilms tumours treated with nephrectomy alone relapse more often
 - Focal anaplasia only
 - DROSHA mutation
 E: Two studies showed higher relapse with 11p15 LOH/LOI, questioning observation alone for this subgroup.
+W: WT1 mutation is not the marker.
+W: CTNNB1 is not the marker.
+W: Focal anaplasia excludes VLR.
+W: DROSHA is not the marker.
 Q: Cystic nephroma (as opposed to CPDN) is associated with mutations in:
 * DICER1
 - WT1
@@ -84,6 +124,10 @@ Q: Cystic nephroma (as opposed to CPDN) is associated with mutations in:
 - SMARCB1
 - AMER1
 E: CN is linked to the DICER1/pleuropulmonary blastoma syndrome; both CN and CPDN are cured by surgery.
+W: WT1 is not linked.
+W: TRIM28 is not linked.
+W: SMARCB1 is rhabdoid.
+W: AMER1 is Wilms.
 Q: A UKCCSG study treating stage I Wilms tumour in children under 4 with which therapy reported 94% EFS?
 * 10 weeks of vincristine monotherapy
 - Nephrectomy alone
@@ -91,3 +135,7 @@ Q: A UKCCSG study treating stage I Wilms tumour in children under 4 with which t
 - DD4A
 - Flank radiotherapy
 E: Minimal therapy can suffice for young stage I patients.
+W: Nephrectomy alone was not that study.
+W: VA for 6 months is longer.
+W: DD4A is more intensive.
+W: RT was not used.

@@ -14,6 +14,10 @@ Q: Amplification of which locus in classical HL drives JAK2 and PD-L1/PD-L2 over
 - 18q21
 - 11q23
 E: This explains the ineffective immune infiltrate and the high efficacy of PD-1 inhibitors.
+W: 2p16 carries REL.
+W: 8q24 carries MYC.
+W: 18q21 carries BCL2.
+W: 11q23 carries KMT2A.
 Q: On the Deauville scale, uptake greater than mediastinal blood pool but less than or equal to liver scores:
 * 3
 - 1
@@ -21,6 +25,10 @@ Q: On the Deauville scale, uptake greater than mediastinal blood pool but less t
 - 4
 - 5
 E: 1 none; 2 ≤ mediastinum; 3 > mediastinum ≤ liver; 4 moderately > liver; 5 markedly > liver or new lesions.
+W: 1 is no uptake.
+W: 2 is ≤ mediastinum.
+W: 4 is moderately > liver.
+W: 5 is markedly > liver.
 Q: Which serum chemokine correlates with HL disease bulk and declines with response?
 * TARC (CCL17)
 - IL-6
@@ -28,6 +36,10 @@ Q: Which serum chemokine correlates with HL disease bulk and declines with respo
 - Soluble IL-2 receptor only
 - CCL2
 E: TARC is produced by HRS cells; it has not yet replaced FDG-PET.
+W: IL-6 is non-specific.
+W: CXCL13 is not the marker.
+W: sIL-2R alone is not the cited marker.
+W: CCL2 is not the marker.
 Q: Unlike cHL, the neoplastic cells of NLPHL:
 * Retain the B-cell programme with intraclonal IgV diversification
 - Have crippling IgV mutations
@@ -35,6 +47,10 @@ Q: Unlike cHL, the neoplastic cells of NLPHL:
 - Lack CD20
 - Are always EBV-positive
 E: LP cells express CD20, CD79a, PAX5, Oct-2 and BOB.1.
+W: Crippling mutations are cHL.
+W: They are B-cell.
+W: They express CD20.
+W: They are usually EBV-negative.
 Q: Which entity overlaps morphologically and immunophenotypically between classical HL and DLBCL?
 * Grey-zone lymphoma
 - ALCL
@@ -42,6 +58,10 @@ Q: Which entity overlaps morphologically and immunophenotypically between classi
 - T-lymphoblastic lymphoma
 - Paediatric follicular lymphoma
 E: Grey-zone lymphomas often require multiple pathologist review.
+W: ALCL is T-cell.
+W: Burkitt is distinct.
+W: T-LBL is distinct.
+W: PTFL is distinct.
 
 @T h-nhl | Non-Hodgkin lymphoma | Advanced paediatric NHL biology and EBV latency (Pizzo) | hard | Pizzo ch. 19
 R: Immunodeficiency raises NHL incidence >100-fold. Burkitt ~40% of paediatric NHL. Burkitt (Denis Burkitt) mapped endemic BL to rainfall >20 inches and coolest-month temperature >60°F — malaria belt; Epstein isolated the virus (first human tumour virus). EBV latency: type IV (healthy memory B cells, EBERs only); type III (all 9 latent proteins — LCLs, PTLD); type II (EBNA-1, LMP-1, LMP-2A/B, EBERs — HL RS cells, NPC, T/NK lymphoma); type I (EBNA-1 + EBERs — Burkitt). EBNA-2 and LMP-1 essential for immortalisation. EBV+ BL only 10–20% in Western BL; EBV+ BL shows AICDA/somatic hypermutation and DNA-repair signatures, EBV− BL more driver mutations (TCF3/ID3, CCND3) — EBV status predicts signature better than geography. COG ALCL: only marrow involvement and histologic variants (small cell/lymphohistiocytic) were prognostic (European visceral/skin/mediastinal criteria not confirmed). Rasburicase avoids need for urinary alkalinisation. t(14;18) excludes paediatric-type FL.
@@ -59,6 +79,10 @@ Q: Which EBV latency pattern, expressing only EBNA-1 and EBERs, is seen in Burki
 - Type IV
 - Lytic
 E: Type II (EBNA-1, LMP-1/2, EBERs) is seen in Hodgkin RS cells and NPC; type III in PTLD.
+W: Type II is HL/NPC.
+W: Type III is PTLD.
+W: Type IV is not standard.
+W: Lytic is replication.
 Q: Expression of all nine EBV latent proteins (type III latency) is typical of:
 * Post-transplant lymphoproliferative disease and lymphoblastoid cell lines
 - Burkitt lymphoma
@@ -66,6 +90,10 @@ Q: Expression of all nine EBV latent proteins (type III latency) is typical of:
 - Nasopharyngeal carcinoma
 - Healthy carriers
 E: Highly immunogenic type III latency occurs only when T-cell surveillance is impaired.
+W: Burkitt is type I.
+W: HL is type II.
+W: NPC is type II.
+W: Healthy carriers are type 0/I.
 Q: Denis Burkitt linked endemic Burkitt lymphoma to regions with:
 * High rainfall and warm temperatures where malaria is endemic
 - High altitude and cold climate
@@ -73,6 +101,10 @@ Q: Denis Burkitt linked endemic Burkitt lymphoma to regions with:
 - Industrial pollution
 - High HIV prevalence only
 E: Rainfall >20 inches and coolest-month temperature >60°F defined the lymphoma belt.
+W: High altitude was protective.
+W: Deserts were spared.
+W: Pollution is not the link.
+W: HIV is not the original link.
 Q: Genomic studies show EBV-positive Burkitt lymphoma has a mutational signature dominated by:
 * AICDA activity/aberrant somatic hypermutation and DNA-repair defects
 - More TCF3/ID3 driver mutations
@@ -80,6 +112,10 @@ Q: Genomic studies show EBV-positive Burkitt lymphoma has a mutational signature
 - BRAF V600E
 - Microsatellite instability
 E: EBV status predicted the signature better than geographic origin.
+W: TCF3/ID3 are more common in EBV-negative BL.
+W: TP53 germline is not the signature.
+W: BRAF is not involved.
+W: MSI is not typical.
 Q: In COG ALCL studies, which factors were confirmed as poor prognostic features?
 * Bone marrow involvement and histologic variants (small cell/lymphohistiocytic)
 - Visceral, skin and mediastinal involvement
@@ -87,6 +123,10 @@ Q: In COG ALCL studies, which factors were confirmed as poor prognostic features
 - Age under 5
 - Female sex
 E: The European high-risk criteria were not confirmed in COG data.
+W: These were not confirmed as poor.
+W: ALK negativity alone is not it.
+W: Age is not it.
+W: Sex is not it.
 Q: Which two EBV latent proteins are considered essential for B-cell immortalisation?
 * EBNA-2 and LMP-1
 - EBNA-1 and LMP-2B
@@ -94,3 +134,7 @@ Q: Which two EBV latent proteins are considered essential for B-cell immortalisa
 - EBNA-3B and BZLF1
 - LMP-2A and EBNA-LP
 E: EBNA-2 and LMP-1 drive proliferation and survival.
+W: EBNA-1 maintains episomes; LMP-2B is not essential.
+W: EBERs are non-coding.
+W: BZLF1 is lytic.
+W: LMP-2A/EBNA-LP are not the essential pair.
