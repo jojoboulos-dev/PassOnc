@@ -18,6 +18,10 @@ Q: Which combination is most specific for intravascular haemolysis in practice?
 - Spherocytes and positive family history
 - Raised LDH alone
 E: These three are the main practical markers of intravascular haemolysis; bilirubin and LDH rise in both types.
+W: Unconjugated bilirubin and splenomegaly point to extravascular haemolysis.
+W: Reticulocytosis and raised MCV occur in any haemolysis.
+W: Spherocytes with family history suggest HS (extravascular).
+W: LDH alone is non-specific.
 Q: What causes haemosiderinuria in chronic intravascular haemolysis?
 * Shedding of iron-laden renal tubular cells into the urine
 - Free haemoglobin passing through the glomerulus unchanged
@@ -25,6 +29,10 @@ Q: What causes haemosiderinuria in chronic intravascular haemolysis?
 - Myoglobin release from muscle
 - Ferritin secreted by hepatocytes
 E: Tubular cells reabsorb filtered haemoglobin, store its iron as haemosiderin and are later shed.
+W: Free Hb gives haemoglobinuria, not haemosiderinuria.
+W: Bilirubin is not iron.
+W: Myoglobin is muscle-derived.
+W: Hepatocyte ferritin is not the source.
 Q: Why does albumin form methaemalbumin in intravascular haemolysis?
 * Albumin binds free heme, though it cannot bind intact haemoglobin
 - Albumin binds intact haemoglobin when haptoglobin is saturated
@@ -32,6 +40,10 @@ Q: Why does albumin form methaemalbumin in intravascular haemolysis?
 - Albumin oxidises haptoglobin
 - Albumin is released from lysed red cells
 E: Haptoglobin binds haemoglobin, haemopexin and albumin bind heme; methaemalbumin is a marker of intravascular haemolysis.
+W: Albumin does not bind intact Hb.
+W: Albumin does not make heme.
+W: Albumin does not oxidise haptoglobin.
+W: Albumin is not in red cells.
 Q: What is the normal plasma haemoglobin concentration?
 * Under 1 mg/dL
 - About 10 mg/dL
@@ -39,6 +51,10 @@ Q: What is the normal plasma haemoglobin concentration?
 - About 100 mg/dL
 - About 1 g/dL
 E: Normal plasma Hb is under 1 mg/dL; visibly red plasma contains more than 50 mg/dL.
+W: 10 mg/dL is raised.
+W: 50 mg/dL is raised.
+W: 100 mg/dL is markedly raised.
+W: 1 g/dL is grossly abnormal.
 Q: Which enzyme deficiency can present with polycythaemia rather than haemolysis?
 * 2,3-Diphosphoglycerate mutase deficiency
 - Pyruvate kinase deficiency
@@ -46,6 +62,10 @@ Q: Which enzyme deficiency can present with polycythaemia rather than haemolysis
 - Hexokinase deficiency
 - Pyrimidine 5′-nucleotidase deficiency
 E: Low 2,3-DPG shifts the oxygen curve left, increasing oxygen affinity and EPO drive.
+W: PK deficiency causes haemolysis.
+W: G6PD causes episodic haemolysis.
+W: Hexokinase causes haemolysis.
+W: P5'N causes haemolysis with stippling.
 Q: How does the bone marrow M:E ratio change in chronic haemolysis?
 * From about 1:5 toward 1:1, reflecting erythroid hyperplasia
 - From 1:1 to 5:1
@@ -53,6 +73,10 @@ Q: How does the bone marrow M:E ratio change in chronic haemolysis?
 - From 3:1 to 10:1
 - Erythroid cells disappear
 E: Erythroid hyperplasia shifts the myeloid:erythroid ratio toward 1:1.
+W: The direction is reversed.
+W: It does change.
+W: 10:1 is myeloid excess.
+W: Erythroid cells increase.
 Q: Which infection causes acute haemoglobinuria through a bacterial toxin?
 * Clostridium perfringens sepsis
 - Streptococcus pneumoniae pneumonia
@@ -60,6 +84,10 @@ Q: Which infection causes acute haemoglobinuria through a bacterial toxin?
 - Mycobacterium tuberculosis
 - Haemophilus influenzae meningitis
 E: Clostridial toxins (lecithinase) cause massive intravascular haemolysis; Bartonella and malaria are other infectious causes.
+W: Pneumococcus does not cause toxin haemolysis.
+W: E. coli UTI does not.
+W: TB does not.
+W: H. influenzae does not.
 Q: Why does bilirubin rise less in intravascular than in extravascular haemolysis?
 * Some free haemoglobin is lost in the urine and is not processed to bilirubin
 - The liver conjugates bilirubin faster
@@ -67,6 +95,10 @@ Q: Why does bilirubin rise less in intravascular than in extravascular haemolysi
 - Intravascular haemolysis never raises bilirubin
 - The spleen stores bilirubin
 E: Urinary losses leave less haemoglobin to be degraded to bilirubin.
+W: Conjugation speed is not the reason.
+W: Haptoglobin does not destroy bilirubin.
+W: Bilirubin can rise.
+W: The spleen does not store bilirubin.
 
 @T hm-hs | Haemolytic anaemias | Hereditary spherocytosis: genetics, pathogenesis and diagnosis | easy | Lanzkowsky 7e, Ch 7
 R: Hereditary spherocytosis (HS) is the commonest inherited membrane disorder in northern Europeans (about 1 in 5000). It is autosomal dominant in 75%; 25% have no family history (recessive or de novo). Defects of vertical linkages (ankyrin 50–60%, band 3 15–20%, beta-spectrin 15–20%, alpha-spectrin and protein 4.2 under 5% each) cause loss of membrane surface, spherocytes that are trapped in the spleen. Labs: high MCHC and RDW, spherocytes, negative DAT, increased (incubated) osmotic fragility; EMA flow cytometry is the test of choice.
@@ -87,6 +119,10 @@ Q: Which protein is most commonly defective in hereditary spherocytosis?
 - Glycophorin C
 - Stomatin
 E: Ankyrin mutations account for 50–60% of HS; band 3 and beta-spectrin about 15–20% each.
+W: α-spectrin is recessive and rarer.
+W: Protein 4.1 is HE.
+W: Glycophorin C is rare.
+W: Stomatin is stomatocytosis.
 Q: Which type of membrane interaction is defective in HS?
 * Vertical linkage between the skeleton and the lipid bilayer
 - Horizontal spectrin self-association
@@ -94,6 +130,10 @@ Q: Which type of membrane interaction is defective in HS?
 - GPI anchor synthesis
 - Glycolytic enzyme binding
 E: Vertical defects cause loss of membrane surface and spherocytes; horizontal defects cause elliptocytosis.
+W: Horizontal defects cause HE.
+W: Cation pumps are stomatocytosis.
+W: GPI is PNH.
+W: Glycolytic binding is not the defect.
 Q: What is the test of choice for diagnosing HS (in reference laboratories)?
 * Eosin-5-maleimide binding by flow cytometry
 - Unincubated osmotic fragility
@@ -101,6 +141,10 @@ Q: What is the test of choice for diagnosing HS (in reference laboratories)?
 - Haemoglobin electrophoresis
 - Sucrose lysis test
 E: EMA binding to band 3 is reduced in HS; it is the test of choice where available.
+W: Unincubated OF is less sensitive.
+W: DAT is immune.
+W: Electrophoresis is haemoglobinopathy.
+W: Sucrose lysis is PNH.
 Q: Which pair of red cell indices is very specific for HS when both are raised?
 * MCHC and RDW
 - MCV and MCH
@@ -108,6 +152,10 @@ Q: Which pair of red cell indices is very specific for HS when both are raised?
 - MCH and haematocrit
 - MCHC and MCV
 E: Elevated MCHC (dense spherocytes) plus elevated RDW make HS very likely.
+W: MCV/MCH are not specific.
+W: MCV/RDW are not specific.
+W: MCH/Hct are not specific.
+W: MCV is normal or low, not raised.
 Q: Why should osmotic fragility be done on incubated blood in suspected HS?
 * Increased fragility may only appear after 24 hours at 37°C
 - Fresh samples always give false positives
@@ -115,6 +163,10 @@ Q: Why should osmotic fragility be done on incubated blood in suspected HS?
 - Incubation corrects iron deficiency
 - Fresh samples cannot be tested
 E: Incubation unmasks fragility in mild cases, so the test should always include incubation.
+W: Fresh samples are not falsely positive.
+W: Incubation does not remove spherocytes.
+W: Incubation does not correct iron.
+W: Fresh samples can be tested.
 Q: What proportion of HS cases have no family history?
 * About 25%
 - About 1%
@@ -122,6 +174,10 @@ Q: What proportion of HS cases have no family history?
 - About 50%
 - About 90%
 E: About 75% are dominant; the remaining 25% are recessive (carrier parents) or de novo.
+W: 1% underestimates.
+W: 5% underestimates.
+W: 50% overestimates.
+W: 90% overestimates.
 Q: Which red cell shape is typical of band 3–related HS?
 * Mushroom-shaped (pincered) spherocytes
 - Acanthocytes
@@ -129,6 +185,10 @@ Q: Which red cell shape is typical of band 3–related HS?
 - Target cells
 - Teardrop cells
 E: Band 3 deficiency gives occasional pincered cells; beta-spectrin defects show acanthocytes.
+W: Acanthocytes are lipid disorders.
+W: Bite cells are G6PD.
+W: Target cells are thalassaemia/liver.
+W: Teardrops are myelofibrosis.
 Q: Which coexisting condition can mask the laboratory features of HS?
 * Iron deficiency
 - Gilbert syndrome
@@ -136,6 +196,10 @@ Q: Which coexisting condition can mask the laboratory features of HS?
 - Hypothyroidism
 - Asthma
 E: Iron deficiency lowers MCHC and other indices without correcting red cell survival; megaloblastic anaemia and obstructive jaundice can also mask HS.
+W: Gilbert raises bilirubin.
+W: G6PD does not mask HS.
+W: Hypothyroidism does not mask it.
+W: Asthma is irrelevant.
 Q: Which form of HS is recessive and usually severe?
 * Alpha-spectrin–related HS
 - Beta-spectrin–related HS
@@ -143,6 +207,10 @@ Q: Which form of HS is recessive and usually severe?
 - Dominant ankyrin HS
 - Protein 4.2 deficiency always severe
 E: Alpha-spectrin HS is recessive and severe, with contracted cells and poikilocytes.
+W: β-spectrin is dominant.
+W: Band 3 is dominant mild-moderate.
+W: Dominant ankyrin is moderate.
+W: 4.2 deficiency is not always severe.
 Q: Why is the autohemolysis of HS red cells corrected by glucose?
 * Glucose supplies ATP that slows surface loss in ATP-depleted spherocytes
 - Glucose inhibits complement
@@ -150,6 +218,10 @@ Q: Why is the autohemolysis of HS red cells corrected by glucose?
 - Glucose binds free haemoglobin
 - Glucose removes spherocytes
 E: HS cells use ATP rapidly and lose more surface when depleted; added glucose corrects autohemolysis, unlike PK deficiency.
+W: Glucose does not inhibit complement.
+W: Glucose does not repair band 3.
+W: Glucose does not bind Hb.
+W: Glucose does not remove cells.
 
 @T hm-hs-tx | Haemolytic anaemias | Hereditary spherocytosis: clinical course, crises and splenectomy | easy | Lanzkowsky 7e, Ch 7
 R: About half of HS presents in the newborn with jaundice, and some infants need transfusions in the first 8 weeks without this predicting later severity. Complications include haemolytic crises, parvovirus aplastic crisis with giant pronormoblasts, folate deficiency and gallstones (about half of untreated patients). Give folic acid 1 mg/day; splenectomy for moderate–severe disease (usually spectrin under 80%), not before 5 years if possible; partial splenectomy for transfusion-dependent young children. Check for gallstones before splenectomy.
@@ -171,6 +243,10 @@ Q: What proportion of HS presents in the newborn period?
 - About 80%
 - Almost 100%
 E: Half present as neonates with hyperbilirubinaemia, reticulocytosis, spherocytes, negative DAT and splenomegaly.
+W: 5% underestimates.
+W: 20% underestimates.
+W: 80% overestimates.
+W: Not all.
 Q: What characteristic marrow finding is seen during parvovirus aplastic crisis in HS?
 * Giant pronormoblasts
 - Ring sideroblasts
@@ -178,6 +254,10 @@ Q: What characteristic marrow finding is seen during parvovirus aplastic crisis 
 - Megaloblasts with hypersegmented neutrophils
 - Erythroid hyperplasia with binucleate cells
 E: Parvovirus B19 infects CFU-E and arrests maturation; giant pronormoblasts appear in the marrow.
+W: Ring sideroblasts are SA.
+W: Gaucher cells are storage.
+W: Megaloblasts are B12/folate.
+W: Binucleate erythroblasts are CDA.
 Q: What is the earliest recommended age for total splenectomy in severe HS, if possible?
 * 5 years
 - 6 months
@@ -185,6 +265,10 @@ Q: What is the earliest recommended age for total splenectomy in severe HS, if p
 - 10 years
 - 18 years
 E: Splenectomy should be delayed until at least 5 years when possible because of post-splenectomy sepsis risk.
+W: 6 months is too young.
+W: 1 year is too young.
+W: 10 years delays unnecessarily.
+W: 18 years delays unnecessarily.
 Q: What spectrin content usually predicts the need for splenectomy in HS?
 * Less than 80% of normal
 - Less than 98% of normal
@@ -192,6 +276,10 @@ Q: What spectrin content usually predicts the need for splenectomy in HS?
 - More than 100% of normal
 - Spectrin content does not matter
 E: Most patients with spectrin under 80% of normal require splenectomy.
+W: 98% is near normal.
+W: 20% is very severe, not the threshold.
+W: Above normal is not HS.
+W: It matters.
 Q: Which option may be considered for a transfusion-dependent child with HS under 5 years?
 * Partial splenectomy
 - Immediate total splenectomy at 1 year
@@ -199,6 +287,10 @@ Q: Which option may be considered for a transfusion-dependent child with HS unde
 - Rituximab
 - Iron chelation alone
 E: Partial splenectomy removes up to 90% of the spleen and may preserve protection against infection.
+W: Total splenectomy at 1 year risks sepsis.
+W: Steroids do not help HS.
+W: Rituximab does not help HS.
+W: Chelation alone does not treat anaemia.
 Q: What investigation should precede splenectomy in HS?
 * Abdominal ultrasound for gallstones
 - Bone marrow biopsy
@@ -206,6 +298,10 @@ Q: What investigation should precede splenectomy in HS?
 - Cardiac catheterisation
 - Haemoglobin electrophoresis
 E: If gallstones are present, cholecystectomy is done at the same time.
+W: Marrow is not needed.
+W: Brain MRI is irrelevant.
+W: Catheterisation is irrelevant.
+W: Electrophoresis is irrelevant.
 Q: Which inherited condition markedly increases gallstone risk in HS?
 * Gilbert syndrome
 - G6PD deficiency
@@ -213,6 +309,10 @@ Q: Which inherited condition markedly increases gallstone risk in HS?
 - Factor V Leiden
 - Hereditary haemochromatosis
 E: Co-inheritance of Gilbert syndrome raises unconjugated bilirubin further and increases gallstones.
+W: G6PD does not add risk to HS significantly.
+W: α-thal trait does not.
+W: FVL does not.
+W: Haemochromatosis does not.
 Q: What is a long-term risk after splenectomy for HS?
 * Arterial and venous thrombosis and pulmonary hypertension
 - Iron deficiency
@@ -220,6 +320,10 @@ Q: What is a long-term risk after splenectomy for HS?
 - AML
 - Worsening haemolysis
 E: Besides sepsis, splenectomy increases later thrombosis and pulmonary hypertension risk.
+W: Iron deficiency is not the risk.
+W: Polycythaemia is not typical.
+W: AML is not linked.
+W: Haemolysis improves.
 Q: What daily folic acid supplement is recommended in HS?
 * 1 mg/day
 - 50 µg/day
@@ -227,6 +331,10 @@ Q: What daily folic acid supplement is recommended in HS?
 - 5 mg/week
 - None
 E: Folic acid 1 mg/day prevents deficiency from increased red cell turnover.
+W: 50 µg is too low.
+W: 15 mg is excessive.
+W: 5 mg weekly is not the standard.
+W: Folate is recommended.
 Q: A severe HS patient has Hb 7 g/dL, retics 12% and bilirubin 3.5 mg/dL. How is this classified?
 * Severe spherocytosis
 - HS trait
@@ -234,6 +342,10 @@ Q: A severe HS patient has Hb 7 g/dL, retics 12% and bilirubin 3.5 mg/dL. How is
 - Moderate spherocytosis
 - Not consistent with HS
 E: Severe HS has Hb 6–8 g/dL, retics 10% or more and bilirubin over 3 mg/dL.
+W: Trait has normal Hb.
+W: Mild has Hb >11.
+W: Moderate has Hb 8–11.
+W: It is consistent with HS.
 
 
 Q: Why is partial splenectomy increasingly offered in moderate–severe HS?
@@ -243,6 +355,10 @@ Q: Why is partial splenectomy increasingly offered in moderate–severe HS?
 - It is faster than total laparoscopic splenectomy
 - It removes the risk of gallstones permanently
 E: The remnant keeps phagocytic/immune function. Haemolysis is reduced, though regrowth can occur.
+W: Regrowth can occur.
+W: Vaccination is still needed.
+W: It is not faster.
+W: Gallstone risk remains.
 
 @T hm-he | Haemolytic anaemias | Hereditary elliptocytosis, pyropoikilocytosis and ovalocytosis | easy | Lanzkowsky 7e, Ch 7
 R: Hereditary elliptocytosis (HE) is an autosomal dominant defect of horizontal membrane interactions, mainly spectrin self-association (alpha 65%, beta 30%), protein 4.1 or glycophorin C deficiency; about 1 in 25,000 and commoner in malarial regions. Heterozygotes are usually mild; homozygotes and compound heterozygotes are severe. Hereditary pyropoikilocytosis (HPP) is homozygous or doubly heterozygous spectrin disease with extreme poikilocytosis, microcytosis, high MCHC and fragmentation at 45–46°C; it responds well to splenectomy. Southeast Asian ovalocytosis has ridged oval cells.
@@ -261,6 +377,10 @@ Q: Which membrane interaction is defective in hereditary elliptocytosis?
 - GPI anchoring
 - Rh complex assembly
 E: HE results from horizontal defects, most often alpha-spectrin (65%) and beta-spectrin (30%) self-association.
+W: Vertical defects are HS.
+W: PIEZO1 is xerocytosis.
+W: GPI is PNH.
+W: Rh complex is Rh-null.
 Q: Why is HE more prevalent in malaria-endemic regions?
 * Elliptocytes resist invasion by malaria parasites
 - Malaria causes HE
@@ -268,6 +388,10 @@ Q: Why is HE more prevalent in malaria-endemic regions?
 - HE improves with malarial fever
 - Mosquitoes avoid HE carriers
 E: As with other red cell disorders, resistance to malaria provides a selective advantage.
+W: Malaria does not cause HE.
+W: Drugs do not induce it.
+W: Fever does not improve it.
+W: Mosquitoes do not avoid carriers.
 Q: In HE, which smear feature best reflects disease severity?
 * The percentage of microcytes
 - The percentage of elliptocytes
@@ -275,6 +399,10 @@ Q: In HE, which smear feature best reflects disease severity?
 - The number of Heinz bodies
 - Platelet size
 E: Elliptocyte percentage does not correlate with anaemia; microcyte percentage does.
+W: Elliptocyte % does not correlate.
+W: Target cells are not the marker.
+W: Heinz bodies are oxidant.
+W: Platelets are irrelevant.
 Q: At what temperature do HPP red cells fragment in vitro?
 * About 45–46°C
 - 37°C within seconds
@@ -282,6 +410,10 @@ Q: At what temperature do HPP red cells fragment in vitro?
 - 56°C only
 - 60°C for 1 hour
 E: HPP cells are exquisitely heat-sensitive and fragment after 10 minutes at 45–46°C.
+W: 37°C is normal.
+W: 4°C is cold.
+W: 56°C is not the threshold.
+W: 60°C is too high.
 Q: What is the genetic basis of hereditary pyropoikilocytosis?
 * Homozygous or compound heterozygous spectrin mutations similar to those of HE
 - Ankyrin deletion
@@ -289,6 +421,10 @@ Q: What is the genetic basis of hereditary pyropoikilocytosis?
 - G6PD point mutation
 - SEC23B mutation
 E: HPP is a severe form of HE caused by two spectrin defects.
+W: Ankyrin is HS.
+W: PIG-A is PNH.
+W: G6PD is enzymopathy.
+W: SEC23B is CDA II.
 Q: How does HPP respond to splenectomy?
 * Hb rises to about 12 g/dL, although haemolysis is reduced rather than abolished
 - It worsens haemolysis
@@ -296,6 +432,10 @@ Q: How does HPP respond to splenectomy?
 - There is no response
 - It cures the membrane defect
 E: Splenectomy works well in HPP, though some haemolysis continues.
+W: It improves.
+W: It is not contraindicated.
+W: There is a response.
+W: It does not cure the defect.
 Q: Which HE subtype improves over the first 2 years of life as HbF is replaced by HbA?
 * Infantile haemolytic elliptocytosis
 - Southeast Asian ovalocytosis
@@ -303,6 +443,10 @@ Q: Which HE subtype improves over the first 2 years of life as HbF is replaced b
 - Homozygous common HE
 - Silent carrier state
 E: Infants with HPP-like haemolysis evolve into mild HE as fetal haemoglobin falls.
+W: SAO is stable.
+W: Spherocytic HE does not change.
+W: Homozygous HE is severe.
+W: Silent carriers are asymptomatic.
 Q: Which red cell feature is characteristic of Southeast Asian ovalocytosis?
 * Oval cells with longitudinal or transverse ridges
 - Bite cells
@@ -310,6 +454,10 @@ Q: Which red cell feature is characteristic of Southeast Asian ovalocytosis?
 - Sickle cells
 - Acanthocytes
 E: Most cells are oval, and some show a ridge across them.
+W: Bite cells are G6PD.
+W: Spherocytes are HS.
+W: Sickle cells are HbS.
+W: Acanthocytes are lipid disorders.
 
 
 Q: In hereditary elliptocytosis, how does the percentage of elliptocytes relate to anaemia severity?
@@ -319,6 +467,10 @@ Q: In hereditary elliptocytosis, how does the percentage of elliptocytes relate 
 - Fewer elliptocytes predict worse anaemia
 - Inverse relationship in all cases
 E: Lanzkowsky states no correlation has been established between the degree of elliptocytosis and the anaemia.
+W: It is not proportional.
+W: >50% does not mean transfusion.
+W: Fewer is not worse.
+W: There is no relation.
 
 @T hm-stomato | Haemolytic anaemias | Stomatocytosis, xerocytosis and acanthocytosis | easy | Lanzkowsky 7e, Ch 7
 R: Hereditary stomatocytoses are autosomal dominant cation-leak disorders. Overhydrated stomatocytosis (often lacking stomatin) has high MCV, low MCHC, 10–50% stomatocytes and increased osmotic fragility. Dehydrated stomatocytosis (xerocytosis; PIEZO1 or Gardos channel mutations) has mild anaemia, high MCHC, target cells and decreased osmotic fragility. Splenectomy should be avoided because of severe venous thromboembolism. Acanthocytosis occurs with abetalipoproteinaemia, neuroacanthocytosis syndromes (chorea-acanthocytosis, McLeod) and acquired liver disease.
@@ -339,6 +491,10 @@ Q: Why should splenectomy be avoided in hereditary stomatocytosis?
 - The spleen is always small
 - It causes polycythaemia
 E: Stomatocytosis syndromes have a consistent excess of thrombosis after splenectomy.
+W: It does not worsen haemolysis.
+W: Iron is not the issue.
+W: Spleen size is irrelevant.
+W: Polycythaemia is not the issue.
 Q: Which gene is implicated in dehydrated stomatocytosis (xerocytosis)?
 * PIEZO1
 - SPTA1
@@ -346,6 +502,10 @@ Q: Which gene is implicated in dehydrated stomatocytosis (xerocytosis)?
 - PIGA
 - PKLR
 E: PIEZO1 (a mechanosensitive cation channel) or Gardos channel mutations cause dehydrated stomatocytosis.
+W: SPTA1 is HE/HPP.
+W: ANK1 is HS.
+W: PIGA is PNH.
+W: PKLR is PK deficiency.
 Q: Which index pattern fits overhydrated stomatocytosis?
 * High MCV with low MCHC
 - Low MCV with high MCHC
@@ -353,6 +513,10 @@ Q: Which index pattern fits overhydrated stomatocytosis?
 - Low MCV with low MCHC
 - High MCV with high MCHC
 E: Sodium entry swells cells, raising MCV and lowering MCHC; xerocytosis has high MCHC.
+W: Low MCV/high MCHC is xerocytosis-like or HS.
+W: Normal MCV/high MCHC is HS.
+W: Low/low is iron deficiency.
+W: High/high is not typical.
 Q: How does osmotic fragility behave in dehydrated stomatocytosis?
 * Decreased (increased osmotic resistance)
 - Markedly increased
@@ -360,6 +524,10 @@ Q: How does osmotic fragility behave in dehydrated stomatocytosis?
 - Increased only after incubation
 - Cannot be measured
 E: Dehydrated cells have spare surface area relative to volume, so they resist osmotic lysis.
+W: Increased fragility is HS/OHSt.
+W: Not normal in all.
+W: Incubation is HS.
+W: It can be measured.
 Q: Which laboratory artefact is associated with xerocytosis and cryohydrocytosis?
 * Pseudohyperkalaemia
 - Pseudothrombocytopenia
@@ -367,6 +535,10 @@ Q: Which laboratory artefact is associated with xerocytosis and cryohydrocytosis
 - Spurious macrocytosis from cold agglutinins
 - Spurious leukocytosis
 E: Leaky cells lose potassium in stored samples, giving falsely high potassium.
+W: Pseudothrombocytopenia is EDTA clumping.
+W: Pseudohyponatraemia is lipaemia.
+W: Cold agglutinins are AIHA.
+W: Spurious leukocytosis is NRBCs/platelets.
 Q: Which X-linked blood group condition is associated with acanthocytosis and neurological disease?
 * McLeod syndrome (Kell system anomaly)
 - Rh null syndrome
@@ -374,6 +546,10 @@ Q: Which X-linked blood group condition is associated with acanthocytosis and ne
 - Bombay phenotype
 - Lutheran null
 E: McLeod syndrome lacks Kx antigen and causes acanthocytosis with neuromuscular disease.
+W: Rh null causes stomatocytosis.
+W: Duffy null is malaria resistance.
+W: Bombay lacks H antigen.
+W: Lutheran null is benign.
 Q: Which condition combines acanthocytosis, fat malabsorption and retinitis pigmentosa?
 * Abetalipoproteinaemia
 - Hereditary spherocytosis
@@ -381,6 +557,10 @@ Q: Which condition combines acanthocytosis, fat malabsorption and retinitis pigm
 - Lead poisoning
 - Vitamin B12 deficiency
 E: Absent beta-lipoproteins cause steatorrhoea, vitamin E deficiency neurology and acanthocytes.
+W: HS lacks these.
+W: Wilson causes haemolysis and liver disease.
+W: Lead causes stippling.
+W: B12 deficiency causes macrocytosis.
 Q: What is Zieve syndrome?
 * Haemolysis with acanthocytes, hyperlipoproteinaemia, jaundice and abdominal pain from alcohol abuse
 - Hereditary elliptocytosis with dyserythropoiesis
@@ -388,6 +568,10 @@ Q: What is Zieve syndrome?
 - PNH with Budd–Chiari syndrome
 - Infantile pyknocytosis
 E: Zieve syndrome is acquired acanthocytosis linked to alcoholic liver disease.
+W: It is not HE.
+W: It is not G6PD.
+W: It is not PNH.
+W: It is not pyknocytosis.
 
 
 Q: A child with acanthocytes, ataxia, nystagmus and atypical retinitis pigmentosa most likely has which condition?
@@ -397,6 +581,10 @@ Q: A child with acanthocytes, ataxia, nystagmus and atypical retinitis pigmentos
 - Wilson disease
 - Hereditary pyropoikilocytosis
 E: Abetalipoproteinaemia causes fat-soluble vitamin (E) deficiency, giving neurological and retinal disease with acanthocytosis.
+W: HS lacks neuro signs.
+W: McLeod has neuro signs but not retinitis pigmentosa.
+W: Wilson has Kayser–Fleischer rings.
+W: HPP lacks neuro signs.
 
 @T hm-pnh | Haemolytic anaemias | Paroxysmal nocturnal haemoglobinuria | easy | Lanzkowsky 7e, Ch 7
 R: PNH is a non-malignant clonal expansion of stem cells with a somatic PIG-A (X-linked) mutation that blocks GPI-anchor synthesis, so all GPI-linked proteins are missing. Loss of CD55 and CD59 allows complement-mediated, DAT-negative intravascular haemolysis. The three features are haemolysis with haemoglobinuria, marrow failure and venous thrombosis (including Budd–Chiari and cerebral sinus), which is the leading cause of death. Diagnose by flow cytometry for GPI-linked proteins (granulocytes are more sensitive than red cells). Eculizumab (anti-C5) is standard care; HSCT is the only cure.
@@ -420,6 +608,10 @@ Q: Which gene is mutated in PNH?
 - JAK2
 - ADAMTS13
 E: A somatic PIG-A mutation prevents GPI-anchor synthesis, so all GPI-linked proteins are absent from the clone.
+W: CD59 is not germline-mutated in PNH.
+W: CD55 is not germline-mutated.
+W: JAK2 is MPN.
+W: ADAMTS13 is TTP.
 Q: Loss of which two proteins causes complement-mediated haemolysis in PNH?
 * CD55 (DAF) and CD59 (MIRL)
 - CD16 and CD14
@@ -427,6 +619,10 @@ Q: Loss of which two proteins causes complement-mediated haemolysis in PNH?
 - CD3 and CD19
 - CD41 and CD61
 E: CD55 and CD59 regulate complement; without them C3 convertase and the membrane attack complex form on red cells.
+W: CD16/CD14 are GPI-linked but do not regulate complement.
+W: CD34/38 are stem cell markers.
+W: CD3/19 are lymphocyte markers.
+W: CD41/61 are platelet markers.
 Q: What is the most common cause of death in PNH?
 * Venous thrombosis
 - Haemolysis with renal failure
@@ -434,6 +630,10 @@ Q: What is the most common cause of death in PNH?
 - Infection
 - Bleeding
 E: Thrombosis, especially of hepatic and cerebral veins, is more often fatal than marrow failure.
+W: Renal failure is less common.
+W: AML is less common.
+W: Infection is less common.
+W: Bleeding is less common.
 Q: What is the definitive diagnostic test for PNH?
 * Flow cytometry for GPI-linked surface proteins on blood cells
 - Ham acidified serum test
@@ -441,6 +641,10 @@ Q: What is the definitive diagnostic test for PNH?
 - Osmotic fragility
 - Bone marrow karyotype
 E: Flow cytometry with antibodies to GPI-linked antigens (e.g., CD59, FLAER) is definitive.
+W: Ham test is obsolete.
+W: DAT is negative.
+W: OF is irrelevant.
+W: Karyotype is not diagnostic.
 Q: Why is analysis of granulocytes more sensitive than red cells for detecting PNH?
 * The PNH granulocyte proportion is usually higher than the red cell proportion, which is reduced by haemolysis and transfusion
 - Granulocytes express more CD55
@@ -448,6 +652,10 @@ Q: Why is analysis of granulocytes more sensitive than red cells for detecting P
 - Granulocytes carry the PIG-A gene on a different chromosome
 - PNH never affects red cells
 E: PNH red cells are destroyed and diluted by transfusion, so granulocyte clones are larger and more reliable.
+W: CD55 level is not the reason.
+W: Red cells can be tested.
+W: PIG-A is X-linked in all cells.
+W: PNH affects red cells.
 Q: Which vaccine is mandatory before eculizumab?
 * Meningococcal vaccine
 - BCG
@@ -455,6 +663,10 @@ Q: Which vaccine is mandatory before eculizumab?
 - Yellow fever
 - HPV
 E: Blocking C5 removes terminal complement, which is essential against Neisseria meningitidis.
+W: BCG is not required.
+W: Rotavirus is not required.
+W: Yellow fever is not required.
+W: HPV is not required.
 Q: What is the role of ATG and ciclosporin in PNH?
 * They can improve associated aplastic anaemia but not the haemolysis
 - They cure the PIG-A clone
@@ -462,6 +674,10 @@ Q: What is the role of ATG and ciclosporin in PNH?
 - They are first-line for haemolysis
 - They are contraindicated in PNH
 E: IST treats the marrow failure component only.
+W: They do not cure the clone.
+W: They do not stop thrombosis.
+W: They are not for haemolysis.
+W: They are not contraindicated.
 Q: What is the only curative treatment for PNH?
 * Haematopoietic stem cell transplantation
 - Eculizumab
@@ -469,6 +685,10 @@ Q: What is the only curative treatment for PNH?
 - Anticoagulation
 - Splenectomy
 E: HSCT eradicates the PNH clone; eculizumab controls haemolysis and thrombosis without curing.
+W: Eculizumab controls but does not cure.
+W: Prednisone does not cure.
+W: Anticoagulation does not cure.
+W: Splenectomy does not cure.
 Q: What proportion of aplastic anaemia patients have flow-cytometric evidence of GPI-deficient cells at some stage?
 * 35–50%
 - Under 1%
@@ -476,6 +696,10 @@ Q: What proportion of aplastic anaemia patients have flow-cytometric evidence of
 - About 80%
 - 100%
 E: Subclinical PNH clones are common in AA, while overt PNH develops in about 15%.
+W: Under 1% underestimates.
+W: 5% underestimates.
+W: 80% overestimates.
+W: Not all.
 Q: Which contraception advice applies to women with PNH?
 * Avoid oral contraceptive pills because of thrombosis risk
 - Combined pills are preferred
@@ -483,6 +707,10 @@ Q: Which contraception advice applies to women with PNH?
 - No precautions are needed
 - Use only high-dose oestrogen
 E: Oral contraceptives add to the high venous thrombosis risk.
+W: Combined pills raise thrombosis.
+W: Oestrogen does not reduce haemolysis.
+W: Precautions are needed.
+W: High-dose oestrogen is dangerous.
 Q: What explains dysphagia and smooth-muscle spasm in PNH?
 * Nitric oxide depletion by free plasma haemoglobin
 - Iron overload of the oesophagus
@@ -490,6 +718,10 @@ Q: What explains dysphagia and smooth-muscle spasm in PNH?
 - Thrombosis of oesophageal veins
 - Vitamin B12 deficiency
 E: Free Hb scavenges NO; sildenafil may relieve dysphagia, intestinal spasm and impotence.
+W: Iron is not the cause.
+W: Nerves are not the target.
+W: Venous thrombosis is not the cause.
+W: B12 is not the cause.
 
 
 Q: What advice does Lanzkowsky give about contraception in women with PNH?
@@ -499,6 +731,10 @@ Q: What advice does Lanzkowsky give about contraception in women with PNH?
 - Only progesterone implants are contraindicated
 - Intrauterine devices are contraindicated
 E: Thrombosis is the main cause of death in PNH, so estrogen-containing pills are discouraged. Venous thrombosis needs long-term anticoagulation.
+W: OCPs are discouraged.
+W: Contraception is needed.
+W: Progesterone implants are not the issue.
+W: IUDs are not contraindicated.
 Q: How often is aplastic anaemia found at presentation in PNH?
 * About 10%
 - About 60%
@@ -506,6 +742,10 @@ Q: How often is aplastic anaemia found at presentation in PNH?
 - Always
 - About 40%
 E: Many patients overlap classic and AA-PNH, and PNH clones can also emerge after immunosuppressive therapy for AA.
+W: 60% overestimates.
+W: Under 1% underestimates.
+W: Not always.
+W: 40% overestimates.
 
 @T hm-pk | Haemolytic anaemias | Pyruvate kinase and other glycolytic enzyme deficiencies | easy | Lanzkowsky 7e, Ch 7
 R: Pyruvate kinase (PK) deficiency is the commonest Embden–Meyerhof enzyme defect: autosomal recessive, mostly northern European, with reduced ATP, rigid red cells and chronic non-spherocytic haemolysis that often presents with neonatal jaundice. PK activity is 5–20% of normal; 2,3-BPG rises 2–3-fold, shifting the curve right so anaemia is well tolerated. Autohemolysis is corrected by ATP but not glucose. Splenectomy reduces transfusions (with a paradoxical rise in reticulocytes). Watch for iron overload beyond transfusion load.
@@ -526,6 +766,10 @@ Q: What is the most common enzyme defect of the Embden–Meyerhof pathway?
 - Phosphoglycerate kinase deficiency
 - Aldolase deficiency
 E: PK deficiency is rare but the most common glycolytic enzyme defect.
+W: Hexokinase is rare.
+W: TPI is rare.
+W: PGK is rare.
+W: Aldolase is rare.
 Q: Why do patients with PK deficiency tolerate their anaemia relatively well?
 * Raised 2,3-BPG shifts the oxygen dissociation curve to the right
 - Raised HbF increases oxygen affinity
@@ -533,6 +777,10 @@ Q: Why do patients with PK deficiency tolerate their anaemia relatively well?
 - They have polycythaemia
 - Their reticulocytes carry extra oxygen
 E: A 2–3-fold rise in 2,3-BPG improves oxygen delivery to tissues.
+W: HbF is not raised.
+W: Plasma volume is not the reason.
+W: They are anaemic.
+W: Retics are not the reason.
 Q: How does autohemolysis behave in PK deficiency?
 * Markedly increased and corrected by ATP but not by glucose
 - Normal
@@ -540,6 +788,10 @@ Q: How does autohemolysis behave in PK deficiency?
 - Decreased
 - Corrected by both glucose and ATP equally
 E: PK-deficient cells cannot generate ATP from glucose, so only added ATP corrects autohemolysis (unlike HS).
+W: It is increased.
+W: Glucose does not correct it.
+W: It is not decreased.
+W: Glucose does not correct it.
 Q: What happens to the reticulocyte count after splenectomy in PK deficiency?
 * It rises paradoxically while transfusion needs fall
 - It falls to zero
@@ -547,6 +799,10 @@ Q: What happens to the reticulocyte count after splenectomy in PK deficiency?
 - It is unchanged
 - It falls and haemolysis stops completely
 E: The spleen normally removes PK-deficient reticulocytes; after splenectomy more survive in the circulation.
+W: It rises.
+W: It does not normalise.
+W: It changes.
+W: Haemolysis does not stop.
 Q: Which red cell enzyme deficiency is X-linked?
 * Phosphoglycerate kinase deficiency
 - Pyruvate kinase deficiency
@@ -554,6 +810,10 @@ Q: Which red cell enzyme deficiency is X-linked?
 - Triosephosphate isomerase deficiency
 - Glucose phosphate isomerase deficiency
 E: PGK deficiency is sex-linked (with intellectual disability and myopathy); G6PD deficiency is also X-linked.
+W: PK is AR.
+W: Hexokinase is AR.
+W: TPI is AR.
+W: GPI is AR.
 Q: Which enzyme deficiency is associated with glycogen storage disease type VII and myopathy?
 * Phosphofructokinase deficiency
 - Triosephosphate isomerase deficiency
@@ -561,6 +821,10 @@ Q: Which enzyme deficiency is associated with glycogen storage disease type VII 
 - Hexokinase deficiency
 - Enolase deficiency
 E: PFK deficiency (Tarui disease) causes prominent myopathy with mild haemolysis.
+W: TPI causes neuro disease.
+W: PK causes haemolysis only.
+W: Hexokinase causes haemolysis.
+W: Enolase is rare.
 Q: Which glycolytic enzyme deficiency causes progressive neuromuscular disease and sudden cardiac death?
 * Triosephosphate isomerase deficiency
 - Phosphofructokinase deficiency
@@ -568,6 +832,10 @@ Q: Which glycolytic enzyme deficiency causes progressive neuromuscular disease a
 - Adenylate kinase deficiency
 - Pyruvate kinase deficiency
 E: TPI deficiency causes spasticity, recurrent infections and sometimes sudden cardiac arrest.
+W: PFK causes myopathy (GSD VII).
+W: Hexokinase causes haemolysis.
+W: Adenylate kinase causes haemolysis.
+W: PK causes haemolysis.
 Q: Which red cell enzyme disorder shows marked basophilic stippling?
 * Pyrimidine 5′-nucleotidase deficiency
 - Pyruvate kinase deficiency
@@ -575,6 +843,10 @@ Q: Which red cell enzyme disorder shows marked basophilic stippling?
 - Hexokinase deficiency
 - Glutathione synthetase deficiency
 E: Undegraded pyrimidine nucleotides aggregate as stippling; lead poisoning inhibits the same enzyme.
+W: PK lacks marked stippling.
+W: G6PD shows bite cells.
+W: Hexokinase lacks stippling.
+W: GSH synthetase lacks stippling.
 Q: What is PK activity in red cells of affected patients?
 * About 5–20% of normal
 - About 50% of normal
@@ -582,6 +854,10 @@ Q: What is PK activity in red cells of affected patients?
 - Above normal
 - Undetectable in all cases
 E: PK activity is reduced to 5–20%, often with abnormal kinetic variants rather than simple quantitative loss.
+W: 50% is carrier level.
+W: 80% is near normal.
+W: It is reduced.
+W: Not undetectable.
 Q: Which complication requires surveillance in PK deficiency even in lightly transfused patients?
 * Iron overload (haemochromatosis)
 - Thrombocytosis
@@ -589,6 +865,10 @@ Q: Which complication requires surveillance in PK deficiency even in lightly tra
 - Polycythaemia
 - Hypercalcaemia
 E: PK-deficient patients load iron beyond what their transfusions explain.
+W: Thrombocytosis is post-splenectomy.
+W: Leukaemia is not linked.
+W: Polycythaemia is not linked.
+W: Hypercalcaemia is not linked.
 
 
 Q: Mitapivat is an oral activator of red cell pyruvate kinase. How does Lanzkowsky describe it, and what is its current status?
@@ -598,6 +878,10 @@ Q: Mitapivat is an oral activator of red cell pyruvate kinase. How does Lanzkows
 - It is approved only for G6PD deficiency
 - Approved only for children under 2
 E: This is an update beyond the book. Mitapivat is approved for adult PK deficiency, and pediatric trials have followed.
+W: It was not called standard care, nor withdrawn.
+W: It is a small molecule, not gene therapy.
+W: It is not for G6PD.
+W: It is approved for adults.
 
 @T hm-g6pd | Haemolytic anaemias | G6PD deficiency | easy | Lanzkowsky 7e, Ch 7
 R: G6PD, the first enzyme of the pentose phosphate pathway, makes NADPH to keep glutathione reduced. Deficiency is X-linked (full expression in hemizygous males and homozygous females; variable in heterozygous females from lyonisation) and affects up to 3% of the world. Oxidant drugs, fava beans and infection precipitate acute intravascular haemolysis with Heinz bodies and bite/blister cells. WHO class I variants cause chronic non-spherocytic haemolysis; class II (Mediterranean) severe deficiency with intermittent haemolysis; class III (A−) moderate deficiency with drug/infection haemolysis. Neonatal jaundice can cause kernicterus.
@@ -619,6 +903,10 @@ Q: What is the inheritance of G6PD deficiency?
 - Mitochondrial
 - Y-linked
 E: The gene is on the X chromosome; heterozygous females show variable expression due to X inactivation.
+W: It is not AD.
+W: It is not AR.
+W: It is not mitochondrial.
+W: It is not Y-linked.
 Q: What is the main function of G6PD in red cells?
 * Generating NADPH to keep glutathione reduced against oxidant stress
 - Generating ATP for the sodium pump
@@ -626,6 +914,10 @@ Q: What is the main function of G6PD in red cells?
 - Synthesising heme
 - Anchoring complement regulators
 E: NADPH maintains reduced glutathione, which detoxifies hydrogen peroxide.
+W: ATP comes from glycolysis.
+W: 2,3-BPG comes from the Rapoport–Luebering shunt.
+W: Heme is synthesised in precursors.
+W: Complement regulators are GPI-anchored.
 Q: Which WHO class of G6PD variant causes chronic non-spherocytic haemolytic anaemia?
 * Class I
 - Class II
@@ -633,6 +925,10 @@ Q: Which WHO class of G6PD variant causes chronic non-spherocytic haemolytic ana
 - Class IV
 - Class V
 E: Class I variants (often sporadic mutations) cause chronic haemolysis; II and III cause intermittent haemolysis.
+W: Class II is severe but episodic.
+W: Class III is moderate.
+W: Class IV is normal.
+W: Class V is increased.
 Q: G6PD A− in African-American males typically belongs to which WHO class?
 * Class III (moderate deficiency, haemolysis with drugs or infection)
 - Class I
@@ -640,6 +936,10 @@ Q: G6PD A− in African-American males typically belongs to which WHO class?
 - Class IV
 - Class V
 E: G6PD A− retains 10–60% activity and haemolyses mainly with oxidant drugs or infection.
+W: Class I is chronic haemolysis.
+W: Class II is Mediterranean-type severe.
+W: Class IV is normal activity.
+W: Class V is increased activity.
 Q: Which red cell findings are seen during acute haemolysis in G6PD deficiency?
 * Heinz bodies with bite and blister cells
 - Spherocytes with positive DAT
@@ -647,6 +947,10 @@ Q: Which red cell findings are seen during acute haemolysis in G6PD deficiency?
 - Target cells with HbC crystals
 - Acanthocytes
 E: Oxidised haemoglobin precipitates as Heinz bodies, which the spleen plucks out, leaving bite and blister cells.
+W: Spherocytes with DAT are AIHA.
+W: Sickle cells are HbS.
+W: HbC crystals are HbC.
+W: Acanthocytes are lipid disorders.
 Q: Which urate-lowering drug is contraindicated in G6PD deficiency?
 * Rasburicase
 - Allopurinol
@@ -654,6 +958,10 @@ Q: Which urate-lowering drug is contraindicated in G6PD deficiency?
 - Probenecid in standard doses as first choice
 - Sodium bicarbonate
 E: Rasburicase generates hydrogen peroxide and can cause severe haemolysis and methaemoglobinaemia.
+W: Allopurinol is safe.
+W: Febuxostat is safe.
+W: Probenecid is not the contraindicated agent.
+W: Bicarbonate is safe.
 Q: Which antibiotic class is safe in G6PD deficiency?
 * Penicillins
 - Sulfonamides
@@ -661,6 +969,10 @@ Q: Which antibiotic class is safe in G6PD deficiency?
 - Quinolones such as nalidixic acid
 - Sulfones such as dapsone
 E: Penicillin, tetracyclines and erythromycin do not cause haemolysis.
+W: Sulfonamides are unsafe.
+W: Nitrofurans are unsafe.
+W: Nalidixic acid is unsafe.
+W: Dapsone is unsafe.
 Q: Which household exposure can precipitate neonatal haemolysis in G6PD deficiency?
 * Naphthalene mothballs
 - Lavender oil
@@ -668,6 +980,10 @@ Q: Which household exposure can precipitate neonatal haemolysis in G6PD deficien
 - Paracetamol in normal doses
 - Vitamin D drops
 E: Naphthalene, aniline dyes and marking ink are classic triggers.
+W: Lavender is not linked.
+W: Chlorhexidine is not linked.
+W: Normal paracetamol is safe.
+W: Vitamin D is safe.
 Q: Besides haemolysis, what contributes to severe neonatal jaundice in G6PD deficiency?
 * Reduced hepatic bilirubin glucuronidation
 - Biliary atresia
@@ -675,6 +991,10 @@ Q: Besides haemolysis, what contributes to severe neonatal jaundice in G6PD defi
 - Breast milk iron
 - Rh isoimmunisation in every case
 E: G6PD deficiency in hepatocytes impairs bilirubin conjugation; much neonatal jaundice is hepatic rather than haemolytic.
+W: Biliary atresia is unrelated.
+W: Hypothyroidism is unrelated.
+W: Breast milk iron is not the cause.
+W: Rh disease is not universal.
 Q: When should a child with acute G6PD haemolysis be transfused?
 * Hb below 7 g/dL, or persistent haemoglobinuria with Hb below 9 g/dL
 - Any Hb below 11 g/dL
@@ -682,6 +1002,10 @@ Q: When should a child with acute G6PD haemolysis be transfused?
 - Whenever Heinz bodies are seen
 - Never
 E: These thresholds guide transfusion in acute haemolytic episodes.
+W: 11 is too liberal.
+W: 4 is too late.
+W: Heinz bodies alone are not an indication.
+W: Transfusion is sometimes needed.
 Q: Which G6PD variants are associated with favism?
 * Mediterranean and Canton variants
 - G6PD B (normal)
@@ -689,6 +1013,10 @@ Q: Which G6PD variants are associated with favism?
 - Class IV variants
 - Only class I variants
 E: Favism, which can cause renal failure, occurs with severe-deficiency Mediterranean and Canton variants.
+W: G6PD B is normal.
+W: G6PD A is normal-variant.
+W: Class IV is normal activity.
+W: Class I causes chronic haemolysis.
 Q: Why is complete deletion of the G6PD gene not seen in patients?
 * G6PD is a housekeeping gene, and its total absence is lethal to the embryo
 - Deletions only occur on the Y chromosome
@@ -696,6 +1024,10 @@ Q: Why is complete deletion of the G6PD gene not seen in patients?
 - Deletions cause sickle cell disease instead
 - Deletions only occur in plants
 E: All clinical deficiency results from point mutations that leave some activity.
+W: G6PD is X-linked, not Y.
+W: Deletions would not be silent.
+W: They do not cause SCD.
+W: Plants are irrelevant.
 Q: Which glutathione pathway defect is mimicked by riboflavin deficiency?
 * Glutathione reductase deficiency
 - Glutathione synthetase deficiency
@@ -703,6 +1035,10 @@ Q: Which glutathione pathway defect is mimicked by riboflavin deficiency?
 - Gamma-glutamylcysteine synthetase deficiency
 - G6PD deficiency
 E: Glutathione reductase is a flavoprotein, so riboflavin deficiency reduces its activity.
+W: Synthetase is not riboflavin-dependent.
+W: Peroxidase is selenium-dependent.
+W: γ-GCS is not riboflavin-dependent.
+W: G6PD is not riboflavin-dependent.
 
 Q: What mainly determines the severity of haemolysis in G6PD deficiency?
 * The residual enzyme activity of the specific variant
@@ -711,3 +1047,7 @@ Q: What mainly determines the severity of haemolysis in G6PD deficiency?
 - Serum ferritin
 - Patient age
 E: Class I/II variants with very low activity cause the most severe (even chronic) haemolysis. Education about fava beans, drugs and infections is key.
+W: Blood group is irrelevant.
+W: Spleen size is not the determinant.
+W: Ferritin is irrelevant.
+W: Age is not the main determinant.
