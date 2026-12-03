@@ -1,0 +1,208 @@
+@F w-ball-mrd
+F: ## Introduction
+F: ALL is the commonest childhood cancer (about 25%), peaking at 2–5 years, and 80–85% of cases are B-lineage. Overall EFS is about 90%. Treatment intensity is matched to relapse risk using presenting features, leukaemia genetics and, most powerfully, response measured by MRD.
+F: ## Diagnosis: clinical features
+F: - Marrow failure: pallor and fatigue (anaemia), fever and infection (neutropenia), petechiae and bleeding (thrombocytopenia; more than 90% have low platelets).
+F: - Infiltration: hepatosplenomegaly, lymphadenopathy, bone pain or limp (25%; metaphyseal bands, periosteal reaction).
+F: - CNS disease in under 5%: headache, cranial nerve palsy.
+F: - Testicular enlargement in under 1%.
+F: ## Diagnosis: investigations
+F: - CBC and film (blasts).
+F: - Marrow aspirate and biopsy: leukaemia is suspected at more than 5% blasts and diagnosed at 20–25% or more; usually 80–100% at diagnosis.
+F: - Flow immunophenotype: CD19, CD22, cCD79a, CD10, TdT, CD34; exclude T, myeloid and MPAL. Early pre-B, common (CD10+), pre-B (cytoplasmic µ) and mature B (sIg+, Burkitt-type, treated as B-NHL).
+F: - Cytogenetics/FISH and molecular studies: ETV6–RUNX1, BCR–ABL1, KMT2A, TCF3 fusions, iAMP21, ploidy/DNA index; Ph-like testing (CRLF2 flow, FISH, RNA-seq) in NCI high-risk patients.
+F: - CSF cell count and cytospin at the first (non-traumatic) LP, giving CNS1/2/3. The first IT dose is given at the same time.
+F: - Labs: electrolytes, urate, phosphate, calcium, creatinine, LDH and LFTs (TLS risk); PT/APTT/fibrinogen; viral serology (VZV, CMV, HSV, hepatitis).
+F: - Chest X-ray for mediastinal mass; echo before anthracyclines; TPMT/NUDT15 genotype.
+F: ## Stratification: presenting factors
+F: - NCI risk: standard risk is age 1–9.99 years and WBC under 50,000. This is two-thirds of B-ALL, with EFS over 80–90%. High risk is age 10 or over, or WBC 50,000 or over.
+F: - Infants under 1 year form a separate very-high-risk group.
+F: - CNS3 (WBC ≥5/µL with blasts, or cranial nerve palsy) or testicular disease: higher risk. CNS2 is also adverse.
+F: - Steroid pretreatment more than 24 hours in the previous 2 weeks moves the patient to high-risk induction.
+F: - Down syndrome: higher toxicity and relapse.
+F: ## Stratification: genetics
+F: - Favourable: high hyperdiploidy (51–67 chromosomes, DNA index above 1.16, about 30%; trisomies 4 and 10 best); ETV6–RUNX1 t(12;21) (about 25%, mostly cryptic on karyotype); DUX4 rearrangement.
+F: - Neutral: TCF3–PBX1 t(1;19) (about 5%, no longer adverse with modern therapy).
+F: - Unfavourable: KMT2A rearrangement; hypodiploidy below 44; iAMP21 (about 2%, four or more RUNX1 copies); TCF3–HLF t(17;19) (hypercalcaemia, DIC; very poor); BCR–ABL1 (3%, needs a TKI); Ph-like (10–15%; CRLF2, ABL-class and JAK-pathway lesions; targetable); IKZF1 deletion (IKZF1-plus); MEF2D and ZNF384 (intermediate).
+F: ## Stratification: response
+F: - Day 8 blood MRD (COG) or day 8 prednisone response (BFM: more than 1,000 blasts/µL is poor).
+F: - Day 15 marrow (M1 under 5%, M2 5–25%, M3 over 25% blasts).
+F: - End-induction (day 29–33) marrow MRD is the strongest independent predictor.
+F: - Induction failure (M3 or M2 at end of induction) is very high risk.
+F: COG combines these into low, standard-average, high and very-high risk groups. Very high risk has 5-year EFS under 50%.
+F: ## MRD methods
+F: - Flow cytometry for leukaemia-associated immunophenotypes, sensitivity 10⁻⁴.
+F: - RQ-PCR for patient-specific IG/TCR rearrangements, 10⁻⁵ (BFM).
+F: - NGS (clonoSEQ) of IG/TCR loci, 10⁻⁶ (studied in the COG SR trial).
+F: - Fusion transcript PCR (BCR–ABL1, ETV6–RUNX1).
+F: - Morphology only detects 5 in 100 cells, so MRD has redefined remission.
+F: ## Treatment phases
+F: - Induction (4 weeks): steroid (dexamethasone better for standard risk; in patients aged 10 or over in induction, dexamethasone raises osteonecrosis risk, so prednisone is often used), vincristine, PEG-asparaginase and IT MTX. High-risk patients add an anthracycline (four drugs). CR in about 98%.
+F: - Consolidation: CNS-directed therapy with IT MTX, cyclophosphamide/cytarabine/6-MP (augmented BFM for high risk).
+F: - Interim maintenance: Capizzi escalating MTX with PEG-asparaginase for standard risk; high-dose MTX 5 g/m² for high risk (superior in HR B-ALL).
+F: - Delayed intensification: improves outcome in all risk groups; a second DI adds nothing.
+F: - Maintenance: daily 6-MP, weekly oral MTX, vincristine/dexamethasone pulses every 12–16 weeks, IT MTX every 12 weeks. Total about 2–2.5 years, now the same for boys and girls (2 years from start of interim maintenance on current COG trials).
+F: - CNS-directed therapy: IT therapy replaces cranial RT for almost everyone. Cranial RT is reserved for CNS3 in some protocols, and some omit it entirely.
+F: - Low-risk patients (SR age/WBC, favourable genetics, no CNS/testicular disease, rapid MRD clearance) do well on reduced-intensity therapy: 5-year EFS 97%, OS 98.8%.
+F: - Blinatumomab is now added to consolidation for standard-risk and average-risk patients (AALL1731), improving DFS. Inotuzumab is being tested in high-risk disease (AALL1732). TKIs for Ph+ and ABL-class.
+F: ## Impact of end-induction MRD on treatment adaptation
+F: - End-induction MRD under 0.01% with day-8 blood clearance: excellent prognosis. Patients can stay in standard or low-risk arms or be de-intensified (for example, omitting anthracycline in delayed intensification for favourable standard risk, or shorter therapy).
+F: - End-induction MRD 0.01% or more: worse prognosis. Move to high-risk therapy with augmented BFM consolidation, HD-MTX interim maintenance and intensified DI. A standard-risk patient who is MRD-positive is upgraded.
+F: - End-induction MRD 1% or more, or M2/M3 marrow: very high risk.
+F: - End-of-consolidation MRD (week 12) re-stratifies. Persistent MRD 0.01% or more is very high risk and leads to blinatumomab or inotuzumab, CAR-T (trials in MRD-positive end-consolidation patients) and allogeneic HSCT in CR1 (Lanzkowsky's Table 30.1: persistent MRD ≥0.01% after consolidation is an indication).
+F: - In T-ALL, end-consolidation is the most discriminating time point; patients MRD-positive at end of induction who clear by end of consolidation do well.
+F: - In standard-risk patients, the depth of MRD clearance on NGS refines de-escalation.
+F: - About a quarter of relapses still occur in MRD-negative patients, so genetics remain essential.
+F: ## Supportive care
+F: - Prevent TLS with hydration, allopurinol, and rasburicase if high risk.
+F: - Febrile neutropenia protocols; PJP prophylaxis with co-trimoxazole.
+F: - Watch for asparaginase toxicities (pancreatitis, thrombosis, allergy; check asparaginase activity), MTX toxicity, steroid osteonecrosis and vincristine neuropathy.
+F: - Psychosocial support.
+@F w-tall
+F: ## Epidemiology and presentation
+F: T-ALL makes up 12–15% of childhood ALL. Typical features are male sex, older age, high WBC (often over 100,000), anterior mediastinal mass with airway compression and SVC syndrome, pleural effusions, CNS disease and hepatosplenomegaly. Historical EFS was about 75%; with intensified therapy it now approaches B-ALL.
+F: T-lymphoblastic lymphoma (T-LBL) is the same disease with marrow blasts under 25%. It presents as a mediastinal mass in adolescents and makes up about 75% of LBL.
+F: ## Emergency diagnostic approach for a mediastinal mass
+F: - Assess the airway first: orthopnoea, stridor, SVC signs. CT trachea (cross-sectional area), echocardiogram, PEF.
+F: - Avoid general anaesthesia and supine sedation in high-risk patients.
+F: - Obtain the diagnosis by the least invasive route: blood flow cytometry, marrow aspirate under local anaesthesia, pleural fluid, or peripheral node biopsy.
+F: - If the airway is critical, start steroids or low-dose RT and obtain a biopsy within 24–48 hours. Prolonged pre-treatment loses diagnostic tissue and alters risk.
+F: ## Diagnosis
+F: - Immunophenotype: cytoplasmic CD3, CD7, CD5, CD2, CD1a, CD4/CD8, TdT.
+F: - ETP subtype: CD1a−, CD8−, CD5 weak, with stem or myeloid markers.
+F: - Genetics (prognostically weak): NOTCH1 activating mutations (over 50%), FBXW7 (20%; loss of NOTCH degradation), CDKN2A deletion, TAL1/SIL deletion, TLX1/TLX3, HOXA (KMT2A, PICALM–MLLT10), LMO2, NUP214–ABL1 (TKI-sensitive), JAK-STAT (IL7R, JAK1/3) and PI3K/PTEN. Aberrant NOTCH signalling drives MYC and RAS.
+F: - CSF, testicular examination and staging. For LBL: PET-CT, bone marrow and Murphy (St Jude) staging; most are stage III–IV.
+F: ## Risk stratification (COG)
+F: - Standard: day 29 M1 marrow and MRD under 0.01%, CNS1, no testicular disease, no steroid pretreatment.
+F: - Intermediate: day 29 MRD 0.01% or more but under 0.01% at end of consolidation.
+F: - Very high: induction failure (M3 at day 29) or persistent MRD at end of consolidation.
+F: - End of consolidation is the most discriminating time point. Many T-ALL patients are MRD-positive at end of induction but do well if they clear by end of consolidation.
+F: ## Newly diagnosed T-ALL treatment
+F: - BFM-based high-risk backbone with a four-drug induction using dexamethasone 6 mg/m²/day (better than prednisone in UKALL2003, AIEOP-BFM 2000 and DFCI studies, with more infection risk) plus an extra PEG-asparaginase dose.
+F: - Interim maintenance: Capizzi escalating MTX. In AALL0434 it beat HD-MTX in T-ALL: 5-year DFS 91.5% versus 85.3%, OS 93.7% versus 89.4%. This is the opposite of high-risk B-ALL, where HD-MTX is superior.
+F: - Nelarabine (a prodrug of ara-G, selectively toxic to T-lymphoblasts): 4-year DFS 88.9% versus 83.3% in AALL0434, especially reducing CNS relapse. Watch for neurotoxicity (somnolence, peripheral neuropathy, rarely Guillain–Barré-like).
+F: - CNS: intensified IT therapy. Cranial RT is limited to CNS3 (some protocols omit it).
+F: - Testicular disease not resolved by end of induction: testicular RT 24 Gy in consolidation.
+F: - Maintenance to about 2 years.
+F: - HSCT in CR1 for induction failure, persistent MRD at end of consolidation, and ETP-ALL with poor MRD.
+F: ## T-LBL
+F: - Treated with ALL-type therapy for about 24 months (NHL-BFM 90/95, COG A5971, AALL0434 included LBL). EFS 80–90%.
+F: - No proven benefit from mediastinal RT. A residual mediastinal mass alone is not an indication for RT or more therapy; a PET-negative residual can be observed.
+F: - Cranial RT has been eliminated (BFM reduced it to 12 Gy, then removed it).
+F: - Minimal disseminated disease in marrow (flow or PCR) is prognostic. NOTCH1/FBXW7 mutation without RAS/PTEN is favourable (BFM).
+F: ## Relapsed T-ALL and T-LBL
+F: - Prognosis is poor: OS 20–40% for T-ALL; under 30% for LBL (Pizzo), and autologous HSCT doesn't work.
+F: - Re-induction: UKALL R3-type (mitoxantrone), nelarabine-based (nelarabine–cyclophosphamide–etoposide), or bortezomib with re-induction chemotherapy (AALL07P1).
+F: - Aim for MRD-negative CR2, then allogeneic HSCT.
+F: - Novel agents: daratumumab (CD38), venetoclax plus navitoclax, CD7 CAR-T (base-edited allogeneic or donor-derived, followed by HSCT), CD5 CAR-T, ruxolitinib (JAK-STAT), γ-secretase inhibitors (NOTCH), dasatinib for NUP214–ABL1, and palbociclib (CDK4/6).
+F: ## Late effects
+F: Cardiotoxicity from anthracyclines, neurocognitive effects (CNS RT, MTX), osteonecrosis (dexamethasone in adolescents), and second cancers after RT.
+@F w-phall
+F: ## Ph-positive ALL
+F: - t(9;22)(q34;q11) BCR–ABL1 is present in about 3% of paediatric ALL, compared with 25% of adult ALL and 95% of CML.
+F: - Children usually have the p190 minor-bcr protein (CML usually p210).
+F: - Associated with older age, high WBC and frequent CNS involvement.
+F: - Diagnosis: karyotype, FISH and RT-PCR (identifies transcript for MRD monitoring). The IKZF1 deletion (IKZF1-plus) is frequent and adverse.
+F: ## Treatment of Ph-positive ALL
+F: - Before TKIs, under 40% were cured with chemotherapy alone and HSCT in CR1 was standard.
+F: - COG AALL0031: imatinib 340 mg/m²/day added to intensive chemotherapy improved 3-year EFS to about 80%, similar to HSCT.
+F: - EsPhALL (2004, 2010): intermittent then continuous imatinib with BFM backbone.
+F: - Dasatinib (second generation, more potent, CNS penetration): AALL0622 and the CA180-372 study (EFS about 65% at 4 years with reduced HSCT).
+F: - Ponatinib in AALL1631/EsPhALL2017 for resistance and T315I. Asciminib in trials.
+F: - HSCT is no longer routine. Lanzkowsky reserves it for slow responders despite combination therapy including second-generation TKIs (for example, MRD positive after consolidation). Post-HSCT TKI maintenance for 1–2 years.
+F: - Chemotherapy-reduced approaches: AALL1631 tested less intensive chemotherapy with imatinib in good responders. Blinatumomab plus TKI (chemotherapy-free) is promising in adults.
+F: - Monitoring: BCR–ABL1 qPCR and IG/TCR MRD; ABL1 kinase-domain mutation testing on resistance (T315I needs ponatinib).
+F: ## Ph-like (BCR–ABL1-like) ALL
+F: - Gene-expression signature similar to Ph+ ALL but without BCR–ABL1. Found in 10–15% of childhood ALL, about 25% of adult ALL, and more in AYA and Hispanic patients. Inferior prognosis, with higher end-induction MRD.
+F: - Lanzkowsky's four categories:
+F: - CRLF2 rearrangement (IGH–CRLF2 or P2RY8–CRLF2), about two-thirds, often with JAK1/2 mutations.
+F: - ABL-class fusions (ABL1, ABL2, CSF1R, PDGFRA, PDGFRB).
+F: - JAK2 or EPOR rearrangements.
+F: - Other JAK-STAT or kinase lesions (IL7R, SH2B3, FLT3, NTRK3).
+F: - Diagnosis: mostly cryptic on karyotype. Use flow (high CRLF2), FISH panels, low-density array, RT-PCR or RNA-seq/NGS. Testing is worthwhile mainly in NCI high-risk patients because the yield in standard risk is low.
+F: - Treatment: high-risk ALL therapy intensified by MRD. Add dasatinib or imatinib for ABL-class fusions (very TKI-sensitive). Ruxolitinib for JAK-pathway lesions (AALL1521 with chemotherapy). HSCT for persistent MRD.
+F: ## Down syndrome ALL
+F: CRLF2 overexpression (P2RY8–CRLF2) and JAK2 mutations are common in DS-ALL (about a third).
+@F w-cml-resp
+F: ## Background
+F: CML is a myeloproliferative stem-cell neoplasm defined by t(9;22) BCR–ABL1 (p210). It is 2–3% of leukaemias under 20 (0.7 per million aged 1–14; 1.2 per million adolescents). Children present with higher WBC (median about 250 × 10⁹/L) and proportionally larger spleens than adults, and features are more aggressive in AYA.
+F: ## Phases
+F: - Chronic phase: blasts under 2% in blood and under 5% in marrow (10% or more suggests advanced phase); basophilia and eosinophilia; normal or high platelets.
+F: - Accelerated phase (WHO):
+F: - Haematological/cytogenetic criteria: persistent WBC above 10 × 10⁹/L or splenomegaly unresponsive to therapy; platelets above 1,000 × 10⁹/L or below 100 × 10⁹/L; basophils 20% or more; blasts 10–19%; additional clonal abnormalities ("major route": second Ph, +8, i(17q), +19, complex karyotype).
+F: - Provisional TKI-response criteria: haematological resistance to the first TKI, resistance to two sequential TKIs, or two or more BCR–ABL1 mutations.
+F: - Blast phase: 20% or more blasts, or extramedullary blast proliferation.
+F: - About 5% present de novo in accelerated or blast phase.
+F: ## First-line TKIs in children
+F: - Imatinib (first generation), dasatinib and nilotinib (second generation) are approved for children. Bosutinib and ponatinib are in paediatric trials.
+F: - Choice depends on comorbidities and cost (generic imatinib is cheaper). Dosing: imatinib and dasatinib once daily with food; nilotinib twice daily, fasting 2 hours before and 1 hour after.
+F: - Second-generation TKIs give faster and deeper molecular responses in adults, but no survival advantage.
+F: - Adult risk scores (Sokal, EURO, EUTOS, ELTS) don't apply to children.
+F: ## Defining inadequate response
+F: Response is defined by ELN/NCCN milestones on the BCR–ABL1 international scale (IS). There are no paediatric-specific criteria.
+F: - 3 months: optimal ≤10%; warning >10%; failure >10% if confirmed within 1–3 months (or no complete haematological response).
+F: - 6 months: optimal ≤1%; warning >1–10%; failure >10%.
+F: - 12 months: optimal ≤0.1% (MMR); warning >0.1–1%; failure >1%.
+F: - Any time: optimal ≤0.1%. Failure is loss of CHR, CCyR or MMR (confirmed), new BCR–ABL1 mutations, or new clonal chromosomal abnormalities in Ph+ cells.
+F: - Warning means closer monitoring and considering a switch.
+F: ## Causes of inadequate response
+F: - Non-adherence (the commonest cause, especially in adolescents).
+F: - Drug interactions (CYP3A4 inducers), malabsorption and food effects.
+F: - ABL1 kinase-domain mutations; BCR–ABL1 amplification.
+F: - Clonal evolution or progression; BCR–ABL1-independent resistance (stem-cell persistence).
+F: ## Work-up
+F: Confirm adherence (counseling, pill counts, TKI levels), repeat qPCR, ABL1 kinase-domain mutation analysis, and marrow morphology and cytogenetics to exclude progression and additional abnormalities.
+F: ## Management
+F: - Imatinib failure without a specific mutation: switch to a second-generation TKI (dasatinib, nilotinib, or bosutinib if available).
+F: - Second-generation failure: alternative TKI, chosen by mutation profile.
+F: - Mutation-guided choice: T315I responds only to ponatinib (or asciminib). Avoid dasatinib with F317L/V299L/T315A. Avoid nilotinib with Y253H, E255K/V, F359V/C.
+F: - Lanzkowsky: ponatinib isn't approved in children and no safe paediatric dose is established. If there's a response, continue indefinitely with 3-monthly monitoring.
+F: - Allogeneic HSCT (no consensus) for suboptimal response or failure on two second-generation TKIs (or resistance to three TKIs), T315I without ponatinib access, progression to accelerated or blast phase, or unstable chronic phase/early accelerated phase/chronic phase after blast crisis (Table 30.1). Allo-SCT plays a bigger role in children than adults because of better transplant outcomes and unknown long-term TKI effects. If there's no donor and milestones are met, continue TKI.
+F: - Blast phase: ALL- or AML-type induction plus a TKI, then HSCT. The International Registry (37 children with de novo AP/BP) suggests paediatric blast phase does better than in adults.
+F: ## Paediatric issues
+F: - TKI effects on growth (growth deceleration, mainly prepubertal), bone mineralisation and thyroid; cardiovascular toxicity with nilotinib and ponatinib; effusions and pulmonary hypertension with dasatinib.
+F: - Fertility and pregnancy counselling.
+F: - Treatment-free remission is experimental in children and only done in trials (COG pilot NCT03817398).
+@F w-infant-leuk
+F: ## Definition and epidemiology
+F: Infant leukaemia is diagnosed under 12 months. In infants, ALL and AML occur at similar frequencies (AML relatively commoner than at later ages). It accounts for about 2.5–5% of childhood leukaemia. Congenital leukaemia (in the first month) presents with leukaemia cutis ("blueberry muffin"), and DS-TAM must be excluded.
+F: ## Risk factors and aetiology
+F: - In-utero origin: twin concordance near 100% when the first twin is diagnosed in infancy (versus about 20% under age 5). Fusion sequences are traceable to neonatal blood spots and both twins share the same clone.
+F: - Prenatal exposure to topoisomerase II inhibitors is hypothesised (dietary flavonoids, benzene, pesticides, maternal medication such as metronidazole and oestrogens).
+F: - Down syndrome: ML-DS and TAM.
+F: - Germline predisposition syndromes (rare).
+F: - Maternal alcohol and high birth weight are weak associations.
+F: ## Gene profiling
+F: - KMT2A rearrangement in 75–80% of infant ALL (Lanzkowsky 80%) and about 50% of infant AML.
+F: - Infant ALL partners: AFF1 t(4;11) (about half, worst), MLLT1 t(11;19), MLLT3 t(9;11), MLLT10, EPS15.
+F: - Infant AML partners: MLLT3, MLLT10, MLLT4 t(6;11) and other prognostically important partners (AAML0531).
+F: - Very low mutational burden: subclonal RAS/PI3K mutations are the commonest cooperating events and are associated with a poorer outcome.
+F: - New genes and fusions:
+F: - Infant ALL without KMT2A rearrangement: DUX4, ZNF384 (often B/myeloid, CD10−), NUTM1 (excellent outcome), MEF2D, PAX5.
+F: - Infant AML: CBFA2T3–GLIS2 (cryptic inv(16)(p13q24), non-DS AMKL, very poor), RBM15–MKL1 t(1;22) (infant AMKL), NUP98–KDM5A, KAT6A–CREBBP t(8;16) (congenital AML that may regress spontaneously), KMT2A partial tandem duplication.
+F: - GATA1s in TAM and ML-DS.
+F: - Expression profile: KMT2A-r ALL resembles early lymphoid/myeloid progenitors (HOXA9, MEIS1, high FLT3). Leukaemia-initiating cells are fetal-like and resistant.
+F: ## Prognostic factors
+F: - ALL (Interfant and Lanzkowsky): KMT2A rearrangement; age under 6 months (worst under 3 months); WBC 300 × 10⁹/L or more; poor prednisone response; CNS leukaemia; failure to reach CR by day 14; MRD after induction or consolidation; massive organomegaly; thrombocytopenia; RAS mutations. KMT2A-germline infants do much better (EFS about 75%).
+F: - AML: KMT2A partner, CBFA2T3–GLIS2 (very poor), MRD and response, and high toxicity (cardiotoxicity of anthracyclines is worse in infants, so dose by weight and adjust).
+F: ## Treatment of infant ALL
+F: - Interfant-99/06 hybrid ALL/AML-type therapy (dexamethasone, high-dose cytarabine, HD-MTX, asparaginase, anthracyclines). EFS about 35–45% for KMT2A-r, partly limited by treatment-related mortality.
+F: - COG intensive therapy: about 48% EFS regardless of HSCT.
+F: - Interfant-21 adds blinatumomab after induction: early DFS improved to about 80% at 2 years in the pilot.
+F: - Supportive care: age-adjusted dosing (doses reduced under 12 months), hospitalisation and antimicrobial prophylaxis.
+F: ## Treatment of infant AML
+F: AML-type therapy with dose modification. Gemtuzumab for CD33-positive disease. HSCT for high-risk genetics or MRD positivity.
+F: ## Indications for HSCT
+F: - Infant ALL (Interfant-06): only the high-risk group (KMT2A-r, age under 6 months, with WBC 300 × 10⁹/L or more or poor prednisone response) and patients MRD-positive at end of consolidation (≥10⁻⁴). Lanzkowsky's Table 30.1 lists KMT2A-r under 6 months with WBC over 300,000 as high-risk CR1 HSCT. MRD-negative and KMT2A-germline infants are not transplanted.
+F: - Infant AML: high-risk cytogenetics (CBFA2T3–GLIS2, poor-risk KMT2A partners, monosomy 7), induction failure or MRD positivity.
+F: - Conditioning: busulfan-based, avoiding TBI under 2–3 years.
+F: ## New treatment modalities
+F: - Blinatumomab (CD19 BiTE) in post-induction ALL.
+F: - Menin inhibitors (revumenib, approved 2024 from age 1; ziftomenib) for relapsed/refractory KMT2A-r leukaemia.
+F: - DOT1L inhibitor pinometostat (modest activity).
+F: - Venetoclax combinations.
+F: - FLT3 inhibitors (FLT3 is highly expressed in KMT2A-r ALL), bortezomib, HDAC inhibitors and hypomethylating agents (azacitidine priming in Interfant).
+F: - CD19 CAR-T, limited by lineage switch to AML in KMT2A-r disease.
+F: - Inotuzumab (CD22).
+F: ## Long-term outcome
+F: Survivors are at risk of neurocognitive, growth, endocrine and cardiac late effects from intensive therapy in infancy.
