@@ -1,0 +1,115 @@
+@F w-all-hypodip
+F: ## Definition and incidence
+F: Hypodiploid ALL has fewer than the normal 46 chromosomes in the leukaemic clone. Lanzkowsky gives a broad frequency of about 6% for all hypodiploidy below 46. The clinically important group has a modal number below 44 or a DNA index below 0.81, and this group makes up only about 1–2% of childhood ALL.
+F: Subgroups by degree of chromosome loss:
+F: - Near-haploid: 24–31 chromosomes.
+F: - Low-hypodiploid: 32–39 chromosomes.
+F: - High-hypodiploid: 40–43/44 chromosomes. This group has a better outlook than the lower two.
+F: ## Biology and genetics
+F: - Hypodiploid B-ALL carries multiple cooperating lesions: TP53, IKZF (IKZF2/IKZF3), RB1 and RAS-pathway genes.
+F: - Near-haploid ALL has RAS-pathway (NRAS, KRAS, NF1) and IKZF3 alterations.
+F: - Low-hypodiploid ALL has TP53 mutations in about 90%, and about half of these are germline (Li–Fraumeni). Lanzkowsky strongly recommends germline TP53 screening in every patient, with family counselling.
+F: ## Diagnosis
+F: - Karyotype and modal chromosome number, plus the DNA index by flow cytometry (below 0.81).
+F: - SNP array or FISH to unmask "masked hypodiploidy": the hypodiploid clone doubles (endoreduplicates) and looks hyperdiploid. Clues are loss of heterozygosity across whole chromosomes and a coexisting small hypodiploid population.
+F: - Standard work-up otherwise: immunophenotype, CSF and MRD baseline.
+F: ## Risk group and treatment
+F: - Hypodiploidy below 44 (or DNA index below 0.81) places the child in the high-risk/very-high-risk group in COG and BFM protocols. Treat with intensive high-risk B-ALL therapy, intensified by MRD.
+F: - HSCT: many patients were historically transplanted in CR1. Lanzkowsky reports that recent studies showed no benefit. Five-year EFS/OS was 47.8%/53.8% without HSCT and 57.4%/66.2% with HSCT, a non-significant difference.
+F: - In patients who were MRD-positive at end of induction, EFS/OS fell to 26.7%/29.3%, again with no significant effect of HSCT.
+F: - Current practice reserves HSCT for persistent MRD or poor response.
+F: - TP53 carriers: limit radiation and alkylators where possible because of second-cancer risk, and avoid TBI-based conditioning if transplant is needed.
+F: - Novel options for refractory disease: BCL2/BCL-XL inhibition (venetoclax/navitoclax), MEK and PI3K inhibitors, and immunotherapy (blinatumomab, inotuzumab, CAR-T).
+F: ## Prognosis
+F: Lanzkowsky describes outcomes as dismal compared with other B-ALL. Overall EFS is about 50–65% in modern series and poorer in near-haploid and low-hypodiploid disease. MRD-negative patients do substantially better. Survivors with germline TP53 need lifelong Li–Fraumeni surveillance (Toronto protocol, whole-body MRI).
+@F w-all-etp
+F: ## Definition
+F: ETP-ALL is a subset of T-ALL that arises from very early thymic precursors with stem-cell-like features. It makes up about 10–15% of T-ALL. The WHO immunophenotype is:
+F: - CD1a negative and CD8 negative.
+F: - CD5 weak (under 75% of blasts).
+F: - At least one stem-cell or myeloid marker on 25% or more of blasts: CD34, CD117, HLA-DR, CD13, CD33, CD11b or CD65.
+F: - Cytoplasmic CD3 positive.
+F: Lanzkowsky lists ETP-ALL among the WHO lymphoblastic leukaemia entities, alongside NK-cell lymphoblastic leukaemia.
+F: ## Clinical features
+F: Like other T-ALL: older age, male predominance, high WBC, extramedullary disease (mediastinal mass, CNS) and slower early response.
+F: ## Biology
+F: The genomic profile involves haematopoiesis/development genes (RUNX1, GATA3, ETV6), signalling (FLT3, NRAS/KRAS, JAK-STAT; MAPK/RAS per Lanzkowsky) and histone modification (EZH2, SUZ12 and other PRC2 genes). It resembles myeloid or stem-cell leukaemia, with fewer NOTCH1/CDKN2A lesions than typical T-ALL.
+F: ## Prognostic significance
+F: ETP-ALL was first thought to carry a poor outcome because of high induction failure and MRD positivity. Lanzkowsky notes that with intensified, MRD-directed therapy (UKALL2003, COG AALL0434) it no longer has independent prognostic significance. Its slower clearance means more patients end up in high-risk arms.
+F: ## Management
+F: - Treat as high-risk T-ALL: dexamethasone-based four-drug induction with an extra PEG-asparaginase dose.
+F: - Capizzi MTX in interim maintenance. In AALL0434 this was superior to HD-MTX in T-ALL: 5-year DFS 91.5% versus 85.3%.
+F: - Nelarabine: 4-year DFS 88.9% versus 83.3% in AALL0434.
+F: - MRD at end of induction and end of consolidation drives decisions. Patients still MRD-positive at end of consolidation (≥0.01%) are HSCT candidates. Lanzkowsky lists ETP-ALL with MRD positivity among HSCT indications.
+F: - Targeted options under study: venetoclax (BCL2 dependence), ruxolitinib (JAK-STAT), FLT3 inhibitors, and CD7-directed CAR-T for refractory disease.
+@F w-all-relapse
+F: ## Incidence and definitions
+F: Despite modern therapy, 10–20% of children with ALL relapse. Definitions:
+F: - Marrow relapse: M3 marrow (more than 25% blasts) after remission. A combined relapse is an M2 or M3 marrow plus CNS or testicular disease.
+F: - CNS relapse: CSF WBC above 5/µL with blasts, or clinical signs (cranial nerve palsy, eye or brain involvement, hypothalamic syndrome). If cytomorphology is positive with a CSF count of 0–4/µL, repeat the CSF within 2–4 weeks. Flow cytometry or FISH on CSF helps confirm.
+F: - Testicular relapse: confirmed by biopsy.
+F: ## Prognostic factors
+F: - Timing: BFM very early is under 18 months from diagnosis; early is from 18 months to 6 months after end of therapy; late is more than 6 months after end of therapy. Lanzkowsky also uses early relapse under 36 months from diagnosis and late relapse over 36 months.
+F: - Site: isolated marrow is worse than combined, which is worse than isolated extramedullary.
+F: - Immunophenotype: T-ALL does very poorly.
+F: - MRD after the first re-induction block: MRD-negative patients survive better, and MRD positivity is commonest in relapses under 18 months.
+F: Re-induction CR rates are 71–93%, but long-term survival after marrow relapse is only 40–50%.
+F: ## Isolated marrow relapse
+F: - Re-induction with conventional agents. No regimen has proved superior except mitoxantrone-based ALL R3. COG uses a triple re-induction platform for adding novel agents.
+F: - Standard risk (late B-ALL): chemotherapy continuation. Blinatumomab consolidation beat chemotherapy (AALL1331, IntReALL). HSCT only if MRD stays high (≥10⁻³) after re-induction.
+F: - High risk (early or very early, T-ALL): bridge to MRD negativity with blinatumomab (CR in 39% of R/R patients after two cycles; 28-day continuous infusion) or inotuzumab (CD22–calicheamicin, weekly in 21-day cycles; 67% CR in heavily pretreated children), then allogeneic HSCT in CR2.
+F: - CAR-T (CD19, tisagenlecleucel): CR up to 93% in R/R B-ALL, but up to 50% relapse, so many recommend consolidative HSCT. It is now being studied for very-high-risk newly diagnosed disease (MRD-positive at end of consolidation).
+F: - Toxicities: CRS (tocilizumab), neurotoxicity/ICANS, and B-cell aplasia needing IVIG.
+F: ## Isolated CNS relapse
+F: - CNS relapse occurs in about 3–8%. Risk factors are T-cell phenotype, high WBC, CSF blasts at diagnosis and unfavourable genetics.
+F: - Submicroscopic marrow involvement is common, and marrow relapse follows in more than 50% if only local therapy is given. So treat systemically: dexamethasone, PEG-asparaginase, HD-MTX and HD-cytarabine are all CNS-active, plus intensive triple IT therapy.
+F: - Late CNS relapse (CR1 ≥18 months): POG-type protocol with systemic chemotherapy and delayed cranial RT (18 Gy, or reduced dose) to limit leukoencephalopathy and neurocognitive damage.
+F: - Early CNS relapse (CR1 under 18 months): chemotherapy then allogeneic HSCT. CAR-T cells migrate to the CNS and are being explored, especially for early CNS relapse.
+F: - Outcome: 4-year EFS about 70% overall, 78% if CR1 ≥18 months and 52% if under 18 months.
+F: ## Isolated testicular relapse
+F: - Now about 2% of patients. Confirm by biopsy, and biopsy or examine the contralateral testis.
+F: - Re-induction and continuation of systemic chemotherapy with CNS prophylaxis, on the same protocol as CNS relapse but without cranial RT.
+F: - Bilateral testicular RT (24 Gy) only if disease persists after induction. Avoid it in patients who achieve a local CR, because RT causes infertility and androgen deficiency.
+F: - A recent COG study using intensive chemotherapy including HD-MTX, with limited testicular RT, achieved excellent 5-year OS.
+F: ## Novel agents in relapsed ALL
+F: - TKIs for Ph-positive and ABL-class Ph-like disease (dasatinib, ponatinib); ruxolitinib for JAK-pathway Ph-like.
+F: - MEK inhibitors (trametinib, selumetinib) for RAS-mutant relapses.
+F: - CDK4/6 inhibitors (palbociclib) with chemotherapy.
+F: - Venetoclax/navitoclax.
+F: - Epigenetic agents (HDAC and DNMT inhibitors).
+@F w-all-infant
+F: ## Definition and features
+F: Infant ALL is diagnosed under 12 months and makes up about 2.5–5% of childhood ALL. Lanzkowsky says the prognosis is worse than any other age group: remission is usually achieved but early marrow and extramedullary relapse are common.
+F: It presents with poor-risk features:
+F: - Very high WBC.
+F: - Massive hepatosplenomegaly.
+F: - Thrombocytopenia.
+F: - CNS leukaemia.
+F: - Failure to reach CR by day 14.
+F: ## Biology
+F: - It arises at a very early stage of B-cell commitment (pro-B, CD10-negative, often CD15/CD65-positive), and the blasts have fetal characteristics and resistance to therapy.
+F: - KMT2A (MLL, 11q23) is rearranged in 75–80%, most often t(4;11) KMT2A–AFF1, then MLLT1 t(11;19) and MLLT3 t(9;11).
+F: - The leukaemia starts in utero (twin concordance, fusions in neonatal blood spots) and carries few cooperating mutations.
+F: - KMT2A-germline infants do far better.
+F: ## Adverse prognostic factors
+F: - Age under 3 months (Lanzkowsky) or under 6 months (Interfant).
+F: - WBC 300 × 10⁹/L or more.
+F: - Poor prednisone response or slow response to induction.
+F: - KMT2A rearrangement.
+F: - MRD after induction or consolidation.
+F: ## Interfant risk groups
+F: - High risk: KMT2A-r, age under 6 months, and WBC ≥300 or poor prednisone response.
+F: - Medium risk: other KMT2A-r.
+F: - Low risk: KMT2A germline.
+F: ## Treatment
+F: - Intensive hybrid ALL/AML therapy with advanced supportive care: Interfant-99/-06 (dexamethasone, high-dose cytarabine, HD-MTX, anthracyclines, asparaginase, intensive IT therapy).
+F: - Age-adjusted dose reductions, hospitalisation through induction, and antibacterial/antifungal prophylaxis, because treatment-related mortality is high.
+F: - Blinatumomab after induction (Interfant-21) substantially improved early EFS: about 80% 2-year DFS in the pilot, versus about 40% historically.
+F: - For relapsed/refractory disease: menin inhibitors (revumenib, approved from age 1 in 2024; ziftomenib), venetoclax, bortezomib and FLT3 inhibitors (FLT3 is highly expressed in KMT2A-r ALL). CD19 CAR-T is limited by lineage switch to AML.
+F: ## Role of HSCT
+F: - Many centres used to transplant all KMT2A-r infants, but evidence is limited. COG intensive therapy gave about 48% 5-year EFS regardless of transplant, which suggests routine HSCT isn't justified.
+F: - Interfant-06: only the highest-risk group (KMT2A-r, under 6 months, with WBC ≥300 or poor prednisone response) and those MRD-positive after consolidation may benefit.
+F: ## Prognosis
+F: - KMT2A-r: EFS about 35–45% with chemotherapy (higher with blinatumomab).
+F: - KMT2A-germline: EFS about 75%.
+F: - Late effects of intensive therapy in infancy are significant: neurocognitive, growth and cardiac.

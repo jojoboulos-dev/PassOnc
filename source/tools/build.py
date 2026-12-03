@@ -45,9 +45,12 @@ for f in sorted(glob.glob(root+'/written/*.txt')):
         if not ln.strip(): continue
         if ln.startswith('@W '):
             p=[x.strip() for x in ln[3:].split('|')]
-            cw={'id':p[0],'group':p[1],'marks':p[2],'seen':p[3],'q':'','o':[]};W.append(cw)
+            cw={'id':p[0],'group':p[1],'marks':p[2],'seen':p[3],'q':'','o':[],'f':[]};W.append(cw)
+        elif ln.startswith('@F '):
+            fid=ln[3:].strip(); cw=next(w for w in W if w['id']==fid); cw['f']=[]
         elif ln.startswith('Q: '): cw['q']=ln[3:]
         elif ln.startswith('O: '): cw['o'].append(ln[3:])
+        elif ln.startswith('F: '): cw['f'].append(ln[3:])
         else: E.append((f,ln[:60]))
 wids=[w['id'] for w in W]
 print('written',len(W),'dupW',set(i for i in wids if wids.count(i)>1),'noQ',[w['id'] for w in W if not w['q'] or not w['o']], E[-5:])
