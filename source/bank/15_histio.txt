@@ -33,6 +33,10 @@ Q: Which immunohistochemical markers define Langerhans cell histiocytosis?
 - CD34 and CD117
 - S100 negative, CD1a negative
 E: CD1a and langerin (CD207, the Birbeck granule protein) confirm LCH.
+W: CD68/CD163 alone mark macrophages generally (JXG, RDD), not Langerhans cells.
+W: CD30/CD15 mark Reed–Sternberg cells.
+W: CD34/CD117 mark blasts/progenitors.
+W: LCH cells are S100 and CD1a positive.
 Q: What is the most common activating mutation in LCH?
 * BRAF V600E
 - KRAS G12D
@@ -40,6 +44,10 @@ Q: What is the most common activating mutation in LCH?
 - NRAS Q61K
 - ALK fusion
 E: BRAF V600E is found in about half; most others carry MAP2K1 or other MAPK pathway mutations.
+W: KRAS G12D is uncommon in LCH.
+W: MAP2K1 occurs in a minority (mostly BRAF-wild-type), not all.
+W: NRAS is rare in LCH.
+W: ALK fusions are rare (mostly ALK+ histiocytosis).
 Q: Which organs are classified as "risk organs" in LCH?
 * Haematopoietic system, liver and spleen
 - Bone, skin and lymph nodes
@@ -47,6 +55,10 @@ Q: Which organs are classified as "risk organs" in LCH?
 - Brain and kidneys
 - Gut and thyroid
 E: Involvement of risk organs (formerly including lung) defines high-risk multisystem LCH.
+W: Bone, skin and nodes are low-risk sites.
+W: Lung is no longer a risk organ; pituitary is a CNS-risk-related site.
+W: Brain and kidney are not risk organs.
+W: Gut and thyroid are not risk organs.
 Q: What is the most common endocrinopathy in LCH?
 * Central diabetes insipidus
 - Hypothyroidism
@@ -54,6 +66,10 @@ Q: What is the most common endocrinopathy in LCH?
 - Hyperprolactinaemia
 - Precocious puberty
 E: DI occurs in 5–35%, usually within 4 years; MRI shows a thickened stalk and loss of the posterior pituitary bright spot.
+W: Hypothyroidism is less common.
+W: Adrenal insufficiency is rare.
+W: Hyperprolactinaemia can occur but is less common.
+W: Precocious puberty is uncommon.
 Q: Which skull lesions are considered "CNS-risk" in LCH?
 * Mastoid, orbit, sphenoid and temporal bones
 - Isolated parietal vault lesion
@@ -61,6 +77,10 @@ Q: Which skull lesions are considered "CNS-risk" in LCH?
 - Nasal bone
 - Occipital vault only
 E: These craniofacial lesions predict DI and neurodegeneration and warrant systemic therapy.
+W: An isolated vault lesion is not CNS-risk.
+W: Mandible is not CNS-risk.
+W: Nasal bone is not classically included.
+W: Occipital vault alone is not CNS-risk.
 Q: The standard first-line systemic therapy for multisystem LCH is:
 * Vinblastine and prednisone
 - Cladribine alone
@@ -68,6 +88,10 @@ Q: The standard first-line systemic therapy for multisystem LCH is:
 - Cyclophosphamide and doxorubicin
 - Methotrexate alone
 E: LCH-III showed no benefit of adding methotrexate; 12 months reduces reactivations versus 6 months.
+W: Cladribine is salvage.
+W: Etoposide/dexamethasone is HLH therapy.
+W: Cyclophosphamide/doxorubicin is lymphoma-type therapy.
+W: Methotrexate alone is not first line (it added nothing in LCH-III).
 Q: LCH-associated neurodegeneration typically involves:
 * Pons, cerebellum and basal ganglia, often years after systemic disease
 - Cerebral cortex only
@@ -75,6 +99,10 @@ Q: LCH-associated neurodegeneration typically involves:
 - Optic nerves
 - Peripheral nerves
 E: LCH-ND affects ~5% with ataxia, dysarthria and cognitive decline; BRAF V600E microglia-like cells are implicated.
+W: Cortex alone is not the typical site.
+W: Spinal cord is not typical.
+W: Optic nerves are not typical.
+W: Peripheral nerves are not involved.
 Q: Vertebra plana in a child is a classic radiographic sign of:
 * Langerhans cell histiocytosis
 - Ewing sarcoma
@@ -82,6 +110,10 @@ Q: Vertebra plana in a child is a classic radiographic sign of:
 - Neuroblastoma
 - Leukaemia
 E: Collapse of a vertebral body (vertebra plana) is typical of LCH.
+W: Ewing causes a permeative lesion with soft tissue mass.
+W: Osteosarcoma is metaphyseal with sunburst.
+W: NB metastases are lytic but not vertebra plana classically.
+W: Leukaemia causes osteopenia/lucent bands.
 Q: What happens when BRAF/MEK inhibitors are stopped in LCH?
 * Most patients relapse within months
 - Cure is maintained in all
@@ -89,6 +121,10 @@ Q: What happens when BRAF/MEK inhibitors are stopped in LCH?
 - Patients develop DI
 - Patients develop HLH
 E: Targeted therapy has high response rates but rarely cures; relapse is common after discontinuation.
+W: Inhibitors do not cure.
+W: Stopping does not cause AML.
+W: DI is not caused by stopping.
+W: HLH is not caused by stopping.
 Q: In LCH-III, extending vinblastine/prednisone from 6 to 12 months in multisystem low-risk disease:
 * Reduced reactivation rates
 - Improved survival in risk-organ-positive disease only
@@ -96,6 +132,10 @@ Q: In LCH-III, extending vinblastine/prednisone from 6 to 12 months in multisyst
 - Had no effect
 - Prevented all DI
 E: Prolonged therapy reduced recurrences.
+W: It reduced reactivation in low-risk, not survival in risk-organ disease.
+W: Mortality did not increase.
+W: It had an effect.
+W: It did not prevent all DI.
 
 
 Q: In LCH, what is the preferred surgical treatment for a solitary bone lesion?
@@ -105,6 +145,10 @@ Q: In LCH, what is the preferred surgical treatment for a solitary bone lesion?
 - Radiotherapy 30 Gy
 - Chemotherapy with cytarabine for all solitary lesions
 E: Minimal intervention is enough for single bone lesions. Radical surgery causes unnecessary deformity.
+W: En bloc resection is unnecessary and harms remodelling.
+W: Amputation is never indicated.
+W: 30 Gy is excessive and avoided.
+W: Systemic cytarabine is not given for a solitary lesion.
 Q: How does Lanzkowsky define haematological dysfunction in LCH?
 * Hb <10 g/dL (not iron deficiency/infection), WBC <4,000/µL, or platelets <100,000/µL
 - Any marrow CD1a+ cells
@@ -112,6 +156,10 @@ Q: How does Lanzkowsky define haematological dysfunction in LCH?
 - Platelets <150,000/µL alone
 - Raised serum ACE level
 E: Haematological involvement makes the disease risk-organ (high-risk) LCH.
+W: Marrow CD1a cells alone do not define dysfunction.
+W: Hb threshold is 10, not 12.
+W: Platelet threshold is 100,000.
+W: ACE is a sarcoid marker.
 Q: Which test identifies BRAF V600E in LCH tissue by immunohistochemistry?
 * VE1 antibody staining
 - CD1a staining
@@ -119,6 +167,10 @@ Q: Which test identifies BRAF V600E in LCH tissue by immunohistochemistry?
 - S100 staining
 - CD68 staining
 E: VE1 is a mutation-specific antibody. CD1a and langerin confirm LCH but do not show BRAF status.
+W: CD1a confirms LCH, not BRAF status.
+W: Langerin confirms LCH, not BRAF status.
+W: S100 is non-specific.
+W: CD68 marks macrophages.
 
 @T other-histio | Histiocytic disorders | Juvenile xanthogranuloma, Rosai–Dorfman and Erdheim–Chester disease | easy | Lanzkowsky ch. 15
 R: JXG: cutaneous yellow nodules of CD163+, CD1a− histiocytes; MAPK-driven; often involute spontaneously; systemic JXG treated with vinblastine/prednisone, clofarabine or targeted therapy; association with NF1 and JMML. Rosai–Dorfman (sinus histiocytosis with massive lymphadenopathy): young boys, massive painless cervical nodes; S100+, CD1a−, CD163+ histiocytes with emperipolesis. Erdheim–Chester: adults; xanthomatous histiocytes in retroperitoneum ("hairy kidney"), bilateral long bone sclerosis, BRAF V600E.
@@ -134,6 +186,10 @@ Q: Emperipolesis (lymphocytes within histiocyte cytoplasm) is characteristic of:
 - JXG
 - Erdheim–Chester
 E: RDD histiocytes are S100+, CD1a− and show emperipolesis.
+W: LCH shows Birbeck granules.
+W: HLH shows haemophagocytosis.
+W: JXG shows Touton cells.
+W: ECD shows foamy histiocytes.
 Q: Juvenile xanthogranuloma histiocytes typically are:
 * CD163+ and CD1a−
 - CD1a+ and CD207+
@@ -141,6 +197,10 @@ Q: Juvenile xanthogranuloma histiocytes typically are:
 - CD30+
 - MPO+
 E: JXG cells resemble dermal dendrocytes, unlike LCH cells.
+W: CD1a+/CD207+ is LCH.
+W: S100 with emperipolesis is Rosai–Dorfman.
+W: CD30 is ALCL/RS cells.
+W: MPO is myeloid.
 Q: Erdheim–Chester disease characteristically involves:
 * Retroperitoneum and bilateral long bones in adults
 - Skin of infants
@@ -148,6 +208,10 @@ Q: Erdheim–Chester disease characteristically involves:
 - Isolated skull lesions in children
 - Thymus
 E: ECD is mostly adult, with perirenal infiltration and symmetrical long-bone sclerosis.
+W: Infant skin is JXG.
+W: Cervical nodes in boys is Rosai–Dorfman.
+W: Isolated skull lesions are LCH.
+W: Thymus is LCH-related.
 
 @T hlh | Histiocytic disorders | Haemophagocytic lymphohistiocytosis (HLH) | easy | Lanzkowsky ch. 15
 R: HLH is pathologic immune activation from defective cytotoxic lymphocyte function (primary/familial: PRF1, UNC13D, STX11, STXBP2; immunodeficiency syndromes: RAB27A Griscelli, LYST Chédiak–Higashi, SH2D1A/BIRC4 XLP) or secondary (EBV, other infections, malignancy, rheumatologic — MAS). HLH-2004 diagnosis: molecular diagnosis OR 5 of 8: fever; splenomegaly; cytopenias ≥2 lines; hypertriglyceridaemia (≥265 mg/dL) and/or hypofibrinogenaemia (≤150 mg/dL); haemophagocytosis; low/absent NK activity; ferritin ≥500 ng/mL (>3000 concerning, >10,000 highly suspicious); soluble CD25 ≥2400 U/mL. Perforin flow and CD107a degranulation assays screen for familial forms. Treatment (HLH-94): etoposide + dexamethasone (± cyclosporine, IT methotrexate for CNS); emapalumab (anti-IFN-γ) for refractory; ruxolitinib; anakinra for MAS; rituximab for EBV-HLH; HSCT for familial/persistent disease.
@@ -172,6 +236,10 @@ Q: Which of the following is one of the eight HLH-2004 diagnostic criteria?
 - Hepatomegaly
 - Thrombocytosis
 E: Fever, splenomegaly, bicytopenia, high triglycerides/low fibrinogen, haemophagocytosis, low NK activity, ferritin ≥500, and soluble CD25 ≥2400.
+W: Lymphadenopathy is not a criterion.
+W: CRP is not a criterion.
+W: Hepatomegaly is not a criterion (splenomegaly is).
+W: Cytopenias, not thrombocytosis, are criteria.
 Q: Absent perforin expression on flow cytometry predicts mutations in:
 * PRF1
 - UNC13D
@@ -179,6 +247,10 @@ Q: Absent perforin expression on flow cytometry predicts mutations in:
 - SH2D1A
 - RAB27A
 E: PRF1 mutations cause FHL2; degranulation (CD107a) defects suggest UNC13D, STX11, STXBP2, RAB27A or LYST.
+W: UNC13D (Munc13-4) gives normal perforin with degranulation defect.
+W: STXBP2 gives a degranulation defect.
+W: SH2D1A gives absent SAP.
+W: RAB27A gives a degranulation defect.
 Q: The standard initial treatment of HLH according to HLH-94 is:
 * Etoposide and dexamethasone
 - Vinblastine and prednisone
@@ -186,6 +258,10 @@ Q: The standard initial treatment of HLH according to HLH-94 is:
 - Cyclophosphamide
 - IVIG alone
 E: HLH-94 backbone; cyclosporine and IT methotrexate are added in some cases.
+W: VBL/pred is LCH therapy.
+W: Rituximab alone is for EBV only.
+W: Cyclophosphamide is not HLH-94.
+W: IVIG alone is insufficient.
 Q: Emapalumab, approved for refractory HLH, targets:
 * Interferon-γ
 - IL-6 receptor
@@ -193,6 +269,10 @@ Q: Emapalumab, approved for refractory HLH, targets:
 - CD20
 - JAK1/2
 E: IFN-γ is a central driver of HLH immunopathology.
+W: IL-6R is tocilizumab.
+W: IL-1 is anakinra.
+W: CD20 is rituximab.
+W: JAK1/2 is ruxolitinib.
 Q: Which therapy is added for EBV-associated HLH?
 * Rituximab
 - Imatinib
@@ -200,6 +280,10 @@ Q: Which therapy is added for EBV-associated HLH?
 - Bevacizumab
 - Vinblastine
 E: Anti-CD20 eliminates EBV-infected B cells.
+W: Imatinib is a TKI.
+W: ATRA is APL therapy.
+W: Bevacizumab is anti-VEGF.
+W: Vinblastine is LCH therapy.
 Q: Which ferritin level is described as highly suspicious for HLH?
 * >10,000 ng/mL
 - >200 ng/mL
@@ -207,6 +291,10 @@ Q: Which ferritin level is described as highly suspicious for HLH?
 - >1000 ng/mL only
 - Normal ferritin
 E: Criterion is ≥500, but >3000 is concerning and >10,000 highly suspicious.
+W: 200 is too low.
+W: 500 is the criterion, not "highly suspicious".
+W: 1000 is not the threshold quoted.
+W: Ferritin is raised in HLH.
 Q: Definitive cure of familial HLH requires:
 * Allogeneic haematopoietic stem cell transplantation
 - Lifelong etoposide
@@ -214,6 +302,10 @@ Q: Definitive cure of familial HLH requires:
 - Antiviral therapy
 - Steroids alone
 E: Familial HLH is fatal without HSCT.
+W: Etoposide does not cure.
+W: Splenectomy does not cure.
+W: Antivirals do not cure.
+W: Steroids do not cure.
 Q: Griscelli syndrome type 2 with HLH and partial albinism is caused by mutations in:
 * RAB27A
 - LYST
@@ -221,6 +313,10 @@ Q: Griscelli syndrome type 2 with HLH and partial albinism is caused by mutation
 - SH2D1A
 - XIAP
 E: RAB27A; Chédiak–Higashi is LYST; XLP1 is SH2D1A; XLP2 is XIAP/BIRC4.
+W: LYST is Chédiak–Higashi.
+W: PRF1 is FHL2.
+W: SH2D1A is XLP1.
+W: XIAP is XLP2.
 
 Q: When primary HLH is strongly suspected, what does Lanzkowsky advise?
 * Start treatment before extensive disease activity develops, even if not all criteria are met
@@ -229,3 +325,7 @@ Q: When primary HLH is strongly suspected, what does Lanzkowsky advise?
 - Proceed directly to HSCT without induction
 - Give IVIG alone and repeat ferritin in a week
 E: Delay is dangerous. If no mutation is found, NK function should be rechecked after treatment.
+W: Waiting risks death.
+W: Antibiotics alone do not treat HLH.
+W: HSCT needs disease control first.
+W: IVIG alone is insufficient.

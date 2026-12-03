@@ -28,6 +28,10 @@ Q: What is the most common cytogenetic abnormality in childhood MDS?
 - Complex karyotype
 - del(20q)
 E: Monosomy 7 (or 7q−) is commonest, followed by trisomy 8.
+W: Trisomy 8 is second.
+W: del(5q) is adult.
+W: Complex karyotype is less common.
+W: del(20q) is uncommon.
 Q: Refractory cytopenia of childhood is defined by:
 * Persistent cytopenia with <2% blood blasts and <5% marrow blasts with dysplasia
 - 5–19% marrow blasts
@@ -35,6 +39,10 @@ Q: Refractory cytopenia of childhood is defined by:
 - Monocytosis >1000/μL
 - Ring sideroblasts >15%
 E: RCC is the commonest paediatric MDS and is often hypocellular.
+W: 5–19% is MDS-EB.
+W: ≥20% is AML.
+W: Monocytosis is JMML.
+W: Ring sideroblasts are rare in children.
 Q: A child with MDS, monocytopenia, B and NK lymphopenia, warts and lymphoedema likely has germline mutation of:
 * GATA2
 - RUNX1
@@ -42,6 +50,10 @@ Q: A child with MDS, monocytopenia, B and NK lymphopenia, warts and lymphoedema 
 - PTPN11
 - NF1
 E: GATA2 deficiency (MonoMac/Emberger) predisposes to MDS/AML, often with monosomy 7.
+W: RUNX1 causes FPD/AML with platelet defects.
+W: TP53 causes Li–Fraumeni.
+W: PTPN11 causes Noonan/JMML.
+W: NF1 causes JMML risk.
 Q: Which test best distinguishes hypocellular refractory cytopenia of childhood from severe aplastic anaemia?
 * Bone marrow trephine biopsy showing dysplasia and patchy distribution
 - Peripheral smear only
@@ -49,6 +61,10 @@ Q: Which test best distinguishes hypocellular refractory cytopenia of childhood 
 - HbF level
 - Chest X-ray
 E: Trephine morphology plus cytogenetics separates RCC from acquired aplastic anaemia.
+W: Smear alone is insufficient.
+W: Ferritin is not diagnostic.
+W: HbF is not diagnostic.
+W: CXR is irrelevant.
 Q: The only curative therapy for advanced paediatric MDS is:
 * Allogeneic haematopoietic stem cell transplantation
 - Azacitidine
@@ -56,6 +72,10 @@ Q: The only curative therapy for advanced paediatric MDS is:
 - G-CSF
 - ATG and cyclosporine
 E: Hypomethylating agents are not curative; HSCT is the definitive therapy.
+W: Azacitidine is a bridge.
+W: Lenalidomide is for 5q−.
+W: G-CSF is supportive.
+W: ATG/CSA is for hypocellular RCC.
 
 
 Q: Every child with MDS should be tested for what?
@@ -65,13 +85,21 @@ Q: Every child with MDS should be tested for what?
 - PML-RARA
 - NPM1 mutation
 E: Fanconi anaemia can present as MDS, and its conditioning must be dose-reduced.
+W: JAK2 is MPN.
+W: BCR-ABL1 is CML.
+W: PML-RARA is APL.
+W: NPM1 is AML.
 Q: Which cytogenetic pattern characterises MDS after topoisomerase II inhibitors?
 * Balanced translocations involving 11q23 (KMT2A), with short latency
 - Monosomy 5/7 with long latency
 - Trisomy 8 alone
 - Hyperdiploidy
-- Hyperdiploidy with long latency
+- Isolated trisomy 21
 E: Alkylators and radiation cause −5/−7/complex karyotypes after a longer latency, often with an MDS phase.
+W: −5/−7 with long latency follows alkylators.
+W: Trisomy 8 alone is not typical.
+W: Hyperdiploidy is ALL.
+W: Trisomy 21 is constitutional/ML-DS, not t-MDS.
 Q: A child's marrow shows ring sideroblasts and there is concern for MDS. What should be sought first?
 * Other causes: copper deficiency, zinc toxicity, drugs (isoniazid), alcohol and congenital sideroblastic anaemia
 - Immediate HSCT
@@ -79,6 +107,10 @@ Q: A child's marrow shows ring sideroblasts and there is concern for MDS. What s
 - Iron overload treatment
 - Splenectomy
 E: Ring sideroblasts are rarely from MDS in children, so reversible causes come first.
+W: HSCT is premature.
+W: BCR-ABL1 is irrelevant.
+W: Iron overload is not the first step.
+W: Splenectomy is not indicated.
 Q: What 4-year DFS does Lanzkowsky quote for Down syndrome myeloid leukaemia, despite reduced-intensity therapy?
 * About 88%
 - About 40%
@@ -86,6 +118,10 @@ Q: What 4-year DFS does Lanzkowsky quote for Down syndrome myeloid leukaemia, de
 - About 25%
 - About 98%
 E: ML-DS blasts are very chemosensitive (GATA1s, cytarabine sensitivity), so less intensive therapy is both needed and tolerated.
+W: 40% underestimates.
+W: 60% underestimates.
+W: 25% underestimates.
+W: 98% overestimates.
 
 @T jmml | MDS and myeloproliferative disorders | Juvenile myelomonocytic leukaemia (JMML) | easy | Lanzkowsky ch. 17
 R: JMML: MDS/MPN overlap of early childhood (median ~2 y); hepatosplenomegaly, lymphadenopathy, skin rash (eczema, JXG, café-au-lait), monocytosis >1000/μL (required), WBC usually >25,000 (median 33,000), circulating myeloid precursors, raised HbF for age, marrow blasts <20%, no BCR-ABL1. GM-CSF hypersensitivity. 85–90% have RAS-pathway mutations: PTPN11 (somatic, commonest), NRAS, KRAS, NF1 (200–500-fold risk in NF1), CBL (germline CBL — often spontaneous regression). Noonan syndrome (germline PTPN11) can cause a transient JMML-like disorder that resolves. Monosomy 7 in ~25%. Allogeneic HSCT is the only cure (~50–60%), relapse common; azacitidine as bridge; some NRAS/CBL cases regress.
@@ -112,6 +148,10 @@ Q: Which finding is REQUIRED for the diagnosis of JMML?
 - Thrombocytosis
 - Eosinophilia
 E: Monocytosis >1 × 10⁹/L, <20% blasts, splenomegaly and absence of BCR-ABL1 are core criteria.
+W: BCR-ABL1 excludes JMML.
+W: Blasts must be <20%.
+W: Thrombocytopenia is typical.
+W: Eosinophilia is not required.
 Q: Children with NF1 have what increased risk of JMML?
 * 200–500-fold
 - 2-fold
@@ -119,6 +159,10 @@ Q: Children with NF1 have what increased risk of JMML?
 - 1000-fold
 - No increased risk
 E: NF1 loss activates RAS signalling.
+W: 2-fold underestimates.
+W: 10-fold underestimates.
+W: 1000-fold overestimates.
+W: Risk is increased.
 Q: A neonate with Noonan syndrome develops a JMML-like myeloproliferative disorder. The expected course is usually:
 * Spontaneous resolution
 - Rapid progression requiring urgent HSCT
@@ -126,6 +170,10 @@ Q: A neonate with Noonan syndrome develops a JMML-like myeloproliferative disord
 - Death within weeks
 - Need for imatinib
 E: Germline PTPN11 in Noonan causes a transient MPD that often resolves, though JMML risk is increased.
+W: It usually resolves.
+W: It does not transform to ALL.
+W: It is not usually fatal.
+W: Imatinib is irrelevant.
 Q: The most frequently mutated gene in JMML is:
 * PTPN11 (somatic)
 - JAK2
@@ -133,6 +181,10 @@ Q: The most frequently mutated gene in JMML is:
 - FLT3
 - GATA1
 E: Somatic PTPN11 mutations are commonest; NRAS, KRAS, NF1 and CBL make up most of the rest.
+W: JAK2 is MPN.
+W: BCR-ABL1 is CML.
+W: FLT3 is AML.
+W: GATA1 is DS myeloid.
 Q: The only curative treatment for most patients with JMML is:
 * Allogeneic HSCT
 - Hydroxyurea
@@ -140,6 +192,10 @@ Q: The only curative treatment for most patients with JMML is:
 - Splenectomy
 - Imatinib
 E: HSCT cures roughly half; relapse remains the main cause of failure.
+W: Hydroxyurea is palliative.
+W: Azacitidine is a bridge.
+W: Splenectomy does not cure.
+W: Imatinib is ineffective.
 Q: Which laboratory finding is characteristic of JMML but not of CML?
 * Elevated HbF for age with monocytosis and absence of BCR-ABL1
 - Basophilia with BCR-ABL1
@@ -147,6 +203,10 @@ Q: Which laboratory finding is characteristic of JMML but not of CML?
 - Thrombocytosis >1,000,000
 - Erythrocytosis
 E: JMML has raised HbF, monocytosis and GM-CSF hypersensitivity; CML has BCR-ABL1.
+W: Basophilia with BCR-ABL1 is CML.
+W: Low LAP with Ph is CML.
+W: Thrombocytosis is not JMML.
+W: Erythrocytosis is not JMML.
 Q: Which JMML genotype is associated with possible spontaneous regression?
 * Germline CBL mutation
 - Somatic PTPN11
@@ -154,6 +214,10 @@ Q: Which JMML genotype is associated with possible spontaneous regression?
 - Monosomy 7 with KRAS
 - Somatic KRAS with high HbF
 E: Germline CBL syndrome and some NRAS cases can regress without HSCT.
+W: Somatic PTPN11 is aggressive.
+W: NF1 is aggressive.
+W: Monosomy 7 with KRAS is aggressive.
+W: High HbF is adverse.
 
 Q: Which viral infection can mimic JMML in young infants?
 * HHV-6, EBV or CMV
@@ -162,6 +226,10 @@ Q: Which viral infection can mimic JMML in young infants?
 - Hepatitis A
 - Measles
 E: Viral infections can give monocytosis and hepatosplenomegaly. Haemophagocytosis on marrow favours infection or HLH.
+W: Influenza does not mimic JMML.
+W: Rotavirus does not.
+W: Hepatitis A does not.
+W: Measles does not.
 Q: Which targeted approach showed responses in relapsed/refractory JMML in a COG phase 2 trial (an update beyond Lanzkowsky)?
 * Trametinib (MEK inhibitor)
 - Imatinib
@@ -169,3 +237,7 @@ Q: Which targeted approach showed responses in relapsed/refractory JMML in a COG
 - Venetoclax
 - Rituximab
 E: Lanzkowsky calls MEK inhibitors promising preclinically, and trametinib has since shown clinical activity. HSCT remains the only cure.
+W: Imatinib is ineffective.
+W: Ruxolitinib alone is not the trial.
+W: Venetoclax is not used.
+W: Rituximab is not used.
