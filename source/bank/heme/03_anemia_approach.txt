@@ -17,6 +17,10 @@ Q: How is anaemia defined?
 - Any fall in Hb
 - Hb more than 1 SD below the mean
 E: Normal ranges also vary with ancestry.
+W: A single cutoff ignores age and sex norms.
+W: 10 g/dL is too low a cutoff for most ages.
+W: A fall within the normal range is not anaemia.
+W: 1 SD would label too many normal children.
 Q: Which combination suggests iron deficiency rather than thalassaemia trait?
 * Microcytosis with a high RDW
 - Microcytosis with a normal RDW and high red cell count
@@ -24,6 +28,10 @@ Q: Which combination suggests iron deficiency rather than thalassaemia trait?
 - Normocytosis with low reticulocytes
 - High MCHC
 E: Thalassaemia trait gives uniform microcytes with a raised RBC count.
+W: Normal RDW with high RBC count suggests thalassaemia trait.
+W: Macrocytosis is not iron deficiency.
+W: Normocytosis with low retics suggests marrow failure.
+W: High MCHC suggests spherocytosis.
 Q: What does an MCHC above 35 g/dL suggest?
 * Spherocytosis or dehydrated red cells
 - Iron deficiency
@@ -31,6 +39,10 @@ Q: What does an MCHC above 35 g/dL suggest?
 - B12 deficiency
 - Anaemia of inflammation
 E: Membrane loss raises haemoglobin concentration per cell.
+W: Iron deficiency lowers MCHC.
+W: Thalassaemia trait lowers MCHC.
+W: B12 deficiency does not raise MCHC.
+W: Inflammation does not raise MCHC.
 Q: What can cause spurious macrocytosis on an automated counter?
 * Red cell agglutination by cold agglutinins
 - Iron deficiency
@@ -38,6 +50,10 @@ Q: What can cause spurious macrocytosis on an automated counter?
 - Thalassaemia trait
 - Lead poisoning
 E: Warming the sample corrects the artefact.
+W: Iron deficiency causes microcytosis.
+W: Spherocytosis does not raise MCV.
+W: Thalassaemia trait causes microcytosis.
+W: Lead causes microcytosis.
 Q: Which red cell finding suggests asplenia?
 * Howell–Jolly bodies
 - Schistocytes
@@ -45,6 +61,10 @@ Q: Which red cell finding suggests asplenia?
 - Spherocytes
 - Stomatocytes
 E: The spleen normally removes nuclear remnants.
+W: Schistocytes indicate MAHA.
+W: Bite cells indicate oxidant haemolysis.
+W: Spherocytes indicate HS or AIHA.
+W: Stomatocytes indicate stomatocytosis or liver disease.
 Q: Which disorder causes 50–100% acanthocytes with fat malabsorption and retinitis pigmentosa?
 * Abetalipoproteinaemia
 - Hereditary spherocytosis
@@ -52,6 +72,10 @@ Q: Which disorder causes 50–100% acanthocytes with fat malabsorption and retin
 - Lead poisoning
 - LCAT deficiency
 E: Absent apolipoprotein B lipoproteins alter the red cell membrane lipids.
+W: HS shows spherocytes.
+W: G6PD shows bite cells.
+W: Lead shows basophilic stippling.
+W: LCAT deficiency shows target cells.
 Q: Which finding in the marrow indicates a haemolytic process?
 * Erythroid hyperplasia with M:E ratio approaching 1:1
 - Megaloblastic change
@@ -59,6 +83,10 @@ Q: Which finding in the marrow indicates a haemolytic process?
 - Hypocellular marrow
 - Myelofibrosis
 E: The marrow compensates for shortened red cell survival.
+W: Megaloblastic change indicates B12/folate deficiency.
+W: Ring sideroblasts indicate sideroblastic anaemia.
+W: Hypocellularity indicates aplasia.
+W: Fibrosis indicates myelofibrosis.
 Q: Which red cell shape is typical of a microangiopathic process?
 * Schistocytes (helmet cells)
 - Target cells
@@ -66,6 +94,10 @@ Q: Which red cell shape is typical of a microangiopathic process?
 - Stomatocytes
 - Macro-ovalocytes
 E: Red cells fragment on fibrin strands or abnormal surfaces.
+W: Target cells suggest thalassaemia or liver disease.
+W: Elliptocytes suggest HE or iron deficiency.
+W: Stomatocytes suggest stomatocytosis.
+W: Macro-ovalocytes suggest megaloblastic anaemia.
 
 
 Q: What is the normal range of the RDW (coefficient of variation) quoted by Lanzkowsky?
@@ -75,6 +107,10 @@ Q: What is the normal range of the RDW (coefficient of variation) quoted by Lanz
 - 20–25%
 - Hb electrophoresis at alkaline pH alone
 E: A raised RDW indicates anisocytosis (for example, early iron deficiency) and helps classify anaemia by MCV.
+W: 5–8% is below the normal range.
+W: 15–20% is raised.
+W: 20–25% is markedly raised.
+W: 25–30% is markedly raised.
 Q: Which test identifies an unstable haemoglobin?
 * Heat stability (or isopropanol) test
 - Osmotic fragility test
@@ -82,6 +118,10 @@ Q: Which test identifies an unstable haemoglobin?
 - Sucrose lysis test
 - Hereditary spherocytosis
 E: Unstable haemoglobins precipitate on heating, forming Heinz bodies. Osmotic fragility tests membrane defects, and sucrose lysis was an old PNH test.
+W: Osmotic fragility tests membrane disorders.
+W: Kleihauer tests fetal cells.
+W: Sucrose lysis tests PNH.
+W: Electrophoresis may miss unstable Hb.
 
 @T hm-anemia-newborn | Approach to anaemia | Anaemia of the newborn: blood loss, HDFN, physiological anaemia and anaemia of prematurity | easy | Lanzkowsky 7e, Ch 3
 R: Newborn anaemia results from blood loss (fetomaternal, twin-to-twin, obstetric accidents, internal haemorrhage), haemolysis (alloimmune Rh/ABO/minor antigens, membrane, enzyme and haemoglobin defects, infection, MAHA, vitamin E deficiency) or impaired production. Fetomaternal haemorrhage is shown by fetal cells in maternal blood (flow cytometry for HbF, or Kleihauer–Betke) within hours of delivery. Rh HDFN is monitored by maternal antibody titres and middle cerebral artery peak systolic velocity; intrauterine transfusion treats severe fetal anaemia, exchange transfusion treats severe hyperbilirubinaemia, and anti-D immunoglobulin prevents sensitisation. Physiological anaemia reaches a nadir of about 11 g/dL at 8–12 weeks in term infants and about 8 g/dL at 4–8 weeks in infants under 1500 g.
@@ -113,6 +153,10 @@ Q: What is the preferred test to quantify fetomaternal haemorrhage?
 - Bone marrow of the infant
 - Maternal ferritin
 E: Kleihauer–Betke acid elution is the older alternative.
+W: The infant's DAT detects antibody, not haemorrhage volume.
+W: Infant electrophoresis cannot quantify maternal bleed.
+W: Infant marrow is irrelevant.
+W: Maternal ferritin does not quantify bleeding.
 Q: Which fetal Doppler measurement screens for severe fetal anaemia?
 * Middle cerebral artery peak systolic velocity
 - Umbilical artery resistance index
@@ -120,6 +164,10 @@ Q: Which fetal Doppler measurement screens for severe fetal anaemia?
 - Uterine artery notching
 - Fetal heart rate variability
 E: It replaced serial amniotic fluid bilirubin measurements.
+W: Umbilical artery RI assesses placental function.
+W: Ductus venosus assesses cardiac function.
+W: Uterine artery notching predicts pre-eclampsia.
+W: Heart rate variability is non-specific.
 Q: Which antigens are absent on fetal red cells and therefore do not cause HDFN?
 * Lewis and I
 - Kell and Duffy
@@ -127,6 +175,10 @@ Q: Which antigens are absent on fetal red cells and therefore do not cause HDFN?
 - Kidd
 - ABO
 E: Their antibodies are also usually IgM.
+W: Kell and Duffy cause HDFN.
+W: Rh c and E cause HDFN.
+W: Kidd causes HDFN.
+W: ABO causes HDFN.
 Q: Why does anti-Kell disease cause anaemia with relatively little jaundice?
 * Kell antibodies suppress erythroid progenitors
 - Kell causes intravascular haemolysis only
@@ -134,6 +186,10 @@ Q: Why does anti-Kell disease cause anaemia with relatively little jaundice?
 - Kell antibodies are IgM
 - Kell causes hyperviscosity
 E: Kell is expressed early on erythroid precursors.
+W: Kell causes extravascular, not purely intravascular, destruction.
+W: Kell is present early on fetal cells.
+W: Kell antibodies are IgG.
+W: Hyperviscosity is not the mechanism.
 Q: When is antenatal anti-D given to unsensitised D-negative women?
 * At about 28 weeks (± 34 weeks) and within 72 hours after delivery of a D-positive baby
 - Only at delivery
@@ -141,6 +197,10 @@ Q: When is antenatal anti-D given to unsensitised D-negative women?
 - Only if antibody titres are positive
 - At 40 weeks only
 E: It is also given after sensitising events such as amniocentesis or abortion.
+W: Delivery alone misses antenatal sensitisation.
+W: 8 weeks is too early.
+W: Titres positive means already sensitised.
+W: 40 weeks alone is too late.
 Q: Which feature is typical of ABO HDFN compared with Rh disease?
 * It can occur in the first pregnancy and is usually mild with spherocytes
 - It needs intrauterine transfusion
@@ -148,6 +208,10 @@ Q: Which feature is typical of ABO HDFN compared with Rh disease?
 - The mother is always group A
 - The DAT is strongly positive
 E: Mothers are group O with IgG anti-A/anti-B.
+W: IUT is rarely needed.
+W: Hydrops is rare.
+W: The mother is usually group O.
+W: DAT is weakly positive or negative.
 Q: What is the haemoglobin nadir of physiological anaemia in term infants?
 * About 11 g/dL at 8–12 weeks
 - About 6 g/dL at 2 weeks
@@ -155,6 +219,10 @@ Q: What is the haemoglobin nadir of physiological anaemia in term infants?
 - About 8 g/dL at 6 months
 - About 9 g/dL at 1 year
 E: Preterm infants under 1500 g fall to about 8 g/dL at 4–8 weeks.
+W: 6 g/dL is too low.
+W: 14 g/dL is too high.
+W: 6 months is too late.
+W: 1 year is too late.
 Q: What characterises the donor twin in twin-to-twin transfusion?
 * Anaemia, growth restriction and oligohydramnios
 - Polycythaemia and polyhydramnios
@@ -162,6 +230,10 @@ Q: What characterises the donor twin in twin-to-twin transfusion?
 - Macrosomia
 - Hyperbilirubinaemia from haemolysis
 E: The recipient is plethoric with polyhydramnios.
+W: Polycythaemia/polyhydramnios is the recipient.
+W: Hyperviscosity is the recipient.
+W: Macrosomia is unrelated.
+W: Haemolytic jaundice is not typical.
 Q: Which late complication requires Hb monitoring for weeks after HDFN treated with intrauterine transfusion?
 * Late hyporegenerative anaemia
 - Polycythaemia
@@ -169,6 +241,10 @@ Q: Which late complication requires Hb monitoring for weeks after HDFN treated w
 - Iron overload only
 - Neutrophilia
 E: Persistent maternal antibody and suppressed erythropoiesis are responsible.
+W: Polycythaemia is not the late problem.
+W: Thrombocytosis is not the problem.
+W: Iron overload is not the main issue.
+W: Neutrophilia is not the problem.
 Q: Which measure reduces anaemia of prematurity in infants not needing resuscitation?
 * Delayed cord clamping for 30–60 seconds
 - Early cord clamping
@@ -176,6 +252,10 @@ Q: Which measure reduces anaemia of prematurity in infants not needing resuscita
 - High-dose vitamin E
 - Splenectomy
 E: Limiting phlebotomy losses also helps.
+W: Early clamping worsens anaemia.
+W: Exchange is not prophylactic.
+W: Vitamin E is not effective.
+W: Splenectomy is irrelevant.
 Q: Which blood is used for exchange transfusion in anti-D HDFN?
 * Group O (or ABO compatible), D-negative, crossmatch-compatible with mother, irradiated
 - Group AB D-positive
@@ -183,6 +263,10 @@ Q: Which blood is used for exchange transfusion in anti-D HDFN?
 - Fresh whole blood from the father
 - Any group D-positive blood
 E: Units should also be Kell-negative, HbS-negative and CMV-safe.
+W: AB D-positive would be haemolysed.
+W: Mother's blood is not used.
+W: Father's blood is incompatible.
+W: D-positive blood would be haemolysed.
 Q: What is infantile pyknocytosis?
 * A transient neonatal haemolytic anaemia with distorted contracted cells resolving by 6 months
 - An inherited membrane disorder needing splenectomy
@@ -190,6 +274,10 @@ Q: What is infantile pyknocytosis?
 - A sign of iron overload
 - A permanent dyserythropoiesis
 E: It is a diagnosis of exclusion after G6PD, PK, infection and MAHA are ruled out.
+W: It is not inherited.
+W: It is not G6PD.
+W: It is not iron overload.
+W: It is not permanent.
 
 Q: A newborn is pale but well compensated, with microcytic hypochromic indices and hepatomegaly. What best explains this?
 * Chronic fetal blood loss (e.g., fetomaternal haemorrhage)
@@ -198,6 +286,10 @@ Q: A newborn is pale but well compensated, with microcytic hypochromic indices a
 - Twin–twin transfusion recipient
 - Weekly IV iron for 1 year
 E: Chronic loss is well compensated, causes iron deficiency (microcytosis) and can cause heart failure with hepatomegaly. Acute loss gives shock with normocytic indices.
+W: Acute haemorrhage is normocytic with shock.
+W: ABO HDFN causes jaundice.
+W: The recipient twin is polycythaemic.
+W: Delayed clamping causes polycythaemia, not microcytic anaemia.
 Q: How long should iron be given to an infant after chronic neonatal blood loss?
 * Ferrous sulfate 4–6 mg/kg/day of elemental iron for 3 months
 - 1 mg/kg/day for 2 weeks
@@ -205,6 +297,10 @@ Q: How long should iron be given to an infant after chronic neonatal blood loss?
 - No iron is needed if the Hb is above 10 g/dL
 - Maternal ferritin
 E: Lanzkowsky recommends 3 months of oral iron to replenish stores after chronic loss.
+W: 1 mg/kg for 2 weeks is insufficient.
+W: IV iron is unnecessary.
+W: Stores still need replenishing.
+W: Stopping at normal Hb leaves stores empty.
 Q: In fetal alloimmunisation, which measurement guides the timing of fetal blood sampling and intrauterine transfusion once titres are critical?
 * Middle cerebral artery peak systolic velocity (MCA-PSV)
 - Amniotic fluid bilirubin (ΔOD450) alone
@@ -212,6 +308,10 @@ Q: In fetal alloimmunisation, which measurement guides the timing of fetal blood
 - Umbilical artery Doppler
 - Phototherapy replaces IVIG in all cases
 E: A raised MCA-PSV indicates fetal anaemia. The decision about intrauterine transfusion should be made in a fetal medicine centre.
+W: ΔOD450 is older and less accurate.
+W: Maternal Hb is irrelevant.
+W: Umbilical Doppler assesses placental function.
+W: FHR monitoring is late and non-specific.
 Q: In erythroblastosis fetalis, what role does phototherapy play?
 * An adjunct; exchange transfusion is the main treatment when bilirubin exceeds nomogram limits
 - First-line treatment that usually avoids exchange
@@ -219,3 +319,7 @@ Q: In erythroblastosis fetalis, what role does phototherapy play?
 - Only used for ABO disease
 - It destroys vitamin C
 E: Hyperbilirubinaemia from brisk immune haemolysis often needs exchange. Phototherapy supports it.
+W: Phototherapy rarely avoids exchange in severe disease.
+W: It does not worsen haemolysis.
+W: It is not only for ABO.
+W: It does not replace exchange.
