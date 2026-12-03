@@ -1,0 +1,585 @@
+@F w-blood-mod
+F: ## Overview
+F: Blood components (whole blood from donors is separated into RBCs, plasma, cryoprecipitate and platelets; or collected by apheresis) can be further processed to reduce specific risks. The main modifications are leukoreduction, irradiation, washing, volume reduction, pathogen inactivation, CMV-safe products and antigen-matched units (Lanzkowsky ch. 35).
+F: ## Leukoreduction
+F: - Removes white cells by filtration (prestorage preferred). The unit must have under 5 × 10⁶ WBC (US) and keep 85% or more of the red cell mass. Europe uses under 1 × 10⁶.
+F: - Benefits:
+F: - Prevents or reduces febrile non-haemolytic transfusion reactions (fewer cytokines from leukocytes during storage).
+F: - Reduces HLA alloimmunisation (and so platelet refractoriness and HSCT graft rejection).
+F: - Reduces transmission of cell-associated viruses: CMV (leukoreduced is "CMV-safe", equivalent to seronegative for most patients), EBV, HTLV.
+F: - Reduces reperfusion injury and immunomodulation (TRIM), and possibly vCJD.
+F: - Indications: universal leukoreduction in many countries. Essential for oncology and HSCT patients, chronically transfused patients (thalassaemia, SCD), neonates, patients with previous FNHTR, and potential transplant candidates.
+F: - Doesn't prevent TA-GVHD (irradiation is needed) and can't be applied to granulocytes.
+F: ## Irradiation
+F: - Gamma (caesium, cobalt) or X-ray irradiation at 25–50 Gy (minimum 25 Gy at the centre of the bag) inactivates donor T lymphocytes (DNA cross-linking) so they can't proliferate. Prevents transfusion-associated GVHD (TA-GVHD), which is almost uniformly fatal (pancytopenia, rash, diarrhoea, hepatitis at 8–10 days).
+F: - Indications (Lanzkowsky):
+F: - Congenital immunodeficiency: SCID, DiGeorge or 22q11 with T-cell deficit, Wiskott–Aldrich.
+F: - Acquired immunodeficiency from oncological treatment or HSCT: allogeneic HSCT (from conditioning until at least 6–12 months, or as long as immunosuppressed or with GVHD); autologous HSCT (from collection to at least 3 months); Hodgkin lymphoma (all stages, lifelong in UK guidance); purine analogues (fludarabine, clofarabine, cladribine, bendamustine; lifelong or per guidance); ATG or alemtuzumab; CAR-T (from collection to 3 months).
+F: - Intensive chemotherapy for leukaemia and many oncology protocols (institutional).
+F: - Premature infants, intrauterine transfusions, exchange transfusions in neonates.
+F: - Directed donations from family members (HLA haplotype sharing).
+F: - HLA-matched or crossmatched platelets; granulocyte transfusions (always).
+F: - Downsides: red cell membrane damage with potassium leak and haemolysis. Irradiate close to transfusion; shelf life shortened to 14 (to 28) days after irradiation; hyperkalaemia risk in neonates with large-volume transfusion (use fresh, washed or irradiated within 24 hours).
+F: ## Washing
+F: - Removes plasma, plasma proteins (IgA), anticoagulant and additive solutions, potassium and cytokines; resuspends in saline. Open system, so shelf life is 24 hours for RBCs and 4 hours for platelets. Some platelet and red cell loss.
+F: - Indications:
+F: - Recurrent severe allergic or anaphylactic reactions not prevented by premedication.
+F: - IgA deficiency with anti-IgA antibodies (or use IgA-deficient donor products).
+F: - Haptoglobin deficiency with anti-haptoglobin.
+F: - Prevention of hyperkalaemia in neonates or large-volume transfusion (cardiac surgery, ECMO), especially with older irradiated units.
+F: - T-activation (necrotising enterocolitis, pneumococcal infection: anti-T in donor plasma).
+F: - Maternal platelets for NAIT (removes antibody).
+F: - Removing additives in neonates.
+F: ## Volume reduction
+F: Centrifuging platelets or RBCs to remove supernatant plasma, for neonates or children at risk of fluid overload (cardiac or renal failure). Also reduces ABO-incompatible plasma. A closed system keeps expiry.
+F: ## CMV-safe products
+F: Leukoreduced (CMV risk-reduced) or CMV-seronegative donors, for CMV-seronegative HSCT recipients, intrauterine transfusions, and neonates under 1,500 g (both may be used; Lanzkowsky). Don't delay transfusion if seronegative units aren't available; leukoreduced units are acceptable.
+F: ## Pathogen inactivation (pathogen reduction)
+F: - Amotosalen (psoralen) plus UVA light (INTERCEPT) for platelets and plasma; riboflavin plus UV (Mirasol); solvent–detergent plasma; amustaline for RBCs in development.
+F: - Inactivates bacteria, viruses (including emerging pathogens such as Zika and dengue), parasites (Babesia, malaria) and leukocytes (an alternative to irradiation for TA-GVHD prevention and bacterial culture).
+F: - Downsides: modest reduction in platelet increments, cost; doesn't inactivate spores or prions.
+F: ## Antigen-matched and special products
+F: - Extended phenotype-matched red cells (Rh C/c, E/e, K, ± Jk, Fy, S) for chronically transfused patients with SCD and thalassaemia, to prevent alloimmunisation (NHLBI recommendation).
+F: - Sickle-negative (HbS-negative) units for SCD and neonates.
+F: - HLA-matched or crossmatched platelets, and HPA-matched platelets for refractoriness or NAIT.
+F: - ABO-identical platelets and plasma.
+F: - Fresh red cells (under 5–7 days) for neonatal exchange or large-volume transfusion.
+F: - Aliquoting and sterile docking from one donor unit (reduces donor exposures in infants).
+F: - Single-unit RBC transfusion policy in older children (reduces use and alloimmunisation).
+F: - Cryopreserved rare red cells; IgA-deficient donor products.
+F: ## Clinical benefits summary
+F: Fewer febrile reactions and alloimmunisation (leukoreduction), prevention of TA-GVHD (irradiation), prevention of anaphylaxis and hyperkalaemia (washing), avoidance of fluid overload (volume reduction), reduced transmission of CMV and other pathogens (leukoreduction, CMV-negative, pathogen inactivation), and reduced alloimmunisation in chronic transfusion (phenotype matching).
+@F w-prbc
+F: ## Indications and thresholds
+F: - Purpose: increase oxygen-carrying capacity to improve end-organ oxygenation. Base the decision on clinical status (haemodynamic stability, symptoms, ongoing losses, marrow recovery expected) rather than Hb alone, and consider alternatives where feasible (Lanzkowsky).
+F: - Thresholds:
+F: - Haemodynamically stable children (including oncology and PICU; TRIPICU): Hb under 7 g/dL (restrictive strategy is as safe as liberal).
+F: - Haematology and oncology patients: typically Hb under 7–8 g/dL, or higher for symptoms (fatigue, tachycardia, dyspnoea, headache), active bleeding, sepsis or septic shock (early resuscitation), cyanotic heart disease, respiratory failure, and before RT (some protocols keep Hb over 10 for oxygenation, with limited evidence).
+F: - HSCT: Hb under 7–8.
+F: - Acute blood loss: about 15 mL/kg (25% of blood volume) with haemodynamic instability (Lanzkowsky); massive transfusion protocols.
+F: - Neonates: higher thresholds by age and respiratory support (TOP and ETTNO trials: restrictive is safe; e.g. 7–11 g/dL depending on age and support).
+F: - Chronic, well-compensated anaemia (iron deficiency, menorrhagia): avoid transfusion; use iron.
+F: - SCD: simple transfusion for symptomatic anaemia (Hb more than 2 g/dL below baseline), acute chest syndrome, splenic sequestration, aplastic crisis, pre-operatively (Hb 10). Exchange for stroke or severe ACS. Avoid post-transfusion Hb over 10–11 (hyperviscosity).
+F: - Thalassaemia: chronic transfusion to keep pre-transfusion Hb 9.5–10.5 g/dL.
+F: - Hyperleukocytosis: avoid RBC transfusion unless unstable (viscosity), then small aliquots.
+F: - Severe chronic anaemia (Hb under 5, e.g. leukaemia): transfuse slowly in small aliquots (e.g. 5 mL/kg over 4 hours, or a target rise to about 5 + 2), with diuretics as needed and monitoring for TACO (Lanzkowsky).
+F: ## Dose and administration
+F: - Volume (mL) = weight (kg) × desired Hb rise (g/dL) × 3 to 5 (factor depends on unit haematocrit: about 4 for additive-solution units). Typically 10–15 mL/kg raises Hb by 2–3 g/dL. Maximum single unit in larger children: 1 unit.
+F: - Rate: 2–5 mL/kg/hour (slower in cardiac failure); complete within 4 hours of leaving controlled storage.
+F: - Products: ABO and RhD compatible (group and screen; crossmatch, or electronic issue); leukoreduced; irradiated when indicated; CMV-safe; phenotype-matched for chronic transfusion; fresh for neonates and large volumes; aliquots from one unit for infants.
+F: - Use a standard 170–260 µm filter; separate line or only normal saline (no dextrose: haemolysis; no calcium-containing fluids: clotting); blood warmer for rapid or large volumes, or with cold agglutinins.
+F: - Bedside checks (two-person identity verification), monitoring of vital signs (baseline, 15 minutes, end), documentation.
+F: ## Complications
+F: - Acute (within 24 hours):
+F: - Acute haemolytic transfusion reaction (ABO incompatibility, clerical error): fever, chills, flank pain, hypotension, haemoglobinuria, DIC, AKI.
+F: - Febrile non-haemolytic reaction: cytokines from donor leukocytes; reduced by leukoreduction.
+F: - Allergic (urticaria) and anaphylaxis (IgA deficiency).
+F: - TRALI (donor anti-HLA or anti-HNA antibodies; within 6 hours; non-cardiogenic pulmonary oedema).
+F: - TACO (circulatory overload): hypertension, pulmonary oedema; responds to diuretics.
+F: - Transfusion-associated dyspnoea.
+F: - Bacterial contamination or sepsis (more common in platelets; Yersinia in RBCs).
+F: - Metabolic: hyperkalaemia (old or irradiated units, neonates), hypocalcaemia and citrate toxicity, hypothermia, acidosis or alkalosis (massive transfusion), hypoglycaemia after exchange, air embolism.
+F: - Delayed:
+F: - Delayed haemolytic transfusion reaction (3–14 days; anamnestic alloantibody: Kidd, Rh). Hyperhaemolysis in SCD.
+F: - Alloimmunisation (red cell antigens; HLA).
+F: - TA-GVHD (prevented by irradiation).
+F: - Post-transfusion purpura (anti-HPA-1a; rare).
+F: - Iron overload (chronic transfusion; liver, heart, endocrine; monitor ferritin, liver iron by MRI, cardiac T2*; chelation with deferasirox, deferoxamine, deferiprone).
+F: - Transfusion-transmitted infections: residual risk very low with NAT testing (HIV about 1 in 2 million, HBV, HCV, HTLV, syphilis, West Nile, Zika, Babesia, CMV, parvovirus B19, vCJD). Higher where testing is limited.
+F: - Transfusion-related immunomodulation (TRIM).
+F: ## Minimising transfusion
+F: Patient blood management (Lanzkowsky): restrictive thresholds, single-unit policies, minimising phlebotomy, treating iron deficiency (IV iron), antifibrinolytics, cell salvage. Blood avoidance strategies for Jehovah's Witnesses (recombinant factors, EPO, iron, minimising sampling, legal and ethical frameworks in children).
+@F w-tx-reactions
+F: ## General approach to any suspected reaction (Lanzkowsky Fig. 35.2)
+F: - Stop the transfusion immediately; keep the IV line open with normal saline (new tubing).
+F: - Assess ABC and vital signs; treat the emergency.
+F: - Check patient identity against the product label and paperwork at the bedside (clerical error).
+F: - Notify the blood bank and complete a transfusion reaction report.
+F: - Return the bag and administration set to the blood bank.
+F: - Send post-transfusion samples: repeat ABO/Rh typing and crossmatch, direct antiglobulin test (DAT), antibody screen; haemolysis markers (Hb, LDH, bilirubin, haptoglobin, plasma free Hb, urinalysis for haemoglobinuria); coagulation (DIC); renal function and electrolytes.
+F: - Blood cultures from the patient and the bag (Gram stain) if fever or hypotension.
+F: - Chest X-ray, BNP and blood gas for respiratory symptoms.
+F: - Report to haemovigilance.
+F: ## Acute haemolytic transfusion reaction (AHTR)
+F: - Within 24 hours (often minutes). Most often ABO incompatibility from clerical or identification error (IgM anti-A or anti-B, complement-mediated intravascular haemolysis). Also from incompatible plasma or platelets (group O plasma to A recipients).
+F: - Features: fever (rise of 1°C or more to 38°C or more), chills, anxiety, infusion-site pain, flank or back pain, chest pain, hypotension, shock, dyspnoea, haemoglobinuria (dark urine), oliguria and AKI, DIC with bleeding.
+F: - Management: stop the transfusion; aggressive IV fluids (crystalloids) to maintain urine output over 1 mL/kg/hour (diuretics after volume repletion); vasopressors; treat DIC (FFP, cryoprecipitate, platelets); dialysis for AKI; supportive ICU care. Mortality relates to volume transfused.
+F: - Prevention: two-person bedside checks, barcoding, patient wristbands, two samples for ABO confirmation.
+F: ## Delayed haemolytic transfusion reaction (DHTR)
+F: - 3–14 days (up to 28) after transfusion. An anamnestic IgG alloantibody (Kidd, Rh, Duffy, Kell) causes extravascular haemolysis.
+F: - Features: falling Hb, jaundice, fever, positive DAT, new alloantibody.
+F: - Usually mild and supportive. Antigen-negative units for future transfusion. Keep transfusion records (patients transfused at multiple centres; Lanzkowsky).
+F: - SCD hyperhaemolysis: the Hb falls below pre-transfusion level (bystander destruction of the patient's own cells). Can mimic a pain crisis. Avoid further transfusion; give IVIG, steroids, eculizumab.
+F: ## Febrile non-haemolytic transfusion reaction (FNHTR)
+F: - The commonest reaction (especially platelets). Cytokines from donor leukocytes accumulate during storage, or recipient anti-HLA antibodies react with donor leukocytes.
+F: - Features: fever (1°C or more rise), chills, rigors, vomiting, headache, during or within 4 hours, without haemolysis.
+F: - A diagnosis of exclusion (rule out AHTR and sepsis).
+F: - Management: stop, evaluate, antipyretics (paracetamol). Mild reactions may restart with a new unit after evaluation, per local policy.
+F: - Prevention: prestorage leukoreduction; premedication with antipyretics (limited evidence); fresher platelets.
+F: ## Allergic reactions
+F: - IgE-mediated (type I) hypersensitivity to donor plasma proteins. Common (1–3%), especially with plasma and platelets.
+F: - Mild (urticaria, pruritus, flushing; isolated cutaneous): stop, give an antihistamine (diphenhydramine, cetirizine). The transfusion may resume slowly from the same unit if symptoms resolve.
+F: - Severe or anaphylaxis (angioedema, bronchospasm, stridor, hypotension): stop and don't restart; give IM adrenaline 0.01 mg/kg (1:1,000; max 0.5 mg), IV fluids, oxygen, salbutamol, H1/H2 antihistamines, steroids (late phase), airway support.
+F: - Causes of anaphylaxis: IgA deficiency with anti-IgA antibodies, haptoglobin deficiency, C4 deficiency.
+F: - Prevention: premedication (antihistamines, steroids) for recurrent reactions; washed or volume-reduced products; IgA-deficient donor products; plasma-reduced platelets in additive solution.
+F: ## Transfusion-related acute lung injury (TRALI)
+F: - Acute hypoxaemia (PaO₂/FiO₂ 300 or less, or SpO₂ under 90% on air) with bilateral pulmonary infiltrates within 6 hours of transfusion, without circulatory overload.
+F: - Mechanism: donor anti-HLA class I/II or anti-HNA antibodies (often from multiparous female donors) activate recipient neutrophils primed in the lung (two-hit model: sepsis, surgery, malignancy). Non-cardiogenic pulmonary oedema.
+F: - Features: dyspnoea, hypoxia, fever, hypotension (often), normal or low BNP and CVP, normal heart size.
+F: - Management: stop; supportive care with oxygen and mechanical ventilation (lung-protective); fluids or pressors for hypotension. Diuretics aren't helpful and may harm; steroids aren't proven. Most recover in 48–96 hours; mortality 5–10% (Lanzkowsky: patients who don't recover may die within 48–72 hours).
+F: - Prevention: male-only or never-pregnant female plasma donors; antibody screening of female apheresis donors; report so the implicated donor can be deferred.
+F: ## Transfusion-associated circulatory overload (TACO)
+F: - Volume overload in fluid-sensitive patients (infants, cardiac or renal disease, chronic severe anaemia, rapid or large-volume transfusion).
+F: - Within 12 hours: dyspnoea, orthopnoea, tachycardia, hypertension, raised JVP, pulmonary oedema, raised BNP. Responds to diuretics.
+F: - Management: stop or slow; sit up; oxygen; IV furosemide. Prevention: slow rates, small aliquots, diuretics between aliquots, assess fluid balance.
+F: - Transfusion-associated dyspnoea (TAD): a diagnosis of exclusion with milder respiratory symptoms; supportive.
+F: ## Septic (bacterial contamination) reactions
+F: - Platelets are most at risk (room-temperature storage): Gram-positive skin flora (S. epidermidis, S. aureus) and Gram-negative organisms. RBCs: Yersinia enterocolitica, Serratia, Pseudomonas (cold-tolerant), with endotoxin shock.
+F: - Features: high fever, rigors, hypotension, shock, DIC, during or soon after transfusion.
+F: - Management: stop; cultures from the patient and bag (Gram stain); broad-spectrum IV antibiotics (Gram-positive and Gram-negative cover); resuscitation; quarantine co-components.
+F: - Prevention: donor arm disinfection, diversion pouch, bacterial culture of platelets (large-volume delayed sampling), pathogen inactivation, visual inspection, time limits (FDA guidance).
+F: ## Transfusion-associated GVHD (TA-GVHD)
+F: - Donor T lymphocytes engraft in an immunocompromised (or HLA-haplotype-sharing, e.g. directed family donation) recipient.
+F: - 8–10 days (up to 30) after transfusion: fever, erythematous rash, diarrhoea, hepatitis, and marrow aplasia with pancytopenia. Mortality over 90%.
+F: - Diagnosis: skin biopsy, chimerism (donor lymphocytes).
+F: - Treatment: largely ineffective (immunosuppression; HSCT as salvage). So prevention is essential: irradiation (25 Gy) or pathogen inactivation of cellular products for at-risk recipients.
+F: ## Other reactions
+F: - Post-transfusion purpura: 5–10 days after transfusion; severe thrombocytopenia from anti-HPA-1a in HPA-1a-negative (usually multiparous) women. Treat with IVIG.
+F: - Hypotensive reactions (ACE inhibitors and bradykinin with negatively charged filters).
+F: - Metabolic (hyperkalaemia, hypocalcaemia from citrate, hypothermia), air embolism, iron overload, alloimmunisation, transfusion-transmitted infections.
+@F w-plt-refr
+F: ## Platelet products and dosing (Lanzkowsky)
+F: - Apheresis platelets (single donor) or pooled whole-blood-derived platelet concentrates (4–6 units pooled). Stored at 20–24°C with agitation for 5–7 days (bacterial risk).
+F: - Dose: 10–15 mL/kg in children (or 5–10 mL/kg in neonates), 1 apheresis unit or 4–6 pooled concentrates in adolescents and adults. Expected rise about 50 × 10⁹/L. Higher doses don't reduce bleeding (PLADO trial).
+F: - ABO-identical or compatible preferred (ABO-incompatible plasma can cause haemolysis; minor incompatibility with group O platelets in group A recipients: use low-titre or plasma-reduced units). RhD-negative recipients of RhD-positive platelets (girls) get anti-D (Rh immunoglobulin).
+F: - Irradiated and leukoreduced for oncology patients and HSCT recipients.
+F: ## Transfusion thresholds (paediatric haematology and oncology)
+F: - Prophylactic transfusion in hypoproliferative thrombocytopenia (chemotherapy, HSCT): platelets under 10 × 10⁹/L. ASH/ASPHO Choosing Wisely: don't transfuse above this when asymptomatic. TOPPS supports prophylaxis versus no prophylaxis in leukaemia.
+F: - Under 20 × 10⁹/L: fever or sepsis, mucositis, rapidly falling count, hyperleukocytosis, coagulopathy, APL (higher: 30–50), minor bleeding, before some procedures (bone marrow biopsy doesn't need a threshold).
+F: - Under 50 × 10⁹/L: lumbar puncture (some accept 20–30 for routine IT in stable ALL patients), central line insertion or removal, endoscopy with biopsy, major surgery, significant bleeding, DIC with bleeding, epidural; brain tumour patients.
+F: - Under 75–100 × 10⁹/L: neurosurgery, ophthalmic surgery, CNS or intracranial bleeding, severe trauma, massive haemorrhage.
+F: - Neonates: under 25 × 10⁹/L prophylaxis in preterm infants (PlaNeT-2: lower threshold is safer); under 50 for procedures or bleeding; ECMO under 80–100 (Lanzkowsky's ranges).
+F: - Contraindicated or relatively contraindicated: TTP, HIT (unless life-threatening bleeding), ITP (only for life-threatening bleeding, with IVIG and steroids).
+F: ## Platelet refractoriness: definition
+F: - Repeated failure to achieve the expected rise after platelet transfusions.
+F: - Corrected count increment (CCI) = (post-transfusion count − pre-transfusion count, per µL) × BSA (m²) ÷ number of platelets transfused (× 10¹¹).
+F: - Refractoriness: 1-hour (10–60 minutes) CCI under 5,000–7,500 on 2 or more consecutive transfusions (Lanzkowsky: under 7,500), or 24-hour CCI under 4,500.
+F: - Alternative: percentage platelet recovery under 20–30% at 1 hour.
+F: - A poor 1-hour increment suggests immune causes; a good 1-hour increment with poor 24-hour survival suggests non-immune consumption.
+F: ## Causes
+F: - Non-immune (about 80%; most common): fever, sepsis or infection, DIC, splenomegaly (hypersplenism, sequestration), active bleeding, drugs (amphotericin B, vancomycin, heparin, ciprofloxacin, co-trimoxazole), SOS/VOD, GVHD, TA-TMA, HLH, ATG, poor product quality (older platelets, ABO-incompatible).
+F: - Immune (about 20%):
+F: - HLA class I antibodies (the commonest: alloimmunisation from previous transfusions, pregnancy, transplant; reduced by leukoreduction).
+F: - Human platelet antigen (HPA) antibodies (HPA-1a, HPA-5b).
+F: - ABO incompatibility (high-titre isohaemagglutinins).
+F: - Drug-dependent antibodies, autoantibodies (ITP-like).
+F: ## Investigation
+F: Calculate CCI at 1 hour and 24 hours; look for non-immune causes (fever, splenomegaly, bleeding, DIC, drugs); test for HLA class I antibodies (panel-reactive antibody, single-antigen bead assay) and HPA antibodies; HLA-type the patient (class I A and B).
+F: ## Management
+F: - Treat and minimise non-immune causes: control infection, fever, bleeding and DIC; review drugs; splenectomy in hypersplenism (rarely).
+F: - Use fresh (under 48–72 hours), ABO-identical platelets.
+F: - Immune refractoriness:
+F: - HLA-matched platelets (donor matched for class I A and B) from a registry of HLA-typed donors.
+F: - Antibody-specificity prediction (choose donors lacking the antigens the patient has antibodies against).
+F: - Crossmatch-compatible platelets (platelet crossmatching).
+F: - HPA-matched platelets for HPA antibodies.
+F: - Irradiate matched platelets (HLA-matched donors risk TA-GVHD).
+F: - Adjuncts: IVIG (limited, transient); antifibrinolytics (tranexamic acid, aminocaproic acid) for mucosal bleeding; steroids or IVIG in some (Lanzkowsky refers to platelet chapter); rituximab or plasma exchange for refractory alloimmunisation (case reports); recombinant factor VIIa for life-threatening bleeding; TPO receptor agonists (romiplostim, eltrombopag) to reduce transfusion needs.
+F: - Avoid futile prophylactic transfusions in refractory patients without bleeding; transfuse for bleeding or before procedures, or with small, frequent doses or continuous infusion during bleeding.
+F: - Hormonal suppression of menses (norethisterone, GnRH analogue) in adolescent girls.
+F: - Prevention: leukoreduction of all cellular products (TRAP trial: reduced HLA alloimmunisation from 13% to 3%), minimising transfusions, pathogen reduction (similar alloimmunisation).
+@F w-gcsf
+F: ## Haematopoietic growth factors
+F: - G-CSF (filgrastim, lenograstim; biosimilars): stimulates proliferation, differentiation and function of neutrophil precursors; mobilises CD34+ stem cells. Pegfilgrastim (PEGylated, long-acting, cleared by neutrophil-mediated mechanisms) and lipegfilgrastim.
+F: - GM-CSF (sargramostim, molgramostim): neutrophils, monocytes, eosinophils; used historically and with dinutuximab in neuroblastoma (immune effector enhancement).
+F: - Erythropoiesis-stimulating agents (EPO, darbepoetin), TPO receptor agonists (romiplostim, eltrombopag), IL-11 (oprelvekin; obsolete).
+F: ## Dosing (Lanzkowsky)
+F: - Filgrastim 5 µg/kg/day SC or IV (max 480 µg), starting 24–72 hours after chemotherapy, until ANC recovery (e.g. ANC over 1–2 × 10⁹/L after the nadir, or over 5 × 10⁹/L once). Higher doses (10 µg/kg) don't help for neutropenia.
+F: - Pegfilgrastim 0.1 mg/kg (100 µg/kg; max 6 mg) once per cycle, given 24 hours or more after chemotherapy (not within 14 days before the next cycle; not with weekly chemotherapy).
+F: - Stem cell mobilisation: G-CSF 10 µg/kg/day (± plerixafor).
+F: ## Indications (ASCO/IDSA/paediatric guidelines; Lanzkowsky)
+F: - Primary prophylaxis: chemotherapy regimens with FN risk of 20% or more (dose-dense or intensive sarcoma regimens: Ewing VDC/IE every 2 weeks, RMS high risk, neuroblastoma induction, osteosarcoma MAP in some, Burkitt, NHL, relapse regimens). Also to maintain dose intensity or density where it improves outcome (interval-compressed Ewing). Not routinely in ALL induction or AML (no survival benefit).
+F: - Secondary prophylaxis: after a prior episode of FN or neutropenic infection, or delay or dose reduction of chemotherapy that could compromise outcome (Lanzkowsky).
+F: - Treatment of established FN: not routine; consider in high-risk patients (septic shock, pneumonia, invasive fungal infection, expected prolonged profound neutropenia, multi-organ failure). Doesn't reduce mortality but shortens neutropenia and admission (limited paediatric data, per Lanzkowsky).
+F: - HSCT: after autologous HSCT to accelerate engraftment; after allogeneic HSCT (less established; mixed data on GVHD); poor graft function; donor PBSC mobilisation; autologous mobilisation (with chemotherapy).
+F: - Severe congenital neutropenia (ELANE, HAX1), cyclic neutropenia, idiopathic and autoimmune neutropenia with infections, glycogen storage disease Ib, WHIM syndrome (plerixafor).
+F: - Drug-induced neutropenia (ganciclovir, co-trimoxazole, clozapine).
+F: - Granulocyte donor stimulation (with dexamethasone) for granulocyte transfusions.
+F: - Aplastic anaemia: not routinely (only for severe infection).
+F: ## Cautions and when not to use
+F: - Afebrile neutropenia: not routinely.
+F: - Uncomplicated established FN: no benefit.
+F: - Concurrent chemoradiotherapy involving the mediastinum or chest: avoid (more myelosuppression and pulmonary complications).
+F: - AML: generally avoided outside specific indications (concerns about stimulating leukaemic blasts, which haven't been proven; no survival benefit). GM-CSF and G-CSF priming studies. In APL, can worsen differentiation syndrome.
+F: - JMML (hypersensitivity to GM-CSF), sickle cell disease (vaso-occlusive crises and deaths; avoid in donors with SCD).
+F: - Leukocytosis over 50–100 × 10⁹/L: stop.
+F: ## Side effects
+F: - Bone pain (common; 10–30%; give paracetamol or NSAIDs, antihistamine loratadine).
+F: - Injection-site reactions, fever, headache, fatigue.
+F: - Splenomegaly, and rarely splenic rupture (left upper quadrant or shoulder-tip pain).
+F: - Leukocytosis.
+F: - Capillary leak syndrome, ARDS (especially with recovery and pneumonia).
+F: - Sweet syndrome (neutrophilic dermatosis), cutaneous vasculitis, glomerulonephritis.
+F: - Allergic reactions (rare), aortitis, sickle crisis in SCD.
+F: - Hyperuricaemia, raised LDH and ALP (bone marrow expansion), transient thrombocytopenia.
+F: - Long-term use in SCN: MDS/AML (especially with CSF3R and RUNX1 mutations; high doses) and osteoporosis.
+F: - Possible small increased risk of t-MDS/AML with G-CSF plus chemotherapy (confounded by dose intensity).
+F: - PET uptake in marrow and spleen (false positive).
+F: ## Other growth factors
+F: - EPO and darbepoetin: reduce transfusions in chemotherapy-induced anaemia (adults); paediatric data limited; safety concerns in adults (thrombosis, tumour progression in some cancers, mortality). Not routinely used in paediatric oncology. Used in CKD and prematurity, and in families declining transfusion.
+F: - TPO receptor agonists: romiplostim, eltrombopag, avatrombopag for ITP, aplastic anaemia (eltrombopag with immunosuppressive therapy), poor graft function, chemotherapy-induced thrombocytopenia (trials).
+F: - GM-CSF: with dinutuximab in neuroblastoma (ANBL0032); historical use.
+F: - Plerixafor (CXCR4 antagonist): stem cell mobilisation (off-label in children; 0.24 mg/kg; Lanzkowsky).
+F: - Palifermin (KGF): prevents mucositis in TBI-based HSCT (adults).
+@F w-cinv
+F: ## Pathophysiology
+F: Nausea is mediated through the autonomic nervous system. Vomiting is coordinated by the vomiting (emetic) centre in the nucleus tractus solitarius (NTS) and dorsal motor nucleus of the vagus in the medulla, which integrates afferent inputs (Lanzkowsky):
+F: - Peripheral pathway (acute CINV): chemotherapy damages gut enterochromaffin cells, which release serotonin (5-HT). 5-HT binds 5-HT3 receptors on vagal afferents, which project to the NTS and chemoreceptor trigger zone (CTZ, area postrema).
+F: - Central pathway (delayed CINV): substance P acting on neurokinin-1 (NK1) receptors in the area postrema and NTS; also dopamine (D2) receptors in the CTZ; cannabinoid (CB1), histamine (H1), muscarinic (M1), and GABA receptors.
+F: - The CTZ (area postrema, outside the blood–brain barrier) detects emetogenic substances in blood and CSF.
+F: - Cortical and limbic inputs (anxiety, conditioned responses: anticipatory CINV), vestibular inputs (H1, M1: motion), and gut stretch or obstruction.
+F: ## Classification by timing (Lanzkowsky)
+F: - Acute: within 24 hours of chemotherapy (peaks at 5–6 hours); mainly 5-HT3-mediated.
+F: - Delayed: 24 hours to about 7 days after (cisplatin, cyclophosphamide, carboplatin, anthracyclines); mainly substance P/NK1.
+F: - Anticipatory: before chemotherapy, triggered by sights, smells or tastes after previous poorly controlled CINV (classical conditioning).
+F: - Breakthrough: despite optimal prophylaxis.
+F: - Refractory: not responding to multiple antiemetics, or recurring in subsequent cycles despite prophylaxis.
+F: - Patient risk factors: older children and adolescents, female sex, prior CINV, anxiety, motion sickness, history of pregnancy-related nausea; lower risk with high alcohol intake (adults).
+F: ## Emetogenicity of chemotherapy (POGO classification; Lanzkowsky Table 32.4)
+F: The regimen's emetogenicity is set by its most emetogenic agent (Lanzkowsky).
+F: - High (over 90% vomit without prophylaxis): cisplatin (any dose), carboplatin, cyclophosphamide 1 g/m² or more, ifosfamide (in children over 3 g/m²), high-dose cytarabine (3 g/m²), dactinomycin, combined anthracycline plus cyclophosphamide (AC), methotrexate 12 g/m² or more, busulfan or melphalan (high dose), carmustine, dacarbazine, procarbazine (oral), irinotecan with temozolomide (some classify as moderate to high).
+F: - Moderate (30–90%): cyclophosphamide under 1 g/m², doxorubicin, daunorubicin, idarubicin, cytarabine 75 mg/m² to under 3 g/m², intrathecal triple therapy, methotrexate 250 mg/m² to under 12 g/m², irinotecan, oxaliplatin, ifosfamide under 3 g/m², temozolomide, imatinib (oral), arsenic trioxide.
+F: - Low (10–30%): etoposide, 5-FU, gemcitabine, mitoxantrone, low-dose MTX, topotecan, vinorelbine, paclitaxel, docetaxel, asparaginase (some), thiotepa.
+F: - Minimal (under 10%): vincristine, vinblastine, bleomycin, asparaginase, fludarabine, 6-MP and 6-TG, hydroxyurea, low-dose oral MTX, dexamethasone, rituximab.
+F: ## Antiemetic agents (Lanzkowsky)
+F: - 5-HT3 antagonists: ondansetron 0.15 mg/kg every 8 hours (max 8 mg), or a single daily dose of 0.45 mg/kg (max 32 mg in older guidance; QT concerns with high single doses); granisetron 40 µg/kg IV or orally daily; palonosetron 0.02 mg/kg (max 1.5 mg; 5–10 times longer half-life, higher affinity; effective for delayed CINV). Side effects: constipation, headache, QT prolongation.
+F: - NK1 antagonists: aprepitant (oral; 125 mg day 1 then 80 mg days 2–3 for age 12 and over; weight-based 3 mg/kg then 2 mg/kg for younger children from 6 months), fosaprepitant (IV prodrug), rolapitant. Moderate CYP3A4 inhibition, so interactions with dexamethasone (halve the dose), ifosfamide (encephalopathy risk), vincristine, etoposide, cyclophosphamide.
+F: - Corticosteroids (dexamethasone): potent adjunct. Avoid in CNS tumours (they may reduce chemotherapy entry by restoring the blood–brain barrier; Lanzkowsky), and in protocols where steroids are therapeutic (ALL) or contraindicated (some). Halve the dose with aprepitant.
+F: - Olanzapine (atypical antipsychotic; 5-HT2, 5-HT3, D2, H1 antagonism): 0.1–0.14 mg/kg (max 5–10 mg) nightly. Prophylaxis in highly emetogenic chemotherapy when dexamethasone can't be used, and for breakthrough or refractory CINV (Lanzkowsky: consider in refractory). Sedation.
+F: - Dopamine antagonists (metoclopramide, prochlorperazine, chlorpromazine): replaced as first line by 5-HT3 antagonists. Extrapyramidal reactions in children (give diphenhydramine). Chlorpromazine for breakthrough.
+F: - Cannabinoids (dronabinol, nabilone): approved for refractory CINV; CB1-mediated; dysphoria, sedation.
+F: - Benzodiazepines (lorazepam): anticipatory nausea, anxiety, adjunct. Anticholinergics (scopolamine), antihistamines (diphenhydramine).
+F: ## Prophylaxis (POGO 2022 focused update, MASCC/ESMO)
+F: - Highly emetogenic: 5-HT3 antagonist (palonosetron preferred, or granisetron or ondansetron) plus NK1 antagonist (aprepitant or fosaprepitant) plus dexamethasone. If dexamethasone isn't allowed: 5-HT3 antagonist plus aprepitant plus olanzapine (or another breakthrough agent; Lanzkowsky).
+F: - Moderate: 5-HT3 antagonist plus dexamethasone. If dexamethasone isn't allowed: 5-HT3 antagonist plus aprepitant (Lanzkowsky) or olanzapine.
+F: - Low: 5-HT3 antagonist alone (ondansetron or granisetron).
+F: - Minimal: no routine prophylaxis.
+F: - Delayed CINV (high emetogenicity): aprepitant days 2–3 ± dexamethasone, olanzapine.
+F: - Multi-day chemotherapy: daily prophylaxis appropriate to each day's emetogenicity, plus 2 days after.
+F: - Radiation-induced nausea and vomiting (TBI, CSI, abdominal fields): 5-HT3 antagonists ± dexamethasone (Lanzkowsky: per chemotherapy schedule unless RT risk is higher).
+F: ## Breakthrough, refractory and anticipatory CINV
+F: - Breakthrough: add an agent from a different class (olanzapine preferred, metoclopramide, chlorpromazine, lorazepam, dexamethasone if not given); round-the-clock dosing; IV route; correct dehydration and electrolytes. Exclude other causes: bowel obstruction, constipation, raised ICP, hypercalcaemia, opioids, infection, gastritis, vestibular causes, pancreatitis, typhlitis.
+F: - Refractory: escalate next cycle's prophylaxis (add NK1 antagonist or olanzapine; switch 5-HT3 antagonist to palonosetron).
+F: - Anticipatory: optimise acute and delayed control from the first cycle (prevention is key); lorazepam before chemotherapy; behavioural therapy (systematic desensitisation, relaxation, hypnosis, guided imagery, distraction); acupressure or acupuncture.
+F: - Non-pharmacological: small frequent meals, avoiding triggers and odours, ginger (adjunct), acupressure bands, a calm environment.
+@F w-pain
+F: ## Background
+F: Pain in children with cancer is common, under-reported and often undertreated (Lanzkowsky). Causes: perception that pain is less severe than it is, assessment challenges (development, cognition), lack of access to specialists, fear of opioids. Effective pain control improves comfort, quality of life, adherence and possibly outcomes. Untreated pain in young children has short- and long-term physiological and behavioural consequences.
+F: ## Types of pain
+F: - By cause:
+F: - Disease-related: bone or marrow infiltration (leukaemia, neuroblastoma), tumour compression of nerves, viscera or the spinal cord, raised ICP, bone metastases.
+F: - Treatment-related: mucositis, vincristine neuropathy (jaw, leg, abdominal pain), post-surgical, phantom limb, radiation dermatitis or oesophagitis, steroid-induced avascular necrosis, G-CSF bone pain, pancreatitis, infections (perianal, typhlitis), PDPH.
+F: - Procedure-related: LP, bone marrow aspiration, venepuncture, port access, dressing changes.
+F: - Unrelated (common childhood pain).
+F: - By mechanism:
+F: - Nociceptive: somatic (bone, skin, muscle; well localised, aching or throbbing) or visceral (organ capsule stretch or obstruction; poorly localised, cramping, referred).
+F: - Neuropathic: burning, shooting, tingling, allodynia (vincristine, tumour invasion of the cord or nerve roots, post-amputation or limb-sparing surgery, chemotherapy, RT). Difficult to treat (Lanzkowsky).
+F: - Mixed.
+F: - By time course: acute (procedural, post-operative), chronic (over 3 months), breakthrough (transient flares over background pain), incident (movement-related), end-of-dose failure.
+F: - "Total pain" (Cicely Saunders): physical, psychological, social and spiritual components.
+F: ## Assessment (Lanzkowsky)
+F: - Assess regularly in every patient, in hospital and clinic, with a documented plan and follow-up. More often during interventions.
+F: - Age-appropriate tools:
+F: - Infants and non-verbal children: FLACC (face, legs, activity, cry, consolability); also CRIES and NIPS for neonates; r-FLACC for cognitive impairment. Infant pain assessment is especially difficult.
+F: - 3–7 years: Wong–Baker FACES or Faces Pain Scale–Revised.
+F: - 8 years and older: numerical rating scale (0–10), visual analogue scale.
+F: - Pain history: location, quality, intensity, timing, aggravating and relieving factors, impact on function, sleep and mood, response to prior analgesics; examination; underlying cause (imaging).
+F: ## WHO principles of pain management in children
+F: - "By the ladder": Lanzkowsky describes the classic WHO 1986 three-step ladder (step 1: non-opioid ± adjuvant; step 2: weak opioid such as codeine or tramadol; step 3: strong opioid), plus a step 4 of interventional or adjuvant modalities. WHO 2012 paediatric guidelines replaced this with a two-step approach:
+F: - Step 1 (mild pain): paracetamol (15 mg/kg every 4–6 hours; max 75 mg/kg/day) and/or ibuprofen (10 mg/kg every 6–8 hours; avoid in thrombocytopenia under 50, bleeding, renal impairment, with NSAID-sensitive asthma, or in neutropenia where fever masking matters).
+F: - Step 2 (moderate to severe pain): a strong opioid (morphine first line) at low dose, titrated.
+F: - Codeine isn't recommended: unpredictable CYP2D6 metabolism (poor metabolisers get no relief; ultra-rapid metabolisers risk respiratory depression and death). FDA contraindicates it under 12 years (Lanzkowsky). Tramadol is also not recommended in children under 12.
+F: - "By the clock": regular scheduled dosing, plus rescue doses for breakthrough pain.
+F: - "By the appropriate route": the simplest, most effective, least painful (oral preferred; avoid IM). IV, SC, transdermal, buccal, intranasal, PCA as needed.
+F: - "By the child": individualise dose by response; dose according to pain intensity, not staff perception (Lanzkowsky).
+F: ## Strong opioids
+F: - Morphine: oral 0.2–0.4 mg/kg every 4 hours (immediate release) or IV 0.05–0.1 mg/kg every 2–4 hours; infusion 10–40 µg/kg/hour; sustained-release preparations once stable. Rescue doses about 10% (5–15%) of the total daily dose. Titrate by 25–50% daily as needed; no ceiling dose.
+F: - Alternatives: hydromorphone, oxycodone, fentanyl (IV, intranasal, transdermal patch for stable chronic pain; not opioid-naive), methadone (long half-life, NMDA antagonism; neuropathic pain; QT; specialist use).
+F: - Patient-controlled analgesia (PCA): basal rate (based on the previous 24-hour opioid requirement; Lanzkowsky) plus patient-demand boluses with a 10-minute lockout. Nurse- or parent-controlled (authorised agent) analgesia for young or developmentally delayed children.
+F: - Opioid rotation for tolerance, intolerable side effects or dose escalation (equianalgesic conversion, reduced by 25–50% for incomplete cross-tolerance).
+F: - Side effects and management:
+F: - Constipation (universal): prophylactic laxatives (senna plus PEG); methylnaltrexone for refractory cases.
+F: - Nausea and vomiting: antiemetics.
+F: - Pruritus: antihistamines, low-dose naloxone infusion, nalbuphine.
+F: - Sedation (tolerance develops), urinary retention, myoclonus, hyperalgesia.
+F: - Respiratory depression: naloxone 1–10 µg/kg titrated (avoid precipitating severe pain or withdrawal).
+F: - Tolerance and physical dependence: wean gradually (10–20% per day) after more than 5–7 days.
+F: - Addiction is rare and shouldn't limit appropriate use.
+F: ## Adjuvant analgesics and interventional therapies (Lanzkowsky step 4)
+F: - Neuropathic pain: gabapentin (titrate from 5 mg/kg/day to 30–60 mg/kg/day), pregabalin, tricyclic antidepressants (amitriptyline 0.1–0.5 mg/kg at night), SNRIs (duloxetine), methadone, ketamine (NMDA antagonist; also reduces opioid tolerance and hyperalgesia), lidocaine (topical patches or IV). Paediatric evidence is limited (Lanzkowsky); involve a pain service.
+F: - Bone pain: NSAIDs (if counts allow), steroids, bisphosphonates, palliative RT (single fraction 8 Gy), radionuclides.
+F: - Corticosteroids: raised ICP, cord compression, liver capsule pain, nerve compression, bone pain.
+F: - Antispasmodics (hyoscine butylbromide) for colic; benzodiazepines for muscle spasm and anxiety; anxiolytics.
+F: - Regional anaesthesia (epidural or intrathecal infusions, peripheral nerve blocks, catheters) for severe localised pain. Neuroablation and neurostimulation: evidence lacking (Lanzkowsky).
+F: - Mucositis pain: topical agents, PCA morphine; photobiomodulation (low-level laser) for prevention.
+F: ## Procedural pain
+F: - Institutional guidelines (Lanzkowsky): combine pharmacological and non-pharmacological approaches.
+F: - Topical anaesthetics (EMLA, LMX4, needle-free lidocaine) before needle procedures; buffered lidocaine; vapocoolant sprays.
+F: - Sedation or general anaesthesia (propofol, midazolam, ketamine, nitrous oxide) for LP and BMA.
+F: - Sucrose and breastfeeding for infants.
+F: - Child life specialists, distraction, positioning ("comfort holds").
+F: ## Complementary and psychological approaches
+F: Cognitive-behavioural interventions, relaxation, guided imagery, hypnosis, distraction, music, massage, acupuncture, virtual reality, physiotherapy, heat or cold. Low risk; resources should be supported (Lanzkowsky).
+F: ## End-of-life pain
+F: Palliative care team; anticipatory prescribing; continuous SC or IV infusions; managing dyspnoea, anxiety and secretions; family support.
+@F w-infcontrol
+F: ## Importance
+F: Children with cancer are highly susceptible to healthcare-associated infections (HAIs): CLABSI, MDR bacteria, C. difficile, respiratory viruses, invasive moulds. HAIs increase mortality, treatment delays and costs. Infection prevention and control (IPC) is a cornerstone of supportive care. Lanzkowsky emphasises standardised CVC bundles, and avoiding exposure to young children who may be reservoirs of viral disease.
+F: ## Standard precautions (for all patients)
+F: - Hand hygiene (the single most effective measure):
+F: - WHO "5 moments": before touching a patient; before clean or aseptic procedures; after body fluid exposure risk; after touching a patient; after touching patient surroundings.
+F: - Alcohol-based hand rub (20–30 seconds) is preferred, unless hands are visibly soiled or after contact with C. difficile, norovirus or spores (use soap and water, 40–60 seconds).
+F: - Short nails, no artificial nails or jewellery, bare below the elbows.
+F: - Compliance audits and feedback; patient and family hand hygiene.
+F: - PPE (gloves, gowns, masks, eye protection) according to anticipated exposure.
+F: - Respiratory hygiene and cough etiquette; masks for symptomatic visitors and staff; exclude ill staff and visitors.
+F: - Safe injection practices, sharps safety, aseptic technique.
+F: - Environmental cleaning and disinfection (high-touch surfaces; sporicidal agents for C. difficile), equipment decontamination, linen and waste management.
+F: ## Transmission-based precautions
+F: - Contact: MRSA, VRE, ESBL and CRE, MDR Pseudomonas and Acinetobacter, C. difficile, rotavirus and norovirus, RSV (contact plus droplet), adenovirus, scabies, HSV and zoster (localised in immunocompromised: contact plus airborne). Single room or cohort; gown and gloves; dedicated equipment.
+F: - Droplet: influenza, pertussis, meningococcus, Mycoplasma, mumps, parainfluenza, rhinovirus. Surgical mask within 1–2 m; single room.
+F: - Airborne: TB, measles, varicella and disseminated zoster, SARS-CoV-2 (aerosol-generating procedures). Negative-pressure airborne infection isolation room; N95/FFP2 respirators; immune staff for varicella and measles.
+F: ## Protective environment (HSCT and prolonged neutropenia)
+F: - HEPA-filtered (99.97% at 0.3 µm), positive-pressure rooms with more than 12 air changes per hour; sealed rooms; protection from construction dust (Aspergillus spores; barriers and air sampling during construction).
+F: - No plants or flowers (fungi, Pseudomonas), no standing water, no carpets.
+F: - Water safety (Legionella, Pseudomonas, NTM): filters, avoid showers in some units.
+F: - Food safety (avoid unpasteurised products, raw meat or eggs, unwashed produce; a "neutropenic diet" isn't evidence-based, but safe food handling is).
+F: - Visitor screening (symptoms, recent exposures, vaccination); limit young children (Lanzkowsky).
+F: - Pets: avoid reptiles, birds and litter boxes.
+F: ## Device-associated prevention
+F: - CVC insertion and maintenance bundles: chlorhexidine skin antisepsis, maximal barriers, chlorhexidine dressings, scrubbing the hub, needleless connector care, minimal access, daily review of necessity, ethanol or antibiotic locks in selected patients, chlorhexidine bathing.
+F: - Urinary catheter and ventilator bundles.
+F: ## Surveillance and screening
+F: - Active surveillance cultures for MRSA, VRE, CRE and ESBL on admission (rectal and nasal swabs) and periodically in high-risk units; pre-emptive isolation; flag carriers.
+F: - HAI surveillance (CLABSI, C. difficile, MDR rates) with benchmarking and feedback.
+F: - Outbreak detection and investigation (molecular typing); cohorting of patients and staff during outbreaks.
+F: - Respiratory viral testing for symptomatic patients; seasonal precautions.
+F: ## Bacterial resistance: causes
+F: - Antibiotic overuse and misuse: broad-spectrum empirical therapy without de-escalation, prolonged courses, inappropriate prophylaxis (fluoroquinolones), sub-therapeutic dosing, poor adherence.
+F: - Transmission between patients via hands, equipment and environment (poor hand hygiene, overcrowding, understaffing).
+F: - Long hospital stays, ICU care, invasive devices.
+F: - Community and agricultural antibiotic use; over-the-counter antibiotics (LMICs).
+F: - Mechanisms: β-lactamases (ESBL, AmpC, carbapenemases: KPC, NDM, OXA-48), efflux pumps, porin loss, target modification (mecA in MRSA, vanA in VRE), horizontal gene transfer via plasmids.
+F: ## Antimicrobial stewardship
+F: - Restrict and pre-authorise broad-spectrum agents (carbapenems, colistin, novel β-lactamase inhibitors).
+F: - Prospective audit and feedback; institutional guidelines based on local antibiograms.
+F: - De-escalation based on cultures; IV-to-oral switch; shortest effective durations (stop empirical FN antibiotics when criteria are met).
+F: - Dose optimisation and TDM (vancomycin AUC, aminoglycosides); extended infusions.
+F: - Rapid diagnostics (PCR panels, MALDI-TOF) for early targeted therapy.
+F: - Antifungal stewardship (TDM, pre-emptive strategies).
+F: - Education and multidisciplinary teams (ID, pharmacy, microbiology, oncology).
+F: ## Vaccination and staff health
+F: Annual influenza vaccination for staff and family (strongly recommended), COVID-19, varicella and MMR immunity for staff; exclusion of ill staff; post-exposure prophylaxis (VZIG, acyclovir, IVIG for measles; oseltamivir; Lanzkowsky).
+F: ## Education and culture
+F: Staff training, parent and patient education (hand hygiene, line care, recognising fever), audits, a culture of safety, and adequate staffing and infrastructure (single rooms, sinks, hand-rub dispensers).
+@F w-cachexia
+F: ## Cancer cachexia and anorexia
+F: - Definition: a multifactorial syndrome of ongoing skeletal muscle loss (with or without fat loss) that conventional nutritional support can't fully reverse. It leads to progressive functional impairment. Driven by systemic inflammation (TNF-α, IL-1, IL-6, IFN-γ; tumour factors such as proteolysis-inducing factor and lipid-mobilising factor), metabolic changes (raised resting energy expenditure, insulin resistance, protein catabolism through the ubiquitin–proteasome system), and anorexia (hypothalamic effects).
+F: - Contributors in children: tumour (neuroblastoma, advanced disease), treatment (mucositis, CINV, dysgeusia, taste changes after RT, early satiety, diarrhoea, enteritis, GVHD), infections, pain, depression, steroids (paradoxical obesity), oral aversion.
+F: - Malnutrition (under- and overnutrition) correlates with more treatment toxicity, infections, delays and reduced survival (Lanzkowsky). Growth and development must be maintained during therapy.
+F: - Assessment (Lanzkowsky): from diagnosis and longitudinally. Weight, height or length, BMI, mid-upper arm circumference, triceps skinfold (better than weight in solid tumours with large masses), weight-for-height, % weight loss, growth velocity, dietary history; labs (liver and renal function, albumin, prealbumin, electrolytes, vitamins and micronutrients: vitamin D, zinc, iron); drug effects (hyperglycaemia from steroids or asparaginase; electrolyte wasting). Malnutrition screening tools (SCAN, STRONGkids).
+F: - Management:
+F: - Proactive dietitian involvement (Lanzkowsky: intervene before malnutrition develops); high-calorie, high-protein foods; small, frequent meals; nutritional supplements (Pediasure, Ensure, Boost).
+F: - Enteral nutrition first: nasogastric or gastrostomy tubes (PEG before intensive therapy in high-risk tumours such as head and neck or HSCT). Address family perceptions (tube feeding as "punishment"); post-pyloric tubes for persistent vomiting; head-of-bed elevation; prokinetics. Enteral feeding is safe and feasible even after HSCT.
+F: - Parenteral nutrition only when the GI tract can't be used (severe mucositis, GVHD, typhlitis, ileus); avoid if the gut is intact. Risks: CLABSI, cholestasis, metabolic complications.
+F: - Appetite stimulants: megestrol acetate (improves weight but causes adrenal suppression: monitor and give stress dosing; thrombosis), cyproheptadine (well tolerated in children), dronabinol, mirtazapine, corticosteroids (short-term, palliative), olanzapine.
+F: - Treat contributing symptoms: nausea, mucositis, constipation, pain, depression, dysgeusia (zinc).
+F: - Exercise (resistance training) to preserve muscle mass.
+F: - Emerging (adults): anamorelin (ghrelin agonist), ponsegromab (GDF-15 antibody).
+F: - Survivorship: risk of later obesity, metabolic syndrome and poor dietary habits (especially after cranial RT, steroids in ALL). Counsel on healthy nutrition and physical activity (Lanzkowsky).
+F: ## Constipation
+F: - Common in paediatric oncology.
+F: - Causes: vincristine (autonomic neuropathy: constipation, ileus; jaw and abdominal pain), opioids, 5-HT3 antagonists (ondansetron), immobility, dehydration, poor intake and low fibre, hypercalcaemia, hypokalaemia, hypothyroidism, spinal cord compression (neurogenic bowel), abdominal or pelvic tumours (mechanical obstruction), anticholinergics, iron.
+F: - Assessment: stool pattern (Bristol chart), abdominal examination, abdominal X-ray if obstruction is suspected; exclude cord compression or obstruction. Avoid rectal examination in neutropenia or thrombocytopenia.
+F: - Prevention: prophylactic laxatives with vincristine and opioids; hydration, mobility, dietary fibre.
+F: - Treatment:
+F: - Osmotic laxatives: polyethylene glycol (PEG 3350: first line), lactulose.
+F: - Stimulants: senna, bisacodyl (oral), sodium picosulfate.
+F: - Softeners: docusate.
+F: - Opioid-induced constipation: methylnaltrexone (SC; peripherally acting μ-antagonist), naloxegol.
+F: - Avoid enemas, suppositories and rectal manipulation in neutropenia or thrombocytopenia (infection, bleeding, fissures).
+F: - Severe vincristine ileus: hold or reduce vincristine; avoid azole interactions.
+F: - Complications: abdominal pain, anorexia, nausea, urinary retention, perianal fissures, infection, typhlitis risk.
+F: ## Cancer-related fatigue
+F: - The most common symptom in children with cancer: a distressing, persistent sense of tiredness not proportional to activity and not relieved by rest.
+F: - Causes: anaemia, deconditioning, sleep disturbance (steroids, hospital environment, pain), depression and anxiety, poor nutrition, hypothyroidism (after RT), adrenal insufficiency, infection, medications (opioids, antiemetics, antihistamines), cranial radiation (somnolence syndrome 4–8 weeks after cranial RT), electrolyte disturbances (hypokalaemia, hypomagnesaemia), cardiac or pulmonary dysfunction. Lanzkowsky notes RT-related fatigue is rarely reported in children (unlike adults).
+F: - Assessment: PedsQL Multidimensional Fatigue Scale, Childhood Fatigue Scale; screen for treatable causes (blood count, thyroid function, cortisol, electrolytes, depression screening, sleep history).
+F: - Management:
+F: - Treat reversible causes: transfusion or iron for anaemia, thyroxine, correct electrolytes, adjust medications.
+F: - Physical activity and exercise programmes (best evidence), physiotherapy.
+F: - Sleep hygiene (structured routines, reduce night-time interruptions, melatonin).
+F: - Energy conservation, school and activity scheduling.
+F: - Psychological interventions (CBT, mindfulness), treat depression.
+F: - Nutrition support.
+F: - Psychostimulants (methylphenidate) for selected adolescents or palliative care, and in neurocognitive late effects (attention).
+F: - Survivorship: persistent fatigue in survivors (cardiac, pulmonary, endocrine late effects).
+@F w-covid
+F: ## Epidemiology and risk
+F: - Most children with cancer and SARS-CoV-2 infection have mild or asymptomatic disease. Severe or critical disease occurs in about 10–20% (higher than in healthy children), with mortality about 3–4% in global registries (higher in LMICs).
+F: - Risk factors for severe disease: lymphopenia (ALC under 300), neutropenia, intensive chemotherapy (induction, AML, relapse), HSCT (especially within 1 year or with GVHD), CAR-T or anti-CD20 therapy, haematological malignancy, comorbidities (obesity, chronic lung disease), age 15–18, LMIC setting, co-infections.
+F: - Complications: pneumonia, ARDS, MIS-C (rare in immunocompromised patients), thrombosis, prolonged viral shedding (weeks to months; risk of viral evolution), long COVID, treatment delays affecting cancer outcomes.
+F: ## Diagnosis and testing
+F: - Test all febrile or symptomatic patients (Lanzkowsky: SARS-CoV-2 testing for all febrile patients); screen before admission, procedures and HSCT per local policy (now selective).
+F: - PCR (Ct values for infectivity), antigen tests; multiplex respiratory panels (co-infections: influenza, RSV).
+F: ## Febrile neutropenia with proven COVID-19
+F: - Treat as febrile neutropenia regardless of the COVID diagnosis: start standard empirical broad-spectrum antibiotics (anti-pseudomonal β-lactam) within 60 minutes, with blood cultures. Don't attribute fever solely to SARS-CoV-2, because bacterial co-infection or bacteraemia must be excluded.
+F: - Evaluate for co-infections (bacterial, fungal: COVID-associated aspergillosis and mucormycosis, especially with steroids), and assess severity (oxygen saturation, CXR or CT if respiratory symptoms).
+F: - Isolation: droplet and contact precautions (airborne for aerosol-generating procedures) in a single room; PPE (N95 for AGPs); cohort staff.
+F: - Antibiotic duration as standard FN pathways: stop when afebrile, cultures negative and counts recovering (low-risk patients may be managed as outpatients if stable, with COVID-specific monitoring).
+F: - Baseline investigations for symptomatic COVID (Lanzkowsky): blood count and differential, reticulocytes, renal function, D-dimer, CRP, fibrinogen, procalcitonin, ferritin; CXR; CT angiography if oxygen requirement exceeds 3 L/min or ventilation is needed (exclude PE).
+F: - VTE prophylaxis with LMWH in symptomatic SARS-CoV-2 infection (adolescents and hospitalised patients with additional risk factors; Lanzkowsky), balancing thrombocytopenia.
+F: ## Antiviral and immunomodulatory therapy (evolving)
+F: - Mild to moderate COVID in high-risk immunocompromised children:
+F: - Nirmatrelvir–ritonavir (Paxlovid; age 12 and over, 40 kg or more; within 5 days). Watch CYP3A4 interactions (vincristine, venetoclax, calcineurin inhibitors, dasatinib, azoles, steroids). Often unsuitable during chemotherapy.
+F: - Remdesivir (IV, 3 days for outpatients; 5–10 days inpatient; approved from 28 days old and 3 kg).
+F: - Molnupiravir (adults only).
+F: - Monoclonal antibodies (variant-dependent; most lost activity against Omicron subvariants). Pemivibart (2024) for pre-exposure prophylaxis in immunocompromised people aged 12 and over.
+F: - Convalescent plasma (high-titre) for B-cell-depleted patients (anti-CD20, CAR-T) with persistent infection.
+F: - Severe or critical disease: dexamethasone (if on oxygen), remdesivir, tocilizumab or baricitinib, supportive ICU care, prone positioning, anticoagulation.
+F: - Prolonged infection in B-cell-deficient patients: extended or combination antivirals.
+F: ## Chemotherapy modifications
+F: - Hold chemotherapy when infection is strongly suspected or confirmed (Lanzkowsky), except during ALL induction or HSCT conditioning, where delay risks outcome. Individualise based on disease, phase and severity.
+F: - Asymptomatic or mild cases: many centres continue essential chemotherapy (especially curative intensive phases), deferring non-urgent cycles for 10–14 days.
+F: - Resume after symptoms resolve and 72 hours after fever ends (Lanzkowsky), or after a negative test; repeat testing after 7 days for asymptomatic patients without positive contacts, to minimise holds.
+F: - Delay HSCT conditioning or cellular therapy until infection resolves (PCR negative or high Ct) where possible.
+F: - Avoid unnecessary delays, since cancer outcomes may suffer.
+F: ## Vaccination guidelines
+F: - mRNA COVID-19 vaccines (Pfizer–BioNTech, Moderna; updated formulations) are recommended for immunocompromised children aged 6 months and older (CDC, ASTCT, ASCO, COG). Inactivated vaccines (non-live) are safe during chemotherapy. Lanzkowsky: give annually during pandemic years to all immunocompromised patients based on age eligibility.
+F: - Immunocompromised patients need a primary series of 3 doses (additional primary dose), plus updated seasonal boosters (2 doses per season in some recommendations).
+F: - Timing: during chemotherapy, ideally in less intensive phases (maintenance) when the ALC is over 0.5–1 × 10⁹/L; response is reduced during intensive therapy or anti-CD20 or CD19 therapy.
+F: - After HSCT or CAR-T: revaccinate with a full series starting 3 months after HSCT or CAR-T (regardless of prior vaccination), even with GVHD.
+F: - Response is reduced with rituximab (within 6–12 months), blinatumomab and CAR-T (B-cell aplasia); T-cell responses may still protect. Consider antibody testing in research settings.
+F: - Household contacts and caregivers should be vaccinated ("cocooning"), and healthcare workers too.
+F: - Side effects: local reactions, fever (can mimic FN; evaluate as standard), rare myocarditis (adolescent males).
+F: - Pre-exposure prophylaxis with monoclonal antibodies for those unlikely to respond (variant-dependent).
+F: ## Infection prevention
+F: Masking during high transmission, hand hygiene, distancing, ventilation, visitor screening, testing of symptomatic staff and contacts.
+@F w-aiha
+F: ## Definition and classification
+F: Autoimmune haemolytic anaemia (AIHA) is immune-mediated destruction of red cells by autoantibodies, with or without complement, confirmed by a positive DAT. Incidence in children is about 0.2 per 100,000; often acute and post-infectious in young children, while chronic forms are more associated with underlying disorders. Lanzkowsky discusses extracorpuscular haemolytic anaemias in chapter 8.
+F: - Warm AIHA (about 60–90%): IgG (± C3d) antibodies maximally active at 37°C, often panreactive (Rh specificity); extravascular haemolysis by splenic macrophages (Fc receptors), with spherocytes.
+F: - Primary (idiopathic, often post-viral in young children).
+F: - Secondary: Evans syndrome (with ITP and/or neutropenia), SLE and autoimmune disease, primary immunodeficiencies (ALPS, CVID, CTLA4/LRBA, APDS, STAT3 gain-of-function), lymphoproliferative disorders (Hodgkin, NHL, CLL in adults), post-HSCT (common after allogeneic HSCT, often refractory), drugs (penicillins, ceftriaxone, fludarabine), Down syndrome.
+F: - Cold agglutinin disease (CAD; about 10%): IgM (anti-I/i) binds at low temperatures and fixes complement (C3d positive). Mostly extravascular (liver) with some intravascular haemolysis; acrocyanosis and Raynaud's. Secondary to Mycoplasma pneumoniae (anti-I) and EBV (anti-i), lymphoproliferative disease. Usually transient in children.
+F: - Paroxysmal cold haemoglobinuria (PCH; up to 30–40% of AIHA in young children): biphasic IgG Donath–Landsteiner antibody (anti-P) binds in the cold and fixes complement, then lyses cells on warming. Acute intravascular haemolysis with haemoglobinuria after viral infection (historically syphilis). DAT positive for C3 only. Self-limiting.
+F: - Mixed (warm plus cold) AIHA; DAT-negative AIHA (low-affinity IgG, IgA, or low-titre antibodies below detection; needs sensitive testing).
+F: - Drug-induced immune haemolysis.
+F: ## Clinical features
+F: Pallor, fatigue, jaundice, dark urine (haemoglobinuria in intravascular haemolysis), tachycardia, heart failure in severe anaemia, splenomegaly (warm), acrocyanosis (cold); features of the underlying disorder (lymphadenopathy, rash, arthritis, recurrent infections). Onset may be fulminant (PCH, warm AIHA in infants).
+F: ## Diagnosis
+F: - Anaemia (often severe, Hb under 6–7 g/dL) with reticulocytosis. Reticulocytopenia can occur early (in about 20%: antibodies against precursors, parvovirus B19), so don't exclude AIHA on that basis.
+F: - Blood film: spherocytes (warm), agglutination (cold), polychromasia, erythrophagocytosis (PCH), nucleated RBCs.
+F: - Haemolysis markers: raised unconjugated bilirubin and LDH, low or absent haptoglobin, haemoglobinaemia and haemoglobinuria (intravascular), urine haemosiderin (chronic).
+F: - DAT (direct Coombs): polyspecific, then monospecific (IgG versus C3d):
+F: - IgG ± C3: warm AIHA.
+F: - C3 only: CAD (cold agglutinin titre, thermal amplitude) or PCH (Donath–Landsteiner test).
+F: - DAT-negative AIHA: more sensitive methods (column agglutination, flow cytometry, eluate testing).
+F: - Eluate to characterise the antibody; antibody screen for alloantibodies (masked by autoantibody; adsorption techniques, important before transfusion); extended RBC phenotyping or genotyping before transfusion.
+F: - Underlying cause: ANA, dsDNA, complement (SLE); immunoglobulins; lymphocyte subsets and DNT cells (ALPS: CD3+ TCRαβ+ CD4−CD8− over 2.5%; FAS, vitamin B12, IL-10, sFASL); infection serology (Mycoplasma, EBV, CMV, parvovirus B19, HIV, hepatitis); imaging (lymphadenopathy, lymphoma); bone marrow if cytopenias or atypical; genetic testing for immune dysregulation in chronic or multilineage cytopenias (Evans).
+F: - Differential: hereditary spherocytosis (DAT negative, family history, EMA binding), G6PD deficiency, microangiopathic haemolytic anaemia (schistocytes: HUS, TTP), PNH (flow cytometry), drug-induced, transfusion reactions, infections (malaria).
+F: ## Management of warm AIHA
+F: - First line: corticosteroids. Prednisolone or prednisone 1–2 mg/kg/day (up to 4 mg/kg/day), or IV methylprednisolone 1–2 mg/kg every 6–8 hours, or pulses of 30 mg/kg/day (max 1 g) for 3 days in severe or fulminant cases. Response in 70–80% within 1–3 weeks. Taper slowly over 3–6 months after Hb stabilises over 10 g/dL (rapid taper causes relapse).
+F: - IVIG (1 g/kg/day for 2 days, or 2 g/kg): adjunct in severe cases (limited efficacy alone; about 40% response).
+F: - Rituximab (375 mg/m² weekly ×4): second line for steroid-refractory, steroid-dependent or relapsing AIHA (response about 70–80%). Increasingly first line with steroids in severe or secondary AIHA (Evans, ALPS-excluded). Monitor immunoglobulins and give IVIG replacement; check HBV.
+F: - Third line and steroid-sparing: mycophenolate mofetil (especially Evans or ALPS), sirolimus (ALPS, Evans: highly effective), azathioprine, cyclosporine, cyclophosphamide, bortezomib, abatacept (CTLA4/LRBA deficiency), JAK inhibitors (STAT3 gain-of-function), daratumumab (post-HSCT AIHA), alemtuzumab, fostamatinib (SYK; adults).
+F: - Splenectomy: rarely in children (sepsis risk; delay beyond 5–6 years; vaccinate; ineffective in IgM and complement-mediated disease). Response about 60–70% in warm AIHA.
+F: - Plasmapheresis for fulminant cases (limited, mainly IgM).
+F: - HSCT for refractory immune dysregulation syndromes.
+F: - Treat the underlying cause (lymphoma, SLE, infection; stop offending drugs).
+F: ## Cold AIHA and PCH
+F: - Keep the patient warm (environment, warmed IV fluids, blood warmers for transfusion and plasma exchange).
+F: - PCH: self-limiting (days to weeks); supportive care, transfusion if needed (P-antigen-negative blood is rarely needed or available). Steroids aren't usually effective, though sometimes used.
+F: - CAD: steroids are generally ineffective. Treat the cause (Mycoplasma: antibiotics, self-limited). Rituximab ± bendamustine (adult chronic CAD); complement inhibitors: sutimlimab (anti-C1s; FDA 2022 adults), eculizumab; bortezomib; plasmapheresis for acute severe cases.
+F: - Avoid splenectomy (ineffective).
+F: ## Transfusion in AIHA
+F: - Never withhold transfusion in life-threatening anaemia (Hb under 5–6 g/dL, cardiovascular instability, neurological symptoms, rapid fall), even though crossmatch-compatible blood may not be found.
+F: - Use the "least incompatible" units after excluding underlying alloantibodies (adsorption studies; urgent cases may proceed before full workup), phenotype- or genotype-matched (Rh, Kell, ± Kidd, Duffy, Ss) where possible.
+F: - Transfuse slowly in small aliquots (e.g. 5 mL/kg) with close monitoring for haemolytic reactions; consider steroids or IVIG cover. Use blood warmers for cold AIHA.
+F: - Aim to relieve symptoms rather than normalise Hb.
+F: ## Supportive care
+F: - Folic acid supplementation (increased erythropoiesis).
+F: - Thromboprophylaxis consideration (AIHA is prothrombotic, especially with antiphospholipid antibodies, splenectomy, or intravascular haemolysis in adolescents).
+F: - Monitor Hb, reticulocytes, bilirubin, LDH and DAT.
+F: - Steroid side effects (hyperglycaemia, hypertension, infection risk, bone health, PCP prophylaxis with prolonged steroids plus rituximab).
+F: - Hydration and renal protection in intravascular haemolysis.
+F: ## Prognosis
+F: Most acute childhood AIHA (post-infectious, especially under 2 years) resolves within 3–6 months. Chronic or relapsing AIHA (over 12 years, secondary, Evans syndrome) has more morbidity, and mortality about 4–10% (refractory cases, infections, underlying disease).
+@F w-late-general
+F: ## Background
+F: Over 80–85% of children with cancer now survive 5 years. There are over 500,000 childhood cancer survivors (SCC) in the US (Lanzkowsky). By age 45, St Jude LIFE showed a cumulative prevalence of any chronic health condition of 95% and of serious, disabling or life-threatening conditions of 80%. CCSS shows survivors have about 8-fold higher late mortality from recurrence, SMNs, cardiac and pulmonary disease. Late effects depend on the diagnosis and its site, treatment exposures (agent, cumulative dose, RT dose, field and volume, surgery, HSCT), age at treatment (younger is more vulnerable), sex, genetic predisposition (cancer syndromes, pharmacogenomics), and lifestyle and comorbidities.
+F: ## Models of follow-up (Lanzkowsky)
+F: Every centre treating children should have structured long-term follow-up. Models: specialised survivorship clinics (paediatric or lifelong), shared care with primary care, transition to adult survivor programmes, telehealth. Use a treatment summary and individualised survivorship care plan. Adherence to screening is often poor.
+F: ## Organ toxicities by exposure
+F: - Cardiovascular:
+F: - Anthracyclines (doxorubicin, daunorubicin, idarubicin, mitoxantrone; and epirubicin): dose-dependent cardiomyopathy and CHF (risk over 250 mg/m² doxorubicin equivalent; even lower doses carry risk), with higher risk in young children, females, chest RT, trisomy 21, genetic polymorphisms (CBR3, RARG, SLC28A3). Early (acute) or late (years) restrictive or dilated cardiomyopathy. The heart can't compensate for growth, pregnancy or exercise.
+F: - Chest, mediastinal, spinal or TBI RT: pericarditis, valvular disease, coronary artery disease, conduction abnormalities and arrhythmias (some need pacemakers), cardiomyopathy.
+F: - Cyclophosphamide (high dose): acute myocarditis or haemorrhagic myocardial necrosis.
+F: - Neck RT over 40 Gy: carotid artery disease (Doppler 10 years after; Lanzkowsky). Platinum: hypertension, dyslipidaemia. TKIs: QT.
+F: - Screening: echocardiogram (shortening fraction under 29%, or a 10-point absolute fall; LVEF under 50–55%; strain imaging) every 1–5 years by dose and RT (COG: every 2 years if doxorubicin over 250 mg/m² or RT 15 Gy or more, or combinations). ECG (QTc 0.45 s or more, AV block, ventricular ectopy) at baseline. Lipids and blood pressure.
+F: - Management: ACE inhibitors, β-blockers, diuretics, digoxin (Lanzkowsky); cardiology review before pregnancy or intense exercise; avoid smoking; weight and exercise.
+F: - Prevention: dexrazoxane (cardioprotection), liposomal formulations, dose limits, continuous infusion (no benefit in children).
+F: - Pulmonary:
+F: - Bleomycin (fibrosis in about 10% over 400 U cumulative dose, or lower in children; pneumonitis; worse with oxygen, RT, renal impairment, cisplatin, G-CSF).
+F: - Nitrosoureas (BCNU, CCNU): pulmonary fibrosis, delayed years later.
+F: - Busulfan, methotrexate (hypersensitivity pneumonitis), cyclophosphamide.
+F: - Chest RT (especially under 3 years: lung and chest wall growth effects; surfactant changes; fibrosis).
+F: - TBI, chronic GVHD (bronchiolitis obliterans), thoracic surgery.
+F: - Screening: PFTs (spirometry, DLCO) at the end of therapy and at entry to LTFU, then as indicated; CXR; avoid smoking; influenza and pneumococcal vaccination (Lanzkowsky).
+F: - Neurocognitive and CNS:
+F: - Cranial RT (over 18–20 Gy; younger age, especially under 3 at diagnosis; larger volume), IT and high-dose MTX, IT cytarabine, dexamethasone, combined modalities.
+F: - Effects: deficits in attention, processing speed, working memory, executive function, academic achievement (maths), IQ decline; leukoencephalopathy (white-matter changes; severe form with seizures, ataxia, dysphagia, spasticity), mineralising microangiopathy (calcification of basal ganglia), myelopathy, stroke, moyamoya, cavernomas, radiation necrosis, hearing loss, hydrocephalus, post-surgical deficits (posterior fossa syndrome).
+F: - Screening: neurocognitive evaluation at baseline, end of therapy and LTFU entry; MRI or CT as indicated; school support (IEP, Section 504 accommodations); stimulants (methylphenidate) for attention deficits; cognitive rehabilitation.
+F: - Endocrine (the most common late effect, especially after cranial RT, TBI, alkylators):
+F: - Hypothalamic–pituitary: GH deficiency (most sensitive: over 18 Gy), central precocious puberty (girls, low-dose cranial RT; treat with GnRH analogues ± GH), gonadotropin deficiency (over 30–40 Gy), TSH deficiency (central hypothyroidism), ACTH deficiency (over 30 Gy; replace hydrocortisone with stress dosing), hyperprolactinaemia, obesity (hypothalamic damage), DI after suprasellar surgery.
+F: - Thyroid: primary hypothyroidism after neck or spinal RT (over 10 Gy; MIBG therapy; TBI), compensated (raised TSH), nodules and secondary papillary thyroid cancer (thyroidectomy and RAI).
+F: - Gonadal (males): germ cells are sensitive to alkylators (cyclophosphamide-equivalent dose over 4 g/m²), testicular RT (over 1–2 Gy causes azoospermia), cisplatin; Leydig cells are more resistant (testosterone over 20 Gy). Raised FSH or LH means Leydig cell compromise. Semen analysis; testosterone replacement.
+F: - Gonadal (females): finite oocyte reserve, so alkylators, abdominal, pelvic or spinal RT and TBI cause acute ovarian failure (if under 1,000 oocytes remain) or premature menopause; AMH, FSH, LH and oestradiol; hormone replacement; uterine damage after pelvic RT (miscarriage, premature labour, fetal malposition).
+F: - Fertility preservation: sperm banking, oocyte or embryo cryopreservation, ovarian tissue cryopreservation (now standard, including prepubertal), testicular tissue cryopreservation (experimental), ovarian transposition, GnRH agonists (controversial).
+F: - Bone: low bone mineral density (steroids, MTX, cranial RT and GH deficiency, hypogonadism), osteonecrosis (dexamethasone in adolescents with ALL).
+F: - Metabolic syndrome, insulin resistance, diabetes (TBI, abdominal RT to the pancreas, asparaginase), obesity (cranial RT, ALL survivors), dyslipidaemia.
+F: - Musculoskeletal: growth impairment, scoliosis or kyphosis, muscle and soft-tissue hypoplasia, limb length discrepancy (RT), slipped capital femoral epiphysis, osteochondromas. Amputation or limb salvage (prosthesis infection or failure in up to 20%, multiple revisions; Lanzkowsky); osteonecrosis.
+F: - Renal and genitourinary:
+F: - Cisplatin (reduced GFR, magnesium wasting), ifosfamide (Fanconi syndrome, tubulopathy, rickets; cumulative dose over 60 g/m² is a risk), carboplatin, MTX, nephrectomy (protect a single kidney from trauma), renal RT 15 Gy or more (radiation nephritis, hypertension), nephrotic syndrome after 20–30 Gy.
+F: - Haemorrhagic cystitis and bladder fibrosis (cyclophosphamide, ifosfamide, pelvic RT), bladder cancer, neurogenic bladder (pelvic RMS RT, surgery).
+F: - Screening: blood pressure, creatinine, electrolytes (Mg, PO₄), urinalysis.
+F: - Hearing: cisplatin (dose-dependent, high-frequency sensorineural loss; younger age), carboplatin (high dose, myeloablative), cranial RT over 30–35 Gy (cochlea), aminoglycosides, loop diuretics. Sodium thiosulfate otoprotection (localised solid tumours). Audiology, hearing aids, cochlear implants, school support.
+F: - Eyes: cataracts (steroids, cranial or TBI RT over 10 Gy; busulfan), retinopathy, dry eye (lacrimal gland RT over 50 Gy), optic neuropathy, glaucoma and iris neovascularisation (over 50 Gy), orbital hypoplasia. Annual eye examination.
+F: - GI and hepatic: hepatic fibrosis or cirrhosis (MTX, actinomycin D, 6-MP or 6-TG, SOS), transfusion-related iron overload (ferritin) and hepatitis B or C; RT strictures, adhesions, bowel obstruction, enteritis, cholelithiasis; colorectal cancer after abdominal RT (colonoscopy from age 30 or 5 years after RT, every 5 years).
+F: - Dental and oral: microdontia, root agenesis, enamel hypoplasia, caries, xerostomia (head and neck RT, TBI under 6 years). Dental review every 6 months.
+F: - Skin: alopecia (RT over 30 Gy, permanent), dysplastic naevi, basal cell carcinoma, melanoma in RT fields; sunscreen.
+F: - Immune: delayed recovery; revaccination 3 months after chemotherapy (6 months after anti-B-cell therapy) and after HSCT (Lanzkowsky); functional asplenia after splenic RT or splenectomy (vaccines, penicillin prophylaxis).
+F: ## Second malignant neoplasms (SMNs)
+F: - Cumulative incidence 3–12% within 20 years. Survivors have 10–20 times the lifetime risk of age-matched controls (Lanzkowsky), and risk continues to rise with age. Highest risk: hereditary retinoblastoma, Hodgkin lymphoma (especially girls with chest RT), Ewing sarcoma, cancer predisposition syndromes (RB1, NF1, Li–Fraumeni, FAP, CMMRD).
+F: - Therapy-related myeloid neoplasms (t-MDS/AML):
+F: - Alkylating agents (cyclophosphamide, ifosfamide, melphalan, busulfan, nitrosoureas, procarbazine, mechlorethamine): latency 5–10 years; preceded by MDS; monosomy 5/del(5q), monosomy 7/del(7q), complex karyotype; dose-related.
+F: - Topoisomerase II inhibitors (epipodophyllotoxins: etoposide, teniposide; and, less often, anthracyclines and mitoxantrone): latency 1–3 years (peak 2–3; Lanzkowsky); no MDS phase; balanced translocations of 11q23 (KMT2A) from error-prone repair of DNA breaks, also 21q22 (RUNX1); incidence about 1–10%, dose- and schedule-dependent (weekly or twice-weekly schedules worse).
+F: - Anthracyclines also raise secondary breast cancer risk in women.
+F: - Prognosis of secondary leukaemia is poor (needs HSCT).
+F: - Radiation-induced solid tumours (latency 10–20 or more years; dose-dependent): bone sarcoma (osteosarcoma) and soft-tissue sarcoma (high dose); breast cancer (chest RT 10 Gy or more in females; about 30% by 50 years; risk comparable to BRCA carriers); thyroid cancer (low to moderate doses, younger age; papillary); CNS tumours (meningioma and glioma after cranial RT); skin cancers (basal cell carcinoma, melanoma); colorectal, gastric, lung and bladder cancers.
+F: - Other: lymphomas (EBV-PTLD after HSCT), MTX-related lymphoproliferative disease.
+F: - Screening (COG LTFU guidelines):
+F: - Annual blood count for those exposed to topoisomerase II inhibitors, anthracyclines or alkylators (for 10 years).
+F: - Annual dermatology (skin) review for those exposed to any RT.
+F: - Annual thyroid examination (ultrasound optional) after neck RT.
+F: - Breast MRI plus mammography annually from age 25 or 8 years after chest RT (10 Gy or more), whichever is later.
+F: - Colonoscopy every 5 years from age 30 after abdominal or pelvic RT (30 Gy or more).
+F: - Brain MRI is not routine; investigate symptoms.
+F: - Genetic counselling and testing for predisposition (Li–Fraumeni, RB1).
+F: ## Psychosocial and quality of life
+F: Anxiety, depression, PTSD and post-traumatic stress symptoms, fatigue, education and employment difficulties, insurance and healthcare access, social isolation, risky behaviours (smoking, alcohol, high-risk sexual behaviours; Lanzkowsky Table 33.2), body image, relationships, financial toxicity. Psychological support, school liaison and vocational counselling.
+F: ## Principles of care (COG Long-Term Follow-Up Guidelines, IGHG)
+F: - Risk-based screening derived from treatment exposures (treatment summary). Lanzkowsky Tables 33.3 and 33.4 list chemotherapy and radiation late effects with screening.
+F: - Annual history and examination; education about risks; health promotion (no smoking, healthy diet, exercise, sun protection, healthy weight, avoiding alcohol excess).
+F: - Prevention by reducing exposures in frontline therapy (risk-adapted reduction of RT and anthracyclines, protons, dexrazoxane), primary prevention (vaccination), and secondary prevention (early detection).
+F: - Transition from paediatric to adult care; empower survivors with knowledge of their history (survivorship passports).
+F: - Obesity prevention and physical activity (ALL survivors, especially after cranial RT, are less active and at higher cardiometabolic risk; Lanzkowsky).
