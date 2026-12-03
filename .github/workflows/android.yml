@@ -26,12 +26,16 @@ jobs:
       - id: sync
         run: (node prep-www.js && npx cap sync android) 2>&1 | tee -a $RUNNER_TEMP/log.txt
       - name: Decode signing key (if configured)
-        env: { KS: '${{ secrets.PASSONC_KEYSTORE_B64 }}' }
+        env: { KS: '${{ secrets.PASSONC_KEYSTORE_B64 }}', KP: '${{ secrets.PASSONC_KEY_PASSWORD }}' }
         run: |
-          if [ -n "$KS" ]; then echo "$KS" | base64 -d > $RUNNER_TEMP/passonc.jks; echo "PASSONC_KEYSTORE=$RUNNER_TEMP/passonc.jks" >> $GITHUB_ENV; fi
+          if [ -n "$KS" ]; then
+            printf '%s' "$KS" | tr -d '\r\n \t' | base64 -d > $RUNNER_TEMP/passonc.jks
+            P=$(printf '%s' "$KP" | tr -d '\r\n \t'); echo "::add-mask::$P"
+            echo "PASSONC_KEYSTORE=$RUNNER_TEMP/passonc.jks" >> $GITHUB_ENV; echo "PASSONC_KEY_PASSWORD=$P" >> $GITHUB_ENV
+            echo "password length ${#P}"
+          fi
       - id: gradle
         name: Build APK
-        env: { PASSONC_KEY_PASSWORD: '${{ secrets.PASSONC_KEY_PASSWORD }}' }
         run: |
           cd android && chmod +x gradlew
           if [ -n "$PASSONC_KEYSTORE" ]; then ./gradlew --no-daemon assembleRelease 2>&1 | tee -a $RUNNER_TEMP/log.txt; cp app/build/outputs/apk/release/app-release.apk ../PassOnc.apk
