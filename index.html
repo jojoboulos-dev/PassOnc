@@ -153,6 +153,17 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--bra
 @media (prefers-color-scheme:dark){:root{--bg:#0d1324;--surface:#151d33;--surface-2:#1d2742;--ink:#eef2ff;--muted:#9aa6c4;--line:#26304d;--brand:#f5b800;--brand-2:#8fb0ff;--accent:#f5b800}}
 html,body{overflow-x:hidden;max-width:100%}
 body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+body.reader header.top,body.reader .tabs{display:none}
+body.reader{padding-bottom:0}
+body.reader #app{padding-top:calc(14px + env(safe-area-inset-top,0px))}
+body.reader .actions{bottom:0}
+.reader-doc{font-size:17px;line-height:1.65}
+.reader-doc h1{font-size:22px;line-height:1.3;margin:6px 0 4px}
+.reader-doc .wfull{display:block}
+.reader-doc h4{margin:18px 0 6px}
+.reader-doc .meta{color:var(--muted,#667);font-size:13px;margin-bottom:14px}
+.reader-doc details.outline{margin:14px 0;border:1px solid var(--line,#dde);border-radius:12px;padding:8px 12px}
+.reader-doc details.outline summary{font-weight:600;cursor:pointer}
 body.insession{padding-bottom:0}
 h1,h2,h3{font-family:var(--font);letter-spacing:-.4px;font-weight:800}
 h1{font-size:26px;margin:20px 0 6px}h2{font-size:18px}
@@ -621,10 +632,10 @@ function written() {
       const ws = W.filter(w => w.group === g && (!f || (w.q + ' ' + w.o.join(' ')).toLowerCase().includes(f)));
       if (!ws.length) return '';
       return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${ws.filter(w => store.wdone[w.id]).length}/${ws.length} practised</span></summary>
-        ${ws.map(w => `<div class="wq ${store.wdone[w.id] ? 'done' : ''}" id="wq-${w.id}"><div class="wt">${esc(w.q)}</div>
+        ${ws.map(w => `<div class="wq ${store.wdone[w.id] ? 'done' : ''}" id="wq-${w.id}"><div class="wt" onclick="essay('${w.id}')" style="cursor:pointer">${esc(w.q)}</div>
           <div class="wm">${esc(w.marks)} marks · ${esc(w.seen)}</div>
           <div class="row"><button class="linkbtn" onclick="wToggle('${w.id}')">Show answer outline</button>
-          ${w.f && w.f.length ? `<button class="linkbtn" onclick="wFull('${w.id}')">Full solution</button>` : ''}
+          ${w.f && w.f.length ? `<button class="linkbtn" onclick="essay('${w.id}')">Full solution ⤢</button>` : ''}
           <label class="hint"><input type="checkbox" ${store.wdone[w.id] ? 'checked' : ''} onchange="wDone('${w.id}',this.checked)"> practised</label></div>
           <ul class="hidden" id="wo-${w.id}">${w.o.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
           ${w.f && w.f.length ? `<div class="wfull hidden" id="wf-${w.id}">${fullHtml(w.f)}${(BANK.figs || []).filter(f => (f.written || []).includes(w.id)).map(figHtml).join('')}</div>` : ''}</div>`).join('')}
@@ -792,7 +803,31 @@ function dailyTasks() {
   return tasks;
 }
 function dayTask(id) { dayRec().tasks[id] = 1; markStudied(); save(); }
-function openEssay(id) { written(); setTimeout(() => { const d = $('#wq-' + id); if (!d) return; d.closest('details').open = true; d.scrollIntoView({ block: 'center' }); }, 30); }
+function openEssay(id) { essay(id); }
+function essay(id) {
+  session = null; const W = BANK.written || [], w = W.find(x => x.id === id); if (!w) return written();
+  store.wdone = store.wdone || {};
+  const grp = W.filter(x => x.group === w.group), k = grp.indexOf(w), prev = grp[k - 1], next = grp[k + 1];
+  const figs = (BANK.figs || []).filter(f => (f.written || []).includes(w.id)).map(figHtml).join('');
+  const outline = `<ul>${w.o.map(o => `<li>${esc(o)}</li>`).join('')}</ul>`;
+  $('#app').innerHTML = `<article class="reader-doc">
+    <p class="qtopic">${esc(w.group)} · ${k + 1} of ${grp.length}</p>
+    <h1>${esc(w.q)}</h1>
+    <div class="meta">${esc(w.marks)} marks · ${esc(w.seen)}</div>
+    <label class="hint"><input type="checkbox" ${store.wdone[w.id] ? 'checked' : ''} onchange="(v=>{if(v)store.wdone['${w.id}']=Date.now();else delete store.wdone['${w.id}'];save()})(this.checked)"> Mark as practised</label>
+    ${w.f && w.f.length ? `<details class="outline"><summary>Answer outline (key points)</summary>${outline}</details><h2>Full model answer</h2><div class="wfull">${fullHtml(w.f)}</div>` : `<h2>Answer outline</h2>${outline}`}
+    ${figs}
+    <p class="hint" style="margin-top:18px">Study aid written for PassOnc; check details against Lanzkowsky, Pizzo and current protocols.</p>
+  </article>`;
+  setActions(`<button class="btn ghost" onclick="essayClose()">✕ Close</button>
+    <button class="btn ghost" ${prev ? `onclick="essay('${prev.id}')"` : 'disabled'}>‹ Prev</button>
+    <button class="btn full" ${next ? `onclick="essay('${next.id}')"` : 'disabled'}>Next essay ›</button>`);
+  document.body.classList.add('reader');
+  try { const de = document.documentElement; if (!IS_APP && !document.fullscreenElement && de.requestFullscreen && matchMedia('(max-width: 900px)').matches) de.requestFullscreen().catch(() => {}); } catch (e) {}
+  window.scrollTo(0, 0);
+}
+function essayClose() { if (!goBack()) written(); }
+
 function today() {
   session = null; const c = srsCounts(), rec = dayRec(), st = store.streak || { n: 0, best: 0, last: '' }, cf = cfg();
   const alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
@@ -895,12 +930,13 @@ document.addEventListener('keydown', e => {
 
 /* ===== Navigation: browser/Android back button, tab bar, header chips ===== */
 const NAV = []; let navIdx = -1, navLock = false;
-const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
+const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
 const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
 function chrome(name) {
   const inS = !!(session && !session.over);
+  if (name !== 'essay') { document.body.classList.remove('reader'); try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {} }
   document.body.classList.toggle('insession', inS);
-  const tabOf = { home: 'home', today: 'today', pick: (NAV[navIdx] || {}).args && NAV[navIdx].args[0] === 'study' ? 'more' : 'pick-quiz', written: 'written', more: 'more', about: 'more', collections: 'more', figList: 'more', showFig: 'more' }[name];
+  const tabOf = { home: 'home', today: 'today', pick: (NAV[navIdx] || {}).args && NAV[navIdx].args[0] === 'study' ? 'more' : 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', collections: 'more', figList: 'more', showFig: 'more' }[name];
   if (tabOf) document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === tabOf));
   try { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
     $('#streakChip').textContent = '🔥 ' + (alive ? st.n || 0 : 0); $('#dueChip').textContent = '📚 ' + (c.due + c.learn + c.newLeft); } catch (e) {}
