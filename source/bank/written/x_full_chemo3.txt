@@ -1,0 +1,173 @@
+@F w-asp
+F: ## Mechanism
+F: - L-asparaginase hydrolyses circulating L-asparagine to aspartic acid and ammonia, depleting serum (and CSF) asparagine.
+F: - Leukaemic lymphoblasts have low asparagine synthetase (ASNS) and depend on exogenous asparagine. Depletion inhibits protein synthesis, causing G1 arrest and apoptosis. Normal cells upregulate ASNS.
+F: - Glutaminase co-activity (higher in Erwinia) contributes to efficacy and toxicity (hyperammonaemia).
+F: - A key component of ALL therapy: intensified asparaginase improves outcome (DFCI, COG, Lanzkowsky: extra PEG-asparaginase improves T-ALL outcomes). Also used in NK/T-cell lymphoma, T-LBL, mixed-phenotype leukaemia and infant ALL. Resistance: upregulation of ASNS, antibodies.
+F: ## Preparations
+F: - Native E. coli L-asparaginase (Elspar, Asparaginase medac): short half-life (about 1.2 days), IM or IV, given frequently (3 times weekly). Highly immunogenic. Largely replaced in the US and many countries.
+F: - Pegaspargase (PEG-asparaginase, Oncaspar): E. coli enzyme conjugated to polyethylene glycol. Half-life about 5.5 days; dosing every 2 weeks (2,500 IU/m², or 1,000–1,250 IU/m² in some protocols); less immunogenic. Standard first line in COG and many protocols.
+F: - Calaspargase pegol (Asparlas): a more stable linker (succinimidyl carbonate); longer half-life (about 16 days); dosing every 3 weeks (2,500 U/m²; FDA 2018 for age 1 month to 21 years).
+F: - Erwinia chrysanthemi asparaginase (crisantaspase, Erwinase; and recombinant Erwinia, JZP-458/Rylaze, FDA 2021): for hypersensitivity or silent inactivation to E. coli-derived products. No cross-reactivity. Short half-life (about 0.65 days), so frequent dosing (Mon/Wed/Fri IM, 25 mg/m²; or every 48 hours; 6 doses replace each PEG dose).
+F: ## Monitoring asparaginase activity
+F: - Serum asparaginase activity (SAA): a nadir level of 0.1 IU/mL or more (7 days after PEG, 48 hours after Erwinia) indicates adequate asparagine depletion.
+F: - Detects silent inactivation (neutralising antibodies without clinical reaction: SAA under 0.1), which requires a switch to Erwinia.
+F: - Distinguishes true hypersensitivity (low or absent activity) from infusion reactions with preserved activity (continue with premedication: "allergy-like" reactions due to PEG or other components).
+F: - Therapeutic drug monitoring improves outcomes (NOPHO, DFCI).
+F: ## Toxicities
+F: - Hypersensitivity (the commonest): local reactions, urticaria, bronchospasm, anaphylaxis. 10–30% with native E. coli, under 10–15% with PEG (higher with IV, interruptions, re-exposure in delayed intensification). Management: stop the infusion, treat (adrenaline for anaphylaxis), check SAA, switch to Erwinia. Premedication (antihistamine, steroid, paracetamol) may mask silent inactivation unless SAA is monitored.
+F: - Pancreatitis (2–18%): acute (abdominal pain, vomiting, lipase or amylase 3 or more times normal, imaging), haemorrhagic or necrotising, pseudocysts, chronic pancreatitis, diabetes. Risk: older age, PEG, high cumulative exposure, CPA2 and ULK2 variants. Supportive care. Stop asparaginase permanently in severe or clinical pancreatitis (Ponte di Legno: rechallenge after mild pancreatitis is possible but carries a 46% recurrence risk; Lanzkowsky's reference). Octreotide is used in some cases.
+F: - Thrombosis and coagulopathy: decreased synthesis of antithrombin, protein C and S, plasminogen and fibrinogen (hypofibrinogenaemia). Leads to thrombosis (cerebral venous sinus thrombosis, CVC-related DVT, PE; 5–10%), and bleeding is less common. Risk factors: older age, central lines, steroids (especially prednisone with asparaginase), thrombophilia, L-asparaginase phase. Management: LMWH anticoagulation; antithrombin replacement in some; resuming asparaginase with anticoagulation is usually possible after CSVT stabilises. Monitor fibrinogen (cryoprecipitate if under 0.5–1 g/L with bleeding or before procedures).
+F: - Hepatotoxicity: transaminitis, hyperbilirubinaemia (especially PEG in adolescents or obese patients), steatosis, hepatic failure (rare), hypoalbuminaemia. Levocarnitine has been used for hepatotoxicity (case series).
+F: - Metabolic: hyperglycaemia (reduced insulin synthesis; with steroids; may need insulin), hypertriglyceridaemia (very high, with risk of pancreatitis or hyperviscosity; usually asymptomatic; diet, fibrates in severe cases), hypoalbuminaemia.
+F: - Hyperammonaemia (glutaminase activity: Erwinia): encephalopathy, lethargy, vomiting; usually asymptomatic. Lactulose, sodium benzoate in symptomatic cases.
+F: - CNS: encephalopathy (somnolence, confusion), seizures, PRES, CSVT, stroke, hyperammonaemia.
+F: - Others: osteonecrosis (with dexamethasone), fatigue, nausea, fever, immune suppression, anaemia, hypocalcaemia.
+F: - Drug interactions: asparaginase reduces MTX efficacy if given just before MTX (Capizzi timing: MTX before asparaginase for synergy); reduces steroid clearance (increases dexamethasone exposure); vincristine neurotoxicity if asparaginase is given before vincristine (hepatic metabolism: give vincristine 12–24 hours before asparaginase).
+F: ## Practical considerations
+F: Baseline amylase, lipase, glucose, coagulation (fibrinogen, antithrombin), LFTs and triglycerides; observation for 1 hour after administration (anaphylaxis); emergency drugs available; family education about pancreatitis and thrombosis symptoms.
+@F w-anthra
+F: ## Agents
+F: - Anthracyclines: doxorubicin (Adriamycin), daunorubicin (daunomycin), idarubicin (more lipophilic, oral bioavailability, CNS penetration; AML), epirubicin (adults).
+F: - Anthracenedione: mitoxantrone (synthetic; less cardiotoxic per dose, but cumulative toxicity; AML, relapsed ALL; UKALL R3).
+F: - Liposomal formulations: pegylated liposomal doxorubicin (Doxil/Caelyx: Kaposi, ovarian, myeloma); liposomal daunorubicin (DaunoXome); CPX-351 (Vyxeos: liposomal daunorubicin plus cytarabine at a 1:5 molar ratio; secondary AML in adults; paediatric trials, AAML1831: no superiority). Reduce peak levels and cardiotoxicity.
+F: - Cardiotoxicity equivalence ratios (doxorubicin = 1): daunorubicin 0.6 (COG; 0.5 in IGHG), idarubicin 5, epirubicin 0.67 (0.8), mitoxantrone 10 (4 in older guidance).
+F: ## Mechanism of action
+F: - DNA intercalation between base pairs: inhibits DNA and RNA synthesis, causes helical distortion.
+F: - Topoisomerase II poisoning (stabilises the cleavable complex, producing double-strand breaks): the main cytotoxic mechanism. TOP2A in tumour cells; TOP2B in cardiomyocytes (cardiotoxicity).
+F: - Free-radical generation: quinone redox cycling with iron (anthracycline–iron complexes) produces reactive oxygen species and lipid peroxidation (cardiotoxicity; myocardium has low antioxidant defences: low catalase).
+F: - Chromatin effects (histone eviction), membrane effects, ceramide-mediated apoptosis.
+F: - Cell-cycle-non-specific, with maximal effect in S phase.
+F: - Metabolism: hepatic (aldo-keto reductases to alcohol metabolites such as doxorubicinol, which are cardiotoxic; CBR3 polymorphism); biliary excretion. Reduce dose in hyperbilirubinaemia (50% if bilirubin 1.5–3 mg/dL; 75% if over 3). Red urine.
+F: ## Indications
+F: - Leukaemia: ALL (induction and delayed intensification: daunorubicin or doxorubicin), AML (daunorubicin, idarubicin or mitoxantrone in 7+3, ADE, MAE; idarubicin in FLAG-Ida), APL (idarubicin in AIDA high risk).
+F: - Lymphoma: Hodgkin (ABVD, ABVE-PC, BEACOPP; doxorubicin), NHL (CHOP, LMB, DA-EPOCH-R, APO in ALCL), PMBL.
+F: - Sarcomas: Ewing (VDC), RMS (high risk; EpSSG IVADo), NRSTS (ifosfamide/doxorubicin), osteosarcoma (MAP), synovial sarcoma.
+F: - Neuroblastoma (intermediate and high-risk induction), Wilms tumour (stage III–IV FH: DD4A), hepatoblastoma (C5VD; PLADO), germ cell tumours (relapse), HCC (PLADO), Langerhans cell histiocytosis (rare), ATRT and rhabdoid tumours, DSRCT.
+F: ## Toxicities
+F: - Cardiotoxicity (dose-limiting): acute (arrhythmias, myopericarditis, transient LV dysfunction), early-onset chronic (within 1 year) and late-onset (years later) cardiomyopathy (restrictive then dilated) and heart failure. Risk factors (Lanzkowsky): higher cumulative dose (over 250 mg/m²; clinical HF risk rises steeply over 400–550), younger age at exposure, female sex, chest RT, longer time since exposure, trisomy 21, black ethnicity, genetic polymorphisms (CBR3, RARG, SLC28A3, UGT1A6), concomitant trastuzumab, cyclophosphamide or ifosfamide (see the cardiotoxicity answer).
+F: - Myelosuppression (dose-limiting acute toxicity): neutropenia, thrombocytopenia (nadir about 10–14 days).
+F: - Mucositis, stomatitis, diarrhoea, typhlitis (with cytarabine).
+F: - Nausea and vomiting (moderate; high with cyclophosphamide).
+F: - Alopecia (complete), nail changes, hyperpigmentation.
+F: - Red-orange discolouration of urine (and sweat or tears) for 1–2 days (harmless; reassure).
+F: - Extravasation necrosis (vesicant; tissue-bound, persistent): severe ulceration needing debridement or grafting. Management: stop the infusion, aspirate, elevate, cold compresses (not warm), topical DMSO (some protocols), and dexrazoxane (Totect/Savene) IV within 6 hours (1,000 mg/m² on days 1–2, 500 mg/m² on day 3); plastic surgery review. Give through a central line or a secure, freshly sited peripheral cannula.
+F: - Radiation recall dermatitis and sensitisation: avoid concurrent RT (Lanzkowsky: radiosensitising agents such as doxorubicin enhance RT effects, e.g. oesophagitis, pneumonitis); omit during RT (Ewing, RMS protocols).
+F: - Hepatotoxicity (rare), hyperuricaemia and TLS.
+F: - Secondary malignancies: t-AML/MDS (TOP2: 11q23, short latency; less than epipodophyllotoxins; Lanzkowsky), and increased risk of secondary breast cancer in women (Lanzkowsky), possibly sarcomas.
+F: - Hand–foot syndrome (pegylated liposomal doxorubicin), infusion reactions (liposomal).
+F: - Infertility (minor relative to alkylators).
+F: ## Prevention and monitoring of cardiotoxicity
+F: - Baseline echocardiogram (SF, EF; global longitudinal strain) and ECG before starting; repeat before each high cumulative dose and per protocol.
+F: - Dexrazoxane: iron chelator (prevents anthracycline–iron complexes and ROS) and catalytic TOP2B inhibitor. 10:1 ratio to doxorubicin, given 30 minutes before (Lanzkowsky). Cardioprotective in children (COG and DFCI trials) without loss of efficacy or increased SMNs in recent analyses. Routinely used in COG AML (Lanzkowsky) and high-dose anthracycline protocols.
+F: - Cumulative dose limits, using the minimum effective dose (risk-adapted protocols: e.g. omitting doxorubicin in stage II Wilms or low-risk HL).
+F: - Continuous infusion is not protective in children (Lipshultz). Liposomal formulations.
+F: - Long-term follow-up echocardiograms per cumulative dose (COG LTFU).
+@F w-vcr
+F: ## Mechanism and pharmacology
+F: - Vincristine (VCR) is a vinca alkaloid from Catharanthus roseus (periwinkle). It binds β-tubulin at the vinca-binding site, inhibiting microtubule polymerisation and causing mitotic spindle disassembly. Cells arrest in metaphase (M phase), then apoptosis. Cell-cycle-specific (M phase).
+F: - Also disrupts axonal microtubules (neurotoxicity: axonal transport).
+F: - Pharmacokinetics: IV only. Hepatic metabolism via CYP3A4/3A5 (CYP3A5 non-expressers, more common in Caucasians, have more neurotoxicity). Biliary excretion. P-gp substrate. Reduce dose in hyperbilirubinaemia (50% if bilirubin 3.1–5 mg/dL; omit if over 5).
+F: - Dose: 1.5 mg/m² (max 2 mg) weekly in ALL induction and RMS; age- or weight-adjusted in infants (0.05 mg/kg under 1 year or under 10 kg; Lanzkowsky RMS dosing: 0.025 mg/kg under 1 year, 0.05 mg/kg for 1–3 years).
+F: - Uses: ALL (induction, consolidation, delayed intensification, maintenance pulses), Hodgkin and NHL, Wilms (VA), RMS (VAC), Ewing (VDC), LGG (carboplatin/vincristine), medulloblastoma (weekly during RT and maintenance), neuroblastoma, retinoblastoma (CEV), germ cell (some), hepatoblastoma (C5V), kaposiform haemangioendothelioma, ITP (historical), TTP (adjunct).
+F: ## Neurotoxicity (dose-limiting)
+F: - Peripheral sensorimotor neuropathy:
+F: - Loss of deep tendon reflexes (ankle jerk first; nearly universal; not an indication to stop alone).
+F: - Paraesthesias (tingling hands and feet), neuropathic pain (jaw pain from the trigeminal nerve, leg, bone and abdominal pain).
+F: - Motor weakness: foot drop, wrist drop, gait disturbance (steppage), difficulty climbing stairs, fine motor problems (handwriting), muscle cramps, falls.
+F: - Autonomic neuropathy: constipation (very common), paralytic ileus, abdominal colic, urinary retention, orthostatic hypotension, bladder atony.
+F: - Cranial neuropathies: ptosis (CN III), ophthalmoplegia, facial palsy, vocal cord paralysis (hoarseness, stridor, especially in infants), jaw pain (CN V), optic neuropathy and cortical blindness (rare), hearing loss (rare).
+F: - CNS: SIADH (hyponatraemia, seizures), seizures, encephalopathy, PRES.
+F: - Risk factors: higher dose and dose intensity, cumulative exposure, CYP3A5 non-expresser status, azole antifungals (CYP3A4 inhibition: itraconazole, voriconazole, posaconazole cause severe neurotoxicity; avoid or use an echinocandin), other CYP3A4 inhibitors (nifedipine, macrolides, aprepitant), asparaginase given before vincristine (reduced hepatic clearance), Charcot–Marie–Tooth disease (CMT1A; contraindicated, so check family history), CEP72 polymorphisms, hepatic dysfunction, infants, pre-existing neuropathy, malnutrition.
+F: ## Management of neurotoxicity
+F: - Grade-based assessment (CTCAE, TNS-PV, paediatric scales) at each dose.
+F: - Dose modification: reduce (e.g. 50%) or omit for grade 3 or higher motor or sensory neuropathy, severe constipation or ileus, cranial nerve palsy, or vocal cord paralysis. Reintroduce at a reduced dose and escalate when improved. Mild areflexia or paraesthesias: continue.
+F: - Prophylactic laxatives (stool softener plus stimulant: PEG plus senna) with every course; monitor bowel habits; treat ileus (nil by mouth, NG decompression, hold vincristine).
+F: - Physiotherapy and occupational therapy, ankle–foot orthoses (splints for foot drop), fall prevention.
+F: - Neuropathic pain: gabapentin, pregabalin, amitriptyline, duloxetine (adolescents), opioids for jaw or bone pain.
+F: - Pyridoxine plus pyridostigmine (some reports of recovery; limited evidence), glutamic acid (prevention; limited evidence).
+F: - Correct hyponatraemia (SIADH: fluid restriction).
+F: - Review drug interactions (switch azoles to an echinocandin during vincristine phases).
+F: - Usually reversible over months, but some long-term deficits persist in survivors (balance, fine motor, neuropathic pain).
+F: ## Other toxicities
+F: Minimal myelosuppression (one reason it's useful in combinations), alopecia, hyponatraemia (SIADH), jaw pain, hypersensitivity (rare), hepatotoxicity (rare), extravasation injury (vesicant).
+F: ## Intrathecal vincristine: never
+F: - IT vincristine is almost universally fatal: ascending myeloencephalopathy, paralysis, coma, death. There have been over 100 fatal cases worldwide, from wrong-route errors with IT drugs.
+F: - Prevention (WHO, ISMP, NHS guidance):
+F: - Dilute vincristine in a minibag (e.g. 50 mL normal saline over 5–10 minutes); never dispense it in a syringe. This makes IT connection impossible.
+F: - Label clearly: "For intravenous use only. Fatal if given by other routes."
+F: - Give IT and IV drugs at different times and places (separate procedure area), with IT drugs delivered separately.
+F: - NRFit (ISO 80369-6) non-Luer connectors for neuraxial devices.
+F: - Double independent checks; trained, authorised staff; standard operating procedures; an IT drug register.
+F: - If inadvertently given intrathecally: immediately stop and aspirate as much CSF as possible (do not remove the needle); start CSF washout (ventriculolumbar perfusion: external ventricular drain with irrigation of lactated Ringer's or saline containing fresh frozen plasma, e.g. 15 mL FFP per litre, at 75–150 mL/hour, collecting from the lumbar drain); give IT FFP (binds vincristine) and IV folinic acid, pyridoxine and glutamic acid (anecdotal); dexamethasone; neurosurgery and ICU. Prognosis is grave; survivors usually have paraplegia.
+F: ## Extravasation (vesicant)
+F: - Vincristine is a vesicant (DNA-non-binding; dispersal helps). Extravasation causes pain, burning, erythema, then blistering, ulceration and necrosis.
+F: - Prevention: secure, well-functioning IV access (central line preferred, or a fresh peripheral cannula; avoid the dorsum of the hand, joints or areas with poor lymphatic drainage), check blood return, slow push into a free-flowing infusion, observe throughout.
+F: - Management:
+F: - Stop the infusion immediately; leave the cannula in place.
+F: - Aspirate residual drug through the cannula, then remove the cannula. Don't flush.
+F: - Elevate the limb.
+F: - Apply warm compresses (heat promotes vasodilation and dispersal of vinca alkaloids; cold worsens vinca ulceration): 15–20 minutes four times daily for 24–48 hours.
+F: - Inject hyaluronidase (enzyme that disperses drug): 150 units (15 units/mL) SC or intradermally around the extravasation site as several small injections (0.2 mL each), within 1 hour.
+F: - Analgesia; mark the area; document (time, volume, photographs); incident report.
+F: - Monitor daily; early plastic surgery referral if pain persists or ulceration or necrosis develops (debridement, saline washout and liposuction techniques, skin grafting).
+F: - Avoid DMSO and steroids for vinca extravasation (not effective); dexrazoxane is for anthracyclines.
+F: - The same approach (warm compresses plus hyaluronidase) applies to vinblastine, vinorelbine, etoposide (irritant) and taxanes (variable).
+@F w-cardiotox
+F: ## Background
+F: Cardiovascular disease is a leading non-malignant cause of late morbidity and mortality in childhood cancer survivors (CCSS: about 15 times the risk of heart failure and 10 times the risk of coronary disease versus siblings). Cardiotoxicity may be acute (during or immediately after therapy), early-onset chronic (within 1 year) or late-onset chronic (over 1 year; can appear decades later, often unmasked by growth, pregnancy, exercise, infection or weight gain; Lanzkowsky).
+F: ## Anthracyclines (the main culprits)
+F: - Pathophysiology: TOP2B-mediated DNA double-strand breaks in cardiomyocytes, causing mitochondrial dysfunction (PGC1 suppression) and ROS. Anthracycline–iron complexes and redox cycling generate ROS (cardiomyocytes have low catalase and glutathione peroxidase); lipid peroxidation, calcium dysregulation, apoptosis and necrosis lead to loss of myocytes. The heart can't compensate adequately for growth (reduced myocyte mass, thin LV walls, increased afterload).
+F: - Acute (rare, under 1%; within days): arrhythmias (supraventricular tachycardias, ectopy), QT changes, myopericarditis, acute LV dysfunction (usually reversible), sudden death (rare).
+F: - Chronic (dose-dependent): progressive cardiomyopathy (initially reduced LV wall thickness and mass, increased afterload; dilated or restrictive), heart failure (exercise intolerance, dyspnoea, oedema; Lanzkowsky), arrhythmias, sudden death.
+F: - Risk factors (Lanzkowsky):
+F: - Cumulative dose (doxorubicin-equivalent 250 mg/m² or more is high risk; clinical HF risk about 5% at 400, rising steeply over 550; no truly safe dose: even under 250 has risk).
+F: - Younger age at exposure (especially under 5).
+F: - Female sex.
+F: - Chest or mediastinal RT (with an anthracycline: additive).
+F: - Time since exposure (risk increases over decades).
+F: - Higher dose per administration (bolus), black ethnicity, trisomy 21.
+F: - Pre-existing cardiac disease; concomitant cyclophosphamide, trastuzumab or ifosfamide.
+F: - Genetic variants (CBR3, RARG, SLC28A3, UGT1A6, HAS3, CELF4).
+F: - Hypertension, obesity, diabetes, dyslipidaemia, smoking (modifiable).
+F: ## Other cardiotoxic agents
+F: - Cyclophosphamide (high dose, e.g. over 150 mg/kg or over 1.5 g/m²/day in HSCT conditioning): acute haemorrhagic myocarditis or necrosis, pericarditis or effusion, arrhythmias, heart failure within 1–10 days. Usually reversible if survived (Lanzkowsky).
+F: - Ifosfamide: arrhythmias, heart failure (high dose), cardiomyopathy.
+F: - 5-FU or capecitabine: coronary vasospasm (angina, MI, arrhythmias).
+F: - Cisplatin: vascular toxicity (Raynaud's, arterial thrombosis), hypertension, late coronary artery disease, metabolic syndrome; hypomagnesaemia-related arrhythmias.
+F: - Arsenic trioxide: QT prolongation and torsades. Also nilotinib, crizotinib, vandetanib, ondansetron, azoles.
+F: - TKIs: dasatinib (pleural and pericardial effusions, pulmonary arterial hypertension), ponatinib (arterial occlusive events, hypertension, heart failure), nilotinib (vascular events, QT), sunitinib, sorafenib and pazopanib (hypertension, LV dysfunction), MEK inhibitors (reduced LVEF), BRAF/MEK (cardiomyopathy).
+F: - Immune checkpoint inhibitors: myocarditis (rare, highly fatal).
+F: - Trastuzumab (adult HER2 cancers): reversible LV dysfunction, additive with anthracyclines.
+F: - Bevacizumab (hypertension, thrombosis), ATRA and ATO (differentiation syndrome effusions), CAR-T (CRS-related cardiomyopathy and arrhythmias), interferons and IL-2 (capillary leak, arrhythmias).
+F: - Radiotherapy (chest, mediastinal, spinal, upper abdominal, TBI; Lanzkowsky): pericardial disease (acute pericarditis, constrictive pericarditis), coronary artery disease (premature atherosclerosis), valvular disease (fibrosis, stenosis and regurgitation), conduction abnormalities, restrictive cardiomyopathy. Dose-dependent (over 15–30 Gy to the heart; risk even at lower doses with anthracyclines). Neck RT over 40 Gy causes carotid artery disease and stroke (carotid Doppler 10 years after; Lanzkowsky).
+F: ## Monitoring
+F: - Baseline: history and examination, ECG, echocardiogram (LVEF, shortening fraction, wall stress, global longitudinal strain: early marker; diastolic function), ± biomarkers (troponin I/T, NT-proBNP).
+F: - During therapy: echocardiogram before each anthracycline course at high cumulative doses, and at protocol intervals (e.g. every 100–150 mg/m², or at 250/300/400). Troponin and NT-proBNP (raised troponin predicts later LV dysfunction).
+F: - Stop or modify anthracyclines (consult cardiology) if SF falls under 28–29% or EF under 50%, or with an absolute SF fall of 10% or more, or an EF fall of 10 points to under 50%. Lanzkowsky's criteria: SF decrease by an absolute value of 10% from the previous test; SF under 29%; decrease in MUGA LVEF of 10 or more percentage units, or LVEF under 55%.
+F: - After therapy (COG LTFU and IGHG):
+F: - Echocardiogram frequency by cumulative anthracycline dose and chest RT dose: high risk (doxorubicin 250 mg/m² or more, RT 35 Gy or more, or 100 mg/m² or more plus RT 15 Gy or more) every 1–2 years; moderate risk every 2–3 years; low risk every 5 years. All exposed survivors lifelong (Lanzkowsky).
+F: - ECG at entry to follow-up (QTc 0.45 s or more, AV block, ectopy); Holter for symptoms.
+F: - Cardiac MRI (more accurate EF, fibrosis), exercise testing, stress testing for coronary disease after high-dose chest RT (from 5–10 years after).
+F: - Lipids, glucose and blood pressure screening.
+F: - Pre-pregnancy cardiac assessment and monitoring during pregnancy (third trimester and delivery); cardiology review before intense isometric exercise.
+F: ## Prevention
+F: - Limit cumulative anthracycline dose (risk-adapted protocols omitting anthracyclines where possible).
+F: - Dexrazoxane: iron chelation and TOP2B depletion. Cardioprotective in children (COG P9404, P9425/26, DFCI 95-001) without loss of antitumour efficacy or excess SMNs in long-term analyses (earlier concerns about secondary AML in HL were not confirmed). Lanzkowsky: routinely used in AML therapy; 10:1 ratio. EMA restrictions in children were lifted (2020). Recommended for high cumulative doses (300 mg/m² or more) and increasingly for all.
+F: - Continuous infusion of doxorubicin: not protective in children (Lipshultz trial), unlike adults.
+F: - Liposomal anthracyclines (less cardiotoxic; limited paediatric data), less cardiotoxic analogues (mitoxantrone has its own cumulative risk; idarubicin).
+F: - Reduce chest RT dose and volume (IMRT, protons, deep inspiration breath hold, involved-site or involved-node RT, omission of RT in PET-negative HL).
+F: - Pharmacological primary prevention trials (ACE inhibitors such as enalapril, β-blockers such as carvedilol, statins): adult evidence, paediatric trials ongoing.
+F: - Pharmacogenomic risk assessment (future).
+F: - Healthy lifestyle: no smoking, exercise, weight control, treat hypertension, diabetes and dyslipidaemia; avoid other cardiotoxins (cocaine, anabolic steroids, energy drinks). Lanzkowsky emphasises avoiding tobacco smoke and maintaining healthy weight and activity.
+F: - Correct electrolytes (K, Mg) and avoid QT-prolonging combinations with arsenic.
+F: ## Management (overcoming established cardiotoxicity)
+F: - Cardiology-oncology (cardio-oncology) multidisciplinary care.
+F: - Asymptomatic LV dysfunction: ACE inhibitors (enalapril; Lanzkowsky: early cardiomyopathy may be influenced by ACE inhibitors, though benefit may be transient) or ARBs, β-blockers (carvedilol, metoprolol). Consider holding or modifying cardiotoxic therapy.
+F: - Symptomatic heart failure: guideline-directed medical therapy: ACE inhibitor, ARB or ARNI (sacubitril–valsartan), β-blocker, mineralocorticoid antagonist (spironolactone), SGLT2 inhibitors (adults; emerging paediatric), diuretics for congestion, digoxin (Lanzkowsky), ivabradine.
+F: - Arrhythmias: antiarrhythmics, pacemaker or ICD (Lanzkowsky: some survivors need pacemakers for persistent conduction abnormalities).
+F: - Advanced heart failure: inotropes, mechanical circulatory support (VAD), heart transplantation (cancer-free interval typically over 2–5 years).
+F: - Radiation-related heart disease: pericardiectomy (constriction), valve surgery or replacement, coronary revascularisation (PCI, CABG; complicated by mediastinal fibrosis).
+F: - Acute cyclophosphamide cardiotoxicity: supportive care.
+F: - ICI myocarditis: high-dose methylprednisolone, abatacept, ruxolitinib, stop the ICI.
+F: - Counselling about pregnancy, competitive sports and lifestyle; transition to adult cardio-oncology.

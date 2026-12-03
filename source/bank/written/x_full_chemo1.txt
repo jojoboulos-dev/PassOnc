@@ -1,0 +1,262 @@
+@F w-drugres
+F: ## Background
+F: Drug resistance is the main cause of treatment failure. It can be intrinsic (present before therapy: some tumour cells or tumour types never respond) or acquired (selected during therapy by mutation, clonal evolution, or adaptation). The Goldie–Coldman hypothesis says the probability of resistant clones rises with tumour size through spontaneous mutation. That's the rationale for early, combination, dose-intense therapy. Tumour heterogeneity (subclones) and the microenvironment contribute. Lanzkowsky notes, for brain tumours, that heterogeneity, cell kinetics and drug distribution matter more than the blood–brain barrier.
+F: ## Mechanisms
+F: ### Pharmacological and sanctuary (host) factors
+F: - Poor drug delivery: sanctuary sites (CNS, testis), poor tumour vascularity, hypoxia, interstitial pressure.
+F: - Pharmacokinetic variability (absorption, metabolism, clearance), drug interactions (enzyme inducers such as phenytoin lower drug levels), poor adherence (oral 6-MP in ALL maintenance).
+F: - Pharmacogenomics: e.g. high TPMT activity lowers 6-TGN levels.
+F: ### Reduced intracellular drug accumulation
+F: - Decreased uptake: loss or downregulation of reduced folate carrier (RFC/SLC19A1) for MTX; human equilibrative nucleoside transporter (hENT1) for cytarabine; copper transporter (CTR1) for cisplatin.
+F: - Increased efflux by ATP-binding cassette (ABC) transporters:
+F: - P-glycoprotein (MDR1/ABCB1): anthracyclines, vinca alkaloids, epipodophyllotoxins, taxanes, dactinomycin (the "MDR phenotype"; poor prognosis in AML).
+F: - MRP1 (ABCC1): anthracyclines, vinca alkaloids, MTX (glutathione conjugates).
+F: - BCRP (ABCG2): mitoxantrone, topotecan, irinotecan, MTX, TKIs.
+F: - Lysosomal sequestration.
+F: ### Altered drug metabolism
+F: - Decreased activation: deoxycytidine kinase (dCK) loss (cytarabine, gemcitabine, fludarabine, clofarabine); HPRT loss (6-MP, 6-TG); reduced folylpolyglutamate synthetase (FPGS; MTX polyglutamation); carboxylesterase (irinotecan to SN-38).
+F: - Increased inactivation: cytidine deaminase (cytarabine), glutathione and glutathione S-transferase, metallothioneins (alkylators, platinum), aldehyde dehydrogenase (cyclophosphamide), TPMT (thiopurines), NT5C2 activating mutations (relapsed ALL; thiopurine resistance), PRPS1 mutations.
+F: - Asparaginase: increased asparagine synthetase in blasts; antibody neutralisation (silent inactivation).
+F: ### Altered drug target
+F: - Target overexpression or amplification: DHFR amplification (MTX), thymidylate synthase (5-FU).
+F: - Target mutation: BCR–ABL kinase-domain mutations (T315I gatekeeper: resistance to imatinib, dasatinib and nilotinib; ponatinib or asciminib active), FLT3-TKD (D835) mutations, ALK mutations (G1202R; lorlatinib), EGFR; β-tubulin mutations or isotype changes (vinca, taxanes); topoisomerase II downregulation or mutation (etoposide, anthracyclines); topoisomerase I mutations (camptothecins).
+F: - Glucocorticoid receptor (NR3C1) mutations or reduced expression, and other steroid-response defects (NR3C2, CREBBP mutations at ALL relapse).
+F: - Loss of target antigen: CD19-negative relapse after blinatumomab or CAR-T; CD22 downregulation; lineage switch.
+F: ### Increased DNA repair
+F: - O6-methylguanine-DNA methyltransferase (MGMT) removes O6-alkylguanine adducts (temozolomide, nitrosoureas, procarbazine, dacarbazine). MGMT promoter methylation (silencing) predicts response in glioma (Lanzkowsky: MGMT overexpression worsened outcome; use temozolomide in MGMT-hypermethylated tumours).
+F: - Nucleotide excision repair (ERCC1: platinum), homologous recombination (BRCA; PARP inhibitor sensitivity), and mismatch repair deficiency (tolerance to alkylator and thiopurine damage: temozolomide resistance in CMMRD).
+F: ### Defective apoptosis and cell survival
+F: - TP53 mutation or loss (impaired DNA-damage-induced apoptosis: Li–Fraumeni, hypodiploid ALL, relapsed tumours), MDM2 amplification.
+F: - BCL-2 family overexpression (BCL-2, MCL-1, BCL-XL); IAPs.
+F: - Activation of survival pathways: PI3K/AKT/mTOR, RAS/MAPK, NF-κB, JAK/STAT.
+F: - Cancer stem cells (quiescence, high efflux, DNA repair), epithelial–mesenchymal transition, autophagy.
+F: ### Cell kinetic resistance
+F: Cells in G0 (quiescent) or a low growth fraction resist cell-cycle-specific drugs. Slow-growing tumours (Gompertzian growth: large tumours have a low growth fraction) are less sensitive (Lanzkowsky).
+F: ### Microenvironment
+F: Stromal protection (CXCR4/CXCL12, adhesion-mediated drug resistance: VLA-4), hypoxia (HIF), acidic pH, extracellular matrix, immune suppression (PD-L1, Tregs, MDSCs).
+F: ### Epigenetic and clonal evolution
+F: Selection of resistant subclones at relapse (relapsed ALL: NT5C2, CREBBP, TP53, NR3C1 mutations); epigenetic silencing; drug-tolerant persister cells.
+F: ## Strategies to overcome resistance
+F: - Combination chemotherapy with non-cross-resistant drugs of different mechanisms and non-overlapping toxicity (Goldie–Coldman), given early when tumour burden is lowest.
+F: - Dose intensity and density (interval compression with G-CSF, e.g. Ewing VDC/IE every 2 weeks), high-dose chemotherapy with stem cell rescue, intensification for MRD-positive patients.
+F: - Alternating regimens; risk-adapted therapy based on MRD and response.
+F: - Targeted agents against resistance mechanisms: next-generation TKIs (ponatinib, asciminib for T315I; lorlatinib for ALK resistance), BCL-2 inhibitors (venetoclax), MDM2 inhibitors, PARP inhibitors, proteasome inhibitors (bortezomib), FLT3 inhibitors.
+F: - Immunotherapy (independent of chemotherapy pathways): monoclonal antibodies, ADCs, bispecifics, CAR-T, allogeneic HSCT (GVL effect).
+F: - Modulating efflux pumps (cyclosporine, valspodar, tariquidar: disappointing clinical trials; cyclosporine with CEV in Toronto RB protocols).
+F: - Exploiting biomarkers: MGMT methylation for temozolomide; TPMT/NUDT15 genotyping; pharmacokinetic-guided dosing (busulfan, carboplatin AUC, MTX levels).
+F: - CNS-directed therapy for sanctuary sites (IT therapy, HD-MTX, cranial RT).
+F: - Epigenetic therapy (hypomethylating agents, HDAC inhibitors) to restore sensitivity.
+F: - Adherence monitoring (6-MP metabolites).
+@F w-cellcycle
+F: ## Cell cycle and tumour kinetics
+F: - Phases: G1 (growth, preparation for DNA synthesis; restriction point regulated by cyclin D–CDK4/6, pRB and E2F; Lanzkowsky), S (DNA synthesis), G2 (preparation for mitosis), M (mitosis), and G0 (resting; non-cycling, relatively chemoresistant).
+F: - Growth fraction: the proportion of cells actively cycling. High in leukaemia, lymphoma (Burkitt), neuroblastoma and Wilms tumour (sensitive), and low in slow-growing tumours (less sensitive; Lanzkowsky).
+F: - Gompertzian growth: small tumours grow exponentially with a high growth fraction. As tumours enlarge, the growth rate and fraction fall (hypoxia, nutrient limits), so large tumours are less chemosensitive. Debulking (surgery or chemotherapy) may recruit G0 cells into cycle ("recruitment").
+F: - Log-kill hypothesis (Skipper): each dose kills a constant fraction (not number) of cells. So repeated cycles are needed to eradicate the last cells (from 10¹² to under 1), with adequate dose intensity and minimal gaps for regrowth between cycles.
+F: ## Classification of cytotoxic drugs
+F: - Cell-cycle-specific (CCS) agents act mainly on cycling cells in a specific phase. They show a plateau dose–response, so efficacy depends more on the duration of exposure (schedule-dependent) than on peak dose.
+F: - S-phase specific: antimetabolites. Methotrexate (DHFR inhibition), 6-mercaptopurine and 6-thioguanine (purine analogues), cytarabine (DNA polymerase inhibition and chain termination), 5-fluorouracil (thymidylate synthase), gemcitabine, fludarabine, cladribine, clofarabine, hydroxyurea (ribonucleotide reductase); also topoisomerase I inhibitors (irinotecan, topotecan; S-phase).
+F: - G2-phase specific: bleomycin (G2/M), etoposide and teniposide (late S/G2; topoisomerase II).
+F: - M-phase specific: vinca alkaloids (vincristine, vinblastine, vinorelbine; inhibit microtubule polymerisation), taxanes (paclitaxel, docetaxel; stabilise microtubules), eribulin.
+F: - G1-phase: asparaginase (protein synthesis; G1), corticosteroids (G1 arrest; lymphoid apoptosis), CDK4/6 inhibitors (palbociclib, ribociclib: G1 arrest).
+F: - Cell-cycle-non-specific (CCNS) agents act on cells in any phase, including G0 (some activity in resting cells). They show a linear, steep dose–response, so efficacy depends on dose (dose-dependent; bolus or high-dose administration).
+F: - Alkylating agents: nitrogen mustards (cyclophosphamide, ifosfamide, melphalan, chlorambucil, mechlorethamine), nitrosoureas (BCNU, CCNU), busulfan, thiotepa, dacarbazine, temozolomide, procarbazine.
+F: - Platinum compounds: cisplatin, carboplatin, oxaliplatin.
+F: - Antitumour antibiotics: anthracyclines (doxorubicin, daunorubicin, idarubicin; partly phase non-specific with maximal effect in S), dactinomycin, mitomycin C.
+F: ## Use in designing protocols
+F: - Combine drugs with different mechanisms and phase specificity: CCNS drugs debulk and recruit resting cells into cycle, and CCS drugs kill the cycling cells. This overcomes heterogeneity and resistance (Goldie–Coldman) and gives synergy.
+F: - Non-overlapping toxicities: e.g. vincristine (neurotoxic, not myelosuppressive) plus prednisolone (not myelosuppressive) plus asparaginase, with myelosuppressive anthracyclines in ALL induction. Each drug can be given at full dose.
+F: - Each drug should be active as a single agent.
+F: - Scheduling of CCS agents:
+F: - Continuous infusions or repeated, frequent doses to catch more cells as they enter S phase (cytarabine 100–200 mg/m²/day continuous infusion ×7 days in AML 7+3; high-dose cytarabine every 12 hours; daily oral 6-MP and weekly MTX in ALL maintenance; MTX 24-hour infusion).
+F: - Weekly vincristine.
+F: - CCNS drugs: bolus or short infusion at maximum tolerated dose; dose escalation with stem cell rescue (the steep dose–response curve justifies high-dose chemotherapy; Lanzkowsky HSCT chapter).
+F: - Sequence and synchronisation: some protocols block cells in one phase then release them to a phase-specific drug (e.g. MTX before 5-FU; asparaginase timing relative to MTX: Capizzi regimen of escalating MTX followed by asparaginase rescue). Hydroxyurea synchronisation (historical).
+F: - Recruitment: debulking (surgery or CCNS chemotherapy) increases the growth fraction of residual tumour, making it more sensitive to later CCS drugs.
+F: - Intervals between cycles: short enough to limit tumour regrowth, long enough for normal tissue (marrow, gut) recovery. Dose density and interval compression with G-CSF support.
+F: - Adjuvant chemotherapy: micrometastases have a high growth fraction and are most sensitive, so treat early after surgery (and neoadjuvant chemotherapy treats micrometastases at once while shrinking the primary).
+F: - Phases of therapy in leukaemia: induction (cytoreduction), consolidation or intensification (eradicate resistant cells), CNS prophylaxis (sanctuary), and maintenance (prolonged low-dose antimetabolites to catch cells entering cycle).
+F: - Normal tissue considerations: rapidly proliferating normal tissues (marrow, mucosa, hair follicles, gonads) are vulnerable, so time recovery and use growth factors.
+@F w-plat
+F: ## Mechanism of action
+F: - Platinum compounds are prodrugs. In the cell's low-chloride environment, the chloride (cisplatin) or carboxylate (carboplatin, oxaliplatin) leaving groups are replaced by water (aquation), forming reactive aquated species that bind nucleophilic N7 positions of guanine (and adenine).
+F: - They form intrastrand cross-links (mainly 1,2-d(GpG); over 90%), interstrand cross-links and DNA–protein cross-links. DNA bends, replication and transcription are blocked, and DNA damage responses (p53) trigger apoptosis.
+F: - Cell-cycle-non-specific (active in all phases).
+F: - Uptake via the copper transporter CTR1 and organic cation transporters (OCT2 in kidney: nephrotoxicity; cochlea: ototoxicity).
+F: - Resistance: reduced uptake or increased efflux (ATP7A/B), glutathione and metallothionein inactivation, enhanced nucleotide excision repair (ERCC1), mismatch repair deficiency (tolerance), loss of p53 apoptosis.
+F: ## Cisplatin
+F: - Uses in paediatric oncology:
+F: - Neuroblastoma (induction).
+F: - Hepatoblastoma (monotherapy in SIOPEL standard risk; C5VD).
+F: - Osteosarcoma (MAP).
+F: - Germ cell tumours (PEb/BEP).
+F: - Medulloblastoma (maintenance).
+F: - Nasopharyngeal carcinoma, adrenocortical carcinoma (EDP-M), retinoblastoma (extraocular), relapsed Wilms tumour and lymphoma (DHAP, ESHAP), choroid plexus carcinoma, high-dose regimens.
+F: - Toxicities:
+F: - Nephrotoxicity: proximal tubular injury causing reduced GFR, magnesium wasting (hypomagnesaemia, often persistent), hypokalaemia, hypocalcaemia, Fanconi-like tubulopathy, SIADH or salt wasting. Prevent with pre- and post-hydration (normal saline with KCl and Mg, mannitol or furosemide diuresis), avoiding nephrotoxins (aminoglycosides, amphotericin B, contrast), and GFR monitoring with dose modification.
+F: - Ototoxicity: irreversible, dose-dependent, bilateral high-frequency sensorineural hearing loss and tinnitus. Risk is higher in young children (under 5), with cumulative dose over 400 mg/m², cranial RT, aminoglycosides, loop diuretics, renal impairment, and genetic variants (TPMT, COMT, ACYP2). Monitor with audiograms (Boston, Chang, SIOP or ASHA grading) before each course. Sodium thiosulfate (STS) 6 hours after cisplatin reduces hearing loss (SIOPEL-6: 33% versus 63% in hepatoblastoma; ACCL0431). FDA-approved (Pedmark, 2022) for localised non-metastatic solid tumours. Concern about tumour protection in metastatic disease (Lanzkowsky calls this controversial).
+F: - Highly emetogenic (acute and delayed): 5-HT3 antagonist plus NK1 antagonist plus dexamethasone.
+F: - Peripheral neuropathy (sensory, cumulative), Lhermitte sign.
+F: - Myelosuppression (moderate), anaemia (renal EPO deficiency).
+F: - Others: hypersensitivity, vascular toxicity (Raynaud, arterial thrombosis, late cardiovascular disease, hypertension), retinal toxicity, infertility (lower than alkylators), secondary AML (rare), electrolyte-related seizures, taste disturbance.
+F: ## Carboplatin
+F: - Less nephrotoxic, ototoxic, neurotoxic and emetogenic than cisplatin (more stable leaving group). Dose-limiting toxicity is myelosuppression, especially thrombocytopenia.
+F: - Dosing by renal function (renally excreted): Calvert formula, dose (mg) = target AUC × (GFR + 25) in adults; paediatric GFR-based formulas (Newell) or mg/m² with GFR adjustment; weight-based dosing in infants (Lanzkowsky RB: infants under 10 kg dosed by weight).
+F: - Uses:
+F: - Low-grade glioma (carboplatin/vincristine).
+F: - Retinoblastoma (CEV chemoreduction).
+F: - Germ cell tumours (JEb in the UK; CNS germinoma carboplatin/etoposide).
+F: - Neuroblastoma (intermediate risk; CEM conditioning).
+F: - Wilms relapse (ICE), Ewing and RMS relapse (ICE), medulloblastoma (radiosensitiser in ACNS0332), hepatoblastoma (SIOPEL), high-dose carboplatin/thiotepa/etoposide (brain tumours, GCT relapse).
+F: - Toxicities:
+F: - Myelosuppression: thrombocytopenia (nadir about day 14–21), neutropenia, anaemia.
+F: - Hypersensitivity: increases with repeated courses (common after 6–8 cycles, e.g. in LGG). Desensitisation protocols or premedication; switch to cisplatin.
+F: - Ototoxicity at high doses (myeloablative), especially after cisplatin.
+F: - Nephrotoxicity (less; electrolyte wasting), moderate to high emetogenicity, hepatotoxicity (high dose), neuropathy (rare).
+F: ## Oxaliplatin
+F: - A diaminocyclohexane (DACH) platinum: bulkier adducts, not recognised by mismatch repair, so active in MMR-deficient tumours.
+F: - Uses: adult colorectal and gastric cancers (FOLFOX), HCC (GEMOX), relapsed lymphoma (GEMOX, R-GemOx), occasionally paediatric relapsed solid tumours, germ cell tumours.
+F: - Toxicities:
+F: - Acute cold-induced neuropathy: paraesthesias of hands, feet and perioral area, pharyngolaryngeal dysaesthesia (sensation of breathlessness or difficulty swallowing), triggered by cold. Mediated by sodium-channel dysfunction. Avoid cold drinks.
+F: - Chronic cumulative sensory neuropathy (over 800 mg/m²), sometimes progressing after stopping ("coasting").
+F: - Hypersensitivity (anaphylaxis), myelosuppression (mild), diarrhoea, nausea, hepatic sinusoidal obstruction ("blue liver"), minimal nephrotoxicity and ototoxicity.
+F: ## Late effects
+F: Hearing loss (affecting language and education: hearing aids, cochlear implants), chronic kidney disease and hypomagnesaemia, neuropathy, infertility, cardiovascular risk, secondary malignancies. Long-term audiology and renal follow-up (COG LTFU).
+@F w-topo
+F: ## Topoisomerases
+F: Topoisomerases relieve DNA torsional strain during replication and transcription:
+F: - Topoisomerase I makes transient single-strand breaks.
+F: - Topoisomerase II makes double-strand breaks (TOP2A in proliferating cells; TOP2B in cardiomyocytes, implicated in anthracycline cardiotoxicity and secondary leukaemia).
+F: Inhibitors ("poisons") stabilise the cleavable complex (enzyme covalently bound to DNA), converting transient breaks into permanent DNA damage. This causes replication-fork collisions, DNA breaks and apoptosis. They're S/G2 phase-specific.
+F: ## Topoisomerase I inhibitors (camptothecins)
+F: - Irinotecan (CPT-11):
+F: - A prodrug converted by carboxylesterase (liver, gut) to the active SN-38 (100–1,000 times more potent). SN-38 is glucuronidated by UGT1A1 to inactive SN-38G, excreted in bile, then deconjugated by gut bacterial β-glucuronidase (delayed diarrhoea).
+F: - UGT1A1*28 (Gilbert syndrome) means more toxicity (neutropenia, diarrhoea).
+F: - Oral or IV (protracted schedules, e.g. 50 mg/m²/day ×5 for 2 weeks, or daily ×5; Lanzkowsky: 50 mg/m²/dose IV daily ×5 every 21 days in ARST0531 VI).
+F: - Uses: Ewing sarcoma (relapse; irinotecan plus temozolomide), RMS (VI in ARST0531, VIT relapse), neuroblastoma (relapse; irinotecan/temozolomide ± dinutuximab; ANBL1221), medulloblastoma relapse, hepatoblastoma (vincristine/irinotecan in high risk), Wilms (anaplastic: vincristine/irinotecan window in AREN0321), LGG (bevacizumab/irinotecan), DSRCT, HGG.
+F: - Toxicity:
+F: - Early (cholinergic) diarrhoea within 24 hours (acetylcholinesterase inhibition): sweating, cramps, salivation, lacrimation, bradycardia. Treat or prevent with atropine.
+F: - Late diarrhoea (after 24 hours; SN-38 mucosal injury): potentially severe with dehydration. Loperamide high-dose regimen, prophylactic oral cefixime or cefpodoxime (reduce bacterial β-glucuronidase), activated charcoal, hydration.
+F: - Myelosuppression (neutropenia), nausea and vomiting (moderately emetogenic), abdominal pain, anorexia, alopecia, transaminitis, hypersensitivity (rare).
+F: - Interactions: CYP3A4 inducers (enzyme-inducing anticonvulsants) and inhibitors (azoles), UGT1A1 inhibitors.
+F: - Topotecan:
+F: - Active drug (no activation); renal excretion (dose adjust).
+F: - Uses: neuroblastoma (cyclophosphamide/topotecan in COG high-risk induction cycles 1–2; relapse topotecan/temozolomide), RMS (VTC), Ewing relapse (cyclophosphamide/topotecan; AEWS1031 VTC arm), retinoblastoma (intravitreal and intra-arterial; episcleral implants), Wilms relapse (AREN1921), medulloblastoma relapse, AML (some regimens).
+F: - Toxicity: myelosuppression (dose-limiting; neutropenia and thrombocytopenia), mucositis, diarrhoea (less), alopecia, hepatotoxicity.
+F: ## Topoisomerase II inhibitors
+F: - Epipodophyllotoxins: etoposide (VP-16) and teniposide (VM-26). Non-intercalating TOP2 poisons, semisynthetic podophyllotoxin derivatives; late S/G2 phase. Schedule-dependent (prolonged exposure is more effective).
+F: - Uses of etoposide:
+F: - Germ cell tumours (BEP/PEb/JEb), AML (ADE induction; mitoxantrone/etoposide), ALL (relapse; consolidation in some protocols).
+F: - Ewing sarcoma (IE), RMS (IE in high risk), neuroblastoma (cisplatin/etoposide, CEM), Wilms (regimen M, relapse), retinoblastoma (CEV), brain tumours (infants, Head Start, ATRT, germinoma), lymphoma (Hodgkin ABVE-PC, BEACOPP; NHL relapse ICE; NK/T-cell).
+F: - HLH (HLH-94/2004), LCH (historical), conditioning (TBI/etoposide in ALL HSCT; CEM).
+F: - Oral metronomic etoposide (ependymoma relapse; palliative; Lanzkowsky).
+F: - Toxicity: myelosuppression (dose-limiting), hypotension with rapid infusion (give over at least 30–60 minutes), hypersensitivity (polysorbate 80; switch to etoposide phosphate), mucositis (high dose), alopecia, nausea, hepatotoxicity (high dose), peripheral neuropathy (rare).
+F: - Secondary AML/MDS: about 1–10% (Lanzkowsky), latency 1–3 years (peak 2–3), no preceding MDS, balanced 11q23 KMT2A rearrangements (also 21q22). Error-prone non-homologous end-joining after TOP2-mediated breaks at 11q23. Risk is dose- and schedule-dependent (weekly or twice-weekly epipodophyllotoxin, teniposide; with alkylators). Poor prognosis.
+F: - Anthracyclines and anthracenediones (doxorubicin, daunorubicin, idarubicin, epirubicin, mitoxantrone): DNA intercalation plus TOP2 poisoning plus free radicals; weaker inducers of 11q23 t-AML. Cardiotoxicity is key (see anthracycline answer).
+F: - Dexrazoxane (also a catalytic TOP2 inhibitor that doesn't stabilise cleavable complexes) protects the heart by chelating iron and depleting TOP2B (Lanzkowsky).
+F: - Others: amsacrine (intercalating TOP2 poison; relapsed AML), dactinomycin (intercalator, partly TOP2), mitoxantrone (AML, ALL relapse; less cardiotoxic, but cumulative risk remains).
+F: ## Combination principles
+F: Topoisomerase inhibitors are often combined with alkylators (synergy: irinotecan plus temozolomide; cyclophosphamide plus topotecan), with careful attention to overlapping myelosuppression and secondary leukaemia risk.
+@F w-antimetab
+F: ## Overview
+F: Antimetabolites are structural analogues of physiological purines, pyrimidines or folates. They interfere with nucleotide synthesis or are incorporated into DNA or RNA. They're S-phase cell-cycle-specific and schedule-dependent, and form the backbone of leukaemia therapy.
+F: ## Purine analogues
+F: - 6-Mercaptopurine (6-MP) and 6-thioguanine (6-TG):
+F: - Mechanism: prodrugs activated by HPRT to thioinosine monophosphate, then to thioguanine nucleotides (6-TGN). 6-TGN are incorporated into DNA, triggering mismatch-repair-mediated cytotoxicity. Methylmercaptopurine nucleotides (MeMPN) inhibit de novo purine synthesis.
+F: - Metabolism: TPMT (thiopurine methyltransferase) and NUDT15 inactivate thiopurines; xanthine oxidase metabolises 6-MP (allopurinol interaction: reduce 6-MP dose to 25–33%).
+F: - Pharmacogenomics:
+F: - TPMT variants (*2, *3A, *3C): heterozygotes (about 10%) need a dose reduction of about 30–70%; homozygous-deficient (about 1 in 300) need about 10% of the dose to avoid life-threatening myelosuppression.
+F: - NUDT15 variants (common in East Asians and Hispanics; also linked to toxicity, Lanzkowsky) require reduction.
+F: - Test before therapy (genotype or phenotype).
+F: - Uses: ALL maintenance (oral 6-MP daily, 75 mg/m², titrated to WBC or ANC targets, with weekly oral MTX); 6-TG in some delayed intensification phases; LCH (6-MP/MTX in high-risk maintenance); APL maintenance (ATRA/6-MP/MTX).
+F: - Toxicities:
+F: - Myelosuppression.
+F: - Hepatotoxicity (cholestasis; MeMPN-mediated with high TPMT activity, "shunters"; allopurinol co-therapy redirects metabolism).
+F: - 6-TG: hepatic sinusoidal obstruction syndrome (VOD) and portal hypertension, nodular regenerative hyperplasia. That's why 6-TG continuous maintenance was abandoned (UK MRC ALL97, COG CCG-1952).
+F: - Mucositis, pancreatitis (rare), hypoglycaemia (young children; fasting), photosensitivity, secondary malignancies (with high 6-TGN and TPMT deficiency plus RT: brain tumours, AML).
+F: - Adherence issues: monitor metabolites (6-TGN, MeMPN). Evening dosing has no proven benefit; avoid milk only in some guidance.
+F: - Fludarabine:
+F: - Mechanism: adenosine analogue (ara-adenine) resistant to adenosine deaminase; phosphorylated to F-ara-ATP; inhibits DNA polymerase, ribonucleotide reductase and DNA primase; incorporated into DNA and RNA. Also potently immunosuppressive (lymphotoxic).
+F: - Uses: AML (FLAG-Ida relapse), conditioning (Flu/Bu, Flu/Mel, Flu/Cy in RIC), lymphodepletion before CAR-T, JMML.
+F: - Toxicities: profound lymphopenia (CD4) and opportunistic infection (PCP, viral: needs irradiated blood products lifelong or per guidance), myelosuppression, neurotoxicity (high dose: cortical blindness, encephalopathy), autoimmune haemolysis, TLS, pneumonitis, renal clearance (dose adjust).
+F: - Cladribine (2-chlorodeoxyadenosine):
+F: - Mechanism: ADA-resistant purine analogue; accumulates in lymphocytes and monocytes (high dCK, low 5'-nucleotidase); causes DNA strand breaks and apoptosis, including in non-dividing cells.
+F: - Uses: LCH (multisystem refractory or relapsed, risk-organ-positive with cytarabine; CNS-LCH), hairy cell leukaemia (adults), AML (with cytarabine, CLAG), Rosai–Dorfman, Erdheim–Chester.
+F: - Toxicities: myelosuppression, prolonged lymphopenia (opportunistic infections, need for irradiated products), fever, neurotoxicity and nephrotoxicity (high dose), rash.
+F: - Clofarabine:
+F: - Second-generation purine nucleoside (hybrid of fludarabine and cladribine): inhibits ribonucleotide reductase and DNA polymerase, induces apoptosis via mitochondria.
+F: - Uses: FDA-approved for relapsed or refractory paediatric ALL (after 2 or more prior regimens, ages 1–21); in combination with cyclophosphamide and etoposide; AML; conditioning.
+F: - Toxicities: capillary leak syndrome or SIRS (prophylactic steroids), hepatotoxicity, nephrotoxicity, hand–foot syndrome, rash, infections (fungal), myelosuppression, tumour lysis, hypotension.
+F: - Nelarabine (T-ALL and T-LBL; prodrug of ara-G): neurotoxicity (somnolence, peripheral neuropathy, Guillain–Barré-like syndrome, demyelination). AALL0434 improved DFS in T-ALL.
+F: - Pentostatin (ADA inhibitor; cGVHD, hairy cell).
+F: ## Pyrimidine analogues
+F: - Cytarabine (cytosine arabinoside, ara-C):
+F: - Mechanism: deoxycytidine analogue. Transported via hENT1, phosphorylated by deoxycytidine kinase (dCK) to ara-CTP, which inhibits DNA polymerase and incorporates into DNA (chain termination). Inactivated by cytidine deaminase (high in liver and gut; short half-life, so continuous infusion or frequent dosing). S-phase specific.
+F: - Low or standard dose (75–200 mg/m²/day):
+F: - ALL consolidation and delayed intensification (75 mg/m²/day ×4 days in blocks, SC or IV with cyclophosphamide), IT cytarabine (30–70 mg by age; triple IT therapy).
+F: - AML induction (100–200 mg/m²/day continuous infusion ×7–10 days with daunorubicin, 7+3 or ADE).
+F: - Very low dose for transient abnormal myelopoiesis (TAM) in Down syndrome (0.5–1.5 mg/kg ×7 days) and myeloid leukaemia of Down syndrome (reduced-intensity).
+F: - Toxicities: myelosuppression, mucositis, nausea, "cytarabine (ara-C) syndrome" (fever, myalgia, bone pain, maculopapular rash, conjunctivitis, malaise 6–12 hours after; steroids), hepatotoxicity, chemical arachnoiditis with IT (headache, fever, meningism).
+F: - High-dose cytarabine (HDAC; 1–3 g/m² every 12 hours, e.g. ×4–6 doses):
+F: - Uses: AML consolidation (Capizzi or HiDAC blocks), relapsed ALL, ALL high-risk blocks (BFM HR), infant ALL, lymphoma (DHAP, CYVE in FAB/LMB), CNS penetration (achieves cytotoxic CSF levels; CNS disease), FLAG.
+F: - Additional toxicities:
+F: - Cerebellar toxicity (ataxia, dysarthria, nystagmus; check before each dose: finger–nose, writing, gait; risk higher with age, renal impairment and high cumulative dose; stop permanently if it occurs), encephalopathy, seizures.
+F: - Keratoconjunctivitis (corneal toxicity: prophylactic steroid eye drops every 6 hours, continuing 24–48 hours after the last dose).
+F: - Viridans streptococcal bacteraemia and sepsis with ARDS (empirical vancomycin for fever after HDAC; Lanzkowsky), severe mucositis and typhlitis.
+F: - Palmar–plantar erythrodysaesthesia (hand–foot syndrome), skin rash or desquamation.
+F: - Hepatotoxicity, pancreatitis, non-cardiogenic pulmonary oedema, pericarditis.
+F: - Profound and prolonged myelosuppression.
+F: - Renal impairment raises CNS toxicity, so adjust dose.
+F: - 5-Fluorouracil (5-FU): thymidylate synthase inhibition (FdUMP with leucovorin enhancing binding) and RNA incorporation. DPD deficiency (DPYD variants: severe toxicity; test before use). Uses: hepatoblastoma (C5V), nasopharyngeal carcinoma (cisplatin/5-FU), adult GI cancers. Toxicities: mucositis, diarrhoea, myelosuppression, hand–foot syndrome, cardiotoxicity (coronary vasospasm), cerebellar ataxia. Capecitabine is the oral prodrug.
+F: - Gemcitabine (2',2'-difluorodeoxycytidine):
+F: - Mechanism: dCK-activated; dFdCTP inhibits DNA synthesis ("masked chain termination"); dFdCDP inhibits ribonucleotide reductase (self-potentiation). Radiosensitiser.
+F: - Uses: relapsed Hodgkin lymphoma (gemcitabine/vinorelbine; IGEV), relapsed sarcomas (gemcitabine/docetaxel: osteosarcoma, UPS, Ewing), germ cell tumour relapse, NPC (gemcitabine/cisplatin), HCC (GEMOX), adult pancreatic and lung cancer.
+F: - Toxicities: myelosuppression (thrombocytopenia), flu-like syndrome and fever, transaminitis, rash, oedema, pneumonitis, haemolytic uraemic syndrome or TMA (rare), capillary leak, radiation recall, PRES.
+F: - Azacitidine and decitabine (hypomethylating agents; cytidine analogues; DNMT inhibition and DNA hypomethylation):
+F: - Uses: MDS (paediatric, bridging to HSCT), JMML (azacitidine: FDA-approved for paediatric JMML 2022; before HSCT), AML (relapsed; with venetoclax), post-HSCT maintenance.
+F: - Toxicities: myelosuppression, injection-site reactions, nausea, infections.
+F: - Hydroxyurea (ribonucleotide reductase inhibitor; S phase): cytoreduction in hyperleukocytosis (AML, CML), sickle cell disease (raises HbF), polycythaemia, essential thrombocythaemia. Myelosuppression, macrocytosis, skin changes.
+F: ## Folate antagonists
+F: Methotrexate, pralatrexate, pemetrexed (see the HD-MTX answer).
+@F w-hdmtx
+F: ## Pharmacology
+F: - Methotrexate (MTX) competitively and tightly inhibits dihydrofolate reductase (DHFR). This depletes tetrahydrofolate, inhibiting thymidylate and purine synthesis (S-phase). Intracellular polyglutamation (FPGS) retains MTX and also inhibits thymidylate synthase and GAR/AICAR transformylase.
+F: - Transported in by the reduced folate carrier (RFC/SLC19A1); effluxed by ABC transporters.
+F: - About 90% renally excreted (filtration and tubular secretion) unchanged, plus 7-hydroxy-MTX (less soluble; precipitates in acidic urine). Third-space accumulation (pleural effusions, ascites, oedema) prolongs exposure.
+F: - High-dose MTX (HD-MTX: 1–5 g/m² in ALL, e.g. 5 g/m² over 24 hours in BFM; 12 g/m² over 4 hours in osteosarcoma; 3–8 g/m² in lymphoma and CNS lymphoma; Capizzi escalating MTX without rescue) achieves high CNS and tumour levels (CNS prophylaxis), overcoming transport resistance.
+F: - Leucovorin (folinic acid) bypasses the DHFR block, rescuing normal cells. Timing is crucial: too early reduces efficacy; too late (beyond 42–48 hours) allows irreversible toxicity.
+F: ## Risk factors for toxicity (delayed clearance)
+F: - Renal impairment (pre-existing, dehydration, nephrotoxins), acidic urine (MTX and 7-OH-MTX precipitation), third spaces.
+F: - Drug interactions reducing renal clearance or displacing protein binding: co-trimoxazole (also additive antifolate), NSAIDs, penicillins (piperacillin), proton pump inhibitors, probenecid, ciprofloxacin, levetiracetam (reported), salicylates, vitamin C (urine acidification), aminoglycosides, amphotericin, IV contrast.
+F: - Pharmacogenomic variants (SLCO1B1), Down syndrome (increased toxicity: reduced dose), older age (adolescents), obesity.
+F: - Osteosarcoma doses (12 g/m²) have a higher risk.
+F: ## Prevention
+F: - Pre-treatment checklist: normal renal function (creatinine, GFR), urine output, LFTs (and bilirubin), blood counts, no effusions or ascites (drain before), stop interacting drugs (co-trimoxazole 48–72 hours before and until clearance; NSAIDs, PPIs, penicillins), patient weight.
+F: - Hyperhydration: 2.5–3 L/m²/day (e.g. 125–200 mL/m²/hour) from 4–12 hours before MTX until clearance (MTX under 0.1–0.2 µmol/L).
+F: - Urinary alkalinisation with sodium bicarbonate in IV fluids (± acetazolamide) to keep urine pH 7.0–8.0 before and throughout. MTX solubility increases 10-fold for each unit of pH. Don't start the infusion until urine pH is 7 or more.
+F: - Strict fluid balance (input/output every 4 hours), diuretics for fluid retention, daily weight, creatinine monitoring.
+F: - Leucovorin rescue starting at 24–42 hours after the start of MTX (protocol-dependent; Lanzkowsky's osteosarcoma regimen: 24 hours after the start, 15 mg/m² every 6 hours), dose-adjusted by MTX levels (nomogram, Lanzkowsky Table 26.3), continued until MTX is under 0.1 µmol/L (or 0.25 in some protocols).
+F: - MTX levels at 24, 36 and 42/48 hours, and every 24 hours until below threshold (Lanzkowsky: start monitoring 4 hours after starting, then every 24 hours).
+F: - Mouth care (mucositis), antiemetics, avoid unnecessary interacting drugs, glucarpidase availability.
+F: ## Management of delayed clearance or AKI
+F: - Defined as MTX levels above expected at specific time points (e.g. over 1 µmol/L at 42 hours, or over 0.4 at 48 hours in some protocols; osteosarcoma: over 1 µmol/L at 48 hours or over 0.1 at 72 hours), or a 50–100% rise in creatinine.
+F: - Increase hydration (3–4.5 L/m²/day) and continue alkalinisation; monitor fluid balance and urine output.
+F: - Increase leucovorin dose and frequency per nomogram (e.g. 100 mg/m² every 3–6 hours for very high levels). High-dose leucovorin can't fully compete at very high MTX levels.
+F: - Glucarpidase (carboxypeptidase G2; Voraxaze): a recombinant bacterial enzyme that hydrolyses extracellular MTX to inactive DAMPA and glutamate, lowering plasma MTX by over 97% within 15 minutes. Indicated for toxic MTX levels with delayed clearance from renal impairment (Lanzkowsky). Best given within 48–60 hours (consensus: MTX over 50 µmol/L at 24 hours, over 30 at 36 hours, over 10 at 42 hours, or over 5 at 48 hours, with AKI). Dose 50 units/kg IV. Separate leucovorin by at least 2 hours before or after glucarpidase, because leucovorin is also a substrate (Lanzkowsky). Continue leucovorin by levels (use HPLC/LC-MS assays after glucarpidase, since immunoassays cross-react with DAMPA for 48 hours).
+F: - Supportive care for AKI: avoid nephrotoxins, renal dosing of drugs, dialysis for volume overload or electrolytes. High-flux haemodialysis or haemoperfusion (charcoal) is rarely needed when glucarpidase is available; MTX rebounds after dialysis.
+F: - Thymidine rescue (historical).
+F: - Hold subsequent MTX courses until renal function recovers; consider dose reduction; future courses with enhanced monitoring.
+F: ## Clinical toxicities of HD-MTX
+F: - Acute kidney injury (crystal nephropathy and direct tubular toxicity; about 2–10% with HD-MTX; higher at 12 g/m²): usually reversible.
+F: - Mucositis (oral and GI), diarrhoea.
+F: - Myelosuppression (neutropenia, thrombocytopenia).
+F: - Hepatotoxicity: acute transaminitis (common, usually transient within 1–2 weeks; not a reason to delay alone), hyperbilirubinaemia (reduce dose if bilirubin over 2–3 mg/dL), chronic fibrosis with prolonged oral MTX.
+F: - Neurotoxicity:
+F: - Acute (within 24 hours): somnolence, confusion, seizures.
+F: - Subacute stroke-like syndrome (days 2–14): hemiparesis, aphasia, dysarthria, seizures; DWI restriction; usually resolves within 72 hours. Associated with homocysteine and adenosine. Dextromethorphan (NMDA antagonist) and aminophylline (adenosine antagonist) have been used, with debated evidence. Re-challenge is usually safe.
+F: - Chronic leukoencephalopathy (especially with cranial RT and IT MTX): cognitive deficits.
+F: - Skin: dermatitis, rash, photosensitivity, TEN (rare); radiation recall.
+F: - Pulmonary: hypersensitivity pneumonitis (rare). Ocular: conjunctivitis.
+F: - Infection risk (neutropenia, mucositis).
+F: ## Intrathecal MTX toxicity and overdose
+F: Chemical arachnoiditis, myelopathy, leukoencephalopathy, seizures. Accidental IT overdose: CSF drainage and exchange (ventriculolumbar perfusion), intrathecal glucarpidase, systemic leucovorin, dexamethasone.
