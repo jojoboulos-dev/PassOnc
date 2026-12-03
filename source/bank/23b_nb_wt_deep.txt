@@ -9,6 +9,10 @@ Q: Which INRG stage describes a localised tumour with one or more image-defined 
 - MS
 - 4S
 E: L1 has no IDRFs; L2 has at least one.
+W: L1 has no IDRFs.
+W: M is metastatic.
+W: MS is the infant metastatic pattern.
+W: 4S is an INSS stage.
 Q: Which is an image-defined risk factor in neuroblastoma?
 * Encasement of the superior mesenteric artery
 - Tumour diameter of 3 cm
@@ -16,6 +20,10 @@ Q: Which is an image-defined risk factor in neuroblastoma?
 - Hyperdiploid tumour
 - Age under 18 months
 E: IDRFs reflect surgical risk at diagnosis.
+W: Size alone is not an IDRF.
+W: VMA is a biochemical marker.
+W: Ploidy is biological.
+W: Age is not an IDRF.
 Q: What defines INRG stage MS?
 * Age under 18 months with metastases limited to skin, liver and marrow (<10%)
 - Any child with liver metastases
@@ -23,6 +31,10 @@ Q: What defines INRG stage MS?
 - Bilateral adrenal tumours
 - Age over 5 with skin nodules
 E: MS (old 4S under 12 months) often regresses spontaneously.
+W: Liver metastases alone do not define MS.
+W: Bone metastases exclude MS.
+W: Bilateral adrenal tumours are not the definition.
+W: Age over 5 excludes MS.
 Q: Which antigen is targeted by dinutuximab?
 * GD2 disialoganglioside
 - CD20
@@ -30,6 +42,10 @@ Q: Which antigen is targeted by dinutuximab?
 - GD3 only
 - PD-1
 E: Anti-GD2 antibody with GM-CSF and isotretinoin improved EFS in high-risk neuroblastoma.
+W: CD20 is rituximab's target.
+W: CD30 is brentuximab's target.
+W: GD3 is not dinutuximab's target.
+W: PD-1 is a checkpoint target.
 Q: Which side effect of anti-GD2 therapy requires opioid infusions?
 * Neuropathic pain
 - Hyperglycaemia
@@ -37,6 +53,10 @@ Q: Which side effect of anti-GD2 therapy requires opioid infusions?
 - Hepatic SOS
 - Tumour lysis
 E: GD2 is expressed on peripheral nerve fibres.
+W: Hyperglycaemia is not the key toxicity.
+W: Alopecia is not typical.
+W: SOS is not typical.
+W: TLS is not typical.
 Q: Which consolidation approach was superior in COG ANBL0532?
 * Tandem autologous transplant (thiotepa/cyclophosphamide then CEM)
 - Single CEM transplant
@@ -44,6 +64,10 @@ Q: Which consolidation approach was superior in COG ANBL0532?
 - Allogeneic HSCT
 - Total body irradiation-based transplant
 E: Tandem transplant improved 3-year EFS (about 62% vs 48%).
+W: Single CEM transplant was inferior.
+W: Transplant was beneficial.
+W: Allogeneic HSCT is not used.
+W: TBI is not used.
 Q: Which agent, an ornithine decarboxylase inhibitor, is used as maintenance after immunotherapy in high-risk neuroblastoma?
 * Eflornithine (DFMO)
 - Isotretinoin
@@ -51,6 +75,10 @@ Q: Which agent, an ornithine decarboxylase inhibitor, is used as maintenance aft
 - Temozolomide
 - Imatinib
 E: DFMO targets polyamine synthesis downstream of MYCN; approved in 2023.
+W: Isotretinoin is a retinoid.
+W: Lorlatinib is an ALK inhibitor.
+W: Temozolomide is an alkylator.
+W: Imatinib is a TKI.
 Q: Which neuroblastoma patients typically develop opsoclonus–myoclonus–ataxia?
 * Children with low-stage, biologically favourable tumours
 - Infants with MYCN-amplified metastatic disease
@@ -58,6 +86,10 @@ Q: Which neuroblastoma patients typically develop opsoclonus–myoclonus–ataxi
 - Patients with bone marrow failure
 - Children after high-dose chemotherapy
 E: OMA is immune-mediated and often leaves long-term neurocognitive sequelae.
+W: OMAS tumours are rarely MYCN-amplified.
+W: ATRX loss is an AYA feature.
+W: Marrow failure is unrelated.
+W: OMAS is paraneoplastic at presentation.
 Q: Which syndrome of watery diarrhoea and hypokalaemia can complicate neuroblastoma?
 * VIP secretion (Kerner–Morrison)
 - Carcinoid syndrome
@@ -65,6 +97,10 @@ Q: Which syndrome of watery diarrhoea and hypokalaemia can complicate neuroblast
 - Cushing syndrome
 - SIADH
 E: Diarrhoea resolves after tumour resection.
+W: Carcinoid syndrome is serotonin-mediated.
+W: Zollinger–Ellison is gastrin-mediated.
+W: Cushing syndrome is cortisol-mediated.
+W: SIADH causes hyponatraemia.
 Q: What is the preferred first treatment for symptomatic cord compression from neuroblastoma in most children?
 * Immediate chemotherapy with dexamethasone
 - Laminectomy in all cases
@@ -72,6 +108,10 @@ Q: What is the preferred first treatment for symptomatic cord compression from n
 - Observation
 - Surgical resection of the abdominal primary first
 E: Laminectomy is reserved for rapid deterioration and causes later spinal deformity.
+W: Laminectomy is not first line.
+W: RT is not first line.
+W: Observation risks deficits.
+W: Resecting the abdominal primary first delays decompression.
 Q: How should an asymptomatic small adrenal mass in a 3-month-old be managed?
 * Observation with serial ultrasound and catecholamines
 - Immediate adrenalectomy
@@ -79,6 +119,10 @@ Q: How should an asymptomatic small adrenal mass in a 3-month-old be managed?
 - MIBG therapy
 - Radiotherapy
 E: Most perinatal adrenal neuroblastomas regress.
+W: Surgery is unnecessary for most.
+W: Chemotherapy is unnecessary.
+W: MIBG therapy is unnecessary.
+W: RT is unnecessary.
 Q: Which ALK inhibitor is being added to frontline high-risk therapy for ALK-aberrant neuroblastoma?
 * Lorlatinib
 - Imatinib
@@ -86,6 +130,10 @@ Q: Which ALK inhibitor is being added to frontline high-risk therapy for ALK-abe
 - Ruxolitinib
 - Gefitinib
 E: Lorlatinib overcomes the F1174L resistance mutation that limits crizotinib.
+W: Imatinib targets BCR–ABL1/KIT/PDGFR.
+W: Vemurafenib targets BRAF V600E.
+W: Ruxolitinib targets JAK.
+W: Gefitinib targets EGFR.
 Q: What is the most specific immunohistochemical marker of neuroblastoma?
 * PHOX2B
 - CD99
@@ -93,6 +141,10 @@ Q: What is the most specific immunohistochemical marker of neuroblastoma?
 - WT1
 - CD45
 E: Synaptophysin, chromogranin and NSE are also positive.
+W: CD99 supports Ewing.
+W: Desmin supports RMS.
+W: WT1 supports Wilms/DSRCT.
+W: CD45 supports lymphoma.
 Q: Which radiotherapy dose is given to the primary site in high-risk neuroblastoma?
 * About 21.6 Gy
 - 54 Gy
@@ -100,6 +152,10 @@ Q: Which radiotherapy dose is given to the primary site in high-risk neuroblasto
 - 70 Gy
 - No radiotherapy
 E: Residual disease may receive a boost.
+W: 54 Gy is far too high.
+W: 4.5 Gy is too low.
+W: 70 Gy is far too high.
+W: RT is standard.
 
 
 Q: Relapsed high-risk NB is commonly treated with:
@@ -109,6 +165,10 @@ Q: Relapsed high-risk NB is commonly treated with:
 - ABVD
 - Imatinib
 E: ANBL1221 showed high response rates.
+W: VA is Wilms therapy.
+W: MAP is osteosarcoma therapy.
+W: ABVD is Hodgkin therapy.
+W: Imatinib has no role.
 
 @T wt-deep | Renal tumors | Wilms tumour high-yield: staging pitfalls, regimens, bilateral disease and syndromes | easy | Lanzkowsky ch. 24
 R: In the COG approach the kidney is removed first, with lymph node sampling, and any spill, biopsy or positive margin makes the tumour stage III. Very low-risk Wilms (under 2 years, under 550 g, stage I, nodes sampled) can be cured by nephrectomy alone; EE4A (vincristine, actinomycin) treats stage I/II favourable histology and DD4A adds doxorubicin for stage III/IV, with flank RT 10.8 Gy for stage III and whole-lung RT for slow-responding lung metastases. Combined LOH 1p/16q and 1q gain are adverse; diffuse anaplasia signals chemoresistance. Bilateral tumours get preoperative chemotherapy and nephron-sparing surgery.
