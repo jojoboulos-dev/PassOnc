@@ -1,0 +1,147 @@
+@W w-ball-mrd | Leukaemia | 15 | Nov 2025 (602C); recalled
+Q: Diagnosis, risk stratification and treatment of paediatric B-ALL, and the impact of end-induction MRD on treatment adaptation.
+O: Diagnosis: CBC/film, marrow ≥20–25% lymphoblasts; flow immunophenotype (CD19, CD10, CD22, cCD79a, TdT, CD34; exclude MPAL); karyotype, FISH (ETV6–RUNX1, BCR–ABL1, KMT2A, iAMP21, hyper/hypodiploidy), DNA index, RNA/NGS fusion panel for Ph-like/DUX4/ZNF384; CSF cytospin (CNS1/2/3); testes exam; germline TP53 if low-hypodiploid; TPMT/NUDT15.
+O: Risk (NCI + genetics + response): standard risk = age 1–9.99 and WBC <50k; high risk = age ≥10 or WBC ≥50k; favourable genetics (ETV6–RUNX1, high hyperdiploidy, DUX4) vs unfavourable (KMT2A, hypodiploid, iAMP21, Ph, Ph-like, TCF3–HLF); CNS3, testicular disease, steroid prophase response (BFM day 8 blood), day 15/end-induction MRD.
+O: Treatment phases: induction (3- or 4-drug: steroid, vincristine, PEG-asparaginase ± anthracycline), consolidation (CNS-directed IT MTX ± HD-MTX), interim maintenance, delayed intensification, maintenance (6-MP/MTX ± pulses) to ~2–2.5 years; Ph+ adds TKI; blinatumomab now added in consolidation for SR/average-risk (AALL1731) improving DFS.
+O: MRD methods: flow (10⁻⁴), IG/TCR qPCR (10⁻⁵), NGS (10⁻⁶); time-points day 8/15 and end-induction (day 29–33), end-consolidation (EOC, week 12).
+O: MRD-adapted changes: EOI MRD <0.01% → de-intensify (e.g., omit anthracycline in favourable SR, reduce intensification); MRD ≥0.01% → treat as high/very-high risk with augmented BFM; persistent EOC MRD ≥0.01% → blinatumomab/inotuzumab or CAR-T bridging to HSCT; NGS-MRD-negative patients have >95% EFS.
+O: Prognosis: overall EFS ~90%; MRD is the single strongest independent predictor in all subgroups.
+@W w-tall | Leukaemia | 15 | Recalled (MAB/T-ALL paper)
+Q: Approach to treatment of newly diagnosed and relapsed T-ALL and T-lymphoblastic lymphoma.
+O: Features: 12–15% of ALL; older boys, high WBC, mediastinal mass (airway/SVC risk — CT, avoid GA, steroids before tissue if critical, use pleural fluid/marrow/blood for diagnosis), CNS involvement; ETP subtype; genetics NOTCH1/FBXW7, CDKN2A, TAL1/TLX1/TLX3, HOXA, LMO2.
+O: Newly diagnosed T-ALL: high-risk BFM backbone (dexamethasone, HD-MTX or Capizzi MTX, augmented intensification); nelarabine added in COG AALL0434 improved DFS (no added neurotoxicity overall); cranial RT now limited (CNS3 in some protocols); MRD at end-induction and end-consolidation guides; HSCT in CR1 only for persistent MRD/induction failure.
+O: T-LBL: treated like T-ALL (BFM-90/NHL-BFM type, ~24 months); Murphy stage III–IV; EFS 80–90%; mediastinal residual mass alone not an indication for RT; no reliable MRD—minimal disseminated disease in marrow under study.
+O: Relapse: poor (OS 20–40% T-ALL, <30% T-LBL); re-induction (e.g., UKALL R3-like, nelarabine-cyclophosphamide-etoposide, bortezomib-based AALL07P1) then allogeneic HSCT in CR2; novel—daratumumab (CD38), venetoclax/navitoclax, CD7 CAR-T (base-edited/donor-derived), CD5 CAR-T, ruxolitinib for JAK-STAT, γ-secretase inhibitors (NOTCH).
+@W w-phall | Leukaemia | 10 | Recalled
+Q: Diagnosis and management of Philadelphia-positive and Ph-like ALL in children.
+O: Ph+ ALL: t(9;22) BCR–ABL1 p190 (minor bcr) in 3–5% of childhood ALL; older, high WBC; FISH/RT-PCR at diagnosis; adverse historically.
+O: Treatment: intensive chemotherapy + TKI from induction (imatinib in COG AALL0031/EsPhALL; dasatinib better CNS penetration—AALL0622, CA180-372; ponatinib in AALL1631/EsPhALL2017 for T315I); HSCT now reserved for poor MRD responders (no benefit in good responders on TKI); post-HSCT TKI maintenance; blinatumomab (chemo-sparing) under study.
+O: Monitoring: BCR–ABL1 qPCR + IG/TCR MRD; ABL1 kinase-domain mutation testing on resistance (T315I → ponatinib); IKZF1-plus profile worse.
+O: Ph-like ALL: kinase-activated profile resembling Ph+ without BCR–ABL1 (10–15% of children, more in AYA/Hispanic); CRLF2 rearrangement ± JAK mutations, ABL-class fusions (ABL1, ABL2, PDGFRB, CSF1R), JAK2/EPOR rearrangements; detect with low-density array/RNA-seq.
+O: Ph-like therapy: ABL-class → add dasatinib/imatinib; JAK-STAT → ruxolitinib (AALL1521) with chemo; generally treated as high risk with MRD-directed intensification.
+@W w-aml-risk | Leukaemia | 15 | Recalled x2 (risk stratification of AML; FLT3 AML)
+Q: Risk stratification of paediatric AML, with focus on FLT3-mutated AML.
+O: Work-up: marrow morphology, flow (MRD-able LAIP), karyotype, FISH (KMT2A, CBF, inv(3), monosomy 7), molecular panel (FLT3-ITD/allelic ratio, FLT3-TKD, NPM1, CEBPA bZIP, WT1, KIT, RUNX1, cryptic fusions NUP98–NSD1, CBFA2T3–GLIS2, KMT2A partners), CSF.
+O: Low risk: t(8;21), inv(16)/t(16;16) (CBF), NPM1, CEBPA biallelic/bZIP, t(1;11) KMT2A–AFF1/MLLT11, APL separately; and MRD-negative after induction 1.
+O: High risk: monosomy 7, del(5q)/−5, inv(3)/t(3;3), t(6;9) DEK–NUP214, FLT3-ITD with high allelic ratio (without NPM1), NUP98–NSD1/KDM5A, CBFA2T3–GLIS2, KMT2A with poor partners (t(6;11), t(10;11)), t(9;22), complex karyotype; MRD ≥0.1% after induction 1; induction failure.
+O: Standard (intermediate): everything else; MRD decides HSCT in many protocols.
+O: FLT3: ITD in 10–15% of paediatric AML (rises with age), AR ≥0.4 poor; NPM1 co-mutation mitigates. Treatment: standard ADE/MAE + FLT3 inhibitor (sorafenib in AAML1031 improved EFS; gilteritinib/midostaurin in current trials), allo-HSCT in CR1 for high-AR without NPM1, post-HSCT FLT3 inhibitor maintenance.
+O: Risk-adapted therapy: low risk → chemo only (4–5 courses, ± GO for CD33+); high risk → allo-HSCT in CR1 (MSD/MUD/haplo); KMT2A-r → menin inhibitors in trials (revumenib approved for R/R from age 1).
+@W w-cml-resp | Leukaemia | 10 | Recalled (CML inadequate response)
+Q: Definitions and management of inadequate response (failure/warning) to TKI in childhood CML.
+O: ELN milestones (international scale, IS): 3 months BCR–ABL1 ≤10% (optimal), >10% warning, >10% confirmed in 1–3 months = failure if high-risk; 6 months ≤1% optimal, >10% failure; 12 months ≤0.1% (MMR) optimal, >1% failure; any time loss of CHR/CCyR/MMR or new mutations = failure.
+O: Causes: non-adherence (most common in adolescents), drug interactions, ABL1 kinase-domain mutations, clonal evolution/additional chromosomal abnormalities, BCR–ABL1-independent resistance.
+O: Work-up: confirm adherence and levels, repeat qPCR, kinase-domain mutation testing (Sanger/NGS), marrow cytogenetics for ACA/progression.
+O: Management: switch to second-generation TKI (dasatinib or nilotinib — both approved in children; bosutinib newer); choose by mutation (T315I → ponatinib or asciminib; F317L/V299L avoid dasatinib; Y253H/E255K/F359V avoid nilotinib); failure of 2 TKIs or progression → allo-HSCT; blast phase → ALL/AML-type induction + TKI then HSCT.
+O: Paediatric issues: growth retardation, bone mineral changes, thyroid; TFR only in trials.
+@W w-lch | Lymphoma & histiocytosis | 15 | Recalled x2 (LCH; SS and MS relapsed LCH)
+Q: Classification, risk stratification and treatment of LCH, including relapsed single-system and multisystem disease.
+O: Biology: myeloid neoplasia with MAPK activation (BRAF V600E ~55–60%, MAP2K1 ~20%, others); CD1a+/CD207(langerin)+, S100+; BRAF V600E in circulating cells marks high-risk disease.
+O: Classification (Histiocyte Society): single-system (unifocal or multifocal bone, skin, node, lung, CNS) vs multisystem with or without risk organs (liver, spleen, haematopoietic); CNS-risk lesions (orbit, mastoid, temporal, sphenoid, zygomatic, maxillary bone, anterior/middle cranial fossa) → DI and neurodegeneration risk.
+O: First line: SS unifocal bone → curettage/intralesional steroid; skin-only isolated → observe/topical; SS-multifocal bone, CNS-risk and MS → vinblastine/prednisone 6 weeks induction (repeat if partial) then maintenance to 12 months (LCH-III/IV), add 6-MP for risk-organ disease.
+O: Relapsed SS/low-risk MS: cytarabine (100–150 mg/m²), or re-treatment with VBL/prednisone, or 2-CdA, indomethacin/bisphosphonates for bone; most respond.
+O: Relapsed/refractory risk-organ MS: cladribine + cytarabine (salvage, high toxicity), BRAF inhibitors (dabrafenib/vemurafenib) or MEK inhibitors (trametinib, cobimetinib) with rapid responses but relapse on stopping; HSCT (RIC) for refractory; LCH-ND — MAPK inhibitors, cytarabine, IVIG.
+O: Sequelae: DI, growth hormone deficiency, orthopaedic, hearing, sclerosing cholangitis, lung fibrosis, neurodegeneration — long-term follow-up.
+@W w-pgf | HSCT | 10 | Recalled (poor graft function post BMT)
+Q: Definition, diagnosis and management of poor graft function and graft failure after HSCT.
+O: Definitions: primary graft failure = no neutrophil engraftment (ANC <0.5 ×10⁹/L) by day +28 (+42 cord) with low donor chimerism; secondary graft failure = loss after initial engraftment; poor graft function = ≥2 cytopenias (ANC <1.0, platelets <20–30, Hb <8–10 or transfusion-dependent) with full donor chimerism and hypocellular marrow, without relapse or severe GVHD.
+O: Risk factors: low CD34 dose, HLA mismatch/donor-specific anti-HLA antibodies, cord blood, RIC, ABO major mismatch, CMV/HHV-6/EBV infection, drugs (ganciclovir, MMF, TMP-SMX, valganciclovir), GVHD, iron overload, marrow stromal damage, non-malignant disease (SAA, haemoglobinopathies).
+O: Work-up: chimerism (peripheral blood T/myeloid), marrow cellularity and relapse assessment, viral PCRs, DSA, drug review.
+O: Management: remove myelotoxic drugs, treat viruses; G-CSF; TPO agonists (eltrombopag/romiplostim) for thrombocytopenia; CD34-selected stem-cell boost without conditioning for PGF with full chimerism (good response ~70–80%); second HSCT (often different donor, immunosuppressive conditioning) for graft failure/rejection; DLI not for PGF (GVHD).
+@W w-aiha | Transfusion & supportive care | 10 | Recalled (MAB/T-ALL paper)
+Q: Diagnosis and management of autoimmune haemolytic anaemia in children.
+O: Types: warm IgG (most; often post-viral, SLE, ALPS, Evans, immunodeficiency, lymphoma), cold agglutinin IgM (Mycoplasma, EBV), paroxysmal cold haemoglobinuria (Donath–Landsteiner biphasic IgG, post-viral), mixed, drug-induced.
+O: Diagnosis: anaemia with reticulocytosis (may be low early), spherocytes, raised bilirubin/LDH, low haptoglobin, haemoglobinuria (intravascular); DAT polyspecific then monospecific (IgG vs C3); DAT-negative AIHA in 3–11%; screen for SLE, ALPS (DNT cells), immunodeficiency, lymphoproliferation, infections.
+O: Warm AIHA treatment: prednisolone 1–2 mg/kg/day (up to 4 mg/kg/day or IV methylprednisolone if severe), slow taper over months; IVIG adjunct (poor efficacy alone); rituximab second line (also first-line with Evans); then MMF, sirolimus, azathioprine, bortezomib; splenectomy rarely.
+O: Cold AIHA/PCH: keep warm, warm blood products; PCH self-limiting — supportive; steroids ineffective in cold AIHA; rituximab, plasmapheresis, complement inhibitors (sutimlimab) in adults.
+O: Transfusion: never withhold in life-threatening anaemia — "least incompatible" units, slowly, after alloantibody exclusion; folic acid; thromboprophylaxis consideration; monitor Hb/reticulocytes.
+@W w-pf-tumours | CNS tumours | 15 | Nov 2025 (602C); recalled
+Q: Differential diagnosis, diagnostic approach and treatment of childhood posterior fossa tumours.
+O: DD: medulloblastoma (vermis/4th ventricle roof, 3–10 years; hyperdense CT, restricted diffusion); pilocytic astrocytoma (cerebellar hemisphere, cyst with mural nodule, low ADC not restricted); ependymoma PFA/PFB (4th ventricle floor, plastic extension through foramina of Luschka/Magendie, calcification); ATRT (<3 years, haemorrhage, eccentric); DIPG/diffuse midline glioma (pons, short history, cranial nerve palsies, long tracts); others — haemangioblastoma (VHL), choroid plexus tumours, dermoid/epidermoid, ETMR.
+O: Clinical: raised ICP (morning headache, vomiting, papilloedema, head enlargement in infants), truncal/limb ataxia, nystagmus, head tilt, cranial nerve palsies (brainstem), torticollis.
+O: Work-up: MRI brain + whole spine pre-op (or within 48 h post), DWI/ADC, MRS; CSF cytology ≥14 days post-op; AFP/β-hCG if pineal also; post-op MRI within 72 h for residual; tissue for histology, methylation profiling, molecular (WNT/SHH/G3/G4, TP53, MYC/MYCN; ependymoma PFA/PFB; BRAF in PA).
+O: Treatment: manage hydrocephalus (dexamethasone, EVD or ETV), maximal safe resection (posterior fossa syndrome/cerebellar mutism risk); MB — risk-adapted CSI 18–23.4 Gy (36 Gy HR) + boost 54 Gy + chemotherapy (cisplatin, CCNU, vincristine, cyclophosphamide), infants avoid RT; PA — GTR curative, chemo/BRAF-MEK for residual progressive; ependymoma — GTR + focal RT 54–59.4 Gy (even ≥1 year), observation selected; ATRT — surgery, intensive chemo/HDCT, RT; DIPG — focal RT 54 Gy, trials (ONC201 for H3K27M).
+O: Prognosis: WNT MB >95%, PA >90% after GTR, PFA ependymoma worse than PFB, DIPG median survival <1 year.
+@W w-brain-target | CNS tumours | 10 | Recalled (target therapy in brain tumours)
+Q: Targeted therapy in paediatric brain tumours.
+O: LGG: BRAF V600E → dabrafenib + trametinib (first-line, superior to carboplatin/vincristine — FDA 2023); KIAA1549–BRAF fusion/NF1 → MEK inhibitors (selumetinib, trametinib), tovorafenib (type II pan-RAF, FDA 2024 relapsed LGG with BRAF fusion/V600); NTRK fusions → larotrectinib/entrectinib; FGFR → erdafitinib (trials); mTOR → everolimus for SEGA in TSC.
+O: HGG/DMG: BRAF V600E HGG → dabrafenib/trametinib; H3K27M DMG → ONC201 (dordaviprone, accelerated approval 2025 for recurrent H3 K27M DMG); NTRK/ALK/ROS1 fusions in infant hemispheric glioma → larotrectinib, lorlatinib, entrectinib; IDH-mutant → vorasidenib (adolescents ≥12).
+O: Medulloblastoma: SHH → SMO inhibitors (vismodegib/sonidegib) only after skeletal maturity (growth plate fusion), ineffective with downstream (SUFU, GLI2, MYCN) lesions; CDK4/6 inhibitors in trials.
+O: Ependymoma/others: no approved targeted agent; ZFTA–RELA under study; ATRT — EZH2 inhibitor tazemetostat (trials), CDK4/6; craniopharyngioma — BRAF in papillary (adult), MEK/IL-6/tocilizumab in adamantinomatous (trials).
+O: Principles: molecular profiling (NGS, methylation) at diagnosis/relapse; consider BBB penetration, growth plate effects, rebound on stopping MAPK inhibitors; best within trials.
+@W w-nhl-target | Lymphoma | 10 | Recalled ("tricky question" — all classes, line, alone vs combination)
+Q: Targeted therapy in the management of paediatric NHL.
+O: Anti-CD20 (rituximab): first line, combined with LMB chemotherapy for high-risk mature B-NHL (Inter-B-NHL ritux 2010: 3-year EFS 94% vs 82%); also PTLD (alone first, then with low-dose chemo), PMBL (DA-EPOCH-R).
+O: Anti-CD30 (brentuximab vedotin): ALCL — first line combined with chemo (ANHL12P) and relapsed as single agent; cHL/PMBL relapse.
+O: ALK inhibitors (crizotinib first line with chemo in ANHL12P arm; alone in relapse; alectinib, brigatinib, lorlatinib): ALK+ ALCL.
+O: Checkpoint inhibitors (nivolumab, pembrolizumab): relapsed ALCL, PMBL (9p24.1 PD-L1), cHL — mostly single agent second line.
+O: Bispecifics/CAR-T: blinatumomab (LBL/B-NHL trials), glofitamab/epcoritamab/odronextamab (CD20×CD3, adults, early pediatric trials); CD19 CAR-T (tisagenlecleucel/axi-cel) for relapsed/refractory DLBCL/PMBL/BL in adolescents; ADCs — polatuzumab (anti-CD79b), inotuzumab (CD22), loncastuximab.
+O: Others: BTK inhibitors (ibrutinib) in mature B-NHL trials/cGVHD; venetoclax; T-LBL — nelarabine (second line), daratumumab, CD7 CAR-T; EBV-specific T cells (tabelecleucel) for EBV+ PTLD.
+@W w-pmbcl | Lymphoma | 10 | Recalled (exam: how to approach a case of PMBCL)
+Q: Approach to a case of primary mediastinal B-cell lymphoma.
+O: Presentation: adolescent/young adult (female predominance), bulky anterior mediastinal mass (>10 cm), SVC syndrome, pleural/pericardial effusions, low marrow involvement; LDH raised.
+O: Approach: airway first (anaesthetic risk — PEF, CT trachea, avoid GA, biopsy under local/sedation, use effusion fluid); core biopsy (not FNA); histology — CD20+, CD23+, CD30 weak, PD-L1/PD-L2 (9p24.1 amplification), MAL, CD200; DD — cHL (nodular sclerosis), T-LBL, thymoma, GCT.
+O: Staging: PET-CT, marrow if indicated, CSF in high-risk.
+O: Treatment: DA-EPOCH-R (6 cycles) — EFS ~70–85% in children (worse with LMB/FAB-type therapy — 66%), avoiding mediastinal RT if end-of-treatment PET negative (Deauville 1–3); R-CHOP-14/R-CHOP-21 + RT in adults.
+O: Relapse/refractory: pembrolizumab or nivolumab ± brentuximab, CAR-T (axi-cel), HDCT + autologous HSCT.
+O: Late effects: anthracycline cardiotoxicity, breast cancer after mediastinal RT.
+@W w-hsct-lymph | HSCT | 10 | Nov 2025 (602C)
+Q: Indications and outcome of haematopoietic stem cell transplantation in children with lymphoma.
+O: Hodgkin: autologous HSCT (BEAM) after second-line chemo for primary refractory or early relapse (<12 months) or relapse after RT/advanced stage; OS 60–80%, best with negative pre-HSCT PET; post-HSCT brentuximab consolidation (AETHERA) for high-risk; allogeneic (RIC) for relapse after auto, often after checkpoint inhibitors (watch GVHD).
+O: Mature B-NHL: very poor salvage (<30%); HSCT (auto or allo) only for chemosensitive relapse after R-ICE; CAR-T increasingly preferred; relapse after auto/allo ~65% in Burkitt.
+O: ALCL: low-risk late relapse → vinblastine monotherapy; early relapse/CD3+ or after vinblastine → allo-HSCT (EFS ~75%), auto less effective; ALK inhibitors/brentuximab as bridge.
+O: Lymphoblastic lymphoma: relapse OS <30%; allo-HSCT in CR2 (auto fails).
+O: Others: PTLD and HLH-associated lymphomas, primary immunodeficiency-associated lymphoma (allo corrects the defect), PMBL refractory → auto or CAR-T.
+O: Outcome determinants: chemosensitivity/remission status, PET negativity, time to relapse, donor type; TRM 5–15% (allo).
+@W w-rb-extra | Solid tumours | 10 | Recalled (extraocular RB staging and management)
+Q: Staging and management of extraocular retinoblastoma.
+O: Definition: orbital extension, preauricular/cervical node spread, CNS (trilateral, leptomeningeal) or haematogenous metastases (bone, marrow, liver); more common in LMIC with late presentation.
+O: Staging: IRSS (stage 0–IV; IIIa orbital, IIIb regional nodes, IVa haematogenous, IVb CNS) and AJCC TNMH; work-up MRI orbits/brain, CSF, bone marrow (bilateral), bone scan/PET, pathology of enucleated eye (high-risk features).
+O: Orbital/nodal (IRSS III): neoadjuvant chemotherapy (carboplatin/etoposide/vincristine ± cyclophosphamide/doxorubicin), enucleation/orbital surgery, orbital RT (36–45 Gy), adjuvant chemotherapy; EFS ~60–80%.
+O: Metastatic non-CNS (IVa): intensive chemotherapy then consolidation HDCT (carboplatin-etoposide-cyclophosphamide/thiotepa) with autologous stem cell rescue ± RT (ARET0321) — EFS ~60%.
+O: CNS (IVb)/trilateral: very poor (<10–30%); intensive chemo, HDCT, CSI/IT therapy, mostly palliative.
+O: High-risk pathology adjuvant therapy prevents extraocular relapse (massive choroidal, post-laminar optic nerve, scleral invasion).
+@W w-ewing-local | Solid tumours | 10 | Recalled (local therapy Ewing sarcoma)
+Q: Local control therapy in Ewing sarcoma.
+O: Timing: after induction chemotherapy (week ~12 in COG, after 6 VIDE in Euro-EWING), with response assessment (MRI, PET).
+O: Surgery preferred when wide/marginal resection feasible with acceptable morbidity (lower local failure, allows histological response — <10% viable cells good); expendable bones (fibula, rib, clavicle, scapula) — resection without RT; limb salvage with endoprosthesis/allograft.
+O: Definitive RT (55.8 Gy) when resection would be mutilating (vertebra, sacrum, skull base, pelvis often): local failure ~15–25%.
+O: Postoperative RT (45–50.4 Gy) for inadequate margins, poor histological response (≥10% viable), pathological fracture; pre-operative RT when margins expected close.
+O: Pelvic primaries: combined surgery + RT; whole-lung RT (15–18 Gy) for lung metastases after chemo.
+O: Late effects: growth disturbance, fracture, second sarcoma after RT, infertility with pelvic RT — proton therapy reduces dose to normal tissues.
+@W w-nb-path | Solid tumours | 10 | Recalled (pathological classification of NB; IR NB according to INRG)
+Q: Pathological classification of neuroblastic tumours (INPC) and intermediate-risk neuroblastoma by INRG.
+O: INPC categories: neuroblastoma (Schwannian stroma-poor) — undifferentiated, poorly differentiated, differentiating; ganglioneuroblastoma intermixed (stroma-rich, favourable); ganglioneuroma (maturing/mature, benign); ganglioneuroblastoma nodular (composite, prognosis by nodule).
+O: Favourable vs unfavourable histology by age, grade of differentiation and mitosis–karyorrhexis index (MKI: low <100/5,000 cells, intermediate 100–200, high >200): e.g., favourable = <1.5 years poorly differentiated/differentiating with low or intermediate MKI; 1.5–5 years differentiating with low MKI; any >5 years NB = unfavourable.
+O: INRG staging: L1 (no IDRF), L2 (≥1 IDRF), M, MS (<18 months, skin/liver/marrow <10%).
+O: Intermediate risk (COG/INRG): L2 <18 months; L2 ≥18 months with favourable histology, MYCN non-amplified; M <12 months MYCN non-amp; MS with unfavourable features (UH, diploid, 11q LOH).
+O: Treatment: response-based cycles (2–8) of carboplatin/etoposide/cyclophosphamide/doxorubicin (ANBL0531), surgery after chemo (≥90% resection adequate), RT only for progressive/life-threatening; 3-year OS >95%.
+@W w-vcr | Chemotherapy | 10 | Recalled (vincristine toxicity; vincristine extravasation)
+Q: Vincristine: mechanism, toxicity and management of extravasation.
+O: Mechanism: binds β-tubulin, inhibits microtubule polymerisation → metaphase arrest; CYP3A4/5 metabolism; dose 1.5 mg/m² (max 2 mg).
+O: Neurotoxicity: peripheral sensorimotor (loss of reflexes, paraesthesia, foot drop), autonomic (constipation, ileus, urinary retention), cranial nerves (ptosis, jaw pain, vocal cord palsy), SIADH, seizures; worse with azoles (CYP3A4 inhibition — avoid itraconazole/voriconazole/posaconazole), CEP72 variant, Charcot–Marie–Tooth (contraindicated), hepatic dysfunction (dose reduce if bilirubin raised).
+O: Management: grade-based dose reduction/omission, laxatives prophylaxis, physiotherapy/splints, pyridoxine/pyridostigmine (limited evidence), gabapentin for neuropathic pain.
+O: Fatal if intrathecal — never IT: label "for IV use only", minibag dilution, separate timing from IT drugs; if given IT — immediate CSF removal/irrigation with FFP-containing saline.
+O: Extravasation (vesicant): stop infusion, aspirate, remove cannula, elevate; apply warm compresses (not cold — vinca alkaloids), inject hyaluronidase (150 U SC around site); document, photograph, plastic surgery review if ulceration.
+@W w-cardiotox | Chemotherapy | 15 | Recalled (late and acute chemotherapy-induced cardiotoxicity)
+Q: Acute and late chemotherapy-induced cardiotoxicity and how to prevent/overcome it.
+O: Anthracyclines: acute (arrhythmia, myopericarditis), early-onset chronic (<1 year) and late-onset (years) dilated cardiomyopathy; topoisomerase IIβ-mediated DNA damage and ROS; risk ↑ with cumulative dose (≥250 mg/m² doxorubicin-equivalent high risk), young age, female sex, chest RT, trisomy 21, genetic variants (RARG, SLC28A3, UGT1A6).
+O: Other agents: cyclophosphamide (high-dose — haemorrhagic myocarditis), ifosfamide, 5-FU/capecitabine (vasospasm), cisplatin (vascular), arsenic (QT prolongation), TKIs (dasatinib — effusions, pulmonary hypertension; nilotinib/ponatinib — QT, arterial events), trastuzumab, ICIs (myocarditis), RT (CAD, valve disease, pericarditis).
+O: Monitoring: baseline echo (SF/EF, global longitudinal strain), troponin/NT-proBNP; echo before each anthracycline course at high cumulative dose; COG LTFU echo frequency by cumulative dose and RT (every 1–5 years).
+O: Prevention: limit cumulative dose; dexrazoxane (cardioprotective without loss of efficacy in children — COG trials; now recommended for high-dose anthracycline); continuous infusion not protective in children; liposomal formulations; anthracycline-sparing regimens.
+O: Management: ACE inhibitors/ARBs, β-blockers (carvedilol), diuretics, sacubitril-valsartan, heart transplant for end-stage; pregnancy/heavy exercise counselling.
+@W w-infant-leuk | Leukaemia | 15 | Recalled x4 (risk/prognostic factors, gene profiling, new genes, HSCT indications in infant leukaemia)
+Q: Infant leukaemia: risk factors, gene profiling (including new genes), prognostic factors, HSCT indications and new treatment modalities.
+O: Epidemiology: <1 year; ALL > AML; KMT2A-r in ~75–80% of infant ALL (pro-B, CD10−) and ~50% of infant AML (FAB M4/M5); in utero origin (twin concordance, neonatal blood spots); maternal topo-II inhibitor exposures (dietary flavonoids, benzene) hypothesised.
+O: Gene profiling: KMT2A partners (AFF1 t(4;11) worst, MLLT1 t(11;19), MLLT3 t(9;11)); very few cooperating mutations (RAS/PI3K subclonal); KMT2A-germline infant ALL — DUX4, ZNF384, NUTM1 fusions (excellent prognosis); infant AML — CBFA2T3–GLIS2, RBM15–MKL1, NUP98-KDM5A, KMT2A–MLLT10/MLLT3; GATA1 in TAM/ML-DS.
+O: Prognostic factors (Interfant): KMT2A-r, age <6 months, WBC ≥300 ×10⁹/L, poor prednisone response, MRD after induction/consolidation; KMT2A-germline better (EFS ~75%).
+O: Treatment: Interfant-99/-06 hybrid ALL/AML regimens (EFS ~35–40% for KMT2A-r); blinatumomab added after induction (Interfant-21) — markedly improved EFS (~80% 2-year); menin inhibitors (revumenib, ziftomenib) for R/R and in trials; DOT1L inhibitor failed; venetoclax; CAR-T limited by CD19− myeloid switch.
+O: HSCT: Interfant-06 — benefit only for highest risk (KMT2A-r, age <6 months plus WBC ≥300 or poor prednisone response) and MRD-positive after consolidation; not for MRD-negative; KMT2A-r infant AML with poor response → HSCT in CR1.
+O: Toxicity: high TRM in infants — dose reductions (≤12 months, by age), infection prophylaxis.
+@W w-gct-ovary2 | Solid tumours | 10 | Recalled (ovarian germ cell tumours; extragonadal)
+Q: Ovarian germ cell tumours in girls.
+O: Pathology: mature teratoma (commonest), immature teratoma (graded 1–3), dysgerminoma (raised LDH, sometimes β-hCG; bilateral 10–15%), yolk sac tumour (AFP), choriocarcinoma (β-hCG), embryonal carcinoma, mixed; gonadoblastoma in dysgenetic gonads (Y chromosome — prophylactic gonadectomy).
+O: Presentation: abdominal mass/pain, torsion, rupture, precocious puberty (β-hCG); markers AFP, β-hCG, LDH; imaging US/CT/MRI, chest CT.
+O: Surgery (COG/FIGO staging): unilateral salpingo-oophorectomy (fertility sparing), peritoneal washings, inspection/biopsy of omentum and abnormal nodes, contralateral ovary inspection without routine biopsy; avoid spillage.
+O: Treatment: stage I → surveillance with markers (AGCT0132 — ~50% relapse salvaged by chemo, OS ~100%); higher stages → 3–4 cycles BEP (PEb in Europe) — carboplatin trial AGCT1531 in standard risk; immature teratoma — surgery alone even with microscopic YST foci (most).
+O: Prognosis: >90% OS; fertility usually preserved; late effects — ototoxicity, nephrotoxicity, bleomycin lung, second leukaemia (etoposide).
