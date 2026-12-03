@@ -359,8 +359,8 @@ function home() {
     <div class="bar"><i style="width:${goal ? Math.round(doneToday / goal * 100) : 100}%"></i></div>
     <button class="btn big gold" onclick="startSrs()" ${n ? '' : 'disabled'}>${n ? 'Start session' : 'Come back tomorrow'}</button>
   </section>
-  <div class="sech"><h2>Daily quests</h2><button class="linkbtn" onclick="go('today')">${nd}/${tasks.length} · View all</button></div>
-  <div class="card list">${tasks.slice(0, 3).map(t => `<button class="task ${t.done ? 'done' : ''}" onclick="${t.act}"><span class="tick">${t.done ? '✓' : ''}</span><span><b>${esc(t.title)}</b><br><span class="hint">${esc(t.sub)}</span></span><span class="go">›</span></button>`).join('')}</div>
+  <div class="sech"><h2>Today</h2><button class="linkbtn" onclick="go('today')">${nd}/${tasks.length} done · Settings</button></div>
+  <div class="card list">${tasks.map(t => `<button class="task ${t.done ? 'done' : ''}" onclick="${t.act}"><span class="tick">${t.done ? '✓' : ''}</span><span><b>${esc(t.title)}</b><br><span class="hint">${esc(t.sub)}</span></span><span class="go">›</span></button>`).join('')}</div>
   <div class="sech"><h2>Practice</h2></div>
   ${levelsOf(store.subj).length > 1 ? `<div class="seg">${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy · Lanzkowsky' : l === 'hard' ? 'Hard · Pizzo' : 'Both'}</button>`).join('')}</div>` : ''}
   <div class="tiles">
