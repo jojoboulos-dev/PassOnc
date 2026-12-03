@@ -32,6 +32,10 @@ Q: What was the main conclusion of COG A9952 (CV versus TPCV for progressive LGG
 - TPCV was superior in NF1 patients and is preferred for them
 - RT was found to be better than both
 E: The primary publication reported 5-year EFS of 39% (CV) versus 52% (TPCV) in non-NF1 patients, with similar OS. Pizzo's quoted rates differ, which the note flags. CV stays first choice, especially in NF1, because of TPCV's leukaemogenic and gonadal toxicity.
+W: Carboplatin and vincristine was not clearly superior.
+W: Both regimens had activity.
+W: The difference favoured non-NF1 patients.
+W: Radiotherapy was being delayed, not compared as superior.
 Q: Which DIPG diffusion pattern is seen at presentation?
 * Increased ADC and reduced fractional anisotropy
 - Restricted diffusion with low ADC
@@ -72,6 +76,10 @@ Q: What should be added to the work-up of a young child with ATRT?
 - Echocardiogram only
 - Chest CT for lung metastases
 E: Germline SMARCB1 (or SMARCA4) alterations cause multifocal rhabdoid tumours. Spine MRI and CSF cytology are also needed.
+W: Marrow examination is not routinely required.
+W: Testicular ultrasound is not part of the work-up.
+W: Echocardiography alone misses the renal tumour.
+W: Lung metastases are not the characteristic synchronous finding.
 @T hz-nb | Neuroblastoma | Pizzo gap-fill: neuroblastoma genomics, OMAS and immunotherapy | hard | Pizzo ch. 23
 R: Pizzo second pass on neuroblastoma. About 75% of primaries are abdominal, and adrenal primaries are commoner in children (40%) than in infants (25%). TERT is a MYCN target, so MYCN-amplified tumours also express TERT highly, and TERT rearrangements are another route to telomere maintenance. Chromothripsis is seen in ~20% of high-risk tumours. CHK1 and WEE1 are highly expressed in MYCN-amplified tumours and are therapeutic targets. Circulating tumour DNA is readily detectable, especially in metastatic disease. In stage 2B disease, hyperdiploid tumours had an EFS/OS of 89%/99%, versus 75%/84% for diploid tumours.
 N: Pizzo: OMAS — full work-up with ¹²³I-MIBG and high-resolution cross-sectional imaging; randomised trial: IVIG added to prednisone and risk-adapted chemo improved neurological response; dinutuximab long-term follow-up showed fewer late relapses; GD2-directed immunotherapy and ALK inhibitors tested in induction (COG); INRGSS L2 may involve contiguous compartments on one side; INPC uses stroma, differentiation, MKI and age.
@@ -82,6 +90,10 @@ Q: Why do MYCN-amplified neuroblastomas usually express TERT highly?
 - TERT is amplified with MYCN on 2p
 - They lack telomeres
 E: Telomere maintenance runs via MYCN-driven TERT, TERT rearrangement, or ATRX loss (ALT), and is a defining feature of high-risk disease.
+W: Promoter mutations are an alternative, largely mutually exclusive mechanism.
+W: ATRX deletions mark a different telomere class.
+W: TERT is on 5p, not co-amplified with MYCN on 2p.
+W: Tumour cells maintain telomeres rather than lacking them.
 Q: In the randomised OMAS trial, what was the effect of adding IVIG to prednisone and risk-adapted chemotherapy?
 * Improved neurological response rate
 - No benefit

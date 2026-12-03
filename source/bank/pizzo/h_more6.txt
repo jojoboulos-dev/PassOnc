@@ -109,6 +109,10 @@ Q: What proportion of children with cancer carry a pathogenic germline predispos
 - About 25–30% of all
 - 100%
 E: TP53, APC, BRCA2, NF1, PMS2, RB1 and RUNX1 were most frequent in the St Jude PCGP study.
+W: Under 1% underestimates.
+W: 50% overestimates.
+W: 25–30% overestimates.
+W: Not all children carry one.
 Q: Which surveillance protocol improves survival in Li–Fraumeni syndrome?
 * Toronto protocol with annual whole-body MRI, brain MRI and frequent abdominal ultrasound
 - Annual CT of chest, abdomen and pelvis
@@ -209,6 +213,10 @@ Q: Which costimulatory domain is used in tisagenlecleucel?
 - ICOS
 - CD3ε
 E: 4-1BB favours long persistence, reflected in prolonged B-cell aplasia.
+W: CD28 is used in axicabtagene, not tisagenlecleucel.
+W: OX40 is used in some third-generation designs.
+W: ICOS is experimental.
+W: CD3ε is not the costimulatory domain.
 Q: Which drug treats cytokine release syndrome after CAR-T cells?
 * Tocilizumab
 - Rituximab
@@ -216,6 +224,10 @@ Q: Which drug treats cytokine release syndrome after CAR-T cells?
 - Basiliximab
 - Infliximab only
 E: Steroids are added for refractory CRS and are the mainstay for ICANS.
+W: Rituximab targets CD20 and would deplete B cells.
+W: Alemtuzumab targets CD52 and would kill the infused cells.
+W: Basiliximab targets the IL-2 receptor.
+W: Infliximab targets TNF and is not first line.
 Q: Which neurotoxicity of CAR-T therapy is treated mainly with corticosteroids?
 * ICANS
 - CRS grade 1
@@ -223,6 +235,10 @@ Q: Which neurotoxicity of CAR-T therapy is treated mainly with corticosteroids?
 - Tumour lysis syndrome
 - Hypogammaglobulinaemia
 E: Tocilizumab does not cross the blood–brain barrier well.
+W: Grade 1 cytokine release syndrome is managed supportively.
+W: B-cell aplasia is treated with immunoglobulin replacement.
+W: Tumour lysis is treated with hydration and rasburicase.
+W: Hypogammaglobulinaemia needs immunoglobulin, not steroids.
 Q: Which mechanism causes CD19-negative relapse after CAR-T in KMT2A-rearranged ALL?
 * Lineage switch to myeloid leukaemia
 - CAR-T persistence
@@ -230,6 +246,10 @@ Q: Which mechanism causes CD19-negative relapse after CAR-T in KMT2A-rearranged 
 - Asparaginase inactivation
 - CD22 overexpression
 E: Lineage plasticity and alternative splicing of CD19 allow antigen escape.
+W: Persistence of the product prevents, not causes, relapse.
+W: TPMT affects thiopurine metabolism.
+W: Asparaginase inactivation is unrelated.
+W: CD22 is a target for salvage, not a cause of CD19 loss.
 Q: Which agents are tumour-agnostic for NTRK fusion–positive cancers?
 * Larotrectinib and entrectinib
 - Imatinib and dasatinib
@@ -281,6 +301,10 @@ Q: What was the main finding of COG AHOD1331?
 - Rituximab improved survival in cHL
 - Procarbazine is essential
 E: Bv-AVEPC improved 3-year EFS to about 92% vs 83%.
+W: Radiotherapy was not omitted in all patients.
+W: Nivolumab was not the randomised agent in this trial.
+W: Rituximab targets CD20, which classic Hodgkin cells lack.
+W: Procarbazine was not the question tested.
 Q: What was the key result of COG ANBL0532 in high-risk neuroblastoma?
 * Tandem autologous transplant improved EFS over single transplant
 - Allogeneic HSCT was superior
@@ -288,6 +312,10 @@ Q: What was the key result of COG ANBL0532 in high-risk neuroblastoma?
 - Isotretinoin was harmful
 - Dinutuximab was ineffective
 E: 3-year EFS was about 62% versus 48%.
+W: Allogeneic transplant was not compared in this trial.
+W: Transplant was not omitted; it was intensified.
+W: Isotretinoin was standard, not harmful.
+W: Dinutuximab was tested in a separate trial and was effective.
 Q: What was the outcome of FORUM for pediatric ALL HSCT conditioning?
 * TBI-based conditioning was superior to chemotherapy-only conditioning
 - Busulfan-based conditioning was superior
@@ -306,6 +334,10 @@ Q: Which donor feature in mismatched HSCT increases graft failure risk?
 - CMV-negative donor
 - ABO-identical donor
 E: DSA should be tested before haploidentical or mismatched transplants.
+W: Donor sex affects graft-versus-host disease risk more than graft failure.
+W: Young donor age improves outcome.
+W: CMV status affects infection risk, not engraftment.
+W: ABO identity does not affect engraftment.
 Q: Which ABO incompatibility causes passenger lymphocyte haemolysis 1–2 weeks after HSCT?
 * Minor ABO incompatibility (donor plasma/lymphocytes against recipient red cells)
 - Major ABO incompatibility
@@ -335,6 +367,10 @@ Q: What did ARST1321 add to neoadjuvant chemoradiation in NRSTS?
 - Temsirolimus
 - Dinutuximab
 E: The VEGFR TKI improved the rate of near-complete pathological necrosis.
+W: Imatinib targets KIT and PDGFRA, not tested here.
+W: Bevacizumab was not the randomised addition.
+W: Temsirolimus was tested in rhabdomyosarcoma.
+W: Dinutuximab is for neuroblastoma.
 Q: Which therapy for alveolar soft part sarcoma was approved in 2022?
 * Atezolizumab
 - Imatinib
@@ -342,6 +378,10 @@ Q: Which therapy for alveolar soft part sarcoma was approved in 2022?
 - Brentuximab
 - Tazemetostat
 E: ASPS is chemoresistant; VEGFR TKIs also show activity.
+W: Imatinib has no activity in this sarcoma.
+W: Larotrectinib is for NTRK fusions.
+W: Brentuximab targets CD30.
+W: Tazemetostat is for epithelioid sarcoma and rhabdoid tumours.
 Q: Which agent prevents CMV reactivation after allogeneic HSCT?
 * Letermovir
 - Ganciclovir as prophylaxis in all
@@ -349,6 +389,10 @@ Q: Which agent prevents CMV reactivation after allogeneic HSCT?
 - Foscarnet as routine prophylaxis
 - Valganciclovir before engraftment always
 E: Letermovir (terminase inhibitor) avoids myelosuppression; ganciclovir is used pre-emptively.
+W: Ganciclovir causes neutropenia and is used pre-emptively, not as universal prophylaxis.
+W: Acyclovir covers herpes simplex and varicella, not CMV reliably.
+W: Foscarnet is nephrotoxic and reserved for resistance.
+W: Valganciclovir before engraftment risks marrow suppression.
 Q: Which EBV-specific T-cell product is approved in Europe for EBV+ PTLD?
 * Tabelecleucel
 - Tisagenlecleucel
@@ -356,6 +400,10 @@ Q: Which EBV-specific T-cell product is approved in Europe for EBV+ PTLD?
 - Blinatumomab
 - Afamitresgene
 E: Third-party EBV-specific T cells treat rituximab-refractory PTLD.
+W: Tisagenlecleucel targets CD19 in leukaemia.
+W: Axicabtagene is for adult lymphoma.
+W: Blinatumomab is a CD19/CD3 engager for leukaemia.
+W: Afamitresgene targets MAGE-A4 in sarcoma.
 
 @T h-endo-rare-mix | Rare tumours and endocrine neoplasia | Endocrine and rare tumours: ACC, PPGL, thyroid, NPC, NUT and DICER1 (Pizzo) | hard | Pizzo & Poplack 8e
 R: Pediatric adrenocortical carcinoma is strongly linked to germline TP53 (including the R337H founder variant in southern Brazil) and presents with virilisation. Phaeochromocytoma/paraganglioma has germline causes in about 40% of children. Childhood papillary thyroid carcinoma is fusion-driven (RET, NTRK) with frequent nodal and lung spread but excellent survival. Nasopharyngeal carcinoma is EBV-driven and treated with chemoradiation; NUT carcinoma is a BRD4–NUTM1 midline carcinoma with dismal outcome. DICER1 syndrome links pleuropulmonary blastoma with several other tumours.
@@ -368,6 +416,10 @@ Q: Which founder TP53 variant explains the high incidence of pediatric adrenocor
 - R273H
 - P72R
 E: R337H is a low-penetrance variant highly enriched in that population.
+W: R175H is a common sporadic hotspot, not the Brazilian founder.
+W: R248Q is a common sporadic hotspot.
+W: R273H is a common sporadic hotspot.
+W: P72R is a polymorphism, not a founder mutation.
 Q: What is the commonest presentation of pediatric adrenocortical carcinoma?
 * Virilisation
 - Hypoglycaemia
@@ -375,6 +427,10 @@ Q: What is the commonest presentation of pediatric adrenocortical carcinoma?
 - Hypercalcaemia
 - Hypothyroidism
 E: Cushing syndrome and hypertension may accompany it.
+W: Hypoglycaemia suggests an insulin-secreting or IGF2-secreting tumour.
+W: Diabetes insipidus is a pituitary problem.
+W: Hypercalcaemia is a paraneoplastic finding in other tumours.
+W: Hypothyroidism is not a presentation of this tumour.
 Q: Which drug is used with cisplatin-based chemotherapy in advanced adrenocortical carcinoma?
 * Mitotane
 - Imatinib
@@ -382,6 +438,10 @@ Q: Which drug is used with cisplatin-based chemotherapy in advanced adrenocortic
 - Selpercatinib
 - Vismodegib
 E: Mitotane is adrenolytic and requires steroid replacement.
+W: Imatinib has no role.
+W: Octreotide is for neuroendocrine tumours.
+W: Selpercatinib targets RET.
+W: Vismodegib targets the hedgehog pathway.
 Q: What proportion of pediatric phaeochromocytoma/paraganglioma is germline?
 * About 40%
 - Under 5%
@@ -422,6 +482,10 @@ Q: Which genetic event predominates in pediatric papillary thyroid carcinoma com
 - TP53 mutations
 - IDH1 mutations
 E: Children present with more nodal and lung metastases but survival exceeds 95%.
+W: BRAF V600E dominates in adults, not children.
+W: TERT promoter mutations are an adult finding.
+W: TP53 mutations are typical of anaplastic carcinoma.
+W: IDH1 mutations are found in gliomas, not thyroid cancer.
 Q: When should prophylactic thyroidectomy be done in MEN2B with RET M918T?
 * Within the first year of life
 - At age 10
@@ -440,6 +504,10 @@ Q: Which virus drives nasopharyngeal carcinoma in adolescents?
 - HTLV-1
 - Hepatitis B
 E: Plasma EBV DNA is used as a tumour marker.
+W: HPV-16 drives oropharyngeal cancer.
+W: HHV-8 drives Kaposi sarcoma.
+W: HTLV-1 drives adult T-cell leukaemia.
+W: Hepatitis B drives hepatocellular carcinoma.
 Q: What is the standard therapy for pediatric nasopharyngeal carcinoma?
 * Neoadjuvant chemotherapy followed by cisplatin-based chemoradiation
 - Surgery alone
@@ -447,6 +515,10 @@ Q: What is the standard therapy for pediatric nasopharyngeal carcinoma?
 - Observation
 - Imatinib
 E: Good responders may receive reduced RT doses in pediatric protocols.
+W: Surgery is not feasible at this site.
+W: 20 Gy alone is far below a curative dose.
+W: Observation is not an option for a malignant tumour.
+W: Imatinib has no activity here.
 Q: Which fusion defines NUT carcinoma?
 * BRD4–NUTM1
 - EWSR1–FLI1
@@ -454,6 +526,10 @@ Q: Which fusion defines NUT carcinoma?
 - DNAJB1–PRKACA
 - SS18–SSX
 E: NUT IHC is diagnostic; outcome is very poor.
+W: EWSR1–FLI1 defines Ewing sarcoma.
+W: ETV6–NTRK3 defines infantile fibrosarcoma.
+W: DNAJB1–PRKACA defines fibrolamellar carcinoma.
+W: SS18–SSX defines synovial sarcoma.
 Q: Which tumour is the hallmark of DICER1 syndrome in young children?
 * Pleuropulmonary blastoma
 - Wilms tumour
@@ -483,3 +559,7 @@ Q: Which pancreatic tumour of adolescent girls is cured by resection and carries
 - Pancreatic adenocarcinoma
 - Acinar cell carcinoma
 E: Pancreatoblastoma instead affects infants and may raise AFP.
+W: Pancreatoblastoma occurs in younger children and often needs chemotherapy.
+W: Insulinoma presents with hypoglycaemia.
+W: Pancreatic adenocarcinoma is an adult cancer with a poor outcome.
+W: Acinar cell carcinoma is rare and more aggressive.

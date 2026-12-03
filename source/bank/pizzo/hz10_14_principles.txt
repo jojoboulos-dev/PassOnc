@@ -8,6 +8,10 @@ Q: Why is vincristine clearance often higher in African-American children?
 - TPMT activity is higher
 - They have lower albumin
 E: Caucasians mostly carry non-functional CYP3A5 alleles (*3), which leads to higher vincristine exposure and more neuropathy.
+W: CYP3A4 is present; the difference lies in CYP3A5 expression.
+W: P-glycoprotein deficiency would reduce, not increase, clearance.
+W: TPMT affects thiopurines, not vincristine.
+W: Albumin is not the determinant.
 Q: What reaction does NUDT15 catalyse?
 * Conversion of TGTP to the inactive TGMP, preventing incorporation into DNA
 - Methylation of 6-MP to 6-MMP
@@ -26,6 +30,10 @@ Q: Which enzyme mainly activates dacarbazine?
 - Thymidine phosphorylase
 - Glutathione S-transferase
 E: Temozolomide, by contrast, converts spontaneously to the same active metabolite, MTIC, without needing hepatic activation.
+W: Aldehyde dehydrogenase inactivates cyclophosphamide metabolites.
+W: Carboxylesterase activates irinotecan.
+W: Thymidine phosphorylase activates capecitabine.
+W: Glutathione S-transferase detoxifies rather than activates.
 Q: After lumbar intrathecal methotrexate, how do lumbar and ventricular CSF levels compare?
 * Lumbar levels are higher than ventricular levels
 - Ventricular levels are higher
@@ -48,6 +56,10 @@ Q: How does arsenic trioxide act on PML–RARA?
 - It blocks DNA methyltransferase
 - It activates caspase-8 via Fas
 E: ATRA targets RARA, so the two agents degrade the fusion protein through different moieties, which explains their synergy.
+W: All-trans retinoic acid binds the RARA portion.
+W: FLT3 inhibition is a different mechanism.
+W: Hypomethylating agents block DNA methyltransferase.
+W: Fas-mediated caspase-8 activation is not the mechanism.
 Q: In the study comparing relapse after autologous versus allogeneic HSCT, what were the 5-year relapse probabilities?
 * 86% after autologous versus 23% after allogeneic, attributed to GVL
 - 23% versus 86%
@@ -55,6 +67,10 @@ Q: In the study comparing relapse after autologous versus allogeneic HSCT, what 
 - 10% versus 5%
 - 60% versus 60%
 E: The graft-versus-leukaemia effect is the main reason allogeneic HSCT is preferred in leukaemia.
+W: The figures are the wrong way round.
+W: The two arms were not equal.
+W: Both figures are far too low.
+W: The two arms differed markedly.
 Q: What is the estimated risk of radiation myelopathy at 59 Gy to the spinal cord?
 * About 5% (versus about 0.03% at 45 Gy)
 - About 50%

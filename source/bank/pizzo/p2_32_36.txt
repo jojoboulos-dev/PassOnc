@@ -8,6 +8,10 @@ Q: When does the AAP recommend the first red reflex examination?
 - At age 6 with school screening
 - Never in infancy
 E: Leukocoria is the commonest presenting sign of RB. A family history warrants a formal dilated examination.
+W: Age 3 is far too late for first screening.
+W: Screening should not wait for a parental observation.
+W: School age is far too late.
+W: Examination in infancy is specifically recommended.
 Q: What mortality did Pizzo cite for retinoblastoma extending up to the lamina cribrosa?
 * About 29%
 - About 1%
@@ -15,6 +19,10 @@ Q: What mortality did Pizzo cite for retinoblastoma extending up to the lamina c
 - About 50%
 - 0%
 E: Optic nerve invasion beyond the lamina cribrosa, or to the surgical margin, is a key high-risk pathology feature that leads to adjuvant chemotherapy.
+W: 1% greatly underestimates.
+W: 90% greatly overestimates.
+W: 50% overestimates.
+W: Mortality is not zero at that level of invasion.
 Q: In a prospective study of 115 IAC procedures, how often did serious adverse events occur?
 * In about 20% of procedures
 - In under 1%
@@ -22,6 +30,10 @@ Q: In a prospective study of 115 IAC procedures, how often did serious adverse e
 - Never
 - In 50%
 E: Events include vascular, respiratory (bronchospasm) and haemodynamic complications. Fluoroscopy also delivers radiation, and cataracts have been reported.
+W: Under 1% underestimates.
+W: 75% overestimates.
+W: Serious events did occur.
+W: 50% overestimates.
 Q: Which gene duplication is associated with familial chordoma?
 * T (brachyury)
 - SMARCB1
@@ -29,6 +41,10 @@ Q: Which gene duplication is associated with familial chordoma?
 - PTCH1
 - RB1
 E: Brachyury is also the diagnostic immunostain. Proton therapy with surgery gives local control above 90%.
+W: Loss of that gene causes rhabdoid tumours.
+W: That gene causes neurofibromatosis type 2.
+W: That gene causes Gorlin syndrome.
+W: That gene causes retinoblastoma.
 @T pz2-emerg-support | Oncologic emergencies and supportive care | Pizzo scan II: CRS/ICANS, emergencies, transfusion and infection details | hard | Pizzo ch. 34–36
 R: Pizzo, second scan of the emergencies and supportive-care chapters. The ICE score replaces one CARTOX-10 orientation question with a command-following task. Once tocilizumab or steroids are given, fever is no longer required to grade CRS. Severe CRS can show features of macrophage activation syndrome (very high ferritin, coagulopathy, hypofibrinogenaemia, hepatomegaly). TLS also occurs with newer agents (bortezomib, rituximab, venetoclax and others). Malignant hypercalcaemia in children comes with raised BUN and urate and normal or high phosphate. Raised-ICP headaches are classically occipital and wake the child from sleep. Haemorrhagic cystitis can leave bladder fibrosis, contraction, reflux, renal failure and transitional cell carcinoma. DWI detects ischaemia within minutes, and SWI detects haemorrhage.
 N: Pizzo transfusion: RBC storage 21 days (CPD) to 42 days (additive solution); WNV NAT since 2003 has virtually eliminated transmission; no US donor malaria test (deferral by travel); leukostasis can occur below 100,000 in monocytic AML or rapidly rising blasts; severe AHTR — dyspnoea, flank pain, hypotension, shock ± DIC; DSTR = new alloantibody with positive DAT and no haemolysis; HLA-typing donor pools for refractoriness is costly; T2* MRI assesses iron in heart, pancreas, pituitary; ESAs limited in children (mortality concerns in adults; French 2009 guidelines).
@@ -40,6 +56,10 @@ Q: In CRS grading, what changes once the patient has received tocilizumab or ste
 - Only ferritin is used
 - Hypotension is ignored
 E: Antipyretic and anti-cytokine therapy masks fever, so grading uses hypotension and hypoxia.
+W: Severity is still graded by hypotension and hypoxia.
+W: Grading continues after treatment.
+W: Ferritin is a supportive marker, not the grading tool.
+W: Hypotension remains central to grading.
 Q: How does the ICE score differ from CARTOX-10?
 * It replaces one orientation question with a command-following assessment
 - It removes handwriting
@@ -47,6 +67,10 @@ Q: How does the ICE score differ from CARTOX-10?
 - It is only for adults over 65
 - It grades fever
 E: ICE is used for ICANS grading (with level of consciousness, seizures, motor findings and raised ICP) in children old enough to complete it. CAPD is used for younger children.
+W: Handwriting is retained in the score.
+W: Inflammatory markers are not part of it.
+W: It is used across ages.
+W: Fever is graded separately.
 Q: What laboratory pattern does Pizzo describe in pediatric malignant hypercalcaemia?
 * Raised BUN and urate with normal or high phosphate
 - Low phosphate with high PTH
@@ -54,6 +78,10 @@ Q: What laboratory pattern does Pizzo describe in pediatric malignant hypercalca
 - High PTH and low calcitriol
 - Isolated low magnesium
 E: Unlike primary hyperparathyroidism (low phosphate), cancer-related hypercalcaemia in children often occurs with tumour lysis or bone destruction.
+W: Low phosphate with high parathyroid hormone suggests primary hyperparathyroidism.
+W: Both are raised, not low.
+W: Parathyroid hormone is suppressed in malignant hypercalcaemia.
+W: Magnesium is not the defining abnormality.
 Q: Which antiviral is the alternative to ganciclovir when myelotoxicity or resistance is a concern?
 * Foscarnet
 - Acyclovir
@@ -61,6 +89,10 @@ Q: Which antiviral is the alternative to ganciclovir when myelotoxicity or resis
 - Ribavirin
 - Valacyclovir
 E: Foscarnet is nephrotoxic and causes electrolyte loss (Mg, Ca, K). Letermovir prophylaxis and maribavir are newer options.
+W: That drug covers herpes simplex and varicella, not this virus.
+W: That drug treats influenza.
+W: That drug treats respiratory syncytial virus.
+W: That oral agent covers herpes simplex and varicella.
 Q: What is the maximum storage life of red cells in additive solution?
 * 42 days
 - 5 days
@@ -68,3 +100,7 @@ Q: What is the maximum storage life of red cells in additive solution?
 - 1 year
 - 7 days
 E: Red cells in CPD last 21 days and in additive solution up to 42 days. Platelets last 5–7 days, and FFP can be stored for up to a year frozen.
+W: 5 days is the platelet shelf life.
+W: 21 days applies to older storage solutions.
+W: A year applies to frozen components.
+W: 7 days is far too short.

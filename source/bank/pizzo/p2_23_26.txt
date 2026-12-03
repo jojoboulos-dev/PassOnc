@@ -8,6 +8,10 @@ Q: Which mutations does Pizzo associate with exceptionally poor outcome in neuro
 - ALK F1174L in all cases
 - LIN28B polymorphisms
 E: ARID1A maps to 1p35.3 and is often biallelically inactivated via 1p deletion plus mutation.
+W: That chromatin gene loss defines a different, older-child group.
+W: Germline variants of that transcription factor cause familial disease.
+W: That kinase mutation is not uniformly poor.
+W: Those common polymorphisms confer susceptibility, not poor outcome.
 Q: What happened to 93 asymptomatic infants with localised MYCN non-amplified neuroblastoma who were observed without therapy (German trial)?
 * 3-year OS was 99%; many tumours regressed, though 42% grew
 - Most died of progression
@@ -15,6 +19,10 @@ Q: What happened to 93 asymptomatic infants with localised MYCN non-amplified ne
 - 3-year OS was 50%
 - All tumours became MYCN-amplified
 E: Observation is safe for selected infants, and growth alone did not mean poor outcome.
+W: Most did not die of progression.
+W: Chemotherapy was given only to a minority.
+W: Survival was far better than that.
+W: Amplification did not develop.
 Q: How is intracaval tumour thrombus extending into the right atrium staged in Wilms tumour?
 * Stage III (not stage IV), despite being outside the abdomen
 - Stage IV
@@ -22,6 +30,10 @@ Q: How is intracaval tumour thrombus extending into the right atrium staged in W
 - Stage I if completely resected
 - Stage II
 E: Contiguous intravascular extension is not haematogenous metastasis. The thrombus is removed piecemeal or en bloc.
+W: Spread outside the abdomen by direct vascular extension is not distant metastasis.
+W: That stage denotes bilateral renal involvement.
+W: Vascular thrombus upstages beyond the lowest stage.
+W: That stage denotes tumour extending beyond the kidney but completely resected.
 Q: How soon after nephrectomy should abdominal RT be delivered in COG Wilms protocols?
 * No later than 14 days after surgery
 - Within 24 hours
@@ -29,6 +41,10 @@ Q: How soon after nephrectomy should abdominal RT be delivered in COG Wilms prot
 - At least 6 weeks after surgery
 - Only after lung RT
 E: Delayed flank RT is associated with higher abdominal relapse.
+W: Within 24 hours is impractically early.
+W: Delaying months reduces local control.
+W: Six weeks is too late.
+W: Lung irradiation does not have to come first.
 Q: What fraction of Wilms tumour patients are hypertensive at presentation?
 * Over 25%, due to renin secretion
 - About 1%
@@ -36,6 +52,10 @@ Q: What fraction of Wilms tumour patients are hypertensive at presentation?
 - None
 - About 50%, due to catecholamines
 E: Hypertension usually resolves after nephrectomy. Catecholamine-driven hypertension suggests neuroblastoma.
+W: 1% greatly underestimates.
+W: 75% overestimates.
+W: Hypertension does occur.
+W: The mechanism is renin, not catecholamines.
 @T pz2-sarcoma | Rhabdomyosarcoma and soft-tissue sarcomas | Pizzo scan II: RMS trial history and NRSTS entities | hard | Pizzo ch. 25–26
 R: Pizzo, second scan of the RMS and NRSTS chapters. Outcomes improved from IRS-III to IRS-IV but have not improved further since IRS-IV ended in 1997. IRS-IV randomised VAC versus VAI versus VIE (all equivalent) and conventional versus hyperfractionated RT. D9602 treated low-risk RMS with VA or VAC for 44 weeks. ARST0121 and ARST0921 suggested that less intensive treatment can be equally effective. Postrelapse survival was analysed in 605 children from IRS-III and IV. CWS-2007-HR explored low-dose maintenance, and the EpSSG RMS 2005 trial showed a benefit for maintenance with vinorelbine and cyclophosphamide. Fusion-negative ERMS shows LOH at 11p15 with paternal disomy and biallelic IGF2 expression. Ptch1-heterozygous mice develop RMS, which links Gorlin syndrome to RMS.
 N: Pizzo: 67 SMNs in IRS cohorts (1972–1997); etoposide-related AML concern not substantiated; irinotecan active alone or with vincristine; PAX7-FOXO1 prognostic advantage unproven; PD-L1 expression reported variably.
@@ -47,6 +67,10 @@ Q: Since which IRS study has RMS event-free survival not improved?
 - ARST0531 (2013)
 - It improves with every study
 E: IRS-IV showed VAC, VAI and VIE to be equivalent. Later trials focused on reducing therapy or adding maintenance.
+W: Survival improved after the earliest study.
+W: That later study did not raise survival further.
+W: That later study did not raise survival further.
+W: Survival has plateaued.
 Q: What molecular change is typical of fusion-negative (embryonal) RMS at 11p15?
 * LOH with paternal disomy, leading to biallelic IGF2 expression
 - MYCN amplification
@@ -54,6 +78,10 @@ Q: What molecular change is typical of fusion-negative (embryonal) RMS at 11p15?
 - Maternal duplication silencing IGF2
 - 11p15 amplification of HRAS only
 E: IGF2 is paternally expressed (imprinted), so paternal disomy doubles its expression.
+W: Amplification of that oncogene marks the fusion-positive form.
+W: That fusion defines the alveolar form.
+W: The duplication is paternal, increasing growth factor expression.
+W: The locus undergoes loss of heterozygosity, not amplification of that gene.
 Q: Which mouse model linked the hedgehog pathway and Gorlin syndrome to RMS?
 * Ptch1-heterozygous knockout mice, which develop RMS at high frequency
 - Nf1 knockout mice
@@ -61,6 +89,10 @@ Q: Which mouse model linked the hedgehog pathway and Gorlin syndrome to RMS?
 - Myod-null mice
 - Rb1 conditional mice
 E: Germline PTCH1 mutation (Gorlin) predisposes to medulloblastoma, BCC and, rarely, RMS.
+W: Loss of that gene models neurofibromatosis-related tumours.
+W: That knock-in models Li–Fraumeni syndrome.
+W: Loss of that myogenic gene does not cause these tumours.
+W: Loss of that gene models retinoblastoma.
 Q: What is characteristic on staining in alveolar soft-part sarcoma?
 * PAS-positive, diastase-resistant rod-like or rhomboid cytoplasmic crystals
 - Schiller–Duval bodies
@@ -68,6 +100,10 @@ Q: What is characteristic on staining in alveolar soft-part sarcoma?
 - Birbeck granules
 - Psammoma bodies
 E: ASPS (ASPSCR1–TFE3) favours the thigh and can mimic a vascular malformation.
+W: Those bodies are seen in yolk sac tumour.
+W: Those rosettes are seen in neuroblastoma and medulloblastoma.
+W: Those granules are seen in Langerhans cell histiocytosis.
+W: Those bodies are seen in meningioma and papillary carcinoma.
 Q: Which immunostain pattern fits desmoplastic small round cell tumour?
 * Polyphenotypic: cytokeratin, desmin (dot-like) and WT1 C-terminus
 - CD99 only
@@ -75,3 +111,7 @@ Q: Which immunostain pattern fits desmoplastic small round cell tumour?
 - S100 and HMB-45
 - CD45 positive
 E: DSRCT (EWSR1–WT1) responds to sarcoma chemotherapy, but outcome remains very poor despite multimodal therapy.
+W: That single marker is typical of Ewing sarcoma.
+W: Strong myogenic staining suggests rhabdomyosarcoma.
+W: Those markers suggest melanoma or clear cell sarcoma.
+W: That marker indicates a lymphoid tumour.

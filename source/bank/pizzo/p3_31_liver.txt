@@ -10,6 +10,10 @@ Q: What dataset underlies the CHIC hepatoblastoma risk stratification used in PH
 - Adult HCC trials
 - Only SIOPEL 1
 E: CHIC combined PRETEXT, metastases, AFP, age and annotation factors (V, P, E, F, R) into backbone risk groups.
+W: A single-institution series would be far too small.
+W: Registry data lack the trial detail needed.
+W: Adult liver cancer trials are not relevant here.
+W: One trial alone would not give this sample size.
 Q: Which agent reduced cisplatin-induced hearing loss in standard-risk hepatoblastoma in SIOPEL 6?
 * Sodium thiosulfate
 - Amifostine
@@ -17,6 +21,10 @@ Q: Which agent reduced cisplatin-induced hearing loss in standard-risk hepatobla
 - Mesna
 - Leucovorin
 E: Sodium thiosulfate given 6 hours after cisplatin reduced ototoxicity without compromising EFS or OS. It is now FDA-approved (Pedmark) for this use.
+W: That agent was studied for cisplatin toxicity but was not the one that worked here.
+W: That agent protects the heart from anthracyclines.
+W: That agent protects the bladder from ifosfamide.
+W: That agent rescues cells from methotrexate.
 Q: Which test is essential for a liver tumour with a low AFP, according to Pizzo?
 * INI1 (BAF47/SMARCB1) immunohistochemistry to exclude rhabdoid tumour
 - CD99
@@ -24,6 +32,10 @@ Q: Which test is essential for a liver tumour with a low AFP, according to Pizzo
 - Synaptophysin
 - β-hCG staining
 E: Low-AFP "hepatoblastoma" may be malignant rhabdoid tumour (SMARCB1 loss) or small cell undifferentiated HB, both with poor prognosis.
+W: That marker is used for Ewing sarcoma.
+W: That marker is used for rhabdomyosarcoma.
+W: That marker is used for neuroendocrine tumours.
+W: That marker is used for trophoblastic tumours.
 Q: Which fusion is characteristic of fibrolamellar carcinoma?
 * DNAJB1–PRKACA
 - ETV6–NTRK3
@@ -31,6 +43,10 @@ Q: Which fusion is characteristic of fibrolamellar carcinoma?
 - PAX3–FOXO1
 - KIAA1549–BRAF
 E: Fibrolamellar HCC affects adolescents with normal livers and has normal AFP. Surgery is the main treatment.
+W: That fusion defines infantile fibrosarcoma.
+W: That fusion defines Ewing sarcoma.
+W: That fusion defines alveolar rhabdomyosarcoma.
+W: That fusion defines pilocytic astrocytoma.
 Q: What did SIOPEL 4 show in high-risk hepatoblastoma?
 * Weekly dose-dense cisplatin with doxorubicin and carboplatin, though toxic, cured more children with metastatic disease (metastatic EFS/OS ~57%/63%)
 - Cisplatin alone was sufficient for metastatic disease
@@ -38,6 +54,10 @@ Q: What did SIOPEL 4 show in high-risk hepatoblastoma?
 - Outcomes were worse than SIOPEL 3
 - No patients with lung metastases survived
 E: Non-responders should get alternative chemotherapy and resection of residual pulmonary metastases.
+W: Single-agent platinum is not adequate for metastatic disease.
+W: Transplantation remains an important option.
+W: Outcomes improved rather than worsened.
+W: Some children with lung metastases were cured.
 Q: Which molecular profile marks high-risk hepatoblastoma?
 * High NFE2L2, LIN28B, HMGA2, SALL4 and AFP, with low let-7
 - Low AFP with high let-7
@@ -45,6 +65,10 @@ Q: Which molecular profile marks high-risk hepatoblastoma?
 - High HNF4A and normal AFP
 - TERT promoter wild-type with NRAS mutation
 E: NFE2L2 activation (<10%) marks a chemoresistant β-catenin-mutant subset.
+W: Low tumour marker with high levels of that microRNA marks low-risk disease.
+W: Fetal histology with that pathway change marks low-risk disease.
+W: High levels of that differentiation factor with a normal marker suggest low-risk disease.
+W: That combination is not the described high-risk signature.
 Q: Which interventional option suits small unresectable HCC lesions (generally <4 cm)?
 * Percutaneous ablation (RFA, ethanol injection or cryotherapy)
 - External beam whole-liver RT
@@ -52,6 +76,10 @@ Q: Which interventional option suits small unresectable HCC lesions (generally <
 - Intrathecal chemotherapy
 - Splenectomy
 E: TACE and TARE are options for larger unresectable HCC or as a bridge to transplant.
+W: Whole-liver irradiation would damage normal liver.
+W: Vessel ligation is an outdated palliative measure.
+W: Intrathecal treatment is irrelevant to liver disease.
+W: Splenectomy does not treat liver tumours.
 Q: What did Pizzo report for sorafenib with PLADO in unresectable pediatric HCC?
 * 4 of 7 had a partial response, and 2 were subsequently resected
 - No responses
@@ -59,3 +87,7 @@ Q: What did Pizzo report for sorafenib with PLADO in unresectable pediatric HCC?
 - The combination was abandoned for cardiac toxicity
 - Responses occurred only in fibrolamellar HCC
 E: Responses are modest. Complete resection, or transplant within criteria, remains key to cure.
+W: Responses were seen in several children.
+W: Not all patients achieved a complete response.
+W: Cardiac toxicity did not end the combination.
+W: Responses were not confined to that variant.

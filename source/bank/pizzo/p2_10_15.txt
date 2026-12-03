@@ -10,6 +10,10 @@ Q: Why is intrathecal methotrexate dosed by age rather than body surface area?
 - Methotrexate is not distributed in CSF
 - Age dosing allows a higher total dose
 E: Age-based IT dosing gives more consistent CSF exposure and less neurotoxicity.
+W: Cost is not the reason.
+W: Body surface area can be calculated at any age.
+W: The drug does distribute in cerebrospinal fluid.
+W: Age dosing matches compartment volume, not total dose escalation.
 Q: How do KRAS G12C inhibitors such as sotorasib work?
 * They covalently bind the mutant cysteine and lock KRAS in its inactive GDP-bound state
 - They block farnesylation
@@ -17,6 +21,10 @@ Q: How do KRAS G12C inhibitors such as sotorasib work?
 - They degrade wild-type KRAS
 - They activate GAP proteins
 E: Wild-type KRAS is spared. G12C is rare in pediatric tumours.
+W: Farnesylation inhibitors were an earlier, unsuccessful strategy.
+W: MEK inhibitors act downstream.
+W: They spare the wild-type protein.
+W: They do not restore GTPase-activating protein function.
 Q: How often does HDMTX cause nephrotoxicity despite hydration and alkalinisation?
 * In almost 2% of infusions
 - In 50%
@@ -24,6 +32,10 @@ Q: How often does HDMTX cause nephrotoxicity despite hydration and alkalinisatio
 - In about 20%
 - Only with doses below 1 g/m²
 E: Delayed clearance is treated with high-dose leucovorin, more hydration and glucarpidase.
+W: 50% greatly overestimates.
+W: It does occur despite precautions.
+W: 20% overestimates.
+W: It occurs with high doses, not low ones.
 Q: How does proton dose deposition differ from photon dose deposition?
 * Protons enter at about 20–30% of the maximal dose and deposit most of it at a set depth (Bragg peak), with little exit dose
 - Protons deposit maximal dose at the skin
@@ -31,6 +43,10 @@ Q: How does proton dose deposition differ from photon dose deposition?
 - Protons and photons are identical
 - Protons only treat superficial tumours
 E: Spreading the Bragg peak (SOBP) covers the target. Proton dose is expressed in cobalt gray equivalents.
+W: Maximal dose is deposited at depth, not at the skin.
+W: The exit dose is smaller, not larger.
+W: The depth–dose profiles differ.
+W: Depth can be adjusted by energy.
 Q: When does post-cranial-RT somnolence syndrome typically occur?
 * About 4–8 weeks after irradiation
 - During the first fraction
@@ -38,6 +54,10 @@ Q: When does post-cranial-RT somnolence syndrome typically occur?
 - Within 24 hours
 - Only after spinal RT
 E: Somnolence, anorexia and low-grade fever from transient demyelination are usually self-limited.
+W: The first fraction is far too early.
+W: Five years is the window for late effects.
+W: Within 24 hours is too early.
+W: It follows cranial, not spinal, irradiation.
 Q: How often were dyslipidaemia and diabetes found in HSCT survivors in Pizzo's cited cohort?
 * Dyslipidaemia 18% and diabetes 7%
 - Both under 1%
@@ -45,3 +65,7 @@ Q: How often were dyslipidaemia and diabetes found in HSCT survivors in Pizzo's 
 - Neither is increased
 - Diabetes 30% and dyslipidaemia 2%
 E: Metabolic syndrome risk (TBI, abdominal RT, steroids) needs lifelong screening.
+W: Both figures are higher than that.
+W: Both figures are far lower than that.
+W: Both are increased compared with the general population.
+W: The figures are the wrong way round.

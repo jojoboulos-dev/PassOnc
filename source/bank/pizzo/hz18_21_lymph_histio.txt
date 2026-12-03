@@ -8,6 +8,10 @@ Q: How did the GPOH reduce gonadotoxicity in boys with HL?
 - By replacing doxorubicin with mitoxantrone
 - By halving the cyclophosphamide dose
 E: Procarbazine is highly gonadotoxic in males, so boys receive OEPA and girls OPPA in the GPOH-HD trials.
+W: Alkylators were not all omitted.
+W: Radiotherapy alone does not cure advanced disease.
+W: Mitoxantrone was not the substitution.
+W: Cyclophosphamide dose was not the change made.
 Q: In AHOD0031, what was the EFS difference for RER/CR patients randomised to IFRT versus no RT?
 * 87.9% versus 84.3%, not statistically significant (p = 0.11)
 - 95% versus 60%
@@ -73,6 +77,10 @@ Q: Which follicle feature is described in pediatric, but not adult, nodal margin
 - Langhans giant cells
 - Plasmacytoid monocyte nodules
 E: Pediatric NMZL is an indolent, male-predominant, often localised (head and neck) disease.
+W: A starry-sky pattern is Burkitt lymphoma.
+W: Reed–Sternberg cells are Hodgkin lymphoma.
+W: Langhans giant cells suggest granulomatous disease.
+W: Plasmacytoid monocyte nodules are seen in Castleman disease.
 Q: What proportion of lymphoblastic lymphoma is precursor T-cell type?
 * About 75%
 - About 25%
@@ -80,6 +88,10 @@ Q: What proportion of lymphoblastic lymphoma is precursor T-cell type?
 - About 95%
 - About 10%
 E: The rest is B-LBL. LBL is treated with ALL-type therapy.
+W: 25% is the proportion that is precursor B-cell type.
+W: 50% underestimates.
+W: 95% overestimates.
+W: 10% underestimates.
 @T hz-lpd | Non-Hodgkin lymphoma | Pizzo gap-fill: viral oncogenesis, PTLD and HIV-associated tumours | hard | Pizzo ch. 20
 R: Pizzo second pass on viral oncogenesis. EBV enters B cells and oropharyngeal epithelium through CD21/CR2, and humans are its only host. Herpesviruses such as EBV establish episomal latency, while retroviruses (HIV, HTLV-1) integrate as provirus. HIV p17 can activate B cells through PI3K, which may promote tumours independently of immunodeficiency. Leiomyoma and leiomyosarcoma make up 13.5–23.5% of cancers in HIV-infected children but are rare in HIV-positive adults. About two-thirds of PTLD express CD20 diffusely. Plasmacytoid differentiation can lose CD20 while keeping CD79a or CD22. Classic Hodgkin-type PTLD occurs late and is usually EBV-positive. Monomorphic T-cell PTLD is rare, poor-prognosis and EBV-positive in only ~25%.
 N: Pizzo: no randomised data support single-agent rituximab in SOT PTLD; DLI for post-HSCT EBV-LPD risks severe GVHD (suicide gene HSV-TK inserted to allow control); GMP-grade EBV-CTLs made at multiple centres, autologous CTL production delayed by immunosuppression; UCBT PTLD risk reports conflict; HHV-8 latent proteins LANA, vCyclin, vFLIP, kaposin; Cervarix and Gardasil both immunogenic in HIV-infected children.
@@ -101,6 +113,10 @@ Q: Which tumour type is notably common in HIV-infected children (13.5–23.5% of
 - Cervical carcinoma
 - Burkitt lymphoma in all cases
 E: These EBV-driven smooth muscle tumours occur in the lung, brain, adrenal and GI tract.
+W: Kaposi sarcoma is common in adults with HIV.
+W: Hodgkin lymphoma occurs in both groups.
+W: Cervical carcinoma is an adult female cancer.
+W: Burkitt lymphoma occurs in both groups.
 Q: Why may PTLD be CD20-negative despite being a B-cell process?
 * Plasmacytoid differentiation can lose CD20 while CD79a or CD22 remain
 - PTLD is always of T-cell origin
@@ -108,6 +124,10 @@ Q: Why may PTLD be CD20-negative despite being a B-cell process?
 - CD20 is masked by EBV
 - PTLD never expresses B-cell markers
 E: About two-thirds of PTLD express CD20 diffusely. CD20 negativity limits rituximab.
+W: Most cases are B-cell derived.
+W: Treatment can select CD20-negative clones.
+W: EBV does not mask the antigen.
+W: Other B-cell markers remain.
 Q: How do herpesviruses differ from retroviruses in their latency?
 * Herpesviruses (EBV) persist as episomes; retroviruses (HIV, HTLV-1) integrate as provirus
 - Both integrate into the host genome

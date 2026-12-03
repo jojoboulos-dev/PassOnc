@@ -14,6 +14,10 @@ Q: In CAR design, costimulatory "signal 2" is supplied by endodomains such as:
 - CTLA4
 - CD19
 E: CD3ζ provides signal 1; costimulatory domains enhance expansion and persistence.
+W: CD3ζ supplies signal 1, the activation signal, not costimulation.
+W: PD-1 is an inhibitory receptor, not a costimulatory endodomain.
+W: CTLA4 is inhibitory and dampens activation.
+W: CD19 is the target antigen, not a signalling endodomain.
 Q: Why does lymphodepleting chemotherapy before adoptive T-cell transfer help?
 * It releases homeostatic cytokines IL-7 and IL-15 that support transferred T cells
 - It eliminates tumour completely
@@ -21,6 +25,10 @@ Q: Why does lymphodepleting chemotherapy before adoptive T-cell transfer help?
 - It increases PD-L1 expression
 - It provides costimulatory ligands
 E: Fewer endogenous T cells means more cytokine availability for infused cells.
+W: It reduces but does not eliminate tumour.
+W: It does not prevent cytokine release syndrome; expansion may increase it.
+W: PD-L1 upregulation would hinder, not help.
+W: Costimulatory ligands come from the construct, not from lymphodepletion.
 Q: Which virus-specific T-cell selection method requires prior knowledge of viral TCR epitopes/HLA restriction?
 * Multimer-based selection
 - Cytokine-capture selection
@@ -28,6 +36,10 @@ Q: Which virus-specific T-cell selection method requires prior knowledge of vira
 - Allogeneic third-party banks
 - Lymphodepletion
 E: Activation-marker/cytokine-capture approaches do not require known epitopes.
+W: Cytokine capture selects by function, with no epitope knowledge needed.
+W: Peptide-pulsed expansion uses overlapping peptide libraries, not defined epitopes.
+W: Third-party banks are selected by HLA match of the donor, not epitope mapping.
+W: Lymphodepletion is host conditioning, not a selection method.
 Q: The term ICANS refers to:
 * Immune effector cell-associated neurotoxicity syndrome
 - Interleukin-associated cardiac arrhythmia
@@ -35,6 +47,10 @@ Q: The term ICANS refers to:
 - Interstitial capillary leak
 - Immune checkpoint-associated nephritis
 E: ICANS and CRS are the hallmark toxicities of T-cell engaging therapies.
+W: It is not a cardiac arrhythmia syndrome.
+W: Infection is a separate complication.
+W: Capillary leak is part of cytokine release syndrome.
+W: Checkpoint nephritis is unrelated.
 Q: Who pioneered infusion of donor-derived CMV-specific CD8+ T-cell clones?
 * Riddell
 - Rosenberg
@@ -42,6 +58,10 @@ Q: Who pioneered infusion of donor-derived CMV-specific CD8+ T-cell clones?
 - Sadelain
 - Brenner
 E: Later work showed both CD4+ and CD8+ CMV-specific T cells are needed.
+W: Rosenberg pioneered tumour-infiltrating lymphocytes in melanoma.
+W: June led CD19 CAR trials.
+W: Sadelain developed CAR constructs.
+W: Brenner worked on EBV-specific cells and gene marking.
 
 @T h-targeted | Principles of therapy | Targeted therapy principles in paediatric oncology (Pizzo) | hard | Pizzo ch. 12
 R: ATRA in APL (late 1980s) validated targeted differentiation therapy; imatinib approval for CML in 2001 marks modern targeted therapy. Imatinib inhibits BCR-ABL, KIT and PDGFR (GIST, PDGFR-fusion MPN). Validated paediatric targets: ABL-class fusions (ALL), ALK fusions (ALCL, inflammatory myofibroblastic tumour), BRAF (gliomas), NTRK fusions (tumour-agnostic: larotrectinib 2018 for adults and children; entrectinib 2019 ≥12 y, also ROS1 NSCLC). Everolimus: SEGA in tuberous sclerosis (2010), TS seizures/SEGA/angiomyolipoma ≥2 y (2018). Paediatric cancers have far fewer genomic alterations than adult cancers; actionable alterations explain a small subset. NCI–COG Pediatric MATCH (NCT03155620) sequences tumours and assigns patients with an "actionable mutation of interest" to matched phase 2 arms. Synthetic lethality: SMARCB1 loss (rhabdoid tumour — sole recurrent alteration; epithelioid sarcoma; chordoma) creates EZH2 dependence → tazemetostat reduces H3K27me3.
@@ -103,6 +123,10 @@ Q: Everolimus is approved in tuberous sclerosis for:
 - Ependymoma
 - Choroid plexus carcinoma
 E: mTOR inhibition targets TSC1/TSC2 loss.
+W: Medulloblastoma is not an mTOR-driven TS tumour.
+W: Optic pathway glioma is NF1-related.
+W: Ependymoma is not TS-related.
+W: Choroid plexus carcinoma is TP53-related.
 Q: Why do paediatric cancers have fewer actionable genomic alterations than adult cancers?
 * They develop over a shorter time and accumulate fewer mutations
 - They are mostly germline

@@ -8,6 +8,10 @@ Q: What distinguishes the E2A-PBX1 fusion protein?
 - It deletes PBX1 entirely
 - It is identical to E2A-HLF
 E: t(1;19) occurs in pre-B ALL. In transgenic mice the same fusion causes T-cell and myeloid leukaemias, showing that cell context matters.
+W: The E2A DNA-binding region is lost, not retained.
+W: Neither partner is a kinase; the product is a transcription factor.
+W: The homeodomain of the partner is retained, not deleted.
+W: The other fusion uses a different partner and behaves differently.
 Q: Which receptor mutation did Pizzo describe as the first receptor tyrosine kinase mutation found in rhabdomyosarcoma?
 * FGFR4
 - ALK
@@ -15,6 +19,10 @@ Q: Which receptor mutation did Pizzo describe as the first receptor tyrosine kin
 - MET
 - NTRK1
 E: FGFR4 and its downstream STAT3 became candidate targets. RMS generally converges on an RTK/RAS/PI3K axis.
+W: That kinase is the target in anaplastic large cell lymphoma and neuroblastoma.
+W: That kinase drives gastrointestinal stromal tumours and mastocytosis.
+W: That kinase is altered in renal and some other tumours.
+W: Fusions of that kinase family occur in infantile fibrosarcoma, not as the first described receptor mutation here.
 Q: In what proportion of DIPG did Pizzo report ACVR1 (ALK2) mutations?
 * About 32%
 - About 2%
@@ -22,6 +30,10 @@ Q: In what proportion of DIPG did Pizzo report ACVR1 (ALK2) mutations?
 - None
 - About 60%
 E: ACVR1 encodes a BMP type I receptor and is mutated in the same gene as fibrodysplasia ossificans progressiva. It usually co-occurs with H3.1 K27M.
+W: 2% greatly underestimates.
+W: 80% greatly overestimates.
+W: These mutations are found in a substantial minority.
+W: 60% overestimates.
 Q: What evidence shows EWSR1-FLI1 is required for the Ewing sarcoma phenotype?
 * Antisense DNA or siRNA knockdown reduces proliferation and tumourigenicity
 - Knockout mice develop Ewing sarcoma
@@ -29,6 +41,10 @@ Q: What evidence shows EWSR1-FLI1 is required for the Ewing sarcoma phenotype?
 - Overexpression of wild-type FLI1 is sufficient
 - It is only found after chemotherapy
 E: Knockdown reverses the transcriptional programme, which is why degraders and transcription-targeting agents are being pursued.
+W: Knockout mice do not develop this tumour, which is one reason modelling it is hard.
+W: The fusion is present in tumour cells by definition.
+W: The wild-type transcription factor alone does not transform cells.
+W: It is present at diagnosis, not induced by treatment.
 Q: What does the second protein encoded at the CDKN2A locus (p14ARF) do?
 * It regulates TP53 stability by inhibiting MDM2
 - It phosphorylates RB
@@ -36,6 +52,10 @@ Q: What does the second protein encoded at the CDKN2A locus (p14ARF) do?
 - It repairs double-strand breaks
 - It is a transcription factor for MYC
 E: A 9p21 deletion therefore disables both the RB (p16INK4A) and p53 (p14ARF) pathways, and often CDKN2B/p15 too.
+W: Phosphorylation of the retinoblastoma protein is done by cyclin-dependent kinases.
+W: The other product of this locus inhibits, rather than activates, those kinases.
+W: Double-strand break repair is handled by other pathways.
+W: It does not act as a transcription factor for that oncogene.
 Q: Why does overexpression of wild-type SS18 fail to transform cells, unlike SS18-SSX?
 * The SSX-derived portion is required for transformation
 - Wild-type SS18 is not expressed in humans
@@ -43,3 +63,7 @@ Q: Why does overexpression of wild-type SS18 fail to transform cells, unlike SS1
 - SSX is a tumour suppressor
 - Wild-type SS18 is degraded immediately
 E: SS18-SSX inserts into the SWI/SNF complex and evicts PRC1, redirecting chromatin occupancy.
+W: The wild-type gene is expressed normally in human tissue.
+W: Neither partner is a kinase.
+W: The partner sequence contributes to, rather than suppresses, transformation.
+W: The wild-type protein is stable.

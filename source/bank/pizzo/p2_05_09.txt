@@ -9,6 +9,10 @@ Q: Which immune checkpoint knockout in mice causes lethal lymphoproliferation?
 - IL-2
 - FOXP3 overexpression
 E: CTLA4 binds B7-1/B7-2 with higher affinity than CD28 and dampens costimulation, so its blockade amplifies T-cell responses.
+W: Loss of that receptor causes organ-specific autoimmunity, not lethal early lymphoproliferation.
+W: Loss of that costimulatory molecule impairs activation.
+W: Loss of that cytokine causes autoimmunity through regulatory T-cell failure.
+W: Overexpression of that transcription factor increases regulatory T cells.
 Q: Which B-ALL translocation causes eosinophilia through IL-3 overproduction?
 * t(5;14)(q31;q32), IGH–IL3
 - t(12;21)
@@ -49,6 +53,10 @@ Q: How does FDG-PET compare with MIBG for detecting neuroblastoma metastases?
 - MIBG cannot detect bone metastases
 - FDG-PET is contraindicated
 E: FDG-PET is used for MIBG non-avid tumours. In other tumours FDG-PET beats bone scan for bone and marrow disease.
+W: It is not superior for most tumours.
+W: They perform differently.
+W: The other scan does detect bone disease.
+W: It is used when the other scan is negative.
 Q: In which BL subtype is EBV present in only about 20–30% of cases?
 * Sporadic Burkitt lymphoma (the commonest form in the US)
 - Endemic (African) Burkitt
@@ -56,3 +64,7 @@ Q: In which BL subtype is EBV present in only about 20–30% of cases?
 - Post-transplant Burkitt-like PTLD
 - None; EBV is always present
 E: Endemic BL is almost always EBV-positive. Immunodeficiency BL is frequently EBV-positive and often involves the CNS.
+W: The African endemic form is almost always virus-positive.
+W: Immunodeficiency-associated cases are variable, not universally positive.
+W: Post-transplant disease is virus-driven in nearly all cases.
+W: The virus is not present in every case.
