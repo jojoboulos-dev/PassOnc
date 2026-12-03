@@ -17,6 +17,10 @@ Q: Which feature distinguishes infantile haemangioma from a congenital haemangio
 - IH never involutes
 - Congenital haemangiomas are always malignant
 E: Congenital haemangiomas complete growth in utero and are GLUT-1 negative; IH proliferates after birth and is GLUT-1 positive.
+W: IH is GLUT-1 positive.
+W: Congenital haemangiomas do not proliferate postnatally.
+W: IH involutes.
+W: They are benign.
 Q: Which immunohistochemical marker is positive in infantile haemangioma?
 * GLUT-1
 - CD99
@@ -24,6 +28,10 @@ Q: Which immunohistochemical marker is positive in infantile haemangioma?
 - Desmin
 - S-100
 E: GLUT-1 positivity distinguishes IH from congenital haemangiomas and other vascular lesions.
+W: CD99 is Ewing.
+W: D2-40 is lymphatic/KHE.
+W: Desmin is muscle.
+W: S-100 is neural.
 Q: Which laboratory pattern suggests a venous malformation?
 * Raised D-dimer with low-normal fibrinogen
 - Normal D-dimer with severe thrombocytopenia under 10,000
@@ -31,6 +39,10 @@ Q: Which laboratory pattern suggests a venous malformation?
 - Hypercalcaemia
 - Raised AFP
 E: Slow flow causes localised intravascular coagulopathy with raised D-dimer.
+W: Severe thrombocytopenia suggests KMP.
+W: Ferritin is irrelevant.
+W: Calcium is irrelevant.
+W: AFP is irrelevant.
 Q: How do vascular malformations behave over time?
 * They are present from birth, grow with the child and never involute
 - They proliferate rapidly then involute by school age
@@ -38,6 +50,10 @@ Q: How do vascular malformations behave over time?
 - They metastasise
 - They only appear in adolescence
 E: Malformations are structural errors; only tumours like IH have a proliferation-involution cycle.
+W: That describes haemangioma.
+W: They do not regress.
+W: They do not metastasise.
+W: They are congenital.
 Q: Which congenital haemangioma subtype involutes within about the first year?
 * RICH
 - NICH
@@ -45,6 +61,10 @@ Q: Which congenital haemangioma subtype involutes within about the first year?
 - Infantile haemangioma
 - Tufted angioma
 E: RICH resolves within roughly 16 months; NICH stays the same size.
+W: NICH does not involute.
+W: PICH partly involutes.
+W: IH involutes over years.
+W: Tufted angioma is different.
 Q: Which Doppler finding characterises a lymphatic malformation?
 * Cystic spaces with no internal blood flow
 - High arterial flow with shunting
@@ -52,6 +72,10 @@ Q: Which Doppler finding characterises a lymphatic malformation?
 - Solid fast-flow mass
 - Pulsatile aneurysm
 E: Lymphatic malformations contain lymph; macrocysts and microcysts are seen on ultrasound.
+W: High flow is AVM.
+W: Slow flow with phleboliths is VM.
+W: Solid fast flow is tumour.
+W: Aneurysm is vascular.
 Q: Why should compression be used with caution in arteriovenous malformations?
 * Compressing an ischaemic area can worsen necrosis
 - Compression causes phleboliths
@@ -59,6 +83,10 @@ Q: Why should compression be used with caution in arteriovenous malformations?
 - Compression causes lymphoedema
 - Compression triggers Kasabach–Merritt
 E: Compression relieves venous stasis and lymphoedema but AVM pain is ischaemic.
+W: Phleboliths are VM.
+W: Infection is not the reason.
+W: Lymphoedema is not the reason.
+W: KMP is not triggered.
 
 
 Q: What is the main imaging modality for most vascular anomalies?
@@ -68,13 +96,21 @@ Q: What is the main imaging modality for most vascular anomalies?
 - PET-CT
 - Bone scintigraphy
 E: MRI defines extent and flow. Ultrasound helps with subcutaneous haemangiomas.
+W: Radiographs are limited.
+W: Angiography is invasive.
+W: PET is not routine.
+W: Bone scan is not routine.
 Q: In vascular malformations, pain from phleboliths and thrombosis is typical of which lesion, compared with AVMs?
 * Venous malformations; AVM pain is ischaemic or pressure-related
 - AVMs; venous malformation pain is ischaemic
 - Lymphatic malformations; AVMs are painless
-- Capillary malformations
+- Neither; both are painless
 - Capillary malformations; VMs are painless
 E: Pain management differs by mechanism: VM thrombosis (consider LMWH) versus AVM ischaemia.
+W: The roles are reversed.
+W: LMs are not the painful phlebolith type.
+W: Not both painless.
+W: CMs are painless.
 
 @T hm-vasc-tumours | Vascular anomalies | Infantile haemangioma treatment, KHE/Kasabach–Merritt and malignant vascular tumours | easy | Lanzkowsky 7e, Ch 14
 R: Oral propranolol is first-line systemic therapy for infantile haemangioma needing treatment (ulceration, functional risk such as periorbital amblyopia or airway, disfigurement), started early in the proliferative phase; topical timolol suits small superficial lesions, and oral steroids may be added for airway or ulcerated haemangiomas. Kaposiform haemangioendothelioma (KHE) is a locally aggressive tumour of capillary and lymphatic endothelium (D2-40, PROX1 positive), half presenting as newborns; about 70% develop Kasabach–Merritt phenomenon (profound thrombocytopenia, hypofibrinogenaemia, raised D-dimer). Treat the tumour (steroids plus sirolimus or vincristine) and avoid platelet transfusion unless actively bleeding. Angiosarcoma is rare and aggressive; epithelioid haemangioendothelioma carries WWTR1–CAMTA1.
@@ -94,6 +130,10 @@ Q: What is first-line systemic therapy for a high-risk infantile haemangioma?
 - Interferon-alpha
 - Surgical excision in all cases
 E: Beta-blockade is the standard of care; steroids may be added for airway or ulcerated lesions.
+W: Sirolimus is for KHE/malformations.
+W: Vincristine is second-line.
+W: Interferon is obsolete.
+W: Surgery is not for all.
 Q: Which tumour is classically associated with Kasabach–Merritt phenomenon?
 * Kaposiform haemangioendothelioma
 - Infantile haemangioma
@@ -101,6 +141,10 @@ Q: Which tumour is classically associated with Kasabach–Merritt phenomenon?
 - Pyogenic granuloma
 - NICH
 E: KMP occurs with KHE and tufted angioma, not with common IH.
+W: IH does not cause KMP.
+W: VM causes LIC.
+W: Pyogenic granuloma does not.
+W: NICH does not.
 Q: What laboratory triad defines Kasabach–Merritt phenomenon?
 * Severe thrombocytopenia, hypofibrinogenaemia and raised D-dimer
 - Neutropenia, anaemia and raised LDH
@@ -108,6 +152,10 @@ Q: What laboratory triad defines Kasabach–Merritt phenomenon?
 - Prolonged PT only
 - Isolated low factor VIII
 E: Platelets and fibrinogen are consumed within the tumour.
+W: That is not KMP.
+W: That is not KMP.
+W: PT-only is not KMP.
+W: Low FVIII is not KMP.
 Q: Why are platelet transfusions avoided in Kasabach–Merritt phenomenon unless bleeding?
 * Transfused platelets are trapped in the tumour, which may enlarge it
 - Platelets cause TRALI in all infants
@@ -115,6 +163,10 @@ Q: Why are platelet transfusions avoided in Kasabach–Merritt phenomenon unless
 - Platelets cause hyperkalaemia
 - KMP never causes bleeding
 E: Treating the KHE resolves the coagulopathy quickly; transfusion is reserved for bleeding or procedures.
+W: TRALI is not the issue.
+W: Propranolol is irrelevant.
+W: Hyperkalaemia is not the issue.
+W: KMP can bleed.
 Q: Which drugs are used with steroids to treat KHE with KMP?
 * Sirolimus or vincristine
 - Propranolol alone
@@ -122,6 +174,10 @@ Q: Which drugs are used with steroids to treat KHE with KMP?
 - Hydroxyurea
 - Methotrexate
 E: mTOR inhibition or vincristine control the tumour; treatment often lasts 1–2 years.
+W: Propranolol alone is ineffective.
+W: Imatinib is not used.
+W: HU is not used.
+W: MTX is not used.
 Q: Which lymphatic markers does KHE express?
 * D2-40 (podoplanin) and PROX1
 - GLUT-1 and CD99
@@ -129,6 +185,10 @@ Q: Which lymphatic markers does KHE express?
 - Synaptophysin and chromogranin
 - CD117 and DOG1
 E: KHE arises from capillary and lymphatic endothelium with slit-like channels.
+W: GLUT-1/CD99 are IH/Ewing.
+W: Desmin/myogenin are RMS.
+W: Synaptophysin/chromogranin are neuroendocrine.
+W: CD117/DOG1 are GIST.
 Q: Which fusion gene characterises epithelioid haemangioendothelioma?
 * WWTR1–CAMTA1
 - EWSR1–FLI1
@@ -136,6 +196,10 @@ Q: Which fusion gene characterises epithelioid haemangioendothelioma?
 - ETV6–NTRK3
 - SS18–SSX
 E: t(1;3) creates WWTR1–CAMTA1; a second variant involves YAP1–TFE3.
+W: EWSR1–FLI1 is Ewing.
+W: PAX3–FOXO1 is RMS.
+W: ETV6–NTRK3 is infantile fibrosarcoma.
+W: SS18–SSX is synovial sarcoma.
 Q: Which topical agent is used for small superficial infantile haemangiomas?
 * Timolol
 - Tacrolimus
@@ -143,6 +207,10 @@ Q: Which topical agent is used for small superficial infantile haemangiomas?
 - Hydrocortisone cream
 - Sirolimus cream as standard first line
 E: Topical timolol is a beta-blocker suitable for thin superficial lesions.
+W: Tacrolimus is not standard.
+W: Imiquimod is not standard.
+W: Hydrocortisone is ineffective.
+W: Sirolimus cream is not first line.
 
 
 Q: Which fusions characterise epithelioid haemangioendothelioma?
@@ -152,6 +220,10 @@ Q: Which fusions characterise epithelioid haemangioendothelioma?
 - PAX3–FOXO1
 - COL1A1–PDGFB
 E: These fusions confirm the diagnosis. ETV6–NTRK3 is infantile fibrosarcoma.
+W: EWSR1–FLI1 is Ewing.
+W: ETV6–NTRK3 is infantile fibrosarcoma.
+W: PAX3–FOXO1 is RMS.
+W: COL1A1–PDGFB is DFSP.
 Q: What triad defines the coagulopathy of Kasabach–Merritt phenomenon?
 * Thrombocytopenia, hypofibrinogenaemia and raised D-dimer
 - Thrombocytosis, high fibrinogen and normal D-dimer
@@ -159,6 +231,10 @@ Q: What triad defines the coagulopathy of Kasabach–Merritt phenomenon?
 - Anaemia, neutropenia and lymphopenia
 - Haemolysis with positive DAT
 E: Platelet trapping and consumption within KHE or tufted angioma cause this pattern.
+W: That is not KMP.
+W: Isolated aPTT is factor deficiency.
+W: Cytopenias without coagulopathy are not KMP.
+W: DAT-positive haemolysis is not KMP.
 
 @T hm-vasc-hepatic | Vascular anomalies | Hepatic haemangiomas, PHACE and LUMBAR | easy | Lanzkowsky 7e, Ch 14
 R: Hepatic haemangioma is the commonest liver tumour of infancy; in toddlers hepatoblastoma dominates the differential. Hepatic congenital haemangioma is almost always unifocal, may calcify, bleed and cause high-output failure, and involutes (RICH) without medical therapy. Hepatic infantile haemangioma is multifocal or diffuse, GLUT-1 positive and follows IH kinetics; it is screened for with liver ultrasound when there are five or more cutaneous IHs. Diffuse lesions can cause consumptive hypothyroidism (type 3 iodothyronine deiodinase), abdominal compartment syndrome and cardiac failure. PHACE links a large segmental facial IH with posterior fossa, arterial, cardiac (coarctation) and eye anomalies; LUMBAR links a lower-body segmental IH with urogenital, spinal, bony and anorectal anomalies.
@@ -175,6 +251,10 @@ Q: When should a liver ultrasound be done in an infant with cutaneous haemangiom
 - Only if AFP is raised
 - Never
 E: Multiple cutaneous IHs predict hepatic IH; screened patients have less morbidity.
+W: Size alone is not the trigger.
+W: Not all infants.
+W: AFP is not the trigger.
+W: Screening is needed.
 Q: Why can diffuse hepatic infantile haemangioma cause hypothyroidism?
 * The tumour produces type 3 iodothyronine deiodinase that inactivates thyroid hormone
 - Antithyroid antibodies cross the placenta
@@ -182,6 +262,10 @@ Q: Why can diffuse hepatic infantile haemangioma cause hypothyroidism?
 - Iodine is consumed by the haemangioma
 - Thyroid metastases
 E: Consumptive hypothyroidism can need large levothyroxine doses.
+W: Antibodies are not the cause.
+W: Propranolol does not block TSH.
+W: Iodine is not consumed.
+W: Metastases do not occur.
 Q: Which feature favours hepatic congenital haemangioma over hepatic infantile haemangioma?
 * Solitary lesion with calcifications present at birth
 - Multifocal lesions with many cutaneous IHs
@@ -189,6 +273,10 @@ Q: Which feature favours hepatic congenital haemangioma over hepatic infantile h
 - Hypothyroidism
 - Growth after birth for 6 months
 E: Congenital lesions are unifocal, GLUT-1 negative and may calcify; medical therapy is ineffective.
+W: Multifocal lesions suggest IH.
+W: GLUT-1 is IH.
+W: Hypothyroidism is IH.
+W: Postnatal growth is IH.
 Q: What is the commonest liver tumour in infancy?
 * Hepatic haemangioma
 - Hepatoblastoma
@@ -196,6 +284,10 @@ Q: What is the commonest liver tumour in infancy?
 - Mesenchymal hamartoma
 - Angiosarcoma
 E: In toddlers, hepatoblastoma becomes the main consideration.
+W: Hepatoblastoma is the commonest malignant tumour.
+W: HCC is older.
+W: Mesenchymal hamartoma is less common.
+W: Angiosarcoma is rare.
 Q: Which cardiac lesion is characteristic of PHACE syndrome?
 * Coarctation or aortic arch anomalies
 - Tetralogy of Fallot
@@ -203,6 +295,10 @@ Q: Which cardiac lesion is characteristic of PHACE syndrome?
 - Hypertrophic cardiomyopathy
 - Atrial septal defect only
 E: The C in PHACE stands for cardiac defects, chiefly arch anomalies.
+W: TOF is not typical.
+W: Ebstein is not typical.
+W: HCM is not typical.
+W: ASD alone is not typical.
 Q: Why is propranolol used cautiously in PHACE?
 * Arterial stenoses may raise the risk of stroke with hypotension
 - It worsens coarctation directly
@@ -210,6 +306,10 @@ Q: Why is propranolol used cautiously in PHACE?
 - It is ineffective in segmental haemangiomas
 - It causes retinal detachment
 E: Lower doses and slower titration are used in those with cerebral arterial disease.
+W: It does not worsen coarctation directly.
+W: It does not cause malformations.
+W: It is effective.
+W: It does not cause retinal detachment.
 Q: Which spinal anomaly is screened for in LUMBAR syndrome?
 * Tethered cord/spinal dysraphism
 - Atlantoaxial instability
@@ -217,6 +317,10 @@ Q: Which spinal anomaly is screened for in LUMBAR syndrome?
 - Syringomyelia only in adults
 - Vertebral haemangioma
 E: Spinal ultrasound under 3 months, otherwise MRI.
+W: Atlantoaxial instability is Down syndrome.
+W: Scoliosis alone is not the screen.
+W: Syringomyelia is not the main screen.
+W: Vertebral haemangioma is not it.
 Q: Which tumour has developed in toddlers previously diagnosed with hepatic infantile haemangioma?
 * Hepatic angiosarcoma
 - Hepatoblastoma
@@ -224,6 +328,10 @@ Q: Which tumour has developed in toddlers previously diagnosed with hepatic infa
 - Wilms tumour
 - Neuroblastoma
 E: Monitoring continues until complete resolution.
+W: Hepatoblastoma is not the reported tumour.
+W: FNH is benign.
+W: Wilms is renal.
+W: NB is not reported.
 
 @T hm-vasc-syndromes | Vascular anomalies | Malformation syndromes, PROS and complex lymphatic anomalies | easy | Lanzkowsky 7e, Ch 14
 R: The PIK3CA-related overgrowth spectrum (PROS) includes Klippel–Trenaunay (capillary-venous ± lymphatic malformation with limb overgrowth), CLOVES (lipomatous overgrowth, sandal gap, malformations, Wilms risk), megalencephaly–capillary malformation, CLAPO, FAVA and hemihyperplasia–multiple lipomatosis. mTOR inhibition (sirolimus) treats slow-flow and complex malformations; PIK3CA inhibitors (alpelisib) are targeted options. Other syndromes: Parkes Weber and CM-AVM (RASA1, EPHB4; fast flow), Sturge–Weber (GNAQ; facial port-wine stain, leptomeningeal angiomatosis, glaucoma), Maffucci (IDH1/2; enchondromas with spindle-cell haemangiomas), Proteus (AKT1), PTEN hamartoma, blue rubber bleb naevus (TEK; GI bleeding), HHT. Complex lymphatic anomalies are GLA, Gorham–Stout, central conducting lymphatic anomaly and kaposiform lymphangiomatosis.
@@ -243,6 +351,10 @@ Q: Which gene is mutated in the PROS group of overgrowth syndromes?
 - PTEN germline
 - AKT1
 E: Klippel–Trenaunay, CLOVES and related syndromes are PIK3CA mosaic disorders.
+W: RASA1 is CM-AVM.
+W: GNAQ is Sturge–Weber.
+W: PTEN germline is PHTS.
+W: AKT1 is Proteus.
 Q: Which drug is the main medical therapy for complicated slow-flow and lymphatic malformations?
 * Sirolimus
 - Propranolol
@@ -250,6 +362,10 @@ Q: Which drug is the main medical therapy for complicated slow-flow and lymphati
 - Imatinib
 - Thalidomide only
 E: mTOR inhibition reduces lesion volume and symptoms in many complex malformations.
+W: Propranolol is for IH.
+W: Bevacizumab is for HHT.
+W: Imatinib is not used.
+W: Thalidomide alone is not the main therapy.
 Q: Which syndrome needs Wilms tumour ultrasound screening?
 * CLOVES syndrome
 - Sturge–Weber syndrome
@@ -257,6 +373,10 @@ Q: Which syndrome needs Wilms tumour ultrasound screening?
 - Gorham–Stout disease
 - Parkes Weber syndrome
 E: CLOVES and hemihypertrophy-type PROS disorders are screened until about age 7.
+W: Sturge–Weber needs eye/brain screening.
+W: BRBN needs GI screening.
+W: Gorham–Stout is bone.
+W: Parkes Weber is AVM.
 Q: Which gene causes Sturge–Weber syndrome?
 * GNAQ (somatic)
 - IDH1
@@ -264,6 +384,10 @@ Q: Which gene causes Sturge–Weber syndrome?
 - TEK
 - ENG
 E: GNAQ mosaicism causes facial capillary malformation with leptomeningeal and eye involvement.
+W: IDH1 is Maffucci.
+W: AKT1 is Proteus.
+W: TEK is VM/BRBN.
+W: ENG is HHT.
 Q: What distinguishes Parkes Weber from Klippel–Trenaunay syndrome?
 * Parkes Weber has fast-flow arteriovenous fistulas (RASA1)
 - Parkes Weber is a lymphatic-only malformation
@@ -271,6 +395,10 @@ Q: What distinguishes Parkes Weber from Klippel–Trenaunay syndrome?
 - Parkes Weber never involves limbs
 - They are identical
 E: KTS is slow-flow PIK3CA; Parkes Weber is high-flow with AV fistulas.
+W: PW is not lymphatic-only.
+W: KT is slow-flow.
+W: PW involves limbs.
+W: They differ.
 Q: Which syndrome combines enchondromas with venous malformations/spindle-cell haemangiomas?
 * Maffucci syndrome
 - Proteus syndrome
@@ -278,6 +406,10 @@ Q: Which syndrome combines enchondromas with venous malformations/spindle-cell h
 - CLOVES syndrome
 - Gorham–Stout disease
 E: IDH1/IDH2 somatic mutations; risk of chondrosarcoma and other cancers.
+W: Proteus has CCTN.
+W: Ollier lacks vascular lesions.
+W: CLOVES is PIK3CA.
+W: Gorham–Stout is bone loss.
 Q: What is the main morbidity in blue rubber bleb naevus syndrome?
 * Gastrointestinal bleeding from venous malformations
 - High-output heart failure
@@ -285,6 +417,10 @@ Q: What is the main morbidity in blue rubber bleb naevus syndrome?
 - Wilms tumour
 - Chylothorax
 E: TEK (TIE2) venous malformations in skin and gut cause chronic GI blood loss.
+W: Heart failure is AVM-related.
+W: Seizures are Sturge–Weber.
+W: Wilms is CLOVES.
+W: Chylothorax is lymphatic.
 Q: Which complex lymphatic anomaly is called "vanishing bone disease"?
 * Gorham–Stout disease
 - Generalised lymphatic anomaly
@@ -292,6 +428,10 @@ Q: Which complex lymphatic anomaly is called "vanishing bone disease"?
 - Central conducting lymphatic anomaly
 - Klippel–Trenaunay syndrome
 E: GSD destroys cortex progressively; GLA lesions spare the cortex.
+W: GLA does not cause progressive osteolysis this way.
+W: KLA causes coagulopathy.
+W: CCLA causes conduction defects.
+W: KT is a limb malformation.
 Q: Which complex lymphatic anomaly is associated with consumptive coagulopathy?
 * Kaposiform lymphangiomatosis
 - Gorham–Stout disease
@@ -299,6 +439,10 @@ Q: Which complex lymphatic anomaly is associated with consumptive coagulopathy?
 - Simple macrocystic lymphatic malformation
 - Lymphoedema praecox
 E: KLA is aggressive with soft-tissue masses and coagulopathy.
+W: Gorham–Stout is bone loss.
+W: CCLA is conduction.
+W: Simple LMs do not cause coagulopathy.
+W: Lymphoedema praecox does not.
 Q: Why should rib biopsy be avoided in suspected complex lymphatic anomaly?
 * It can cause persistent lymph leak and chylothorax
 - Ribs are never involved
@@ -306,6 +450,10 @@ Q: Why should rib biopsy be avoided in suspected complex lymphatic anomaly?
 - It spreads malignancy
 - Histology is always normal
 E: Diagnosis is usually clinical-radiological; biopsies may leak lymph with protein and electrolyte loss.
+W: Ribs are involved.
+W: It does not cause KMP.
+W: It is not malignant.
+W: Histology is informative.
 Q: Which screening test detects pulmonary AVMs in HHT?
 * Bubble contrast echocardiogram
 - Spirometry
@@ -313,6 +461,10 @@ Q: Which screening test detects pulmonary AVMs in HHT?
 - V/Q scan
 - Bronchoscopy
 E: A positive bubble echo is followed by CT angiography.
+W: Spirometry is insensitive.
+W: CXR alone is insensitive.
+W: V/Q is not the screen.
+W: Bronchoscopy is not used.
 Q: Which pathognomonic finding indicates Proteus syndrome?
 * Cerebriform connective tissue naevus of the sole
 - Port-wine stain on the forehead
@@ -320,6 +472,10 @@ Q: Which pathognomonic finding indicates Proteus syndrome?
 - Penile freckling
 - Café-au-lait macules
 E: Proteus is AKT1 mosaicism with asymmetric overgrowth and high thrombosis risk.
+W: Port-wine stain is Sturge–Weber.
+W: Sandal gap is Down syndrome.
+W: Penile freckling is PHTS.
+W: CALMs are NF1.
 
 Q: Hereditary haemorrhagic telangiectasia classically causes AVMs in which sites?
 * Nasal mucosa, lungs, liver and brain
@@ -328,3 +484,7 @@ Q: Hereditary haemorrhagic telangiectasia classically causes AVMs in which sites
 - Kidneys and adrenals
 - Spleen and pancreas
 E: HHT causes epistaxis, pulmonary AVMs (paradoxical emboli), hepatic AVMs and cerebral AVMs.
+W: Not skin only.
+W: Not bone and muscle.
+W: Not kidneys and adrenals.
+W: Not spleen and pancreas.
