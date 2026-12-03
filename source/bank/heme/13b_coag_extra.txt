@@ -16,6 +16,10 @@ Q: Which enzyme cross-links fibrin polymers into a stable clot?
 - t-PA
 - Factor VIIa
 E: Factor XIII deficiency causes delayed bleeding and poor wound healing with normal PT/aPTT.
+W: Plasmin lyses clot.
+W: Thrombin activates FXIII.
+W: t-PA activates plasminogen.
+W: FVIIa initiates.
 Q: What is the role of TAFI?
 * It removes C-terminal lysines from fibrin, reducing plasminogen binding and fibrinolysis
 - It activates plasminogen
@@ -23,6 +27,10 @@ Q: What is the role of TAFI?
 - It activates platelets
 - It binds VWF
 E: Thrombin-activatable fibrinolysis inhibitor links coagulation to fibrinolysis.
+W: It inhibits plasminogen activation.
+W: It does not inhibit Xa.
+W: It does not activate platelets.
+W: It does not bind VWF.
 Q: What do viscoelastic tests such as TEG and ROTEM measure?
 * Whole-blood clot initiation, strength and lysis at the bedside
 - Platelet count only
@@ -30,6 +38,10 @@ Q: What do viscoelastic tests such as TEG and ROTEM measure?
 - VWF multimers
 - D-dimer
 E: They guide transfusion in surgery and trauma.
+W: Not platelet count.
+W: Not FVIII only.
+W: Not multimers.
+W: Not D-dimer.
 Q: When can chorionic villus sampling diagnose haemophilia prenatally?
 * At 10–12 weeks of gestation
 - At 4 weeks
@@ -37,6 +49,10 @@ Q: When can chorionic villus sampling diagnose haemophilia prenatally?
 - After birth only
 - At 36 weeks
 E: Amniocentesis is used after 15 weeks.
+W: 4 weeks is too early.
+W: 20 weeks is amniocentesis/cordocentesis.
+W: Prenatal diagnosis is possible.
+W: 36 weeks is too late.
 Q: Why should antifibrinolytics be avoided with aPCC (FEIBA)?
 * Risk of thrombosis and DIC
 - They inactivate FEIBA
@@ -44,6 +60,10 @@ Q: Why should antifibrinolytics be avoided with aPCC (FEIBA)?
 - They cause hyperkalaemia
 - They are ineffective in inhibitors
 E: rFVIIa can be combined with antifibrinolytics more safely.
+W: They do not inactivate FEIBA.
+W: They do not cause inhibitors.
+W: They do not cause hyperkalaemia.
+W: They are not the issue.
 Q: Which technique rapidly removes factor VIII inhibitors in life-threatening bleeding?
 * Immunoadsorption over staphylococcal protein A columns
 - Splenectomy
@@ -51,6 +71,10 @@ Q: Which technique rapidly removes factor VIII inhibitors in life-threatening bl
 - High-dose vitamin K
 - Platelet transfusion
 E: It can cause fever and hypotension.
+W: Splenectomy is not used.
+W: Whole blood exchange is not used.
+W: Vitamin K is irrelevant.
+W: Platelets are irrelevant.
 Q: Which paradox defines lupus anticoagulant–hypoprothrombinaemia syndrome?
 * Bleeding from low prothrombin despite a lupus anticoagulant
 - Thrombosis with normal coagulation
@@ -58,6 +82,10 @@ Q: Which paradox defines lupus anticoagulant–hypoprothrombinaemia syndrome?
 - Bleeding from factor VIII inhibitors
 - Thrombosis from low fibrinogen
 E: Antibodies bind and clear prothrombin; it often follows viral infection.
+W: It is bleeding, not thrombosis.
+W: It is not haemolysis.
+W: It is not FVIII inhibitors.
+W: It is not low fibrinogen.
 Q: Which test is replacing ristocetin cofactor assays in VWD diagnosis?
 * VWF activity assays based on GPIb binding (e.g., GP1bM)
 - Bleeding time
@@ -65,6 +93,10 @@ Q: Which test is replacing ristocetin cofactor assays in VWD diagnosis?
 - Factor VIII level alone
 - Platelet count
 E: They have high sensitivity and negative predictive value for type 2 VWD.
+W: BT is obsolete.
+W: PFA-100 is a screen.
+W: FVIII alone is insufficient.
+W: Platelets are irrelevant.
 
 @T hm-thrombosis-sites | Coagulation disorders | Site-specific thrombosis, APS obstetric criteria and antithrombotic pharmacology | easy | Lanzkowsky 7e, Ch 13
 R: Pediatric thrombosis is usually provoked — central lines, prematurity, TPN, malignancy, protein-losing states, cardiac surgery and shunts. Renal vein thrombosis is the commonest non-catheter neonatal VTE (bilateral in ~24%, half extending into the IVC). Portal vein thrombosis follows umbilical catheters in neonates and pancreatitis, sickle cell disease, splenectomy, cirrhosis or liver transplant in older children. Intracardiac thrombi need individualised treatment. Kawasaki coronary aneurysms need aspirin, with clopidogrel added for moderate aneurysms and anticoagulation for giant ones. Moyamoya arteriopathy (RNF213 in Asians; Down syndrome, NF1, SCD) is treated by surgical revascularisation. APS includes obstetric morbidity. Heparin needs antithrombin; protamine reverses UFH within 5 minutes; warfarin needs ≥5 days of heparin overlap.
@@ -85,6 +117,10 @@ Q: What proportion of neonatal renal vein thromboses are bilateral?
 - 100%
 - About 5%
 E: About half extend into the inferior vena cava.
+W: Under 1% underestimates.
+W: 75% overestimates.
+W: Not all.
+W: 5% underestimates.
 Q: Which conditions cause portal vein thrombosis in older children?
 * Pancreatitis, sickle cell disease, splenectomy, cirrhosis and liver transplant
 - Iron deficiency only
@@ -92,6 +128,10 @@ Q: Which conditions cause portal vein thrombosis in older children?
 - Migraine
 - ITP
 E: In neonates umbilical venous catheters are the main cause.
+W: Iron deficiency is not.
+W: Asthma is not.
+W: Migraine is not.
+W: ITP is not.
 Q: What is added to aspirin for moderate (4–6 mm) Kawasaki coronary aneurysms?
 * Clopidogrel
 - Warfarin always
@@ -99,6 +139,10 @@ Q: What is added to aspirin for moderate (4–6 mm) Kawasaki coronary aneurysms?
 - Ticagrelor only
 - No addition
 E: Giant aneurysms require anticoagulation plus aspirin.
+W: Warfarin is for large aneurysms.
+W: Heparin is not used chronically.
+W: Ticagrelor alone is not standard.
+W: Addition is recommended.
 Q: Which gene is linked to moyamoya in East Asian populations?
 * RNF213
 - ACTA2
@@ -106,6 +150,10 @@ Q: Which gene is linked to moyamoya in East Asian populations?
 - NOTCH3
 - JAK2
 E: Surgical revascularisation is the main treatment.
+W: ACTA2 is smooth muscle.
+W: COL4A1 is small vessel disease.
+W: NOTCH3 is CADASIL.
+W: JAK2 is MPN.
 Q: Which obstetric event counts toward APS criteria?
 * Unexplained fetal death at or beyond 10 weeks with normal fetal morphology
 - One miscarriage at 6 weeks
@@ -113,6 +161,10 @@ Q: Which obstetric event counts toward APS criteria?
 - Gestational diabetes
 - Postpartum anaemia
 E: Three consecutive miscarriages before 10 weeks or premature birth <34 weeks from preeclampsia also qualify.
+W: One early miscarriage is insufficient.
+W: Twins are not a criterion.
+W: GDM is not a criterion.
+W: Postpartum anaemia is not.
 Q: Why must heparin overlap warfarin initiation?
 * Protein C falls faster than II, IX and X, creating early hypercoagulability
 - Warfarin works immediately
@@ -120,6 +172,10 @@ Q: Why must heparin overlap warfarin initiation?
 - Warfarin raises protein C
 - To prevent bleeding
 E: Heparin continues for at least 5 days and until INR is therapeutic.
+W: Warfarin takes days.
+W: Heparin does not reverse warfarin.
+W: Warfarin lowers protein C.
+W: Overlap is not to prevent bleeding.
 Q: Why does LMWH inhibit factor Xa more than thrombin?
 * Its short chains cannot bridge antithrombin and thrombin simultaneously
 - It binds Xa directly without antithrombin
@@ -127,6 +183,10 @@ Q: Why does LMWH inhibit factor Xa more than thrombin?
 - It activates protein C
 - It is a vitamin K antagonist
 E: Thrombin inhibition requires a longer heparin chain.
+W: It needs antithrombin.
+W: It has some thrombin effect.
+W: It does not activate protein C.
+W: It is not a VKA.
 Q: How quickly does IV protamine neutralise unfractionated heparin?
 * Within about 5 minutes
 - After 24 hours
@@ -134,6 +194,10 @@ Q: How quickly does IV protamine neutralise unfractionated heparin?
 - It does not neutralise UFH
 - After 1 week
 E: Repeat aPTT 15 minutes after the dose.
+W: 24 hours is too slow.
+W: 6 hours is too slow.
+W: It does neutralise UFH.
+W: 1 week is absurd.
 Q: Which head and neck infection is a classic CSVT risk factor?
 * Mastoiditis
 - Otitis externa
@@ -141,6 +205,10 @@ Q: Which head and neck infection is a classic CSVT risk factor?
 - Dental caries
 - Conjunctivitis
 E: Sinusitis and orbital cellulitis are others.
+W: Otitis externa is superficial.
+W: Tonsillitis alone is not classic.
+W: Caries is not classic.
+W: Conjunctivitis is not classic.
 Q: Which recommendation applies to children with central venous catheters?
 * Routine surveillance and prophylactic anticoagulation are not recommended
 - All need prophylactic warfarin
@@ -148,3 +216,7 @@ Q: Which recommendation applies to children with central venous catheters?
 - All need aspirin
 - Lines must be removed after 1 week
 E: Treat symptomatic thrombosis when it occurs.
+W: Warfarin is not routine.
+W: Weekly Doppler is not routine.
+W: Aspirin is not routine.
+W: Lines need not be removed at 1 week.
