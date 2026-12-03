@@ -7,6 +7,10 @@ Q: A child is 2 months post-allogeneic HSCT with persistent pancytopenia, a hypo
 - Graft rejection; increase ciclosporin
 - Aplastic anaemia; ATG and ciclosporin
 E: Full donor chimerism excludes rejection. First remove myelotoxic drugs and treat viruses, then a CD34-selected boost (response ~70–80%) or TPO agonists can help.
+W: Full donor chimerism excludes primary graft failure.
+W: No relapse is present.
+W: Rejection would show recipient chimerism.
+W: This is not aplastic anaemia.
 Q: By what day does absent neutrophil engraftment define primary graft failure after a bone marrow or PBSC graft?
 * Day +28
 - Day +7
@@ -14,6 +18,10 @@ Q: By what day does absent neutrophil engraftment define primary graft failure a
 - Day +100
 - Day +60
 E: For cord blood grafts the threshold is about day +42.
+W: Day +7 is too early.
+W: Day +14 is too early.
+W: Day +100 is too late.
+W: Day +60 is too late.
 Q: As neutrophils recover after AML induction, a child develops fever and new hypoechoic liver and spleen lesions. What is the most likely explanation?
 * Chronic disseminated (hepatosplenic) candidiasis unmasked by immune reconstitution
 - Relapse of leukaemia only
@@ -21,6 +29,10 @@ Q: As neutrophils recover after AML induction, a child develops fever and new hy
 - Drug fever from cytarabine
 - Hepatoblastoma
 E: Lesions often appear only once neutrophils recover. Treat with prolonged fluconazole or echinocandin and do not delay further chemotherapy. Steroids may help IRIS.
+W: Relapse is possible but hypoechoic lesions with recovery suggest fungus.
+W: VOD causes hepatomegaly and ascites.
+W: Drug fever does not cause lesions.
+W: Hepatoblastoma is unrelated.
 
 Q: Primary graft failure is defined as:
 * No neutrophil engraftment by day +28 (+42 for cord)
@@ -29,6 +41,10 @@ Q: Primary graft failure is defined as:
 - GVHD grade IV
 - Delayed platelet recovery
 E: Secondary graft failure is loss after engraftment; both need second HSCT or boost.
+W: Loss after engraftment is secondary graft failure.
+W: Full chimerism with cytopenias is poor graft function.
+W: GVHD is not graft failure.
+W: Delayed platelets alone is not graft failure.
 Q: Poor graft function differs from graft failure because:
 * Donor chimerism is full but cytopenias persist
 - There is no donor chimerism
@@ -36,6 +52,10 @@ Q: Poor graft function differs from graft failure because:
 - It is caused by relapse
 - It never improves
 E: CD34-selected stem cell boost or eltrombopag can help.
+W: PGF has donor chimerism.
+W: PGF is not defined before day 28.
+W: Relapse is excluded.
+W: PGF can improve.
 Q: Chimerism analysis measures:
 * The proportion of donor vs recipient cells (STR PCR), often in lineage subsets
 - HLA antibody titres
@@ -43,6 +63,10 @@ Q: Chimerism analysis measures:
 - Stem cell dose
 - ABO group
 E: Falling donor chimerism may precede relapse or graft rejection.
+W: HLA antibodies are DSA testing.
+W: CMV is PCR.
+W: Cell dose is CD34 count.
+W: ABO is blood grouping.
 Q: Mixed chimerism after HSCT for non-malignant disease is:
 * Often sufficient to correct the disease
 - Always a sign of relapse
@@ -50,6 +74,10 @@ Q: Mixed chimerism after HSCT for non-malignant disease is:
 - Never acceptable
 - A sign of GVHD
 E: In haemoglobinopathies, ~20% donor myeloid cells can be curative.
+W: Mixed chimerism is not relapse in benign disease.
+W: It does not always need second HSCT.
+W: It can be acceptable.
+W: It is not GVHD.
 Q: IRIS (immune reconstitution inflammatory syndrome) in oncology is classically seen with:
 * Neutrophil recovery in patients with fungal infection (e.g. hepatosplenic candidiasis)
 - Neutropenia onset
@@ -57,6 +85,10 @@ Q: IRIS (immune reconstitution inflammatory syndrome) in oncology is classically
 - Platelet transfusion
 - TLS
 E: Worsening lesions with count recovery do not always mean treatment failure.
+W: IRIS occurs at recovery, not onset of neutropenia.
+W: Steroids suppress inflammation.
+W: Platelets are unrelated.
+W: TLS is unrelated.
 Q: Hepatosplenic candidiasis is diagnosed by:
 * Bull's-eye lesions on imaging after neutrophil recovery, with persistent fever
 - Positive blood cultures in all
@@ -64,6 +96,10 @@ Q: Hepatosplenic candidiasis is diagnosed by:
 - Diarrhoea
 - Rash
 E: Treated with prolonged antifungal therapy; chemotherapy can continue.
+W: Blood cultures are often negative.
+W: Imaging is abnormal.
+W: Diarrhoea is not diagnostic.
+W: Rash is not diagnostic.
 Q: Donor-specific anti-HLA antibodies before HSCT:
 * Increase the risk of graft failure, especially in haplo and cord grafts
 - Have no relevance
@@ -71,6 +107,10 @@ Q: Donor-specific anti-HLA antibodies before HSCT:
 - Improve engraftment
 - Only matter for autologous grafts
 E: Desensitisation or donor change may be needed.
+W: DSA are relevant.
+W: DSA do not prevent GVHD.
+W: DSA impair engraftment.
+W: DSA matter for allogeneic grafts.
 Q: Pure red cell aplasia after HSCT occurs mainly with:
 * Major ABO incompatibility (recipient anti-donor isohaemagglutinins)
 - Minor ABO incompatibility
@@ -78,6 +118,10 @@ Q: Pure red cell aplasia after HSCT occurs mainly with:
 - Autologous grafts
 - CMV infection only
 E: It usually resolves; persistent cases can be treated with rituximab or daratumumab.
+W: Minor mismatch causes passenger lymphocyte haemolysis.
+W: Matched grafts do not cause PRCA.
+W: Autologous grafts do not cause PRCA.
+W: CMV is not the main cause.
 Q: Passenger lymphocyte syndrome after HSCT causes:
 * Haemolysis 1–2 weeks after minor ABO-incompatible transplant
 - Graft failure
@@ -85,6 +129,10 @@ Q: Passenger lymphocyte syndrome after HSCT causes:
 - SOS
 - GVHD of skin
 E: Donor B lymphocytes make antibodies against recipient red cells.
+W: It does not cause graft failure.
+W: PRCA is major mismatch.
+W: SOS is hepatic.
+W: Skin GVHD is unrelated.
 Q: Idiopathic pneumonia syndrome after HSCT:
 * Is diffuse lung injury without infection, with high mortality
 - Is always viral
@@ -92,6 +140,10 @@ Q: Idiopathic pneumonia syndrome after HSCT:
 - Occurs only after autologous HSCT
 - Is benign
 E: Etanercept and steroids have been used.
+W: It is non-infectious.
+W: Antibiotics do not help.
+W: It occurs after allogeneic HSCT mostly.
+W: It has high mortality.
 Q: Diffuse alveolar haemorrhage after HSCT is suggested by:
 * Progressively bloodier BAL aliquots
 - Clear BAL
@@ -99,6 +151,10 @@ Q: Diffuse alveolar haemorrhage after HSCT is suggested by:
 - Pleural effusion only
 - Bronchiolitis
 E: Treated with high-dose steroids and supportive care.
+W: Clear BAL excludes DAH.
+W: Galactomannan suggests aspergillosis.
+W: Effusion alone is not DAH.
+W: Bronchiolitis is different.
 Q: Posterior reversible encephalopathy syndrome after HSCT is often caused by:
 * Calcineurin inhibitors with hypertension
 - Busulfan seizures only
@@ -106,6 +162,10 @@ Q: Posterior reversible encephalopathy syndrome after HSCT is often caused by:
 - Adenovirus
 - Platelet transfusion
 E: Control blood pressure and change immunosuppression.
+W: Busulfan seizures are different.
+W: CMV is not the classic cause.
+W: Adenovirus is not the classic cause.
+W: Platelets are not the cause.
 
 @T exam-gaps-drugs | Oncologic emergencies and supportive care | Past-exam gaps: vincristine extravasation, oxaliplatin, trabectedin and Stenotrophomonas | easy | NCI past papers; Lanzkowsky ch. 31–32
 R: Vinca alkaloids are vesicants. After extravasation, apply warm compresses and inject hyaluronidase around the site; cold is used for anthracyclines. Intrathecal vincristine is fatal, so it should be dispensed in a minibag labelled "for IV use only". Oxaliplatin causes acute cold-induced neuropathy (pharyngolaryngeal dysaesthesia) and chronic cumulative sensory neuropathy, with little nephro- or ototoxicity. Trabectedin binds the DNA minor groove and blocks transcription; it is used in soft-tissue sarcomas, especially myxoid liposarcoma, and causes hepatotoxicity, myelosuppression and rhabdomyolysis. Stenotrophomonas maltophilia is intrinsically resistant to carbapenems, and TMP-SMX is the treatment of choice.
