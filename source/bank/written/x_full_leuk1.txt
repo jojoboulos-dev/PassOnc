@@ -113,3 +113,171 @@ F: ## Prognosis
 F: - KMT2A-r: EFS about 35–45% with chemotherapy (higher with blinatumomab).
 F: - KMT2A-germline: EFS about 75%.
 F: - Late effects of intensive therapy in infancy are significant: neurocognitive, growth and cardiac.
+@F w-mll
+F: ## Terminology
+F: "Mixed lineage leukaemia" can mean two different things. Define both at the start of the answer:
+F: - KMT2A (formerly MLL, 11q23) rearranged leukaemia, which can be ALL or AML.
+F: - Acute leukaemia of ambiguous lineage, which includes mixed phenotype acute leukaemia (MPAL) and acute undifferentiated leukaemia. Lanzkowsky also calls this "acute mixed lineage leukaemia" in the AML chapter.
+F: ## KMT2A-rearranged leukaemia
+F: - Frequency (Lanzkowsky): 80% of infant ALL, 3% of ALL in older children, about 50% of infant AML, and 85% of secondary AML after topoisomerase II inhibitors. Topo-II-related cases have a short latency and no MDS phase.
+F: - Partners: more than 80 are known. The commonest is AFF1 t(4;11) in ALL; MLLT3 t(9;11), MLLT10, ELL and MLLT4 in AML. The fusions recruit DOT1L and depend on menin binding.
+F: - Diagnosis: FISH break-apart probe and RNA fusion panels.
+F: - Phenotype: KMT2A-r ALL is pro-B (CD10−) and often co-expresses myeloid CD15/CD65. Lineage switch to AML can occur, especially under CD19-directed therapy.
+F: - Risk: unfavourable in COG B-ALL classification. In infants, see the infant ALL answer.
+F: ## MPAL and ambiguous lineage
+F: - Frequency: about 2% of childhood leukaemia.
+F: - Historical forms (Lanzkowsky): biphenotypic (one population expressing both lineages), bilineal (two separate blast populations), undifferentiated, and lineage-switch leukaemia.
+F: - WHO 2008/2016 lineage criteria:
+F: - Myeloid: MPO by flow, IHC or cytochemistry, or monocytic differentiation (at least two of NSE, CD11c, CD14, CD64, lysozyme).
+F: - T-lineage: strong cytoplasmic CD3.
+F: - B-lineage: strong CD19 with at least one of CD79a, cCD22 or CD10, or weak CD19 with at least two of them.
+F: - WHO entities: MPAL with t(9;22) BCR–ABL1; MPAL with KMT2A-r; B/myeloid NOS; T/myeloid NOS. Most paediatric MPAL is T/myeloid or B/myeloid.
+F: ## Treatment
+F: - Lanzkowsky notes therapy has been controversial, but recent studies favour ALL-type therapy: better CR rates and outcome than AML-type. COG includes MPAL in its high-risk B-ALL trial.
+F: - Induction: prednisone (or dexamethasone), vincristine, daunorubicin and PEG-asparaginase, then ALL-type consolidation and maintenance.
+F: - Switch to AML-type therapy if the disease is refractory to ALL induction.
+F: - Add a TKI for BCR–ABL1-positive MPAL.
+F: - HSCT: Lanzkowsky reserves it for more than 0.1% blasts by flow at end of induction or persistent MRD. Routine transplant isn't needed if MRD is negative.
+F: - KMT2A-r disease: menin inhibitors (revumenib, approved 2024 for relapsed/refractory KMT2A-r acute leukaemia from age 1) and venetoclax combinations.
+F: ## Prognosis
+F: Lanzkowsky says survival for T/myeloid and B/myeloid leukaemia is similar to AML and significantly worse than ALL. Recent ALL-based, MRD-directed therapy has improved EFS to about 70–80% in MRD-negative patients.
+@F w-mds
+F: ## Definition and epidemiology
+F: Paediatric MDS is a clonal haematopoietic stem cell disorder with ineffective haematopoiesis, cytopenias, dysplasia and a risk of AML.
+F: - Incidence is 1.8 per million per year (ages 0–14), about 4% of childhood haematological malignancy.
+F: - JMML and Down syndrome myeloid proliferations were once grouped with MDS but are now separate entities.
+F: - Minimal diagnostic criteria (at least two): sustained unexplained cytopenia; dysplasia in at least two lineages; an acquired clonal cytogenetic abnormality; increased blasts.
+F: ## Classification
+F: Paediatric WHO 2017 (with the 2022 updates):
+F: - Refractory cytopenia of childhood (RCC): under 2% blasts in blood and under 5% in marrow. It is often hypocellular and still provisional.
+F: - MDS with excess blasts (MDS-EB, formerly RAEB): 2–19% blasts in blood or 5–19% in marrow.
+F: - MDS/AML (formerly RAEB-T): 20–29% blasts. In children this is managed as MDS-related myeloid neoplasia.
+F: - Therapy-related myeloid neoplasms.
+F: - WHO 2022/ICC renamed RCC "childhood MDS with low blasts" (hypocellular or not) and introduced germline-predisposition categories.
+F: ## Primary versus secondary MDS
+F: Lanzkowsky's Table 17.4 lists the predispositions behind secondary MDS:
+F: - Inherited marrow failure: Fanconi anaemia, Shwachman–Diamond syndrome, severe congenital neutropenia, dyskeratosis congenita and telomere disorders, DBA.
+F: - Germline predisposition: GATA2 (MonoMAC, Emberger), SAMD9/SAMD9L (MIRAGE), RUNX1, ETV6, CEBPA, DDX41.
+F: - Acquired aplastic anaemia, which progresses to MDS mostly within 3 years, and more often in non-severe AA.
+F: Germline predisposition is found in more than 30% of children and is probably commoner than that.
+F: ## Therapy-related MDS
+F: - It makes up 5% of childhood MDS and occurs in about 1–3% of children treated for cancer.
+F: - Alkylator or radiation-related: −5/−7 or complex karyotype, long latency.
+F: - Topo II-related: balanced 11q23 translocations, short latency.
+F: - Compared with de novo disease: older, lower WBC, less organomegaly, more trisomy 8, lower CR rate (50% versus 72%) and poorer OS (26% versus 47%), but similar DFS once in remission.
+F: ## Pathophysiology and genetics
+F: - Early disease is driven by apoptosis (ineffective haematopoiesis). Accumulating mutations then cause maturation arrest and proliferation, leading to AML.
+F: - Adult splicing and epigenetic mutations (SF3B1, U2AF1, TET2, ASXL1, DNMT3A) are rare in children. Paediatric MDS is more often driven by germline predisposition.
+F: - Cytogenetics: monosomy 7/del(7q) is the commonest abnormality. The old "monosomy 7 syndrome" concept has been abandoned; many such cases were GATA2 or SAMD9/9L familial disease.
+F: - Monosomy 7 and complex karyotype (three or more abnormalities) predict progression. 5q− is rare in children. In RCC, 61–67% have a normal karyotype. Trisomy 8 is relatively stable.
+F: ## Clinical features
+F: - A third are asymptomatic, with incidental cytopenia.
+F: - Children present with thrombocytopenia and neutropenia (adults with anaemia), macrocytosis and raised HbF.
+F: - Lymphadenopathy and hepatosplenomegaly are uncommon and suggest advanced disease, JMML or AML.
+F: ## Work-up
+F: Lanzkowsky's Table 17.6:
+F: - CBC and film, reticulocytes, HbF, B12/folate, copper.
+F: - Chromosomal breakage (DEB/MMC) in every patient to exclude Fanconi anaemia. This changes donor selection and conditioning.
+F: - PNH flow, immunoglobulins, adenosine deaminase, viral studies (parvovirus, EBV, CMV, HIV).
+F: - Marrow aspirate and trephine with cytogenetics and FISH (−7, +8, 5q).
+F: - BCR–ABL and FLT3 PCR; germline NGS panel.
+F: Exclude mimics:
+F: - Nutritional deficiency, drugs, viral infection, rheumatological disease, immunodeficiency, mitochondrial disorders (Pearson).
+F: - Ring sideroblasts suggest causes other than MDS: copper deficiency, zinc, isoniazid, alcohol, congenital sideroblastic anaemia.
+F: Hypocellular RCC versus severe aplastic anaemia relies on WHO histopathology (Table 17.5): patchy erythropoiesis with left shift and micromegakaryocytes in RCC. Repeat marrows may be needed.
+F: ## Prognosis
+F: - Adult IPSS/IPSS-R is not validated in children.
+F: - EWOG-MDS: two- or three-lineage cytopenia and marrow blasts above 5% predict a poor outcome.
+F: - Hypocellular RCC can be stable for months to years, but about 30% progress within 5 years (median time to RAEB 47 months).
+F: ## Treatment
+F: - HSCT is the only cure. Do high-resolution HLA typing at diagnosis.
+F: - RCC without monosomy 7 or complex karyotype, not transfusion-dependent and without severe neutropenia: watch and wait. Hypocellular RCC can be treated with immunosuppression (ATG plus ciclosporin).
+F: - Most other RCC: HSCT with the best donor. Reduced-intensity conditioning is used for hypocellular RCC; myeloablative conditioning otherwise.
+F: - Monosomy 7, complex karyotype or transfusion dependence: proceed to HSCT.
+F: - MDS-EB: whether to give AML-type induction first is debated, and data don't show benefit. Many go straight to HSCT. The decision depends on blast count, kinetics, cytogenetics and donor timing.
+F: - Donors: a matched related donor is preferred, after excluding germline disease in that relative (GATA2, SAMD9, Fanconi).
+F: - Outcomes: 3-year OS 18–74% by stage (RCC about 74%). Eight-year DFS after unrelated HSCT is 51% for RCC, 35% for RAEB and 29% for RAEB-T. Five-year OS is about 63% after HSCT in advanced primary MDS.
+F: - Hypomethylating agents (azacitidine, decitabine) are not curative and are used case by case or in trials, often as a bridge to transplant. Adult agents (lenalidomide, TPO agonists, kinase inhibitors) are not established in children.
+@F w-jmml
+F: ## Definition and epidemiology
+F: JMML is an aggressive MDS/MPN overlap neoplasm of early childhood, driven by hyperactive RAS signalling. Myelomonocytic cells infiltrate the spleen, liver, lungs and gut.
+F: - Incidence: 1.2 per million per year, about 2% of paediatric haematological malignancies.
+F: - Median age 1.8 years; 35% under 1 year; only 4% over 5 years.
+F: - Syndromes: NF1 carries a 200–500-fold risk. Noonan syndrome (germline PTPN11) causes a transient JMML-like disorder. Germline CBL syndrome also predisposes.
+F: ## Clinical features
+F: - Constitutional: fever, failure to thrive, infections.
+F: - Skin: eczematous rash, xanthomas, café-au-lait spots, petechiae.
+F: - Haematological: marked splenomegaly, hepatomegaly, lymphadenopathy, enlarged tonsils, bleeding, pallor.
+F: - Respiratory: tachypnoea, cough, wheeze and respiratory failure from leukaemic infiltration. This is the commonest cause of death.
+F: - GI: abdominal distension and pain, bloody diarrhoea.
+F: ## Laboratory features
+F: - Leukocytosis (median 33,000/µL), monocytosis above 1,000/µL with dysplasia, circulating immature myeloid cells and nucleated red cells.
+F: - Thrombocytopenia: a normal or raised platelet count is very unusual.
+F: - Raised HbF for age, except in monosomy 7 cases.
+F: - Hypercellular marrow with blasts under 20%.
+F: - Monosomy 7 in 25%, associated with lower WBC, macrocytosis and normal-to-mildly raised HbF.
+F: - Progenitor hypersensitivity to GM-CSF. Monocytes produce IL-1, GM-CSF and TNF-α, which drive autocrine proliferation.
+F: ## Diagnostic criteria (2016 WHO / Locatelli–Niemeyer)
+F: - Category 1, all required: monocytes ≥1 × 10⁹/L; blasts under 20% in blood and marrow; splenomegaly; absence of BCR–ABL1.
+F: - Category 2, any one: somatic PTPN11, KRAS or NRAS mutation (germline PTPN11/KRAS must be excluded, because these indicate Noonan); clinical NF1 or NF1 mutation; germline CBL mutation with loss of heterozygosity.
+F: - If no Category 2 criterion: monosomy 7 or another chromosomal abnormality, or at least two of raised HbF, myeloid/erythroid precursors on the film, GM-CSF hypersensitivity, and STAT5 hyperphosphorylation.
+F: ## Genetics
+F: RAS-pathway mutations are mutually exclusive and found in about 90%:
+F: - Somatic PTPN11 in about 35%. These are stronger gain-of-function mutations than germline Noonan variants.
+F: - Somatic NRAS/KRAS in about 25%.
+F: - NF1 in 10–15%.
+F: - CBL (germline with LOH) in about 15%. Most regress spontaneously but carry a later vasculopathy risk.
+F: - Secondary SETBP1 or JAK3 mutations (17%) carry a poor prognosis. Adult MPN mutations (JAK2, TET2, RUNX1) are absent.
+F: - DNA methylation class (high-methylation group) is prognostic in newer studies.
+F: ## Differential diagnosis
+F: - Viral infections (HHV-6, EBV, CMV): haemophagocytosis on the marrow favours viral infection or HLH.
+F: - Wiskott–Aldrich syndrome, leukocyte adhesion deficiency, HLH.
+F: - Infantile malignant osteopetrosis: check radiographs, ALP and calcium.
+F: - CML (BCR–ABL1-positive; monocytosis rare) and AML.
+F: - RAS-associated autoimmune leukoproliferative disorder (RALD): lymphadenopathy, B-cell lymphocytosis, hypergammaglobulinaemia, autoimmunity.
+F: ## Natural history and prognosis
+F: - A third progress rapidly; others are indolent. Spontaneous remission occurs with Noonan, germline CBL and some NRAS/KRAS cases (normal HbF, higher platelets: watch and wait).
+F: - Blast transformation occurs in 15%.
+F: - Adverse factors: platelets under 33,000 (strongest), age over 2 years, HbF raised for age, PTPN11 or NF1, secondary mutations, high-methylation class. The role of monosomy 7 is debated.
+F: - Five-year OS after HSCT is 52–64%.
+F: ## Treatment
+F: - Allogeneic HSCT is the only cure, curing about 50–60%. Type HLA early. Cord blood is an alternative donor.
+F: - Conditioning: EWOG-MDS myeloablative BuCyMel gave 52% DFS. Relapse (35%) is the main failure, then TRM. Add ATG for unrelated or cord donors.
+F: - A graft-versus-leukaemia effect matters, so taper GVHD prophylaxis early, with caution.
+F: - Pre-HSCT splenectomy: controversial and not routine; consider in selected cases.
+F: - Pre-HSCT chemotherapy is not recommended for survival. Bridging for symptomatic disease (organomegaly, lung infiltrates):
+F: - Low-dose cytarabine 40 mg/m²/day for 5 days, or 6-MP.
+F: - For life-threatening pulmonary infiltration: fludarabine 30 mg/m² plus high-dose cytarabine 2 g/m² daily for 5 days. Watch for pulmonary rebound on recovery.
+F: - Azacitidine: Lanzkowsky reports only case-report efficacy. Update beyond Lanzkowsky: the phase 2 AZA-JMML-001 study showed clinical responses and molecular remissions, and azacitidine is now widely used as a pre-HSCT bridge.
+F: - Targeted therapy: tipifarnib (farnesyltransferase inhibitor) failed. MEK inhibitors were promising preclinically (Lanzkowsky); update: trametinib showed responses in a COG phase 2 study in relapsed/refractory JMML.
+F: - Relapse after HSCT: detect early by falling donor chimerism or the molecular clone. Withdraw immunosuppression or give DLI; these rarely cure. A second HSCT salvages about 50% and should be done promptly.
+@F w-down
+F: ## Risk
+F: Children with Down syndrome have a 10–100-fold (Lanzkowsky ch. 17) or up to 20-fold (ch. 19) increased leukaemia risk.
+F: - About 1 in 150 develop MDS/AML by age 3. Around 1–2% develop myeloid leukaemia of DS (ML-DS) by age 4.
+F: - ML-DS is usually acute megakaryoblastic leukaemia (FAB M7). Biologically, DS-MDS and DS-AML are the same disease, so WHO 2017 groups them as "myeloid leukaemia associated with DS".
+F: ## Transient abnormal myelopoiesis (TAM/TMD)
+F: - Occurs in about 4–10% of DS (and mosaic DS) newborns in the first 3 months. Blasts are megakaryoblasts in blood and liver, with fewer in the marrow.
+F: - Caused by an acquired GATA1 mutation producing GATA1s, on the trisomy 21 background.
+F: - Clinical features: often asymptomatic; may have hepatosplenomegaly, pancytopenia or leukocytosis.
+F: - Uncommon complications: hydrops fetalis, effusions, hepatic fibrosis and liver failure, renal failure, respiratory failure, DIC.
+F: - Course: most remit spontaneously within 4–10 weeks, by 3 months.
+F: - Treatment: supportive care. For severe organ dysfunction (liver failure, hyperviscosity, WBC over 100,000, hydrops), use exchange transfusion or leukapheresis and low-dose cytarabine (about 1–1.5 mg/kg/day for 7 days).
+F: - Early mortality is about 15–20%. About 20–30% develop ML-DS by age 3–4, so monitor CBCs every 3 months to age 4.
+F: ## ML-DS
+F: - Biology: GATA1s plus additional mutations (cohesin, CTCF, JAK-STAT genes JAK2/JAK3/MPL, FLT3, RAS). The marked cytarabine sensitivity is partly explained by the GATA1 mutation (lower cytidine deaminase).
+F: - Often preceded by an MDS phase.
+F: - Presents at a young age with lower WBC, no CNS disease and fewer cytogenetic abnormalities.
+F: - Outcome is much better than non-DS AML: remission about 90%, EFS 70–80%, 4-year DFS 88% (Lanzkowsky).
+F: ## Treatment of ML-DS
+F: - DS patients neither need nor tolerate full AML intensity; they have high toxicity from anthracyclines, cytarabine and infection.
+F: - COG AAML0431: four induction cycles (three of cytarabine, daunorubicin and 6-thioguanine; the second with high-dose cytarabine), then two intensification cycles of cytarabine and etoposide, with no HSCT.
+F: - Day-28 MRD ≥0.01% was the key predictor: 5-year DFS 93% if MRD-negative versus 76% if MRD-positive. AAML1531 de-escalated MRD-negative patients further (omitting HD-cytarabine), with relapse concerns.
+F: - Age over 4 years: often lacks GATA1 mutation, behaves like sporadic AML (EFS about 33%), and should be treated as non-DS AML.
+F: - The 10–15% who are refractory or MRD-positive have a very poor prognosis. If HSCT is needed, use reduced-intensity conditioning.
+F: - ML-DS 2006 (BFM) also used reduced-intensity therapy without HSCT.
+F: ## DS-ALL
+F: - About 20-fold increased risk. No T-ALL and fewer favourable subtypes (hyperdiploid, ETV6–RUNX1).
+F: - About a third have JAK2 mutations and P2RY8–CRLF2 fusion (CRLF2 overexpression).
+F: - Greater toxicity, especially from methotrexate, mucositis and infection. Protocols hospitalise through induction until marrow recovery, give antimicrobial prophylaxis and modify intensity (often omitting anthracycline in intensification).
+F: - Higher treatment-related mortality and relapse than non-DS ALL.
