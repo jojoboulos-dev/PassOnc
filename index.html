@@ -191,6 +191,7 @@ body.insession .actions{bottom:0}
 .card.list{padding:0;overflow:hidden}
 .task .go{margin-left:auto;color:var(--muted);font-size:22px}
 .task{padding:13px 16px}.task b{font-size:15px}
+.selrow{display:flex;align-items:center;gap:10px;margin:0 0 12px}.selrow .btn{padding:9px 14px;font-size:14px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow);min-height:118px}
 .tile:disabled{opacity:.5}.tile b{font-size:15px;margin-top:6px}.tile small{color:var(--muted);font-size:12.5px;line-height:1.35}
@@ -408,16 +409,17 @@ function pick(mode) {
     const d = [...document.querySelectorAll('details.group')].find(x => x.querySelector(`[data-g="${CSS.escape(g)}"]`)); if (d) d.open = true;
   };
   const updateBar = () => {
-    const n = [...sel].reduce((s, id) => s + T[id].qs.length, 0);
+    const n = [...sel].reduce((s, id) => s + T[id].qs.length, 0), all = topicsFor(lv).reduce((s, t) => s + t.qs.length, 0);
+    const sa = $('#selAll'); if (sa) sa.textContent = sel.size && sel.size === topicsFor(lv).length ? 'Clear all' : 'Select all topics';
     if (mode === 'quiz') {
       setActions(`<select class="num" id="howmany" aria-label="Number of questions">${[10, 20, 40, 'All'].map(v => `<option ${v === 20 ? 'selected' : ''}>${v}</option>`).join('')}</select>
-        <button class="btn full" ${n ? '' : 'disabled'} onclick="startQuiz()">Start ${n ? '· ' + n + ' available' : ''}</button>`);
+        <button class="btn full" onclick="startQuiz()">Start · ${n ? n + ' in ' + sel.size + ' topic' + (sel.size > 1 ? 's' : '') : 'all ' + all + ' questions'}</button>`);
     } else {
       setActions(`<button class="btn full" ${sel.size ? '' : 'disabled'} onclick="startStudy()">Study ${sel.size ? sel.size + ' topic' + (sel.size > 1 ? 's' : '') : ''}</button>`);
     }
   };
   window.startQuiz = () => {
-    const v = $('#howmany').value; let pool = shuffle([...sel].flatMap(id => T[id].qs));
+    const v = $('#howmany').value; let pool = shuffle((sel.size ? [...sel].map(id => T[id]) : topicsFor(lv)).flatMap(t => t.qs));
     if (v !== 'All') pool = pool.slice(0, +v);
     runQuiz(pool, 'Custom quiz');
   };
@@ -425,7 +427,9 @@ function pick(mode) {
   $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'Questions mode' : 'Study mode'}</h1>
    <p class="lead">${mode === 'quiz' ? 'Pick one or more topics, then start.' : 'Pick topics to study — you will see the summary, then each question.'} ${SUBJ[store.subj].name} · <b>${lv === 'both' ? 'Both levels' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
    <input class="search" id="q" placeholder="${store.subj === 'heme' ? 'Search topics, e.g. hereditary spherocytosis' : 'Search topics, e.g. retinoblastoma genetics'}" oninput="window._r(this.value)">
+   <div class="selrow"><button class="btn ghost" id="selAll" onclick="selAllTopics()">Select all topics</button><span class="hint">${mode === 'quiz' ? 'or just press Start for a mix from every topic' : ''}</span></div>
    <div id="list"></div>`;
+  window.selAllTopics = () => { const ts = topicsFor(lv); const on = sel.size === ts.length; sel.clear(); if (!on) ts.forEach(t => sel.add(t.id)); store.sel = [...sel]; save(); render($('#q').value); };
   window._r = render; render();
 }
 

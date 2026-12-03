@@ -8,7 +8,7 @@ async def main():
         await pg.goto('file:///home/claude/work/PassOnc/index.html')
         await pg.evaluate("localStorage.clear()"); await pg.reload()
         await pg.screenshot(path='/tmp/t1.png')
-        await pg.click('.todaycard')
+        await pg.evaluate("go('today')")
         await pg.screenshot(path='/tmp/t2.png',full_page=True)
         await pg.click('#app >> text=Start ·')
         for i in range(6):
@@ -23,7 +23,7 @@ async def main():
         await pg.click('#actions >> text=Back to Today')
         print((await pg.inner_text('#app'))[:600])
         await pg.click('.task >> nth=4'); await pg.screenshot(path='/tmp/t4.png',full_page=True)
-        await pg.goto('file:///home/claude/work/PassOnc/index.html'); await pg.click('text=Written exam')
+        await pg.goto('file:///home/claude/work/PassOnc/index.html'); await pg.evaluate("go('written')")
         await pg.click('#wq-w-tls >> text=Full solution') if False else None
         print('errors',errs)
         await b.close()
