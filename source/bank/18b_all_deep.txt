@@ -12,6 +12,10 @@ Q: What CSF result defines CNS3 status?
 - Raised CSF protein only
 - Any red cells in the CSF
 E: CNS3 can also be defined by cranial nerve palsy or a CNS mass.
+W: Fewer than 5 WBC with blasts is CNS2.
+W: No blasts is CNS1.
+W: Protein alone does not define CNS status.
+W: RBCs alone indicate a traumatic tap.
 Q: What CSF result defines CNS2 status?
 * Fewer than 5 WBC/µL with blasts identified
 - 5 or more WBC/µL with blasts
@@ -19,6 +23,10 @@ Q: What CSF result defines CNS2 status?
 - Raised CSF glucose
 - Positive CSF culture
 E: CNS2 is adverse and treated with intensified intrathecal therapy.
+W: 5 or more WBC with blasts is CNS3.
+W: No blasts is CNS1.
+W: Glucose is not a criterion.
+W: Culture is for infection.
 Q: What defines an M3 bone marrow?
 * More than 25% blasts
 - Fewer than 5% blasts
@@ -26,6 +34,10 @@ Q: What defines an M3 bone marrow?
 - More than 50% lymphocytes
 - Any detectable MRD
 E: M1 is <5%, M2 5–25%, M3 >25%.
+W: Fewer than 5% blasts is M1.
+W: 5–25% blasts is M2.
+W: Lymphocyte percentage does not define M3.
+W: MRD positivity is not M3.
 Q: Which cranial nerve is most often affected by CNS leukaemia?
 * Facial nerve (VII)
 - Optic nerve (II)
@@ -33,6 +45,10 @@ Q: Which cranial nerve is most often affected by CNS leukaemia?
 - Hypoglossal nerve (XII)
 - Trigeminal nerve (V)
 E: Facial palsy is a classic sign of meningeal leukaemia.
+W: Optic nerve involvement occurs but is less frequent.
+W: Olfactory involvement is rare.
+W: Hypoglossal involvement is uncommon.
+W: Trigeminal involvement is uncommon.
 Q: Which radiological finding is typical of leukaemic bone involvement?
 * Transverse metaphyseal lucent bands
 - Onion-skin periosteal reaction with soft-tissue mass
@@ -40,6 +56,10 @@ Q: Which radiological finding is typical of leukaemic bone involvement?
 - Ground-glass expansile lesion
 - Codman triangle only
 E: Lucent metaphyseal bands, growth-arrest lines, osteolysis and periosteal new bone can all occur.
+W: Onion-skin with a soft-tissue mass suggests Ewing sarcoma.
+W: Sunburst spiculation suggests osteosarcoma.
+W: Ground-glass expansile lesions suggest fibrous dysplasia.
+W: Codman triangle is a non-specific periosteal reaction of aggressive tumours.
 Q: Which symptom triad suggests hypothalamic involvement by leukaemia?
 * Hyperphagia with excessive weight gain and behavioural change
 - Polyuria, polydipsia and hypernatraemia only
@@ -47,6 +67,10 @@ Q: Which symptom triad suggests hypothalamic involvement by leukaemia?
 - Ptosis, miosis and anhidrosis
 - Ataxia and nystagmus only
 E: Hypothalamic syndrome is a rare presentation of CNS leukaemia.
+W: Polyuria/polydipsia suggests diabetes insipidus (posterior pituitary).
+W: Fever, rash and nodes suggest infection or lymphoproliferative disease.
+W: Ptosis, miosis, anhidrosis is Horner syndrome.
+W: Ataxia and nystagmus suggest cerebellar involvement.
 Q: What proportion of children with ALL have CNS involvement at diagnosis?
 * Under 5%
 - About 25%
@@ -54,6 +78,10 @@ Q: What proportion of children with ALL have CNS involvement at diagnosis?
 - About 75%
 - None
 E: Most are asymptomatic and detected on cytospin.
+W: 25% overestimates.
+W: 50% overestimates.
+W: 75% overestimates.
+W: CNS involvement does occur.
 Q: What percentage of ALL patients present with bone pain?
 * About 25%
 - Under 1%
@@ -61,6 +89,10 @@ Q: What percentage of ALL patients present with bone pain?
 - 100%
 - About 5%
 E: Bone pain can mimic arthritis or osteomyelitis.
+W: Under 1% underestimates.
+W: 75% overestimates.
+W: Not all patients have bone pain.
+W: 5% underestimates.
 
 
 Q: Which marrow picture defines morphological remission in ALL?
@@ -70,6 +102,10 @@ Q: Which marrow picture defines morphological remission in ALL?
 - MRD <0.01% regardless of cellularity
 - Hypercellular marrow with 15% blasts
 E: Morphological CR (M1 marrow) is <5% blasts with recovering haematopoiesis. MRD refines prognosis further.
+W: An aplastic marrow is not a remission marrow; recovery must be shown.
+W: <25% blasts includes M2, not remission.
+W: MRD defines depth of response, not morphological remission alone.
+W: 15% blasts is M2.
 
 
 Q: CNS1 status is defined as:
@@ -79,6 +115,10 @@ Q: CNS1 status is defined as:
 - Any traumatic tap
 - Cranial nerve palsy
 E: CNS2 is <5 WBC/µL with blasts; CNS3 ≥5 WBC with blasts or clinical CNS disease.
+W: <5 WBC with blasts is CNS2.
+W: ≥5 WBC with blasts is CNS3.
+W: A traumatic tap without blasts can still be CNS1, but a tap with blasts needs the ratio rule.
+W: Cranial nerve palsy makes it CNS3.
 Q: In a traumatic LP with blasts, the Steinherz/Bleyer algorithm classifies CNS3 if:
 * CSF WBC/RBC ratio is at least twice the blood WBC/RBC ratio
 - Any blasts are seen
@@ -86,6 +126,10 @@ Q: In a traumatic LP with blasts, the Steinherz/Bleyer algorithm classifies CNS3
 - CSF glucose is low
 - The tap had >10 RBC/µL
 E: Traumatic LPs at diagnosis increase CNS relapse; the first LP should be performed by an experienced operator with adequate platelets.
+W: Any blasts in a bloody tap may come from blood contamination.
+W: Protein is not part of the algorithm.
+W: Glucose is not part of the algorithm.
+W: A traumatic tap is defined as ≥10 RBC/µL, but this does not classify CNS3.
 Q: Complete remission in ALL requires:
 * M1 marrow (<5% blasts), no extramedullary disease and peripheral recovery
 - <25% blasts
@@ -93,6 +137,10 @@ Q: Complete remission in ALL requires:
 - MRD under 1%
 - Normal karyotype
 E: MRD-negativity is now the goal beyond morphological CR.
+W: <25% blasts includes M2.
+W: CSF clearance alone is insufficient.
+W: MRD <1% is not the CR definition.
+W: Karyotype normalisation is not required.
 Q: Leukaemic involvement of bone on radiographs shows:
 * Metaphyseal lucent bands, periosteal elevation, osteolytic lesions
 - Sunburst periosteal reaction
@@ -100,6 +148,10 @@ Q: Leukaemic involvement of bone on radiographs shows:
 - Vertebra plana only
 - Soap-bubble expansile lesion
 E: Transverse metaphyseal lucencies ("leukaemic lines") are common in young children.
+W: Sunburst reaction suggests osteosarcoma.
+W: Onion-skin suggests Ewing sarcoma.
+W: Vertebra plana suggests LCH (though leukaemia can cause collapse).
+W: Soap-bubble lesions suggest giant cell tumour or ABC.
 Q: Which test should be performed with the first diagnostic lumbar puncture in ALL?
 * Simultaneous intrathecal chemotherapy administration
 - Contrast myelography
@@ -107,6 +159,10 @@ Q: Which test should be performed with the first diagnostic lumbar puncture in A
 - Nerve conduction studies
 - Fundoscopy after LP only
 E: Giving IT chemotherapy (cytarabine) with the diagnostic LP reduces CNS seeding from a traumatic tap.
+W: Myelography is not indicated.
+W: CSF culture is not the priority.
+W: Nerve conduction studies are irrelevant.
+W: Fundoscopy is useful but not the procedure done with the LP.
 Q: Which finding at end of induction defines induction failure?
 * M3 marrow (≥25% blasts) or persistent extramedullary disease
 - MRD 0.01%
@@ -114,6 +170,10 @@ Q: Which finding at end of induction defines induction failure?
 - CNS1 status
 - Hypocellular marrow
 E: Induction failure (~2%) has poor outcome; HSCT is considered after remission.
+W: MRD 0.01% is a positive MRD level, not induction failure.
+W: M1 with MRD negativity is an excellent response.
+W: CNS1 is normal.
+W: A hypocellular marrow needs repeat assessment.
 
 @T all-asp | Acute lymphoblastic leukemia | Asparaginase and steroid toxicities in ALL therapy | easy | Lanzkowsky ch. 18, 33
 R: Asparaginase depletes serum asparagine, which lymphoblasts cannot synthesise. PEG-asparaginase (E. coli derived) is standard; hypersensitivity or silent inactivation (antibodies without clinical reaction) is detected by serum asparaginase activity and managed by switching to Erwinia asparaginase. Its toxicities are pancreatitis, thrombosis (especially cerebral venous sinus thrombosis), hyperglycaemia, hepatotoxicity with hyperbilirubinaemia, hypertriglyceridaemia and hypofibrinogenaemia. Steroids cause hyperglycaemia, hypertension, myopathy, mood change, infection and osteonecrosis — dexamethasone in adolescents carries the highest osteonecrosis risk.
@@ -129,6 +189,10 @@ Q: How is silent inactivation of PEG-asparaginase detected?
 - Raised fibrinogen
 - Raised CSF protein
 E: Antibodies neutralise the drug; switch to Erwinia asparaginase.
+W: Amylase indicates pancreatitis.
+W: DAT detects red cell antibodies.
+W: Fibrinogen falls, not rises, with active asparaginase.
+W: CSF protein is unrelated.
 Q: Which thrombotic complication is classically associated with asparaginase?
 * Cerebral venous sinus thrombosis
 - Portal vein thrombosis only after splenectomy
@@ -136,6 +200,10 @@ Q: Which thrombotic complication is classically associated with asparaginase?
 - Renal artery thrombosis
 - Mesenteric arterial embolism
 E: Asparaginase lowers natural anticoagulants such as antithrombin.
+W: Portal vein thrombosis after splenectomy is unrelated to asparaginase.
+W: Coronary thrombosis is not classic.
+W: Renal artery thrombosis is not classic.
+W: Mesenteric embolism is not classic.
 Q: Which drug is used after hypersensitivity to PEG-asparaginase?
 * Erwinia asparaginase
 - Native E. coli asparaginase
@@ -143,6 +211,10 @@ Q: Which drug is used after hypersensitivity to PEG-asparaginase?
 - Calaspargase pegol
 - Asparaginase is abandoned permanently in all cases
 E: Erwinia-derived asparaginase is immunologically distinct.
+W: Native E. coli asparaginase cross-reacts with PEG (same E. coli enzyme).
+W: Increasing the PEG dose does not overcome antibodies.
+W: Calaspargase is also E. coli-derived.
+W: Asparaginase is continued with a non-cross-reacting Erwinia product.
 Q: Which patients have the highest risk of osteonecrosis during ALL therapy?
 * Adolescents receiving dexamethasone
 - Infants receiving prednisone
@@ -150,6 +222,10 @@ Q: Which patients have the highest risk of osteonecrosis during ALL therapy?
 - Children with Down syndrome under 2
 - Patients receiving only 6-MP
 E: Age ≥10 and dexamethasone are the main risk factors; hips and knees are commonest.
+W: Infants rarely develop osteonecrosis.
+W: Toddlers are at low risk.
+W: Young DS children are not the highest-risk group.
+W: 6-MP alone does not cause osteonecrosis.
 Q: Which antifungal interaction worsens vincristine neurotoxicity?
 * Azoles inhibiting CYP3A4 such as voriconazole
 - Echinocandins such as caspofungin
@@ -157,6 +233,10 @@ Q: Which antifungal interaction worsens vincristine neurotoxicity?
 - Fluconazole has no effect at any dose
 - Nystatin
 E: Azoles slow vincristine metabolism; echinocandins are preferred during vincristine-heavy phases.
+W: Echinocandins do not inhibit CYP3A4.
+W: Amphotericin B does not inhibit CYP3A4.
+W: Fluconazole inhibits CYP3A4 at higher doses.
+W: Nystatin is not absorbed.
 Q: Which antidote is used for delayed high-dose methotrexate clearance with renal failure?
 * Glucarpidase
 - Rasburicase
@@ -164,6 +244,10 @@ Q: Which antidote is used for delayed high-dose methotrexate clearance with rena
 - Mesna
 - Amifostine
 E: Glucarpidase cleaves methotrexate; leucovorin rescue continues.
+W: Rasburicase breaks down uric acid.
+W: Dexrazoxane protects against anthracycline cardiotoxicity.
+W: Mesna binds acrolein.
+W: Amifostine is a radio/cisplatin protectant.
 Q: Which metabolic toxicity of asparaginase is common?
 * Hypertriglyceridaemia and hyperglycaemia
 - Hypercalcaemia
@@ -171,6 +255,10 @@ Q: Which metabolic toxicity of asparaginase is common?
 - Hypernatraemia
 - Hypophosphataemia
 E: Asparaginase impairs insulin and lipoprotein synthesis.
+W: Hypercalcaemia is not an asparaginase effect.
+W: Hyperkalaemia is not typical.
+W: Hypernatraemia is not typical.
+W: Hypophosphataemia is not typical.
 Q: What is the mechanism of asparaginase?
 * Depletes serum asparagine that lymphoblasts cannot synthesise
 - Inhibits dihydrofolate reductase
@@ -178,6 +266,10 @@ Q: What is the mechanism of asparaginase?
 - Intercalates DNA
 - Inhibits topoisomerase II
 E: Normal cells express asparagine synthetase; lymphoblasts have little.
+W: DHFR inhibition is methotrexate's mechanism.
+W: Tubulin binding is the vinca/taxane mechanism.
+W: DNA intercalation is the anthracycline mechanism.
+W: Topo II inhibition is etoposide/anthracycline mechanism.
 
 
 Q: Which preparation of asparaginase has the longest half-life?
@@ -187,6 +279,10 @@ Q: Which preparation of asparaginase has the longest half-life?
 - Pegaspargase
 - Recombinant Erwinia (Rylaze)
 E: Calaspargase (~16 days) allows dosing every 3 weeks.
+W: Native E. coli has a half-life of about 1 day.
+W: Erwinia has the shortest half-life (~16 h).
+W: Pegaspargase has a half-life of ~5.5 days.
+W: Recombinant Erwinia is short-acting.
 Q: Target nadir serum asparaginase activity is:
 * ≥0.1 IU/mL
 - ≥10 IU/mL
@@ -194,6 +290,10 @@ Q: Target nadir serum asparaginase activity is:
 - Undetectable
 - ≥0.01 IU/mL
 E: Activity monitoring detects silent inactivation.
+W: ≥10 IU/mL is far too high.
+W: µmol/L is a unit of asparagine, not enzyme activity.
+W: Undetectable activity means inactivation.
+W: 0.01 IU/mL is below the target.
 Q: Asparaginase-associated pancreatitis that is severe should lead to:
 * Permanent discontinuation of asparaginase
 - Immediate rechallenge
@@ -201,6 +301,10 @@ Q: Asparaginase-associated pancreatitis that is severe should lead to:
 - Double dosing
 - Adding octreotide and continuing
 E: Rechallenge after mild pancreatitis is possible, but recurrence risk is high.
+W: Rechallenge after severe pancreatitis risks fatal recurrence.
+W: Switching preparation does not remove pancreatitis risk.
+W: Higher doses increase risk.
+W: Octreotide does not make continuation safe.
 Q: Osteonecrosis in ALL is most associated with:
 * Dexamethasone in adolescents
 - Methotrexate in infants
@@ -208,6 +312,10 @@ Q: Osteonecrosis in ALL is most associated with:
 - Vincristine
 - Cytarabine
 E: Alternate-week dexamethasone in delayed intensification reduced osteonecrosis.
+W: MTX in infants is not the main association.
+W: 6-MP in young girls is not the association.
+W: Vincristine does not cause osteonecrosis.
+W: Cytarabine does not cause osteonecrosis.
 Q: Steroid-induced hyperglycaemia with asparaginase is managed with:
 * Insulin as needed
 - Stopping chemotherapy
@@ -215,6 +323,10 @@ Q: Steroid-induced hyperglycaemia with asparaginase is managed with:
 - Sulphonylurea
 - High-carbohydrate diet
 E: Hyperglycaemia is transient but can need insulin; pancreatitis must be excluded.
+W: Chemotherapy need not stop for hyperglycaemia.
+W: Metformin is not first line in this setting.
+W: Sulphonylureas are not used.
+W: Carbohydrate loading worsens hyperglycaemia.
 Q: Asparaginase-induced hyperammonaemia is more common with:
 * Erwinia preparations (higher glutaminase activity)
 - PEG-asparaginase only
@@ -222,6 +334,10 @@ Q: Asparaginase-induced hyperammonaemia is more common with:
 - Native E. coli only
 - It never occurs
 E: Hyperammonaemia is usually asymptomatic; symptomatic cases need lactulose or sodium benzoate.
+W: PEG products cause hyperammonaemia less often than Erwinia.
+W: Calaspargase is E. coli-derived with lower glutaminase activity.
+W: Native E. coli has less glutaminase activity than Erwinia.
+W: Hyperammonaemia does occur.
 Q: Which steroid toxicity causes behavioural change during ALL therapy?
 * Mood swings, aggression and sleep disturbance (especially dexamethasone)
 - Ototoxicity
@@ -229,6 +345,10 @@ Q: Which steroid toxicity causes behavioural change during ALL therapy?
 - Hepatic VOD
 - Haemorrhagic cystitis
 E: Neuropsychiatric effects are common and can impair quality of life.
+W: Ototoxicity is a platinum effect.
+W: Neuropathy is a vincristine effect.
+W: VOD is not a steroid effect.
+W: Haemorrhagic cystitis is an oxazaphosphorine effect.
 
 @T all-genetic-extra | Acute lymphoblastic leukemia | Hypodiploid, low-risk, TCF3–HLF and newer genetic subtypes | easy | Lanzkowsky ch. 18
 R: Hypodiploid B-ALL (modal number <44, DNA index <0.81) is near-haploid (24–31 chromosomes, RAS pathway and IKZF3 lesions) or low-hypodiploid (32–39, TP53 mutations often germline — screen for Li–Fraumeni). Outcomes are poor and HSCT in first remission has not clearly helped (5-year EFS roughly 48% without and 57% with HSCT; worse if MRD-positive). A "low-risk" B-ALL group (NCI SR, no CNS/testicular disease, not Down syndrome, double trisomy 4/10 or ETV6–RUNX1, rapid MRD clearance) achieves about 97% EFS on reduced therapy. TCF3–HLF t(17;19) carries hypercalcaemia, DIC and dismal outcome. DUX4-rearranged ALL has excellent outcome; IKZF1 deletions are adverse.
@@ -243,6 +363,10 @@ Q: Which germline syndrome must be screened for in low-hypodiploid ALL?
 - Bloom syndrome
 - Fanconi anaemia
 E: TP53 mutations in low-hypodiploid ALL are often germline.
+W: NF1 is linked to JMML.
+W: DS is linked to B-ALL but not hypodiploidy.
+W: Bloom syndrome is a breakage syndrome.
+W: Fanconi anaemia mainly predisposes to AML.
 Q: What DNA index defines hypodiploid ALL?
 * Below 0.81
 - Above 1.16
@@ -250,6 +374,10 @@ Q: What DNA index defines hypodiploid ALL?
 - Above 1.5
 - Below 0.5 only
 E: A modal number <44 or DNA index <0.81 identifies hypodiploidy.
+W: Above 1.16 is high hyperdiploidy.
+W: 1.0 is diploid.
+W: Above 1.5 is near-triploid/tetraploid.
+W: Hypodiploidy starts below 0.81, not only below 0.5.
 Q: Which translocation in ALL presents with hypercalcaemia and DIC?
 * t(17;19) TCF3–HLF
 - t(12;21) ETV6–RUNX1
@@ -257,6 +385,10 @@ Q: Which translocation in ALL presents with hypercalcaemia and DIC?
 - t(9;22) BCR–ABL1
 - t(4;11) KMT2A–AFF1
 E: TCF3–HLF is rare and has very poor prognosis.
+W: ETV6–RUNX1 is favourable without hypercalcaemia.
+W: TCF3–PBX1 is not associated with hypercalcaemia/DIC.
+W: BCR–ABL1 is Ph+ ALL.
+W: KMT2A–AFF1 is infant ALL.
 Q: What is the 5-year EFS of COG "low-risk" B-ALL on reduced-intensity therapy?
 * About 97%
 - About 60%
@@ -264,6 +396,10 @@ Q: What is the 5-year EFS of COG "low-risk" B-ALL on reduced-intensity therapy?
 - About 40%
 - About 85%
 E: Strict criteria — favourable genetics and rapid MRD clearance — define this group.
+W: 60% underestimates low-risk outcomes.
+W: 75% underestimates.
+W: 40% underestimates.
+W: 85% underestimates.
 Q: Which criterion excludes a child from the COG low-risk B-ALL group?
 * Down syndrome
 - Age 4 years
@@ -271,6 +407,10 @@ Q: Which criterion excludes a child from the COG low-risk B-ALL group?
 - WBC 10,000/µL
 - Double trisomy 4 and 10
 E: DS, CNS/testicular disease and unfavourable genetics all exclude.
+W: Age 4 is NCI standard risk.
+W: ETV6–RUNX1 is a favourable criterion.
+W: WBC 10,000 is NCI SR.
+W: Double trisomy is a favourable criterion.
 Q: What is "masked hypodiploidy"?
 * Doubling of a near-haploid clone that mimics hyperdiploidy
 - Loss of chromosome 21 only
@@ -278,6 +418,10 @@ Q: What is "masked hypodiploidy"?
 - Ph-like signature
 - Hypodiploidy in normal cells
 E: A doubled near-haploid karyotype can be mistaken for favourable hyperdiploidy.
+W: Loss of chromosome 21 is not masked hypodiploidy.
+W: Hyperdiploidy with trisomy 4 is true hyperdiploidy.
+W: Ph-like signature is unrelated.
+W: The doubling happens in the leukaemic clone.
 Q: Which newer B-ALL subtype has an excellent prognosis?
 * DUX4-rearranged ALL
 - KMT2A-rearranged ALL
@@ -285,6 +429,10 @@ Q: Which newer B-ALL subtype has an excellent prognosis?
 - Near-haploid ALL
 - iAMP21 on standard therapy
 E: DUX4 rearrangements (often with ERG deletions) do very well.
+W: KMT2A-rearranged ALL has a poor prognosis.
+W: TCF3–HLF ALL has a dismal prognosis.
+W: Near-haploid ALL has a poor prognosis.
+W: iAMP21 does poorly on standard therapy.
 Q: Which genetic lesion is common in near-haploid ALL?
 * RAS pathway mutations
 - NOTCH1 mutations
@@ -292,6 +440,10 @@ Q: Which genetic lesion is common in near-haploid ALL?
 - MYC translocation
 - FLT3-ITD
 E: Near-haploid ALL harbours RAS and IKZF3 lesions; low-hypodiploid harbours TP53.
+W: NOTCH1 is a T-ALL lesion.
+W: BCR–ABL1 is Ph+ ALL.
+W: MYC translocation is Burkitt.
+W: FLT3-ITD is an AML lesion.
 
 Q: A child has low-hypodiploid ALL. What additional testing is critical?
 * Germline TP53 testing (Li–Fraumeni)
@@ -300,6 +452,10 @@ Q: A child has low-hypodiploid ALL. What additional testing is critical?
 - G6PD level
 - Thiopurine methyltransferase activity only
 E: About half of low-hypodiploid ALL cases carry germline TP53 mutations, which affects family counselling and the choice of HSCT conditioning.
+W: BRCA1 is not linked to hypodiploid ALL.
+W: HLA-B27 is irrelevant.
+W: G6PD matters for rasburicase.
+W: TPMT matters for thiopurines but is not the critical germline test here.
 
 Q: Near-haploid ALL is defined as:
 * 24–31 chromosomes
@@ -308,6 +464,10 @@ Q: Near-haploid ALL is defined as:
 - 51–67 chromosomes
 - 47–50 chromosomes
 E: Near-haploid ALL has Ras and IKZF3 alterations; low-hypodiploid (32–39) has TP53 mutations (often germline).
+W: 32–39 chromosomes is low hypodiploid.
+W: 40–43 is high hypodiploid.
+W: 51–67 is high hyperdiploid.
+W: 47–50 is low hyperdiploid.
 Q: TCF3–HLF ALL is managed with:
 * Experimental therapy (blinatumomab, HSCT, venetoclax) because of very poor outcome
 - Low-intensity therapy
@@ -315,6 +475,10 @@ Q: TCF3–HLF ALL is managed with:
 - Imatinib alone
 - ATRA
 E: Outcome remains dismal with chemotherapy; immunotherapy shows some promise.
+W: Low-intensity therapy is inadequate.
+W: Observation is inappropriate.
+W: Imatinib is not active against TCF3–HLF.
+W: ATRA is for APL.
 Q: ZNF384-rearranged ALL often shows:
 * B-ALL with myeloid marker expression (CD13/CD33) and can be MPAL
 - T-cell phenotype
@@ -322,6 +486,10 @@ Q: ZNF384-rearranged ALL often shows:
 - Mature B phenotype
 - BCR–ABL1 fusion
 E: ZNF384 fusions occur in B-ALL and B/myeloid MPAL with intermediate prognosis.
+W: ZNF384 fusions are B or B/myeloid, not T.
+W: Hypodiploidy is not typical.
+W: Mature B phenotype is not typical.
+W: BCR–ABL1 is a separate subtype.
 Q: MEF2D-rearranged ALL typically presents:
 * In adolescents with poor prognosis
 - In infants with excellent prognosis
@@ -329,6 +497,10 @@ Q: MEF2D-rearranged ALL typically presents:
 - As T-ALL
 - With mediastinal mass
 E: MEF2D fusions are associated with older age and relapse.
+W: MEF2D is not an infant subtype and is not favourable.
+W: It is not restricted to DS.
+W: It is a B-ALL subtype.
+W: Mediastinal mass is a T-ALL feature.
 Q: PAX5alt and PAX5 P80R define:
 * Distinct B-ALL subtypes identified by sequencing
 - T-ALL subtypes
@@ -336,6 +508,10 @@ Q: PAX5alt and PAX5 P80R define:
 - CML variants
 - Lymphoma subtypes
 E: Genomic classification has identified >20 B-ALL subtypes, now in WHO-HAEM5/ICC.
+W: PAX5 subtypes are B-ALL, not T-ALL.
+W: They are not AML subtypes.
+W: They are not CML variants.
+W: They are not lymphoma subtypes.
 Q: Low-hypodiploid ALL with germline TP53 implies:
 * Li–Fraumeni syndrome with family counselling and surveillance
 - No implication for family
@@ -343,3 +519,7 @@ Q: Low-hypodiploid ALL with germline TP53 implies:
 - Fanconi anaemia
 - Bloom syndrome
 E: About half of low-hypodiploid ALL has germline TP53 mutations; RT should be minimised.
+W: Germline TP53 has family implications.
+W: CMMRD is due to biallelic mismatch repair gene mutations.
+W: Fanconi anaemia is a DNA repair disorder with different genes.
+W: Bloom syndrome is due to BLM mutations.
