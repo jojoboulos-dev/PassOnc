@@ -140,24 +140,117 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--bra
 .setg select{max-width:58%}.setg label{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;font-size:15px}
 .fig{margin:14px 0 4px;padding:0}.fig figcaption{font-size:14px;margin-bottom:6px;color:var(--brand-2)}
 .svgw{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto}.svgw svg{width:100%;height:auto;min-width:600px;display:block}
-@media(max-width:640px){.fig figcaption::after{content:' · swipe ↔';font-weight:400;color:var(--muted);font-size:12px}}
+
 .svgw .bx{fill:var(--surface-2);stroke:var(--line)}.svgw .bd{fill:color-mix(in srgb,var(--accent) 18%,var(--surface));stroke:var(--accent)}.svgw .bg{fill:var(--ok-bg);stroke:var(--ok)}.svgw .br{fill:var(--bad-bg);stroke:var(--bad)}.svgw .bh{fill:var(--brand);stroke:var(--brand)}
 .svgw text{fill:var(--ink);font:13px var(--font)}.svgw .th{fill:#fff;font-weight:700}.svgw .lb{fill:var(--muted);font-size:11.5px;font-weight:700}.svgw .ar{stroke:var(--muted);stroke-width:1.4;fill:none}.svgw .ah{fill:var(--muted)}
 @media (prefers-color-scheme:dark){.svgw .th{fill:#0d1413}}
 .figd summary{margin-top:6px}
 .notice{background:var(--accent);color:#111;padding:10px 16px;font-size:14px}
 @media(max-width:520px){.iconbtn.ab{display:none}.logo{font-size:19px}.subjsw button{padding:5px 8px}}.wfull ul{margin:4px 0 8px 18px;padding:0}.wfull p{margin:6px 0}
+
+/* ===== 2026-12 redesign ===== */
+:root{--bg:#f4f6fb;--surface:#fff;--surface-2:#eef1f7;--ink:#121a33;--muted:#5d6782;--line:#e1e6f0;--brand:#131e3e;--brand-2:#2f56c8;--accent:#f5b800;--radius:18px;--shadow:0 1px 2px rgba(19,30,62,.06),0 6px 20px rgba(19,30,62,.06);--serif:var(--font);--font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1324;--surface:#151d33;--surface-2:#1d2742;--ink:#eef2ff;--muted:#9aa6c4;--line:#26304d;--brand:#f5b800;--brand-2:#8fb0ff;--accent:#f5b800}}
+html,body{overflow-x:hidden;max-width:100%}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+body.insession{padding-bottom:0}
+h1,h2,h3{font-family:var(--font);letter-spacing:-.4px;font-weight:800}
+h1{font-size:26px;margin:20px 0 6px}h2{font-size:18px}
+.wrap{padding:0 16px 120px;max-width:720px}
+header.top{background:var(--brand);border:0;padding-top:env(safe-area-inset-top)}
+@media (prefers-color-scheme:dark){header.top{background:#131e3e}}
+header.top .bar{max-width:720px;padding:10px 16px;gap:8px}
+.logo{color:#fff;font-family:var(--font);font-weight:800;font-size:20px;gap:10px}
+.logo img{border-radius:9px}.logo b{color:var(--accent)}
+.chip{border:0;background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:6px 11px;font-size:14px;font-weight:700}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:var(--surface);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.tabs button{flex:1;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:700;color:var(--muted);padding:4px 0;border-radius:12px}
+.tabs button span{font-size:20px;line-height:1;filter:grayscale(1);opacity:.7}
+.tabs button.on{color:var(--brand-2)}.tabs button.on span{filter:none;opacity:1}
+body.insession .tabs{display:none}
+.actions{bottom:calc(62px + env(safe-area-inset-bottom));z-index:21;border-top:1px solid var(--line);background:var(--bg)}
+body.insession .actions{bottom:0}
+.btn{border-radius:14px;padding:13px 18px;font-weight:800;background:var(--brand-2);box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.btn.ghost{box-shadow:none}
+.btn.gold{background:var(--accent);color:#131e3e}
+.btn.big{width:100%;font-size:17px;padding:15px;margin-top:14px}
+.subjrow{margin:14px 0 4px}
+.seg{background:var(--surface-2);border-radius:14px}
+.seg button{border-radius:11px;font-weight:700;font-size:13.5px}
+.seg.sub button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.seg.sub button.on{color:#131e3e}}
+.hero{background:linear-gradient(135deg,#131e3e,#28408f);color:#fff;border-radius:22px;padding:18px 18px 16px;margin:12px 0 4px;box-shadow:var(--shadow)}
+.hero h1{color:#fff;margin:10px 0 2px;font-size:28px}.hero p{margin:0;color:#c9d4f5;font-size:14px}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#f5c842}
+.pillw{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.hero .bar{height:10px;background:rgba(255,255,255,.18);border-radius:99px;margin-top:12px;overflow:hidden}.hero .bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.sech{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 8px}.sech h2{margin:0}
+.card{border-radius:var(--radius)}
+.card.list{padding:0;overflow:hidden}
+.task .go{margin-left:auto;color:var(--muted);font-size:22px}
+.task{padding:13px 16px}.task b{font-size:15px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow);min-height:118px}
+.tile:disabled{opacity:.5}.tile b{font-size:15px;margin-top:6px}.tile small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.ti{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;font-size:21px;flex:none}
+@media (prefers-color-scheme:dark){.ti{background:var(--surface-2)!important}}
+.ti.sm{width:36px;height:36px;font-size:18px;background:var(--surface-2)}
+.mini{display:flex;gap:8px;margin:18px 0 0}.mini div{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}.mini b{display:block;font-size:18px}.mini span{font-size:12px;color:var(--muted)}
+.stat b{font-family:var(--font);font-weight:800}
+.opt{border-radius:14px;border-width:2px}
+.qtext{font-size:18px;font-weight:700}
+.lead{font-size:15px}
+.big{font-family:var(--font)}
+/* diagrams & tables */
+.fig{margin:16px 0 6px}.solo figcaption{display:none}.fig figcaption{font-size:15px;color:var(--ink);margin-bottom:8px}
+.flow{display:flex;flex-direction:column;align-items:stretch}
+.fx{border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4;border:1.5px solid var(--line);background:var(--surface-2);text-align:center}
+.fb-h{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+@media (prefers-color-scheme:dark){.fb-h{background:#28408f;border-color:#28408f}}
+.fb-d{background:color-mix(in srgb,var(--accent) 16%,var(--surface));border-color:var(--accent);font-weight:600}
+.fb-g{background:var(--ok-bg);border-color:var(--ok)}.fb-r{background:var(--bad-bg);border-color:var(--bad)}
+.fl-ar{display:block;height:16px;width:2px;background:var(--muted);margin:2px auto 7px;position:relative;opacity:.7}
+.fl-ar::after{content:'';position:absolute;bottom:-6px;left:-4px;border:5px solid transparent;border-top:6px solid var(--muted)}
+.fl-br{display:grid;gap:10px}
+@media(min-width:620px){.fl-br.n2{grid-template-columns:1fr 1fr}.fl-br.n3{grid-template-columns:1fr 1fr 1fr}.fl-br.n4{grid-template-columns:repeat(4,1fr)}}
+.fl-col{display:flex;flex-direction:column;border-left:3px solid var(--brand-2);padding-left:8px}
+@media(min-width:620px){.fl-col{border-left:0;padding-left:0}}
+.fl-lab{font-size:12px;font-weight:800;color:var(--brand-2);text-transform:uppercase;letter-spacing:.04em;margin:0 0 5px}
+table.ft{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;margin:12px 0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table.ft th{background:var(--brand);color:#fff;text-align:left;padding:8px 10px;font-weight:700;vertical-align:bottom}
+@media (prefers-color-scheme:dark){table.ft th{background:#28408f}}
+table.ft td{padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+table.ft td:first-child{font-weight:700}
+table.ft tbody tr:nth-child(even) td{background:var(--surface-2)}
+@media(max-width:620px){
+ table.ft.c4,table.ft.c5,table.ft.c6{border:0;background:none}
+ table.ft.c4 thead,table.ft.c5 thead,table.ft.c6 thead{display:none}
+ table.ft.c4 tr,table.ft.c5 tr,table.ft.c6 tr{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:0 0 10px;overflow:hidden}
+ table.ft.c4 td,table.ft.c5 td,table.ft.c6 td{display:block;border:0;padding:4px 12px;background:none!important}
+ table.ft.c4 td:first-child,table.ft.c5 td:first-child,table.ft.c6 td:first-child{background:var(--brand)!important;color:#fff;padding:8px 12px;margin-bottom:4px}
+ table.ft:not(.c2):not(.c3) td:not(:first-child)::before{content:attr(data-l);display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+ table.ft td:last-child{padding-bottom:10px}
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="bar">
-  <button class="logo" onclick="go('home')" aria-label="Home"><img src="img/icon-96.png" alt="" width="30" height="30" style="border-radius:8px;margin-right:8px">Pass<b id="logoSub">Onc</b></button>
+  <button class="logo" onclick="go('home')" aria-label="Home"><span>Pass<b id="logoSub">Onc</b></span></button>
   <div class="spacer"></div>
-  <div class="subjsw" id="subjSw" role="tablist" aria-label="Subject"><button data-s="onc" onclick="setSubj('onc')">Onc</button><button data-s="heme" onclick="setSubj('heme')">Heme</button><button data-s="pizzo" onclick="setSubj('pizzo')">Pizzo</button></div>
-  <button class="iconbtn" onclick="go('today')">Today</button><button class="iconbtn ab" onclick="go('about')">About</button>
+  <button class="chip" id="streakChip" onclick="go('today')" aria-label="Streak">🔥 0</button>
+  <button class="chip" id="dueChip" onclick="go('today')" aria-label="Cards due">📚 0</button>
 </div></header>
 <main class="wrap" id="app"></main>
 <div class="actions hidden" id="actions"><div class="in" id="actionsIn"></div></div>
+<nav class="tabs" id="tabs" aria-label="Main">
+  <button data-t="home" onclick="go('home')"><span>🏠</span>Home</button>
+  <button data-t="today" onclick="go('today')"><span>🗓️</span>Today</button>
+  <button data-t="pick-quiz" onclick="go('pick','quiz')"><span>✅</span>Practice</button>
+  <button data-t="written" onclick="go('written')"><span>✍️</span>Essays</button>
+  <button data-t="more" onclick="go('more')"><span>☰</span>More</button>
+</nav>
 <script id="bank" type="application/json">__DATA__</script>
 <script>
 /* Live content: use the newest question bank (downloaded copy if newer than the built-in one) */
@@ -227,6 +320,7 @@ function go(view, arg) {
   if (view === 'pick') return pick(arg);
   if (view === 'about') return about();
   if (view === 'today') return today();
+  if (view === 'more') return more();
   if (view === 'figs') return figList();
   if (view === 'written') return written();
   if (view === 'collections') return collections(arg);
@@ -234,38 +328,54 @@ function go(view, arg) {
 
 function home() {
   setActions('');
-  const lv = store.level;
-  const tq = topicsFor(lv).reduce((s, t) => s + t.qs.length, 0);
-  const allT = topicsFor('both'), allQ = allT.flatMap(t => t.qs);
+  const lv = store.level, allT = topicsFor('both'), allQ = allT.flatMap(t => t.qs);
   let seen = 0, ok = 0, wrong = 0;
   topicsFor(lv).forEach(t => t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; a.c ? ok++ : wrong++; } }));
+  const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
+  const n = c.due + c.learn + c.newLeft, rec = dayRec(), doneToday = rec.n + rec.r, goal = doneToday + n;
+  const tasks = dailyTasks(), nd = tasks.filter(t => t.done).length;
+  const tile = (ic, col, title, sub, act, dis) => `<button class="tile" onclick="${act}" ${dis ? 'disabled' : ''}><span class="ti" style="background:${col}">${ic}</span><b>${title}</b><small>${sub}</small></button>`;
   $('#app').innerHTML = `
-  <h1>${SUBJ[store.subj].title}</h1>
-  ${store.subj === 'onc'
-    ? `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} focused topics, built from the oncology chapters of <i>Lanzkowsky's Manual</i> (7th ed.). Switch to <b>Pizzo</b> for the advanced bank.</p>`
-    : store.subj === 'pizzo' ? `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} topics, built from <i>Pizzo &amp; Poplack's Pediatric Oncology</i> (8th ed.): molecular, trial-level and mechanistic detail. Progress here is kept separate.</p>`
-    : `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} focused topics, built from the hematology chapters of <i>Lanzkowsky's Manual</i>. Progress here is kept separate from oncology.</p>`}
-  ${levelsOf(store.subj).length > 1 ? `<div class="seg" role="tablist">
-    ${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy' : l === 'hard' ? 'Hard' : 'Both'}</button>`).join('')}
+  <div class="subjrow"><div class="seg sub">${['onc', 'heme', 'pizzo'].map(x => `<button class="${store.subj === x ? 'on' : ''}" onclick="setSubj('${x}')">${SUBJ[x].name}</button>`).join('')}</div></div>
+  <section class="hero">
+    <div class="hero-top"><span class="eyebrow">Today's plan · ${SUBJ[store.subj].name}</span><span class="pillw">🔥 ${alive ? st.n || 0 : 0}-day streak</span></div>
+    <h1>${n ? n + ' cards to go' : 'All done for today 🎉'}</h1>
+    <p>${c.due + c.learn} reviews · ${c.newLeft} new · ${doneToday} done today</p>
+    <div class="bar"><i style="width:${goal ? Math.round(doneToday / goal * 100) : 100}%"></i></div>
+    <button class="btn big gold" onclick="startSrs()" ${n ? '' : 'disabled'}>${n ? 'Start session' : 'Come back tomorrow'}</button>
+  </section>
+  <div class="sech"><h2>Daily quests</h2><button class="linkbtn" onclick="go('today')">${nd}/${tasks.length} · View all</button></div>
+  <div class="card list">${tasks.slice(0, 3).map(t => `<button class="task ${t.done ? 'done' : ''}" onclick="${t.act}"><span class="tick">${t.done ? '✓' : ''}</span><span><b>${esc(t.title)}</b><br><span class="hint">${esc(t.sub)}</span></span><span class="go">›</span></button>`).join('')}</div>
+  <div class="sech"><h2>Practice</h2></div>
+  ${levelsOf(store.subj).length > 1 ? `<div class="seg">${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy · Lanzkowsky' : l === 'hard' ? 'Hard · Pizzo' : 'Both'}</button>`).join('')}</div>` : ''}
+  <div class="tiles">
+    ${tile('✅', '#e7f0ff', 'Test yourself', 'Pick topics, answer MCQs', "go('pick','quiz')")}
+    ${tile('📖', '#fff4d6', 'Study a topic', 'Summary, diagrams, answers', "go('pick','study')")}
+    ${tile('🔁', '#ffe5e1', 'Mistakes', wrong ? wrong + ' to redo' : 'None yet', 'startMistakes()', !wrong)}
+    ${tile('🎲', '#e6f6ec', 'Quick 20', 'Random mix', 'startRandom()')}
+    ${(BANK.figs || []).length ? tile('🧭', '#efe8ff', 'Algorithms', BANK.figs.length + ' charts & risk tables', "go('figs')") : ''}
+    ${store.subj === 'onc' ? tile('🗂️', '#e3f6f8', 'Collections', 'Compare across diseases', "go('collections')") : ''}
+    ${store.subj === 'onc' ? tile('✍️', '#fde8f3', 'Essays', (BANK.written || []).length + ' past questions', "go('written')") : ''}
   </div>
-  <p class="hint" style="margin:0">${lv === 'easy' ? 'Easy: questions from Lanzkowsky\'s Manual (7th ed.)' : lv === 'hard' ? 'Hard: Pizzo &amp; Poplack (8th ed.)' : 'Both levels mixed'}</p>` : ''}
-  <div class="stats">
-    <div class="stat"><b>${tq}</b><span>questions in level</span></div>
-    <div class="stat"><b>${seen ? Math.round(ok / seen * 100) + '%' : '—'}</b><span>accuracy (${seen} answered)</span></div>
-    <div class="stat"><b>${wrong}</b><span>to review</span></div>
+  <div class="mini">
+    <div><b>${allQ.length}</b><span>questions</span></div>
+    <div><b>${seen ? Math.round(ok / seen * 100) + '%' : '—'}</b><span>accuracy</span></div>
+    <div><b>${Object.keys(store.srs || {}).length}</b><span>in rotation</span></div>
   </div>
-  ${(() => { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY), n = c.due + c.learn + c.newLeft; return `<button class="mode todaycard" onclick="go('today')"><span class="tag">Today · spaced repetition</span><h3>${n ? n + ' cards waiting' : 'All caught up ✓'}</h3><p>${c.due + c.learn} due · ${c.newLeft} new · ${alive ? st.n : 0}-day streak 🔥 — open your daily plan</p></button>`; })()}
-  <h2>Choose a mode</h2>
-  <div class="grid two">
-    <button class="mode" onclick="go('pick','quiz')"><span class="tag">Questions mode</span><h3>Test yourself</h3><p>Answer untimed MCQs. A wrong answer shows the explanation and a quick review of the topic.</p></button>
-    <button class="mode" onclick="go('pick','study')"><span class="tag">Study mode</span><h3>Learn the topic</h3><p>Read the topic summary, then step through every question with the answer revealed on tap.</p></button>
-    <button class="mode" onclick="startMistakes()" ${wrong ? '' : 'disabled style="opacity:.5"'}><span class="tag">Mistakes</span><h3>Redo what you missed</h3><p>${wrong ? wrong + ' questions you last answered wrong.' : 'Nothing yet — answer some questions first.'}</p></button>
-    ${(BANK.figs || []).length ? `<button class="mode" onclick="go('figs')"><span class="tag">Algorithms</span><h3>Diagrams &amp; algorithms</h3><p>${BANK.figs.length} flowcharts and staging charts, also shown inside study mode and explanations.</p></button>` : ''}
-    <button class="mode" onclick="startRandom()"><span class="tag">Quick 20</span><h3>Random mix</h3><p>20 random questions from the current level.</p></button>
-    ${store.subj === 'onc' ? `<button class="mode" onclick="go('collections')"><span class="tag">Collections</span><h3>Compare across diseases</h3><p>${(BANK.collections || []).map(c => c.title).slice(0, 4).join(' · ')} and more.</p></button>` : ''}
-    ${store.subj === 'onc' ? `<button class="mode" onclick="go('written')"><span class="tag">Written exam</span><h3>Essay questions</h3><p>${(BANK.written || []).length} past NCI Cairo MSc essay questions with answer outlines. ${Object.keys(store.wdone || {}).length} practised.</p></button>` : ''}
-  </div>
-  <footer>Progress is saved in this browser only. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
+  <footer>Progress is saved on this device. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
+}
+function more() {
+  setActions('');
+  const row = (ic, t, s, a) => `<button class="task" onclick="${a}"><span class="ti sm">${ic}</span><span><b>${t}</b><br><span class="hint">${s}</span></span><span class="go">›</span></button>`;
+  $('#app').innerHTML = `<h1>More</h1><div class="card list">
+    ${row('📖', 'Study mode', 'Topic summaries with answers revealed', "go('pick','study')")}
+    ${row('🧭', 'Algorithms & risk tables', (BANK.figs || []).length + ' charts', "go('figs')")}
+    ${row('🗂️', 'Collections', 'Cross-disease comparison sheets', "go('collections')")}
+    ${row('🔁', 'Mistakes', 'Redo what you missed', 'startMistakes()')}
+    ${row('🎲', 'Quick 20', 'Random mix', 'startRandom()')}
+    ${row('⚙️', 'Study settings', 'New cards per day, reminders', "go('today')")}
+    ${row('ℹ️', 'About PassOnc', 'Sources and counts', "go('about')")}
+  </div>`;
 }
 function setLevel(l) { store.level = l; store.sel = []; save(); home(); }
 
@@ -691,21 +801,21 @@ if (IS_APP) { document.addEventListener('resume', () => { checkNotices(); schedu
 
 /* ===== Diagrams and algorithms ===== */
 const FIG = {}; (BANK.figs || []).forEach(f => FIG[f.id] = f);
-function figHtml(f) { return `<figure class="fig"><figcaption><b>${esc(f.title)}</b></figcaption><div class="svgw">${f.svg}</div>${f.cap ? `<p class="hint">${esc(f.cap)}</p>` : ''}</figure>`; }
+function figHtml(f) { return `<figure class="fig"><figcaption><b>${esc(f.title)}</b></figcaption>${f.html}${f.cap ? `<p class="hint">${esc(f.cap)}</p>` : ''}</figure>`; }
 function figsFor(tid, collapsed) {
   const F = (BANK.figs || []).filter(f => f.topics.includes(tid)); if (!F.length) return '';
   return collapsed ? `<details class="more figd"><summary>📊 ${F.length === 1 ? 'Diagram: ' + esc(F[0].title) : F.length + ' diagrams for this topic'}</summary>${F.map(figHtml).join('')}</details>` : F.map(figHtml).join('');
 }
 function showFig(id) {
   const f = FIG[id]; session = null;
-  $('#app').innerHTML = `<h1 style="font-size:24px">${esc(f.title)}</h1>${figHtml(f)}
+  $('#app').innerHTML = `<h1 style="font-size:24px">${esc(f.title)}</h1><div class="solo">${figHtml(f)}</div>
    ${f.topics.length ? `<h2>Related topics</h2><div>${f.topics.filter(t => T[t]).map(t => `<button class="pill" style="border:0" onclick="runStudy(['${t}'])">${esc(T[t].topic)}</button>`).join('')}</div>` : ''}`;
   setActions(`<button class="btn ghost" onclick="figList()">All diagrams</button><button class="btn full" onclick="today()">Today</button>`); window.scrollTo(0, 0);
 }
 function figList() {
   session = null; const F = (BANK.figs || []); const by = {};
   F.forEach(f => { const g = (T[f.topics[0]] || {}).group || 'Other'; (by[g] = by[g] || []).push(f); });
-  $('#app').innerHTML = `<h1>Algorithms &amp; diagrams</h1><p class="lead">${F.length} management algorithms, staging schemes and comparison charts drawn for PassOnc. Each also appears in study mode, in MCQ explanations and in the matching essay solutions.</p>
+  $('#app').innerHTML = `<h1>Algorithms &amp; diagrams</h1><p class="lead">${F.length} risk-stratification tables, management algorithms and comparison charts. Each also appears in study mode, in MCQ explanations and in the matching essay solutions.</p>
    ${Object.entries(by).map(([g, fs]) => `<details class="group"><summary><span class="chev">▸</span>${esc(g)}<span class="count">${fs.length}</span></summary>${fs.map(f => `<div class="topic"><button class="linkbtn" style="font-size:15px;text-align:left" onclick="showFig('${f.id}')">${esc(f.title)}</button></div>`).join('')}</details>`).join('')}`;
   setActions(`<button class="btn ghost full" onclick="home()">Home</button>`); window.scrollTo(0, 0);
 }
@@ -717,8 +827,44 @@ document.addEventListener('keydown', e => {
   if (i >= 0 && !session.done) { const q = session.pool[session.i]; answer(q._ord[i]); }
   else if (e.key === 'Enter' && session.done) nextQ();
 });
+
+/* ===== Navigation: browser/Android back button, tab bar, header chips ===== */
+const NAV = []; let navIdx = -1, navLock = false;
+const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
+const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
+function chrome(name) {
+  const inS = !!(session && !session.over);
+  document.body.classList.toggle('insession', inS);
+  const tabOf = { home: 'home', today: 'today', pick: (NAV[navIdx] || {}).args && NAV[navIdx].args[0] === 'study' ? 'more' : 'pick-quiz', written: 'written', more: 'more', about: 'more', collections: 'more', figList: 'more', showFig: 'more' }[name];
+  if (tabOf) document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === tabOf));
+  try { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
+    $('#streakChip').textContent = '🔥 ' + (alive ? st.n || 0 : 0); $('#dueChip').textContent = '📚 ' + (c.due + c.learn + c.newLeft); } catch (e) {}
+}
+SCREENS.forEach(name => {
+  const f = window[name]; if (typeof f !== 'function') return;
+  window[name] = function (...args) {
+    if (!navLock) {
+      const sig = name + JSON.stringify(SESSIONISH.includes(name) ? [] : args.map(a => typeof a === 'object' ? null : a));
+      if (NAV[navIdx] && NAV[navIdx].sig === sig) history.replaceState({ i: navIdx }, '');
+      else { NAV.length = navIdx + 1; NAV.push({ name, args, sig }); navIdx = NAV.length - 1; history.pushState({ i: navIdx }, ''); }
+    }
+    const r = f.apply(this, args); chrome(name); return r;
+  };
+});
+['showQ', 'showStudy', 'showSrs', 'endQuiz', 'endSrs'].forEach(name => { const f = window[name]; window[name] = function (...a) { const r = f.apply(this, a); chrome(name); return r; }; });
+window.addEventListener('popstate', e => {
+  const i = e.state && typeof e.state.i === 'number' ? e.state.i : 0;
+  let t = NAV[i];
+  if (!t) { navIdx = -1; navLock = false; home(); return; }
+  if (SESSIONISH.includes(t.name) && i > 0) { navIdx = i; history.back(); return; } // don't restart a finished quiz
+  navIdx = i; navLock = true; session = null; try { window[t.name].apply(null, t.args); } finally { navLock = false; }
+  window.scrollTo(0, 0);
+});
+function goBack() { if (navIdx > 0) { history.back(); return true; } return false; }
+if (IS_APP && CAP.Plugins.App) CAP.Plugins.App.addListener('backButton', () => { if (!goBack()) { if ((NAV[navIdx] || {}).name !== 'home') { navLock = false; home(); } else CAP.Plugins.App.exitApp(); } });
+if (IS_APP && CAP.Plugins.StatusBar) { try { CAP.Plugins.StatusBar.setOverlaysWebView({ overlay: false }); CAP.Plugins.StatusBar.setBackgroundColor({ color: '#131e3e' }); CAP.Plugins.StatusBar.setStyle({ style: 'DARK' }); } catch (e) {} }
 paintHeader();
-home();
+history.replaceState({ i: 0 }, ''); NAV.push({ name: 'home', args: [], sig: 'home[]' }); navIdx = 0; navLock = true; home(); navLock = false;
 checkNotices(); scheduleReminders();
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !IS_APP) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>

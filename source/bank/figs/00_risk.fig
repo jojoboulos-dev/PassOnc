@@ -1,0 +1,133 @@
+# Risk stratification tables (simplified from COG/SIOP schemes; check the current protocol for exact criteria)
+
+@G r-all | ALL: risk groups (COG-style) | all-prog,all-tx,all-cyto | w-ball-mrd,w-tall,w-phall
+C: COG AALL1731/1732 logic: NCI risk + genetics + CNS status + MRD (day 8 blood, end of induction marrow, end of consolidation). Ph+, infant, DS and T-ALL have their own schemes.
+T: Risk group | Criteria | Therapy | Expected EFS
+R: Low (standard-risk favourable) | NCI SR + favourable genetics (ETV6–RUNX1 or double trisomy 4+10) + CNS1 + day 8 PB MRD <0.01% + EOI MRD <0.01% | Reduced intensity; 3-drug induction; no anthracycline in DI or reduced | >95%
+R: Standard / average | NCI SR without favourable or unfavourable genetics, EOI MRD <0.01% | 3-drug induction; standard consolidation; blinatumomab blocks (AALL1731) | ~95%
+R: High | NCI HR, or SR with EOI MRD ≥0.01%, CNS3, testicular disease, or unfavourable genetics | 4-drug induction; augmented BFM consolidation; HD-MTX | ~85–90%
+R: Very high | Induction failure (M3), EOC MRD ≥0.01%, low hypodiploid, KMT2A-r (non-infant), iAMP21 with high MRD | Intensified chemo ± blinatumomab/inotuzumab; consider HSCT in CR1 | ~70%
+T: NCI/Rome criteria | Definition
+R: NCI standard risk | Age 1–9.99 years and WBC <50 × 10⁹/L
+R: NCI high risk | Age ≥10 years or WBC ≥50 × 10⁹/L
+
+@G r-tall | T-ALL: risk by MRD | all-tcell | w-tall
+T: Risk | Criteria | Therapy
+R: Standard | EOI MRD <0.01%, CNS1/2 | Augmented BFM backbone; no cranial RT (most protocols)
+R: Intermediate | EOI MRD ≥0.01% but EOC MRD <0.1% | Augmented therapy ± nelarabine
+R: Very high | Induction failure or EOC MRD ≥0.1% | Nelarabine-based intensification → allogeneic HSCT
+R: CNS3 | Any | Extra IT therapy; cranial RT in some protocols
+
+@G r-aml | AML: risk groups | aml-genetics,aml-tx | w-aml-risk,w-aml-hsct
+C: COG AAML1831 style. MRD (flow) after induction 1 moves low-risk genetics to high risk.
+T: Risk | Genetics | MRD after induction 1 | Consolidation | 5-y EFS
+R: Low | t(8;21), inv(16)/t(16;16), NPM1 or CEBPA bZIP mutation, favourable KMT2A partners (t(1;11)) | Negative (<0.05%) | Chemotherapy only (HD cytarabine) | ~70–80%
+R: High | FLT3-ITD high AR (without NPM1), −7, −5/del(5q), NUP98 fusions, CBFA2T3–GLIS2, KMT2A poor partners (t(6;11), t(10;11)), complex karyotype | Positive, or any | Allogeneic HSCT in CR1 ± FLT3 inhibitor | ~40–50%
+R: Separate protocols | APL (ATRA + arsenic), ML-DS (reduced intensity), JMML | — | — | APL >90%, ML-DS ~85–90%
+
+@G r-apl | APL: risk groups | aml-apl | w-apl
+T: Risk | Definition | Treatment
+R: Standard | WBC <10 × 10⁹/L | ATRA + arsenic trioxide, no chemotherapy (AAML1331)
+R: High | WBC ≥10 × 10⁹/L | ATRA + arsenic + idarubicin (or gemtuzumab) in induction
+
+@G r-nb | Neuroblastoma: COG risk groups | nb-bio,nb-dx,nb-lowint,nb-hr,nb-deep | w-nb-risk,w-nb-low,w-nb-ms
+C: Simplified from the INRG classification as used by COG (ANBL1232/ANBL1531). Group assignment uses INRG stage, age, MYCN, INPC histology, ploidy and segmental chromosome aberrations (SCA).
+T: Risk | Who (typical) | Treatment | Survival
+R: Low | L1 without MYCN amplification; MS <12 mo with favourable biology; L2 <18 mo with favourable biology | Surgery alone or observation; chemo only for symptoms (cord, respiratory, hepatomegaly) | >95%
+R: Intermediate | L2 non-amplified with unfavourable features; M <12 mo non-amplified; M 12–18 mo favourable; MS with unfavourable biology | 2–8 cycles carboplatin, etoposide, cyclophosphamide, doxorubicin by response ± surgery | >90%
+R: High | Any MYCN-amplified (except some L1); M ≥18 mo; M 12–18 mo with unfavourable biology | Induction → surgery → tandem ASCT → RT 21.6 Gy → anti-GD2 immunotherapy → DFMO | ~50–60%
+T: INRG stage | Definition
+R: L1 | Localised, no image-defined risk factors (IDRFs), one compartment
+R: L2 | Localised with one or more IDRFs
+R: M | Distant metastases (except MS)
+R: MS | Age <18 mo; metastases only to skin, liver and/or marrow (<10%); MIBG-negative bone/marrow
+T: High-risk protocol | Components
+R: Induction | 5–6 cycles (cyclophosphamide/topotecan, cisplatin/etoposide, CAV) ± dinutuximab; stem cell harvest
+R: Local control | Resection of primary after induction; RT 21.6 Gy to primary
+R: Consolidation | Tandem ASCT (thiotepa/cyclophosphamide, then busulfan–melphalan or CEM)
+R: Post-consolidation | Dinutuximab + GM-CSF/isotretinoin; then DFMO maintenance
+
+@G r-wilms | Wilms tumour: risk & treatment (COG) | wt-tx,wt-stage,wt-bio | w-wt-relapse,w-wt-bilat
+T: Group | Criteria | Chemotherapy | RT
+R: Very low risk | Stage I FH, <2 y, <550 g, adequate nodes | None | None
+R: Low risk | Stage I–II FH without LOH 1p/16q | EE-4A (VCR + dactinomycin) | None
+R: Standard risk | Stage III–IV FH; stage I–II with LOH 1p/16q | DD-4A (adds doxorubicin) | Flank 10.8 Gy (III); lungs 12 Gy (IV unless rapid CR)
+R: Higher risk | Stage III–IV FH with LOH 1p/16q; slow lung response | Regimen M (adds cyclophosphamide + etoposide) | As above
+R: Focal anaplasia | Stage I–III | DD-4A | Flank RT
+R: Diffuse anaplasia | Stage I | DD-4A | Flank RT
+R: Diffuse anaplasia | Stage II–IV | Revised UH-1 (VCR, dox, cyclo, carbo, etoposide) | Flank/abdomen/lung RT
+R: Bilateral (V) | Any | 3-drug preoperative chemo, response at 6 wk → nephron-sparing surgery by 12 wk | By local stage
+
+@G r-rms | Rhabdomyosarcoma: COG risk groups | rms-stage,rms-prog,rms-tx | w-rms-risk
+C: Risk = stage (site, size, nodes, metastases) + clinical group (surgery) + FOXO1 fusion status (ARST1431 era).
+T: Risk | Fusion | Stage / group | Therapy | EFS
+R: Low (very low) | Negative | Stage 1 group I–II, or stage 2 group I–II | VA ± low-dose cyclophosphamide, 24 weeks | ~90%
+R: Low | Negative | Stage 1 group III (non-orbit) or stage 3 group I–II | VAC/VA, 48 weeks, RT | ~85%
+R: Intermediate | Negative | Stage 2–3 group III | VAC/VI + maintenance (vinorelbine + oral cyclophosphamide), RT | ~65–75%
+R: Intermediate | Positive | Stages 1–3, groups I–III | Same, intensified | ~50–60%
+R: High | Any | Stage 4 (group IV) | Interval-compressed multi-agent therapy + maintenance; RT to all sites | ~20–30% (better if fusion-negative <10 y, lung-only)
+T: Staging element | Definition
+R: Favourable sites | Orbit, non-parameningeal head & neck, GU non-bladder/prostate, biliary
+R: Stage 1 | Favourable site, any size, any N, M0
+R: Stage 2 | Unfavourable site, ≤5 cm, N0
+R: Stage 3 | Unfavourable site, >5 cm and/or N1
+R: Stage 4 | Distant metastases
+R: Group I / II / III / IV | Resected completely / microscopic residual or resected nodes / gross residual (biopsy) / metastases
+
+@G r-hl | Hodgkin lymphoma: risk groups | hl-clin,hl-tx | w-hl-relapse
+C: COG and EuroNet groupings differ slightly; principle: stage + B symptoms + bulk + extranodal (E) + ESR.
+T: Risk | Criteria (Ann Arbor) | Usual therapy
+R: Low (EuroNet TL-1) | IA/B, IIA without risk factors (no bulk, ESR <30, <3 nodal areas) | 2 × OEPA; RT only if inadequate PET response
+R: Intermediate (TL-2) | IEA, IIB, IIIA; or I–IIA with risk factors | 2 × OEPA + 2 × COPDAC-28; RT if inadequate response
+R: High (TL-3) | IIEB, IIIEA/B, IIIB, IV | 2 × OEPA + 4 × COPDAC-28; or Bv-AVEPC (AHOD1331); N-AVD (≥12 y)
+R: Bulk | Mediastinal mass ≥1/3 thoracic diameter or node mass >6 cm | Upstages
+R: B symptoms | Fever >38 °C, drenching night sweats, >10% weight loss in 6 months | Pruritus is not a B symptom
+
+@G r-bnhl | Mature B-NHL: LMB/FAB risk groups | nhl-tx,nhl-clin,nhl-deep | w-bnhl-rr,w-dlbcl
+T: Group | Criteria | Therapy | EFS
+R: A | Completely resected stage I or abdominal stage II | 2 × COPAD | ~98%
+R: B | Not group A or C (unresected stage I–II, stage III, stage IV marrow <25% and CNS-negative) | COP prephase → 2 × COPADM → 2 × CYM (+ rituximab if stage III LDH >2× ULN or IV) | ~90%
+R: C | CNS involvement or marrow ≥25% blasts (Burkitt leukaemia) | Prephase → COPADM with HD-MTX 8 g/m² → CYVE → maintenance; + rituximab | ~80–90%
+R: Relapsed/refractory | Any | R-ICE → HSCT or CAR-T | ~20–30%
+
+@G r-mb | Medulloblastoma: risk groups (age ≥3 y) | cns-mb,cns-mb-deep | w-mb
+T: Risk | Criteria | Therapy | 5-y EFS
+R: Low (trials) | WNT, non-metastatic | Reduced CSI (e.g. 18 Gy) + chemo in trials | >90%
+R: Standard (average) | Residual <1.5 cm², M0, no MYC/MYCN amplification, not LCA | CSI 23.4 Gy + boost 54 Gy + cisplatin-based chemo | ~80–85%
+R: High | Residual ≥1.5 cm², M+, large-cell/anaplastic, MYC amplification (group 3), TP53-mutant SHH | CSI 36 Gy + boost + intensified chemo | ~50–60%
+R: Infants (<3–5 y) | Any | Avoid CSI: chemo ± high-dose with stem cell rescue; intraventricular MTX | Desmoplastic SHH: good
+
+@G r-hb | Hepatoblastoma: risk groups (PHITT/CHIC) | hb,liver-deep | w-hb
+T: Risk | Criteria | Treatment
+R: Very low | PRETEXT I–II resectable at diagnosis, AFP >100, pure fetal histology | Surgery only
+R: Low | PRETEXT I–III, no annotation factors, AFP >100, age <8 y | Cisplatin monotherapy → resection
+R: Intermediate | PRETEXT IV or annotation factors (V, P, E, F, R), AFP >100 | Cisplatin + doxorubicin → resection/transplant
+R: High | Metastases (M+), AFP <100 ng/mL, age ≥8 y with PRETEXT IV | Intensive multi-agent chemo → resection/transplant
+R: Hearing protection | All cisplatin regimens | Sodium thiosulfate 6 h after cisplatin (SIOPEL 6)
+
+@G r-lch | LCH: risk groups and treatment | lch,lch-deep | w-lch
+T: Category | Definition | Treatment
+R: Single-system, unifocal bone | One bone lesion | Curettage/biopsy ± intralesional steroid
+R: Single-system, multifocal bone / CNS-risk lesion | Several bones, or skull base/orbit/mastoid lesion | Vinblastine + prednisone 12 months
+R: Multisystem, risk-organ negative | ≥2 systems, no liver/spleen/marrow involvement | Vinblastine + prednisone 12 months
+R: Multisystem, risk-organ positive | Liver, spleen or marrow involvement | VBL/pred ± 6-MP; non-responders: cytarabine/cladribine, BRAF/MEK inhibitors
+R: Neurodegeneration (LCH-ND) | Cerebellar/basal ganglia changes | Cytarabine, BRAF inhibitors (trials)
+
+@G r-fn | Febrile neutropenia: risk groups | sc-fn,fn-deep | w-fn-approach
+T: Risk | Features | Management
+R: High | AML, relapsed leukaemia, ALL induction, HSCT, expected neutropenia >7 days, hypotension, pneumonia, mucositis, comorbidity | Admit; IV anti-pseudomonal β-lactam; escalate as needed
+R: Low | Solid tumour or ALL maintenance, well appearance, expected short neutropenia, no comorbidity | Consider early discharge or oral step-down (local validated rule)
+
+@G r-tls | Tumour lysis: risk by disease | em-tls | w-tls
+T: Risk | Diseases | Prophylaxis
+R: High | Burkitt lymphoma/leukaemia stage III–IV or LDH ≥2× ULN; ALL with WBC ≥100; AML WBC ≥100; LBL with bulk/LDH ≥2× ULN; any with renal impairment | Hyperhydration + rasburicase
+R: Intermediate | ALL WBC <100 with LDH ≥2× ULN; AML WBC 25–100; early-stage Burkitt with LDH <2× ULN; rapidly growing solid tumours (NB, GCT) | Hyperhydration + allopurinol
+R: Low | Most solid tumours, HL, AML WBC <25 with LDH <2× ULN | Hydration ± allopurinol; monitor
+
+@G r-ewing-os | Bone sarcomas: prognostic factors | os-tx,ewing-clin,ewing-tx | w-os-pf
+T: Factor | Osteosarcoma | Ewing sarcoma
+R: Metastases | Strongest: lung-only resectable better | Strongest: lung-only (~40%) vs bone/marrow (<20%)
+R: Response | Necrosis ≥90% = good responder | <10% viable tumour = good responder
+R: Site / size | Axial and large tumours worse | Pelvis/axial, volume >200 mL worse
+R: Age | Older worse | ≥15 years worse
+R: Labs | High ALP, LDH | High LDH

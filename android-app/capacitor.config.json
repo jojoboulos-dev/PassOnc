@@ -2,8 +2,19 @@
   "appId": "io.github.jojoboulos.passonc",
   "appName": "PassOnc",
   "webDir": "www",
-  "android": { "backgroundColor": "#131e3e" },
+  "android": {
+    "backgroundColor": "#131e3e",
+    "adjustMarginsForEdgeToEdge": "force"
+  },
   "plugins": {
-    "LocalNotifications": { "smallIcon": "ic_stat_passonc", "iconColor": "#F2B705" }
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_passonc",
+      "iconColor": "#F2B705"
+    },
+    "StatusBar": {
+      "overlaysWebView": false,
+      "backgroundColor": "#131e3e",
+      "style": "DARK"
+    }
   }
 }

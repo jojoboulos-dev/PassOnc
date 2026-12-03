@@ -26,13 +26,13 @@ R: Low hypodiploid (32–39) | ~1% | Poor | Germline TP53 testing (Li–Fraumeni
 R: TCF3–HLF t(17;19) | <1% | Very poor | Hypercalcaemia, DIC
 
 @G f-aml-path | AML: risk-adapted management | aml-tx,aml-genetics,aml-relapse | w-aml-risk,w-aml-hsct
-C: Based on COG AAML1831 / MyeChild-style approaches. APL and myeloid leukaemia of Down syndrome are treated on separate pathways.
+C: Based on COG AAML1831 / MyeChild-style approaches. APL and myeloid leukaemia of Down syndrome are treated on separate pathways (see their algorithms).
 H: Diagnosis: morphology, flow, karyotype, FISH, FLT3/NPM1/CEBPA/KIT, cryptic fusions (NUP98, CBFA2T3–GLIS2), CSF
-S: [APL t(15;17)] !d ATRA immediately + arsenic → see APL algorithm || [DS, age <4 y] !g Reduced-intensity ML-DS protocol || [All others] Induction 1: cytarabine + anthracycline ± etoposide (± GO if CD33+)
-N: - || - || MRD by flow after induction 1
+D: APL t(15;17)? → ATRA now, APL pathway. Down syndrome under 4 years? → ML-DS protocol. All others ↓
+B: Induction 1: cytarabine + anthracycline ± etoposide (± gemtuzumab if CD33+) → MRD by flow
 S: [Low risk] !g CBF (t(8;21), inv(16)), NPM1, CEBPA bZIP, and MRD-negative || [High risk] !r Adverse genetics (FLT3-ITD high AR, −7, KMT2A poor partners, NUP98, GLIS2) or MRD-positive
-N: Induction 2 + 2–3 HD-cytarabine intensification courses, no HSCT || Induction 2 → allogeneic HSCT in CR1 (+ FLT3 inhibitor if FLT3-ITD)
-J: No maintenance (except trials, e.g. FLT3 inhibitor). Relapse: FLAG-Ida / venetoclax combos / menin inhibitor (KMT2A, NPM1) → HSCT
+N: Induction 2 + 2–3 high-dose cytarabine courses, no HSCT || Induction 2 → allogeneic HSCT in CR1 (+ FLT3 inhibitor if FLT3-ITD)
+J: No maintenance (except trials). Relapse: FLAG-Ida, venetoclax combinations, menin inhibitor (KMT2A, NPM1) → HSCT
 
 @G f-apl | APL: emergency management | aml-apl,aml-extra | w-apl,w-ds
 C: Early haemorrhagic death is the main preventable cause of APL mortality; ATRA should not wait for genetic confirmation.
