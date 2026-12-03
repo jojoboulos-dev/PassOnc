@@ -1,0 +1,60 @@
+@G f-all-path | ALL: from diagnosis to risk-adapted therapy (COG-style) | all-tx,all-prog,all-cns-remission | w-ball-mrd,w-all-hypodip
+C: Simplified COG backbone. Exact blocks and MRD cut-offs vary by protocol; check the current trial document.
+H: Suspected ALL: CBC + film, marrow aspirate, flow cytometry, cytogenetics/FISH, molecular panel, LP with IT cytarabine
+S: [NCI standard risk] Age 1–9.99 y and WBC <50 × 10⁹/L || [NCI high risk] Age ≥10 y or WBC ≥50 × 10⁹/L || [Special] Infant <1 y, Ph+, Down syndrome, T-ALL
+N: 3-drug induction: VCR + steroid + PEG-asparaginase + IT || 4-drug induction: adds anthracycline (daunorubicin) || Separate protocols (Interfant, TKI + chemo, DS-adapted, T-ALL)
+D: Day 8 blood MRD, end-of-induction (day 29) marrow MRD, genetics, CNS status
+S: [Favourable] !g MRD <0.01%, good genetics → standard / low-risk arm || [MRD 0.01–<1%] Intermediate: augmented consolidation || [MRD ≥1% / induction failure] !r Very high risk: intensify, blinatumomab, consider HSCT
+J: Consolidation → interim maintenance (HD-MTX or Capizzi MTX) → delayed intensification → maintenance (6-MP + MTX) to ~2 years
+T: CNS status | CSF findings | Implication
+R: CNS1 | No blasts on cytospin | Standard IT therapy
+R: CNS2 | <5 WBC/µL with blasts | Extra IT doses
+R: CNS3 | ≥5 WBC/µL with blasts, or cranial nerve palsy / CNS mass | More IT; cranial RT in some protocols
+
+@G f-all-genetics | B-ALL genetics and prognosis at a glance | all-cyto,all-genetic-extra,all-phlike | w-ball-mrd,w-phall,w-all-hypodip,w-mll
+C: Prognosis on contemporary MRD-directed therapy. Frequencies are approximate for children.
+T: Lesion | Frequency | Prognosis | Practical point
+R: High hyperdiploidy (51–67) | ~25–30% | Excellent | Trisomies 4, 10, 17 best
+R: ETV6–RUNX1 t(12;21) | ~25% | Excellent | Cryptic: needs FISH; late relapses
+R: DUX4-rearranged | ~5% | Excellent | Often ERG deletion
+R: TCF3–PBX1 t(1;19) | ~5% | Good on modern therapy | Higher CNS relapse historically
+R: iAMP21 | ~2% | Poor unless intensified | Treat as high risk
+R: KMT2A-rearranged | ~75% of infants | Poor | Interfant + blinatumomab; menin inhibitors
+R: BCR–ABL1 (Ph+) | 3–5% | Improved with TKI | Imatinib/dasatinib + chemo
+R: Ph-like (CRLF2, ABL-class, JAK) | 10–25% (rises with age) | Poor | ABL-class → TKI; JAK → ruxolitinib (trials)
+R: Low hypodiploid (32–39) | ~1% | Poor | Germline TP53 testing (Li–Fraumeni)
+R: TCF3–HLF t(17;19) | <1% | Very poor | Hypercalcaemia, DIC
+
+@G f-aml-path | AML: risk-adapted management | aml-tx,aml-genetics,aml-relapse | w-aml-risk,w-aml-hsct
+C: Based on COG AAML1831 / MyeChild-style approaches. APL and myeloid leukaemia of Down syndrome are treated on separate pathways.
+H: Diagnosis: morphology, flow, karyotype, FISH, FLT3/NPM1/CEBPA/KIT, cryptic fusions (NUP98, CBFA2T3–GLIS2), CSF
+S: [APL t(15;17)] !d ATRA immediately + arsenic → see APL algorithm || [DS, age <4 y] !g Reduced-intensity ML-DS protocol || [All others] Induction 1: cytarabine + anthracycline ± etoposide (± GO if CD33+)
+N: - || - || MRD by flow after induction 1
+S: [Low risk] !g CBF (t(8;21), inv(16)), NPM1, CEBPA bZIP, and MRD-negative || [High risk] !r Adverse genetics (FLT3-ITD high AR, −7, KMT2A poor partners, NUP98, GLIS2) or MRD-positive
+N: Induction 2 + 2–3 HD-cytarabine intensification courses, no HSCT || Induction 2 → allogeneic HSCT in CR1 (+ FLT3 inhibitor if FLT3-ITD)
+J: No maintenance (except trials, e.g. FLT3 inhibitor). Relapse: FLAG-Ida / venetoclax combos / menin inhibitor (KMT2A, NPM1) → HSCT
+
+@G f-apl | APL: emergency management | aml-apl,aml-extra | w-apl,w-ds
+C: Early haemorrhagic death is the main preventable cause of APL mortality; ATRA should not wait for genetic confirmation.
+H: Suspected APL (hypergranular promyelocytes, Auer rod bundles, DIC, bleeding)
+J: !r Start ATRA immediately on suspicion; send PML–RARA FISH/PCR
+J: Coagulopathy support: platelets >30–50 × 10⁹/L, fibrinogen >150 mg/dL (cryoprecipitate), FFP; avoid LP and invasive lines
+S: [WBC <10 × 10⁹/L] Standard risk: ATRA + arsenic trioxide, no chemotherapy || [WBC ≥10 × 10⁹/L] High risk: ATRA + ATO + idarubicin (or GO) for cytoreduction
+J: Watch for differentiation syndrome (fever, dyspnoea, weight gain, effusions, renal failure): dexamethasone 10 mg/m² BD, consider holding ATRA/ATO
+J: Monitor QTc, K⁺ and Mg²⁺ on arsenic; PML–RARA RT-PCR at end of consolidation (molecular remission)
+
+@G f-tam | Down syndrome: TAM to ML-DS | aml-ds,all-ds | w-down
+C: GATA1 mutations (short isoform GATA1s) are present in TAM and ML-DS.
+H: Newborn with Down syndrome: blasts in blood ± hepatosplenomegaly
+D: TAM (~10% of DS newborns; GATA1 mutation)
+S: [Asymptomatic, ~80%] !g Observe: resolves by ~3 months || [Life-threatening: hydrops, liver failure, WBC very high] !r Low-dose cytarabine
+J: Follow blood counts until age 4: ~20–30% develop ML-DS (megakaryoblastic)
+S: [ML-DS, age <4 y] !g Reduced-intensity therapy: EFS ~85–90% || [Age ≥4 y or no GATA1 mutation] Treat as non-DS AML
+
+@G f-dsall | Down syndrome ALL: what changes | all-ds | w-down
+T: Issue | Practical change
+R: More infection deaths | Antibacterial prophylaxis, early sepsis care
+R: Methotrexate toxicity | Reduced HD-MTX dose, enhanced leucovorin rescue
+R: Anthracycline / heart disease | Echo before therapy; avoid anthracycline in standard risk where possible
+R: Fewer favourable genetics; more CRLF2/JAK2, IKZF1 | Ph-like screening; JAK inhibitor trials
+R: Hyperglycaemia, hypothyroidism | Monitor glucose and thyroid function

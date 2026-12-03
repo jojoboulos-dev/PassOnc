@@ -1,0 +1,92 @@
+@G f-nb-risk | Neuroblastoma: work-up and COG risk groups | nb-dx,nb-bio,nb-lowint,nb-hr,nb-deep | w-nb-risk,w-nb-low,w-nb-ms
+C: Simplified from the INRG/COG schema (ANBL00B1/ANBL1232 era). Exact group assignment uses stage, age, histology, MYCN, ploidy and segmental aberrations.
+H: Suspected neuroblastoma: urine VMA/HVA, MRI/CT primary, ¹²³I-MIBG (FDG-PET if MIBG-negative), bilateral marrow aspirates/trephines, tumour biopsy (MYCN, ploidy, SCA, ALK)
+D: INRG stage: L1 (no IDRFs) / L2 (IDRFs) / M (distant) / MS (<18 mo; skin, liver, marrow <10%)
+S: [Low risk] !g L1 without MYCN amp; MS with favourable biology and no symptoms || [Intermediate risk] L2 favourable; M <18 mo without MYCN amp; MS with unfavourable features || [High risk] !r Any MYCN amp (except some L1); M ≥18 mo
+N: Surgery alone, or observation (small adrenal mass <6 mo, MS); chemo only for symptoms || 2–8 cycles carboplatin/etoposide/cyclophosphamide/doxorubicin by response ± surgery || Induction chemo → surgery → tandem ASCT → RT 21.6 Gy → anti-GD2 + isotretinoin → DFMO
+N: !g OS >95% || !g OS >90% || OS ~50–60%
+
+@G f-nb-cord | Neuroblastoma with spinal cord compression | nb-cord,nb-clin,em-deep | w-scc
+H: Child with paraspinal mass and back pain, weakness or sphincter change
+J: !r Dexamethasone immediately; urgent MRI spine
+J: Multidisciplinary decision (oncology, neurosurgery, radiotherapy) within hours
+S: [Usual first choice] !g Chemotherapy (rapid response, avoids spinal deformity) || [Rapid deterioration / no histology] Laminotomy (preferred over laminectomy) || [Rarely] Radiotherapy
+J: Outcome depends on deficit severity and duration before treatment; follow for scoliosis and bladder/bowel function
+
+@G f-wilms | Wilms tumour: COG treatment by stage (favourable histology) | wt-tx,wt-stage,wt-deep,wt-bio | w-wt-bilat,w-wt-biopsy
+C: COG approach with upfront nephrectomy and node sampling (≥7 nodes). SIOP gives preoperative vincristine + dactinomycin without biopsy in typical cases. LOH 1p/16q and 1q gain can intensify therapy.
+T: Stage | Definition (COG) | Chemotherapy | Radiotherapy
+R: I (very low risk) | <2 y, <550 g, kidney only, nodes sampled | None (observation) | None
+R: I–II | Completely resected; II extends beyond kidney | EE-4A: vincristine + dactinomycin, 18 wk | None
+R: III | Nodes +, spill, rupture, biopsy, positive margins, peritoneal implants | DD-4A: + doxorubicin | Flank 10.8 Gy (whole abdomen if diffuse spill/implants)
+R: IV | Haematogenous metastases (lung, liver) | DD-4A; regimen M if slow lung response | Lung 12 Gy unless complete response by wk 6
+R: V | Bilateral | Preoperative 3-drug chemo → nephron-sparing surgery by wk 12 | Per local stage
+
+@G f-rms | Rhabdomyosarcoma: staging to risk group | rms-stage,rms-prog,rms-tx,rms-deep | w-rms-risk
+C: COG risk groups combine pre-treatment TNM stage, IRS clinical group (after surgery) and FOXO1 fusion status.
+T: Element | Categories
+R: Favourable sites | Orbit, non-parameningeal head and neck, GU (not bladder/prostate), biliary
+R: Stage 1 | Favourable site, any size, any N, M0
+R: Stage 2 | Unfavourable site, ≤5 cm, N0, M0
+R: Stage 3 | Unfavourable site, >5 cm or N1, M0
+R: Stage 4 | Distant metastases
+R: Group I / II / III / IV | Complete resection / microscopic residual or nodes / gross residual / metastases
+R: Low risk | Fusion-negative, stage 1 groups I–III, or stage 2–3 groups I–II → VA ± low-dose cyclophosphamide
+R: Intermediate risk | Fusion-negative non-low-risk, or fusion-positive non-metastatic → VAC (± VI), maintenance vinorelbine + cyclophosphamide
+R: High risk | Metastatic (better if fusion-negative <10 y with lung-only) → intensive multi-agent therapy
+R: Radiotherapy | 36 Gy microscopic; 41.4 Gy nodal; 50.4 Gy gross residual; orbit 45 Gy
+
+@G f-bone | Osteosarcoma vs Ewing sarcoma | os-dx,os-tx,ewing-clin,ewing-tx,bone-deep,ewing-bio | w-os-pf,w-os-met,w-ewing-local,w-ewing-rt
+T: Feature | Osteosarcoma | Ewing sarcoma
+R: Peak age | Adolescent growth spurt | 10–20 y
+R: Site | Metaphysis: distal femur, proximal tibia/humerus | Diaphysis, pelvis, chest wall, spine
+R: Radiograph | Sclerotic/lytic, sunburst, Codman triangle | Permeative lytic, onion-skin, large soft-tissue mass
+R: Biology | TP53/RB1, complex genome | EWSR1–FLI1 t(11;22) (~85%); CD99, NKX2.2
+R: Staging extras | MRI whole bone (skip lesions), CT chest, bone scan/PET | Same + bone marrow
+R: Chemotherapy | MAP: HD methotrexate, doxorubicin, cisplatin | VDC/IE every 2 weeks (interval compressed)
+R: Local control | Surgery only (radioresistant) | Surgery and/or RT (radiosensitive)
+R: Key prognostic factor | Metastases; necrosis ≥90% = good response | Metastases (bone/marrow worst); site, size, response
+R: Relapse | Lungs → complete resection is key | Lung/bone → VIT, topotecan/cyclophosphamide, HD-ifosfamide
+
+@G f-rb | Retinoblastoma: classification and treatment | rb-class,rb-tx,rb-deep,rb-spread | w-rb-extra,w-rb-genetics
+C: International Classification of Intraocular Retinoblastoma (ICRB) and usual treatment. Avoid biopsy (risk of seeding) and CT (radiation in germline carriers).
+T: Group | Features | Usual approach
+R: A | Small tumours ≤3 mm, away from fovea and disc | Focal: laser / cryotherapy
+R: B | Larger or near macula/disc, limited subretinal fluid, no seeds | Chemoreduction (VEC) or IAC + focal
+R: C | Focal vitreous or subretinal seeds | Chemo (systemic or intra-arterial melphalan) + focal ± intravitreal melphalan
+R: D | Diffuse seeds, extensive detachment | IAC + intravitreal; enucleation if fails or unilateral
+R: E | Glaucoma, anterior segment, haemorrhage, >50% globe, phthisis | Enucleation (≥10 mm optic nerve)
+R: High-risk pathology | Massive choroid, post-laminar optic nerve, sclera | Adjuvant chemotherapy
+R: Extraocular / metastatic | Orbit, nodes, CNS, marrow | Intensive chemo ± ASCT, orbital RT
+
+@G f-rb-gen | Retinoblastoma genetics for counselling | rb-genetics,rb-epi,rb-13q-smn | w-rb-genetics,w-rb-late
+H: Child with retinoblastoma
+S: [Bilateral or familial] Germline RB1 (heritable): ~90% penetrance || [Unilateral, no family history] Test tumour first, then blood for the same variants
+N: Offspring risk 50%; siblings examined or tested; lifelong second-cancer risk (sarcoma, melanoma) || [Germline found] Heritable: same as left
+N: Avoid RT and CT; brain MRI for pinealoblastoma || [Not in blood] !g Offspring risk ≈ population (mosaicism aside)
+
+@G f-gct | Germ cell tumours: markers and management | gct-bio,gct-clin,gct-tx,gct-surg,gct-teratoma | w-testis,w-ovary,w-gct-extra
+T: Tumour | AFP | β-hCG | Note
+R: Mature teratoma | Normal (age-adjusted) | Normal | Surgery alone
+R: Immature teratoma | May be mildly raised | Normal | Surgery; observe most
+R: Yolk sac tumour | High | Normal | Commonest malignant GCT in young children
+R: Choriocarcinoma | Normal | Very high | Haemorrhagic metastases
+R: Germinoma / dysgerminoma / seminoma | Normal | Normal or mild | Very radio- and chemosensitive
+R: Embryonal carcinoma | Normal / mild | Normal / mild | Mixed tumours common
+R: Treatment principle | Complete resection, staging by COG/SIOP | | Malignant: PEB/carboplatin-based (cisplatin, etoposide, bleomycin) by risk
+R: Infant AFP pitfall | AFP is physiologically high in infancy | | Use age-specific normal ranges
+
+@G f-hb | Hepatoblastoma: PRETEXT-based approach | hb,liver-deep | w-hb
+C: PHITT/CHIC risk stratification uses PRETEXT, AFP, age, metastases and annotation factors (V, P, E, F, R, M).
+H: Infant/young child with liver mass and high AFP
+D: PRETEXT I–IV (sectors involved) + annotation factors; CT chest
+S: [Very low / low risk] !g PRETEXT I–II resectable: upfront resection ± minimal chemo || [Intermediate] Cisplatin-based chemo → resection || [High risk] !r AFP <100, metastases → intensive chemo; transplant if unresectable
+J: Sodium thiosulfate after cisplatin reduces hearing loss (SIOPEL 6); AFP for monitoring
+
+@G f-renal-other | Non-Wilms renal tumours | renal-other | w-nonwilms,w-cmn,w-rcc
+T: Tumour | Age | Key feature | Treatment
+R: Congenital mesoblastic nephroma | <3 months | Cellular type: ETV6–NTRK3 | Nephrectomy; TRK inhibitor if unresectable
+R: Clear cell sarcoma of kidney | 2–4 y | Bone and brain metastases; BCOR ITD | Doxorubicin-containing chemo + RT
+R: Rhabdoid tumour of kidney | <2 y | SMARCB1 (INI1) loss; brain AT/RT | Intensive chemo; poor outcome
+R: Renal cell carcinoma | Adolescents | TFE3/TFEB translocation | Nephrectomy ± nodes
+R: Renal medullary carcinoma | Teens with sickle trait | SMARCB1-deficient | Very aggressive

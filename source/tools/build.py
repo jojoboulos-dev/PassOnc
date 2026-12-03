@@ -1,3 +1,4 @@
+import os
 import re,json,sys,glob,os,hashlib
 def parse(path,subj):
     topics=[];qs=[];cur=None;q=None;errs=[]
@@ -68,4 +69,7 @@ for f in sorted(glob.glob(root+'/collections/*.txt')):
         else: E.append((f,ln[:60]))
 print('collections',len(C),sum(len(x['i']) for c in C for x in c['s']),'items')
 if len(sys.argv)>2:
-    json.dump({'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))
+    sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import figs as _figs
+    FG=_figs.load(root); tid={t['id'] for t in T}; wid={w['id'] for w in W}
+    print('figs',len(FG),'badref',[(g['id'],x) for g in FG for x in g['topics'] if x not in tid]+[(g['id'],x) for g in FG for x in g['written'] if x not in wid])
+    json.dump({'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C,'figs':FG},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))

@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.jojoboulos.passonc",
+  "appName": "PassOnc",
+  "webDir": "www",
+  "android": { "backgroundColor": "#131e3e" },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_passonc", "iconColor": "#F2B705" }
+  }
+}

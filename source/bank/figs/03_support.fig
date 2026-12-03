@@ -1,0 +1,116 @@
+@G f-fn | Fever and neutropenia: first hours | sc-fn,fn-deep | w-fn-approach,w-fn-96h
+C: Based on the international paediatric FN guideline (Lehrnbecher 2023). Local resistance patterns decide the exact antibiotic.
+H: Temperature ≥38.3 °C once or ≥38.0 °C sustained 1 h, with ANC <0.5 × 10⁹/L (or expected to fall)
+J: !r Assess within 15 min; blood cultures (all CVC lumens ± peripheral); antibiotics within 60 min
+D: Haemodynamically unstable?
+S: [Yes] !r Broad cover: carbapenem/anti-pseudomonal + aminoglycoside ± vancomycin; PICU || [No, high risk] Anti-pseudomonal β-lactam monotherapy (cefepime, pip-tazo) || [No, low risk] Consider oral/outpatient therapy where validated
+J: Add vancomycin only for: instability, skin/CVC tunnel infection, pneumonia, MRSA/resistant pneumococcus, severe mucositis with quinolone prophylaxis
+J: Fever persisting ≥96 h in high-risk patient: search for fungus (CT chest, galactomannan) → empirical or pre-emptive antifungal
+S: [Afebrile 48 h, cultures negative] !g Stop antibiotics (even if still neutropenic, if low risk) || [Positive culture] Treat organism-specific for full course
+
+@G f-tls | Tumour lysis syndrome: prevention and treatment | em-tls,em-deep | w-tls,w-hyperleuk
+C: Cairo–Bishop laboratory TLS: ≥2 of uric acid ≥8 mg/dL, K⁺ ≥6 mmol/L, phosphate ≥6.5 mg/dL (children), Ca²⁺ ≤7 mg/dL within 3 days before to 7 days after therapy.
+H: Assess risk: Burkitt, B-ALL/T-ALL with WBC ≥100, bulky disease, LDH >2× ULN, renal impairment
+S: [Low risk] !g Hydration + monitoring ± allopurinol || [Intermediate] Hyperhydration 2–3 L/m²/day + allopurinol || [High risk] !r Hyperhydration + rasburicase (check G6PD first)
+J: No routine urinary alkalinisation (calcium phosphate precipitation)
+J: Labs every 4–6 h: K⁺, phosphate, Ca²⁺, urate, creatinine; urine output target >3 mL/kg/h (<10 kg) or >100 mL/m²/h
+S: [Hyperkalaemia] Calcium gluconate (if ECG change), insulin-glucose, salbutamol; no K⁺ in fluids || [Hypocalcaemia] Treat only if symptomatic (risk of Ca-P precipitation) || [Oliguria / refractory K⁺, PO₄] !r Dialysis
+
+@G f-mediast | Anterior mediastinal mass: safe diagnosis | em-svc,nhl-clin,nhl-deep,all-clin | w-mediast,w-svc,w-pmbcl
+C: Anaesthesia can cause fatal airway collapse. Tracheal cross-sectional area <50% or peak flow <50% predicted = high risk.
+H: Child with anterior mediastinal mass (orthopnoea, stridor, SVC syndrome)
+J: CXR, CT (sitting if possible), echo; CBC/film, LDH, urate, AFP/β-hCG; look for easier tissue
+S: [Effusion] Thoracentesis: flow cytometry/cytology || [Blood blasts or marrow] Peripheral flow / marrow under local || [Peripheral node] Excision under local/sedation
+J: !d High anaesthetic risk and no safe diagnostic route?
+S: [Yes] !r Empirical steroids (± low-dose RT); then biopsy within 24–48 h before tissue is lost || [No] !g Biopsy (CT-guided core under local) then treat
+
+@G f-scc | Malignant spinal cord compression | em-deep,em-svc | w-scc,w-neuro-emerg
+H: Back pain in a child with cancer ± weakness, sensory level, bladder/bowel change
+J: !r Dexamethasone (high dose 1–2 mg/kg if deficits); urgent MRI whole spine (within 24 h, sooner with deficits)
+S: [Chemo-sensitive tumour (NB, lymphoma, germ cell)] Urgent chemotherapy || [Rapid deterioration or no diagnosis] Decompressive surgery (laminotomy) + biopsy || [Radiosensitive, no surgical option] Radiotherapy
+J: Neurological outcome reflects function at start of treatment: ambulant patients usually stay ambulant
+
+@G f-hyperleuk | Hyperleukocytosis | em-tls,aml-support,em-deep | w-hyperleuk
+C: WBC >100 × 10⁹/L. Leukostasis occurs at lower counts in AML (large, sticky blasts) than in ALL.
+H: WBC >100 × 10⁹/L (ALL or AML)
+J: Hyperhydration, TLS prophylaxis (rasburicase), correct coagulopathy; platelets >20–30 × 10⁹/L
+J: !r Avoid red cell transfusion until WBC falls (keep Hb <8–10 g/dL); avoid diuretics
+S: [Symptomatic leukostasis (CNS, lung) or AML WBC >200] Leukapheresis / exchange transfusion considered || [Others] Start cytoreduction promptly (steroids in ALL, chemo or hydroxyurea in AML)
+J: Early deaths from CNS haemorrhage, respiratory failure and TLS
+
+@G f-typhlitis | Neutropenic enterocolitis (typhlitis) | em-deep,em-svc,sc-fn | w-typhlitis,w-abdo
+H: Neutropenic child with fever, right lower quadrant pain, diarrhoea or distension
+J: Ultrasound or CT: bowel wall thickness >3 mm (caecum); exclude appendicitis, perforation
+J: Bowel rest, NG decompression, IV fluids, TPN; broad cover incl. anaerobes (pip-tazo or carbapenem ± metronidazole); add antifungal if persistent fever
+D: Surgery only for perforation, uncontrolled bleeding after correction of coagulopathy, or clinical deterioration
+
+@G f-sos | Sinusoidal obstruction syndrome (VOD) | hsct-gvhd-sos,hsct-cond | w-vod
+C: Paediatric EBMT criteria (2018) do not require hyperbilirubinaemia.
+H: Risk: busulfan/melphalan conditioning, prior gemtuzumab/inotuzumab, HLH, osteopetrosis, young age, iron overload
+J: Prophylaxis: ursodeoxycholic acid; defibrotide prophylaxis in very high-risk children (centre policy)
+D: Suspect: weight gain, hepatomegaly/RUQ pain, ascites, refractory thrombocytopenia, rising bilirubin; Doppler (reversed portal flow)
+S: [Mild] Fluid and sodium restriction, diuretics || [Moderate–very severe] !r Defibrotide 6.25 mg/kg every 6 h ≥21 days + supportive care (ICU)
+
+@G f-gvhd | Acute GVHD staging (MAGIC) | hsct-gvhd,hsct-gvhd-sos | w-gvhd
+T: Stage | Skin (rash % BSA) | Liver (bilirubin mg/dL) | Upper GI | Lower GI (stool, children mL/kg/day)
+R: 1 | <25% | 2–3 | Anorexia/nausea | 10–19.9
+R: 2 | 25–50% | 3.1–6 | — | 20–30
+R: 3 | >50% | 6.1–15 | — | >30
+R: 4 | Bullae, desquamation | >15 | — | Severe pain ± ileus or bloody stool
+R: Grades | I: skin 1–2 only; II: skin 3 and/or liver 1 / GI 1; III: liver 2–3 or lower GI 2–3; IV: skin 4, liver 4 or lower GI 4 |  |  |
+R: Treatment | Grade I topical; ≥II methylprednisolone 2 mg/kg; steroid-refractory → ruxolitinib (REACH2), ECP, others |  |  |
+
+@G f-hsct-timeline | Infections after allogeneic HSCT: timeline | hsct-vacc-inf,hsct-cond | w-hsct-inf,w-cmv,w-hsct-vacc
+T: Phase | Days | Main defect | Typical pathogens
+R: Pre-engraftment | 0–30 | Neutropenia, mucositis, CVC | Gram-negatives, viridans strep, Candida, Aspergillus, HSV
+R: Early post-engraftment | 30–100 | Cell-mediated immunity, acute GVHD | CMV, adenovirus, Aspergillus, PJP, BK virus
+R: Late | >100 | Chronic GVHD, hypogammaglobulinaemia, functional asplenia | Encapsulated bacteria (pneumococcus), VZV, CMV late, moulds
+R: Prevention | | | Letermovir/pre-emptive CMV PCR, mould-active azole, co-trimoxazole, aciclovir, IVIG if low IgG
+R: Revaccination | | | Inactivated vaccines from ~3–6 months; live (MMR, varicella) ≥24 months if no GVHD/immunosuppression ("2-1-8")
+
+@G f-hsct-ind | HSCT indications in childhood leukaemia | hsct-ind,all-relapse,aml-tx | w-hsct-bmt-all,w-aml-hsct,w-hsct-lymph
+T: Disease | Allogeneic HSCT in first remission | After relapse
+R: B-ALL | Induction failure; persistent MRD; selected very high risk (e.g. hypodiploid with poor MRD, KMT2A infant high risk) | Early marrow relapse; late relapse with poor MRD; T-ALL relapse
+R: Ph+ ALL | Only poor responders on TKI + chemo | Yes
+R: AML | High-risk genetics or MRD-positive after induction | Yes (second CR)
+R: Not indicated in CR1 | Standard/low-risk ALL, CBF AML, NPM1, APL, ML-DS | Isolated late extramedullary ALL relapse
+R: Lymphoma | Not in CR1 | Autologous: relapsed HL; allogeneic: refractory/relapsed NHL selected cases
+
+@G f-hl | Hodgkin lymphoma: response-adapted therapy | hl-tx,hl-clin,hl-deep | w-hl-relapse,w-hl-late,w-cd30
+C: EuroNet-PHL and COG designs: early PET response decides whether radiotherapy is given. Treatment group (risk) depends on stage, B symptoms, bulk, ESR and extranodal disease.
+H: Biopsy-proven classical HL: PET-CT staging (marrow biopsy not needed if PET clear), ESR, B symptoms, bulk
+S: [Early / low risk] 2 cycles OEPA (EuroNet) or ABVE-PC (COG) || [Intermediate / advanced] OEPA × 2 then COPDAC-28 × 2–4; or brentuximab-AVEPC (AHOD1331) / nivolumab-AVD (S1826, ≥12 y)
+J: !d Early response assessment PET (ERA) after 2 cycles: Deauville ≤3 adequate
+S: [Adequate response] !g Omit RT (most low-risk and many advanced) || [Inadequate response] Involved-node/site RT (~20 Gy) ± extra chemo
+J: Relapse: salvage (brentuximab + bendamustine, ICE/GV, PD-1 inhibitor) → high-dose chemo + autologous HSCT
+
+@G f-nhl | Paediatric NHL: subtype guides treatment | nhl-class,nhl-tx,nhl-clin,nhl-deep | w-alcl,w-dlbcl,w-bnhl-rr,w-nhl-target,w-pmbcl
+T: Subtype | Biology | Typical presentation | Treatment
+R: Burkitt | MYC t(8;14), Ki-67 ~100% | Abdominal mass, TLS risk, jaw (endemic) | COP prephase → short intensive LMB (FAB groups A/B/C) + rituximab for high risk
+R: DLBCL | Germinal-centre type in children | Nodes, abdomen | Same as Burkitt (LMB)
+R: PMBCL | Thymic B cell, 9p24 (PD-L1) | Adolescent mediastinal mass, SVC | DA-EPOCH-R; PET-guided RT; pembrolizumab at relapse
+R: Lymphoblastic (T > B) | TdT+, NOTCH1 | Mediastinal mass, effusions | ALL-type therapy for ~2 years
+R: ALCL | NPM1–ALK t(2;5), CD30+ | Fever, nodes, skin, bone, lung | ALCL99 pulses; brentuximab, crizotinib; vinblastine at relapse
+R: Murphy staging | I single extra-abdominal site; II resected abdominal or regional; III mediastinal/extensive abdominal/both sides of diaphragm; IV marrow (<25%) or CNS |  |
+
+@G f-cns-mb | Medulloblastoma: molecular groups and therapy | cns-mb,cns-mb-deep | w-mb,w-mb-infant
+T: Group | Typical patient | Features | Outcome
+R: WNT | Children/adolescents | CTNNB1, monosomy 6 | Excellent (>90%): de-escalation trials
+R: SHH | Infants and adults | PTCH1/SUFU (infants), TP53 (children: poor) | Variable; germline testing
+R: Group 3 | Infants/children, boys | MYC amplification, metastases common | Poorest
+R: Group 4 | Children, boys | Most common; isochromosome 17q | Intermediate
+R: Standard therapy (≥3 y) | Maximal resection → craniospinal RT (23.4 Gy standard risk, 36 Gy high risk) + boost → cisplatin-based maintenance |  |
+R: Infants (<3–5 y) | Avoid CSI: intensive chemo ± high-dose with stem cell rescue, intraventricular methotrexate |  |
+
+@G f-late | Late effects: exposure → screening | late-effects,le-organ | w-late-general,w-hl-late,w-wt-late,w-rms-late,w-ewing-late,w-rb-late,w-hsct-late
+C: Follow the COG Long-Term Follow-Up Guidelines (survivorshipguidelines.org) for intervals.
+T: Exposure | Risk | Screening
+R: Anthracyclines (± chest RT) | Cardiomyopathy (risk rises >250 mg/m²) | Echo every 1–5 years by dose
+R: Chest RT ≥10 Gy (females) | Breast cancer | Yearly MRI + mammogram from age 25 (or 8 y after RT)
+R: Cranial RT | GH deficiency (most sensitive axis), neurocognitive, cataract | Growth, endocrine, neuropsychology
+R: Neck RT | Hypothyroidism, thyroid nodules | TSH/free T4 yearly; thyroid exam/US
+R: Platinum | Hearing loss, nephrotoxicity, low Mg | Audiogram; renal function
+R: Alkylators (cyclophosphamide equivalent dose) | Infertility, t-MDS/AML | Puberty, hormones, semen analysis
+R: Ifosfamide | Fanconi syndrome | Electrolytes, phosphate, bicarbonate
+R: Bleomycin, busulfan, chest RT | Pulmonary fibrosis | PFTs
+R: Topoisomerase II inhibitors | t-AML (1–3 y, KMT2A) | CBC if symptomatic

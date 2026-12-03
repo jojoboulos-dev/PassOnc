@@ -1,0 +1,38 @@
+name: Android APK
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'img/**', 'notices.json', 'android-app/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: android-app } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: android-actions/setup-android@v3
+      - run: npm ci
+      - run: node prep-www.js && npx cap sync android
+      - name: Decode signing key (if configured)
+        env: { KS: '${{ secrets.PASSONC_KEYSTORE_B64 }}' }
+        run: |
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > $RUNNER_TEMP/passonc.jks; echo "PASSONC_KEYSTORE=$RUNNER_TEMP/passonc.jks" >> $GITHUB_ENV; fi
+      - name: Build APK
+        env: { PASSONC_KEY_PASSWORD: '${{ secrets.PASSONC_KEY_PASSWORD }}' }
+        run: |
+          cd android && chmod +x gradlew
+          if [ -n "$PASSONC_KEYSTORE" ]; then ./gradlew --no-daemon assembleRelease; cp app/build/outputs/apk/release/app-release.apk ../PassOnc.apk
+          else ./gradlew --no-daemon assembleDebug; cp app/build/outputs/apk/debug/app-debug.apk ../PassOnc.apk; fi
+      - uses: actions/upload-artifact@v4
+        with: { name: PassOnc-apk, path: android-app/PassOnc.apk }
+      - name: Publish to the "android-latest" release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete android-latest -y --cleanup-tag || true
+          gh release create android-latest PassOnc.apk --title "PassOnc Android (build ${{ github.run_number }})" --notes "Latest Android build of PassOnc. Download PassOnc.apk on your phone and install it (allow installs from your browser). Built from ${{ github.sha }}."

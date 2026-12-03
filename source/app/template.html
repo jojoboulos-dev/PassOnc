@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PassOnc — Pediatric Oncology Question Bank</title>
+<meta name="description" content="PassOnc: pediatric oncology MCQ bank. Easy level from Lanzkowsky, hard level from Pizzo & Poplack.">
+<meta name="theme-color" content="#131e3e">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:#f5f3ee;--surface:#ffffff;--surface-2:#efece4;--ink:#1d2321;--muted:#5f6a66;--line:#ddd8cc;
+  --brand:#131e3e;--brand-2:#2c4a8f;--accent:#f2b705;--ok:#1f7a4d;--ok-bg:#e3f3ea;--bad:#b23a2e;--bad-bg:#f9e4e1;
+  --easy:#2b7a78;--hard:#8a3b5c;--radius:14px;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121716;--surface:#1b2221;--surface-2:#242d2b;--ink:#e9efec;--muted:#9aa8a3;--line:#2f3a38;
+  --brand:#f5c518;--brand-2:#9db6ff;--accent:#f5c518;--ok:#5fd39a;--ok-bg:#16301f;--bad:#ff8a7a;--bad-bg:#3a1c18;
+  --easy:#7fd1c7;--hard:#e59ac0;--shadow:none}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--brand-2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px 96px}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.logo{font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:-.3px;color:var(--brand);text-decoration:none;display:flex;align-items:center;background:none;border:0;padding:0}
+.logo b{color:var(--accent)}
+.spacer{flex:1}
+.iconbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--muted)}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.2px;line-height:1.2}
+h1{font-size:30px;margin:28px 0 6px}
+h2{font-size:21px;margin:28px 0 10px}
+h3{font-size:17px;margin:0}
+.lead{color:var(--muted);margin:0 0 18px}
+.seg{display:flex;background:var(--surface-2);border-radius:999px;padding:4px;gap:4px;margin:8px 0}
+.seg button{flex:1;border:0;background:none;padding:9px 10px;border-radius:999px;font-size:14px;color:var(--muted);font-weight:600}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:12px}
+@media(min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+.mode{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);display:block;width:100%}
+.mode h3{margin-bottom:4px}
+.mode p{margin:0;color:var(--muted);font-size:14px}
+.mode .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--brand-2);margin-bottom:6px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.stat{flex:1;min-width:110px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:22px;font-family:var(--serif)}
+.stat span{font-size:12px;color:var(--muted)}
+.search{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;margin:6px 0 12px}
+details.group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:0 0 10px;overflow:hidden}
+details.group>summary{list-style:none;padding:13px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:650}
+details.group>summary::-webkit-details-marker{display:none}
+details.group>summary .chev{transition:transform .15s;color:var(--muted)}
+details.group[open]>summary .chev{transform:rotate(90deg)}
+.count{margin-left:auto;font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap}
+.topic{display:flex;align-items:center;gap:10px;padding:11px 16px;border-top:1px solid var(--line)}
+.topic label{display:flex;gap:10px;align-items:flex-start;flex:1;cursor:pointer}
+.topic input{margin-top:4px;width:18px;height:18px;accent-color:var(--brand-2)}
+.topic .tname{font-size:15px}
+.topic .meta{font-size:12px;color:var(--muted)}
+.lvl{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:4px;vertical-align:1px}
+.lvl.easy{background:color-mix(in srgb,var(--easy) 15%,transparent);color:var(--easy)}
+.lvl.hard{background:color-mix(in srgb,var(--hard) 15%,transparent);color:var(--hard)}
+.pbar{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;width:70px;flex:none}
+.pbar i{display:block;height:100%;background:var(--ok)}
+.linkbtn{background:none;border:0;color:var(--brand-2);font-size:13px;font-weight:600;padding:4px 0}
+.actions{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.actions .in{max-width:860px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.btn{color:#0d1413}}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.full{flex:1}
+select.num{padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+.qhead{display:flex;align-items:center;gap:10px;margin:18px 0 8px;font-size:13px;color:var(--muted)}
+.prog{flex:1;height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--brand-2);transition:width .2s}
+.qtopic{font-size:13px;color:var(--muted);margin:0 0 6px}
+.qtext{font-size:19px;font-weight:600;margin:0 0 16px;line-height:1.4}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 9px;font-size:16px}
+.opt .k{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--muted)}
+.opt:hover:not(:disabled){border-color:var(--brand-2)}
+.opt.correct{border-color:var(--ok);background:var(--ok-bg)}
+.opt.correct .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.fb{border-radius:12px;padding:14px 16px;margin:12px 0}
+.fb.ok{background:var(--ok-bg);border:1px solid color-mix(in srgb,var(--ok) 40%,transparent)}
+.fb.bad{background:var(--bad-bg);border:1px solid color-mix(in srgb,var(--bad) 40%,transparent)}
+.fb h4{margin:0 0 6px;font-size:15px}
+.fb p{margin:0}
+.review{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 16px;margin:12px 0}
+.review h4{margin:0 0 6px;font-family:var(--serif);font-size:16px}
+.review p{margin:0;font-size:15px}
+.src{font-size:12px;color:var(--muted);margin-top:8px}
+.result{text-align:center;padding:24px 16px}
+.big{font-family:var(--serif);font-size:56px;font-weight:700;color:var(--brand);line-height:1}
+.missed{margin:6px 0 0;padding:0;list-style:none}
+.missed li{padding:12px 0;border-top:1px solid var(--line)}
+.missed .a{color:var(--ok);font-weight:600}
+.flash{min-height:200px}
+.hint{font-size:13px;color:var(--muted)}
+.pill{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--surface-2);font-size:13px;margin:0 6px 6px 0}
+footer{color:var(--muted);font-size:13px;margin:40px 0 0;text-align:center}
+.hidden{display:none!important}
+.wq{padding:13px 16px;border-top:1px solid var(--line)}
+.wq .wt{font-weight:600;font-size:15px}
+.wq .wm{font-size:12px;color:var(--muted);margin:3px 0 6px}
+.wq ul{margin:8px 0 4px;padding-left:20px}.wq li{margin:0 0 7px;font-size:14.5px}
+.wq .row{display:flex;gap:14px;align-items:center}
+.wq.done .wt{color:var(--muted)}
+.ci{padding:11px 16px;border-top:1px solid var(--line)}
+.ci b{display:block;font-size:14.5px;color:var(--brand-2);margin-bottom:2px}
+.ci span{font-size:14.5px}
+mark{background:color-mix(in srgb,var(--accent) 35%,transparent);color:inherit;border-radius:3px}
+.subjsw{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;background:var(--surface)}
+.subjsw button{border:0;background:none;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--muted)}
+.subjsw button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.subjsw button.on{color:#0d1413}}
+kbd{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:var(--surface-2)}
+.sources li{margin:0 0 8px}
+.notes{margin:12px 0 0;padding-left:20px}.nb{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;margin-right:6px;vertical-align:1px}.nbu{background:#d9f2e3;color:#13693b}.nbd{background:#ffe4bf;color:#8a4b00}.notes li.ndiff{background:#fff6e8;border-radius:6px;padding:2px 4px}.notes li{margin:0 0 8px;font-size:15px}
+details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--brand-2);font-weight:600;font-size:14px}
+.wfull{margin-top:10px;padding:12px 14px;border-radius:10px;background:var(--surface-2);font-size:15px;line-height:1.55}
+.wfull h4{margin:14px 0 4px;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--brand-2)}
+.wfull h4:first-child{margin-top:0}
+.todaycard{margin-top:18px;border-left:5px solid var(--accent)}
+.task{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 16px}
+.task:first-child{border-top:0}.task .tick{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;color:#fff}
+.task.done .tick{background:var(--ok);border-color:var(--ok)}.task.done b{color:var(--muted);text-decoration:line-through}
+.fc{display:flex;gap:6px;align-items:flex-end;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+.fc div{flex:1;text-align:center;font-size:12px;color:var(--muted)}.fc i{display:block;background:var(--brand-2);border-radius:4px 4px 0 0;margin:0 auto 4px;width:70%}.fc b{display:block;color:var(--ink)}
+.rate{flex:1;display:flex;flex-direction:column;align-items:center;padding:8px 6px}.rate small{font-weight:500;font-size:11px;opacity:.8}
+.setg select{max-width:58%}.setg label{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;font-size:15px}
+.fig{margin:14px 0 4px;padding:0}.fig figcaption{font-size:14px;margin-bottom:6px;color:var(--brand-2)}
+.svgw{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto}.svgw svg{width:100%;height:auto;min-width:520px;display:block}
+.svgw .bx{fill:var(--surface-2);stroke:var(--line)}.svgw .bd{fill:color-mix(in srgb,var(--accent) 18%,var(--surface));stroke:var(--accent)}.svgw .bg{fill:var(--ok-bg);stroke:var(--ok)}.svgw .br{fill:var(--bad-bg);stroke:var(--bad)}.svgw .bh{fill:var(--brand);stroke:var(--brand)}
+.svgw text{fill:var(--ink);font:13px var(--font)}.svgw .th{fill:#fff;font-weight:700}.svgw .lb{fill:var(--muted);font-size:11.5px;font-weight:700}.svgw .ar{stroke:var(--muted);stroke-width:1.4;fill:none}.svgw .ah{fill:var(--muted)}
+@media (prefers-color-scheme:dark){.svgw .th{fill:#0d1413}}
+.figd summary{margin-top:6px}
+.notice{background:var(--accent);color:#111;padding:10px 16px;font-size:14px}
+@media(max-width:520px){.iconbtn.ab{display:none}.logo{font-size:19px}.subjsw button{padding:5px 8px}}.wfull ul{margin:4px 0 8px 18px;padding:0}.wfull p{margin:6px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <button class="logo" onclick="go('home')" aria-label="Home"><img src="img/icon-96.png" alt="" width="30" height="30" style="border-radius:8px;margin-right:8px">Pass<b id="logoSub">Onc</b></button>
+  <div class="spacer"></div>
+  <div class="subjsw" id="subjSw" role="tablist" aria-label="Subject"><button data-s="onc" onclick="setSubj('onc')">Onc</button><button data-s="heme" onclick="setSubj('heme')">Heme</button><button data-s="pizzo" onclick="setSubj('pizzo')">Pizzo</button></div>
+  <button class="iconbtn" onclick="go('today')">Today</button><button class="iconbtn ab" onclick="go('about')">About</button>
+</div></header>
+<main class="wrap" id="app"></main>
+<div class="actions hidden" id="actions"><div class="in" id="actionsIn"></div></div>
+<script id="bank" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const BANK = JSON.parse(document.getElementById('bank').textContent);
+const T = {}; BANK.topics.forEach(t => { t.qs = []; T[t.id] = t; });
+BANK.questions.forEach(q => { q.id = q.k; T[q.t].qs.push(q); });
+const LS = 'passonc.v1';
+let store = { ans: {}, level: 'easy', sel: [], subj: 'onc', v: 2 };
+try { const s = JSON.parse(localStorage.getItem(LS) || 'null'); if (s) {
+  if (!s.v) { const a = {}; Object.entries(s.ans || {}).forEach(([i, v]) => { const k = (BANK.legacy || [])[+i]; if (k) a[k] = v; }); s.ans = a; s.v = 2; s.subj = 'onc'; }
+  store = Object.assign(store, s); } } catch (e) {}
+const SUBJ = { onc: { name: 'Oncology', logo: 'Onc', title: 'Pediatric oncology, one small topic at a time.' }, heme: { name: 'Hematology', logo: 'Heme', title: 'Pediatric hematology, one small topic at a time.' }, pizzo: { name: 'Pizzo', logo: 'Pizzo', title: 'Pizzo &amp; Poplack, chapter by chapter.' } };
+function levelsOf(subj) { return ['easy', 'hard'].filter(l => BANK.topics.some(t => t.subj === subj && t.level === l)); }
+function fixLevel() { const ls = levelsOf(store.subj); if (store.level !== 'both' && !ls.includes(store.level)) store.level = ls[0] || 'easy'; if (store.level === 'both' && ls.length < 2) store.level = ls[0] || 'easy'; }
+fixLevel();
+function setSubj(x) { if (store.subj === x) return; store.subj = x; store.sel = []; fixLevel(); save(); paintHeader(); session = null; home(); window.scrollTo(0, 0); }
+function paintHeader() { $('#logoSub').textContent = SUBJ[store.subj].logo; document.querySelectorAll('#subjSw button').forEach(b => b.classList.toggle('on', b.dataset.s === store.subj)); document.title = 'Pass' + SUBJ[store.subj].logo + ' — Pediatric ' + SUBJ[store.subj].name + ' Question Bank'; }
+function save() { try { localStorage.setItem(LS, JSON.stringify(store)); } catch (e) {} }
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function topicsFor(level) { return BANK.topics.filter(t => t.subj === store.subj && (level === 'both' || t.level === level)); }
+function groups(level) {
+  const g = {}; topicsFor(level).forEach(t => { (g[t.group] = g[t.group] || []).push(t); });
+  return Object.entries(g);
+}
+function tStats(t) {
+  let seen = 0, ok = 0; t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; if (a.c) ok++; } });
+  return { seen, ok, n: t.qs.length };
+}
+function setActions(html) { const a = $('#actions'); if (!html) { a.classList.add('hidden'); return; } $('#actionsIn').innerHTML = html; a.classList.remove('hidden'); }
+let session = null;
+
+function go(view, arg) {
+  window.scrollTo(0, 0);
+  if (view === 'home') return home();
+  if (view === 'pick') return pick(arg);
+  if (view === 'about') return about();
+  if (view === 'today') return today();
+  if (view === 'figs') return figList();
+  if (view === 'written') return written();
+  if (view === 'collections') return collections(arg);
+}
+
+function home() {
+  setActions('');
+  const lv = store.level;
+  const tq = topicsFor(lv).reduce((s, t) => s + t.qs.length, 0);
+  const allT = topicsFor('both'), allQ = allT.flatMap(t => t.qs);
+  let seen = 0, ok = 0, wrong = 0;
+  topicsFor(lv).forEach(t => t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; a.c ? ok++ : wrong++; } }));
+  $('#app').innerHTML = `
+  <h1>${SUBJ[store.subj].title}</h1>
+  ${store.subj === 'onc'
+    ? `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} focused topics, built from the oncology chapters of <i>Lanzkowsky's Manual</i> (7th ed.). Switch to <b>Pizzo</b> for the advanced bank.</p>`
+    : store.subj === 'pizzo' ? `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} topics, built from <i>Pizzo &amp; Poplack's Pediatric Oncology</i> (8th ed.): molecular, trial-level and mechanistic detail. Progress here is kept separate.</p>`
+    : `<p class="lead">${allQ.length} five-option MCQs across ${allT.length} focused topics, built from the hematology chapters of <i>Lanzkowsky's Manual</i>. Progress here is kept separate from oncology.</p>`}
+  ${levelsOf(store.subj).length > 1 ? `<div class="seg" role="tablist">
+    ${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy' : l === 'hard' ? 'Hard' : 'Both'}</button>`).join('')}
+  </div>
+  <p class="hint" style="margin:0">${lv === 'easy' ? 'Easy: questions from Lanzkowsky\'s Manual (7th ed.)' : lv === 'hard' ? 'Hard: Pizzo &amp; Poplack (8th ed.)' : 'Both levels mixed'}</p>` : ''}
+  <div class="stats">
+    <div class="stat"><b>${tq}</b><span>questions in level</span></div>
+    <div class="stat"><b>${seen ? Math.round(ok / seen * 100) + '%' : '—'}</b><span>accuracy (${seen} answered)</span></div>
+    <div class="stat"><b>${wrong}</b><span>to review</span></div>
+  </div>
+  ${(() => { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY), n = c.due + c.learn + c.newLeft; return `<button class="mode todaycard" onclick="go('today')"><span class="tag">Today · spaced repetition</span><h3>${n ? n + ' cards waiting' : 'All caught up ✓'}</h3><p>${c.due + c.learn} due · ${c.newLeft} new · ${alive ? st.n : 0}-day streak 🔥 — open your daily plan</p></button>`; })()}
+  <h2>Choose a mode</h2>
+  <div class="grid two">
+    <button class="mode" onclick="go('pick','quiz')"><span class="tag">Questions mode</span><h3>Test yourself</h3><p>Answer untimed MCQs. A wrong answer shows the explanation and a quick review of the topic.</p></button>
+    <button class="mode" onclick="go('pick','study')"><span class="tag">Study mode</span><h3>Learn the topic</h3><p>Read the topic summary, then step through every question with the answer revealed on tap.</p></button>
+    <button class="mode" onclick="startMistakes()" ${wrong ? '' : 'disabled style="opacity:.5"'}><span class="tag">Mistakes</span><h3>Redo what you missed</h3><p>${wrong ? wrong + ' questions you last answered wrong.' : 'Nothing yet — answer some questions first.'}</p></button>
+    ${(BANK.figs || []).length ? `<button class="mode" onclick="go('figs')"><span class="tag">Algorithms</span><h3>Diagrams &amp; algorithms</h3><p>${BANK.figs.length} flowcharts and staging charts, also shown inside study mode and explanations.</p></button>` : ''}
+    <button class="mode" onclick="startRandom()"><span class="tag">Quick 20</span><h3>Random mix</h3><p>20 random questions from the current level.</p></button>
+    ${store.subj === 'onc' ? `<button class="mode" onclick="go('collections')"><span class="tag">Collections</span><h3>Compare across diseases</h3><p>${(BANK.collections || []).map(c => c.title).slice(0, 4).join(' · ')} and more.</p></button>` : ''}
+    ${store.subj === 'onc' ? `<button class="mode" onclick="go('written')"><span class="tag">Written exam</span><h3>Essay questions</h3><p>${(BANK.written || []).length} past NCI Cairo MSc essay questions with answer outlines. ${Object.keys(store.wdone || {}).length} practised.</p></button>` : ''}
+  </div>
+  <footer>Progress is saved in this browser only. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
+}
+function setLevel(l) { store.level = l; store.sel = []; save(); home(); }
+
+function pick(mode) {
+  const lv = store.level;
+  const sel = new Set(store.sel.filter(id => T[id] && (lv === 'both' || T[id].level === lv)));
+  const render = (filter = '') => {
+    const f = filter.toLowerCase();
+    const html = groups(lv).map(([g, ts]) => {
+      const vis = ts.filter(t => !f || (t.topic + ' ' + g).toLowerCase().includes(f));
+      if (!vis.length) return '';
+      const n = vis.reduce((s, t) => s + t.qs.length, 0);
+      const allOn = vis.every(t => sel.has(t.id));
+      return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${vis.length} topics · ${n} Qs</span></summary>
+        <div class="topic"><button class="linkbtn" data-g="${esc(g)}" onclick="toggleGroup(this)">${allOn ? 'Clear group' : 'Select whole group'}</button></div>
+        ${vis.map(t => { const s = tStats(t); const pct = s.n ? s.ok / s.n * 100 : 0;
+          return `<div class="topic"><label><input type="checkbox" value="${t.id}" ${sel.has(t.id) ? 'checked' : ''} onchange="toggleTopic(this)">
+          <span><span class="tname">${esc(t.topic)}</span><br><span class="meta"><span class="lvl ${t.level}">${t.level === 'easy' ? 'EASY' : 'HARD'}</span>${s.n} Qs · ${s.seen ? s.ok + '/' + s.seen + ' correct' : 'not started'}</span></span></label>
+          <div class="pbar" title="${Math.round(pct)}% mastered"><i style="width:${pct}%"></i></div></div>`; }).join('')}
+      </details>`;
+    }).join('');
+    $('#list').innerHTML = html || '<p class="hint">No topics match.</p>';
+    updateBar();
+  };
+  window.toggleTopic = el => { el.checked ? sel.add(el.value) : sel.delete(el.value); store.sel = [...sel]; save(); updateBar(); };
+  window.toggleGroup = el => {
+    const g = el.dataset.g; const ts = topicsFor(lv).filter(t => t.group === g);
+    const allOn = ts.every(t => sel.has(t.id)); ts.forEach(t => allOn ? sel.delete(t.id) : sel.add(t.id));
+    store.sel = [...sel]; save(); render($('#q').value);
+    const d = [...document.querySelectorAll('details.group')].find(x => x.querySelector(`[data-g="${CSS.escape(g)}"]`)); if (d) d.open = true;
+  };
+  const updateBar = () => {
+    const n = [...sel].reduce((s, id) => s + T[id].qs.length, 0);
+    if (mode === 'quiz') {
+      setActions(`<select class="num" id="howmany" aria-label="Number of questions">${[10, 20, 40, 'All'].map(v => `<option ${v === 20 ? 'selected' : ''}>${v}</option>`).join('')}</select>
+        <button class="btn full" ${n ? '' : 'disabled'} onclick="startQuiz()">Start ${n ? '· ' + n + ' available' : ''}</button>`);
+    } else {
+      setActions(`<button class="btn full" ${sel.size ? '' : 'disabled'} onclick="startStudy()">Study ${sel.size ? sel.size + ' topic' + (sel.size > 1 ? 's' : '') : ''}</button>`);
+    }
+  };
+  window.startQuiz = () => {
+    const v = $('#howmany').value; let pool = shuffle([...sel].flatMap(id => T[id].qs));
+    if (v !== 'All') pool = pool.slice(0, +v);
+    runQuiz(pool, 'Custom quiz');
+  };
+  window.startStudy = () => runStudy([...sel]);
+  $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'Questions mode' : 'Study mode'}</h1>
+   <p class="lead">${mode === 'quiz' ? 'Pick one or more topics, then start.' : 'Pick topics to study — you will see the summary, then each question.'} ${SUBJ[store.subj].name} · <b>${lv === 'both' ? 'Both levels' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
+   <input class="search" id="q" placeholder="${store.subj === 'heme' ? 'Search topics, e.g. hereditary spherocytosis' : 'Search topics, e.g. retinoblastoma genetics'}" oninput="window._r(this.value)">
+   <div id="list"></div>`;
+  window._r = render; render();
+}
+
+function startRandom() { runQuiz(shuffle(topicsFor(store.level).flatMap(t => t.qs)).slice(0, 20), 'Quick 20'); }
+function startMistakes() {
+  const pool = topicsFor(store.level).flatMap(t => t.qs).filter(q => store.ans[q.id] && !store.ans[q.id].c);
+  runQuiz(shuffle(pool), 'Mistakes');
+}
+
+function renderOpts(q) {
+  q._ord = shuffle(q.o.map((_, i) => i));
+  return q._ord.map((oi, k) => `<button class="opt" data-oi="${oi}" onclick="answer(${oi})"><span class="k">${'ABCDE'[k]}</span><span>${esc(q.o[oi])}</span></button>`).join('');
+}
+function runQuiz(pool, title) {
+  if (!pool.length) return;
+  session = { pool, i: 0, right: 0, missed: [], title };
+  showQ();
+}
+function showQ() {
+  const s = session, q = s.pool[s.i], t = T[q.t];
+  s.done = false;
+  $('#app').innerHTML = `<div class="qhead"><span>${s.i + 1} / ${s.pool.length}</span><div class="prog"><i style="width:${s.i / s.pool.length * 100}%"></i></div><span>${s.right} ✓</span></div>
+   <div class="card"><p class="qtopic"><span class="lvl ${t.level}">${t.level.toUpperCase()}</span>${esc(t.group)} · ${esc(t.topic)}</p>
+   <p class="qtext">${esc(q.q)}</p><div id="opts">${renderOpts(q)}</div><div id="fb"></div></div>
+   <p class="hint" style="margin-top:12px">Keys: <kbd>A</kbd>–<kbd>E</kbd> to answer, <kbd>Enter</kbd> for next.</p>`;
+  setActions(`<button class="btn ghost" onclick="endQuiz()">End</button><div class="spacer"></div><button class="btn hidden" id="nextBtn" onclick="nextQ()">${s.i + 1 < s.pool.length ? 'Next' : 'Finish'}</button>`);
+}
+function answer(oi) {
+  if (session && session.srs) return srsAnswer(oi);
+  const s = session; if (s.done) return; s.done = true;
+  const q = s.pool[s.i], t = T[q.t], ok = oi === q.a;
+  document.querySelectorAll('.opt').forEach(b => { b.disabled = true; const v = +b.dataset.oi; if (v === q.a) b.classList.add('correct'); else if (v === oi) b.classList.add('wrong'); });
+  store.ans[q.id] = { c: ok, t: Date.now() }; save();
+  if (ok) s.right++; else s.missed.push({ q, pick: oi });
+  $('#fb').innerHTML = ok
+    ? `<div class="fb ok"><h4>Correct</h4><p>${esc(q.e)}</p></div>`
+    : `<div class="fb bad"><h4>Not quite — the answer is: ${esc(q.o[q.a])}</h4><p>${esc(q.e)}</p></div>
+       <div class="review"><h4>Quick review · ${esc(t.topic)}</h4><p>${esc(t.review)}</p>${t.notes && t.notes.length ? `<details class="more"><summary>Full topic notes (${t.notes.length})</summary>${notesHtml(t)}</details>` : ''}<div class="src">Source: ${esc(t.src)}</div></div>`;
+  $('#fb').insertAdjacentHTML('beforeend', figsFor(t.id, true));
+  $('#nextBtn').classList.remove('hidden');
+  $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function nextQ() { const s = session; if (s.i + 1 < s.pool.length) { s.i++; showQ(); window.scrollTo(0, 0); } else endQuiz(); }
+function endQuiz() {
+  const s = session; if (!s) return home();
+  const answered = s.i + (s.done ? 1 : 0); const pct = answered ? Math.round(s.right / answered * 100) : 0;
+  const weak = {}; s.missed.forEach(m => weak[m.q.t] = (weak[m.q.t] || 0) + 1);
+  $('#app').innerHTML = `<div class="card result"><div class="big">${pct}%</div><p>${s.right} of ${answered} correct · ${esc(s.title)}</p></div>
+   ${Object.keys(weak).length ? `<h2>Topics to revisit</h2><div>${Object.entries(weak).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<span class="pill">${esc(T[id].topic)} (${n})</span>`).join('')}</div>` : ''}
+   ${s.missed.length ? `<h2>What you missed</h2><ul class="missed">${s.missed.map(m => `<li><div>${esc(m.q.q)}</div><div class="hint">You chose: ${esc(m.q.o[m.pick])}</div><div class="a">${esc(m.q.o[m.q.a])}</div><div class="hint">${esc(m.q.e)}</div></li>`).join('')}</ul>` : ''}`;
+  const weakIds = Object.keys(weak);
+  setActions(`<button class="btn ghost" onclick="home()">Home</button>${weakIds.length ? `<button class="btn full" onclick='runStudy(${JSON.stringify(weakIds)})'>Study weak topics</button>` : ''}`);
+  session = null; window.scrollTo(0, 0);
+}
+
+function runStudy(ids) {
+  const items = []; ids.forEach(id => { items.push({ kind: 'review', t: T[id] }); T[id].qs.forEach(q => items.push({ kind: 'q', q })); });
+  session = { study: true, items, i: 0 }; showStudy();
+}
+function showStudy() {
+  const s = session, it = s.items[s.i];
+  let html = `<div class="qhead"><span>${s.i + 1} / ${s.items.length}</span><div class="prog"><i style="width:${(s.i + 1) / s.items.length * 100}%"></i></div></div>`;
+  if (it.kind === 'review') {
+    html += `<div class="card flash"><p class="qtopic"><span class="lvl ${it.t.level}">${it.t.level.toUpperCase()}</span>${esc(it.t.group)}</p><h2 style="margin-top:4px">${esc(it.t.topic)}</h2><p>${esc(it.t.review)}</p>${notesHtml(it.t)}${figsFor(it.t.id)}<div class="src">Source: ${esc(it.t.src)} · ${it.t.qs.length} questions follow</div></div>`;
+  } else {
+    const q = it.q, t = T[q.t];
+    html += `<div class="card flash"><p class="qtopic">${esc(t.topic)}</p><p class="qtext">${esc(q.q)}</p>
+      <div id="opts">${shuffle(q.o.map((_, i) => i)).map((oi, k) => `<div class="opt" data-oi="${oi}"><span class="k">${'ABCDE'[k]}</span><span>${esc(q.o[oi])}</span></div>`).join('')}</div>
+      <div id="reveal" class="hidden"><div class="fb ok"><h4>Answer: ${esc(q.o[q.a])}</h4><p>${esc(q.e)}</p></div>${figsFor(t.id, true)}</div></div>`;
+  }
+  $('#app').innerHTML = html;
+  const isQ = it.kind === 'q';
+  setActions(`<button class="btn ghost" ${s.i ? '' : 'disabled'} onclick="stepStudy(-1)">Back</button>
+    ${isQ ? `<button class="btn ghost full" id="rv" onclick="revealStudy()">Show answer</button>` : '<div class="spacer"></div>'}
+    <button class="btn" onclick="stepStudy(1)">${s.i + 1 < s.items.length ? 'Next' : 'Done'}</button>`);
+}
+function revealStudy() {
+  const it = session.items[session.i]; if (it.kind !== 'q') return;
+  $('#reveal').classList.remove('hidden');
+  document.querySelectorAll('#opts .opt').forEach(d => { if (+d.dataset.oi === it.q.a) d.classList.add('correct'); });
+  const b = $('#rv'); if (b) b.disabled = true;
+}
+function stepStudy(d) { const s = session; const n = s.i + d; if (n >= s.items.length) { session = null; return home(); } if (n < 0) return; s.i = n; showStudy(); window.scrollTo(0, 0); }
+
+function collections(id) {
+  session = null; const C = BANK.collections || [];
+  const hl = (t, f) => { const e = esc(t); if (!f) return e; const i = e.toLowerCase().indexOf(f); return i < 0 ? e : e.slice(0, i) + '<mark>' + e.slice(i, i + f.length) + '</mark>' + e.slice(i + f.length); };
+  if (!id) {
+    setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+    $('#app').innerHTML = `<h1>Collections</h1><p class="lead">Cross-disease study sheets: the same question asked across every tumour. Search finds a term in all collections at once.</p>
+      <input class="search" id="q" placeholder="Search all collections, e.g. MYCN, CD99, halo sign" oninput="window._cs(this.value)">
+      <div id="clist"></div>`;
+    const render = f => {
+      f = (f || '').toLowerCase().trim();
+      if (!f) { $('#clist').innerHTML = `<div class="grid">${C.map(c => `<button class="mode" onclick="go('collections','${c.id}')"><span class="tag">${c.s.reduce((n, x) => n + x.i.length, 0)} entries</span><h3>${esc(c.title)}</h3><p>${esc(c.d)}</p></button>`).join('')}</div>`; return; }
+      const hits = []; C.forEach(c => c.s.forEach(x => x.i.forEach(([a, b]) => { if ((a + ' ' + b).toLowerCase().includes(f)) hits.push([c, x, a, b]); })));
+      $('#clist').innerHTML = hits.length ? `<div class="card" style="padding:0">${hits.map(([c, x, a, b]) => `<div class="ci"><div class="hint">${esc(c.title)} · ${esc(x.h)}</div><b>${hl(a, f)}</b><span>${hl(b, f)}</span></div>`).join('')}</div>` : '<p class="hint">Nothing found.</p>';
+    };
+    window._cs = render; render(''); return;
+  }
+  const c = C.find(x => x.id === id);
+  setActions(`<button class="btn ghost" onclick="go('collections')">All collections</button><button class="btn ghost full" onclick="home()">Home</button>`);
+  $('#app').innerHTML = `<h1>${esc(c.title)}</h1><p class="lead">${esc(c.d)}</p>
+    <input class="search" id="q" placeholder="Filter this collection" oninput="window._cf(this.value)"><div id="cbody"></div>`;
+  const render = f => {
+    f = (f || '').toLowerCase().trim();
+    $('#cbody').innerHTML = c.s.map(x => { const it = x.i.filter(([a, b]) => !f || (a + ' ' + b).toLowerCase().includes(f)); if (!it.length) return '';
+      return `<details class="group" open><summary><span class="chev">▸</span>${esc(x.h)}<span class="count">${it.length}</span></summary>${it.map(([a, b]) => `<div class="ci"><b>${hl(a, f)}</b><span>${hl(b, f)}</span></div>`).join('')}</details>`; }).join('') || '<p class="hint">Nothing matches.</p>';
+  };
+  window._cf = render; render('');
+}
+function fullHtml(L) {
+  let h = '', ul = false;
+  for (const l of L) {
+    if (l.startsWith('- ')) { if (!ul) { h += '<ul>'; ul = true; } h += `<li>${esc(l.slice(2))}</li>`; continue; }
+    if (ul) { h += '</ul>'; ul = false; }
+    if (l.startsWith('## ')) h += `<h4>${esc(l.slice(3))}</h4>`; else h += `<p>${esc(l)}</p>`;
+  }
+  return h + (ul ? '</ul>' : '');
+}
+function written() {
+  session = null;
+  const W = BANK.written || []; store.wdone = store.wdone || {};
+  const order = [...new Set(W.map(w => w.group))];
+  const render = (f = '') => {
+    f = f.toLowerCase();
+    $('#wlist').innerHTML = order.map(g => {
+      const ws = W.filter(w => w.group === g && (!f || (w.q + ' ' + w.o.join(' ')).toLowerCase().includes(f)));
+      if (!ws.length) return '';
+      return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${ws.filter(w => store.wdone[w.id]).length}/${ws.length} practised</span></summary>
+        ${ws.map(w => `<div class="wq ${store.wdone[w.id] ? 'done' : ''}" id="wq-${w.id}"><div class="wt">${esc(w.q)}</div>
+          <div class="wm">${esc(w.marks)} marks · ${esc(w.seen)}</div>
+          <div class="row"><button class="linkbtn" onclick="wToggle('${w.id}')">Show answer outline</button>
+          ${w.f && w.f.length ? `<button class="linkbtn" onclick="wFull('${w.id}')">Full solution</button>` : ''}
+          <label class="hint"><input type="checkbox" ${store.wdone[w.id] ? 'checked' : ''} onchange="wDone('${w.id}',this.checked)"> practised</label></div>
+          <ul class="hidden" id="wo-${w.id}">${w.o.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
+          ${w.f && w.f.length ? `<div class="wfull hidden" id="wf-${w.id}">${fullHtml(w.f)}${(BANK.figs || []).filter(f => (f.written || []).includes(w.id)).map(figHtml).join('')}</div>` : ''}</div>`).join('')}
+      </details>`;
+    }).join('') || '<p class="hint">No questions match.</p>';
+  };
+  window.wToggle = id => { const u = $('#wo-' + id); u.classList.toggle('hidden'); };
+  window.wFull = id => { const u = $('#wf-' + id); u.classList.toggle('hidden'); };
+  window.wDone = (id, v) => { if (v) store.wdone[id] = Date.now(); else delete store.wdone[id]; save(); const e = $('#wq-' + id); if (e) e.classList.toggle('done', v); };
+  window.wRandom = () => {
+    const pool = W.filter(w => !store.wdone[w.id]); const w = (pool.length ? pool : W)[Math.floor(Math.random() * (pool.length || W.length))];
+    $('#q').value = ''; render(); const d = $('#wq-' + w.id); d.closest('details').open = true; d.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    d.style.background = 'var(--surface-2)'; setTimeout(() => d.style.background = '', 1500);
+  };
+  setActions(`<button class="btn ghost" onclick="home()">Home</button><button class="btn full" onclick="wRandom()">Random essay to practise</button>`);
+  $('#app').innerHTML = `<h1>Written exam</h1>
+   <p class="lead">Past essay questions from NCI Cairo pediatric oncology MSc papers (2021–2025) and recalled exams. Plan your answer first, then open the outline to check what you missed, or the full solution for a complete model answer. Outlines are study aids written for PassOnc; check details against Lanzkowsky, Pizzo and current protocols.</p>
+   <input class="search" id="q" placeholder="Search essays, e.g. JMML, mucormycosis, ETP" oninput="window._wr(this.value)">
+   <div id="wlist"></div>`;
+  window._wr = render; render();
+}
+function noteLi(n) {
+  const diff = /differs from lanzkowsky|contradicts lanzkowsky/i.test(n);
+  const upd = !diff && /update beyond lanzkowsky|\bupdate\b|^update:/i.test(n);
+  const badge = diff ? '<span class="nb nbd">⚠ Differs from Lanzkowsky</span>' : upd ? '<span class="nb nbu">Update</span>' : '';
+  return `<li${diff ? ' class="ndiff"' : ''}>${badge}${esc(n)}</li>`;
+}
+function notesHtml(t) { return t.notes && t.notes.length ? `<ul class="notes">${t.notes.map(noteLi).join('')}</ul>` : ''; }
+function resetProgress() { if (confirm('Reset your ' + SUBJ[store.subj].name.toLowerCase() + ' progress on this device?')) { topicsFor('both').forEach(t => t.qs.forEach(q => delete store.ans[q.id])); save(); home(); } }
+
+function about() {
+  setActions(`<button class="btn full" onclick="home()">Back</button>`);
+  $('#app').innerHTML = `<h1>About PassOnc</h1>
+  <p>PassOnc is a question bank for pediatric oncology, organized into small topics (for example, <i>Genetics of retinoblastoma</i> rather than all of retinoblastoma).</p>
+  <h2>Levels</h2>
+  <p><span class="lvl easy">EASY</span> Built from <i>Lanzkowsky's Manual of Pediatric Hematology and Oncology</i>, 7th ed. (Academic Press, 2021/2022), oncology chapters.</p>
+  <p><span class="lvl hard">PIZZO</span> The <b>Pizzo</b> switch opens a separate bank built from <i>Pizzo &amp; Poplack's Pediatric Oncology</i>, 8th ed. (Wolters Kluwer, 2020): molecular, trial-level and mechanistic detail, organised by chapter, with its own progress.</p>
+  <p class="hint">Every question and summary was written for this app as paraphrase, not copied text. It's a study aid, not a clinical reference: check doses and protocols against current trial documents and your institution's guidance.</p>
+  <h2>Counts</h2>
+  <p>${['onc', 'heme', 'pizzo'].map(sj => { const ts = BANK.topics.filter(t => t.subj === sj); return `<b>${SUBJ[sj].name}:</b> ${ts.length} topics · ${ts.reduce((n, t) => n + t.qs.length, 0)} questions (${['easy', 'hard'].map(l => ts.filter(t => t.level === l).reduce((n, t) => n + t.qs.length, 0) + ' ' + l).join(', ')})`; }).join('<br>')}</p>
+  <h2>Hematology section</h2>
+  <p>The <b>Heme</b> switch at the top opens a separate hematology bank built from the hematology chapters of Lanzkowsky (anemias, marrow failure, hemoglobinopathies, white cells, platelets, coagulation, vascular anomalies, transfusion). It has its own topics, stats and progress.</p>
+  <h2>Other good sources for pediatric oncology questions</h2>
+  <ul class="sources">
+   <li><b>ASPHO Board Review</b> and the ASPHO annual board-review course question sets</li>
+   <li><b>ASH-SAP</b> (American Society of Hematology Self-Assessment Program) for leukemia, lymphoma and transfusion topics</li>
+   <li><b>Pediatric Hematology-Oncology board review books</b>, e.g. <i>Pediatric Hematology and Oncology: Board Review</i> style MCQ collections</li>
+   <li><b>COG protocol summaries</b> and the <b>COG Long-Term Follow-Up Guidelines</b> (survivorshipguidelines.org), useful for writing late-effects questions</li>
+   <li><b>PDQ Pediatric Treatment summaries</b> (cancer.gov, Health Professional version), free and updated often</li>
+   <li><b>Nathan and Oski's Hematology and Oncology of Infancy and Childhood</b>, for deeper hematology and oncology content</li>
+   <li><b>WHO Classification of Tumours</b> (Paediatric Tumours volume), for pathology and molecular-classification questions</li>
+   <li><b>SIOP and Pediatric Blood &amp; Cancer review articles</b>, plus <i>Pediatric Clinics of North America</i> oncology issues</li>
+  </ul>`;
+}
+
+/* ===== Spaced repetition (FSRS-5, the scheduler Anki uses) + daily plan ===== */
+const W5 = [0.40255, 1.18385, 3.173, 15.69105, 7.1949, 0.5345, 1.4604, 0.0046, 1.54575, 0.1192, 1.01925, 1.9395, 0.11, 0.29605, 2.2698, 0.2315, 2.9898, 0.51655, 0.6621];
+const DECAY = -0.5, FACTOR = 19 / 81, DAY = 864e5;
+const clampD = d => Math.min(10, Math.max(1, d));
+const d0 = g => clampD(W5[4] - Math.exp(W5[5] * (g - 1)) + 1);
+const retr = (t, S) => Math.pow(1 + FACTOR * t / S, DECAY);
+function ivlDays(S) { const r = (store.cfg && store.cfg.ret) || 0.9; return Math.max(1, Math.min(36500, Math.round(S / FACTOR * (Math.pow(r, 1 / DECAY) - 1)))); }
+function nextState(c, g, now) {
+  // c: card state or undefined (new). g: 1 Again, 2 Hard, 3 Good, 4 Easy
+  if (!c || !c.s) {
+    const S = W5[g - 1], D = d0(g);
+    return { s: S, d: D, reps: 1, lapses: g === 1 ? 1 : 0, last: now, st: g === 1 ? 'l' : 'r', due: g === 1 ? now + 60e3 : now + ivlDays(S) * DAY };
+  }
+  const t = Math.max(0, (now - c.last) / DAY), R = retr(t, c.s);
+  let D = c.d + (-W5[6] * (g - 3)) * (10 - c.d) / 9; D = clampD(W5[7] * d0(4) + (1 - W5[7]) * D);
+  let S;
+  if (t < 1) S = c.s * Math.exp(W5[17] * (g - 3 + W5[18]));               // same-day (learning) step
+  else if (g === 1) S = Math.min(c.s, W5[11] * Math.pow(D, -W5[12]) * (Math.pow(c.s + 1, W5[13]) - 1) * Math.exp(W5[14] * (1 - R)));
+  else S = c.s * (Math.exp(W5[8]) * (11 - D) * Math.pow(c.s, -W5[9]) * (Math.exp(W5[10] * (1 - R)) - 1) * (g === 2 ? W5[15] : 1) * (g === 4 ? W5[16] : 1) + 1);
+  S = Math.max(0.1, S);
+  const lapse = g === 1;
+  return { s: S, d: D, reps: c.reps + 1, lapses: c.lapses + (lapse ? 1 : 0), last: now, st: lapse ? 'l' : 'r', due: lapse ? now + 600e3 : now + ivlDays(S) * DAY };
+}
+function fmtIvl(ms) { const m = ms / 60e3; if (m < 60) return Math.max(1, Math.round(m)) + 'm'; const d = ms / DAY; if (d < 1) return Math.round(m / 60) + 'h'; if (d < 30) return Math.round(d) + 'd'; if (d < 365) return (d / 30).toFixed(1).replace('.0', '') + 'mo'; return (d / 365).toFixed(1).replace('.0', '') + 'y'; }
+function todayKey(t) { const d = new Date(t || Date.now()); d.setHours(d.getHours() - 4); return d.toISOString().slice(0, 10); } // day rolls over at 4 am, like Anki
+function endOfDay() { const d = new Date(); d.setHours(d.getHours() - 4); d.setHours(23, 59, 59, 999); return d.getTime() + 4 * 36e5; }
+function cfg() { store.cfg = Object.assign({ newPerDay: 20, maxRev: 200, deck: 'all', ret: 0.9, remind: '19:00', remindOn: true }, store.cfg || {}); return store.cfg; }
+function dayRec() { const k = todayKey(); if (!store.day || store.day.d !== k) store.day = { d: k }; const r = store.day[store.subj] = store.day[store.subj] || { n: 0, r: 0, ok: 0, tasks: {} }; return r; }
+const HY = ['Acute lymphoblastic leukemia', 'Acute myeloid leukemia', 'Renal tumors', 'Neuroblastoma', 'Rhabdomyosarcoma and soft-tissue sarcomas', 'Malignant bone tumors', 'Retinoblastoma', 'Hodgkin lymphoma', 'Non-Hodgkin lymphoma', 'Hematopoietic stem cell transplantation', 'Oncologic emergencies and supportive care'];
+function deckTopics() { const c = cfg(); let ts = topicsFor(store.level); if (store.subj === 'onc') { const r = t => { const i = HY.indexOf(t.group); return i < 0 ? 99 : i; }; ts = ts.map((t, i) => [t, i]).sort((a, b) => r(a[0]) - r(b[0]) || a[1] - b[1]).map(x => x[0]); } if (c.deck === 'sel') { const sel = new Set(store.sel); const f = ts.filter(t => sel.has(t.id)); if (f.length) ts = f; } return ts; }
+function srsCounts(subj) {
+  const sv = store.subj; if (subj) store.subj = subj;
+  store.srs = store.srs || {}; const now = Date.now(), eod = endOfDay(), c = cfg(), rec = dayRec();
+  let due = 0, learn = 0, fresh = 0;
+  deckTopics().forEach(t => t.qs.forEach(q => { const s = store.srs[q.id]; if (!s) fresh++; else if (s.st === 'l' && s.due <= eod) learn++; else if (s.due <= eod) due++; }));
+  const out = { due: Math.min(due, Math.max(0, c.maxRev - rec.r)), learn, newLeft: Math.min(fresh, Math.max(0, c.newPerDay - rec.n)), fresh, totalDue: due };
+  store.subj = sv; return out;
+}
+function buildSrsQueue() {
+  store.srs = store.srs || {}; const now = Date.now(), eod = endOfDay(), c = cfg(), rec = dayRec();
+  const ts = deckTopics(), rev = [], lrn = [], nw = [];
+  ts.forEach(t => t.qs.forEach(q => { const s = store.srs[q.id]; if (!s) nw.push(q); else if (s.st === 'l' && s.due <= eod) lrn.push(q); else if (s.due <= eod) rev.push(q); }));
+  rev.sort((a, b) => store.srs[a.id].due - store.srs[b.id].due);
+  const R = lrn.concat(rev.slice(0, Math.max(0, c.maxRev - rec.r))), N = nw.slice(0, Math.max(0, c.newPerDay - rec.n));
+  const q = []; let i = 0, j = 0; // Anki-style mix: one new card after every few reviews
+  const gap = N.length ? Math.max(1, Math.floor(R.length / N.length)) : 1e9;
+  while (i < R.length || j < N.length) { for (let k = 0; k < gap && i < R.length; k++) q.push(R[i++]); if (j < N.length) q.push(N[j++]); if (i >= R.length) while (j < N.length) q.push(N[j++]); }
+  return q;
+}
+function startSrs() {
+  const q = buildSrsQueue();
+  if (!q.length) { alert('Nothing due right now. Come back tomorrow, or raise "new cards per day" in Today ▸ Settings.'); return; }
+  session = { srs: true, pool: q, i: 0, right: 0, missed: [], title: "Today's reviews", seen: 0 };
+  showSrs();
+}
+function showSrs() {
+  const s = session, q = s.pool[s.i], t = T[q.t], st = (store.srs || {})[q.id];
+  s.done = false;
+  const left = s.pool.length - s.i;
+  const tag = !st ? '<span class="lvl easy">NEW</span>' : st.st === 'l' ? '<span class="lvl hard">LEARN</span>' : '<span class="lvl" style="background:var(--surface-2)">REVIEW</span>';
+  $('#app').innerHTML = `<div class="qhead"><span>${left} left</span><div class="prog"><i style="width:${s.i / s.pool.length * 100}%"></i></div><span>${s.right} ✓</span></div>
+   <div class="card"><p class="qtopic">${tag}${esc(t.group)} · ${esc(t.topic)}</p>
+   <p class="qtext">${esc(q.q)}</p><div id="opts">${renderOpts(q)}</div><div id="fb"></div></div>
+   <p class="hint" style="margin-top:12px">Answer with <kbd>A</kbd>–<kbd>E</kbd>, then rate how well you knew it: <kbd>1</kbd> Again · <kbd>2</kbd> Hard · <kbd>3</kbd> Good · <kbd>4</kbd> Easy.</p>`;
+  setActions(`<button class="btn ghost" onclick="endSrs()">End</button><div class="spacer"></div>`);
+}
+function srsAnswer(oi) {
+  const s = session; if (s.done) return; s.done = true;
+  const q = s.pool[s.i], t = T[q.t], ok = oi === q.a, now = Date.now(), cur = (store.srs || {})[q.id];
+  document.querySelectorAll('.opt').forEach(b => { b.disabled = true; const v = +b.dataset.oi; if (v === q.a) b.classList.add('correct'); else if (v === oi) b.classList.add('wrong'); });
+  store.ans[q.id] = { c: ok, t: now }; save();
+  if (ok) s.right++; else s.missed.push({ q, pick: oi });
+  const lab = { 1: 'Again', 2: 'Hard', 3: 'Good', 4: 'Easy' };
+  const btn = g => `<button class="btn ${g === 3 ? '' : 'ghost'} rate" onclick="srsRate(${g})">${lab[g]}<small>${fmtIvl(nextState(cur, g, now).due - now)}</small></button>`;
+  $('#fb').innerHTML = (ok ? `<div class="fb ok"><h4>Correct</h4><p>${esc(q.e)}</p></div>` : `<div class="fb bad"><h4>The answer is: ${esc(q.o[q.a])}</h4><p>${esc(q.e)}</p></div>
+     <div class="review"><h4>Quick review · ${esc(t.topic)}</h4><p>${esc(t.review)}</p><div class="src">Source: ${esc(t.src)}</div></div>`) + figsFor(t.id, true);
+  setActions(ok ? `${btn(1)}${btn(2)}${btn(3)}${btn(4)}` : `${btn(1)}<div class="spacer"></div>`);
+  $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function srsRate(g) {
+  const s = session; if (!s || !s.done) return;
+  const q = s.pool[s.i], now = Date.now(), cur = (store.srs = store.srs || {})[q.id], rec = dayRec();
+  if (!cur) rec.n++; else if (cur.st === 'r') rec.r++;
+  const nx = nextState(cur, g, now); store.srs[q.id] = nx;
+  if (nx.st === 'l') { const at = Math.min(s.pool.length, s.i + 1 + 4); s.pool.splice(at, 0, q); } // relearn later in this session
+  markStudied(); save(); s.seen++;
+  if (s.i + 1 < s.pool.length) { s.i++; showSrs(); window.scrollTo(0, 0); } else endSrs(true);
+}
+function markStudied() { const k = todayKey(); store.streak = store.streak || { last: '', n: 0, best: 0 }; const st = store.streak; if (st.last === k) return; const y = todayKey(Date.now() - DAY); st.n = st.last === y ? st.n + 1 : 1; st.best = Math.max(st.best || 0, st.n); st.last = k; }
+function endSrs(finished) {
+  const s = session; session = null; save(); scheduleReminders();
+  if (!s) return today();
+  $('#app').innerHTML = `<div class="card result"><div class="big">${s.seen}</div><p>cards studied · ${s.right} answered correctly${finished ? ' · <b>all done for now</b>' : ''}</p></div>
+   ${s.missed.length ? `<h2>Missed today</h2><ul class="missed">${s.missed.map(m => `<li><div>${esc(m.q.q)}</div><div class="a">${esc(m.q.o[m.q.a])}</div></li>`).join('')}</ul>` : ''}`;
+  setActions(`<button class="btn full" onclick="today()">Back to Today</button>`); window.scrollTo(0, 0);
+}
+function dailyTasks() {
+  const rec = dayRec(), c = srsCounts(), W = BANK.written || [], k = todayKey();
+  const seed = [...k].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) >>> 0, 7);
+  const tasks = [];
+  tasks.push({ id: 'rev', title: 'Review due cards', sub: c.due + c.learn ? `${c.due + c.learn} waiting` : (rec.r ? `${rec.r} reviewed` : 'Nothing due'), done: !(c.due + c.learn), act: 'startSrs()' });
+  tasks.push({ id: 'new', title: `Learn ${cfg().newPerDay} new cards`, sub: `${rec.n} of ${Math.min(cfg().newPerDay, rec.n + c.newLeft)} done`, done: c.newLeft === 0, act: 'startSrs()' });
+  const ts = topicsFor('both').filter(t => t.qs.length);
+  let weak = ts.map(t => { const s = tStats(t); return { t, sc: s.seen ? s.ok / s.seen : 2 }; }).filter(x => x.sc < 2).sort((a, b) => a.sc - b.sc)[0];
+  const tt = weak && weak.sc < 0.8 ? weak.t : ts[seed % ts.length];
+  tasks.push({ id: 'topic', title: 'Topic of the day', sub: tt.topic, done: !!rec.tasks.topic, act: `dayTask('topic');runStudy(['${tt.id}'])` });
+  if (store.subj === 'onc' && W.length) { const w = W[seed % W.length]; tasks.push({ id: 'essay', title: 'Essay of the day', sub: w.q.length > 90 ? w.q.slice(0, 88) + '…' : w.q, done: !!rec.tasks.essay, act: `dayTask('essay');openEssay('${w.id}')` }); }
+  const F = (BANK.figs || []).filter(f => f.topics.some(id => T[id] && T[id].subj === store.subj));
+  if (F.length) { const f = F[(seed >> 3) % F.length]; tasks.push({ id: 'fig', title: 'Algorithm of the day', sub: f.title, done: !!rec.tasks.fig, act: `dayTask('fig');showFig('${f.id}')` }); }
+  return tasks;
+}
+function dayTask(id) { dayRec().tasks[id] = 1; markStudied(); save(); }
+function openEssay(id) { written(); setTimeout(() => { const d = $('#wq-' + id); if (!d) return; d.closest('details').open = true; d.scrollIntoView({ block: 'center' }); }, 30); }
+function today() {
+  session = null; const c = srsCounts(), rec = dayRec(), st = store.streak || { n: 0, best: 0, last: '' }, cf = cfg();
+  const alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
+  const tasks = dailyTasks(), nd = tasks.filter(t => t.done).length;
+  const learned = Object.keys(store.srs || {}).filter(id => topicsFor('both').some(t => t.qs.some(q => q.id === id))).length;
+  // 7-day forecast
+  const fc = []; for (let i = 0; i < 7; i++) fc.push(0);
+  const eod = endOfDay(); deckTopics().forEach(t => t.qs.forEach(q => { const s = (store.srs || {})[q.id]; if (s && s.due > eod) { const d = Math.floor((s.due - eod) / DAY) + 1; if (d < 7) fc[d]++; } }));
+  fc[0] = c.due + c.learn; const mx = Math.max(1, ...fc);
+  $('#app').innerHTML = `<h1>Today</h1>
+   <p class="lead">${SUBJ[store.subj].name} · spaced repetition with the FSRS scheduler (the one Anki uses). Cards you know come back less often; cards you miss come back soon.</p>
+   <div class="stats">
+    <div class="stat"><b style="color:var(--brand-2)">${c.due + c.learn}</b><span>due today</span></div>
+    <div class="stat"><b style="color:var(--ok)">${c.newLeft}</b><span>new today</span></div>
+    <div class="stat"><b>${alive ? st.n : 0}🔥</b><span>day streak (best ${st.best || 0})</span></div>
+    <div class="stat"><b>${learned}</b><span>cards in rotation</span></div>
+   </div>
+   <button class="btn full" style="width:100%;margin:14px 0 4px" onclick="startSrs()" ${c.due + c.learn + c.newLeft ? '' : 'disabled'}>${c.due + c.learn + c.newLeft ? `Start · ${c.due + c.learn + c.newLeft} cards` : 'All caught up for today ✓'}</button>
+   <h2>Daily tasks <span class="count" style="font-family:var(--font);font-size:14px">${nd}/${tasks.length} done</span></h2>
+   <div class="card" style="padding:0">${tasks.map(t => `<button class="task ${t.done ? 'done' : ''}" onclick="${t.act}"><span class="tick">${t.done ? '✓' : ''}</span><span><b>${esc(t.title)}</b><br><span class="hint">${esc(t.sub)}</span></span></button>`).join('')}</div>
+   <h2>Next 7 days</h2>
+   <div class="fc">${fc.map((n, i) => `<div><i style="height:${Math.round(n / mx * 70) + 2}px"></i><b>${n}</b><span>${i ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(Date.now() + i * DAY).getDay()] : 'Today'}</span></div>`).join('')}</div>
+   <h2>Settings</h2>
+   <div class="card setg">
+    <label>New cards per day <select class="num" onchange="setCfg('newPerDay',+this.value)">${[5, 10, 15, 20, 30, 40, 60].map(v => `<option ${v === cf.newPerDay ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+    <label>Maximum reviews per day <select class="num" onchange="setCfg('maxRev',+this.value)">${[50, 100, 200, 400, 9999].map(v => `<option value="${v}" ${v === cf.maxRev ? 'selected' : ''}>${v === 9999 ? 'No limit' : v}</option>`).join('')}</select></label>
+    <label>Target recall <select class="num" onchange="setCfg('ret',+this.value)">${[0.85, 0.9, 0.95].map(v => `<option value="${v}" ${v === cf.ret ? 'selected' : ''}>${v * 100}%</option>`).join('')}</select></label>
+    <label>Cards come from <select class="num" onchange="setCfg('deck',this.value)"><option value="all" ${cf.deck === 'all' ? 'selected' : ''}>All ${SUBJ[store.subj].name} topics</option><option value="sel" ${cf.deck === 'sel' ? 'selected' : ''}>Topics I tick in Questions mode (${store.sel.length})</option></select></label>
+    ${IS_APP ? `<label>Daily reminder <span><input type="checkbox" ${cf.remindOn ? 'checked' : ''} onchange="setCfg('remindOn',this.checked)"> <input type="time" value="${cf.remind}" onchange="setCfg('remind',this.value)" class="num"></span></label>` : `<p class="hint" style="margin:6px 0 0">Daily reminders work in the PassOnc Android app.</p>`}
+   </div>
+   <p class="hint">New cards follow the topic order${store.subj === 'onc' ? ' (high-yield diseases first: ALL, AML, renal, neuroblastoma…)' : ''}, so you learn a disease section by section. Level: ${store.level === 'both' ? 'both' : store.level}. The day resets at 4 am.</p>`;
+  setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+}
+function setCfg(k, v) { cfg()[k] = v; save(); scheduleReminders(); today(); }
+
+/* ===== Android app bridge (Capacitor) ===== */
+const CAP = window.Capacitor, IS_APP = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
+async function scheduleReminders() {
+  if (!IS_APP || !CAP.Plugins.LocalNotifications) return;
+  const LN = CAP.Plugins.LocalNotifications, c = cfg();
+  try {
+    const p = await LN.checkPermissions(); if (p.display !== 'granted') { const r = await LN.requestPermissions(); if (r.display !== 'granted') return; }
+    const pend = await LN.getPending(); if (pend.notifications.length) await LN.cancel({ notifications: pend.notifications.map(n => ({ id: n.id })) });
+    if (!c.remindOn) return;
+    const [hh, mm] = (c.remind || '19:00').split(':').map(Number), list = [];
+    for (let i = 0; i < 14; i++) {
+      const at = new Date(); at.setDate(at.getDate() + i); at.setHours(hh, mm, 0, 0); if (at <= new Date()) continue;
+      let due = 0; Object.values(store.srs || {}).forEach(s => { if (s.due <= at.getTime() + 4 * 36e5) due++; });
+      const done = i === 0 && dayRec().r + dayRec().n > 0 && !srsCounts().due;
+      if (done) continue;
+      list.push({ id: 1000 + i, title: 'PassOnc · today\'s cards', body: due ? `${due} reviews due + ${c.newPerDay} new cards. Keep your streak going.` : `${c.newPerDay} new cards are waiting. Ten minutes is enough.`, schedule: { at, allowWhileIdle: true }, smallIcon: 'ic_stat_passonc' });
+    }
+    if (list.length) await LN.schedule({ notifications: list });
+  } catch (e) { console.log('reminder error', e); }
+}
+async function checkNotices() {
+  // announcements published in notices.json on the website appear in the app
+  try {
+    if (location.protocol === 'file:') return;
+    const base = IS_APP ? 'https://jojoboulos-dev.github.io/passonc/' : '';
+    const r = await fetch(base + 'notices.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return;
+    const N = await r.json(); store.seenN = store.seenN || [];
+    const fresh = (N.notices || []).filter(n => !store.seenN.includes(n.id));
+    if (!fresh.length) return;
+    fresh.forEach(n => store.seenN.push(n.id)); save();
+    if (IS_APP && CAP.Plugins.LocalNotifications) await CAP.Plugins.LocalNotifications.schedule({ notifications: fresh.map((n, i) => ({ id: 5000 + (Date.now() / 1000 | 0) % 1000 + i, title: n.title, body: n.body, smallIcon: 'ic_stat_passonc' })) });
+    else { const b = document.createElement('div'); b.className = 'notice'; b.innerHTML = fresh.map(n => `<b>${esc(n.title)}</b> ${esc(n.body)}`).join('<br>') + ' <button class="linkbtn" onclick="this.parentNode.remove()">Dismiss</button>'; document.body.prepend(b); }
+  } catch (e) {}
+}
+if (IS_APP) { document.addEventListener('resume', () => { checkNotices(); scheduleReminders(); }); if (CAP.Plugins.App) CAP.Plugins.App.addListener('appStateChange', s => { if (s.isActive) { checkNotices(); scheduleReminders(); } }); }
+
+/* ===== Diagrams and algorithms ===== */
+const FIG = {}; (BANK.figs || []).forEach(f => FIG[f.id] = f);
+function figHtml(f) { return `<figure class="fig"><figcaption><b>${esc(f.title)}</b></figcaption><div class="svgw">${f.svg}</div>${f.cap ? `<p class="hint">${esc(f.cap)}</p>` : ''}</figure>`; }
+function figsFor(tid, collapsed) {
+  const F = (BANK.figs || []).filter(f => f.topics.includes(tid)); if (!F.length) return '';
+  return collapsed ? `<details class="more figd"><summary>📊 ${F.length === 1 ? 'Diagram: ' + esc(F[0].title) : F.length + ' diagrams for this topic'}</summary>${F.map(figHtml).join('')}</details>` : F.map(figHtml).join('');
+}
+function showFig(id) {
+  const f = FIG[id]; session = null;
+  $('#app').innerHTML = `<h1 style="font-size:24px">${esc(f.title)}</h1>${figHtml(f)}
+   ${f.topics.length ? `<h2>Related topics</h2><div>${f.topics.filter(t => T[t]).map(t => `<button class="pill" style="border:0" onclick="runStudy(['${t}'])">${esc(T[t].topic)}</button>`).join('')}</div>` : ''}`;
+  setActions(`<button class="btn ghost" onclick="figList()">All diagrams</button><button class="btn full" onclick="today()">Today</button>`); window.scrollTo(0, 0);
+}
+function figList() {
+  session = null; const F = (BANK.figs || []); const by = {};
+  F.forEach(f => { const g = (T[f.topics[0]] || {}).group || 'Other'; (by[g] = by[g] || []).push(f); });
+  $('#app').innerHTML = `<h1>Algorithms &amp; diagrams</h1><p class="lead">${F.length} management algorithms, staging schemes and comparison charts drawn for PassOnc. Each also appears in study mode, in MCQ explanations and in the matching essay solutions.</p>
+   ${Object.entries(by).map(([g, fs]) => `<details class="group"><summary><span class="chev">▸</span>${esc(g)}<span class="count">${fs.length}</span></summary>${fs.map(f => `<div class="topic"><button class="linkbtn" style="font-size:15px;text-align:left" onclick="showFig('${f.id}')">${esc(f.title)}</button></div>`).join('')}</details>`).join('')}`;
+  setActions(`<button class="btn ghost full" onclick="home()">Home</button>`); window.scrollTo(0, 0);
+}
+
+document.addEventListener('keydown', e => {
+  if (session && session.srs) { const k = e.key.toUpperCase(), i = 'ABCDE'.indexOf(k); if (!session.done && i >= 0) answer(session.pool[session.i]._ord[i]); else if (session.done && '1234'.includes(e.key)) { const ok = document.querySelectorAll('.rate').length > 1; if (ok || e.key === '1') srsRate(+e.key); } return; }
+  if (!session || session.study) { if (session && session.study) { if (e.key === 'ArrowRight' || e.key === 'Enter') stepStudy(1); if (e.key === 'ArrowLeft') stepStudy(-1); if (e.key === ' ') { e.preventDefault(); revealStudy(); } } return; }
+  const k = e.key.toUpperCase(); const i = 'ABCDE'.indexOf(k);
+  if (i >= 0 && !session.done) { const q = session.pool[session.i]; answer(q._ord[i]); }
+  else if (e.key === 'Enter' && session.done) nextQ();
+});
+paintHeader();
+home();
+checkNotices(); scheduleReminders();
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !IS_APP) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
