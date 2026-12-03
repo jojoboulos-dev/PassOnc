@@ -1,0 +1,250 @@
+@F w-nhl-target
+F: ## Principles
+F: Paediatric NHL is highly curable with intensive chemotherapy (EFS above 85–90%), so targeted agents are judged on two things: improving high-risk and relapsed outcomes, and reducing late toxicity. Lanzkowsky notes that relapse carries a poor prognosis whatever the subtype, so the choice of front-line therapy is critical. Targets follow the biology: CD20 (mature B), CD30 (ALCL, PMBL, cHL), ALK fusion (ALCL), PD-L1 (9p24.1 in PMBL and cHL), CD19/CD22/CD79b (B-cell), and CD7/CD38 (T-cell).
+F: ## Anti-CD20 (rituximab)
+F: - Front line, combined with chemotherapy: Inter-B-NHL ritux 2010 added rituximab to LMB-96-type chemotherapy for high-risk mature B-NHL (BL, DLBCL; stage III with high LDH, stage IV, B-AL). It closed early for benefit: 3-year EFS 93.9% versus 82.3%. Now standard for intermediate and high-risk groups (Lanzkowsky). Its role in low-stage disease is unclear.
+F: - PMBL: DA-EPOCH-R.
+F: - PTLD: rituximab alone first (after reducing immunosuppression), then low-dose chemotherapy with rituximab (COG ANHL0221: cyclophosphamide and prednisone with rituximab).
+F: - Relapse: with ICE or DECC chemotherapy (R-ICE).
+F: - Toxicity: hypogammaglobulinaemia, infusion reactions, HBV reactivation, PML.
+F: ## Anti-CD30 (brentuximab vedotin)
+F: - An anti-CD30 antibody conjugated to MMAE (a microtubule-disrupting agent).
+F: - ALCL: front line with ALCL99 chemotherapy (ANHL12P1: 2-year EFS about 79%, low relapse). Single agent in relapse (response rates above 80%; durable remissions in some).
+F: - cHL (AHOD1331: front line with AVEPC in high-risk paediatric cHL; EFS 92% versus 82%) and relapsed cHL/PMBL.
+F: - Toxicity: peripheral neuropathy.
+F: ## ALK inhibitors
+F: - ALK-positive ALCL with t(2;5) NPM–ALK.
+F: - Crizotinib: front line with chemotherapy in the ANHL12P1 crizotinib arm (efficacy similar, with thromboembolism concerns). Monotherapy in relapse (ORR about 90%).
+F: - Second and third generation: alectinib, brigatinib, ceritinib, lorlatinib. Used for CNS disease, crizotinib failure, and long-term maintenance with no defined stopping point. Relapse often follows discontinuation.
+F: - Also used in ALK-positive IMT, ALK-positive large B-cell lymphoma, and neuroblastoma.
+F: ## Immune checkpoint inhibitors
+F: - Nivolumab and pembrolizumab (anti-PD-1) for relapsed cHL and PMBL (9p24.1 PD-L1/PD-L2 amplification), usually as single agents or with brentuximab in second line.
+F: - Relapsed ALCL (case series show responses). Lanzkowsky mentions immunomodulatory agents including checkpoint inhibitors.
+F: ## CD19/CD22/CD79b and T-cell-engaging therapies
+F: - CD19 CAR-T: tisagenlecleucel, axicabtagene ciloleucel, lisocabtagene for relapsed or refractory DLBCL and PMBL in adolescents and young adults, and in trials for BL. Lanzkowsky said their role in CD19-positive NHL was unclear.
+F: - Blinatumomab (CD19×CD3): in trials for relapsed mature B-NHL and B-LBL.
+F: - CD20×CD3 bispecifics (glofitamab, epcoritamab, odronextamab, mosunetuzumab): adult approvals, early paediatric trials.
+F: - ADCs: polatuzumab vedotin (anti-CD79b; Pola-R-CHP in adult DLBCL), inotuzumab (CD22), loncastuximab tesirine (CD19).
+F: ## T-cell lymphoblastic lymphoma
+F: - Nelarabine for relapse (Lanzkowsky: specifically effective in T-LL; neurotoxicity).
+F: - Daratumumab (CD38) and bortezomib (AALL07P1) with chemotherapy at relapse.
+F: - CD7 CAR-T (trials, China).
+F: - Venetoclax plus navitoclax for relapsed T-ALL/LBL.
+F: ## Others
+F: - BTK inhibitors (ibrutinib; trials in mature B-NHL, cGVHD).
+F: - EBV-specific cytotoxic T cells (tabelecleucel; EU 2022) for rituximab-refractory EBV-positive PTLD.
+F: - Vinblastine as a single agent for relapsed ALCL (not targeted, but highly active).
+F: ## Alone or in combination
+F: - Front line: combinations (rituximab with LMB; brentuximab or crizotinib with ALCL99).
+F: - Relapse: single agents can bridge to HSCT (brentuximab, crizotinib, checkpoint inhibitors), or ADC with chemotherapy, then consolidation with autologous HSCT (ALCL, DLBCL) or allogeneic HSCT. Chemoresistant disease is unlikely to be cured by autologous HSCT (Lanzkowsky).
+@F w-pmbcl
+F: ## Definition
+F: Primary mediastinal large B-cell lymphoma (PMBL) is a distinct mature B-cell lymphoma arising from thymic B cells. It accounts for about 2% of paediatric NHL, mostly adolescents with a female predominance. Its biology overlaps with nodular-sclerosis cHL (9p24.1 amplification with PD-L1/PD-L2 overexpression; JAK–STAT and NF-κB activation; REL gain). Lanzkowsky stresses that it does worse on regimens that succeed for other mature B-cell lymphomas (FAB/LMB-96 EFS about 66%), so it needs specific therapy.
+F: ## Clinical presentation
+F: - Rapidly growing, bulky anterior mediastinal mass (often over 10 cm).
+F: - Cough, dyspnoea, orthopnoea, chest pain.
+F: - SVC syndrome (facial swelling, venous distension).
+F: - Pleural and pericardial effusions (tamponade risk).
+F: - Invasion of the lung, chest wall and pericardium.
+F: - B symptoms in some; LDH raised.
+F: - Marrow and CNS involvement are rare. Extrathoracic relapse can involve the kidneys, adrenals, liver and CNS.
+F: ## Initial approach: the airway first
+F: - Assess anaesthetic risk before any procedure: orthopnoea, stridor, CT tracheal cross-sectional area (under 50% of expected is high risk), peak expiratory flow (under 50% predicted), echocardiogram (pericardial effusion, great-vessel compression), SVC obstruction.
+F: - Avoid general anaesthesia and supine positioning in high-risk patients. Obtain a diagnosis by the least invasive route: pleural or pericardial fluid (cytology and flow), peripheral node biopsy, or CT/US-guided core biopsy under local anaesthesia or light sedation, sitting up.
+F: - If no diagnosis can be obtained safely: empirical steroids (or low-dose RT), then biopsy within 24–72 hours. Steroids can obscure the diagnosis, especially T-LBL.
+F: - Treat SVC syndrome, tumour lysis risk and effusions (drainage).
+F: ## Pathology and differential diagnosis
+F: - Core biopsy, not FNA: sclerosis and fibrosis need tissue architecture.
+F: - Medium-to-large B cells with compartmentalising fibrosis.
+F: - Immunophenotype: CD19, CD20, CD79a, PAX5 positive; CD23 positive; CD30 often weak or heterogeneous; MUM1 and CD200 positive; MAL positive; PD-L1/PD-L2 positive; surface Ig usually absent; CD15 negative.
+F: - Differential: nodular-sclerosis cHL (CD15/CD30 strong, CD20 weak, Reed–Sternberg cells), mediastinal grey-zone lymphoma, T-LBL (TdT, CD3), DLBCL NOS, thymoma, mediastinal germ cell tumour (AFP, β-hCG), and Burkitt lymphoma.
+F: ## Staging
+F: - PET-CT (baseline for response, Deauville), CT chest/neck/abdomen.
+F: - Marrow if indicated (rarely involved; PET can replace it).
+F: - CSF in high-risk features.
+F: - LDH, uric acid, renal function, echocardiogram before anthracycline, fertility preservation.
+F: - Stage by St Jude/IPNHLSS (most are stage III).
+F: ## Treatment
+F: - DA-EPOCH-R (dose-adjusted etoposide, prednisone, vincristine, cyclophosphamide, doxorubicin, rituximab) for 6 cycles, without mediastinal RT. In adults, EFS 93% and OS 97% (NCI 2013). In children (Inter-B-NHL ritux 2010 PMBL arm), EFS about 70% at 4 years. It exposes patients to high cumulative anthracycline doses (by continuous infusion).
+F: - R-CHOP-14/21 (adults) with or without consolidative mediastinal RT. Lanzkowsky notes that a randomised R-CHOP versus DA-EPOCH-R trial (CALGB 50303, few PMBL patients) showed no difference but more toxicity with DA-EPOCH-R. Best therapy remains controversial; in young patients, weigh anthracycline cardiotoxicity against mediastinal RT (breast cancer, cardiac disease).
+F: - Response assessment: end-of-treatment PET-CT. Deauville 1–3 means observe, with no RT. Deauville 4–5 needs biopsy before RT or salvage, because false positives (thymic rebound, fibrosis) are common.
+F: - Supportive care: TLS prophylaxis, G-CSF, PCP prophylaxis, cardioprotection (dexrazoxane where used).
+F: ## Relapsed or refractory disease
+F: - Most relapses occur within 12–18 months.
+F: - Options: anti-PD-1 (pembrolizumab, FDA-approved for PMBL; ORR about 45% in KEYNOTE-170), nivolumab with brentuximab (CheckMate 436), CD19 CAR-T (axicabtagene ciloleucel), and salvage chemoimmunotherapy (R-ICE, R-DHAP, R-GDP) followed by high-dose chemotherapy and autologous HSCT for chemosensitive disease. Allogeneic HSCT is used selectively.
+F: - Chemoresistant disease has a poor outcome.
+F: ## Late effects
+F: Anthracycline cardiomyopathy, breast cancer and coronary disease after mediastinal RT, secondary leukaemia (etoposide), infertility (cyclophosphamide), hypogammaglobulinaemia (rituximab).
+@F w-nb-risk
+F: ## Background
+F: Neuroblastoma is the commonest extracranial solid tumour of childhood (6% of childhood cancers) and the commonest malignancy in infants (10 per million live births). Half are diagnosed under 2 years and 90% under 10. Behaviour ranges from spontaneous regression (in situ neuroblastoma is found in 1 in 259 infant autopsies, 400 times the clinical incidence) to lethal metastatic disease. Risk stratification sets therapy intensity, from observation to multimodal therapy. INRG (2009) uses pre-treatment factors to define very low, low, intermediate and high risk; COG uses a parallel schema.
+F: ## Determinants of risk
+F: - INRG stage (INRGSS, imaging-based, before surgery):
+F: - L1: localised, no image-defined risk factors (IDRFs), confined to one compartment.
+F: - L2: locoregional with one or more IDRFs (vascular encasement, e.g. carotid, SMA, coeliac, renal pedicle; airway or tracheal compression; skull base; costovertebral junction T9–T12; dumbbell tumour with intraspinal extension; infiltration of adjacent organs).
+F: - M: distant metastases (except MS).
+F: - MS: under 18 months, with metastases confined to skin, liver and/or marrow (under 10% tumour cells; MIBG-negative bone).
+F: - INSS (surgical, historical; stages 1, 2A, 2B, 3, 4, 4S) is still used to interpret older trials.
+F: - Age: 18 months is the cut-off. Lanzkowsky notes age is a continuous variable, with 18 months a practical threshold. Children aged 12–18 months with stage 4 non-amplified tumours with favourable features are no longer high risk.
+F: - Histology (INPC/Shimada): favourable versus unfavourable, based on age, Schwannian stroma, grade of differentiation and MKI. Ganglioneuroma and GNB intermixed are favourable; GNB nodular depends on the nodule.
+F: - MYCN amplification: found in about 20% of primary tumours overall, and 40% of advanced disease. It marks high risk in any stage except resected L1, even with otherwise favourable features.
+F: - Segmental chromosomal aberrations (SCA): 11q LOH, 1p LOH, and 17q gain are unfavourable. Numeric-only changes are favourable.
+F: - DNA ploidy: hyperdiploid (DNA index above 1) is favourable in infants; diploid is unfavourable in children under 18 months.
+F: - Also prognostic: ALK mutations (familial with PHOX2B; somatic 8–10%; targetable), TERT rearrangement, ATRX loss (adolescents, indolent), and catecholamine/LDH/ferritin levels.
+F: - Response is also prognostic: the quality of remission at end of induction predicts survival. Catecholamines are no longer used for response assessment.
+F: ## Risk groups (COG/INRG summary)
+F: - Very low or low risk: L1 non-amplified (any age); L2 under 18 months with favourable biology; MS under 12 months with favourable biology; perinatal small adrenal masses. Survival above 95%.
+F: - Intermediate risk:
+F: - L2 18 months or older, favourable histology, non-amplified.
+F: - M under 12 months (and toddlers 12–18 months) with all favourable features (non-amplified, favourable histology, hyperdiploid).
+F: - MS with unfavourable histology or diploidy but non-amplified.
+F: - L2 under 18 months with unfavourable features.
+F: - High risk:
+F: - Any MYCN-amplified tumour (L2, M or MS) except resected L1.
+F: - M 18 months or older.
+F: - Toddlers 12–18 months with any unfavourable feature.
+F: - COG also classes L2/INSS 3 over 18 months with unfavourable histology as high risk; European schemas differ (OS under 80% versus over 95% for younger children).
+F: ## Tailored treatment
+F: ### Low risk
+F: - Surgery alone for L1 (CCG3881, P9641). Survival above 95% even with residual disease; chemotherapy only for symptoms or for progression that can't be resected.
+F: - Observation for small adrenal masses under 6 months (ANBL00P2: volume under 16 mL; 81% avoided surgery; EFS 97%).
+F: - MS: supportive care; chemotherapy or low-dose liver RT only for organ compromise.
+F: - Avoid surgery that risks vital organs; give chemotherapy first.
+F: ### Intermediate risk
+F: - Moderate-intensity chemotherapy: carboplatin, etoposide, cyclophosphamide, doxorubicin (Lanzkowsky Table 23.9).
+F: - Number of cycles (2, 4 or 8) is set by biology and response (ANBL0531). The endpoint is at least 50% reduction in primary tumour volume (PR); complete resolution isn't needed. Tumours with SCA (1p/11q LOH) receive 8 cycles.
+F: - Best safe resection after chemotherapy; residual tumour doesn't affect outcome if more than 50% reduction is achieved.
+F: - RT only for life-threatening symptoms or progression.
+F: - German trials (NB95-S, NB97) and INES 99.1 show regression of localised infant tumours without chemotherapy.
+F: - Outcome: OS above 95%.
+F: ### High risk
+F: Five phases.
+F: - Induction: dose-intensive multi-agent chemotherapy, 5–6 cycles (COG: cyclophosphamide/topotecan ×2, cisplatin/etoposide, cyclophosphamide/doxorubicin/vincristine; SIOPEN rapid COJEC; GPOH N5/N6). PBSC harvest after 2 cycles (COG) or after marrow clearance (Europe); no purging (A3973). Resection of the primary after cycle 5. Just under 10% progress during induction.
+F: - Consolidation: myeloablative chemotherapy with autologous rescue. COG tandem: thiotepa/cyclophosphamide then CEM (ANBL0532: 3-year EFS 61.6% versus 48.4% single). SIOPEN: busulfan/melphalan superior to CEM (HR-NBL1). TBI was abandoned because of late effects.
+F: - Radiotherapy: 21.6 Gy to the primary tumour bed and residual MIBG-avid metastases, regardless of resection extent (a boost for gross residual didn't reduce local failure in ANBL0532).
+F: - Post-consolidation (maintenance): anti-GD2 dinutuximab (ch14.18) with GM-CSF and isotretinoin (ANBL0032: 2-year EFS 66% versus 46%). IL-2 was dropped (no benefit, more toxicity: HR-NBL1). Isotretinoin is 160 mg/m²/day for 14 days per 28-day cycle, 6 cycles. Toxicities: neuropathic pain, capillary leak, fever, anaphylaxis, hypotension.
+F: - New approaches: ¹³¹I-MIBG in induction (ANBL1531), ALK inhibitor lorlatinib for ALK-mutated tumours, anti-GD2 during induction (naxitamab, chemoimmunotherapy), and DFMO (eflornithine) maintenance (FDA 2023) to reduce relapse.
+F: - Surveillance (Table 23.12): MIBG, imaging, marrow and catecholamines. Most relapses occur within 2 years, in bone and marrow; primary-site relapse in 10–15%; CNS rare.
+F: - Outcome: long-term survival just over 50% (60–65% with modern therapy).
+F: - Late effects: hearing loss (cisplatin), renal dysfunction, endocrine (thyroid after MIBG), infertility, growth, second cancers, cardiotoxicity.
+@F w-nb-low
+F: ## Who is low risk?
+F: Low-risk neuroblastoma is defined by INRG/COG on pre-treatment stage, age and biology. It makes up about 40–50% of newly diagnosed patients:
+F: - INRG L1 (no IDRFs) or INSS 1, MYCN non-amplified, any age and any histology.
+F: - INSS 2A/2B with more than 50% resection, non-amplified.
+F: - L2 under 18 months with favourable histology, non-amplified, no SCA (some protocols treat as low-intermediate).
+F: - MS (4S) under 12 months, non-amplified, favourable histology, hyperdiploid, without symptoms of organ compromise.
+F: - INRG very low risk: L1 or MS with favourable biology; GN and GNB intermixed.
+F: - Perinatal or neonatal small adrenal masses (under 6 months; solid under 3.1 cm, cystic under 5 cm, volume under 16 mL).
+F: Features that move a patient up: MYCN amplification, 11q/1p LOH (SCA), unfavourable histology, diploidy in MS.
+F: ## Management
+F: - L1/INSS 1–2: resection is the mainstay (CCG3881 and COG P9641). OS above 95%, even with microscopic or small gross residual disease. No chemotherapy unless there are life-threatening symptoms (cord compression, respiratory or renal compromise) or recurrence/progression that can't be resected.
+F: - Chemotherapy is also used if less than 50% is resected at diagnosis, or when surgery would damage vital structures (2–4 cycles of carboplatin/etoposide/cyclophosphamide/doxorubicin).
+F: - Small adrenal masses in infants under 6 months: expectant observation with serial ultrasound and urine VMA/HVA (COG ANBL00P2). Most regress, and over 80% avoided surgery (EFS 97%, OS 100%). Surgery only if there's growth or rising catecholamines.
+F: - MS without symptoms: observation and supportive care; most regress spontaneously over months (EFS above 85%, OS above 90%). Biopsy (primary or skin/liver) for biology, avoiding it in fragile infants. Resecting the primary isn't usually required.
+F: - Symptomatic MS: rapidly progressive hepatomegaly causing respiratory compromise, IVC compression, renal failure, coagulopathy or abdominal compartment syndrome (assessed by the Hsu or COG ANBL1232 score). Give intermediate-risk chemotherapy (carboplatin/etoposide or cyclophosphamide; start empirically if biopsy is unsafe), stopping once stable. In rare dire cases: low-dose liver RT (1.5 Gy ×2–3 to the anterior two-thirds of the liver) and surgical silo for abdominal compartment syndrome.
+F: - Avoid RT (vertebral damage, scoliosis); chemotherapy is the first intervention for cord compression in non-high-risk disease.
+F: - Locoregional recurrence: repeat resection or chemotherapy, chosen by site and prior therapy. These patients are often still curable.
+F: ## Outcome
+F: OS above 95% (MS: EFS above 85%). The aim is to minimise treatment and late effects. Follow-up: ultrasound/MRI and catecholamines.
+@F w-nb-ms
+F: ## Definitions
+F: - Stage M: distant metastases (bone, distant nodes, marrow, CNS, lung, etc.) at any age.
+F: - Stage MS (INSS 4S): under 18 months (INSS 4S: under 12 months), with an L1 or L2 primary and metastases limited to skin, liver and/or marrow. Marrow must have under 10% tumour cells, and MIBG must be negative in bone and marrow. Typically young infants with massive hepatomegaly ("Pepper syndrome") or blue subcutaneous nodules ("blueberry muffin", Hutchinson-type is M).
+F: - Biology of MS: usually non-amplified, hyperdiploid, favourable histology; capable of spontaneous regression.
+F: ## Stage MS management
+F: - Most need no immediate therapy: observation and supportive care. Spontaneous regression is common, with EFS above 85% and OS above 90%.
+F: - Biopsy for biology (MYCN, ploidy, histology, SCA), but avoid surgical biopsy in very young infants with respiratory compromise; give empirical chemotherapy instead.
+F: - Resection of the primary isn't needed.
+F: - Indications for treatment (symptom scoring, Hsu/COG ANBL1232): respiratory compromise from hepatomegaly, IVC/renal compression with oliguria, coagulopathy (DIC), hepatic dysfunction, GI compromise, or poor clinical condition, especially under 2 months (high mortality from rapid hepatomegaly).
+F: - Treatment: low-dose intermediate-risk chemotherapy (carboplatin/etoposide, cyclophosphamide/doxorubicin, or cyclophosphamide alone), stopped once the condition improves. Emergent low-dose liver RT (1.5 Gy ×2–3, or 4.5 Gy total) for dire cases. Surgical silo for abdominal compartment syndrome. Ventilation and dialysis as needed.
+F: - Unfavourable biology:
+F: - Non-amplified but unfavourable histology or diploid: intermediate risk (8 cycles).
+F: - MYCN-amplified: high risk, treated with full high-risk therapy.
+F: ## Stage M management
+F: - 18 months or older: always high risk, with multimodal therapy:
+F: - Induction chemotherapy (5–6 cycles).
+F: - Surgery of the primary.
+F: - Tandem or single myeloablative ASCT.
+F: - RT 21.6 Gy to the primary and residual MIBG-avid sites.
+F: - Anti-GD2 (dinutuximab) with GM-CSF and isotretinoin; DFMO maintenance.
+F: - EFS about 50–60%.
+F: - Under 12 months, non-amplified with favourable features: intermediate risk (4–8 cycles chemotherapy, best safe surgery). OS above 90%.
+F: - 12–18 months, non-amplified with all favourable features (favourable histology, hyperdiploid): intermediate risk (ANBL0531 toddler cohort, 8 cycles aiming for VGPR). With any unfavourable feature: high risk.
+F: - MYCN-amplified at any age: high risk.
+F: ## Key differences
+F: - Prognosis: MS is excellent (above 90%); M at 18 months or older is about 50%.
+F: - Intent: MS gets minimal, symptom-directed therapy; M (high risk) gets maximal multimodal therapy.
+F: - Surgery: not needed in MS; resection of the primary in M.
+F: - Metastatic pattern: MS is limited to skin, liver and marrow (under 10%) with no bone or cortical disease; M includes bone and cortical sites.
+F: - Main threat: in MS, death from hepatomegaly or coagulopathy in young infants; in M, relapse.
+@F w-oms
+F: ## Definition and epidemiology
+F: Opsoclonus-myoclonus-ataxia syndrome (OMAS, "dancing eyes, dancing feet", Kinsbourne syndrome) is a paraneoplastic, immune-mediated neurological syndrome. It occurs in 2–3% of neuroblastomas, and about 50% of children with OMAS have an underlying neuroblastic tumour (neuroblastoma, GNB). It peaks at 1–2 years. Other causes are post-infectious (EBV, enteroviruses, mycoplasma) and idiopathic.
+F: ## Pathogenesis
+F: Antibodies (serum and CSF IgG and IgM) bind cerebellar Purkinje cells and central and peripheral axons. CSF shows B-cell expansion and oligoclonal bands. The tumours have dense lymphocytic infiltrates with lymphoid follicles (Lanzkowsky), which reflects an antitumour immune response and explains the favourable tumour biology.
+F: ## Clinical features
+F: - Opsoclonus: rapid, involuntary, chaotic, conjugate multidirectional saccades in all directions of gaze, persisting in sleep.
+F: - Myoclonus: frequent, irregular jerks of the limbs, trunk and eyelids.
+F: - Ataxia: truncal ataxia and refusal to walk or sit, with loss of motor milestones.
+F: - Behaviour: marked irritability, rage, sleep disturbance, speech regression, drooling.
+F: - Often misdiagnosed as acute cerebellar ataxia.
+F: ## Diagnosis
+F: - Look for a tumour in every child: MRI or CT of chest, abdomen and pelvis (the tumour is often small, in the thorax or abdomen); ¹²³I-MIBG (may be negative because tumours are small and differentiated); urine VMA/HVA (often normal). Repeat the search if the initial work-up is negative.
+F: - CSF: B-cell markers (CD19 flow) and oligoclonal bands.
+F: - Brain MRI is normal.
+F: - Rating scales: Mitchell–Pike OMAS score to monitor response.
+F: ## Management
+F: - Tumour: resection of the tumour. Chemotherapy only as indicated by the tumour's risk group (mostly low risk). Tumour removal alone rarely cures the neurological syndrome.
+F: - Immunotherapy, early and sustained:
+F: - First line: corticosteroids (high-dose dexamethasone pulses or prednisone) or ACTH, plus IVIG (monthly). ANBL00P3 showed IVIG added to prednisone and risk-adapted chemotherapy improved response.
+F: - Rituximab for refractory or relapsing cases, increasingly used early (Lanzkowsky: widely used, data not definitive).
+F: - Cyclophosphamide (with tumour chemotherapy) for refractory cases; also mycophenolate, plasma exchange.
+F: - Taper slowly over 1–2 years; relapses come with infections and tapering.
+F: - Supportive: physiotherapy, speech and behavioural therapy, sleep management (trazodone, melatonin).
+F: ## Prognosis
+F: - Cancer survival is excellent (above 95%): tumours are usually low stage with favourable biology.
+F: - Neurological outcome is the problem: long-term deficits in 70–80% (cognitive, motor, language, behavioural, ADHD). Worse with delayed or inadequate treatment and a relapsing course. Early aggressive multimodal immunotherapy may lessen these deficits.
+@F w-nb-path
+F: ## Background
+F: Neuroblastic tumours are small round blue cell tumours derived from neural crest sympathoadrenal precursors. They are classified by the International Neuroblastoma Pathology Classification (INPC), a modified Shimada system. Tissue must be adequate for histology and biology (MYCN, ploidy, SCA, ALK), and biopsy of accessible tumour is strongly encouraged even when marrow plus catecholamines are diagnostic (Lanzkowsky).
+F: ## INPC categories
+F: - Neuroblastoma (Schwannian stroma-poor, under 50% stroma):
+F: - Undifferentiated: no neuropil, needs IHC (PHOX2B, synaptophysin) or molecular tests.
+F: - Poorly differentiated: neuropil present, under 5% differentiating neuroblasts.
+F: - Differentiating: 5% or more differentiating neuroblasts.
+F: - Ganglioneuroblastoma, intermixed (Schwannian stroma-rich, over 50% stroma): favourable.
+F: - Ganglioneuroma (stroma-dominant), maturing or mature: benign; surgery or observation.
+F: - Ganglioneuroblastoma, nodular (composite): stroma-rich or dominant with one or more stroma-poor neuroblastoma nodules. Favourable or unfavourable depending on the nodule's grade and MKI.
+F: ## Mitosis–karyorrhexis index (MKI)
+F: Per 5,000 cells: low under 100 (under 2%), intermediate 100–200 (2–4%), high over 200 (over 4%).
+F: ## Favourable versus unfavourable histology (age-linked)
+F: - Under 18 months: favourable if poorly differentiated or differentiating with low or intermediate MKI. Unfavourable if undifferentiated, or high MKI.
+F: - 18 months to 5 years: favourable only if differentiating with low MKI. Unfavourable if undifferentiated, poorly differentiated, or intermediate/high MKI.
+F: - 5 years or older: neuroblastoma is always unfavourable.
+F: - GNB intermixed and GN are always favourable.
+F: Ancillary: MYCN amplification (FISH; over 4-fold, or more than 10 copies), 1p/11q LOH, 17q gain, ploidy, ALK mutation, MYC/MYCN protein expression (unfavourable).
+F: ## INRG staging (pre-treatment imaging)
+F: - L1: localised, no IDRF.
+F: - L2: locoregional with one or more IDRFs.
+F: - M: distant metastases.
+F: - MS: under 18 months, metastases to skin, liver and marrow (under 10%), MIBG-negative bone and marrow.
+F: ## Intermediate-risk neuroblastoma (COG, INRG-aligned)
+F: All are MYCN non-amplified.
+F: - L2 under 18 months (any histology or ploidy).
+F: - L2 18 months or older with favourable histology.
+F: - M under 12 months (and selected 12–18 months) with favourable features.
+F: - MS with unfavourable histology and/or diploidy.
+F: - INSS 2A/2B with under 50% resection.
+F: - SCA (11q/1p LOH) increases treatment within this group.
+F: - In INRG terms, intermediate risk includes L2 (aged 18 months or older, GN/GNB nodular or differentiating NB, non-amplified, 11q normal) and M under 18 months (non-amplified, hyperdiploid) depending on 11q and histology.
+F: ## Treatment of intermediate risk
+F: - Response- and biology-based chemotherapy (COG ANBL0531): cycles of carboplatin/etoposide, carboplatin/cyclophosphamide/doxorubicin, cyclophosphamide/etoposide.
+F: - 2 cycles: favourable biology with good response.
+F: - 4 cycles: unfavourable histology, or less than PR after 2.
+F: - 8 cycles: SCA (1p/11q LOH), or toddlers aiming for VGPR.
+F: - The endpoint is PR (at least 50% reduction in primary volume); complete resection isn't required.
+F: - Best safe resection after chemotherapy (about 90% or more resection adequate; avoid organ loss).
+F: - RT only for symptomatic or progressive disease despite chemotherapy and surgery.
+F: - Outcome: 3-year OS above 95% (ANBL0531). German data show localised infant tumours can regress without therapy.
+F: - Local recurrence: re-resection or chemotherapy.
