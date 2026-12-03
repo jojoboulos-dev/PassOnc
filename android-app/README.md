@@ -22,3 +22,4 @@ Add an entry with a new `id` to `notices.json` and push:
 {"id":"2027-01-exam","title":"Mock exam on Friday","body":"40 MCQs on leukaemia, 7 pm."}
 ```
 True server push (Firebase Cloud Messaging) can be added later; it needs a Firebase project and its `google-services.json`.
+
