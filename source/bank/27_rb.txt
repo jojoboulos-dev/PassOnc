@@ -48,6 +48,71 @@ Q: What is the median age at diagnosis of retinoblastoma?
 - 7 years
 E: Median age at diagnosis is 2 years; two-thirds are diagnosed by age 2 in the US.
 
+
+Q: Retinoblastoma incidence is approximately:
+* 1 in 15,000–20,000 live births
+- 1 in 1,000
+- 1 in 500,000
+- 1 in 100
+- 1 in 5 million
+E: About 8,000 new cases occur worldwide each year.
+Q: What proportion of retinoblastoma is bilateral?
+* About 25–30%
+- About 5%
+- About 60%
+- About 90%
+- About 10%
+E: Unilateral disease is about two-thirds to three-quarters.
+Q: Median age at diagnosis of bilateral RB is about:
+* 12 months
+- 3 years
+- 5 years
+- 6 months exactly in all
+- 8 years
+E: Unilateral RB presents later (~24 months).
+Q: Survival from retinoblastoma in high-income countries is:
+* Over 95%
+- About 50%
+- About 30%
+- About 70%
+- About 10%
+E: In low-income countries survival may be under 40% due to late presentation.
+Q: Which global factor most affects retinoblastoma outcome?
+* Delay in diagnosis leading to extraocular disease
+- Tumour genetics
+- Sex
+- Laterality
+- Blood group
+E: Awareness of leukocoria saves lives.
+Q: Retinoblastoma rarely presents after age:
+* 5 years
+- 1 year
+- 2 years
+- 15 years
+- 6 months
+E: Older children more often present with advanced unilateral disease.
+Q: Is there a sex or racial predilection for retinoblastoma?
+* No consistent predilection
+- Strong male predominance
+- Female predominance
+- Only Asian children
+- Only Caucasian children
+E: Incidence is similar worldwide.
+Q: Parental age associated with new germline RB1 mutations is:
+* Advanced paternal age
+- Young maternal age
+- Advanced maternal age only
+- No association
+- Young paternal age
+E: Most de novo germline mutations arise on the paternal allele.
+Q: Strabismus as a presenting sign of retinoblastoma reflects:
+* Macular involvement causing loss of central vision
+- Orbital invasion
+- CNS metastasis
+- Cataract
+- Glaucoma
+E: Strabismus is the second commonest sign after leukocoria.
+
 @T rb-genetics | Retinoblastoma | Genetics of retinoblastoma (RB1 and two-hit hypothesis) | easy | Lanzkowsky ch. 27
 R: RB results from biallelic loss of RB1 on chromosome 13q14 — the first tumour suppressor gene cloned (27 exons, 183 kb, encodes p110, 928 aa). pRB regulates the G1/S transition through E2F1, HDAC1 and cyclin-dependent kinases; its phosphorylation releases E2F. Knudson's two-hit hypothesis: the first hit may be germline or somatic, the second is always somatic. There are no mutation hot spots (>1750 mutations). In de novo heritable cases the paternal allele is affected in ~90%. A small group without RB1 mutation shows MYCN amplification (aggressive, median age 4 months). Inheritance is autosomal dominant with ~95% penetrance. Four genetic presentations in order of frequency: nonheritable (unilateral), sporadic heritable (de novo germline, usually bilateral), familial, mosaic. Testing compares tumour vs blood; aqueous humour cell-free DNA can serve as a liquid biopsy (6p gain is prognostic).
 N: RB1 on 13q14 encodes pRB, which binds E2F to block G1→S transition; Knudson two-hit hypothesis (1971): heritable — first hit germline, second somatic (earlier, bilateral, multifocal); non-heritable — both hits somatic in one retinal cell (later, unilateral, unifocal).
@@ -128,6 +193,43 @@ Q: Which noninvasive sample has been used as a surrogate "liquid biopsy" for ret
 - Saliva
 E: cfDNA from the anterior chamber (aqueous humour) allows somatic RB1 analysis; chromosome 6p gain was an early prognostic correlate.
 
+
+Q: Children with germline RB1 mutation develop tumours in:
+* About 90% (high penetrance), often multifocal and bilateral
+- 10%
+- 50%
+- 100% always
+- 0%
+E: Low-penetrance families have mutations with residual function.
+Q: Offspring of a survivor of heritable retinoblastoma have a risk of inheriting the mutation of:
+* 50%
+- 5%
+- 25%
+- 100%
+- 1%
+E: Autosomal dominant inheritance with ~90% penetrance.
+Q: Offspring of a survivor of unilateral retinoblastoma with no germline mutation found (in blood and with tumour mutations identified) have risk of:
+* Near population risk (<1%)
+- 50%
+- 25%
+- 10%
+- 100%
+E: Testing the tumour first identifies mutations to look for in blood.
+Q: Preimplantation genetic diagnosis may be offered to:
+* Carriers of germline RB1 mutations
+- All parents
+- Only parents of unilateral cases
+- Only mosaic patients
+- Nobody
+E: PGD avoids transmission.
+Q: Low-penetrance RB1 mutations are typically:
+* Missense or promoter mutations with partial function
+- Large deletions
+- Nonsense mutations
+- Frameshift mutations
+- MYCN amplifications
+E: Families show unilateral tumours, retinomas and unaffected carriers.
+
 @T rb-13q-smn | Retinoblastoma | 13q deletion syndrome and second malignancies in retinoblastoma | easy | Lanzkowsky ch. 27
 R: 13q deletion syndrome (deletion including 13q14) predisposes to RB, usually unilateral, with microcephaly, high broad forehead, bulbous nose tip, low-set ears, hypertelorism, micrognathia and developmental delay; refer neonates for serial eye screening. Heritable RB carries lifelong risk of second malignant neoplasms (SMN): osteosarcoma most common, then soft-tissue sarcomas and melanoma; also bladder, breast, lung cancer and leukaemia. External beam RT triples SMN risk; ~60% of SMNs arise in the RT field. After surviving an SMN, risk of another is ~2%/year. Counsel to avoid smoking and use sunscreen; whole-body MRI has not proven useful. Plaque brachytherapy does not increase SMN risk.
 N: 13q deletion syndrome (~5–6% of RB): developmental delay, microcephaly, broad nasal bridge, hypertelorism, ear anomalies, thumb hypoplasia/syndactyly, hypotonia, cardiac/genital defects; large deletions may reduce RB risk (MED4 co-deletion).
@@ -178,6 +280,71 @@ Q: Which SMN screening strategy is recommended for heritable RB survivors per La
 - Annual bone scan
 - Six-monthly CT chest
 E: Whole-body MRI has not proven useful; counsel on smoking avoidance and sunscreen, and evaluate symptoms promptly.
+
+
+Q: 13q deletion syndrome includes:
+* Developmental delay, dysmorphic features and retinoblastoma
+- Aniridia
+- Hemihypertrophy
+- Café-au-lait spots
+- Polycythaemia
+E: Large deletions including RB1 give characteristic features.
+Q: Heritable RB survivors have increased risk of:
+* Osteosarcoma, soft-tissue sarcomas and melanoma
+- Wilms tumour only
+- Neuroblastoma
+- Hodgkin lymphoma only
+- AML only
+E: Lifelong cancer risk; avoid unnecessary radiation.
+Q: Cumulative incidence of second cancers in heritable RB survivors by 50 years is about:
+* 35–40%
+- 1%
+- 90%
+- 5%
+- 70%
+E: Higher with EBRT.
+Q: Radiation before age 1 in heritable RB:
+* Markedly increases second cancer risk
+- Decreases risk
+- Has no effect
+- Protects against osteosarcoma
+- Only causes cataract
+E: EBRT is largely avoided nowadays.
+Q: Avoiding CT scans in RB is important because:
+* Ionising radiation increases second cancers in germline carriers
+- CT cannot show calcification
+- CT is less sensitive than X-ray
+- Contrast is toxic
+- CT spreads tumour
+E: MRI and ultrasound are preferred.
+Q: Pinealoblastoma screening in heritable RB uses:
+* Brain MRI at diagnosis and periodically per protocol
+- CT every 3 months
+- PET
+- LP every 6 months
+- Skull X-ray
+E: Trilateral RB has poor outcome; early detection may help.
+Q: Leiomyosarcoma is a recognised second cancer in RB survivors:
+* Often in or near the radiation field, or in later adulthood
+- Never
+- Only in unilateral sporadic RB
+- Only in females
+- Only after chemotherapy
+E: Soft-tissue sarcomas are the commonest SMN in the radiation field.
+Q: Which lifestyle advice is given to heritable RB survivors?
+* Avoid tobacco, minimise UV and radiation exposure
+- High-dose vitamin A
+- Daily aspirin
+- Avoid exercise
+- None needed
+E: Lung cancer and melanoma risks are increased.
+Q: Melanoma risk in heritable RB survivors is:
+* Increased, requiring skin examination
+- Decreased
+- Unchanged
+- Only in the eye
+- Only after RT
+E: Annual dermatological review is recommended.
 
 @T rb-path-dx | Retinoblastoma | Pathology, presentation and differential diagnosis of retinoblastoma | easy | Lanzkowsky ch. 27
 R: RB arises from a cone photoreceptor precursor; histology shows perivascular cuffing, necrosis and calcification. Flexner–Wintersteiner rosettes (cells around a lumen) are unique to RB. Retinoma/retinocytoma is a benign photoreceptor-differentiated variant that does not regress with therapy, with ~5% lifetime malignant transformation risk. Presentation: leukocoria (most common), strabismus, decreased vision, inflammation, hyphema, vitreous haemorrhage. Pseudoretinoblastoma accounts for 22% of referrals: <2 y — persistent fetal vasculature (PHPV), Coats disease, vitreous haemorrhage; older — toxocariasis, familial exudative vitreoretinopathy. Diagnosis is clinical (EUA, RetCam, UBM, OCT, MRI brain/orbits); biopsy is contraindicated (seeding), and CT is avoided (radiation).
@@ -240,6 +407,64 @@ Q: How often were local RB pathology diagnoses revised on central review in a CO
 - Dry eye
 E: High-risk features (choroidal or optic nerve invasion) decide adjuvant chemotherapy, so central review matters.
 
+
+Q: Flexner–Wintersteiner rosettes indicate:
+* Photoreceptor differentiation in retinoblastoma
+- Neuroblastoma
+- Ewing sarcoma
+- Medulloblastoma
+- Ependymoma
+E: Homer Wright rosettes are less specific; fleurettes indicate retinocytoma-like differentiation.
+Q: Calcification on ultrasound of an intraocular mass in a young child suggests:
+* Retinoblastoma
+- Coats disease
+- Persistent fetal vasculature
+- Toxocariasis
+- ROP
+E: Calcification is found in ~90% of RB.
+Q: Diagnosis of retinoblastoma is made by:
+* Examination under anaesthesia with indirect ophthalmoscopy plus ultrasound/MRI
+- Biopsy
+- CT only
+- Blood test
+- Urine test
+E: Biopsy risks extraocular seeding.
+Q: Pseudohypopyon in retinoblastoma represents:
+* Tumour cells in the anterior chamber
+- Pus from infection
+- Blood
+- Cataract
+- Corneal ulcer
+E: Diffuse infiltrating RB can mimic uveitis in older children.
+Q: Coats disease differs from retinoblastoma by:
+* Exudative telangiectasia without calcification, typically in boys
+- Presence of calcification
+- Bilateral involvement
+- Familial history
+- Rosettes
+E: Coats disease is the commonest RB mimic.
+Q: Persistent fetal vasculature presents with:
+* Microphthalmia, leukocoria and cataract
+- Calcified mass
+- Pseudohypopyon
+- Proptosis
+- Hypopyon
+E: Usually unilateral and present from birth.
+Q: High-risk histopathological features after enucleation include:
+* Massive choroidal invasion, post-laminar optic nerve invasion, scleral invasion
+- Focal choroidal invasion alone
+- Pre-laminar optic nerve invasion alone
+- Retinocytoma
+- Calcification
+E: These predict metastasis and warrant adjuvant chemotherapy.
+Q: Retinoblastoma red reflex examination should be performed:
+* At newborn and routine well-child visits
+- Only if symptomatic
+- Only at age 5
+- Only in boys
+- Never
+E: Abnormal red reflex warrants urgent ophthalmology referral.
+
 @T rb-spread | Retinoblastoma | Patterns of spread and trilateral retinoblastoma | easy | Lanzkowsky ch. 27
 R: Endophytic growth (into vitreous) gives a white hazy mass; exophytic growth (subretinal) causes retinal detachment; most are mixed. Vitreous seeding is common. Glaucoma from trabecular occlusion or iris neovascularisation. Extraocular spread: orbit or optic nerve → brain (directly along axons or via subarachnoid space/CSF); haematogenous to bone marrow and bone (visceral late); lymphatic to preauricular and submandibular nodes (via conjunctiva). Trilateral RB = pineoblastoma in heritable RB (~4% of familial/bilateral cases, <5 y); quadrilateral = suprasellar. Survival ~40% with intensive chemo + SCT. MRI brain every 6 months to age 5 is common but questioned (~300 scans per case).
 N: Routes: optic nerve → subarachnoid space/CSF → brain/spine; choroid → haematogenous (bone, marrow, liver); extrascleral → orbit → pre-auricular/cervical nodes.
@@ -283,6 +508,78 @@ Q: Lymphatic spread of retinoblastoma (via conjunctiva) goes to which nodes?
 - Para-aortic nodes
 E: Conjunctival lymphatics drain to preauricular/submandibular nodes.
 
+
+Q: Endophytic retinoblastoma grows:
+* Into the vitreous, producing vitreous seeds
+- Into the subretinal space
+- Into the orbit directly
+- Into the optic nerve only
+- Into the choroid
+E: Exophytic growth causes retinal detachment.
+Q: The main route of CNS spread of RB is:
+* Through the optic nerve into the subarachnoid space
+- Lymphatics
+- Haematogenous only
+- Via the cornea
+- Via conjunctiva
+E: Choroidal invasion leads to haematogenous spread.
+Q: Orbital retinoblastoma management includes:
+* Systemic chemotherapy, enucleation/surgery and orbital RT
+- Observation
+- Focal laser alone
+- Intravitreal melphalan alone
+- Cryotherapy
+E: Survival is ~60–70% with multimodal therapy.
+Q: CNS metastatic retinoblastoma has:
+* Very poor prognosis even with intensive therapy
+- Excellent prognosis
+- Spontaneous remission
+- Response to focal therapy
+- Same prognosis as intraocular disease
+E: Intensive chemo with ASCT and RT/IT therapy are tried.
+Q: Distant metastatic RB without CNS involvement may be cured with:
+* High-dose chemotherapy with autologous stem cell rescue
+- Enucleation only
+- Focal therapy
+- Observation
+- Steroids
+E: Survival ~60–70% in experienced centres.
+Q: Staging work-up for RB with high-risk pathology includes:
+* Bone marrow, CSF cytology and brain/orbit MRI
+- Chest CT only
+- PET only
+- Urine VMA
+- AFP
+E: Marrow and CSF evaluation identifies metastatic spread.
+Q: Trilateral retinoblastoma usually presents:
+* Within 1–2 years of RB diagnosis, often after age 2
+- At birth before eye tumours
+- In adulthood only
+- Only in unilateral sporadic RB
+- Never
+E: Prognosis is poor (<10%) unless detected early.
+Q: Chemoreduction may reduce trilateral RB incidence because:
+* Systemic chemotherapy may treat or prevent early pineal tumours
+- It causes pineal atrophy
+- It increases melatonin
+- It blocks radiation
+- It prevents RB1 loss
+E: Reported reduction is observational.
+Q: Optic nerve invasion beyond the lamina cribrosa is:
+* A high-risk feature requiring adjuvant therapy
+- Low risk
+- Irrelevant
+- Treated with observation
+- Seen only in retinocytoma
+E: Involvement at the cut end of the nerve requires orbital RT.
+Q: The International Retinoblastoma Staging System (IRSS) stage 0 means:
+* Eye-preserving therapy without enucleation
+- Enucleation with complete resection
+- Orbital disease
+- Metastatic disease
+- CNS disease
+E: Stage I is enucleated, completely resected; II residual orbital; III regional; IV metastatic.
+
 @T rb-class | Retinoblastoma | International Classification of Intraocular Retinoblastoma (ICRB) | easy | Lanzkowsky ch. 27
 R: Reese–Ellsworth is obsolete. ICRB groups: A — tumours ≤3 mm; B — >3 mm, or macular (<3 mm from foveola), juxtapapillary (<1.5 mm from disc), or with clear subretinal fluid ≤3 mm from margin; C — focal subretinal/vitreous seeds ≤3 mm from tumour; D — diffuse seeds >3 mm from tumour; E — extensive: neovascular glaucoma, opaque media from haemorrhage, invasion of postlaminar optic nerve, choroid (>3 mm), sclera, orbit or anterior chamber. AJCC 8th edition TNMH adds heritability (H).
 N: International Intraocular Retinoblastoma Classification (ICRB/Murphree): A — small tumours ≤3 mm away from fovea/optic disc; B — larger tumours or near macula/disc, or with subretinal fluid ≤5 mm; C — focal subretinal or vitreous seeds (≤3 mm from tumour); D — diffuse vitreous/subretinal seeds; E — destroyed eye (neovascular glaucoma, anterior segment tumour, massive haemorrhage, phthisis, orbital cellulitis-like, tumour touching lens).
@@ -317,6 +614,85 @@ Q: Which classification system for retinoblastoma incorporates heritability (the
 - International Neuroblastoma Staging System
 - St. Jude staging
 E: The AJCC 8th edition TNMH system adds hereditary status and prognosticates eye salvage, metastasis and survival.
+
+
+Q: ICRB group A is:
+* Small tumours ≤3 mm away from fovea and optic disc
+- Diffuse vitreous seeding
+- Neovascular glaucoma
+- Retinal detachment >1 quadrant
+- Tumour >50% of globe
+E: Treated with focal therapy.
+Q: ICRB group B includes:
+* Larger tumours or those near the macula/disc, with limited subretinal fluid, no seeding
+- Diffuse seeding
+- Phthisis
+- Anterior chamber invasion
+- Neovascular glaucoma
+E: Chemoreduction plus focal therapy cures most.
+Q: ICRB group C is:
+* Focal (localised) vitreous or subretinal seeding
+- Diffuse seeding
+- Glaucoma
+- Small tumour
+- Orbital invasion
+E: Salvage with systemic or intra-arterial chemotherapy is good.
+Q: ICRB group D is:
+* Diffuse vitreous or subretinal seeding
+- Small tumours
+- Focal seeds only
+- Anterior segment involvement
+- Phthisis bulbi
+E: Eye salvage with IAC and intravitreal melphalan is improving.
+Q: ICRB group E includes:
+* Neovascular glaucoma, anterior segment tumour, haemorrhage, phthisis or tumour >50% globe
+- Small tumours
+- Focal seeding
+- Diffuse seeding without glaucoma
+- Retinal detachment only
+E: Enucleation is usually indicated.
+Q: The AJCC 8th edition retinoblastoma classification adds:
+* Heritable trait (H) category
+- MYCN amplification
+- Laterality only
+- Age only
+- Tumour genetics only
+E: cTNMH incorporates heritability.
+Q: Prognosis for eye salvage with chemoreduction alone in group D is about:
+* 40–50%
+- 95%
+- 0%
+- 80%
+- 10%
+E: IAC improves group D salvage.
+Q: Eye salvage for groups A–C with chemoreduction and focal therapy is:
+* Over 90%
+- About 50%
+- About 20%
+- About 70% only for group A
+- Below 10%
+E: Excellent outcomes.
+Q: Which group can sometimes be salvaged with IAC rather than enucleation?
+* Group D (and selected E)
+- Group A only
+- None
+- Only orbital disease
+- Only metastatic disease
+E: Enucleation remains standard for most group E eyes.
+Q: The Reese–Ellsworth classification was designed to predict:
+* Eye salvage with external beam radiotherapy
+- Survival
+- Metastasis
+- Heritability
+- Response to IAC
+E: ICRB replaced it in the chemotherapy era.
+Q: Group E unilateral eyes are best managed by:
+* Primary enucleation
+- Observation
+- Laser only
+- Cryotherapy only
+- Plaque brachytherapy
+E: Enucleation avoids risks of metastasis.
 
 @T rb-tx | Retinoblastoma | Treatment of retinoblastoma (enucleation, chemoreduction, focal therapy) | easy | Lanzkowsky ch. 27
 R: Goals: save life, preserve vision, avoid EBRT in heritable RB. Enucleation: Group E eyes or high metastatic risk (~6% of patients at large centres). Adjuvant chemo indications after enucleation: massive choroidal invasion (≥3 mm), postlaminar optic nerve, full-thickness scleral involvement, tumour at cut end of optic nerve, extrascleral orbital extension; EBRT added for the last two. Chemoreduction: carboplatin, etoposide, vincristine (CEV), 6 cycles every 28 days; infants <10 kg dosed by weight. Group A — focal therapy alone; B/C mostly salvaged; D ~50% with CEV. Laser for tumours ≤4.5 mm base/≤2.5 mm thick; cryotherapy for ≤3 mm diameter (often anterior); triple freeze–thaw. Intra-arterial chemotherapy (melphalan ± topotecan/carboplatin) via ophthalmic artery: risk of autonomic cardiorespiratory reflex (~25%), choroidal atrophy. Intravitreal melphalan (10–30 μg) for vitreous seeds; 50 μg risks phthisis. Plaque (I-125/Ru-106) for solitary tumours >3 mm from disc/fovea. Extraocular RB: vincristine/etoposide/cisplatin/cyclophosphamide + RT (~70% survival stage 2–3); stage 4 consolidated with SCT; CNS metastasis (4B) dismal.
@@ -424,3 +800,19 @@ Q: What dose is prescribed at the tumour apex in plaque brachytherapy for RB?
 - About 12 Gy
 - Russell bodies
 E: Episcleral plaques suit localised tumours not controlled by focal therapy.
+
+Q: Thermotherapy/laser for RB is best for:
+* Small posterior tumours
+- Diffuse seeds
+- Orbital tumours
+- Anterior chamber tumours
+- Group E eyes
+E: Transpupillary thermotherapy can be combined with chemotherapy (chemothermotherapy).
+Q: Periocular carboplatin is used:
+* As adjuvant for vitreous seeds with systemic chemotherapy
+- Alone for group E
+- For orbital disease only
+- For metastatic disease
+- Instead of enucleation in all
+E: Can cause orbital fibrosis.
+
