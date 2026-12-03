@@ -20,6 +20,10 @@ Q: What is the storage temperature and shelf life of platelets?
 - 37°C for 24 hours
 - 4°C for 5 days
 E: Room-temperature storage explains why platelets carry the highest bacterial contamination risk.
+W: 4°C/42 days is red cells.
+W: −18°C is plasma.
+W: 37°C is not storage.
+W: 4°C for 5 days is wrong.
 Q: What is the usual paediatric dose of red cells?
 * 10–15 mL/kg
 - 1–2 mL/kg
@@ -27,6 +31,10 @@ Q: What is the usual paediatric dose of red cells?
 - 50 mL/kg
 - One adult unit regardless of weight
 E: 10–15 mL/kg raises Hb by roughly 2–3 g/dL.
+W: 1–2 is too little.
+W: 30–40 is too much.
+W: 50 is too much.
+W: Adult units are not weight-based.
 Q: What platelet threshold is used before a lumbar puncture?
 * Under 25 × 10⁹/L
 - Under 100 × 10⁹/L
@@ -34,6 +42,10 @@ Q: What platelet threshold is used before a lumbar puncture?
 - Under 150 × 10⁹/L
 - Platelets are never needed
 E: Lanzkowsky lists <10 for prophylaxis, <25 for minor procedures, <50 for bleeding or major surgery.
+W: 100 is too high.
+W: 5 is too low.
+W: 150 is normal.
+W: Platelets are sometimes needed.
 Q: Which plasma can be given to a group AB recipient?
 * Only group AB plasma
 - Group O plasma
@@ -41,6 +53,10 @@ Q: Which plasma can be given to a group AB recipient?
 - Group A plasma
 - Group B plasma
 E: AB recipients lack isohaemagglutinins and must not receive plasma containing anti-A or anti-B.
+W: O plasma has anti-A/B.
+W: Not any group.
+W: A plasma has anti-B.
+W: B plasma has anti-A.
 Q: Which product is most effective for raising fibrinogen?
 * Cryoprecipitate
 - Fresh frozen plasma
@@ -48,6 +64,10 @@ Q: Which product is most effective for raising fibrinogen?
 - PCC
 - Albumin
 E: Cryoprecipitate is concentrated; 1–2 units/10 kg raise fibrinogen about 60–100 mg/dL in small volume.
+W: FFP is less concentrated.
+W: Platelets lack fibrinogen.
+W: PCC lacks fibrinogen.
+W: Albumin lacks fibrinogen.
 Q: How should a child with Hb 4 g/dL from leukaemia be transfused?
 * In small aliquots (about 5 mL/kg) given slowly with monitoring for overload
 - 20 mL/kg as fast as possible
@@ -55,6 +75,10 @@ Q: How should a child with Hb 4 g/dL from leukaemia be transfused?
 - Withhold transfusion until Hb under 3
 - Whole blood 40 mL/kg
 E: Chronic severe anaemia is compensated with high cardiac output, risking TACO.
+W: Rapid 20 mL/kg risks failure.
+W: Exchange is not necessary.
+W: Withholding is unsafe.
+W: 40 mL/kg is dangerous.
 Q: How is platelet refractoriness defined using the corrected count increment?
 * CCI under 7500 at 1 hour on two consecutive transfusions
 - CCI under 100,000 at 24 hours once
@@ -62,6 +86,10 @@ Q: How is platelet refractoriness defined using the corrected count increment?
 - Platelet count falling over 1 week
 - CCI over 20,000
 E: PPR under 30% is the alternative definition.
+W: Wrong threshold and timing.
+W: Post-count alone is not CCI.
+W: A gradual fall is not refractoriness.
+W: CCI over 20,000 is adequate.
 Q: What is the most common cause of platelet refractoriness?
 * Non-immune causes such as sepsis, splenomegaly and drugs
 - HLA alloimmunisation in all cases
@@ -69,6 +97,10 @@ Q: What is the most common cause of platelet refractoriness?
 - Irradiation of platelets
 - Platelet storage at room temperature
 E: Immune refractoriness from HLA or HPA antibodies is less common and needs matched platelets.
+W: HLA is not the commonest.
+W: ABO is minor.
+W: Irradiation does not cause it.
+W: Room temperature is standard.
 Q: Which product is used for urgent warfarin reversal?
 * Prothrombin complex concentrate
 - Cryoprecipitate
@@ -76,6 +108,10 @@ Q: Which product is used for urgent warfarin reversal?
 - Factor VIII concentrate
 - Albumin
 E: PCC contains II, VII, IX and X; plasma is the fallback.
+W: Cryo lacks II/VII/IX/X.
+W: Platelets do not reverse warfarin.
+W: FVIII is not vitamin K-dependent.
+W: Albumin does nothing.
 Q: Which is a correct statement about granulocyte transfusions?
 * They must be irradiated and transfused within 24 hours
 - They are leukoreduced
@@ -83,6 +119,10 @@ Q: Which is a correct statement about granulocyte transfusions?
 - They have proven survival benefit in trials
 - They need no ABO crossmatch
 E: High red cell content needs crossmatching; donors are primed with steroids ± G-CSF.
+W: They cannot be leukoreduced.
+W: They are not stored long.
+W: Benefit is unproven.
+W: They need crossmatch.
 
 
 Q: Why might a CMV-seronegative granulocyte product be requested?
@@ -92,6 +132,10 @@ Q: Why might a CMV-seronegative granulocyte product be requested?
 - It reduces febrile reactions
 - Granulocytes cause TRALI in CMV-positive donors
 E: Leukoreduction makes other components CMV-safe, but granulocytes are the leukocytes, so seronegative donors are used for at-risk recipients.
+W: Irradiation does not activate CMV.
+W: G-CSF is not the issue.
+W: Febrile reactions are not the reason.
+W: TRALI is not the reason.
 Q: Which statement about directed blood donations is correct?
 * They are not safer than volunteer donations and are impractical in emergencies
 - They carry lower infection risk because donors are known
@@ -99,6 +143,10 @@ Q: Which statement about directed blood donations is correct?
 - They are preferred for neonates in all cases
 - They are faster to provide than volunteer units
 E: First-time directed donors may have higher marker rates, and testing/ABO confirmation takes time.
+W: They are not lower risk.
+W: They do not prevent alloimmunisation.
+W: They are not preferred.
+W: They are slower.
 
 @T hm-tx-modify | Transfusion medicine | Leukoreduction, irradiation, washing and pathogen inactivation | easy | Lanzkowsky 7e, Ch 35
 R: Leukoreduction (filtering to under 5 × 10⁶ white cells per unit, retaining 85% of red cells) reduces febrile non-haemolytic reactions, HLA alloimmunisation and cell-associated viruses such as CMV ("CMV-safe"). Irradiation (25–50 Gy, gamma or X-ray) stops donor T-lymphocytes from proliferating and prevents transfusion-associated GVHD — leukoreduction does not. Irradiated red cells leak potassium, so irradiate close to issue for neonates and large transfusions. Washing removes plasma (IgA deficiency with anti-IgA, recurrent severe allergy, removal of maternal antibody in NAIT platelets) but shortens expiry to 24 h (RBC) or 4 h (platelets). Volume reduction concentrates units for fluid-sensitive patients. Pathogen inactivation (psoralen plus UV light) is approved for platelets and does not inactivate prions.
@@ -114,6 +162,10 @@ Q: Which modification prevents transfusion-associated graft-versus-host disease?
 - Volume reduction
 - CMV-negative selection
 E: Irradiation cross-links lymphocyte DNA; leukoreduction leaves enough T cells to cause TA-GVHD.
+W: Leukoreduction does not reliably prevent TA-GVHD.
+W: Washing does not.
+W: Volume reduction does not.
+W: CMV selection does not.
 Q: Which patient needs irradiated blood products?
 * A child with Hodgkin lymphoma
 - A child with iron deficiency anaemia
@@ -121,6 +173,10 @@ Q: Which patient needs irradiated blood products?
 - A child with hereditary spherocytosis
 - An adolescent with heavy menstrual bleeding
 E: Hodgkin lymphoma, purine analogues, HSCT and severe T-cell deficiencies are classic indications.
+W: IDA does not need irradiation.
+W: ITP does not.
+W: HS does not.
+W: Menorrhagia does not.
 Q: Why should red cells for neonates be irradiated shortly before issue?
 * Irradiation accelerates potassium leak from stored red cells
 - Irradiation decays over time
@@ -128,6 +184,10 @@ Q: Why should red cells for neonates be irradiated shortly before issue?
 - Irradiation activates complement
 - Irradiation removes 2,3-DPG permanently
 E: Hyperkalaemia is a risk with large-volume neonatal transfusion.
+W: Irradiation does not decay.
+W: O2 capacity is not lost instantly.
+W: Complement is not activated.
+W: 2,3-DPG is not the reason.
 Q: What does leukoreduction achieve?
 * Fewer febrile reactions, less HLA alloimmunisation and lower CMV transmission
 - Prevention of TA-GVHD
@@ -135,6 +195,10 @@ Q: What does leukoreduction achieve?
 - Removal of IgA
 - Inactivation of prions
 E: Leukoreduced products are considered CMV-safe.
+W: TA-GVHD needs irradiation.
+W: TRALI is not prevented.
+W: IgA removal needs washing.
+W: Prions are not inactivated.
 Q: Which indication calls for washed red cells?
 * IgA deficiency with anti-IgA antibodies and anaphylaxis
 - Prevention of TA-GVHD
@@ -142,6 +206,10 @@ Q: Which indication calls for washed red cells?
 - Sickle cell disease routine transfusion
 - Iron overload
 E: Washing removes plasma proteins; expiry shortens to 24 h for red cells.
+W: TA-GVHD needs irradiation.
+W: HL needs irradiation.
+W: SCD needs antigen matching.
+W: Iron overload needs chelation.
 Q: Why are directed donations from relatives not preferred?
 * They are not safer and carry a higher risk of TA-GVHD from shared HLA
 - They always carry HIV
@@ -149,6 +217,10 @@ Q: Why are directed donations from relatives not preferred?
 - They are cheaper
 - They avoid infectious testing
 E: Directed units must be irradiated and still undergo full testing.
+W: They do not always carry HIV.
+W: They can be typed.
+W: Cost is not the issue.
+W: They are tested.
 Q: Which pathogen is NOT inactivated by psoralen-UV pathogen inactivation?
 * Prions
 - Bacteria
@@ -156,6 +228,10 @@ Q: Which pathogen is NOT inactivated by psoralen-UV pathogen inactivation?
 - Babesia
 - CMV
 E: Nucleic-acid damage does not affect prions.
+W: Bacteria are inactivated.
+W: HIV is inactivated.
+W: Babesia is inactivated.
+W: CMV is inactivated.
 Q: How is massive transfusion defined in children?
 * More than 40 mL/kg of total blood products within 24 hours
 - More than 5 mL/kg in 24 hours
@@ -163,6 +239,10 @@ Q: How is massive transfusion defined in children?
 - More than 100 mL/kg over a month
 - Two platelet units
 E: Adults use 10 RBC units in 24 h; balanced ratios prevent dilutional coagulopathy.
+W: 5 mL/kg is trivial.
+W: One unit is not massive.
+W: A month is wrong timeframe.
+W: Two platelet units is not massive.
 
 @T hm-tx-reactions | Transfusion medicine | Transfusion reactions: AHTR, DHTR, FNHTR, allergic, TACO, TRALI, sepsis | easy | Lanzkowsky 7e, Ch 35
 R: Stop the transfusion at the first sign of a reaction, keep the line open, check patient and unit identity, return the unit to the blood bank and send post-transfusion blood and urine. Acute haemolytic reactions (within 24 h, usually ABO error) cause fever, rigors, flank pain, hypotension, haemoglobinuria and DIC. Delayed haemolytic reactions (1–10 days) are anamnestic IgG responses to minor antigens (Kidd, Duffy, Kell, Rh) — in sickle cell disease they mimic a pain crisis and may cause hyperhaemolysis. Febrile non-haemolytic reactions are diagnoses of exclusion, reduced by leukoreduction. TACO (volume overload; hypertension, raised JVP, BNP, responds to diuretics) is commoner than TRALI (donor anti-HLA/HNA antibodies, non-cardiogenic oedema within 6 h, hypotension, no diuretic response). Platelets cause most septic reactions.
@@ -181,6 +261,10 @@ Q: What is the most common cause of an acute haemolytic transfusion reaction?
 - Bacterial contamination
 - Irradiation damage
 E: Preformed IgM anti-A/anti-B causes complement-mediated intravascular haemolysis.
+W: Kidd causes delayed reactions.
+W: HLA causes FNHTR/refractoriness.
+W: Bacteria cause septic reactions.
+W: Irradiation does not cause haemolysis.
 Q: When do delayed haemolytic transfusion reactions usually occur?
 * 24 hours to about 10 days after transfusion
 - Within 5 minutes
@@ -188,6 +272,10 @@ Q: When do delayed haemolytic transfusion reactions usually occur?
 - During the first 15 mL only
 - Never after red cells
 E: Anamnestic IgG responses to minor antigens produce extravascular haemolysis.
+W: Minutes is acute.
+W: Not only months.
+W: Not only the first 15 mL.
+W: They do occur.
 Q: Why are delayed haemolytic reactions dangerous in sickle cell disease?
 * They mimic a pain crisis and may cause hyperhaemolysis with Hb below pre-transfusion level
 - They cause polycythaemia
@@ -195,6 +283,10 @@ Q: Why are delayed haemolytic reactions dangerous in sickle cell disease?
 - They only cause fever
 - They cause hyperkalaemia
 E: Antibody history from other centres helps choose antigen-negative units.
+W: They do not cause polycythaemia.
+W: They do not stop sickling.
+W: Not only fever.
+W: Hyperkalaemia is not the concern.
 Q: Which finding favours TACO over TRALI?
 * Hypertension and improvement with diuretics
 - Hypotension and no response to diuretics
@@ -202,6 +294,10 @@ Q: Which finding favours TACO over TRALI?
 - Normal BNP
 - Fever with neutropenia
 E: TRALI is non-cardiogenic, with hypotension and no response to diuresis.
+W: Hypotension favours TRALI.
+W: Anti-HLA favours TRALI.
+W: Normal BNP favours TRALI.
+W: Neutropenia is not the discriminator.
 Q: What is the mechanism of TRALI?
 * Donor anti-HLA or anti-HNA antibodies injure recipient pulmonary endothelium
 - Recipient IgE against donor plasma
@@ -209,6 +305,10 @@ Q: What is the mechanism of TRALI?
 - ABO incompatibility
 - Bacterial endotoxin
 E: TRALI occurs during or within 6 hours of transfusion.
+W: IgE causes allergic reactions.
+W: Volume is TACO.
+W: ABO causes haemolysis.
+W: Endotoxin causes sepsis.
 Q: Which blood product most often causes septic transfusion reactions?
 * Platelets
 - Red cells
@@ -216,6 +316,10 @@ Q: Which blood product most often causes septic transfusion reactions?
 - Plasma
 - Albumin
 E: Room-temperature storage allows bacterial growth.
+W: Red cells are refrigerated.
+W: Cryo is frozen.
+W: Plasma is frozen.
+W: Albumin is heat-treated.
 Q: What is the first step when a transfusion reaction is suspected?
 * Stop the transfusion and keep the IV line open
 - Increase the rate to finish quickly
@@ -223,6 +327,10 @@ Q: What is the first step when a transfusion reaction is suspected?
 - Start antibiotics only
 - Discard the bag
 E: Return the unit to the blood bank and send investigations.
+W: Increasing the rate is dangerous.
+W: A second unit is dangerous.
+W: Antibiotics alone are not first.
+W: The bag must be kept for testing.
 Q: Which reaction is reduced by prestorage leukoreduction?
 * Febrile non-haemolytic transfusion reaction
 - Acute haemolytic reaction from ABO error
@@ -230,6 +338,10 @@ Q: Which reaction is reduced by prestorage leukoreduction?
 - TACO
 - TA-GVHD
 E: Leukoreduction removes white cells and limits cytokine accumulation.
+W: ABO errors are not prevented.
+W: IgA anaphylaxis needs washing.
+W: TACO is volume.
+W: TA-GVHD needs irradiation.
 Q: What is the mortality of transfusion-associated GVHD?
 * Over 90%
 - Under 1%
@@ -237,6 +349,10 @@ Q: What is the mortality of transfusion-associated GVHD?
 - About 30%
 - It is always self-limited
 E: Donor T cells attack recipient marrow as well, causing pancytopenia.
+W: Under 1% underestimates.
+W: 10% underestimates.
+W: 30% underestimates.
+W: It is not self-limited.
 
 
 Q: How does TRALI differ from TACO?
@@ -246,6 +362,10 @@ Q: How does TRALI differ from TACO?
 - TRALI is IgE-mediated
 - TACO does not respond to diuretics
 E: TRALI is non-cardiogenic lung injury (donor anti-HLA/HNA antibodies), whereas TACO is volume overload with hypertension that responds to diuretics.
+W: BP pattern is reversed.
+W: Both occur within hours.
+W: TRALI is antibody-mediated, not IgE.
+W: TACO does respond.
 
 @T hm-tx-special | Transfusion medicine | Neonates, haemoglobinopathies and therapeutic apheresis | easy | Lanzkowsky 7e, Ch 35
 R: Anaemia of prematurity results from low iron stores, inadequate erythropoietin response, short red cell survival and phlebotomy losses. Stable preterm infants are commonly transfused at Hb ≤8 g/dL with leukoreduced, irradiated aliquots from one dedicated unit. PlaNeT-2 showed that a platelet threshold of 25 × 10⁹/L was safer than 50 × 10⁹/L in non-bleeding preterm neonates. In sickle cell disease, simple transfusion targets about Hb 10 g/dL (avoid hyperviscosity) while exchange lowers HbS (target under 30% for stroke). Extended matching (at least Rh C/E and Kell) reduces alloimmunisation. Therapeutic apheresis removes or exchanges a component (plasma exchange for TTP, red cell exchange for SCD) via central access, with albumin or saline replacement and calcium for citrate toxicity.
@@ -262,6 +382,10 @@ Q: Which platelet threshold was supported by the PlaNeT-2 trial for non-bleeding
 - 10 × 10⁹/L
 - 150 × 10⁹/L
 E: The higher 50 threshold increased death or major bleeding.
+W: 50 led to more harm.
+W: 100 is unnecessary.
+W: 10 is too low.
+W: 150 is normal.
 Q: What is the post-transfusion Hb target in sickle cell disease simple transfusion?
 * About 10 g/dL to avoid hyperviscosity
 - About 15 g/dL
@@ -269,6 +393,10 @@ Q: What is the post-transfusion Hb target in sickle cell disease simple transfus
 - About 13 g/dL
 - No limit
 E: Higher haematocrit with HbS raises viscosity and VOC risk.
+W: 15 is hyperviscous.
+W: 6 is too low.
+W: 13 is too high.
+W: A limit is needed.
 Q: How is splenic sequestration in SCD transfused?
 * Small aliquots, because sequestered red cells are released as the spleen shrinks
 - Large rapid volumes
@@ -276,6 +404,10 @@ Q: How is splenic sequestration in SCD transfused?
 - Exchange to HbS under 5%
 - Never transfuse
 E: Autotransfusion from the spleen can cause overshoot and hyperviscosity.
+W: Large volumes overshoot.
+W: Plasma does not help.
+W: Exchange is not needed.
+W: Transfusion is needed.
 Q: Which red cell matching reduces alloimmunisation in SCD?
 * Extended phenotype matching including Rh C, E and Kell
 - ABO matching only
@@ -283,6 +415,10 @@ Q: Which red cell matching reduces alloimmunisation in SCD?
 - CMV-negative selection
 - Irradiation
 E: NHLBI recommends at least C, E and K matching.
+W: ABO only is inadequate.
+W: HLA is not needed.
+W: CMV selection does not prevent alloimmunisation.
+W: Irradiation does not.
 Q: What is the commonest complication of therapeutic plasma exchange?
 * Citrate-induced hypocalcaemia
 - Hypercalcaemia
@@ -290,6 +426,10 @@ Q: What is the commonest complication of therapeutic plasma exchange?
 - Hyperkalaemia
 - Thrombocytosis
 E: Citrate binds ionised calcium; give calcium gluconate.
+W: Calcium falls.
+W: Polycythaemia is not typical.
+W: Hyperkalaemia is not typical.
+W: Thrombocytosis is not typical.
 Q: Which disease is a classic indication for plasma exchange with plasma replacement?
 * Thrombotic thrombocytopenic purpura
 - ITP
@@ -297,6 +437,10 @@ Q: Which disease is a classic indication for plasma exchange with plasma replace
 - Hereditary spherocytosis
 - Aplastic anaemia
 E: Plasma provides ADAMTS13 and removes inhibitory antibodies.
+W: ITP is not treated with PEX.
+W: IDA is not.
+W: HS is not.
+W: AA is not.
 Q: Which factor does NOT contribute to anaemia of prematurity?
 * Excess erythropoietin production
 - Low iron stores
@@ -304,6 +448,10 @@ Q: Which factor does NOT contribute to anaemia of prematurity?
 - Short red cell lifespan
 - Inadequate erythropoietin response
 E: Erythropoietin production is inadequate, not excessive.
+W: Low iron contributes.
+W: Phlebotomy contributes.
+W: Short RBC life contributes.
+W: Poor EPO response contributes.
 Q: Which product is preferred for very low birth weight (≤1500 g) infants to reduce CMV risk?
 * Leukoreduced and CMV-seronegative red cells
 - Washed red cells only
@@ -311,3 +459,7 @@ Q: Which product is preferred for very low birth weight (≤1500 g) infants to r
 - Non-irradiated fresh units
 - Granulocytes
 E: If seronegative units are unavailable, leukoreduced units should be given without delay.
+W: Washing alone does not ensure CMV safety.
+W: Parental whole blood is not used.
+W: Non-irradiated fresh units are unsafe.
+W: Granulocytes are irrelevant.

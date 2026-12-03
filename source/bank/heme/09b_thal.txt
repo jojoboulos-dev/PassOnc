@@ -18,6 +18,10 @@ Q: On which chromosome are the alpha-globin genes located?
 - Chromosome 9
 - Chromosome X
 E: There are four alpha genes, two on each chromosome 16; the beta-globin cluster is on chromosome 11.
+W: Chromosome 11 carries β-globin.
+W: Chromosome 6 carries HLA.
+W: Chromosome 9 carries ABO.
+W: X carries G6PD.
 Q: What is the commonest molecular basis of alpha-thalassaemia?
 * Gene deletions
 - Point mutations in the promoter
@@ -25,6 +29,10 @@ Q: What is the commonest molecular basis of alpha-thalassaemia?
 - Trinucleotide repeat expansion
 - Gene triplication
 E: Most alpha-thal is due to deletions, whereas most beta-thal is due to point mutations.
+W: Promoter point mutations are typical of β-thal.
+W: Splice mutations are typical of β-thal.
+W: Repeat expansions are not involved.
+W: Triplication increases α-chains.
 Q: Why does chain imbalance in beta-thalassaemia cause ineffective erythropoiesis?
 * Excess unpaired alpha chains precipitate and destroy red cell precursors
 - Excess beta chains form HbH tetramers
@@ -32,6 +40,10 @@ Q: Why does chain imbalance in beta-thalassaemia cause ineffective erythropoiesi
 - Iron cannot enter the erythroblast
 - Folate is consumed by HbA2 synthesis
 E: Free alpha chains are insoluble and more toxic than free beta chains, killing erythroblasts in the marrow.
+W: β4 (HbH) forms in α-thal.
+W: HbF is often increased.
+W: Iron entry is not the problem.
+W: Folate is not consumed by HbA2.
 Q: How many alpha-globin genes are deleted in HbH disease?
 * Three
 - One
@@ -39,6 +51,10 @@ Q: How many alpha-globin genes are deleted in HbH disease?
 - Four
 - None; HbH is a beta-chain variant
 E: Three deletions (or trait plus a non-deletional mutation such as Constant Spring) give HbH disease with beta4 tetramers.
+W: One deletion is a silent carrier.
+W: Two deletions is trait.
+W: Four deletions is hydrops.
+W: HbH is β4, from α-deletions.
 Q: What is Hb Barts?
 * A tetramer of gamma chains (gamma4)
 - A tetramer of beta chains (beta4)
@@ -46,6 +62,10 @@ Q: What is Hb Barts?
 - An alpha-chain elongation variant
 - A tetramer of epsilon chains
 E: Hb Barts (gamma4) forms when alpha chains are lacking in fetal life; HbH is beta4.
+W: β4 is HbH.
+W: δβ fusion is Lepore.
+W: α elongation is Constant Spring.
+W: ε4 is Hb Portland-type embryonic.
 Q: Newborn screening shows 3–10% Hb Barts. What is the most likely genotype?
 * Alpha-thalassaemia trait (two gene deletions)
 - Silent carrier (one gene deletion)
@@ -53,6 +73,10 @@ Q: Newborn screening shows 3–10% Hb Barts. What is the most likely genotype?
 - Hydrops fetalis
 - Beta-thalassaemia trait
 E: Silent carriers have 1–2% Barts, trait 3–10%, and hydrops 80–100%.
+W: One deletion gives 1–2% Barts.
+W: HbH disease gives 20–40% Barts.
+W: Hydrops gives ~100% Barts.
+W: β-thal trait does not produce Barts.
 Q: Which carrier state shows a normal HbA2 with HbF of 15–30%?
 * Hereditary persistence of fetal haemoglobin (HPFH)
 - Beta0-thalassaemia trait
@@ -60,6 +84,10 @@ Q: Which carrier state shows a normal HbA2 with HbF of 15–30%?
 - Alpha-thalassaemia trait
 - HbE trait
 E: HPFH heterozygotes have 15–30% HbF; delta-beta-thal trait has 5–15% HbF; beta-thal trait raises HbA2.
+W: β0 trait has raised HbA2.
+W: β+ trait has raised HbA2.
+W: α-trait has normal HbA2 and low HbF.
+W: HbE trait shows HbE.
 Q: How does Hb Lepore arise?
 * Unequal crossover producing a delta–beta fusion gene under delta regulation
 - A point mutation at beta codon 26
@@ -67,6 +95,10 @@ Q: How does Hb Lepore arise?
 - An alpha-chain termination codon mutation
 - Duplication of the gamma genes
 E: The fusion globin is produced at a low level because it is under the weak delta-globin promoter.
+W: β26 is HbE.
+W: Four-gene deletion is hydrops.
+W: α termination mutation is Constant Spring.
+W: γ duplication is not Lepore.
 Q: What is Hb Constant Spring?
 * An alpha-chain variant produced in very small amounts, mimicking a gene deletion
 - A beta-chain variant causing sickling
@@ -74,6 +106,10 @@ Q: What is Hb Constant Spring?
 - A high-oxygen-affinity variant
 - A delta-chain deletion
 E: Constant Spring alpha chains are made in tiny amounts; combined with alpha-thal trait it causes non-deletional HbH disease.
+W: It is not a sickling β variant.
+W: It is not γ4.
+W: It is not high-affinity.
+W: It is not δ deletion.
 Q: Two parents are each silent alpha-thal carriers (one gene deleted). What is the most severe outcome for their child?
 * Alpha-thalassaemia trait
 - HbH disease
@@ -81,6 +117,10 @@ Q: Two parents are each silent alpha-thal carriers (one gene deleted). What is t
 - Beta-thalassaemia major
 - Sickle cell disease
 E: Two silent carriers can produce a child with two deletions (trait); HbH needs three deletions.
+W: HbH needs three deletions.
+W: Hydrops needs four.
+W: β-thal is unrelated.
+W: SCD is unrelated.
 Q: Which regulatory element controls transcription of the beta-globin cluster at each developmental stage?
 * The locus control region (LCR)
 - The TATA box of the alpha gene
@@ -88,6 +128,10 @@ Q: Which regulatory element controls transcription of the beta-globin cluster at
 - The HS-40 element of chromosome 16
 - The Kozak sequence
 E: The LCR upstream of the cluster activates epsilon, gamma, delta and beta genes in turn.
+W: The α TATA box is on chromosome 16.
+W: BCL11A represses γ-globin.
+W: HS-40 controls α-globin.
+W: Kozak is translational.
 
 @T hm-thal-tdt | Thalassaemias | Beta-thalassaemia major: features, complications and transfusion | easy | Lanzkowsky 7e, Ch 9
 R: Homozygous or compound heterozygous beta-thal causes microcytic hypochromic anaemia with target cells, NRBCs, raised HbF and A2, marrow expansion, hepatosplenomegaly and hypersplenism, and iron overload. Thalassaemia needing regular transfusion is TDT (major); without is NTDT (intermedia). Untreated, 80% die in the first decade; with MRI-guided chelation survival reaches the seventh decade. Start regular transfusion for Hb under 7 g/dL on two occasions or poor growth, facial changes, fractures or other complications; keep pre-transfusion Hb above 9.5 g/dL with 10–15 mL/kg every 3–5 weeks.
@@ -108,6 +152,10 @@ Q: What proportion of untreated patients with beta-thalassaemia major die in the
 - About 50%
 - About 100% in the first year
 E: Without treatment 80% die in the first decade; with modern care patients now live into their seventies.
+W: 10% underestimates.
+W: 30% underestimates.
+W: 50% underestimates.
+W: Not all in year one.
 Q: What haemoglobin threshold (on two measurements) indicates the need for regular transfusions in beta-thalassaemia?
 * Below 7 g/dL
 - Below 5 g/dL
@@ -115,6 +163,10 @@ Q: What haemoglobin threshold (on two measurements) indicates the need for regul
 - Below 10 g/dL
 - Below 12 g/dL
 E: Hb under 7 g/dL twice, or poor growth, facial bone changes, fractures or other complications, are indications for regular transfusion.
+W: 5 is too low.
+W: 9 is too high a trigger.
+W: 10 is too high.
+W: 12 is too high.
 Q: What pre-transfusion Hb target is recommended for transfusion-dependent thalassaemia?
 * Above 9.5 g/dL
 - Above 7 g/dL
@@ -122,6 +174,10 @@ Q: What pre-transfusion Hb target is recommended for transfusion-dependent thala
 - Above 14 g/dL
 - Exactly 8 g/dL
 E: Pre-transfusion Hb should stay above 9.5 g/dL; higher troughs may be needed with heart failure.
+W: 7 is too low.
+W: 12 is too high.
+W: 14 is too high.
+W: 8 is too low.
 Q: What is a typical transfusion regimen in thalassaemia major?
 * 10–15 mL/kg of leukodepleted red cells every 3–5 weeks
 - 5 mL/kg every week
@@ -129,6 +185,10 @@ Q: What is a typical transfusion regimen in thalassaemia major?
 - 30 mL/kg every 3 months
 - Whole blood 10 mL/kg every 2 weeks
 E: Typical programmes give 10–15 mL/kg every 3–5 weeks.
+W: 5 mL/kg weekly is too frequent.
+W: 8-weekly is too infrequent.
+W: 3-monthly is too infrequent.
+W: Whole blood is not used.
 Q: Which red cell antigens should be matched to reduce alloimmunisation in thalassaemia?
 * ABO, Cc, Ee and Kell
 - ABO only
@@ -136,6 +196,10 @@ Q: Which red cell antigens should be matched to reduce alloimmunisation in thala
 - Duffy and Kidd only
 - Lewis and P
 E: Matching for ABO, Rh C/c and E/e, and Kell is recommended.
+W: ABO only is inadequate.
+W: ABO and D only is inadequate.
+W: Duffy/Kidd alone are inadequate.
+W: Lewis/P are not important.
 Q: Which haemoglobin fractions are raised in beta-thalassaemia major?
 * HbF and HbA2
 - HbA and HbA2
@@ -143,6 +207,10 @@ Q: Which haemoglobin fractions are raised in beta-thalassaemia major?
 - HbS and HbC
 - HbA only
 E: With little or no beta chain, HbF (alpha2gamma2) and HbA2 (alpha2delta2) rise.
+W: HbA is absent or reduced.
+W: HbH/Barts are α-thal.
+W: HbS/HbC are variants.
+W: HbA is reduced.
 Q: Why may the bone marrow be megaloblastic in thalassaemia?
 * Folate depletion from very high erythroid turnover
 - B12 malabsorption
@@ -150,6 +218,10 @@ Q: Why may the bone marrow be megaloblastic in thalassaemia?
 - Iron overload
 - Copper deficiency
 E: Ineffective erythropoiesis consumes folate; non-transfused patients get folic acid 1 mg daily.
+W: B12 is not the cause.
+W: Not all take hydroxyurea.
+W: Iron overload does not cause megaloblastosis.
+W: Copper is not the cause.
 Q: What is the prevalence of osteoporosis in patients with thalassaemia aged 20 and older?
 * About 60%
 - About 5%
@@ -157,6 +229,10 @@ Q: What is the prevalence of osteoporosis in patients with thalassaemia aged 20 
 - About 90%
 - None
 E: Osteopenia/osteoporosis is common and age-related, about 60% at 20 years and older.
+W: 5% underestimates.
+W: 20% underestimates.
+W: 90% overestimates.
+W: It is common.
 Q: Which radiographic skull finding is classic in thalassaemia major?
 * Hair-on-end appearance from widened diploic spaces
 - Punched-out lytic lesions
@@ -164,6 +240,10 @@ Q: Which radiographic skull finding is classic in thalassaemia major?
 - Wormian bones
 - Intracranial calcification
 E: Marrow expansion widens the diploe, giving the hair-on-end appearance.
+W: Punched-out lesions are myeloma/LCH.
+W: Craniosynostosis is not typical.
+W: Wormian bones are OI.
+W: Calcification is not typical.
 Q: Which complication is worsened by splenectomy in thalassaemia?
 * Thrombosis and pulmonary hypertension
 - Iron overload
@@ -171,6 +251,10 @@ Q: Which complication is worsened by splenectomy in thalassaemia?
 - Extramedullary haemopoiesis
 - Growth failure
 E: Splenectomy increases the risks of thrombosis and pulmonary hypertension, especially in patients who are not regularly transfused.
+W: It reduces transfusion-related iron loading.
+W: It treats hypersplenism.
+W: It does not worsen EMH.
+W: It does not worsen growth.
 
 @T hm-thal-iron | Thalassaemias | Iron overload: complications and monitoring | easy | Lanzkowsky 7e, Ch 9
 R: Iron overload from transfusions and increased gut absorption damages the endocrine glands, liver and heart. Ferritin is useful for trends but is affected by inflammation and vitamin C. Liver iron concentration (LIC) by MRI R2/R2* (biopsy is the gold standard) should be kept at 2–5 mg Fe/g dry weight; 15 or more predicts cardiac disease and death. Cardiac T2* of 20 ms or more is the goal; 10–19 ms is mild–moderate and under 10 ms severe loading with high risk of arrhythmia and heart failure.
@@ -187,6 +271,10 @@ Q: What is the target liver iron concentration during chelation in thalassaemia?
 - 15–20 mg Fe/g dry weight
 - Over 25 mg Fe/g dry weight
 E: LIC is usually kept at 2–5 mg/g dw; 15 or more is linked to cardiac disease and death.
+W: Under 0.5 is too low (toxicity).
+W: 7–10 is moderate overload.
+W: 15–20 is severe overload.
+W: Over 25 is very severe.
 Q: Which LIC is associated with increased risk of cardiac disease and death?
 * 15 mg Fe/g dry weight or more
 - 2 mg Fe/g dry weight
@@ -194,6 +282,10 @@ Q: Which LIC is associated with increased risk of cardiac disease and death?
 - 7 mg Fe/g dry weight
 - Any LIC above normal
 E: LIC of 15 mg/g dw or more carries increased risk of cardiac disease and death.
+W: 2 is normal-range target.
+W: 5 is the upper target.
+W: 7 is moderate.
+W: Not any above normal.
 Q: Which cardiac T2* value indicates severe myocardial iron loading?
 * Under 10 ms
 - 20 ms or more
@@ -201,6 +293,10 @@ Q: Which cardiac T2* value indicates severe myocardial iron loading?
 - 30–40 ms
 - Over 50 ms
 E: T2* 20 ms or more is the goal; 10–19 ms mild–moderate; under 10 ms severe with high risk of arrhythmia and heart failure.
+W: ≥20 ms is normal.
+W: 15–19 is mild.
+W: 30–40 is normal.
+W: Over 50 is normal.
 Q: What is the gold standard for measuring liver iron concentration?
 * Liver biopsy
 - Serum ferritin
@@ -208,6 +304,10 @@ Q: What is the gold standard for measuring liver iron concentration?
 - Transferrin saturation
 - Abdominal ultrasound
 E: Biopsy is the gold standard and gives histology, but non-invasive MRI R2/R2* is now used most.
+W: Ferritin is indirect.
+W: Cardiac T2* measures heart iron.
+W: TSAT is indirect.
+W: Ultrasound does not quantify iron.
 Q: Why can serum ferritin mislead in a chronically transfused patient?
 * It is altered by infection, inflammation and vitamin C deficiency and may not reflect total iron
 - It is always normal in iron overload
@@ -215,6 +315,10 @@ Q: Why can serum ferritin mislead in a chronically transfused patient?
 - It cannot be measured in thalassaemia
 - It rises only with liver biopsy
 E: Ferritin is good for trends but can be misleading; LIC and cardiac T2* give direct measures.
+W: It is raised in overload.
+W: It does not measure cardiac iron.
+W: It can be measured.
+W: Biopsy does not raise it.
 Q: A patient has a low LIC but a cardiac T2* of 8 ms. How can this happen?
 * Past poorly controlled iron with recent intensified chelation clears liver iron faster than cardiac iron
 - MRI cannot measure liver iron
@@ -222,6 +326,10 @@ Q: A patient has a low LIC but a cardiac T2* of 8 ms. How can this happen?
 - Deferiprone causes cardiac iron loading
 - Low LIC proves the cardiac T2* is wrong
 E: Cardiac iron lags behind liver iron, so a low LIC does not exclude dangerous myocardial loading.
+W: MRI measures liver iron.
+W: Cardiac iron can be high with low LIC.
+W: Deferiprone removes cardiac iron.
+W: Discordance is real.
 Q: From what age is cardiac T2* MRI usually started in thalassaemia?
 * About 10 years (earlier if chelation history is unknown or LIC has been over 15)
 - At birth
@@ -229,6 +337,10 @@ Q: From what age is cardiac T2* MRI usually started in thalassaemia?
 - At 18 years
 - Only after heart failure develops
 E: Cardiac T2* typically begins at 10 years; earlier with unknown history (e.g., international adoption) or high LIC.
+W: At birth is too early.
+W: 2 years is too early.
+W: 18 years is too late.
+W: Waiting for failure is too late.
 Q: How often should a CBC with differential be checked in a patient taking deferiprone?
 * Weekly
 - Monthly
@@ -236,6 +348,10 @@ Q: How often should a CBC with differential be checked in a patient taking defer
 - Yearly
 - Only if febrile
 E: Deferiprone can cause agranulocytosis, so weekly CBC with differential is required.
+W: Monthly misses agranulocytosis.
+W: 3-monthly is too infrequent.
+W: Yearly is too infrequent.
+W: Fever-only checks are too late.
 
 
 Q: Why is SQUID rarely used to measure liver iron?
@@ -245,6 +361,10 @@ Q: Why is SQUID rarely used to measure liver iron?
 - It measures cardiac iron only
 - It overestimates cardiac iron
 E: MRI R2/T2* has replaced it in practice. Liver biopsy is invasive.
+W: It is non-invasive.
+W: It uses no radiation.
+W: It measures liver iron.
+W: It does not measure cardiac iron.
 
 @T hm-thal-chel | Thalassaemias | Iron chelators: deferoxamine, deferasirox, deferiprone | easy | Lanzkowsky 7e, Ch 9
 R: Start chelation after 1–2 years of transfusions (about 10–20 transfusions), ferritin over 1000 ng/mL twice, or LIC over 5 mg/g dw; usually not under 2 years. Deferoxamine (1:1, SC/IV 25–50 mg/kg over 8–24 h, 5–7 days/week; urine and faeces) causes eye, ear and bone toxicity when over-chelated. Deferasirox (2:1, oral daily; faeces) causes GI upset, raised creatinine, proteinuria, transaminase rise and rare liver failure. Deferiprone (3:1, oral three times daily; urine) causes agranulocytosis in 1–2% and is good for cardiac iron.
@@ -261,6 +381,10 @@ Q: Which chelator binds iron in a 1:1 ratio and must be given parenterally?
 - EDTA
 - Penicillamine
 E: Deferoxamine (1:1) has poor oral bioavailability and is given SC or IV; deferasirox is 2:1 and deferiprone 3:1.
+W: Deferasirox is oral, 2:1.
+W: Deferiprone is oral, 3:1.
+W: EDTA is for lead.
+W: Penicillamine is for copper.
 Q: What is the most serious adverse effect of deferiprone?
 * Agranulocytosis (about 1–2%)
 - Cataracts
@@ -268,6 +392,10 @@ Q: What is the most serious adverse effect of deferiprone?
 - Hearing loss
 - Metaphyseal dysplasia
 E: Agranulocytosis occurs in 1–2%, so weekly CBC is required and the drug is held during fever.
+W: Cataracts are deferoxamine/deferasirox.
+W: Fanconi is deferasirox.
+W: Hearing loss is deferoxamine.
+W: Metaphyseal dysplasia is deferoxamine.
 Q: Which chelator is particularly useful for reducing cardiac iron?
 * Deferiprone
 - Deferoxamine given only twice weekly
@@ -275,6 +403,10 @@ Q: Which chelator is particularly useful for reducing cardiac iron?
 - Calcium EDTA
 - Penicillamine
 E: Deferiprone is particularly effective for myocardial iron, alone or combined with deferoxamine or deferasirox.
+W: Twice-weekly DFO is inadequate.
+W: Low-dose DFX alone is inadequate.
+W: EDTA is not used.
+W: Penicillamine is not used.
 Q: Through which route is deferasirox-bound iron mainly excreted?
 * Faeces
 - Urine
@@ -282,6 +414,10 @@ Q: Through which route is deferasirox-bound iron mainly excreted?
 - Bile and urine equally
 - Breath
 E: Deferasirox iron is excreted in faeces; deferiprone in urine; deferoxamine in urine and faeces.
+W: Urine is DFO/deferiprone.
+W: Sweat is not a route.
+W: Not equally.
+W: Breath is not a route.
 Q: To avoid deferoxamine toxicity, what should the ratio of mean daily dose (mg/kg) to ferritin (ng/mL) be kept below?
 * 0.025
 - 0.25
@@ -289,6 +425,10 @@ Q: To avoid deferoxamine toxicity, what should the ratio of mean daily dose (mg/
 - 2.5
 - 10
 E: The therapeutic index should stay under 0.025; toxicity rises when the dose is high relative to iron burden.
+W: 0.25 is ten times too high.
+W: 1 is too high.
+W: 2.5 is too high.
+W: 10 is too high.
 Q: Which toxicities of deferoxamine are more common when the iron burden is low?
 * Hearing loss, visual changes and bone changes (metaphyseal dysplasia)
 - Agranulocytosis
@@ -296,6 +436,10 @@ Q: Which toxicities of deferoxamine are more common when the iron burden is low?
 - GI bleeding
 - Hepatic failure
 E: Audiological, ophthalmological and skeletal toxicities increase with over-chelation, especially in young children.
+W: Agranulocytosis is deferiprone.
+W: Proteinuria is deferasirox.
+W: GI bleeding is deferasirox.
+W: Hepatic failure is deferasirox.
 Q: What is the main renal adverse effect of deferasirox?
 * Rise in serum creatinine, with proteinuria and occasional Fanconi syndrome
 - Nephrolithiasis
@@ -303,6 +447,10 @@ Q: What is the main renal adverse effect of deferasirox?
 - Polycystic kidney change
 - Haemorrhagic cystitis
 E: Creatinine rises are common though renal failure is rare; proteinuria and tubular dysfunction can occur.
+W: Stones are not typical.
+W: AIN is not universal.
+W: Cystic change is not typical.
+W: Haemorrhagic cystitis is cyclophosphamide.
 Q: How should LFTs be monitored after starting deferasirox?
 * Every 2 weeks for the first month, then monthly
 - Only at baseline
@@ -310,6 +458,10 @@ Q: How should LFTs be monitored after starting deferasirox?
 - Every 6 months
 - Only if jaundice develops
 E: Transaminases can rise over 5 times normal, and rare fulminant hepatic failure occurs; check every 2 weeks initially, then monthly.
+W: Baseline only is inadequate.
+W: Yearly is inadequate.
+W: 6-monthly is inadequate.
+W: Waiting for jaundice is too late.
 Q: Which criterion is an indication to start chelation in a chronically transfused child?
 * Serum ferritin over 1000 ng/mL on two occasions when well
 - Ferritin over 300 ng/mL once
@@ -317,6 +469,10 @@ Q: Which criterion is an indication to start chelation in a chronically transfus
 - LIC of 1 mg/g dw
 - Age over 6 months regardless of transfusions
 E: Chelation starts after about 10–20 transfusions, ferritin over 1000 twice, or LIC over 5 mg/g dw, usually after 1–2 years of transfusion.
+W: 300 once is too low.
+W: Not any transfusion.
+W: LIC 1 is normal.
+W: Age alone is not the criterion.
 Q: How does the film-coated deferasirox formulation compare with the dispersible tablet?
 * Its dose is about 30% lower and GI effects may be fewer
 - Its dose is twice as high
@@ -324,6 +480,10 @@ Q: How does the film-coated deferasirox formulation compare with the dispersible
 - It is excreted in urine
 - It causes agranulocytosis
 E: Film-coated tablets and granules are dosed about 30% lower and lack the lactose that may cause GI upset.
+W: It is lower, not double.
+W: It is oral.
+W: It is faecal.
+W: It does not cause agranulocytosis.
 Q: What is the target ferritin if LIC measurement is not available?
 * 500–1500 ng/mL
 - Under 50 ng/mL
@@ -331,6 +491,10 @@ Q: What is the target ferritin if LIC measurement is not available?
 - Over 5000 ng/mL
 - Exactly 1000 ng/mL
 E: A ferritin of 500–1500 ng/mL is a reasonable goal when LIC cannot be measured.
+W: Under 50 risks toxicity.
+W: 2000–3000 is too high.
+W: Over 5000 is too high.
+W: 1000 exactly is not the target.
 
 @T hm-thal-mgmt | Thalassaemias | Splenectomy, supportive care, HbF induction, luspatercept, HSCT and gene therapy | easy | Lanzkowsky 7e, Ch 9
 R: Splenectomy (now less used) is for hypersplenism or red cell needs over 250 mL/kg/year with uncontrolled iron; vaccinate at least 2 weeks before and give penicillin afterwards. Supportive care includes folic acid if not transfused, hepatitis A/B vaccines, endocrine replacement and bone health. Hydroxyurea helps NTDT; luspatercept (TGF-beta ligand trap) reduces transfusion needs in adult TDT. HSCT with an HLA-identical sibling under 14 years gives over 90% survival. Gene addition (LentiGlobin T87Q) freed most non-beta0/beta0 patients from transfusion.
@@ -350,6 +514,10 @@ Q: What annual red cell requirement suggests splenectomy may be needed in thalas
 - More than 500 mL/kg/month
 - Any transfusion requirement
 E: Splenectomy is considered for hypersplenic cytopenias or red cell needs over 250 mL/kg/year with uncontrolled iron.
+W: 50 is too low.
+W: 100 is too low.
+W: Monthly figure is wrong.
+W: Any transfusion is not enough.
 Q: Why is splenectomy used less in thalassaemia today?
 * Higher risks of pulmonary hypertension, thromboembolism and infection
 - It does not reduce transfusion needs
@@ -357,6 +525,10 @@ Q: Why is splenectomy used less in thalassaemia today?
 - It is technically impossible in children
 - It causes HbH disease
 E: Splenectomy can reduce transfusion needs but increases PHT, thrombosis and infection.
+W: It does reduce transfusion.
+W: It does not cause overload.
+W: It is possible.
+W: It does not cause HbH.
 Q: When should vaccines be given before an elective splenectomy?
 * At least 2 weeks before surgery
 - The day after surgery
@@ -364,6 +536,10 @@ Q: When should vaccines be given before an elective splenectomy?
 - Only if the child develops fever
 - Vaccines are not needed
 E: Pneumococcal, meningococcal and Hib vaccines should be given at least 2 weeks before splenectomy.
+W: After surgery is suboptimal.
+W: 6 months later is too late.
+W: Fever is irrelevant.
+W: Vaccines are needed.
 Q: What is the mechanism of luspatercept?
 * It traps TGF-beta superfamily ligands to improve late erythroid maturation
 - It induces HbF by inhibiting BCL11A
@@ -371,6 +547,10 @@ Q: What is the mechanism of luspatercept?
 - It is a JAK2 inhibitor
 - It blocks P-selectin
 E: Luspatercept is a fusion protein that binds TGF-beta family ligands, reducing ineffective erythropoiesis.
+W: BCL11A is gene editing.
+W: It does not chelate.
+W: It is not a JAK inhibitor.
+W: P-selectin is crizanlizumab.
 Q: Which adverse event was more frequent with luspatercept in the phase 3 TDT trial?
 * Thromboembolism (3.6% vs 0.9%)
 - Agranulocytosis
@@ -378,6 +558,10 @@ Q: Which adverse event was more frequent with luspatercept in the phase 3 TDT tr
 - Cataracts
 - Iron overload
 E: Thrombosis was more common; aspirin or prophylactic anticoagulation may be considered with extra risk factors such as splenectomy.
+W: Agranulocytosis is deferiprone.
+W: Hearing loss is DFO.
+W: Cataracts are chelators.
+W: Iron overload was not increased.
 Q: Which patients have the best outcome after HSCT for thalassaemia?
 * Children under 14 years with an HLA-identical sibling donor
 - Adults over 30 with a haploidentical donor
@@ -385,6 +569,10 @@ Q: Which patients have the best outcome after HSCT for thalassaemia?
 - Patients with poor chelation history
 - Any patient with a cord blood unit
 E: Under 14 with a matched sibling gives over 90% survival; hepatomegaly, fibrosis and poor chelation history worsen outcome.
+W: Older adults with haplo donors do worse.
+W: Hepatomegaly/fibrosis is Pesaro class III.
+W: Poor chelation is adverse.
+W: Cord blood alone is not best.
 Q: What dose limits hydroxyurea use in thalassaemia?
 * Neutropenia usually prevents escalation above about 20 mg/kg/day
 - Iron overload above 5 mg/kg/day
@@ -392,6 +580,10 @@ Q: What dose limits hydroxyurea use in thalassaemia?
 - Renal failure at any dose
 - Hair loss above 1 mg/kg/day
 E: HU is started at about 10 mg/kg/day, and doses above 20 mg/kg/day are usually not tolerated.
+W: Iron is not the limit.
+W: Thrombocytosis is not the limit.
+W: Renal failure is not.
+W: Hair loss is not.
 Q: In early LentiGlobin BB305 trials for TDT, which patients were most likely to stop transfusions?
 * Patients with non-beta0/beta0 genotypes
 - Patients with beta0/beta0 genotypes
@@ -399,6 +591,10 @@ Q: In early LentiGlobin BB305 trials for TDT, which patients were most likely to
 - Adults over 40 only
 - Patients with HbH disease
 E: 12 of 13 non-beta0/beta0 patients stopped transfusions, while only 3 of 9 with beta0/beta0 or IVS1-110 did.
+W: β0/β0 responded less.
+W: IVS1-110 is not the answer.
+W: Age was not the factor.
+W: HbH is α-thal.
 Q: Which zinc dose improved bone mineral content in a pilot study in thalassaemia?
 * 25 mg daily for 18 months
 - 1 mg daily
@@ -406,6 +602,10 @@ Q: Which zinc dose improved bone mineral content in a pilot study in thalassaemi
 - 500 mg weekly
 - 10 g daily
 E: Zinc 25 mg daily for 18 months increased whole-body bone mineral content compared with placebo.
+W: 1 mg is too low.
+W: 220 mg TDS is excessive.
+W: Weekly 500 mg is not the regimen.
+W: 10 g is toxic.
 Q: From what age should yearly bone densitometry begin in thalassaemia major?
 * 10 years
 - 2 years
@@ -413,6 +613,10 @@ Q: From what age should yearly bone densitometry begin in thalassaemia major?
 - 18 years
 - 30 years
 E: Yearly DXA and gonadal hormone evaluation should start by age 10.
+W: 2 years is too early.
+W: 5 years is too early.
+W: 18 is too late.
+W: 30 is too late.
 
 @T hm-thal-acute | Thalassaemias | The acutely ill thalassaemia patient and NTDT | easy | Lanzkowsky 7e, Ch 9
 R: Acute illness in thalassaemia is usually sepsis (encapsulated organisms; Yersinia with iron overload and deferoxamine), iron cardiomyopathy or endocrine crisis such as DKA. In shock, distinguish cardiogenic (ECG, echo, CVP) from septic shock. Cardiogenic shock needs continuous IV deferoxamine 50–60 mg/kg/day plus deferiprone, careful diuresis, hydrocortisone and tight glucose control. Septic shock needs cultures, broad-spectrum antibiotics, holding chelation, 10 mL/kg fluid boluses, pressors and hydrocortisone. NTDT patients keep Hb 7–10 g/dL without transfusion but load iron by absorption.
@@ -432,6 +636,10 @@ Q: Which organism is a particular risk in iron-overloaded thalassaemia patients 
 - Mycoplasma pneumoniae
 - Clostridium difficile
 E: Yersinia uses iron and deferoxamine as a siderophore, so overload and DFO raise infection risk.
+W: Strep is not iron-linked.
+W: Candida is not.
+W: Mycoplasma is not.
+W: C. difficile is not.
 Q: A thalassaemia patient presents in cardiogenic shock from iron cardiomyopathy. What chelation is recommended?
 * Continuous IV deferoxamine 50–60 mg/kg/day plus deferiprone as soon as possible
 - Stop all chelation
@@ -439,6 +647,10 @@ Q: A thalassaemia patient presents in cardiogenic shock from iron cardiomyopathy
 - Weekly SC deferoxamine
 - Phlebotomy only
 E: Intensive continuous DFO combined with deferiprone is started immediately.
+W: Stopping is wrong.
+W: DFX alone is inadequate.
+W: Weekly SC is inadequate.
+W: Phlebotomy is impossible in anaemia.
 Q: What should happen to chelation in a thalassaemia patient with septic shock?
 * Hold chelation until the infection is under control
 - Double the deferoxamine dose
@@ -446,6 +658,10 @@ Q: What should happen to chelation in a thalassaemia patient with septic shock?
 - Continue unchanged
 - Add a second chelator
 E: Chelation is held during septic shock, while antibiotics, fluids, pressors and hydrocortisone are given.
+W: Doubling worsens infection risk.
+W: Switching is not advised.
+W: Continuing is not advised.
+W: Adding is not advised.
 Q: Why is hydrocortisone given presumptively to a thalassaemia patient in shock?
 * Adrenal insufficiency from iron overload is common
 - It reduces iron absorption
@@ -453,6 +669,10 @@ Q: Why is hydrocortisone given presumptively to a thalassaemia patient in shock?
 - It improves chelator efficacy
 - It prevents transfusion reactions
 E: Iron-related adrenal insufficiency is frequent, so stress-dose hydrocortisone is given in both cardiogenic and septic shock.
+W: It does not reduce absorption.
+W: It does not treat Yersinia.
+W: It does not improve chelation.
+W: It is not for reactions.
 Q: Why must diuretics be used carefully in cardiogenic shock in thalassaemia?
 * Preload is high from chronic anaemia, and over-diuresis can cause acute renal failure
 - Diuretics chelate iron
@@ -460,6 +680,10 @@ Q: Why must diuretics be used carefully in cardiogenic shock in thalassaemia?
 - Diuretics are contraindicated in all children
 - Diuretics raise ferritin
 E: Chronic anaemia raises baseline preload; aggressive diuresis may precipitate renal failure.
+W: Diuretics do not chelate.
+W: They do not cause haemolysis.
+W: They are not contraindicated.
+W: They do not raise ferritin.
 Q: What Hb range do patients with NTDT usually maintain without transfusion?
 * 7–10 g/dL
 - 3–5 g/dL
@@ -467,6 +691,10 @@ Q: What Hb range do patients with NTDT usually maintain without transfusion?
 - 13–15 g/dL
 - Over 15 g/dL
 E: NTDT (thalassaemia intermedia) patients generally keep Hb between 7 and 10 g/dL.
+W: 3–5 is TDT-level.
+W: 11–13 is near normal.
+W: 13–15 is normal.
+W: Over 15 is not NTDT.
 Q: Which dietary advice reduces iron absorption in NTDT?
 * Drinking a cup of tea with every meal and avoiding iron-fortified foods
 - Taking vitamin C with each meal
@@ -474,6 +702,10 @@ Q: Which dietary advice reduces iron absorption in NTDT?
 - Using iron-fortified cereals
 - Drinking orange juice with meals
 E: Tea inhibits non-heme iron absorption; iron-fortified foods should be avoided.
+W: Vitamin C increases absorption.
+W: Red meat increases absorption.
+W: Fortified cereal increases intake.
+W: Orange juice increases absorption.
 Q: Which threshold indicates chelation in NTDT?
 * Ferritin of 800 ng/mL or more (or LIC 5 mg/g dw or more, or transferrin saturation 70%)
 - Ferritin over 100 ng/mL
@@ -481,6 +713,10 @@ Q: Which threshold indicates chelation in NTDT?
 - Ferritin over 5000 ng/mL only
 - Chelation is never needed in NTDT
 E: In NTDT ferritin underestimates iron burden, so thresholds are lower; LIC can guide treatment.
+W: 100 is too low.
+W: Not any rise.
+W: 5000 is too late.
+W: Chelation is needed.
 Q: Which statement about facial bone changes in NTDT is correct?
 * Chronic transfusion can prevent them but not reverse them
 - They always regress after splenectomy
@@ -488,6 +724,10 @@ Q: Which statement about facial bone changes in NTDT is correct?
 - They never occur in NTDT
 - They are reversed by hydroxyurea within weeks
 E: Children should be monitored for facial changes, which can be prevented but not reversed by transfusion.
+W: Splenectomy does not reverse them.
+W: Chelation does not reverse them.
+W: They occur.
+W: HU does not reverse them quickly.
 Q: What iron overload mechanism predominates in NTDT?
 * Increased absorption of dietary iron
 - Regular transfusions every 3 weeks
@@ -495,6 +735,10 @@ Q: What iron overload mechanism predominates in NTDT?
 - Haemochromatosis gene mutations in all patients
 - Iron-containing chelators
 E: Ineffective erythropoiesis suppresses hepcidin, increasing dietary iron absorption even without transfusion.
+W: NTDT is not regularly transfused.
+W: Parenteral iron is not given.
+W: HFE is not universal.
+W: Chelators remove iron.
 
 Q: Which statement about hydroxyurea in non-transfusion-dependent thalassaemia (NTDT) is supported by Lanzkowsky?
 * It raises HbF and mean Hb and can make some patients transfusion-independent
@@ -503,3 +747,7 @@ Q: Which statement about hydroxyurea in non-transfusion-dependent thalassaemia (
 - It works only in α-thalassaemia
 - It increases transfusion requirements
 E: HbF induction benefits some NTDT patients, including HbE/β-thalassaemia.
+W: It is used in HbE/β-thal.
+W: It raises HbF.
+W: It is not limited to α-thal.
+W: It reduces needs.
