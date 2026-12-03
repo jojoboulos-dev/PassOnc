@@ -12,13 +12,18 @@ def parse(path,subj):
         elif ln.startswith('R: '): cur['review']=ln[3:]
         elif ln.startswith('N: '): cur['notes'].append(ln[3:])
         elif ln.startswith('Q: '):
-            q={'t':cur['id'],'q':ln[3:],'o':[],'a':None,'e':''}; qs.append(q)
+            q={'t':cur['id'],'q':ln[3:],'o':[],'a':None,'e':'','w':[]}; qs.append(q)
         elif ln.startswith('* '): q['a']=len(q['o']); q['o'].append(ln[2:])
         elif ln.startswith('- '): q['o'].append(ln[2:])
         elif ln.startswith('E: '): q['e']=ln[3:]
+        elif ln.startswith('W: '): q['w'].append(ln[3:])
         else: errs.append((path,ln[:60]))
     for x in qs:
         if len(x['o'])!=5 or x['a'] is None: errs.append((path,'BADQ '+x['q'][:60]))
+        if x['w']:
+            if len(x['w'])!=4: errs.append((path,'BADW '+x['q'][:60])); x['w']=[]
+            else: w=list(x['w']); w.insert(x['a'],''); x['w']=w
+        if not x['w']: del x['w']
     return topics,qs,errs
 def key(q): return hashlib.sha1((q['t']+'|'+q['q']).encode()).hexdigest()[:10]
 T=[];Q=[];E=[]
