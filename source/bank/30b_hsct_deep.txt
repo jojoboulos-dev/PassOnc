@@ -64,6 +64,57 @@ Q: What IVIG dosing is used after allogeneic HSCT?
 - They cause hyperphosphataemia
 E: IVIG replaces antibody during post-transplant combined immunodeficiency.
 
+
+Q: Letermovir prophylaxis after HSCT targets:
+* CMV (terminase complex inhibitor), given to seropositive recipients
+- EBV
+- Adenovirus
+- BK virus
+- HHV-6
+E: Letermovir reduces clinically significant CMV infection without marrow toxicity.
+Q: Adenovirus infection after HSCT is treated with:
+* Cidofovir (and virus-specific T cells), with reduction of immunosuppression
+- Ganciclovir
+- Oseltamivir
+- Aciclovir
+- Ribavirin only
+E: Cidofovir is nephrotoxic (give probenecid and hydration); brincidofovir is an alternative.
+Q: EBV-PTLD after HSCT is managed initially with:
+* Rituximab and reduction of immunosuppression, guided by EBV PCR
+- Ganciclovir alone
+- Steroids alone
+- Radiotherapy alone
+- Observation
+E: Pre-emptive rituximab is given for rising EBV DNA; EBV-specific CTLs are an option.
+Q: BK virus after HSCT typically causes:
+* Haemorrhagic cystitis
+- Pneumonitis
+- Encephalitis
+- Hepatitis
+- Retinitis
+E: Late haemorrhagic cystitis (BK) differs from early cystitis caused by cyclophosphamide metabolite acrolein.
+Q: HHV-6 reactivation after HSCT (especially cord) can cause:
+* Encephalitis (limbic) and delayed engraftment
+- Haemorrhagic cystitis
+- Hepatitis B flare
+- Retinitis
+- Mononucleosis
+E: Treated with foscarnet or ganciclovir.
+Q: PJP prophylaxis after allogeneic HSCT continues:
+* Until immunosuppression stops and CD4 count recovers (at least 6 months)
+- For 2 weeks only
+- Only during neutropenia
+- Not needed
+- Only if HIV positive
+E: Co-trimoxazole is preferred; alternatives include pentamidine, dapsone or atovaquone.
+Q: Varicella prophylaxis after HSCT uses:
+* Aciclovir/valaciclovir for about 1 year (longer with immunosuppression)
+- Live varicella vaccine at day 30
+- IVIG only
+- No prophylaxis
+- Ganciclovir
+E: Live vaccines are delayed to ≥24 months if no GVHD or immunosuppression.
+
 @T hsct-gvhd-sos | Hematopoietic stem cell transplantation | Chronic GVHD, ECP/PUVA, ruxolitinib and sinusoidal obstruction syndrome | easy | Lanzkowsky ch. 30
 R: GVHD occurs when donor T cells recognise host alloantigens; prophylaxis includes calcineurin inhibitors, methotrexate, ATG (in vivo T-cell depletion) or ex vivo T-cell depletion, and female parous donors increase risk. Acute GVHD is treated with methylprednisolone 1–2 mg/kg/day (topical beclomethasone/budesonide for GI disease); steroid-refractory GVHD responds to ruxolitinib (JAK1/2 inhibition of STAT signalling) and extracorporeal photopheresis. Chronic GVHD resembles autoimmune disease: lichenoid or sclerodermatous skin, sicca and oral lichenoid change, oesophageal and GI fibrosis, cholestatic liver disease, bronchiolitis obliterans and joint contractures. Sinusoidal obstruction syndrome (SOS/VOD) — fibrous obliteration of small hepatic vessels — gives painful hepatomegaly, weight gain/ascites and jaundice; pre-existing hepatitis is a strong risk factor; defibrotide treats it.
 N: ECP: the patient's (donor-derived) leukocytes are collected, treated with psoralen (methoxsalen/Uvadex) and UVA light and reinfused — reduces steroid need in refractory acute and chronic GVHD.
@@ -128,6 +179,57 @@ Q: Which topical therapy is used for gastrointestinal GVHD?
 - Oral vancomycin
 - Loperamide alone
 E: Non-absorbed steroids limit systemic exposure.
+
+
+Q: Belumosudil is used for:
+* Chronic GVHD after ≥2 prior lines (ROCK2 inhibitor)
+- Acute GVHD prophylaxis
+- SOS
+- CMV
+- Engraftment syndrome
+E: Axatilimab (CSF-1R) and ruxolitinib (REACH3) are other options in chronic GVHD.
+Q: Bronchiolitis obliterans syndrome after HSCT is:
+* A lung manifestation of chronic GVHD with obstructive spirometry
+- Restrictive lung disease from TBI only
+- Acute infection
+- Fluid overload
+- Pulmonary embolism
+E: Treated with FAM (fluticasone, azithromycin, montelukast) and systemic therapy.
+Q: Engraftment syndrome is characterised by:
+* Fever, rash and capillary leak around neutrophil recovery
+- Hepatomegaly and ascites before engraftment
+- Late-onset bronchiolitis
+- Haemorrhagic cystitis
+- Pure red cell aplasia
+E: It responds to short-course steroids.
+Q: Transplant-associated TMA presents with:
+* Haemolysis with schistocytes, raised LDH, thrombocytopenia, hypertension and proteinuria
+- Hepatomegaly with ascites only
+- Pancytopenia with hypocellular marrow
+- Rash only
+- Neutrophilia
+E: Calcineurin inhibitors contribute; eculizumab (complement blockade) is used for high-risk TA-TMA.
+Q: The defibrotide mechanism includes:
+* Endothelial protection with pro-fibrinolytic and antithrombotic effects
+- Direct thrombin inhibition
+- Vitamin K antagonism
+- Platelet glycoprotein IIb/IIIa blockade
+- Antiviral activity
+E: Main risk is bleeding; hold for active haemorrhage.
+Q: Which skin finding suggests chronic rather than acute GVHD?
+* Lichen planus-like changes or sclerosis
+- Maculopapular rash on palms
+- Erythroderma within 3 weeks
+- Bullae in the first month
+- Morbilliform rash only
+E: NIH diagnostic signs include poikiloderma, lichen planus-like features and sclerosis.
+Q: Graft failure is more common with:
+* Cord blood, HLA mismatch, low cell dose, RIC and non-malignant disease (e.g. haemoglobinopathies)
+- Matched sibling marrow in leukaemia
+- High CD34 dose
+- Myeloablative conditioning
+- Autologous grafts in all
+E: Donor-specific anti-HLA antibodies also increase risk.
 
 @T hsct-celltx-gene | Hematopoietic stem cell transplantation | MRD before HSCT, adoptive cell therapies and gene therapy | easy | Lanzkowsky ch. 30
 R: Pre-transplant MRD strongly predicts relapse, yet cure is still possible for MRD-positive patients; survival rose as pre-HSCT MRD fell (about 29%, 52% and 68% across decreasing MRD strata in one pediatric ALL/AML series), and NGS-MRD guides post-HSCT interventions. Adoptive cell therapies include CAR-T cells (MHC-independent; extracellular binding, hinge, transmembrane and intracellular signalling domains; viral vector transduction), CAR-NK cells, tumour-infiltrating lymphocytes and TCR-engineered T cells. Gene therapy uses integrating retro/lentiviral vectors for ex vivo HSC modification, AAV vectors for in vivo delivery (haemophilia), or gene editing with zinc-finger nucleases, TALENs or CRISPR.
@@ -194,3 +296,53 @@ Q: What principle justifies high-dose chemotherapy with stem cell rescue?
 - Rescue prevents GVHD
 - It shortens treatment time only
 E: Combination agents also overcome heterogeneity and resistance.
+
+Q: Exagamglogene autotemcel (exa-cel) for sickle cell disease works by:
+* CRISPR editing of the BCL11A erythroid enhancer to raise fetal haemoglobin
+- Adding a normal β-globin gene with a lentivirus
+- Allogeneic HSCT from a sibling
+- Silencing α-globin
+- Correcting the HbS mutation by base editing in vivo
+E: It needs myeloablative busulfan conditioning; lovo-cel and beti-cel are lentiviral additions.
+Q: Insertional oncogenesis was a complication of:
+* Early gammaretroviral gene therapy (e.g. for X-SCID, WAS)
+- CRISPR editing
+- AAV liver gene therapy
+- Autologous HSCT
+- Cord blood transplant
+E: Self-inactivating lentiviral vectors reduced this risk.
+Q: Virus-specific T cells (e.g. posoleucel, tabelecleucel) are used for:
+* Refractory viral infections or EBV-PTLD after HSCT
+- GVHD prophylaxis
+- Conditioning
+- Mobilisation
+- SOS
+E: Third-party banked VSTs allow rapid use.
+Q: Donor lymphocyte infusion is limited by:
+* Risk of GVHD
+- Graft failure
+- TLS
+- SOS
+- Ototoxicity
+E: DLI is most effective in CML and early molecular relapse.
+Q: Atidarsagene autotemcel is gene therapy for:
+* Metachromatic leukodystrophy
+- SCID
+- Thalassaemia
+- Haemophilia A
+- Fanconi anaemia
+E: Must be given before symptoms or very early.
+Q: Haemophilia B gene therapy (etranacogene) uses:
+* AAV vector delivering factor IX to hepatocytes
+- Lentiviral HSC transduction
+- CRISPR in marrow
+- Allogeneic HSCT
+- Liver transplant
+E: AAV vectors are mostly non-integrating (episomal).
+Q: Why is MRD-negativity before HSCT for ALL important?
+* MRD-positive patients have higher post-transplant relapse
+- It reduces GVHD
+- It improves engraftment
+- It prevents SOS
+- It reduces infections
+E: Blinatumomab or CAR-T may be used to achieve MRD negativity before HSCT.

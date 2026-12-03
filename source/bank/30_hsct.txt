@@ -65,6 +65,57 @@ Q: In ELIANA (tisagenlecleucel), 12-month EFS and OS were approximately:
 - 73% and 90%
 E: Lanzkowsky reports overall response 81% with MRD negativity; tisagenlecleucel was FDA-approved in 2017 for R/R B-ALL up to age 25.
 
+
+Q: Which non-malignant condition is a classic indication for allogeneic HSCT in infancy?
+* Severe combined immunodeficiency (SCID)
+- Hereditary spherocytosis
+- Iron deficiency anaemia
+- Immune thrombocytopenia
+- G6PD deficiency
+E: SCID is fatal without HSCT (or gene therapy); outcomes are best when transplanted early, before infections.
+Q: Severe aplastic anaemia with an HLA-matched sibling donor is treated first with:
+* Allogeneic HSCT from the matched sibling
+- Immunosuppression only in all cases
+- Autologous HSCT
+- Splenectomy
+- Long-term steroids
+E: Matched-sibling HSCT is first-line for children with SAA; IST (ATG + ciclosporin ± eltrombopag) is used when no matched donor exists, though matched unrelated HSCT is increasingly used upfront.
+Q: Autologous HSCT is used in paediatric oncology mainly for:
+* Dose intensification in chemosensitive solid tumours (high-risk neuroblastoma, relapsed HL)
+- Graft-versus-leukaemia effect in AML
+- Correcting inherited marrow failure
+- Treating SCID
+- Treating thalassaemia
+E: Autologous stem cells rescue marrow after myeloablative chemotherapy; there is no GVL effect.
+Q: Which haemoglobinopathy is an accepted indication for allogeneic HSCT?
+* Transfusion-dependent β-thalassaemia and severe sickle cell disease
+- Thalassaemia trait
+- HbE trait
+- Sickle cell trait
+- Hereditary persistence of fetal haemoglobin
+E: HSCT is curative; gene therapies (exa-cel, beti-cel, lovo-cel) are now alternatives.
+Q: Which lysosomal disorder benefits from early HSCT before neurological decline?
+* Hurler syndrome (MPS I)
+- Gaucher type 1 (mild)
+- Fabry disease
+- Pompe disease
+- MPS IV
+E: HSCT before age ~2 years preserves cognition in Hurler; enzyme replacement does not cross the BBB.
+Q: HSCT is indicated in which primary HLH situation?
+* Familial HLH (e.g. PRF1, UNC13D) or recurrent/refractory HLH
+- Single EBV-HLH episode that resolves
+- Macrophage activation syndrome responding to steroids
+- Infection-associated HLH that resolves fully
+- Never
+E: Genetic HLH is fatal without HSCT; reduced-intensity conditioning lowers TRM.
+Q: Chronic granulomatous disease is curable by:
+* Allogeneic HSCT
+- Interferon-gamma alone
+- Lifelong antibiotics alone
+- Splenectomy
+- IVIG
+E: Prophylaxis (co-trimoxazole, itraconazole, IFN-γ) reduces infections; HSCT is curative.
+
 @T hsct-donor | Hematopoietic stem cell transplantation | HLA matching, donor selection and stem cell sources | easy | Lanzkowsky ch. 30
 R: HLA genes lie on chromosome 6p; class I (A, B, C — α chain + β2-microglobulin, on nucleated cells and platelets) and class II (DR, DQ, DP — αβ heterodimers, exogenous antigen presentation), inherited as haplotypes. Only 20–25% have a matched sibling (each sibling has a 25% chance). Unrelated adult donors: high-resolution match ≥7/8 (A, B, C, DRB1); 10/10 or 12/12 preferred. Cord blood: ≥4/6 (A, B low/intermediate, DRB1 high) historically; ≥6/8 high-resolution better; minimum TNC ≥2.5 × 10⁷/kg.
 N: Related donor priority: HLA-identical sibling → 10/10 matched relative → single antigen/allele-mismatched relative.
@@ -171,6 +222,22 @@ Q: Which HLA typing method has recently become routine?
 - Trough level >100 µg/mL
 E: NGS gives high-resolution allele-level typing and resolves ambiguities from SSP/SSO methods.
 
+
+Q: The chance that any one full sibling is HLA-identical is:
+* 25%
+- 50%
+- 10%
+- 100%
+- 75%
+E: Each sibling inherits one of two haplotypes from each parent.
+Q: Post-transplant cyclophosphamide enables:
+* Haploidentical HSCT with acceptable GVHD rates
+- Cord blood expansion
+- Autologous purging
+- ABO matching
+- Better engraftment of matched sibling grafts only
+E: PTCy kills alloreactive proliferating T cells on days +3 and +4, sparing regulatory and memory cells.
+
 @T hsct-cond | Hematopoietic stem cell transplantation | Conditioning, engraftment and supportive care in HSCT | easy | Lanzkowsky ch. 30
 R: Myeloablative conditioning uses TBI or busulfan plus one or two drugs (TBI/cyclophosphamide or etoposide for ALL; Bu/Cy or TBI/Cy for AML, CML, MDS, JMML). Reduced-intensity regimens rely on donor T cells (graft-versus-tumour) with less toxicity but strong immunosuppression to prevent rejection. Neutrophil engraftment = first of 3 consecutive days with ANC >500; platelet engraftment = first of 3 consecutive values >50,000 (per Lanzkowsky) transfusion independent; usually within 3 weeks. Early mortality can reach 20%.
 N: Lymphoma conditioning: CBV (cyclophosphamide, BCNU, etoposide) or BEAM (BCNU, etoposide, cytarabine, melphalan).
@@ -270,6 +337,29 @@ Q: What is the typical busulfan exposure target for myeloablative conditioning q
 - Fixed dose with no monitoring
 - Live oral polio vaccine
 E: Targeting busulfan exposure lowers SOS and graft failure and improves efficacy.
+
+
+Q: Myeloablative conditioning differs from reduced-intensity conditioning in that it:
+* Irreversibly ablates host marrow and requires stem cell rescue
+- Relies only on immunosuppression
+- Has lower toxicity
+- Is used only in elderly patients
+- Never includes TBI
+E: RIC relies more on immunosuppression and GVL; it is used for non-malignant disease and frail patients.
+Q: TBI-based conditioning in children is associated with which late effect?
+* Growth failure, cataracts, endocrinopathy and neurocognitive impairment
+- Ototoxicity only
+- No late effects
+- Hepatic VOD only
+- Pure red cell aplasia
+E: FORUM showed TBI + etoposide superior to chemo-conditioning for ALL ≥4 years, at the cost of late effects.
+Q: Busulfan is given with therapeutic drug monitoring because:
+* Exposure (AUC) varies widely and affects toxicity (SOS) and engraftment/relapse
+- It is excreted unchanged in urine
+- It has no toxicity
+- It is oral only
+- It cannot cross the BBB
+E: Busulfan also causes seizures: give levetiracetam prophylaxis.
 
 @T hsct-gvhd | Hematopoietic stem cell transplantation | Graft-versus-host disease | easy | Lanzkowsky ch. 30
 R: GVHD results from donor T cells recognising host alloantigens. Acute GVHD typically appears in the first 100 days (often days 30–50) and chronic GVHD from days 80–180, but diagnosis rests on clinical features, not timing. aGVHD affects 20–80% (more with mismatch/unrelated donors); grade II–IV aGVHD lowers relapse 2.5-fold (graft-versus-leukaemia). Prophylaxis: calcineurin inhibitor + methotrexate (± MMF, sirolimus, steroids), ATG, post-transplant cyclophosphamide or graft T-cell depletion. Treatment: methylprednisolone 2 mg/kg/day; steroid-refractory = progression by day 3 or no improvement by day 7; ruxolitinib approved ≥12 y.
@@ -379,3 +469,11 @@ Q: A Schirmer test wetting of less than what length indicates ocular chronic GVH
 - 20 mm
 - 30 mm
 E: Keratoconjunctivitis sicca causes burning, photophobia and pain.
+
+Q: Abatacept added to calcineurin inhibitor + methotrexate GVHD prophylaxis:
+* Reduced severe acute GVHD (approved 2021 for unrelated donor HSCT)
+- Increased GVHD
+- Replaced all prophylaxis
+- Treats chronic GVHD only
+- Is used for SOS
+E: Abatacept blocks CD28 co-stimulation (ABA2 trial).

@@ -21,6 +21,92 @@ Q: As neutrophils recover after AML induction, a child develops fever and new hy
 - Drug fever from cytarabine
 - Hepatoblastoma
 E: Lesions often appear only once neutrophils recover. Treat with prolonged fluconazole or echinocandin and do not delay further chemotherapy. Steroids may help IRIS.
+
+Q: Primary graft failure is defined as:
+* No neutrophil engraftment by day +28 (+42 for cord)
+- Loss of graft after initial engraftment
+- Poor graft function with full chimerism
+- GVHD grade IV
+- Delayed platelet recovery
+E: Secondary graft failure is loss after engraftment; both need second HSCT or boost.
+Q: Poor graft function differs from graft failure because:
+* Donor chimerism is full but cytopenias persist
+- There is no donor chimerism
+- It occurs only before day 28
+- It is caused by relapse
+- It never improves
+E: CD34-selected stem cell boost or eltrombopag can help.
+Q: Chimerism analysis measures:
+* The proportion of donor vs recipient cells (STR PCR), often in lineage subsets
+- HLA antibody titres
+- CMV viral load
+- Stem cell dose
+- ABO group
+E: Falling donor chimerism may precede relapse or graft rejection.
+Q: Mixed chimerism after HSCT for non-malignant disease is:
+* Often sufficient to correct the disease
+- Always a sign of relapse
+- Always requires second HSCT
+- Never acceptable
+- A sign of GVHD
+E: In haemoglobinopathies, ~20% donor myeloid cells can be curative.
+Q: IRIS (immune reconstitution inflammatory syndrome) in oncology is classically seen with:
+* Neutrophil recovery in patients with fungal infection (e.g. hepatosplenic candidiasis)
+- Neutropenia onset
+- Steroid initiation
+- Platelet transfusion
+- TLS
+E: Worsening lesions with count recovery do not always mean treatment failure.
+Q: Hepatosplenic candidiasis is diagnosed by:
+* Bull's-eye lesions on imaging after neutrophil recovery, with persistent fever
+- Positive blood cultures in all
+- Normal imaging
+- Diarrhoea
+- Rash
+E: Treated with prolonged antifungal therapy; chemotherapy can continue.
+Q: Donor-specific anti-HLA antibodies before HSCT:
+* Increase the risk of graft failure, especially in haplo and cord grafts
+- Have no relevance
+- Prevent GVHD
+- Improve engraftment
+- Only matter for autologous grafts
+E: Desensitisation or donor change may be needed.
+Q: Pure red cell aplasia after HSCT occurs mainly with:
+* Major ABO incompatibility (recipient anti-donor isohaemagglutinins)
+- Minor ABO incompatibility
+- Matched ABO grafts
+- Autologous grafts
+- CMV infection only
+E: It usually resolves; persistent cases can be treated with rituximab or daratumumab.
+Q: Passenger lymphocyte syndrome after HSCT causes:
+* Haemolysis 1–2 weeks after minor ABO-incompatible transplant
+- Graft failure
+- Pure red cell aplasia
+- SOS
+- GVHD of skin
+E: Donor B lymphocytes make antibodies against recipient red cells.
+Q: Idiopathic pneumonia syndrome after HSCT:
+* Is diffuse lung injury without infection, with high mortality
+- Is always viral
+- Responds to antibiotics
+- Occurs only after autologous HSCT
+- Is benign
+E: Etanercept and steroids have been used.
+Q: Diffuse alveolar haemorrhage after HSCT is suggested by:
+* Progressively bloodier BAL aliquots
+- Clear BAL
+- Positive galactomannan
+- Pleural effusion only
+- Bronchiolitis
+E: Treated with high-dose steroids and supportive care.
+Q: Posterior reversible encephalopathy syndrome after HSCT is often caused by:
+* Calcineurin inhibitors with hypertension
+- Busulfan seizures only
+- CMV
+- Adenovirus
+- Platelet transfusion
+E: Control blood pressure and change immunosuppression.
+
 @T exam-gaps-drugs | Oncologic emergencies and supportive care | Past-exam gaps: vincristine extravasation, oxaliplatin, trabectedin and Stenotrophomonas | easy | NCI past papers; Lanzkowsky ch. 31–32
 R: Vinca alkaloids are vesicants. After extravasation, apply warm compresses and inject hyaluronidase around the site; cold is used for anthracyclines. Intrathecal vincristine is fatal, so it should be dispensed in a minibag labelled "for IV use only". Oxaliplatin causes acute cold-induced neuropathy (pharyngolaryngeal dysaesthesia) and chronic cumulative sensory neuropathy, with little nephro- or ototoxicity. Trabectedin binds the DNA minor groove and blocks transcription; it is used in soft-tissue sarcomas, especially myxoid liposarcoma, and causes hepatotoxicity, myelosuppression and rhabdomyolysis. Stenotrophomonas maltophilia is intrinsically resistant to carbapenems, and TMP-SMX is the treatment of choice.
 Q: Which local measures are recommended after vincristine extravasation?
@@ -51,3 +137,82 @@ Q: What is the mechanism of trabectedin?
 - Alkylation at the O6 position of guanine
 - Proteasome inhibition
 E: It is used in liposarcoma and leiomyosarcoma (and studied in pediatric sarcomas). Dexamethasone premedication reduces hepatotoxicity, and it can cause rhabdomyolysis.
+
+Q: Intrathecal vincristine administration is:
+* Fatal: vincristine must never be given intrathecally (label, dilute in minibags)
+- Standard CNS prophylaxis
+- Used for CNS relapse
+- Safe in small doses
+- Given with methotrexate
+E: Vinca alkaloids are dispensed in minibags to prevent this error.
+Q: Ifosfamide encephalopathy is treated with:
+* Methylene blue (and stopping ifosfamide)
+- Mesna
+- Leucovorin
+- Naloxone
+- Dexrazoxane
+E: Risk factors: low albumin, renal impairment, prior cisplatin.
+Q: Leucovorin rescue after HD-MTX works by:
+* Bypassing DHFR to provide reduced folate to normal cells
+- Increasing MTX excretion
+- Binding MTX in plasma
+- Inhibiting MTX uptake into tumour
+- Alkalinising urine
+E: Glucarpidase cleaves MTX for delayed clearance with renal failure.
+Q: Drugs that delay MTX clearance include:
+* Proton pump inhibitors, NSAIDs, co-trimoxazole and penicillins
+- Ondansetron
+- Paracetamol
+- Fluconazole only
+- Calcium carbonate
+E: Hold interacting drugs around HD-MTX.
+Q: Bleomycin pulmonary toxicity risk rises with:
+* High-concentration oxygen, cumulative dose, renal impairment and chest RT
+- Low oxygen
+- Young age only
+- Steroids
+- Hydration
+E: Avoid high FiO2 during anaesthesia in bleomycin-treated patients.
+Q: Cisplatin nephrotoxicity is reduced by:
+* Hyperhydration with saline and magnesium supplementation
+- Fluid restriction
+- NSAIDs
+- Aminoglycosides
+- Loop diuretics alone
+E: It causes magnesium wasting and reduced GFR.
+Q: Carboplatin is dosed by:
+* Target AUC using GFR (Calvert/Newell formula) or by weight in infants
+- Body weight only in all
+- Fixed dose
+- Height only
+- Not adjusted
+E: Myelosuppression (thrombocytopenia) is dose-limiting.
+Q: Actinomycin D toxicity includes:
+* Hepatopathy/SOS (especially infants), mucositis and radiation recall
+- Ototoxicity
+- Cardiomyopathy
+- Haemorrhagic cystitis
+- Pulmonary fibrosis
+E: Dose by weight in infants.
+Q: Etoposide's characteristic infusion reaction is:
+* Hypotension with rapid infusion (and hypersensitivity)
+- Hypertension
+- Bradycardia only
+- Hyperglycaemia
+- Haemorrhagic cystitis
+E: Etoposide phosphate reduces infusion reactions.
+Q: Irinotecan causes early cholinergic diarrhoea treated with:
+* Atropine
+- Loperamide for early type
+- Octreotide only
+- Metronidazole
+- Ondansetron
+E: Late diarrhoea is treated with high-dose loperamide; cefixime prophylaxis reduces it in children.
+Q: Temozolomide requires prophylaxis against:
+* PJP when given with RT (lymphopenia)
+- Candida only
+- HSV only
+- CMV
+- Toxoplasma only
+E: It is an oral alkylating agent; MGMT methylation predicts response.
+
