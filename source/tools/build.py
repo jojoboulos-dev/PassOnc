@@ -72,4 +72,13 @@ if len(sys.argv)>2:
     sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import figs as _figs
     FG=_figs.load(root); tid={t['id'] for t in T}; wid={w['id'] for w in W}
     print('figs',len(FG),'badref',[(g['id'],x) for g in FG for x in g['topics'] if x not in tid]+[(g['id'],x) for g in FG for x in g['written'] if x not in wid])
-    json.dump({'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C,'figs':FG},open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))
+    import time as _t
+    body={'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C,'figs':FG}
+    h=hashlib.sha1(json.dumps(body,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:12]
+    prev={}
+    try: prev=json.load(open(sys.argv[2]))
+    except Exception: pass
+    ver=prev.get('ver') if prev.get('hash')==h else int(_t.time())
+    body['ver']=ver; body['hash']=h
+    json.dump(body,open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))
+    json.dump({'ver':ver,'hash':h,'questions':len(Q),'topics':len(T)},open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[2])),'version.json'),'w'))

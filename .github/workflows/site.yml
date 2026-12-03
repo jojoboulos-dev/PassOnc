@@ -1,0 +1,35 @@
+name: Build site from question bank
+# Edit any file in source/bank/ (or the template/figures) on github.com and this rebuilds index.html, data.json and version.json.
+on:
+  push:
+    branches: [main]
+    paths: ['source/bank/**', 'source/app/template.html', 'source/tools/build.py', 'source/tools/figs.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Build data.json
+        working-directory: source
+        run: |
+          python3 tools/build.py bank data.json | tee build.log
+          if grep -q "BADQ" build.log; then echo "::error::A question does not have exactly 5 options (one marked with *). See the BADQ lines:"; grep BADQ build.log | head -20 | sed 's/^/::error::/'; exit 1; fi
+      - name: Build index.html
+        run: |
+          python3 - <<'PY'
+          d=open('source/data.json').read().replace('</','<\\/')
+          t=open('source/app/template.html').read().replace('__DATA__',d)
+          open('index.html','w').write(t)
+          PY
+          cp source/data.json source/version.json .
+      - name: Commit if changed
+        run: |
+          git add index.html data.json version.json source/data.json source/version.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git -c user.name="passonc-bot" -c user.email="actions@users.noreply.github.com" commit -m "Rebuild site from question bank"
+          git push

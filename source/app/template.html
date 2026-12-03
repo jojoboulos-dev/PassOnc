@@ -160,8 +160,38 @@ details.more{margin-top:10px}details.more summary{cursor:pointer;color:var(--bra
 <div class="actions hidden" id="actions"><div class="in" id="actionsIn"></div></div>
 <script id="bank" type="application/json">__DATA__</script>
 <script>
+/* Live content: use the newest question bank (downloaded copy if newer than the built-in one) */
+(function () {
+  const SITE = 'https://jojoboulos-dev.github.io/PassOnc/';
+  const isApp = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
+  const base = isApp ? SITE : '';
+  const embedded = JSON.parse(document.getElementById('bank').textContent);
+  const idb = () => new Promise((ok, no) => { const r = indexedDB.open('passonc', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const get = k => idb().then(db => new Promise(ok => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => ok(q.result); q.onerror = () => ok(null); }));
+  const put = (k, v) => idb().then(db => new Promise(ok => { const t = db.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = ok; t.onerror = ok; }));
+  function boot(bank) { window.__BANK = bank; const s = document.createElement('script'); s.textContent = document.getElementById('main').textContent; document.body.appendChild(s); }
+  async function check(cur) {
+    if (location.protocol === 'file:' || !navigator.onLine) return;
+    try {
+      const v = await (await fetch(base + 'version.json?t=' + Date.now(), { cache: 'no-store' })).json();
+      if (!v.ver || v.ver <= (cur.ver || 0) || v.hash === cur.hash) return;
+      const d = await (await fetch(base + 'data.json?v=' + v.ver, { cache: 'no-store' })).json();
+      if (!d.questions || !d.topics) return;
+      await put('bank', d);
+      const b = document.createElement('div'); b.className = 'notice';
+      b.innerHTML = '<b>New content downloaded</b> (' + d.questions.length + ' questions). <button class="linkbtn" style="color:#111;text-decoration:underline" onclick="location.reload()">Reload now</button>';
+      document.body.prepend(b);
+    } catch (e) {}
+  }
+  (window.indexedDB ? get('bank').catch(() => null) : Promise.resolve(null)).then(saved => {
+    const bank = saved && saved.ver > (embedded.ver || 0) ? saved : embedded;
+    boot(bank); setTimeout(() => check(bank), 1500);
+  });
+})();
+</script>
+<script id="main" type="text/plain">
 "use strict";
-const BANK = JSON.parse(document.getElementById('bank').textContent);
+const BANK = window.__BANK;
 const T = {}; BANK.topics.forEach(t => { t.qs = []; T[t.id] = t; });
 BANK.questions.forEach(q => { q.id = q.k; T[q.t].qs.push(q); });
 const LS = 'passonc.v1';
@@ -647,7 +677,7 @@ async function checkNotices() {
   // announcements published in notices.json on the website appear in the app
   try {
     if (location.protocol === 'file:') return;
-    const base = IS_APP ? 'https://jojoboulos-dev.github.io/passonc/' : '';
+    const base = IS_APP ? 'https://jojoboulos-dev.github.io/PassOnc/' : '';
     const r = await fetch(base + 'notices.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return;
     const N = await r.json(); store.seenN = store.seenN || [];
     const fresh = (N.notices || []).filter(n => !store.seenN.includes(n.id));

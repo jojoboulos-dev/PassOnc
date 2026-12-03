@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths: ['index.html', 'img/**', 'notices.json', 'android-app/**', '.github/workflows/android.yml']
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Build site from question bank']
+    types: [completed]
 permissions:
   contents: write
 jobs:
