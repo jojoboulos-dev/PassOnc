@@ -14,6 +14,10 @@ Q: Which disorder causes bleeding with angioid streaks and yellow papules in ski
 - Scurvy
 - Marfan syndrome
 E: Mineralisation of elastic fibres affects skin, eyes and blood vessels.
+W: EDS I lacks angioid streaks.
+W: HHT has telangiectasias.
+W: Scurvy has perifollicular bleeding.
+W: Marfan lacks these.
 Q: Where are telangiectasias most prominent in HHT?
 * Lips, tongue, face and buccal/GI mucosa
 - Palms only
@@ -21,6 +25,10 @@ Q: Where are telangiectasias most prominent in HHT?
 - Scalp only
 - Nail beds only
 E: Recurrent epistaxis is the commonest symptom.
+W: Palms only is wrong.
+W: Trunk only is wrong.
+W: Scalp only is wrong.
+W: Nail beds only is wrong.
 Q: What characterises the rash of Henoch–Schönlein purpura?
 * Palpable maculopapular purpura on the buttocks and legs, starting urticarial, with normal platelets
 - Petechiae with platelets under 20,000
@@ -28,6 +36,10 @@ Q: What characterises the rash of Henoch–Schönlein purpura?
 - Vesicles in crops
 - Linear bruises on accessible sites
 E: Joint pain, abdominal pain and nephritis accompany it.
+W: Platelets are normal in HSP.
+W: Target lesions are erythema multiforme.
+W: Vesicles are varicella.
+W: Linear bruises suggest factitious.
 Q: What proportion of ICH in pediatric ITP is intracerebral?
 * About 77%, mostly supratentorial
 - About 10%
@@ -35,6 +47,10 @@ Q: What proportion of ICH in pediatric ITP is intracerebral?
 - About 30%, mostly posterior fossa
 - None — ICH is always subarachnoid
 E: Head trauma and very low counts are risk factors.
+W: 10% underestimates.
+W: Not all subdural.
+W: 30% posterior fossa is wrong.
+W: ICH is not always subarachnoid.
 Q: Which platelet disorder is linked to excessive urokinase and responds to tranexamic acid?
 * Quebec platelet disorder
 - Bernard–Soulier syndrome
@@ -42,6 +58,10 @@ Q: Which platelet disorder is linked to excessive urokinase and responds to tran
 - Gray platelet syndrome
 - MYH9 disorder
 E: Platelet transfusion is ineffective because transfused platelets acquire the defect.
+W: BSS is not urokinase-linked.
+W: Glanzmann is not.
+W: Gray platelet is not.
+W: MYH9 is not.
 Q: Which syndrome combines albinism, platelet storage pool deficiency and pulmonary fibrosis?
 * Hermansky–Pudlak syndrome
 - Chédiak–Higashi syndrome
@@ -49,6 +69,10 @@ Q: Which syndrome combines albinism, platelet storage pool deficiency and pulmon
 - Gray platelet syndrome
 - Scott syndrome
 E: It is common in northwest Puerto Rico.
+W: CHS has giant granules and infections.
+W: WAS has eczema.
+W: Gray platelet lacks albinism.
+W: Scott syndrome is a procoagulant defect.
 Q: How is factitious purpura recognised?
 * Linear lesions on body sites the patient can reach
 - Symmetrical lesions on the back
@@ -56,6 +80,10 @@ Q: How is factitious purpura recognised?
 - Lesions with thrombocytopenia
 - Lesions only in infants
 E: Gardner–Diamond syndrome is another psychogenic bruising disorder.
+W: Symmetrical back lesions are not reachable.
+W: Soles are not typical.
+W: Platelets are normal.
+W: Not only infants.
 Q: Which EDS type carries a risk of arterial and bowel rupture?
 * Vascular (type IV) EDS
 - Classical type
@@ -63,6 +91,10 @@ Q: Which EDS type carries a risk of arterial and bowel rupture?
 - Kyphoscoliotic type
 - Arthrochalasia type
 E: COL3A1 mutations are responsible.
+W: Classical EDS is skin/joint.
+W: Hypermobile EDS is joint.
+W: Kyphoscoliotic EDS is spinal.
+W: Arthrochalasia EDS is joint.
 
 @T hm-stroke-aps | Coagulation disorders | Pediatric arterial ischaemic stroke, CSVT and antiphospholipid syndrome | easy | Lanzkowsky 7e, Ch 13
 R: Arterial ischaemic stroke in children presents with hemiparesis, speech or visual disturbance and ataxia, or non-localising signs (seizures, headache, altered consciousness); causes include arteriopathy (focal cerebral arteriopathy, dissection — posterior circulation V3 dissection recurs), cardiac emboli (valve vegetations, cardiomyopathy), sickle cell disease and prothrombotic states. MRI with diffusion is diagnostic; MRA may miss small lesions (conventional angiography if needed). Cerebral sinovenous thrombosis (CSVT) is diagnosed by MRV (or CT venography) and treated with anticoagulation, even with haemorrhagic infarcts. Antiphospholipid syndrome (lupus anticoagulant, anticardiolipin, anti-β2-glycoprotein I) causes venous and arterial thrombosis across many organs; transient antibodies follow infections, SCD, malignancy and drugs (procainamide, amoxicillin).
