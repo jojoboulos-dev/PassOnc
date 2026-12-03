@@ -176,6 +176,10 @@ Q: Which local measures are recommended after vincristine extravasation?
 - Sodium thiosulfate injection
 - Immediate surgical debridement in all cases
 E: Warmth disperses the drug. Cold and dexrazoxane are used for anthracycline extravasation, and sodium thiosulfate for mechlorethamine.
+W: Cold compresses and dexrazoxane are for anthracyclines.
+W: DMSO and cold are for anthracyclines.
+W: Sodium thiosulfate is for mechlorethamine/cisplatin.
+W: Surgery is not routinely required.
 Q: Which toxicity is characteristic of oxaliplatin rather than cisplatin?
 * Acute cold-triggered neuropathy (pharyngolaryngeal dysaesthesia)
 - Severe ototoxicity
@@ -183,6 +187,10 @@ Q: Which toxicity is characteristic of oxaliplatin rather than cisplatin?
 - Haemorrhagic cystitis
 - Pulmonary fibrosis
 E: Patients should avoid cold drinks and exposure. Chronic cumulative sensory neuropathy limits the dose.
+W: Severe ototoxicity is cisplatin.
+W: Major nephrotoxicity is cisplatin.
+W: Cystitis is oxazaphosphorine.
+W: Pulmonary fibrosis is bleomycin.
 Q: Which antibiotic is first choice for Stenotrophomonas maltophilia in a neutropenic child?
 * Trimethoprim–sulfamethoxazole
 - Meropenem
@@ -190,6 +198,10 @@ Q: Which antibiotic is first choice for Stenotrophomonas maltophilia in a neutro
 - Ceftriaxone
 - Gentamicin alone
 E: S. maltophilia is intrinsically carbapenem-resistant (L1 metallo-β-lactamase). Alternatives include levofloxacin, minocycline and cefiderocol. Risk factors are carbapenem exposure, central lines and mucositis.
+W: Meropenem is inactive.
+W: Vancomycin is inactive against Gram-negatives.
+W: Ceftriaxone is inactive.
+W: Gentamicin alone is inactive.
 Q: What is the mechanism of trabectedin?
 * It binds the DNA minor groove, disrupting transcription and DNA repair, and affects the tumour microenvironment
 - Microtubule stabilisation
@@ -197,6 +209,10 @@ Q: What is the mechanism of trabectedin?
 - Alkylation at the O6 position of guanine
 - Proteasome inhibition
 E: It is used in liposarcoma and leiomyosarcoma (and studied in pediatric sarcomas). Dexamethasone premedication reduces hepatotoxicity, and it can cause rhabdomyolysis.
+W: Microtubule stabilisation is taxanes.
+W: Topo I inhibition is irinotecan/topotecan.
+W: O6-guanine alkylation is temozolomide.
+W: Proteasome inhibition is bortezomib.
 
 Q: Intrathecal vincristine administration is:
 * Fatal: vincristine must never be given intrathecally (label, dilute in minibags)
@@ -205,6 +221,10 @@ Q: Intrathecal vincristine administration is:
 - Safe in small doses
 - Given with methotrexate
 E: Vinca alkaloids are dispensed in minibags to prevent this error.
+W: It is never standard IT therapy.
+W: It is never used for CNS relapse IT.
+W: It is fatal at any dose IT.
+W: It is never given IT with MTX.
 Q: Ifosfamide encephalopathy is treated with:
 * Methylene blue (and stopping ifosfamide)
 - Mesna
@@ -212,6 +232,10 @@ Q: Ifosfamide encephalopathy is treated with:
 - Naloxone
 - Dexrazoxane
 E: Risk factors: low albumin, renal impairment, prior cisplatin.
+W: Mesna prevents cystitis.
+W: Leucovorin rescues MTX.
+W: Naloxone reverses opioids.
+W: Dexrazoxane protects the heart.
 Q: Leucovorin rescue after HD-MTX works by:
 * Bypassing DHFR to provide reduced folate to normal cells
 - Increasing MTX excretion
@@ -219,6 +243,10 @@ Q: Leucovorin rescue after HD-MTX works by:
 - Inhibiting MTX uptake into tumour
 - Alkalinising urine
 E: Glucarpidase cleaves MTX for delayed clearance with renal failure.
+W: It does not increase excretion.
+W: It does not bind MTX.
+W: It does not block tumour uptake.
+W: It does not alkalinise urine.
 Q: Drugs that delay MTX clearance include:
 * Proton pump inhibitors, NSAIDs, co-trimoxazole and penicillins
 - Ondansetron
@@ -226,6 +254,10 @@ Q: Drugs that delay MTX clearance include:
 - Fluconazole only
 - Calcium carbonate
 E: Hold interacting drugs around HD-MTX.
+W: Ondansetron does not delay MTX.
+W: Paracetamol does not significantly delay MTX.
+W: Fluconazole is not the main interaction.
+W: Calcium carbonate is not an interaction.
 Q: Bleomycin pulmonary toxicity risk rises with:
 * High-concentration oxygen, cumulative dose, renal impairment and chest RT
 - Low oxygen
@@ -233,6 +265,10 @@ Q: Bleomycin pulmonary toxicity risk rises with:
 - Steroids
 - Hydration
 E: Avoid high FiO2 during anaesthesia in bleomycin-treated patients.
+W: Low oxygen is not a risk factor.
+W: Not only young age.
+W: Steroids treat toxicity.
+W: Hydration does not increase risk.
 Q: Cisplatin nephrotoxicity is reduced by:
 * Hyperhydration with saline and magnesium supplementation
 - Fluid restriction
@@ -240,6 +276,10 @@ Q: Cisplatin nephrotoxicity is reduced by:
 - Aminoglycosides
 - Loop diuretics alone
 E: It causes magnesium wasting and reduced GFR.
+W: Fluid restriction worsens toxicity.
+W: NSAIDs worsen toxicity.
+W: Aminoglycosides worsen toxicity.
+W: Diuretics alone do not protect.
 Q: Carboplatin is dosed by:
 * Target AUC using GFR (Calvert/Newell formula) or by weight in infants
 - Body weight only in all
@@ -247,6 +287,10 @@ Q: Carboplatin is dosed by:
 - Height only
 - Not adjusted
 E: Myelosuppression (thrombocytopenia) is dose-limiting.
+W: Weight alone is not used beyond infancy.
+W: Fixed dosing ignores renal function.
+W: Height alone is not used.
+W: Dose is adjusted for GFR.
 Q: Actinomycin D toxicity includes:
 * Hepatopathy/SOS (especially infants), mucositis and radiation recall
 - Ototoxicity
@@ -254,6 +298,10 @@ Q: Actinomycin D toxicity includes:
 - Haemorrhagic cystitis
 - Pulmonary fibrosis
 E: Dose by weight in infants.
+W: Ototoxicity is platinum.
+W: Cardiomyopathy is anthracycline.
+W: Cystitis is oxazaphosphorine.
+W: Fibrosis is bleomycin.
 Q: Etoposide's characteristic infusion reaction is:
 * Hypotension with rapid infusion (and hypersensitivity)
 - Hypertension
@@ -261,6 +309,10 @@ Q: Etoposide's characteristic infusion reaction is:
 - Hyperglycaemia
 - Haemorrhagic cystitis
 E: Etoposide phosphate reduces infusion reactions.
+W: Hypertension is not typical.
+W: Bradycardia alone is not the reaction.
+W: Hyperglycaemia is not typical.
+W: Cystitis is not typical.
 Q: Irinotecan causes early cholinergic diarrhoea treated with:
 * Atropine
 - Loperamide for early type
@@ -268,6 +320,10 @@ Q: Irinotecan causes early cholinergic diarrhoea treated with:
 - Metronidazole
 - Ondansetron
 E: Late diarrhoea is treated with high-dose loperamide; cefixime prophylaxis reduces it in children.
+W: Loperamide treats late diarrhoea.
+W: Octreotide is for refractory diarrhoea.
+W: Metronidazole is antibiotic.
+W: Ondansetron is antiemetic.
 Q: Temozolomide requires prophylaxis against:
 * PJP when given with RT (lymphopenia)
 - Candida only
@@ -275,4 +331,8 @@ Q: Temozolomide requires prophylaxis against:
 - CMV
 - Toxoplasma only
 E: It is an oral alkylating agent; MGMT methylation predicts response.
+W: Candida is not the main concern.
+W: HSV is not the main concern.
+W: CMV is not the main concern.
+W: Toxoplasma is not the main concern.
 

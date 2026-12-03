@@ -13,6 +13,10 @@ Q: Which agent is contraindicated in G6PD deficiency during TLS prophylaxis?
 - Normal saline
 - Sevelamer
 E: Rasburicase produces hydrogen peroxide, causing haemolysis and methaemoglobinaemia.
+W: Allopurinol is safe in G6PD deficiency.
+W: Febuxostat is safe.
+W: Saline is safe.
+W: Sevelamer is safe.
 Q: Why is urinary alkalinisation no longer recommended in TLS?
 * It promotes calcium phosphate and xanthine precipitation
 - It increases uric acid production
@@ -20,6 +24,10 @@ Q: Why is urinary alkalinisation no longer recommended in TLS?
 - It is too expensive
 - It inactivates rasburicase
 E: Hydration without bicarbonate is the standard.
+W: It does not increase uric acid production.
+W: It does not cause hyperkalaemia.
+W: Cost is not the reason.
+W: It does not inactivate rasburicase.
 Q: What is the mechanism of rasburicase?
 * Converts uric acid to soluble allantoin
 - Inhibits xanthine oxidase
@@ -27,6 +35,10 @@ Q: What is the mechanism of rasburicase?
 - Increases renal uric acid secretion
 - Inhibits purine synthesis
 E: Allopurinol prevents new uric acid formation but does not remove existing uric acid.
+W: XO inhibition is allopurinol.
+W: Phosphate binding is sevelamer.
+W: Uricosuria is not the mechanism.
+W: Purine synthesis inhibition is not the mechanism.
 Q: When should hypocalcaemia in TLS be treated with calcium?
 * Only when symptomatic (tetany, seizures, arrhythmia)
 - Always immediately
@@ -34,6 +46,10 @@ Q: When should hypocalcaemia in TLS be treated with calcium?
 - Only if phosphate is normal
 - Only after dialysis
 E: Calcium infusion with high phosphate risks calcium-phosphate precipitation.
+W: Immediate correction risks precipitation.
+W: Symptomatic hypocalcaemia must be treated.
+W: Phosphate status matters but symptoms decide.
+W: Dialysis is not a prerequisite.
 Q: What is the first-line imaging for suspected spinal cord compression?
 * Urgent MRI of the whole spine
 - Plain X-ray only
@@ -41,6 +57,10 @@ Q: What is the first-line imaging for suspected spinal cord compression?
 - Lumbar puncture
 - Ultrasound
 E: MRI defines all levels of epidural disease.
+W: X-ray is insensitive.
+W: Bone scan does not show the cord.
+W: LP may worsen herniation.
+W: Ultrasound cannot image the spine in older children.
 Q: Which antibiotic coverage is required for typhlitis?
 * Anaerobic coverage (e.g. piperacillin–tazobactam or meropenem, or adding metronidazole)
 - Vancomycin alone
@@ -48,6 +68,10 @@ Q: Which antibiotic coverage is required for typhlitis?
 - Fluconazole alone
 - No antibiotics, only bowel rest
 E: Polymicrobial gut flora including anaerobes and Clostridia are involved.
+W: Vancomycin alone lacks Gram-negative/anaerobic cover.
+W: Oral amoxicillin is inadequate.
+W: Fluconazole alone is antifungal only.
+W: Bowel rest alone is inadequate.
 Q: What bowel wall thickness on imaging supports typhlitis?
 * More than 3 mm
 - More than 15 mm only
@@ -55,6 +79,10 @@ Q: What bowel wall thickness on imaging supports typhlitis?
 - Any visible bowel
 - Absence of bowel wall
 E: Greater thickness correlates with worse outcome.
+W: 15 mm is not the threshold.
+W: <1 mm is normal.
+W: Visible bowel is not diagnostic.
+W: Bowel wall is present.
 Q: Which tumour commonly causes hypercalcaemia via PTHrP in infants?
 * Malignant rhabdoid tumour of the kidney
 - Wilms tumour
@@ -62,6 +90,10 @@ Q: Which tumour commonly causes hypercalcaemia via PTHrP in infants?
 - Hepatoblastoma
 - Retinoblastoma
 E: Congenital mesoblastic nephroma can also cause hypercalcaemia.
+W: Wilms tumour rarely causes hypercalcaemia.
+W: Neuroblastoma rarely causes it.
+W: Hepatoblastoma rarely causes it.
+W: Retinoblastoma does not.
 Q: Why should red cell transfusion be delayed in hyperleukocytosis?
 * It increases blood viscosity and leukostasis risk
 - It causes TLS
@@ -69,6 +101,10 @@ Q: Why should red cell transfusion be delayed in hyperleukocytosis?
 - It worsens DIC
 - It causes hyperkalaemia only
 E: Keep Hb below about 10 g/dL until WBC falls.
+W: Transfusion does not cause TLS.
+W: It does not lower platelets.
+W: It does not worsen DIC.
+W: Hyperkalaemia is not the main reason.
 Q: Which finding indicates high anaesthetic risk with an anterior mediastinal mass?
 * Tracheal cross-sectional area under 50% of normal
 - Mass under 2 cm
@@ -76,6 +112,10 @@ Q: Which finding indicates high anaesthetic risk with an anterior mediastinal ma
 - Absent symptoms lying flat
 - Posterior mediastinal location only
 E: Orthopnoea, stridor, SVC obstruction and pericardial effusion are additional red flags.
+W: A small mass is low risk.
+W: Normal peak flow is reassuring.
+W: No orthopnoea is reassuring.
+W: Posterior masses spare the airway.
 Q: What is the Cairo–Bishop laboratory threshold for hyperkalaemia in TLS?
 * Potassium ≥6 mmol/L
 - Potassium ≥4 mmol/L
@@ -83,6 +123,10 @@ Q: What is the Cairo–Bishop laboratory threshold for hyperkalaemia in TLS?
 - Potassium ≤3 mmol/L
 - Any rise in potassium
 E: Two or more laboratory abnormalities within the defined window define laboratory TLS.
+W: 4 mmol/L is normal.
+W: 8 mmol/L is too high a threshold.
+W: ≤3 mmol/L is hypokalaemia.
+W: Any rise is not the criterion.
 
 
 Q: Which organisms most commonly cause typhlitis?
@@ -90,8 +134,12 @@ Q: Which organisms most commonly cause typhlitis?
 - Streptococcus pyogenes
 - Viruses only
 - Mycobacteria
-- Central diabetes insipidus from ATRA
+- Herpes simplex virus
 E: Mucosal invasion in profound neutropenia can progress to transmural necrosis and perforation. Ultrasound shows caecal wall thickening.
+W: Group A streptococcus is not typical.
+W: Viruses are not the usual cause.
+W: Mycobacteria are not typical.
+W: HSV is not typical.
 Q: What is differentiation syndrome?
 * A complication of ATRA/arsenic in APL, from flu-like illness to SIRS with respiratory distress
 - Graft failure after HSCT
@@ -99,6 +147,10 @@ Q: What is differentiation syndrome?
 - Neuroblastoma maturing into ganglioneuroma
 - Painless lymphadenopathy only
 E: It must be distinguished from sepsis, progression or HLH, and is treated with dexamethasone.
+W: Graft failure is different.
+W: TLS is different.
+W: NB maturation is different.
+W: Lymphadenopathy alone is not differentiation syndrome.
 
 
 Q: Raised intracranial pressure in a child with a brain tumour presents with:
@@ -108,6 +160,10 @@ Q: Raised intracranial pressure in a child with a brain tumour presents with:
 - Fever and rash
 - Polyuria only
 E: Dexamethasone, head elevation and urgent neurosurgery (EVD) are used.
+W: Raised ICP causes hypertension and bradycardia (Cushing).
+W: Diarrhoea is not typical.
+W: Fever and rash are not typical.
+W: Polyuria alone suggests DI.
 Q: Status epilepticus in a child with cancer should prompt a search for:
 * PRES, CNS infection, haemorrhage, metabolic causes (hyponatraemia, hypomagnesaemia) and drug toxicity
 - Hypercalcaemia only
@@ -115,6 +171,10 @@ Q: Status epilepticus in a child with cancer should prompt a search for:
 - Constipation
 - Anaemia
 E: Ifosfamide encephalopathy and IT methotrexate are other causes.
+W: Hypercalcaemia is one cause among many.
+W: Hypoglycaemia is one cause among many.
+W: Constipation does not cause seizures.
+W: Anaemia does not cause status.
 
 @T fn-deep | Oncologic emergencies and supportive care | Febrile neutropenia, prophylaxis, vaccination and late effects high-yield | easy | Lanzkowsky ch. 32–33
 R: Febrile neutropenia needs an antipseudomonal β-lactam within an hour; vancomycin is added only for specific indications, and empirical antifungals are added for fever persisting beyond 96 hours in high-risk patients. Prophylaxis includes co-trimoxazole for PJP, levofloxacin in AML and relapsed ALL, and mould-active antifungals in high-risk settings. Late effects follow exposure: anthracycline cardiomyopathy, cisplatin hearing loss, alkylator infertility, chest RT breast cancer, cranial RT endocrine and cognitive effects, and secondary leukaemias.
@@ -128,6 +188,10 @@ Q: Within what time should antibiotics be given for febrile neutropenia?
 - Only after cultures are positive
 - Within 12 hours
 E: Delay increases mortality from Gram-negative sepsis.
+W: 6 hours is too long.
+W: 24 hours is too long.
+W: Waiting for cultures is dangerous.
+W: 12 hours is too long.
 Q: Which is an indication to add vancomycin in febrile neutropenia?
 * Haemodynamic instability or suspected catheter infection
 - Any fever
@@ -135,6 +199,10 @@ Q: Which is an indication to add vancomycin in febrile neutropenia?
 - Absolute neutrophil count under 500
 - Diarrhoea
 E: Routine vancomycin does not improve outcomes.
+W: Not for any fever.
+W: Duration alone is not an indication.
+W: Neutropenia alone is not an indication.
+W: Diarrhoea is not an indication.
 Q: When is empirical antifungal therapy started in high-risk febrile neutropenia?
 * After 96 hours of persistent fever despite antibiotics
 - At the first fever
@@ -142,6 +210,10 @@ Q: When is empirical antifungal therapy started in high-risk febrile neutropenia
 - After 2 weeks
 - Never in children
 E: Investigate with CT and galactomannan as well.
+W: First fever is too early.
+W: Waiting for yeast is too late.
+W: 2 weeks is too late.
+W: Children do receive antifungals.
 Q: Which prophylaxis reduced bacteraemia in children receiving AML induction?
 * Levofloxacin
 - Penicillin V
@@ -149,6 +221,10 @@ Q: Which prophylaxis reduced bacteraemia in children receiving AML induction?
 - Vancomycin
 - Gentamicin
 E: Levofloxacin prophylaxis is also used in relapsed ALL.
+W: Penicillin V is not effective here.
+W: Co-trimoxazole alone is PJP prophylaxis.
+W: Vancomycin is not prophylaxis.
+W: Gentamicin is not oral prophylaxis.
 Q: Which is the drug of choice for Pneumocystis prophylaxis?
 * Co-trimoxazole
 - Fluconazole
@@ -156,6 +232,10 @@ Q: Which is the drug of choice for Pneumocystis prophylaxis?
 - Amoxicillin
 - Clindamycin
 E: Pentamidine, dapsone or atovaquone are alternatives.
+W: Fluconazole does not cover PJP.
+W: Acyclovir is antiviral.
+W: Amoxicillin is antibacterial.
+W: Clindamycin is not prophylaxis.
 Q: What is given after significant varicella exposure in a seronegative child on chemotherapy?
 * Varicella-zoster immune globulin within 10 days, or post-exposure acyclovir
 - Live varicella vaccine immediately
@@ -163,6 +243,10 @@ Q: What is given after significant varicella exposure in a seronegative child on
 - IVIG for measles
 - Oseltamivir
 E: Live vaccines are contraindicated during chemotherapy.
+W: Live vaccine is contraindicated.
+W: Action is needed.
+W: Measles IVIG is not the answer.
+W: Oseltamivir is for influenza.
 Q: When is primary G-CSF prophylaxis recommended?
 * When the expected febrile neutropenia risk is 20% or more
 - In every child on any chemotherapy
@@ -170,6 +254,10 @@ Q: When is primary G-CSF prophylaxis recommended?
 - Only after HSCT failure
 - Never in children
 E: It is used for intensive solid tumour regimens such as Ewing sarcoma.
+W: Not for every child.
+W: Not only ALL maintenance.
+W: Not only after HSCT failure.
+W: It is used in children.
 Q: Which cumulative doxorubicin dose markedly increases cardiomyopathy risk?
 * Above 250 mg/m²
 - Above 25 mg/m²
@@ -177,6 +265,10 @@ Q: Which cumulative doxorubicin dose markedly increases cardiomyopathy risk?
 - Any dose
 - Above 2000 mg/m²
 E: Chest RT, young age and female sex add to the risk.
+W: 25 mg/m² is a single small dose.
+W: 50 mg/m² is low.
+W: Risk is dose-related.
+W: 2000 mg/m² is far beyond use.
 Q: What is the most radiosensitive pituitary axis after cranial irradiation?
 * Growth hormone
 - TSH
@@ -184,6 +276,10 @@ Q: What is the most radiosensitive pituitary axis after cranial irradiation?
 - Prolactin
 - Gonadotropins
 E: GH deficiency follows doses above about 18 Gy.
+W: TSH is less sensitive.
+W: ACTH is less sensitive.
+W: Prolactin rises.
+W: Gonadotropins are less sensitive than GH.
 Q: When should breast cancer screening start in women who received chest radiotherapy?
 * At age 25 or 8 years after RT, whichever is later
 - At age 50
@@ -191,6 +287,10 @@ Q: When should breast cancer screening start in women who received chest radioth
 - Only if symptomatic
 - At age 18 regardless of RT
 E: Annual MRI plus mammography is recommended.
+W: 50 is too late.
+W: 40 is too late.
+W: Screening is proactive.
+W: 18 regardless of RT is too early.
 Q: What is the latency of topoisomerase II inhibitor–related AML?
 * About 1–3 years
 - About 10–20 years
@@ -198,6 +298,10 @@ Q: What is the latency of topoisomerase II inhibitor–related AML?
 - About 30 years
 - No latency
 E: Alkylator-related AML occurs later (5–10 years) after an MDS phase.
+W: 10–20 years is too long.
+W: <1 month is too short.
+W: 30 years is too long.
+W: There is a latency.
 Q: Which antiemetic class is added to a 5-HT₃ antagonist and dexamethasone for highly emetogenic chemotherapy?
 * NK1 receptor antagonist (aprepitant)
 - Antihistamine only
@@ -205,6 +309,10 @@ Q: Which antiemetic class is added to a 5-HT₃ antagonist and dexamethasone for
 - Benzodiazepine only
 - Cannabinoid as first line
 E: Aprepitant raises dexamethasone levels via CYP3A4 inhibition.
+W: Antihistamine alone is inadequate.
+W: PPIs are not antiemetics.
+W: Benzodiazepines alone are adjuncts.
+W: Cannabinoids are not first line.
 
 
 Q: Which signs suggest rhino-orbito-cerebral mucormycosis?
@@ -212,15 +320,23 @@ Q: Which signs suggest rhino-orbito-cerebral mucormycosis?
 - Isolated maculopapular rash
 - Hepatosplenic micro-abscesses
 - Oral thrush
-- Histoplasma antigen
+- Isolated sinus fluid level without necrosis
 E: It needs urgent surgical debridement plus amphotericin. Voriconazole has no activity against Mucorales.
+W: Maculopapular rash is not typical.
+W: Hepatosplenic abscesses suggest Candida.
+W: Thrush is Candida.
+W: A sinus fluid level without necrosis is non-specific.
 Q: Which fungal biomarker can be measured in serum, urine or BAL to detect aspergillosis?
 * Galactomannan
 - β-D-glucan only in CSF
 - Cryptococcal antigen
 - Candida mannan
-- QTc of 430 ms
+- Histoplasma antigen
 E: Use galactomannan serially with imaging because false positives occur. β-D-glucan and PCR add sensitivity.
+W: β-D-glucan is not mainly CSF.
+W: CrAg is cryptococcal.
+W: Mannan is Candida.
+W: Histoplasma antigen is histoplasmosis.
 
 
 Q: Stenotrophomonas maltophilia is intrinsically resistant to:
@@ -230,6 +346,10 @@ Q: Stenotrophomonas maltophilia is intrinsically resistant to:
 - Minocycline
 - Cefiderocol
 E: Co-trimoxazole is first choice.
+W: Co-trimoxazole is first choice.
+W: Levofloxacin is an alternative.
+W: Minocycline is an alternative.
+W: Cefiderocol has activity.
 
 @T liver-deep | Hepatic tumors | Hepatoblastoma and HCC high-yield: PRETEXT, risk groups, transplant and otoprotection | easy | Lanzkowsky ch. 29
 R: Hepatoblastoma affects infants and toddlers, especially those born very preterm or with Beckwith–Wiedemann syndrome or FAP, and almost always raises AFP. PRETEXT groups (I–IV) count the liver sections involved, and annotation factors (V, P, E, M, F, R, C, N) flag high-risk features. Cisplatin-based neoadjuvant chemotherapy followed by complete resection — or transplantation for unresectable disease — cures most children; sodium thiosulfate protects hearing. HCC occurs in older children, often with underlying liver disease, and needs complete resection; fibrolamellar carcinoma has a DNAJB1–PRKACA fusion and normal AFP.
