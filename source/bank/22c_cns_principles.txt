@@ -15,6 +15,10 @@ Q: Which imaging feature favours MRI over CT for pediatric brain tumours?
 - Better bone detail
 - Lower cost
 E: CT remains useful for calcification, bone and acute haemorrhage.
+W: CT is better for calcification.
+W: MRI is slower and often needs sedation.
+W: CT shows bone better.
+W: MRI is more expensive.
 Q: What does MR spectroscopy compare to distinguish tumour from necrosis?
 * Choline, creatine and N-acetylaspartate ratios
 - Gadolinium enhancement only
@@ -22,6 +26,10 @@ Q: What does MR spectroscopy compare to distinguish tumour from necrosis?
 - Blood flow velocity
 - Calcium content
 E: High choline relative to NAA suggests active tumour.
+W: Enhancement is conventional MRI.
+W: Diffusion is a different technique.
+W: Blood flow is perfusion imaging.
+W: Calcium is not measured.
 Q: On FDG-PET, how do high-grade gliomas usually appear?
 * Hypermetabolic
 - Hypometabolic like low-grade gliomas
@@ -29,6 +37,10 @@ Q: On FDG-PET, how do high-grade gliomas usually appear?
 - Identical to normal cortex
 - Not visible
 E: PET also helps separate recurrence from radiation necrosis.
+W: LGGs are hypometabolic; HGGs are not.
+W: HGGs are not photopenic.
+W: HGGs differ from cortex.
+W: HGGs are visible.
 Q: Which spinal tumour location is typical of neuroblastoma extension?
 * Extradural through intervertebral foramina
 - Intramedullary
@@ -36,6 +48,10 @@ Q: Which spinal tumour location is typical of neuroblastoma extension?
 - Intraventricular
 - Conus medullaris intramedullary
 E: Intramedullary tumours are usually gliomas or ependymomas.
+W: Intramedullary is astrocytoma/ependymoma.
+W: Intradural extramedullary is meningioma/schwannoma.
+W: Intraventricular is not spinal.
+W: Conus intramedullary is not NB.
 Q: Which back pain feature suggests a spinal tumour?
 * Pain worse lying down and relieved by sitting up
 - Pain only after sport, relieved by rest
@@ -43,6 +59,10 @@ Q: Which back pain feature suggests a spinal tumour?
 - Pain only on palpation of the skin
 - Pain that resolves in 1 day
 E: Night/recumbent pain, Valsalva pain and progressive scoliosis are red flags.
+W: Activity-related pain is mechanical.
+W: Fever with dysuria suggests infection.
+W: Skin tenderness is superficial.
+W: Brief pain is benign.
 Q: What determines chemotherapy sensitivity of brain tumours more than the blood–brain barrier?
 * Tumour cell kinetics, heterogeneity and drug distribution
 - Patient sex
@@ -50,6 +70,10 @@ Q: What determines chemotherapy sensitivity of brain tumours more than the blood
 - Location in the left hemisphere
 - CSF glucose
 E: The barrier is often disrupted within tumours.
+W: Sex is irrelevant.
+W: Colour is irrelevant.
+W: Side is irrelevant.
+W: CSF glucose is irrelevant.
 Q: By how much does 3D-conformal RT reduce dose to normal brain?
 * Up to about 30%
 - About 90%
@@ -57,6 +81,10 @@ Q: By how much does 3D-conformal RT reduce dose to normal brain?
 - About 5%
 - It increases normal brain dose
 E: IMRT and protons reduce it further.
+W: 90% overstates.
+W: It does reduce dose.
+W: 5% understates.
+W: It reduces, not increases, dose.
 Q: Which surgical adjunct helps relieve moderate-to-severe hydrocephalus before resection?
 * Endoscopic third ventriculostomy or external ventricular drainage
 - Lumbar puncture
@@ -64,6 +92,10 @@ Q: Which surgical adjunct helps relieve moderate-to-severe hydrocephalus before 
 - Craniospinal RT
 - Spinal fusion
 E: Preoperative dexamethasone also reduces oedema.
+W: LP risks herniation with obstruction.
+W: Mannitol is temporary.
+W: CSI does not relieve hydrocephalus.
+W: Spinal fusion is irrelevant.
 Q: Why are radiation-sparing approaches used in children under 3 years?
 * Their developing brains suffer severe cognitive, growth and white matter toxicity
 - Their tumours are radioresistant
@@ -71,6 +103,10 @@ Q: Why are radiation-sparing approaches used in children under 3 years?
 - RT causes no benefit at any age
 - Infants metabolise RT faster
 E: Chemotherapy can cure up to half of young children with medulloblastoma without RT.
+W: Infant tumours are not radioresistant.
+W: RT is technically possible.
+W: RT is beneficial at older ages.
+W: Infants do not metabolise RT.
 Q: Which MRI feature helps distinguish residual tumour from postoperative gliosis?
 * Enhancement pattern on gadolinium MRI with multiplanar sequences
 - CT density
@@ -78,6 +114,10 @@ Q: Which MRI feature helps distinguish residual tumour from postoperative gliosi
 - Angiography only
 - EEG
 E: Early postoperative MRI (within 48–72 h) avoids confounding surgical change.
+W: CT is inferior.
+W: Skull X-ray is useless.
+W: Angiography is not used.
+W: EEG is not imaging.
 
 Q: Which techniques now allow biopsy and treatment of previously inaccessible deep-seated brain tumours?
 * Robotic assistance and laser interstitial thermal therapy
@@ -86,3 +126,7 @@ Q: Which techniques now allow biopsy and treatment of previously inaccessible de
 - Open craniotomy with lobectomy
 - Craniospinal irradiation
 E: Neuroendoscopy also improves access to deep regions.
+W: Whole-brain RT is not a biopsy technique.
+W: IT chemotherapy is not targeted.
+W: Lobectomy is more invasive.
+W: CSI is not targeted.

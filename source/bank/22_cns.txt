@@ -20,6 +20,10 @@ Q: Failure of upward gaze, setting-sun sign and light–near dissociation in a c
 - Spinal cord
 - Frontal lobe
 E: Parinaud (dorsal midbrain) syndrome results from pineal region compression.
+W: Cerebellar hemisphere tumours cause ataxia and dysmetria, not Parinaud syndrome.
+W: Optic nerve tumours cause visual loss and proptosis.
+W: Spinal tumours cause back pain and long-tract signs.
+W: Frontal tumours cause personality change and seizures.
 Q: A 14-month-old with profound emaciation despite normal intake, hyperalertness and nystagmus most likely has:
 * A hypothalamic (anterior third ventricle) tumour causing diencephalic syndrome
 - Medulloblastoma
@@ -27,6 +31,10 @@ Q: A 14-month-old with profound emaciation despite normal intake, hyperalertness
 - Spinal ependymoma
 - Craniopharyngioma in the pituitary fossa
 E: Diencephalic syndrome affects children 6 months–3 years with anterior hypothalamic tumours, often pilocytic/pilomyxoid astrocytoma.
+W: Medulloblastoma causes raised ICP and ataxia, not diencephalic syndrome.
+W: Brainstem glioma causes cranial nerve palsies and long-tract signs.
+W: Spinal ependymoma causes back pain and weakness.
+W: Craniopharyngioma in the sella causes endocrine deficits and growth failure, not emaciation with hyperalertness.
 Q: Which imaging modality is better than MRI for detecting tumour calcification?
 * CT
 - MR spectroscopy
@@ -34,6 +42,10 @@ Q: Which imaging modality is better than MRI for detecting tumour calcification?
 - PET
 - MR angiography
 E: CT detects calcification and is quicker in unstable patients; MRI is otherwise preferred.
+W: MR spectroscopy measures metabolites, not calcium.
+W: Diffusion MRI measures water movement.
+W: PET measures metabolism.
+W: MR angiography shows vessels.
 Q: In an adolescent girl, an intradural extramedullary spinal tumour is most likely a:
 * Meningioma
 - Ependymoma
@@ -41,6 +53,10 @@ Q: In an adolescent girl, an intradural extramedullary spinal tumour is most lik
 - Neuroblastoma
 - Lymphoma
 E: Intradural extramedullary tumours are usually neurofibromas (NF1) or meningiomas in adolescent girls.
+W: Ependymomas are usually intramedullary.
+W: Astrocytomas are intramedullary.
+W: Neuroblastoma is extradural.
+W: Lymphoma is usually extradural.
 Q: What percentage of childhood malignancies are CNS tumours?
 * About 20%
 - About 5%
@@ -48,6 +64,10 @@ Q: What percentage of childhood malignancies are CNS tumours?
 - About 35%
 - About 50%
 E: Brain tumours are the second commonest malignancy group in children (after leukaemia).
+W: 5% underestimates.
+W: 10% underestimates.
+W: 35% overestimates.
+W: 50% overestimates.
 Q: Which CSF markers should be checked in a suspected suprasellar/pineal germ cell tumour?
 * AFP and β-hCG
 - CEA and CA-125
@@ -55,6 +75,10 @@ Q: Which CSF markers should be checked in a suspected suprasellar/pineal germ ce
 - LDH and ferritin
 - PSA
 E: Raised CSF/serum AFP or β-hCG indicate non-germinomatous germ cell tumours.
+W: CEA and CA-125 are adult epithelial markers.
+W: HVA/VMA are neuroblastoma markers.
+W: LDH and ferritin are non-specific.
+W: PSA is a prostate marker.
 
 
 Q: What does it suggest when signs of raised ICP precede focal neurological deficits?
@@ -64,6 +88,10 @@ Q: What does it suggest when signs of raised ICP precede focal neurological defi
 - Leptomeningeal spread only
 - A pituitary microadenoma
 E: Midline and posterior fossa tumours cause early hydrocephalus. Papilloedema may show only as intermittent blurred vision.
+W: Cortical tumours cause early focal deficits or seizures.
+W: Spinal tumours cause back pain and long-tract signs.
+W: Leptomeningeal spread is not the typical pattern.
+W: Microadenomas cause endocrine effects, not raised ICP.
 
 @T cns-lgg | Central nervous system tumors | Low-grade gliomas, optic pathway glioma and BRAF | easy | Lanzkowsky ch. 22
 R: Astrocytomas ~50% of CNS tumours. Pilocytic (WHO I): Rosenthal fibres, circumscribed, often cerebellar — GTR in ~90% of posterior fossa tumours, survival ~100%. Diffuse astrocytoma WHO II; PXA (often BRAF V600E), pilomyxoid (relapse-prone). Treatment: surgery; chemo for unresectable/progressive: carboplatin + vincristine (5-y EFS 39%) vs TPCV (52%, more toxic); single-agent vinblastine; bevacizumab + irinotecan for recurrence (rebound progression). RT avoided (reserved for older children, 50–55 Gy). KIAA1549-BRAF fusion: 60–80% of cerebellar pilocytic — better PFS; MEK inhibitor trametinib. BRAF V600E: gangliogliomas 30–60%, PXA ~60%, pilocytic 10–15%; worse recurrence-free survival; dabrafenib response 44%. NF1 tumours rarely carry BRAF alterations. Optic pathway glioma: 5% of CNS tumours, NF1 in up to 70%; clinical/MRI diagnosis; observe if vision stable; chemo (CV) for visual decline — PFS 68% at 3 y, ~90% in NF1.
@@ -87,6 +115,10 @@ Q: Which histologic feature is classic for pilocytic astrocytoma?
 - Homer Wright rosettes
 - Psammoma bodies
 E: Pilocytic astrocytoma (WHO I) shows Rosenthal fibres and eosinophilic granular bodies.
+W: Pseudopalisading necrosis is glioblastoma.
+W: Perivascular pseudorosettes are ependymoma.
+W: Homer Wright rosettes are medulloblastoma/NB.
+W: Psammoma bodies are meningioma.
 Q: The most common genetic alteration in cerebellar pilocytic astrocytoma is:
 * KIAA1549-BRAF fusion
 - BRAF V600E
@@ -94,6 +126,10 @@ Q: The most common genetic alteration in cerebellar pilocytic astrocytoma is:
 - IDH1 R132H
 - NF1 loss
 E: The fusion is present in 60–80% and activates MAPK signalling.
+W: BRAF V600E is commoner in supratentorial LGG/PXA.
+W: H3K27M defines diffuse midline glioma.
+W: IDH1 is an adult glioma marker.
+W: NF1 loss characterises NF1-associated gliomas.
 Q: BRAF V600E mutation is most frequent in which low-grade tumour?
 * Pleomorphic xanthoastrocytoma
 - Cerebellar pilocytic astrocytoma
@@ -101,6 +137,10 @@ Q: BRAF V600E mutation is most frequent in which low-grade tumour?
 - Subependymal giant cell astrocytoma
 - Diffuse midline glioma
 E: ~60% of PXA and 30–60% of gangliogliomas carry V600E.
+W: Cerebellar PA usually has KIAA1549–BRAF fusion.
+W: NF1 optic gliomas lack V600E.
+W: SEGA is TSC-related.
+W: DMG is H3K27M-mutant.
 Q: Which targeted agent achieved a 44% response rate in progressive BRAF V600E low-grade glioma?
 * Dabrafenib
 - Trametinib
@@ -108,6 +148,10 @@ Q: Which targeted agent achieved a 44% response rate in progressive BRAF V600E l
 - Bevacizumab
 - Selumetinib
 E: Dabrafenib (BRAF inhibitor) showed 44% ORR and 85% 1-year PFS.
+W: Trametinib is a MEK inhibitor used with dabrafenib.
+W: Everolimus is for SEGA.
+W: Bevacizumab is an anti-VEGF.
+W: Selumetinib is a MEK inhibitor.
 Q: First-line chemotherapy for progressive low-grade glioma in young children is:
 * Carboplatin and vincristine
 - Temozolomide
@@ -115,6 +159,10 @@ Q: First-line chemotherapy for progressive low-grade glioma in young children is
 - High-dose methotrexate
 - Ifosfamide
 E: CV is standard; TPCV is an alternative in older children; vinblastine is also used.
+W: Temozolomide is less used first line in LGG.
+W: Cisplatin/etoposide is not first line.
+W: HD-MTX is not used.
+W: Ifosfamide is not used.
 Q: A child with NF1 has an optic nerve glioma on MRI with normal vision. Recommended management is:
 * Observation with MRI and visual assessments every 3–6 months
 - Immediate resection
@@ -122,6 +170,10 @@ Q: A child with NF1 has an optic nerve glioma on MRI with normal vision. Recomme
 - Carboplatin/vincristine immediately
 - Biopsy for histology
 E: Treatment is reserved for visual decline; RT is avoided in NF1 (secondary tumours, vasculopathy).
+W: Resection is not indicated.
+W: RT is avoided in NF1.
+W: Chemotherapy is for progression or visual decline.
+W: Biopsy is unnecessary in typical NF1 optic glioma.
 Q: Why is radiotherapy generally avoided in low-grade gliomas of young children?
 * Long-term neurocognitive, endocrine and vascular toxicity outweighs benefit when chemotherapy is effective
 - Low-grade gliomas are radioresistant
@@ -129,6 +181,10 @@ Q: Why is radiotherapy generally avoided in low-grade gliomas of young children?
 - It is too expensive
 - It increases BRAF mutation
 E: RT is reserved for older children with symptomatic unresectable tumours after chemotherapy failure.
+W: LGGs respond to RT; toxicity is the concern.
+W: RT does not cause immediate death.
+W: Cost is not the reason.
+W: RT does not induce BRAF mutation.
 Q: Up to what proportion of patients with optic nerve/chiasm gliomas have NF1?
 * 70%
 - 5%
@@ -136,6 +192,10 @@ Q: Up to what proportion of patients with optic nerve/chiasm gliomas have NF1?
 - 40%
 - 100%
 E: Isolated optic nerve tumours especially associate with NF1.
+W: 5% underestimates.
+W: 20% underestimates.
+W: 40% underestimates.
+W: Not all have NF1.
 
 @T cns-hgg | Central nervous system tumors | High-grade glioma and diffuse midline/brainstem glioma | easy | Lanzkowsky ch. 22
 R: High-grade astrocytomas (WHO III–IV): infiltrative, contralateral spread via corpus callosum in 20–25%; extent of resection is prognostic; focal RT 54–60 Gy; temozolomide with/after RT; lomustine addition modest; bevacizumab/vorinostat no benefit (ACNS0822). Diffuse midline glioma H3K27M-mutant (WHO IV): most diffuse intrinsic pontine gliomas and thalamic gliomas. Brainstem gliomas 15–20% of CNS tumours, median age 6–7 y; DIPG: cranial nerve + long tract signs, diagnosis by MRI (biopsy optional — for trials), RT 54 Gy is palliative, transient response then progression in 8–12 months; chemo adds nothing; 2-y survival 10–20%. Focal brainstem tumours (often low grade, tectal, NF1) do much better.
@@ -157,6 +217,10 @@ Q: Most diffuse intrinsic pontine gliomas carry which mutation?
 - KIAA1549-BRAF
 - CTNNB1
 E: Diffuse midline glioma, H3K27M-mutant, is a WHO grade IV entity with dismal prognosis.
+W: BRAF V600E is LGG/PXA.
+W: IDH1 is adult glioma.
+W: KIAA1549–BRAF is pilocytic astrocytoma.
+W: CTNNB1 is WNT medulloblastoma/craniopharyngioma.
 Q: The standard treatment for diffuse intrinsic pontine glioma is:
 * Focal radiotherapy (~54 Gy), which is palliative
 - Gross total resection
@@ -164,6 +228,10 @@ Q: The standard treatment for diffuse intrinsic pontine glioma is:
 - Carboplatin/vincristine alone
 - High-dose chemotherapy with stem cell rescue
 E: RT gives transient response; progression usually occurs within 8–12 months.
+W: Resection is not possible.
+W: CSI is not used.
+W: Chemotherapy alone does not help.
+W: High-dose chemotherapy has no benefit.
 Q: Is biopsy required to diagnose a typical diffuse intrinsic pontine glioma?
 * No — typical clinical and MRI findings suffice; biopsy is used for trials/targeted therapy
 - Yes — always required by law
@@ -171,6 +239,10 @@ Q: Is biopsy required to diagnose a typical diffuse intrinsic pontine glioma?
 - Only if the child is under 2
 - Only open biopsy is acceptable
 E: Biopsy can be done with minimal risk but is not required for diagnosis.
+W: It is not legally required.
+W: Germinoma is not a typical concern.
+W: Age does not determine need.
+W: Stereotactic biopsy is used when needed.
 Q: What is the approximate 2-year survival for diffuse intrinsic pontine glioma?
 * 10–20%
 - 50%
@@ -178,6 +250,10 @@ Q: What is the approximate 2-year survival for diffuse intrinsic pontine glioma?
 - 90%
 - 0% at 6 months
 E: Most centres report 5–20% 2-year survival.
+W: 50% overestimates.
+W: 70% overestimates.
+W: 90% overestimates.
+W: Most survive beyond 6 months.
 Q: Which factor is most associated with longer survival in paediatric high-grade astrocytoma?
 * Extent of surgical resection
 - Female sex
@@ -185,6 +261,10 @@ Q: Which factor is most associated with longer survival in paediatric high-grade
 - Supratentorial location in infants only
 - Low Ki-67
 E: Total or near-total resection predicts longer survival.
+W: Sex is not prognostic.
+W: Bevacizumab has not improved survival.
+W: Infant location is not the key factor.
+W: Ki-67 is less important than resection.
 
 @T cns-mb | Central nervous system tumors | Medulloblastoma (staging, treatment and molecular subgroups) | easy | Lanzkowsky ch. 22
 R: Commonest malignant CNS tumour (~20%), posterior fossa; CSF dissemination in up to 40%. Staging: MRI spine (ideally pre-op), lumbar CSF cytology (≥10–14 days post-op); Chang M stage: M1 CSF cytology, M2 intracranial nodules, M3 spinal nodules, M4 extraneural. Average risk: >3 y, residual ≤1.5 cm², M0, non-anaplastic. Treatment: maximal resection; CSI 23.4 Gy (average) or 36 Gy (high risk) + posterior fossa/tumour bed boost to 54–55.8 Gy; weekly vincristine during RT; maintenance cisplatin/CCNU/vincristine or cisplatin/cyclophosphamide/vincristine (A9961: 5-y PFS 82% vs 80%). Reducing CSI to 18 Gy was inferior. High-risk 5-y DFS 45–50%. <3 y: chemo ± HDC/ASCR to avoid RT (Head Start III). Subgroups: WNT (CTNNB1, monosomy 6, nuclear β-catenin, older children, excellent); SHH (PTCH1, SUFU, SMO, TP53, MYCN; desmoplastic/nodular; infants good — vismodegib in older); Group 3 (MYC amplification, LCA, metastatic, males, worst); Group 4 (commonest, i17q, MYCN/CDK6, intermediate).
@@ -207,6 +287,10 @@ Q: Which medulloblastoma molecular subgroup has the best prognosis?
 - Group 4
 - SHH adult
 E: WNT tumours (CTNNB1 mutation, monosomy 6) have >90% survival.
+W: TP53-mutant SHH is poor.
+W: Group 3 is poorest.
+W: Group 4 is intermediate.
+W: Adult SHH is not the best.
 Q: MYC amplification and frequent metastases at diagnosis characterise which medulloblastoma subgroup?
 * Group 3
 - WNT
@@ -214,6 +298,10 @@ Q: MYC amplification and frequent metastases at diagnosis characterise which med
 - Group 4
 - None
 E: Group 3 has the worst prognosis, often large cell/anaplastic.
+W: WNT is favourable.
+W: SHH is not MYC-amplified.
+W: Group 4 lacks MYC amplification.
+W: One subgroup does.
 Q: Desmoplastic/nodular histology in an infant with medulloblastoma suggests which subgroup?
 * SHH
 - WNT
@@ -221,6 +309,10 @@ Q: Desmoplastic/nodular histology in an infant with medulloblastoma suggests whi
 - Group 4
 - ATRT
 E: SHH tumours are bimodal (infants and adults/adolescents), often desmoplastic, with PTCH1/SUFU/SMO mutations.
+W: WNT is classic histology.
+W: Group 3 is classic/LCA.
+W: Group 4 is classic.
+W: ATRT is a different tumour.
 Q: What is the standard craniospinal radiation dose for average-risk medulloblastoma?
 * 23.4 Gy with a boost to 54–55.8 Gy
 - 36 Gy
@@ -228,6 +320,10 @@ Q: What is the standard craniospinal radiation dose for average-risk medulloblas
 - 12 Gy
 - No CSI
 E: 36 Gy is used for high-risk disease; reduction to 18 Gy was inferior.
+W: 36 Gy is high-risk CSI.
+W: 18 Gy is investigational for low risk.
+W: 12 Gy is too low.
+W: CSI is standard.
 Q: Average-risk medulloblastoma requires residual tumour after surgery of no more than:
 * 1.5 cm²
 - 5 cm²
@@ -235,6 +331,10 @@ Q: Average-risk medulloblastoma requires residual tumour after surgery of no mor
 - 3 cm
 - Any residual is acceptable
 E: Average risk: >3 years, residual ≤1.5 cm², M0 and non-anaplastic histology.
+W: 5 cm² is too large.
+W: 0.5 cm³ is not the definition.
+W: 3 cm is not the definition.
+W: Residual matters.
 Q: Chang stage M3 medulloblastoma means:
 * Nodular leptomeningeal disease in the spine
 - Tumour cells in CSF only
@@ -242,6 +342,10 @@ Q: Chang stage M3 medulloblastoma means:
 - Extraneural metastases
 - No metastases
 E: M1 CSF cytology, M2 cranial nodules, M3 spinal nodules, M4 extraneural.
+W: CSF cells only is M1.
+W: Intracranial nodules are M2.
+W: Extraneural metastases are M4.
+W: No metastases is M0.
 Q: Which drug is given weekly during craniospinal irradiation for medulloblastoma?
 * Vincristine
 - Cisplatin
@@ -249,6 +353,10 @@ Q: Which drug is given weekly during craniospinal irradiation for medulloblastom
 - Carboplatin
 - Methotrexate
 E: Weekly vincristine for six doses during RT.
+W: Cisplatin is given after RT.
+W: Temozolomide is not standard.
+W: Carboplatin with RT is reserved for high-risk trials (ACNS0332), not standard average risk.
+W: Methotrexate is not given during CSI.
 Q: Which SHH-pathway inhibitor showed disease stabilisation in recurrent SHH medulloblastoma?
 * Vismodegib
 - Dabrafenib
@@ -256,6 +364,10 @@ Q: Which SHH-pathway inhibitor showed disease stabilisation in recurrent SHH med
 - Crizotinib
 - Selumetinib
 E: Vismodegib (SMO inhibitor) stabilised 41% of recurrent SHH tumours; it is not effective for SUFU/downstream mutations.
+W: Dabrafenib targets BRAF.
+W: Everolimus targets mTOR.
+W: Crizotinib targets ALK.
+W: Selumetinib targets MEK.
 Q: The most common medulloblastoma subgroup overall is:
 * Group 4
 - WNT
@@ -263,6 +375,10 @@ Q: The most common medulloblastoma subgroup overall is:
 - Group 3
 - ATRT-like
 E: Group 4 is commonest, with isochromosome 17q and intermediate prognosis.
+W: WNT is ~10%.
+W: SHH is ~30%.
+W: Group 3 is ~25%.
+W: ATRT-like is not a medulloblastoma subgroup.
 
 @T cns-epn | Central nervous system tumors | Ependymoma | easy | Lanzkowsky ch. 22
 R: Third commonest paediatric CNS tumour (8–10%); fourth ventricle commonest; 25% of spinal cord tumours; presents with hydrocephalus. Extent of resection is the key prognostic factor — attempt GTR (second-look surgery after chemo if subtotal). Standard: maximal resection + focal conformal RT 54–59.4 Gy, even in young children (≥12 months). Observation possible after true GTR of non-anaplastic supratentorial or spinal tumours. Chemo has no proven adjuvant benefit (platinum most active; ACNS0831 tested maintenance). Methylation subgroups: posterior fossa PFA (young children, median 3 y, poor) and PFB (adolescents, good); supratentorial RELA fusion (ZFTA, poor) and YAP1 (good); spinal myxopapillary. PFA and RELA: 10-y OS ~50%, PFS ~20%.
@@ -283,6 +399,10 @@ Q: What is the most important prognostic factor in ependymoma?
 - Age at diagnosis alone
 - Chemotherapy regimen
 E: Gross total resection greatly improves outcome; second-look surgery is pursued when feasible.
+W: Grade is less predictive.
+W: Sex is not prognostic.
+W: Age matters but less than resection.
+W: Chemotherapy has no proven benefit.
 Q: Which posterior fossa ependymoma subgroup affects young children and has a poor prognosis?
 * PFA (posterior fossa group A)
 - PFB
@@ -290,6 +410,10 @@ Q: Which posterior fossa ependymoma subgroup affects young children and has a po
 - Myxopapillary spinal
 - Subependymoma
 E: PFA tumours (median age 3) and supratentorial RELA-fused tumours have poor outcomes.
+W: PFB affects older children with better outcome.
+W: YAP1 tumours are supratentorial with good outcome.
+W: Myxopapillary is spinal.
+W: Subependymoma is benign.
 Q: Standard adjuvant therapy after maximal resection of intracranial grade II/III ependymoma is:
 * Focal conformal radiotherapy (54–60 Gy)
 - Craniospinal irradiation
@@ -297,6 +421,10 @@ Q: Standard adjuvant therapy after maximal resection of intracranial grade II/II
 - Observation for all
 - Temozolomide
 E: Local irradiation is standard; recurrence with surgery alone is very high.
+W: CSI is not standard for localised disease.
+W: Chemotherapy alone is insufficient.
+W: Most require RT.
+W: Temozolomide is not standard.
 Q: What is the most common location of paediatric ependymoma?
 * Fourth ventricle
 - Lateral ventricle
@@ -304,6 +432,10 @@ Q: What is the most common location of paediatric ependymoma?
 - Pineal gland
 - Sella
 E: Most arise in the posterior fossa from the floor of the fourth ventricle.
+W: Lateral ventricles are less common.
+W: Convexity is uncommon.
+W: Pineal is uncommon.
+W: Sella is uncommon.
 
 @T cns-cp-gct | Central nervous system tumors | Craniopharyngioma and intracranial germ cell tumours | easy | Lanzkowsky ch. 22
 R: Craniopharyngioma: 6–9% of CNS tumours, peak 5–10 y, suprasellar; raised ICP, visual loss, endocrinopathy (GH, ACTH, TSH deficits, DI); benign but locally destructive. Complete resection possible in 60–90% (easier if cystic). Subtotal resection + RT (50–55 Gy; 40–45 Gy <5 y) has similar control with possibly less morbidity; no established chemotherapy (intracystic/systemic interferon-α). Survival 80–90% at 5 y after GTR; recurrence-free ~50% after STR alone. Intracranial GCT: 1–3%, peak 10–21 y; pineal and suprasellar (bifocal = non-metastatic). Germinoma (~55%) markers negative (β-hCG may be mildly raised); NGGCT raised AFP/β-hCG — diagnosed by markers without biopsy. Germinoma: very radiosensitive; chemo + reduced RT (30.6 Gy whole-ventricular + boost) EFS >90%. NGGCT: chemo + 36 Gy CSI + 54 Gy boost; second-look surgery for residual (growing teratoma).
@@ -323,6 +455,10 @@ Q: Peak age of craniopharyngioma is:
 - 30–40 years
 - Over 60
 E: Craniopharyngioma peaks at 5–10 years and presents with raised ICP, visual loss and endocrinopathy.
+W: Craniopharyngioma is rare under 1 year.
+W: 15–20 years is past the childhood peak.
+W: 30–40 years falls between the two peaks.
+W: Over 60 is near the adult (papillary) peak, not the paediatric one.
 Q: A pineal tumour with markedly raised serum and CSF AFP is most likely a:
 * Non-germinomatous germ cell tumour (yolk sac component)
 - Pure germinoma
@@ -330,6 +466,10 @@ Q: A pineal tumour with markedly raised serum and CSF AFP is most likely a:
 - Pineocytoma
 - Pilocytic astrocytoma
 E: Raised AFP indicates yolk sac elements; markers can establish the diagnosis without biopsy.
+W: Pure germinoma has normal AFP.
+W: Pineoblastoma does not secrete AFP.
+W: Pineocytoma does not secrete AFP.
+W: PA does not secrete AFP.
 Q: Synchronous pineal and suprasellar germinoma ("bifocal") is considered:
 * Non-metastatic disease
 - Stage M3 metastatic disease
@@ -337,6 +477,10 @@ Q: Synchronous pineal and suprasellar germinoma ("bifocal") is considered:
 - Trilateral retinoblastoma
 - An indication for CSI 36 Gy
 E: Bifocal tumours are treated as localised disease.
+W: Bifocal germinoma is not M3.
+W: It is usually germinoma.
+W: Trilateral RB is RB-associated.
+W: CSI 36 Gy is not indicated.
 Q: The best outcome among intracranial germ cell tumours is seen in:
 * Pure germinoma
 - Choriocarcinoma
@@ -344,6 +488,10 @@ Q: The best outcome among intracranial germ cell tumours is seen in:
 - Embryonal carcinoma
 - Mixed malignant GCT
 E: Germinomas are highly radiosensitive with >90% EFS using chemo and reduced-volume RT.
+W: Choriocarcinoma has poor outcome.
+W: Yolk sac tumour has poor outcome.
+W: Embryonal carcinoma has poor outcome.
+W: Mixed GCTs do worse than germinoma.
 Q: Which is a recognised treatment approach in craniopharyngioma when gross total resection would cause unacceptable morbidity?
 * Subtotal resection followed by radiotherapy
 - Systemic carboplatin/vincristine
@@ -351,3 +499,7 @@ Q: Which is a recognised treatment approach in craniopharyngioma when gross tota
 - Observation without any therapy
 - High-dose chemotherapy
 E: STR plus RT gives comparable control, with possibly less hypothalamic morbidity.
+W: Systemic chemotherapy is not standard.
+W: CSI is not used.
+W: Observation risks progression.
+W: High-dose chemotherapy is not used.
