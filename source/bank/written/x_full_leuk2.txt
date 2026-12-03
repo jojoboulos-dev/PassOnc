@@ -1,0 +1,172 @@
+@F w-aml-risk
+F: ## Introduction
+F: Paediatric AML is about 20% of childhood leukaemia. It is a collection of molecularly diverse diseases, and OS is only about 65%. Risk stratification decides intensity and whether to transplant in CR1. It combines genetics (cytogenetics and molecular) with response (MRD).
+F: ## Work-up for stratification
+F: - Marrow morphology (FAB/WHO).
+F: - Flow immunophenotype, which also defines the leukaemia-associated phenotype for MRD.
+F: - Karyotype and FISH: t(8;21), inv(16), KMT2A, −7/7q, 5q, inv(3), t(6;9), NUP98.
+F: - Molecular panel: FLT3-ITD with allelic ratio, FLT3-TKD, NPM1, CEBPA (bZIP), WT1, KIT, RAS, cryptic fusions (NUP98–NSD1, CBFA2T3–GLIS2, KMT2A partners).
+F: - CSF: CNS disease (5–10%) is NOT a risk factor in AML; it is treated with intensified IT therapy.
+F: - Lanzkowsky notes that the paediatric landscape differs from adults (TARGET): DNMT3A and TP53 mutations are rare; structural variants and fusions are common. Mutations in GATA2, FLT3, CBL, NRAS/KRAS, WT1 and MYC-ITD are frequent.
+F: ## Low (favourable) risk
+F: - Core-binding factor AML: t(8;21) RUNX1–RUNX1T1 (about 15%, FAB M2) and inv(16)/t(16;16) CBFB–MYH11 (about 15%, M4eo). Both have high long-term remission rates.
+F: - NPM1 mutation and biallelic/bZIP CEBPA mutation.
+F: - t(1;11) KMT2A–MLLT11 (and other favourable KMT2A partners).
+F: - APL t(15;17) and ML-DS are treated on separate pathways with excellent outcomes: more than 95% and about 80% survival respectively.
+F: ## High risk
+F: - Cytogenetics: −7, del(5q)/−5, abnormal 3q/inv(3) (MECOM), t(6;9) DEK–NUP214, complex karyotype (≥3–5 abnormalities).
+F: - Fusions: NUP98–NSD1, NUP98–KDM5A, CBFA2T3–GLIS2, KMT2A with poor partners (t(6;11) MLLT4, t(10;11) MLLT10), t(9;22), RAM phenotype.
+F: - FLT3-ITD with high allelic ratio and no NPM1 or CEBPA.
+F: - Response: MRD ≥0.1% after induction 1 (or ≥0.05% in AAML1831), induction failure, or needing more than one cycle to reach CR.
+F: - Therapy-related AML; AMKL without t(1;22) or DS; age ≥10 years with some lesions.
+F: - Lanzkowsky (St Jude data): even among MRD-negative patients, t(6;11), t(10;11), non-DS AMKL without t(1;22) and older age predict relapse. About a quarter of MRD-negative patients still relapse.
+F: ## Standard (intermediate) risk
+F: No favourable or unfavourable marker. MRD determines therapy: MRD-negative patients get chemotherapy only; MRD-positive patients go to HSCT.
+F: ## FLT3-mutated AML
+F: - FLT3-ITD or TKD point mutations occur in 15–30% of paediatric AML, more often with increasing age.
+F: - The ITD in the juxtamembrane domain gives ligand-independent constitutive kinase activation.
+F: - Associated with high WBC, high blast percentage, normal karyotype and hyperleukocytosis.
+F: - Prognosis depends on allelic ratio (high ratio is worse) and co-mutations. NPM1 or bZIP CEBPA co-mutation offsets the risk; NUP98–NSD1 and WT1 co-mutations make it very poor.
+F: - Treatment, part 1: standard induction (ADE/DA) plus a FLT3 inhibitor. Sorafenib with chemotherapy and as maintenance improved EFS in high-allelic-ratio patients (AAML1031). Midostaurin is approved with chemotherapy in adults. Gilteritinib (second-generation, more selective) is in COG AAML1831 for FLT3-positive patients.
+F: - Treatment, part 2 (AAML1831 HSCT rules): ITD allelic ratio above 0.1 without NPM1/CEBPA goes to HSCT in CR1. With NPM1/CEBPA, transplant only if MRD ≥0.05% after induction 1. Non-ITD activating FLT3 mutations with MRD also go to HSCT.
+F: - Post-HSCT FLT3 inhibitor maintenance (sorafenib or gilteritinib) reduces relapse.
+F: ## Risk-adapted treatment
+F: - Backbone: induction 1 and 2 (cytarabine plus an anthracycline ± etoposide; COG recently dropped etoposide), then intensification.
+F: - Gemtuzumab ozogamicin is given in induction for CD33-positive disease (AAML0531 showed reduced relapse; included in AAML1831). CPX-351 is being studied.
+F: - Low risk: four cycles total (COG) or five, without HSCT.
+F: - High risk: three cycles then allogeneic HSCT in CR1 from the best available donor.
+F: - Dexrazoxane for cardioprotection. Mandatory hospitalisation and antibacterial/antifungal prophylaxis: early deaths come from bleeding and leukostasis, and later deaths from infection.
+F: ## Prognosis
+F: Up to 85% achieve CR1, but 30–40% relapse. Lanzkowsky gives 5-year survival after relapse as 13% if relapse occurs under 12 months and 36% if later.
+@F w-aml-hsct
+F: ## Principles
+F: The role of HSCT in paediatric AML is decided by risk: genetics combined with MRD response. Patients with favourable-risk disease do not benefit from HSCT in CR1. Disease status at transplant strongly predicts outcome: 5-year OS is 47% in CR, 28% in relapse and 17% in primary induction failure (Lanzkowsky).
+F: ## No HSCT in CR1
+F: - Favourable cytogenetics/molecular: t(8;21), inv(16)/t(16;16), NPM1, bZIP CEBPA, t(1;11).
+F: - APL t(15;17), unless relapsed.
+F: - ML-DS.
+F: - Standard-risk patients who are MRD-negative after induction 1.
+F: ## HSCT in CR1
+F: Lanzkowsky's Table 30.1 and COG AAML1831 rules. The high-risk group is about 30% of patients, with predicted OS under 35% without HSCT.
+F: - High-risk cytogenetics: del(5q)/−5, −7, abnormal 3q, t(6;9), complex karyotype.
+F: - Needing more than one induction cycle for CR, including progressive extramedullary disease.
+F: - Non-low-risk cytogenetics with MRD ≥0.1% after induction 1 (≥0.05% in AAML1831).
+F: - FLT3-ITD with allelic ratio above 0.1 without bZIP CEBPA or NPM1; or with them but MRD ≥0.05%.
+F: - RAM phenotype or other unfavourable markers (NUP98 fusions, CBFA2T3–GLIS2, KMT2A adverse partners) regardless of MRD or favourable markers.
+F: - Non-ITD FLT3 activating mutation with MRD positivity.
+F: - Therapy-related AML; non-DS AMKL without favourable fusion.
+F: - Ideally transplant after intensification I.
+F: ## HSCT beyond CR1
+F: - All relapsed AML should be transplanted in CR2. Achieving CR2 is the most important prognostic factor. Re-induce with FLAG-Ida (fludarabine 30 mg/m² days 1–4, cytarabine 2 g/m², G-CSF, idarubicin; FLAG alone if anthracycline limit is reached).
+F: - Ideally transplant in MRD-negative CR2.
+F: - Refractory disease: HSCT only on trials or with responsive disease; patients with MRD positivity still have some chance of cure.
+F: ## Donor, conditioning and graft
+F: - Donor order: matched sibling, then matched unrelated, cord blood or haploidentical (post-transplant cyclophosphamide or αβ T-cell depletion).
+F: - Myeloablative busulfan-based conditioning (Bu/Cy, Bu/Flu ± thiotepa; targeted busulfan levels) or TBI-based.
+F: - KIR-mismatched donors may reduce relapse through NK alloreactivity.
+F: ## Post-transplant strategies
+F: - MRD and chimerism monitoring.
+F: - Maintenance: FLT3 inhibitors (sorafenib, gilteritinib), hypomethylating agents (azacitidine) and menin inhibitors (trials).
+F: - For molecular relapse: withdraw immunosuppression and give DLI.
+F: - Post-transplant relapse: about 85% of children don't survive long-term. Options are withdrawal of immunosuppression, chemotherapy ± local RT, DLI ± chemotherapy, TKIs, and a second HSCT (only in MRD-negative CR2).
+F: - Late effects: endocrine, growth, fertility, cataracts (TBI) and second cancers; see the HSCT late effects answer.
+@F w-apl
+F: ## Biology
+F: APL (FAB M3) is 5–10% of paediatric AML. t(15;17) fuses PML to RARA (17q21), arresting maturation at the promyelocyte stage.
+F: - Variants: M3 hypergranular with multiple Auer rods (faggot cells); M3v microgranular with bilobed nuclei, often high WBC.
+F: - In under 5%, RARA has another partner. ZBTB16–RARA t(11;17) is ATRA-resistant; NPM1–RARA t(5;17) is ATRA-sensitive.
+F: - Immunophenotype: CD33+, CD13+, CD117+, HLA-DR−, CD34− (variable).
+F: - Confirm rapidly by PML–RARA FISH/RT-PCR or PML immunofluorescence (microgranular pattern).
+F: ## Risk groups (Sanz)
+F: - Standard risk: WBC under 10 × 10⁹/L.
+F: - High risk: WBC ≥10 × 10⁹/L. This is the main predictor of early death and relapse.
+F: ## Emergency management: early death
+F: Untreated APL carries a high risk of fatal haemorrhage from DIC plus hyperfibrinolysis (annexin II).
+F: - Start ATRA immediately on suspicion, before molecular confirmation.
+F: - Check coagulation (platelets, PT/APTT, fibrinogen) at least daily.
+F: - Lanzkowsky: transfuse platelets to keep ≥50,000/mm³ and fibrinogen ≥100 mg/dL (cryoprecipitate or FFP); outline targets are platelets above 30–50 and fibrinogen above 150.
+F: - Heparin only for marked or persistent FDP elevation. Epsilon-aminocaproic acid only for life-threatening haemorrhage.
+F: - Avoid LP, central line insertion and other invasive procedures until coagulopathy is corrected.
+F: - Early deaths are caused by haemorrhage (intracranial, pulmonary), differentiation syndrome, thrombosis and infection.
+F: ## Treatment
+F: - ATRA induces terminal differentiation. Arsenic trioxide (ATO) binds the PML moiety, causing degradation of PML–RARA, partial differentiation and apoptosis. The two are synergistic.
+F: - ATRA plus anthracycline chemotherapy: CR ≥90%, EFS 70–80%.
+F: - Standard risk: ATRA plus ATO without chemotherapy. The European APL0406 phase 3 trial: CR in all patients, 2-year EFS 97% versus 86% with ATRA-chemotherapy, and better OS. COG AAML1331 confirmed this in children.
+F: - Regimen (Lanzkowsky Table 19.15): ATO 0.15 mg/kg/day IV plus ATRA in induction, then consolidation with ATO 5 days a week (4 weeks on, 4 off) and ATRA 2 weeks on, 2 off.
+F: - High risk: ATRA plus ATO plus an anthracycline (idarubicin) or gemtuzumab for cytoreduction; or ATRA plus chemotherapy (AIDA-type).
+F: - Paediatric ATRA dose is 25 mg/m²/day in two doses, lower than adults, to reduce pseudotumour cerebri.
+F: - Monitoring: molecular remission by RT-PCR at end of consolidation, then serial PML–RARA PCR.
+F: ## Differentiation syndrome
+F: - Common and potentially fatal with ATRA and/or ATO. Mechanism: SIRS, endothelial damage with capillary leak, microcirculation occlusion and tissue infiltration.
+F: - Features: unexplained fever, weight gain, peripheral oedema, dyspnoea with pulmonary infiltrates, pleuropericardial effusions, hypotension, acute renal failure.
+F: - Grading: moderate with 2–3 features, severe with 4 or more.
+F: - Differential: sepsis, fluid overload, pulmonary haemorrhage, pneumonia, renal or heart failure. Treat these if suspected.
+F: - Prophylaxis: there's no consensus. Lanzkowsky gives dexamethasone 2.5 mg/m² every 12 hours for 15 days if WBC is above 5–10 × 10⁹/L; APL0406 used prednisone 0.5 mg/kg through induction. Cytoreduce (hydroxyurea or anthracycline) if WBC rises.
+F: - Treatment: dexamethasone 10 mg/m² every 12 hours started immediately (adults 10 mg twice daily) for at least 3 days after symptoms resolve, plus diuretics, blood products, dialysis or ventilation as needed. Stop ATRA/ATO temporarily only if critically ill (severe renal or pulmonary dysfunction).
+F: ## Other toxicities
+F: - ATO: QTc prolongation and torsades. Do an ECG twice weekly, keep K⁺ above 4 and Mg²⁺ above 2, avoid QT-prolonging drugs, and hold ATO if QTc is above 500 ms. Also hepatotoxicity and leukocytosis.
+F: - ATRA: pseudotumour cerebri (headache, papilloedema), especially in children; reduce dose and give acetazolamide or steroids. Also dry skin, hypertriglyceridaemia and hepatotoxicity.
+F: ## Prognosis
+F: Survival in paediatric APL exceeds 95% once early death is avoided. Relapse is treated with ATO-based re-induction (then autologous HSCT if PCR-negative, allogeneic if PCR-positive) and gemtuzumab.
+@F w-mol-leuk
+F: ## Principle
+F: Molecular characterisation (cytogenetics, FISH, NGS, RNA-seq/TARGET) identifies driver lesions that can be targeted, plus surface antigens for immunotherapy. Targeted agents are usually added to a chemotherapy backbone.
+F: ## Kinase inhibitors
+F: - BCR–ABL1 (Ph+ ALL, CML): imatinib, dasatinib (CNS-penetrant), nilotinib, ponatinib (T315I), asciminib (STAMP allosteric inhibitor).
+F: - Ph-like ALL: ABL-class fusions are treated with dasatinib or imatinib; JAK-pathway lesions (CRLF2, JAK2, EPOR) with ruxolitinib (AALL1521).
+F: - FLT3 (AML): first-generation multikinase midostaurin and sorafenib, effective with chemotherapy and as maintenance, especially sorafenib in children. Second-generation gilteritinib (more selective) is in AAML1831 and approved for relapsed adult AML. Quizartinib.
+F: - RAS-MAPK (up to 30% of relapsed paediatric AML, common in relapsed ALL): MEK inhibitors trametinib and selumetinib (PedAL trials).
+F: - CDK4/6 inhibitors (palbociclib, ribociclib) with chemotherapy in relapsed ALL.
+F: ## Chromatin and transcription targets
+F: - KMT2A-rearranged and NPM1-mutated leukaemia: menin inhibitors (revumenib, approved 2024; ziftomenib) block the menin–KMT2A interaction. The DOT1L inhibitor pinometostat was disappointing.
+F: - APL: ATRA (RARA) and arsenic (PML moiety, degradation of PML–RARA).
+F: - IDH1/IDH2 inhibitors (ivosidenib, enasidenib): rare in children.
+F: - Hypomethylating agents (azacitidine, decitabine), alone, as priming, or with FLAG/ADE. HDAC inhibitors (vorinostat, panobinostat).
+F: - TP53 pathway: MDM2/MDMX inhibitors (ALRN-6924; MDM2 is overexpressed in up to 50% of AML), APR-246 to reactivate p53.
+F: - BCL-2: venetoclax with chemotherapy in relapsed AML/ALL, or with azacitidine; navitoclax in T-ALL.
+F: - Proteasome inhibitors: bortezomib in relapsed ALL and T-ALL. It gave no benefit when added in AAML1031. NEDD8 inhibitor pevonedistat.
+F: - NOTCH1 (T-ALL): γ-secretase inhibitors (investigational).
+F: ## Antibody-based and cellular therapy
+F: - CD19: blinatumomab (BiTE), CD19 CAR-T (tisagenlecleucel).
+F: - CD22: inotuzumab ozogamicin, CD22 CAR-T.
+F: - CD20: rituximab in Burkitt and mature B-ALL.
+F: - CD33: gemtuzumab ozogamicin (calicheamicin conjugate with acid-labile linker; reduced relapse in AAML0531; frontline in AAML1831).
+F: - Mesothelin (25–35% of paediatric AML): anetumab ravtansine.
+F: - CD123: flotetuzumab (CD123×CD3 DART), tagraxofusp, CD123 CAR-T.
+F: - CD38: daratumumab in T-ALL.
+F: - CD7 CAR-T in T-ALL.
+F: - CD33/CD123 CAR-T: myeloablative, used as a bridge to HSCT.
+F: - KIR-mismatched NK cells and CAR-NK.
+F: ## Liposomal formulations
+F: CPX-351 (5:1 cytarabine:daunorubicin liposome, given days 1, 3 and 5) persists in the marrow and may reduce cardiotoxicity. It is being studied in AAML1831.
+F: ## Cytokines in AML
+F: - G-CSF after each AML course (5 µg/kg until ANC recovery) shortens neutropenia but doesn't improve survival.
+F: - G-CSF/GM-CSF priming (as in FLAG) recruits blasts into S-phase and increases cytarabine sensitivity.
+F: - Blasts produce IL-1, IL-6, TNF and GM-CSF (autocrine growth). High IL-6/IL-8 is associated with worse outcome.
+F: - Interferon-α and IL-2 have a limited role, mainly post-transplant immunotherapy in trials.
+F: - Leukaemic pyrogens explain presenting fever.
+@F w-myelsarc
+F: ## Definition
+F: Myeloid sarcoma (formerly chloroma or granulocytic sarcoma) is an extramedullary tumour mass of myeloblasts or immature myeloid cells. It is a form of extramedullary disease (EMD) in AML; leukaemia cutis and CNS infiltration are related forms.
+F: ## Epidemiology and associations
+F: - Seen in about 10% of paediatric AML, more often in young children.
+F: - Associated with t(8;21) (classically orbital), inv(16), KMT2A rearrangements (t(9;11) with chloromas and high WBC per Lanzkowsky's Table 19.10) and monocytic subtypes (M4/M5).
+F: - Usually concurrent with marrow AML, but occasionally the first manifestation before marrow involvement. It may also be isolated, occur at relapse (including after HSCT), or accompany CML/MDS transformation.
+F: ## Sites and presentation
+F: - Commonest EMD: gingival hypertrophy, lymphadenopathy and leukaemia cutis (bluish skin nodules, "blueberry muffin" in infants).
+F: - Myeloid sarcoma sites: orbit and periorbital (proptosis), paraspinal/epidural (cord compression), CNS, bone, testis, breast and GI tract.
+F: - Symptoms come from mass effect: proptosis, cord compression, cranial nerve palsy, obstruction.
+F: ## Diagnosis
+F: - Biopsy. Often misdiagnosed as lymphoma or other small round blue cell tumour; also consider Ewing sarcoma, rhabdomyosarcoma, neuroblastoma and LCH.
+F: - Immunohistochemistry: MPO, CD33, CD117, CD43 (also positive in lymphoma, so not specific), lysozyme, CD68/CD163 (monocytic), CD34 variable; CD3 and CD20 negative.
+F: - FISH/molecular studies on tissue (RUNX1–RUNX1T1, KMT2A, CBFB).
+F: - Full AML staging: marrow aspirate and biopsy with MRD markers, CSF, CT/MRI or PET-CT of the masses.
+F: ## Management
+F: - Treat as systemic AML even when isolated (isolated myeloid sarcoma progresses to marrow AML in most untreated cases): standard AML induction and consolidation, risk-assigned by genetics and MRD.
+F: - Response is usually rapid with chemotherapy.
+F: - Emergencies (cord compression, visual threat): start chemotherapy urgently plus steroids. Consider emergency RT or decompression if neurology deteriorates.
+F: - RT (low dose, about 20–24 Gy) for residual masses after chemotherapy, symptomatic lesions or relapse. Surgery isn't required beyond biopsy.
+F: - HSCT according to AML risk (not for EMD alone). Myeloid sarcoma relapse after HSCT: chemotherapy, RT, DLI, or second HSCT.
+F: - CNS involvement: intensified IT cytarabine or triple IT therapy (twice weekly until clear, then at least four doses).
+F: ## Prognosis
+F: In children, isolated EMD at diagnosis doesn't worsen outcome compared with marrow AML. Prognosis follows the underlying genetics: t(8;21) orbital chloroma is good, while CNS EMD carries some relapse risk.
