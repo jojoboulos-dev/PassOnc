@@ -37,6 +37,85 @@ Q: Hodgkin lymphoma accounts for what proportion of cancers in adolescents aged 
 - About 50%
 E: 13.2% at 15–19 y versus 6.4% overall under age 20.
 
+
+Q: The age-incidence curve of Hodgkin lymphoma in high-income countries is:
+* Bimodal, with peaks in adolescence/young adulthood and after 55 years
+- Unimodal in infancy
+- Flat across all ages
+- Peaks only in the elderly
+- Peaks at 5 years
+E: Childhood HL under 5 years is rare, more common in low-income countries.
+Q: Childhood HL in low-income countries:
+* Occurs at younger ages, is male predominant and usually EBV-positive (mixed cellularity)
+- Is mostly nodular sclerosis in girls
+- Does not occur
+- Is EBV-negative
+- Only occurs in adults
+E: Socioeconomic factors and early EBV infection shape epidemiology.
+Q: Delayed exposure to common infections (higher socioeconomic status, small families) is associated with:
+* Young-adult nodular sclerosis HL
+- Endemic Burkitt lymphoma
+- Childhood mixed cellularity HL
+- ALL in infants
+- NLPHL only
+E: Analogous to the "late polio" hypothesis.
+Q: Prior infectious mononucleosis increases the risk of:
+* EBV-positive HL (about 3–4-fold) for several years
+- NLPHL
+- ALL
+- Burkitt lymphoma in all
+- No lymphoma
+E: Risk peaks around 2–4 years after IM.
+Q: Immunodeficiency states associated with HL include:
+* HIV infection and post-transplant immunosuppression
+- Down syndrome only
+- Fanconi anaemia only
+- Turner syndrome
+- Diabetes
+E: HIV-associated HL is usually EBV-positive and mixed cellularity.
+Q: Familial risk of HL in siblings of affected patients is:
+* Increased several-fold (higher in same-sex siblings)
+- Not increased
+- Reduced
+- 50%
+- 100%
+E: HLA associations and shared environment contribute.
+Q: Hodgkin lymphoma in children under 10 years shows:
+* Male predominance
+- Female predominance
+- Equal sex ratio
+- Only females
+- Only infants
+E: Adolescent HL has roughly equal sex ratio.
+Q: Which HLA associations have been described with HL?
+* HLA class I alleles (e.g. HLA-A*01 with EBV+ HL)
+- HLA-B27 only
+- HLA-DQ2
+- No HLA association
+- HLA-DR4 only
+E: GWAS link HLA region variants to HL risk.
+Q: The overall cure rate of paediatric HL is:
+* Over 90%
+- About 50%
+- About 70%
+- About 30%
+- About 10%
+E: The challenge is reducing late effects.
+Q: Approximately what proportion of paediatric HL is NLPHL?
+* About 5–10%
+- About 50%
+- About 25%
+- About 75%
+- Under 1%
+E: NLPHL is more common in boys and presents with localised peripheral nodes.
+Q: EBV positivity in HL is assessed by:
+* EBER in situ hybridisation or LMP1 immunostaining of RS cells
+- Serum EBV IgM only
+- Monospot test
+- CSF PCR
+- Blood culture
+E: Plasma EBV DNA can be a biomarker.
+
 @T hl-path | Hodgkin lymphoma | Pathology and immunophenotype of Hodgkin lymphoma | easy | Lanzkowsky ch. 20
 R: Classical HL: Reed–Sternberg cells (binucleate "owl's eye", B-cell origin with crippled Ig genes, constitutive NF-κB) in a reactive infiltrate. Subtypes: nodular sclerosis (collagen bands, lacunar cells; 74% at 15–19 y), mixed cellularity (16% <20 y, 32% <10 y), lymphocyte-rich, lymphocyte-depleted. RS cells: CD30+ (virtually all), CD15+ (~70%), CD20+ in 20–30%, CD45−, PAX5 weak. NLPHL: non-classical B-cell neoplasm with "popcorn" (LP) cells: CD20+, CD79a+, CD45+, CD30−, CD15−, rosetted by CD3+CD57+ T cells; better prognosis. RS cells express CD40, interacting with CD40L on surrounding T cells. Contiguous nodal spread.
 N: RS cells are crippled germinal-centre B cells (non-productive Ig rearrangements) surviving through constitutive NF-κB, JAK-STAT and 9p24.1 (PD-L1/PD-L2) amplification; they make up ~1% of the tumour.
@@ -101,6 +180,64 @@ Q: In NLPHL, what surrounds the LP ("popcorn") cells?
 - Neutrophil microabscesses
 E: LP cells are CD20+ and CD15/CD30-negative, resemble germinal-centre centroblasts and are ringed by T-cell rosettes.
 
+
+Q: Classical HL RS cells are derived from:
+* Germinal centre B cells that have lost B-cell programme
+- T cells
+- Macrophages
+- NK cells
+- Dendritic cells
+E: Crippling IGHV mutations would normally cause apoptosis.
+Q: Which immunophenotype is typical of RS cells?
+* CD30+, CD15+, PAX5 weak, CD45−, CD20 usually negative
+- CD20 strong, CD30−
+- CD3+, CD4+
+- CD19+, CD10+
+- CD56+
+E: Weak PAX5 confirms B-cell origin.
+Q: Tumour cells make up approximately what proportion of an HL node?
+* About 1%
+- About 50%
+- About 90%
+- About 25%
+- 100%
+E: The rest is a reactive inflammatory infiltrate.
+Q: Mixed cellularity HL is associated with:
+* Younger children, EBV, and abdominal/splenic involvement
+- Mediastinal masses in adolescents
+- Popcorn cells
+- No RS cells
+- Lymphocyte depletion
+E: MC is the second commonest subtype.
+Q: 9p24.1 amplification in RS cells leads to:
+* PD-L1/PD-L2 overexpression
+- MYC overexpression
+- BCL2 overexpression
+- CD20 loss
+- ALK activation
+E: Explains sensitivity to PD-1 blockade.
+Q: Lymphocyte-depleted HL is:
+* Rare in children, associated with HIV and advanced disease
+- The commonest subtype in children
+- NLPHL variant
+- Associated with good prognosis
+- Seen only in infants
+E: Abundant RS cells with few lymphocytes.
+Q: NLPHL may transform into:
+* Diffuse large B-cell lymphoma (T-cell/histiocyte-rich)
+- AML
+- Burkitt lymphoma
+- T-ALL
+- Classical HL only
+E: Long-term follow-up is required.
+Q: Which pattern distinguishes lymphocyte-rich classical HL from NLPHL?
+* RS cells are CD30+/CD15+ in classical HL and CD20+ LP cells in NLPHL
+- Both have CD20+ cells
+- Both lack CD30
+- Neither has B-cell origin
+- Only histological pattern
+E: Immunophenotype distinguishes them.
+
 @T hl-clin | Hodgkin lymphoma | Clinical features, staging and prognosis of Hodgkin lymphoma | easy | Lanzkowsky ch. 20
 R: Painless cervical lymphadenopathy most common. Mediastinal mass in 75% of adolescents vs 35% <10 y; bulky mediastinum (>1/3 thoracic diameter) ~20%; SVC syndrome uncommon. B symptoms (~20%): fever >38°C for >3 days, weight loss >10% in 6 months, drenching night sweats; pruritus is NOT a B symptom. Spleen size doesn't predict involvement; PET is sensitive. Marrow: patchy PET uptake suggests involvement (diffuse does not); focal disease needs multiple biopsies. Immune cytopenias, eosinophilia (IL-5). Ann Arbor staging with A/B, E, S, bulk (extramediastinal >6 cm). 80–85% stage I–III. Biopsy by excision or core; avoid FNA. Adverse factors: advanced stage, B symptoms, bulk, extranodal extension, male sex, high ESR, Hb <10, WBC >11,500, albumin <3.5; early response is a key prognostic tool.
 N: Painless firm rubbery cervical/supraclavicular nodes (~80%); mediastinal mass in ~75% of adolescents vs ~35% under 10.
@@ -156,6 +293,71 @@ Q: Why should fine-needle aspiration be avoided for diagnosing HL?
 - It cannot assess EBV
 - It triggers tumour lysis
 E: Excisional or core biopsy is required.
+
+
+Q: The commonest presentation of paediatric HL is:
+* Painless cervical or supraclavicular lymphadenopathy
+- Abdominal mass
+- Bone pain
+- Testicular mass
+- Leukocoria
+E: Nodes are rubbery and non-tender.
+Q: Pruritus in HL:
+* May be severe but is not a B symptom
+- Is a B symptom
+- Indicates marrow disease
+- Is rare in adolescents
+- Excludes HL
+E: Alcohol-induced node pain is a classic but rare symptom.
+Q: Pel–Ebstein fever is:
+* Cyclical fever alternating with afebrile periods
+- Continuous high fever
+- Fever only at night
+- Fever with rash
+- Hypothermia
+E: Rare but classic in HL.
+Q: Ann Arbor stage II is:
+* Two or more nodal regions on the same side of the diaphragm
+- Single node region
+- Nodes on both sides
+- Disseminated extralymphatic disease
+- Spleen only
+E: E denotes contiguous extranodal extension.
+Q: Laboratory findings in advanced HL include:
+* High ESR, anaemia, lymphopenia, eosinophilia and hypoalbuminaemia
+- Polycythaemia
+- Thrombocytopenia only
+- Low ESR
+- High AFP
+E: ESR is a component of risk assessment.
+Q: Interim PET response after 2 cycles in paediatric HL is used to:
+* Decide whether radiotherapy can be omitted
+- Diagnose HL
+- Measure bone density
+- Predict fertility
+- Assess cardiotoxicity
+E: Deauville score 1–3 is adequate response in most protocols.
+Q: Deauville score 4 means uptake:
+* Moderately higher than liver
+- No uptake
+- Below mediastinum
+- Between mediastinum and liver
+- Markedly higher than liver with new lesions only
+E: Scores 4–5 indicate inadequate response.
+Q: Autoimmune complications that may accompany HL include:
+* Autoimmune haemolytic anaemia, ITP and nephrotic syndrome (minimal change)
+- Type 1 diabetes
+- Coeliac disease
+- Psoriasis
+- Myasthenia only
+E: Paraneoplastic phenomena often resolve with therapy.
+Q: Risk stratification in COG HL trials uses:
+* Stage, B symptoms, bulk and extranodal extension
+- Histology alone
+- Age only
+- Sex
+- EBV status only
+E: Low, intermediate and high risk groups.
 
 @T hl-tx | Hodgkin lymphoma | Treatment of Hodgkin lymphoma and late effects | easy | Lanzkowsky ch. 20
 R: Risk-adapted chemotherapy (e.g., ABVD, ABVE-PC, OEPA/COPDAC) ± low-dose involved-field/site RT 15–25 Gy, with response-adapted omission of RT. Surgery only for biopsy, except NLPHL stage IA with a single completely resected non-bulky node — observation. New agents: brentuximab vedotin (anti-CD30–MMAE), PD-1 inhibitors (nivolumab, pembrolizumab), CD30 CAR-T, EBV-CTLs. Relapse: reinduction (ICE, IV, GV, DECA, bendamustine–brentuximab) then autologous HSCT; RT alone for limited nodal relapse. Late effects: second cancers 7–18× (breast cancer related to chest RT — mammogram/MRI from 25 y or 8–10 y after RT; t-AML plateaus at 10–15 y), cardiotoxicity (doxorubicin + mediastinal RT), bleomycin pulmonary fibrosis (>200–400 U/m²), hypothyroidism (commonest thyroid effect of neck RT), infertility (cyclophosphamide >9 g/m² likely; <4 g/m² usually preserves), oophoropexy for pelvic RT.
@@ -236,6 +438,50 @@ Q: Which agents are in early trials for relapsed HL according to Lanzkowsky?
 - Daratumumab
 E: These are investigational CD30-directed therapies. Brentuximab vedotin and checkpoint inhibitors are already established.
 
+
+Q: AHOD1331 showed that adding brentuximab to chemotherapy for high-risk paediatric HL:
+* Improved EFS (Bv-AVEPC vs ABVE-PC) with less RT
+- Worsened outcome
+- Caused more neuropathy without benefit
+- Was abandoned
+- Replaced all chemotherapy
+E: 3-year EFS ~92% vs ~83%.
+Q: S1826 (adolescents and adults) compared nivolumab-AVD with:
+* Brentuximab-AVD, showing improved PFS with nivolumab-AVD
+- ABVD alone
+- BEACOPP
+- RT alone
+- HSCT
+E: N-AVD is becoming a standard for advanced HL in older adolescents.
+Q: EuroNet-PHL-C1 showed RT can be omitted in:
+* Adequate PET responders after OEPA
+- All patients
+- No patients
+- Only stage IV
+- Only those with B symptoms
+E: Inadequate responders receive involved-field/node RT.
+Q: Long-term cardiotoxicity after HL therapy is due to:
+* Anthracyclines and mediastinal RT
+- Vincristine
+- Prednisone
+- Dacarbazine
+- Etoposide alone
+E: Survivors need echocardiographic surveillance.
+Q: NLPHL stage IA completely resected may be managed with:
+* Observation
+- Intensive BEACOPP
+- HSCT
+- Whole-body RT
+- ABVD for 8 cycles
+E: Low-dose chemotherapy (AV-PC/CVP) or rituximab for residual disease.
+Q: Gonadal toxicity in female HL survivors is mainly from:
+* Alkylating agents and pelvic RT
+- Vincristine
+- Bleomycin
+- Doxorubicin
+- Steroids
+E: Dacarbazine replaced procarbazine in some regimens.
+
 @T nhl-class | Non-Hodgkin lymphoma | Epidemiology and classification of paediatric NHL | easy | Lanzkowsky ch. 21
 R: NHL is 6–8% of cancers <20 y; median age 10 y; rare <3 y. >95% high grade, four main types: lymphoblastic (~20%; mostly T), Burkitt (~19%), DLBCL + PMBL (~22%), ALCL (~10%, >90% ALK+). Endemic (African) BL ~50% of childhood cancers there, almost always EBV+, jaw masses; sporadic BL ~10% EBV+, abdominal. Risk: primary immunodeficiencies (Wiskott–Aldrich, AT, SCID, CVID, XLA, Bloom, ALPS), post-transplant, HIV, EBV, infliximab. Cytogenetics: BL t(8;14) MYC-IGH (also t(2;8), t(8;22)); ALCL t(2;5) NPM-ALK; T-LL TAL1, NOTCH1; paediatric DLBCL mostly germinal-centre type, IRF4 rearrangement; PMBL 9p (JAK2/PD-L1) and 2p16 REL; paediatric follicular lymphoma lacks BCL2 rearrangement (MAP2K1 mutations).
 N: NHL is ~6–8% of cancers under 20; US ~750–800 cases/year; median age ~10, rare under 3; male predominance (~2–3:1).
@@ -290,6 +536,71 @@ Q: Which immunodeficiency is associated with a high risk of NHL?
 - Complement deficiency
 - Hyper-IgE syndrome
 E: WAS, AT, SCID, CVID, XLA and Bloom syndrome predispose to NHL.
+
+
+Q: Paediatric NHL accounts for approximately what proportion of childhood cancers?
+* About 7%
+- About 25%
+- About 1%
+- About 40%
+- About 15%
+E: NHL is the fourth commonest childhood cancer.
+Q: The four main paediatric NHL categories are:
+* Burkitt, DLBCL/PMBCL, lymphoblastic and ALCL
+- Follicular, mantle cell, marginal zone and CLL
+- Hodgkin, NLPHL, MC, NS
+- MALT, follicular, CLL, mantle
+- Myeloma, plasmacytoma, MGUS, amyloid
+E: Indolent adult types are rare in children.
+Q: Mature B-NHL in children is associated with:
+* MYC rearrangement (Burkitt), high proliferation (Ki-67 ~100%)
+- t(14;18) in most cases
+- CD5 positivity
+- TdT positivity
+- ALK fusion
+E: Burkitt has starry-sky appearance.
+Q: ALCL fusion NPM1–ALK results from:
+* t(2;5)(p23;q35)
+- t(8;14)
+- t(14;18)
+- t(11;14)
+- t(9;22)
+E: Seen in ~80% of ALK+ ALCL.
+Q: Immunophenotype of ALCL includes:
+* CD30 strongly positive, ALK positive, often T-cell markers lost
+- CD20 positive
+- TdT positive
+- CD10 positive
+- CD15 and CD30 with PAX5
+E: "Hallmark cells" with horseshoe nuclei.
+Q: PMBCL arises from:
+* Thymic B cells, with 9p24 amplification similar to HL
+- Bone marrow precursors
+- Germinal centre with t(14;18)
+- T cells
+- Mantle zone
+E: Common in adolescent girls.
+Q: Paediatric DLBCL mostly:
+* Is germinal centre type with good prognosis on Burkitt-type therapy
+- Is activated B-cell type
+- Has t(14;18) in most
+- Is EBV-negative indolent
+- Requires HSCT in CR1
+E: Treated on LMB/FAB protocols.
+Q: Large B-cell lymphoma with IRF4 rearrangement occurs in:
+* Waldeyer ring/head and neck nodes of children, with good prognosis
+- Bone marrow only
+- Mediastinum only
+- Skin
+- CNS
+E: A paediatric-type lymphoma entity.
+Q: Post-transplant lymphoproliferative disorder is usually driven by:
+* EBV in the setting of T-cell immunosuppression
+- HIV
+- HTLV-1
+- HHV-8
+- HPV
+E: Reduce immunosuppression; rituximab; EBV-specific CTLs (tabelecleucel).
 
 @T nhl-clin | Non-Hodgkin lymphoma | Clinical presentation and Murphy staging of NHL | easy | Lanzkowsky ch. 21
 R: ~70% present with advanced disease. Anterior mediastinal mass (~25%, T-LL or PMBL): cough, orthopnoea, SVC syndrome; anaesthesia risk — diagnose by least invasive means (pleural fluid, marrow, peripheral node). Abdominal (~30%, Burkitt): mass, ascites, intussusception (ileocaecal, often resectable). Head and neck 20–30% (Waldeyer's ring). Marrow involvement 10–30% in BL and LL; >25% blasts = leukaemia. Murphy (St Jude) staging: I single extranodal tumour or nodal area (excluding mediastinum/abdomen); II on one side of diaphragm, or resectable GI tumour; III both sides of diaphragm, all primary intrathoracic, extensive intra-abdominal, all paraspinal/epidural; IV CNS or marrow involvement (<25%). LMB-96 groups: A resected I and abdominal II; B others; C CNS+ or marrow >25%. Emergencies: SVC, airway compression, TLS.
@@ -356,6 +667,64 @@ Q: Which NHL subtype classically disseminates non-contiguously and may become le
 - MALT lymphoma
 - Nodal marginal zone lymphoma
 E: Lanzkowsky notes ALCL's non-contiguous dissemination and its potential leukaemic phase.
+
+
+Q: Murphy stage I NHL is:
+* Single tumour or nodal area, excluding mediastinum or abdomen
+- Mediastinal mass
+- Extensive abdominal disease
+- CNS involvement
+- Marrow involvement >25%
+E: Stage II includes completely resected abdominal tumour.
+Q: Murphy stage IV is:
+* Any CNS or bone marrow involvement (<25% blasts)
+- Mediastinal mass only
+- Abdominal disease only
+- Single nodal area
+- Two nodal areas
+E: Marrow >25% blasts is leukaemia (Burkitt leukaemia/ALL).
+Q: Burkitt lymphoma presenting with abdominal mass typically has:
+* Rapid growth, raised LDH, TLS risk and ascites
+- Slow growth over years
+- Low LDH
+- No TLS risk
+- Mediastinal mass always
+E: Doubling time ~24 hours.
+Q: Sporadic Burkitt lymphoma most often involves:
+* The abdomen (ileocaecal region)
+- The jaw
+- The mediastinum
+- The skin
+- The testis
+E: Endemic BL involves jaw/orbit.
+Q: ALCL may present with:
+* Fever, skin lesions, nodes and extranodal disease (lung, bone, soft tissue)
+- Mediastinal mass only
+- Leukocoria
+- Isolated haematuria
+- Testicular mass only
+E: B symptoms are common; may mimic infection.
+Q: In ALCL, minimal disseminated disease (MDD) detected by:
+* NPM1–ALK RT-PCR in blood/marrow predicts relapse
+- Flow cytometry for CD10
+- Serum ALP
+- CSF cytology
+- Urine VMA
+E: Anti-ALK antibody titres also prognostic.
+Q: Effusions in NHL are useful because:
+* Cytology/flow on fluid can establish diagnosis without anaesthesia
+- They always indicate infection
+- They exclude lymphoma
+- They require immediate RT
+- They are diagnostic of HL
+E: Thoracentesis or paracentesis under local anaesthetic.
+Q: The revised IPNHLSS staging (2015) includes:
+* Detection methods for marrow/CNS involvement and extranodal sites (e.g. skin, bone)
+- Only Ann Arbor
+- Only Murphy unchanged
+- Histology only
+- LDH only
+E: The International Paediatric NHL Staging System updated Murphy.
 
 @T nhl-tx | Non-Hodgkin lymphoma | Treatment of paediatric NHL by subtype | easy | Lanzkowsky ch. 21
 R: All high-grade NHL receive combination chemo regardless of stage. Lymphoblastic lymphoma: ALL-type (BFM) therapy, 85–90% DFS (advanced 80–85%); mediastinal RT adds nothing. Burkitt/DLBCL: short intensive LMB/FAB or BFM courses (cyclophosphamide, HD-MTX, cytarabine, doxorubicin, vincristine, steroid; no maintenance) + IT; rituximab improves high-risk mature B-NHL (EFS >90%); BL CNS+ EFS ~80%. PMBL: historically 60–70% EFS; DA-EPOCH-R up to ~85%; PET-positive residual may get mediastinal RT. ALCL: ALCL99 regimens; brentuximab and ALK inhibitors (crizotinib) moving front-line. Stage I–II DFS 85–98%. RT has a minimal role; emergency RT for SVC/cord compression gives relief within 48 h. Relapse: transplant in CR2 (~50% DFS); refractory 5–20%.
@@ -427,3 +796,54 @@ Q: How did the BFM group change cranial radiotherapy for lymphoblastic lymphoma?
 - Kept 18 Gy for all
 - Increased it to 30 Gy for all NHL
 E: This was part of the effort to cut neurocognitive late effects.
+
+Q: Mature B-NHL treatment follows:
+* Short, intensive LMB/FAB-based chemotherapy with HD-MTX, cytarabine, ± rituximab
+- 2 years of ALL-type therapy
+- ABVD
+- RT alone
+- Observation
+E: Therapy lasts weeks to months.
+Q: ALCL first-line therapy (ALCL99) consists of:
+* Short-pulse chemotherapy (dexamethasone, HD-MTX, alkylators, anthracycline)
+- ABVD
+- ALL-type 2-year therapy
+- RT alone
+- HSCT in CR1 for all
+E: ANHL12P1 tested brentuximab or crizotinib added.
+Q: Vinblastine monotherapy in relapsed ALCL produces:
+* High response and durable remissions
+- No activity
+- Severe cardiotoxicity
+- Only short responses
+- Only in ALK-negative disease
+E: Weekly vinblastine for 2 years.
+Q: Relapsed mature B-NHL salvage rate is:
+* About 20–30%
+- About 90%
+- About 60%
+- About 0%
+- About 80%
+E: R-ICE followed by HSCT or CAR-T.
+Q: CNS prophylaxis in mature B-NHL includes:
+* IT therapy and HD-MTX
+- Cranial RT for all
+- None
+- Oral steroids
+- Rituximab IT only
+E: Cranial RT is avoided.
+Q: TLS prevention in Burkitt lymphoma includes:
+* Rasburicase, hydration and a low-dose COP prephase
+- Potassium supplements
+- Calcium infusions
+- Fluid restriction
+- High-dose steroids alone
+E: Dialysis may be needed.
+Q: Rituximab added to chemotherapy for PMBCL in children:
+* Is incorporated in DA-EPOCH-R
+- Is contraindicated
+- Replaces all chemotherapy
+- Is used only in relapse
+- Only for ALCL
+E: DA-EPOCH-R often avoids mediastinal RT.
+
