@@ -16,14 +16,18 @@ jobs:
         with: { distribution: temurin, java-version: '21' }
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
-      - uses: android-actions/setup-android@v3
-      - run: npm ci 2>&1 | tee -a $RUNNER_TEMP/log.txt
-      - run: (node prep-www.js && npx cap sync android) 2>&1 | tee -a $RUNNER_TEMP/log.txt
+      - id: sdk
+        uses: android-actions/setup-android@v3
+      - id: npmci
+        run: npm ci 2>&1 | tee -a $RUNNER_TEMP/log.txt
+      - id: sync
+        run: (node prep-www.js && npx cap sync android) 2>&1 | tee -a $RUNNER_TEMP/log.txt
       - name: Decode signing key (if configured)
         env: { KS: '${{ secrets.PASSONC_KEYSTORE_B64 }}' }
         run: |
           if [ -n "$KS" ]; then echo "$KS" | base64 -d > $RUNNER_TEMP/passonc.jks; echo "PASSONC_KEYSTORE=$RUNNER_TEMP/passonc.jks" >> $GITHUB_ENV; fi
-      - name: Build APK
+      - id: gradle
+        name: Build APK
         env: { PASSONC_KEY_PASSWORD: '${{ secrets.PASSONC_KEY_PASSWORD }}' }
         run: |
           cd android && chmod +x gradlew
@@ -41,5 +45,8 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           touch $RUNNER_TEMP/log.txt; tail -c 60000 $RUNNER_TEMP/log.txt > build-log.txt
+          echo "steps: ${{ toJSON(steps) }}" | tr '\n' ' ' | cut -c1-900 | sed 's/^/::error::/'
+          M=$(grep -iE "error|failed|what went wrong|exception" build-log.txt | tail -25 | cut -c1-300 | sed ':a;N;$!ba;s/%/%25/g;s/\n/%0A/g'); echo "::error::LOG%0A$M"
+          L=$(tail -30 build-log.txt | cut -c1-250 | sed ':a;N;$!ba;s/%/%25/g;s/\n/%0A/g'); echo "::error::TAIL%0A$L"
           gh release delete android-build-log -y --cleanup-tag || true
           gh release create android-build-log build-log.txt --prerelease --title "Android build log (failed run ${{ github.run_number }})" --notes "Automatic log of the last failed Android build."
