@@ -14,7 +14,7 @@ rm -rf PassOnc/source/bank && cp -r bank PassOnc/source/bank && cp data.json ver
 cd /home/claude/passonc && rm -rf source/bank && cp -r /home/claude/work/PassOnc/. . && git add -A
 git -c user.name="jojoboulos-dev" -c user.email="jojoboulos-dev@users.noreply.github.com" commit -qm "$1
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_019QRixQPLPHcgjPTaVtWrHZ"
 git -c push.negotiate=true push -q origin main 2>&1 | grep -iv "moved\|location\|remote:" || true
 git log --oneline | head -1
