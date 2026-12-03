@@ -15,6 +15,10 @@ Q: What reaction does NUDT15 catalyse?
 - Oxidation of 6-MP by xanthine oxidase
 - Glucuronidation of thioguanine
 E: Loss-of-function NUDT15 alleles (common in East Asian and Hispanic populations) raise active TGTP and cause myelosuppression.
+W: Methylation is TPMT.
+W: 6-MP to TIMP is HGPRT.
+W: Oxidation is xanthine oxidase.
+W: Glucuronidation is not it.
 Q: Which enzyme mainly activates dacarbazine?
 * CYP1A2 (hepatic N-demethylation)
 - Aldehyde dehydrogenase
@@ -29,6 +33,10 @@ Q: After lumbar intrathecal methotrexate, how do lumbar and ventricular CSF leve
 - MTX never reaches the ventricles
 - Ventricular levels exceed plasma levels
 E: Intraventricular (Ommaya) dosing gives more uniform distribution. CSF obstruction delays MTX clearance and raises neurotoxicity.
+W: Ventricular levels are lower.
+W: They differ.
+W: MTX reaches the ventricles.
+W: Ventricular levels do not exceed plasma.
 @T hz-targeted-hsct-rt | Principles of therapy | Pizzo gap-fill: targeted pathways, HSCT indications and radiotherapy physics | hard | Pizzo ch. 12–14
 R: Pizzo second pass on targeted therapy, HSCT and radiotherapy. Apoptosis follows when BAX and BAK oligomerise and permeabilise the mitochondrial outer membrane (MOMP), releasing cytochrome C. Arsenic targets the PML moiety of PML–RARA, causing SUMOylation and proteasomal degradation, while ATRA targets RARA. Up to 90% of JMML carries a PTPN11, KRAS, NRAS, CBL or NF1 lesion, and MEK inhibition is under study (NCT03190915). Entrectinib is an ALK/ROS1 inhibitor developed for its NTRK cross-reactivity. The RACE for Children Act (FDARA 2017) requires pediatric studies of adult cancer drugs aimed at targets relevant to children. Hedgehog signalling runs from PTCH1 de-repression of SMO to GLI activation.
 N: Pizzo HSCT: infant KMT2A-r ALL — 29 of 44 transplanted in CR1, 3-year EFS 64%; relapse after autologous vs allogeneic HSCT 86% vs 23% (GVL); pre-HSCT MRD is the most important determinant in ALL; in relapsed AML before modern immunotherapy only ~30% of the 40% achieving CR survived HSCT; AAML03P1 showed MRD by flow predicted relapse in standard-risk patients; NPM1 and CEBPA mutations now favourable; plerixafor plus G-CSF for poor mobilisers; VZIG promptly after varicella exposure post-HSCT.
@@ -54,6 +62,10 @@ Q: What is the estimated risk of radiation myelopathy at 59 Gy to the spinal cor
 - About 25%
 - Zero below 70 Gy
 E: Classical teaching put myelopathy at ≥50 Gy, but newer data refine the dose–risk relationship.
+W: 50% overestimates.
+W: 0.001% underestimates.
+W: 25% overestimates.
+W: Risk exists below 70 Gy.
 Q: What did the RACE for Children Act (FDARA 2017) change?
 * It requires pediatric investigation of new adult cancer drugs whose molecular targets are relevant to pediatric cancers
 - It banned off-label oncology drug use in children
@@ -61,6 +73,10 @@ Q: What did the RACE for Children Act (FDARA 2017) change?
 - It removed orphan drug exemptions for adults only
 - It mandated proton therapy coverage
 E: It closed the PREA orphan-drug loophole that let many adult cancer drugs avoid pediatric study.
+W: It did not ban off-label use.
+W: It did not fund all trials.
+W: That is not its change.
+W: It does not cover proton therapy.
 Q: When does focal radiation necrosis of the brain typically present?
 * 6–24 months after irradiation, within the high-dose volume
 - Within 2 weeks
@@ -68,3 +84,7 @@ Q: When does focal radiation necrosis of the brain typically present?
 - Only during treatment
 - At 3 months, in the low-dose volume
 E: It must be distinguished from progression using diffusion and perfusion MRI, MRS or PET.
+W: 2 weeks is acute reaction.
+W: Not only after 10 years.
+W: Not during treatment.
+W: It occurs in the high-dose volume.

@@ -9,6 +9,10 @@ Q: What is the main risk of retroperitoneal lymph node dissection in boys with t
 - Lymphoedema of both legs in most patients
 - Infertility from orchiectomy of the other testis
 E: Nerve-sparing RPLND should be done only in expert centres. Pediatric staging uses surgical guidelines revised after INT0098.
+W: Renal failure is not typical.
+W: Cord infarction is rare.
+W: Bilateral lymphoedema is not typical.
+W: The other testis is not removed.
 Q: What did the French TGM90 trial show when carboplatin replaced cisplatin?
 * Inferior results compared with the earlier cisplatin-based TGM85-89
 - Equal outcomes with less toxicity
@@ -37,6 +41,10 @@ Q: Which tracer class is used to image neuroendocrine tumours?
 - ⁹⁹ᵐTc-sestamibi only
 - ¹²³I-ioflupane
 E: SSTR imaging also selects patients for peptide receptor radionuclide therapy (¹⁷⁷Lu-DOTATATE).
+W: Iodine is thyroid.
+W: Fluciclovine is prostate.
+W: Sestamibi is parathyroid/cardiac.
+W: Ioflupane is dopamine transporter.
 @T hz-rb-rare | Retinoblastoma | Pizzo gap-fill: RB biology and vision outcomes; rare carcinomas | hard | Pizzo ch. 32–33
 R: Pizzo second pass on retinoblastoma and rare tumours. Hypophosphorylated RB binds E2F1, masks its transactivation domain and recruits histone deacetylase. CDK phosphorylation releases E2F, and phosphatases reset RB at the end of the cycle. Intraocular retinoblastoma has a >90% control and cure rate, which falls to <80% with extraocular extension. Bilateral macular tumours cause legal blindness in ~40%. Final vision after IAC is not yet known, and fluoroscopy during IAC has caused cataracts. Aqueous humour contains tumour cfDNA ("liquid biopsy") that can be used for genetic analysis. The oncolytic adenovirus VCN-01 targets the RB pathway, and the RIVERBOAT consortium studies visual outcomes.
 N: Pizzo rare tumours: NPC types I (keratinising SCC), II (non-keratinising) and III (undifferentiated, EBV-associated, clonal EBV DNA, high EBV IgA/IgG) — endemic types II/III; NUT midline carcinoma responded to BET inhibitor OTX015 (3 of 4 patients), International NMC Registry; mucoepidermoid carcinoma MAML2 rearrangement (EGFR pathway); KRAS testing predicts EGFR-therapy response in colorectal cancer; SCCOHT (SMARCA4) overexpresses EZH2; neurocutaneous melanosis — leptomeningeal melanoma in 64%, only 18% long-term survivors; breast sarcomas in youth mostly phyllodes (85%); ~70% of young cervicovaginal adenocarcinomas are clear-cell (in utero DES exposure); cervical SCC rises through adolescence (HPV 16/18).
@@ -47,6 +55,10 @@ Q: What is the cure/control rate of intraocular-confined RB, compared with extra
 - About 70% versus 70%
 - Under 50% versus over 90%
 E: Extraocular extension needs intensive multimodal therapy, including high-dose chemotherapy with stem-cell rescue for metastatic disease.
+W: 50%/10% underestimate.
+W: Extraocular is not 95%.
+W: They differ.
+W: The order is reversed.
 Q: What is the significance of aqueous humour sampling in retinoblastoma?
 * It contains tumour-derived cfDNA that allows genetic analysis without enucleation
 - It measures intraocular pressure only
@@ -54,6 +66,10 @@ Q: What is the significance of aqueous humour sampling in retinoblastoma?
 - It detects bacterial endophthalmitis
 - It always spreads tumour
 E: This "liquid biopsy" can identify RB1 mutations and prognostic markers (for example, 6p gain) in eyes treated conservatively.
+W: It is not for pressure.
+W: It is not for drug delivery.
+W: It is not for infection.
+W: It does not always spread tumour.
 Q: Which BET bromodomain inhibitor produced responses in NUT midline carcinoma?
 * OTX015 (MK-8628)
 - Vorinostat only

@@ -9,6 +9,10 @@ Q: What 10-year OS did Pizzo report for low-, intermediate- and high-risk RMS?
 - About 80%, 80% and 80%
 - About 60%, 40% and 20%
 E: Outcomes for metastatic (high-risk) disease have barely improved across IRS generations.
+W: Those overestimate.
+W: Those underestimate.
+W: They differ.
+W: Those underestimate.
 Q: How does PAX3–FOXO1 drive alveolar RMS?
 * By establishing de novo myogenic super-enhancers with MYOG, MYOD and MYCN
 - By inactivating TP53 directly
@@ -16,6 +20,10 @@ Q: How does PAX3–FOXO1 drive alveolar RMS?
 - By acting as a kinase
 - By deleting CDKN2A
 E: The fusion is a chimeric transcription factor that reprogrammes chromatin. Fusion status is now the key prognostic marker.
+W: It does not inactivate TP53.
+W: It does not activate SHH.
+W: It is a transcription factor.
+W: It does not delete CDKN2A.
 Q: In IRS-III paratesticular RMS, how often did RPLND find nodal disease in boys with radiographically negative nodes?
 * About 14%
 - About 50%
@@ -23,6 +31,10 @@ Q: In IRS-III paratesticular RMS, how often did RPLND find nodal disease in boys
 - About 80%
 - About 35%
 E: This finding led to ipsilateral RPLND being recommended mainly for boys ≥10 years or those with abnormal imaging.
+W: 50% overestimates.
+W: 1% underestimates.
+W: 80% overestimates.
+W: 35% overestimates.
 Q: What proportion of pediatric MPNST occurs in children with NF1?
 * 25–51%
 - Under 5%
@@ -30,6 +42,10 @@ Q: What proportion of pediatric MPNST occurs in children with NF1?
 - 100%
 - About 10%
 E: Atypical neurofibromas (ANNUBP) and low-grade MPNST share molecular changes, so they are monitored as premalignant lesions.
+W: Under 5% underestimates.
+W: 90% overestimates.
+W: Not all.
+W: 10% underestimates.
 Q: Which synovial sarcoma fusion transcript is most frequent?
 * SS18–SSX1 (about two-thirds)
 - SS18–SSX2 (about two-thirds)
@@ -37,6 +53,10 @@ Q: Which synovial sarcoma fusion transcript is most frequent?
 - EWSR1–ATF1
 - ASPSCR1–TFE3
 E: SS18–SSX1 accounts for two-thirds and SSX2 for one-third. Earlier studies linked SSX1 to worse outcome.
+W: SSX2 is about one-third.
+W: SSX4 is rare.
+W: EWSR1–ATF1 is clear cell sarcoma.
+W: ASPSCR1–TFE3 is ASPS.
 Q: How does trabectedin act in myxoid liposarcoma?
 * It induces adipocytic differentiation by targeting FUS–DDIT3 (CHOP)-mediated transcription
 - It inhibits MDM2
@@ -44,6 +64,10 @@ Q: How does trabectedin act in myxoid liposarcoma?
 - It is a TRK inhibitor
 - It depletes PD-L1
 E: Trabectedin is active in liposarcoma and leiomyosarcoma.
+W: It does not inhibit MDM2.
+W: It does not block VEGFR.
+W: It is not a TRK inhibitor.
+W: It does not act on PD-L1.
 @T hz-bone | Malignant bone tumors | Pizzo gap-fill: Ewing biology and reconstruction, osteosarcoma imaging and biology | hard | Pizzo ch. 27–28
 R: Pizzo second pass on bone tumours. EWSR1–FLI1 binds both high-affinity ETS sites and GGAA microsatellites, which it turns into de novo enhancers. It recruits CREBBP/EP300 and RNA polymerase II, drives an E2F3 proliferative switch and alters splicing (TERT, CLK1, CASP3). Biopsy tissue should be split for FISH imprints, formalin, frozen tissue and cytogenetics. Image-guided needle biopsy can be up to 95% accurate. FDG-PET is more sensitive than bone scan for skeletal metastases. In about 100 patients on one COG study, TP53 and CDKN2A status did not predict outcome. In the old IESS data, VAC plus lung irradiation beat VAC alone, and VACD was best.
 N: Pizzo reconstruction outcomes: 5-year implant survival ~90% cemented proximal femur vs 60% distal femur vs 50% proximal tibia; intercalary femoral allografts — non-union 13%, fracture 17%.
@@ -55,6 +79,10 @@ Q: What does EWSR1–FLI1 do at GGAA microsatellites?
 - It splices them out of mRNA
 - It has no interaction with them
 E: GGAA repeat binding is unique to the fusion (wild-type FLI1 doesn't do this). Polymorphic GGAA repeat length near EGR2 affects susceptibility.
+W: It activates, not represses.
+W: It does not delete them.
+W: It does not splice them.
+W: It interacts with them.
 Q: Which imaging test does Pizzo prefer for detecting skeletal metastases in Ewing sarcoma?
 * FDG-PET, which is more sensitive than bone scan
 - Plain skeletal survey
@@ -62,6 +90,10 @@ Q: Which imaging test does Pizzo prefer for detecting skeletal metastases in Ewi
 - Whole-body CT
 - Ultrasound
 E: Bone marrow sampling and chest CT complete the staging.
+W: Skeletal survey is insensitive.
+W: Bone scan is less sensitive.
+W: CT is not preferred.
+W: Ultrasound is not used.
 Q: Which reconstruction has the best 5-year implant survival?
 * Cemented proximal femoral replacement (~90%)
 - Distal femoral replacement (~60%)
@@ -69,6 +101,10 @@ Q: Which reconstruction has the best 5-year implant survival?
 - Intercalary allograft (non-union 13%)
 - Rotationplasty prosthesis (~20%)
 E: Endoprosthetic survival varies by site. Proximal tibial replacements fail most often.
+W: Distal femur is lower.
+W: Proximal tibia is lower.
+W: Allografts have non-union.
+W: Rotationplasty is not a prosthesis figure.
 Q: Which MRI sequence is most accurate for marrow extent and skip lesions in osteosarcoma?
 * T1-weighted images
 - T2-weighted images
@@ -76,6 +112,10 @@ Q: Which MRI sequence is most accurate for marrow extent and skip lesions in ost
 - Diffusion-weighted imaging
 - Gradient echo
 E: Tumour is low on T1 against bright fatty marrow, and T2/STIR overestimate extent because of oedema.
+W: T2 overestimates extent (oedema).
+W: STIR overestimates.
+W: DWI is not the standard.
+W: Gradient echo is not the standard.
 Q: What did the EOI dose-intensity analysis of 287 patients given doxorubicin/cisplatin show?
 * Higher received dose intensity did not improve outcome
 - Doubling dose intensity doubled survival
@@ -83,3 +123,7 @@ Q: What did the EOI dose-intensity analysis of 287 patients given doxorubicin/ci
 - It proved methotrexate unnecessary
 - It led to adding ifosfamide for all
 E: This, among other results, led to the international EURAMOS-1 collaboration (COG, COSS, EOI, SSG).
+W: It did not double survival.
+W: Lower intensity did not improve.
+W: It did not address MTX.
+W: It did not lead to ifosfamide for all.

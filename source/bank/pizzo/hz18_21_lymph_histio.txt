@@ -15,6 +15,10 @@ Q: In AHOD0031, what was the EFS difference for RER/CR patients randomised to IF
 - 70% versus 50%
 - IFRT significantly improved OS
 E: This supported omitting RT in rapid complete responders. Slow early responders had worse EFS (77% vs 85%).
+W: Those numbers are wrong.
+W: No RT was not better.
+W: Those numbers are wrong.
+W: OS did not differ.
 Q: In EBV-negative classic HL, what activates NF-κB?
 * Inactivating mutations of IκB family negative regulators
 - LMP1
@@ -22,6 +26,10 @@ Q: In EBV-negative classic HL, what activates NF-κB?
 - NOTCH1 activation
 - EBNA2
 E: In EBV-positive HL, LMP1 mimics CD40 to activate NF-κB. Both routes converge on NF-κB survival signalling.
+W: LMP1 is the EBV-positive mechanism.
+W: BCR-ABL1 is CML.
+W: NOTCH1 is T-ALL.
+W: EBNA2 is not expressed in HL.
 Q: Which epidemiological pattern of HL is typical of low-income countries?
 * An early peak before adolescence, linked to EBV, mixed cellularity and male sex
 - A peak after 60 with nodular sclerosis
@@ -29,6 +37,10 @@ Q: Which epidemiological pattern of HL is typical of low-income countries?
 - A female predominance with NLPHL
 - A peak in infancy only
 E: In high-income countries the young-adult nodular sclerosis peak predominates.
+W: Late NS peaks are high-income adult patterns.
+W: Childhood cases occur.
+W: NLPHL is male-predominant.
+W: Infancy is not the peak.
 @T hz-nhl | Non-Hodgkin lymphoma | Pizzo gap-fill: DLBCL, PMBL, LBL and rare pediatric NHL | hard | Pizzo ch. 19
 R: Pizzo second pass on NHL. Gene expression profiling splits DLBCL into germinal-centre B-cell-like (CD10, BCL6, MYB; better outcome with CHOP in adults) and activated B-cell-like types, and pediatric DLBCL is mostly GCB. On gene expression, expert pathologists disagree on DLBCL versus Burkitt in about 20% of cases. MYC changes are not exclusive to Burkitt lymphoma. PMBL is a distinct entity: 5-year EFS with FAB/LMB-96 was 66%, versus 85% for other DLBCL of the same age, and retrospective DA-EPOCH-R data give an EFS of about 81%. About 75% of lymphoblastic lymphoma is T-lymphoblastic. Pediatric nodal marginal zone lymphoma shows progressively transformed germinal-centre-like follicles, which are not seen in adults.
 N: Pizzo: ALK-positive DLBCL exists but true ALCL is a T-cell neoplasm (NPM–ALK fuses NPM N-terminus to ALK catalytic domain); 20–30% of HL express variable CD20; primary bone lymphoma no longer needs RT; some African BL was cured by single-agent cyclophosphamide and a 28-day low-dose cyclophosphamide course still cures some today; St. Jude in the 1970s applied ALL regimens to NHL with success in early stage.
@@ -39,6 +51,10 @@ Q: What 5-year EFS for PMBL with FAB/LMB-96 did Pizzo quote, compared with other
 - 85% versus 66%
 - 50% versus 50%
 E: PMBL did worse on Burkitt-type therapy, which led to DA-EPOCH-R (EFS ~81% in retrospective pediatric series).
+W: 95% overestimates PMBL.
+W: 30% underestimates.
+W: The order is reversed.
+W: 50% underestimates both.
 Q: How often does gene expression classification disagree with expert pathology on Burkitt versus DLBCL?
 * About 20% of cases
 - Under 1%
@@ -46,6 +62,10 @@ Q: How often does gene expression classification disagree with expert pathology 
 - About 80%
 - About 5%
 E: Intermediate cases fall into "B-cell lymphoma, unclassifiable" or the high-grade B-cell lymphoma categories.
+W: Under 1% underestimates.
+W: 50% overestimates.
+W: 80% overestimates.
+W: 5% underestimates.
 Q: Which follicle feature is described in pediatric, but not adult, nodal marginal zone lymphoma?
 * Follicles resembling progressively transformed germinal centres
 - Starry-sky pattern
@@ -70,6 +90,10 @@ Q: What is the cellular receptor for EBV?
 - CCR5
 - CD40
 E: CD21/CR2 is expressed on B cells and oropharyngeal epithelium, the two EBV reservoirs.
+W: CD4 is HIV.
+W: CD19 is a B-cell marker.
+W: CCR5 is HIV co-receptor.
+W: CD40 is a costimulatory receptor.
 Q: Which tumour type is notably common in HIV-infected children (13.5–23.5% of their cancers) but rare in HIV-positive adults?
 * Leiomyoma/leiomyosarcoma (EBV-associated smooth muscle tumours)
 - Kaposi sarcoma
@@ -91,6 +115,10 @@ Q: How do herpesviruses differ from retroviruses in their latency?
 - EBV integrates, HIV is episomal
 - Retroviruses do not establish latency
 E: The episomal EBV genome replicates with host DNA via EBNA1.
+W: EBV does not integrate.
+W: Retroviruses integrate.
+W: The roles are reversed.
+W: Retroviruses establish latency.
 @T hz-histio | Histiocytic disorders | Pizzo gap-fill: HLH salvage, RDD and JXG | hard | Pizzo ch. 21
 R: Pizzo second pass on histiocytoses. In a multicentre series, 77% of HLH patients given alemtuzumab after frontline therapy survived to SCT. Emapalumab (anti-IFN-γ) was FDA-approved for refractory, recurrent or progressive primary HLH. A ferritin >500 µg/L was 100% sensitive for HLH in one institutional review but is not specific at that level. Consanguinity, recurrent miscarriages or HLH in siblings should prompt a full HLH evaluation. Rosai–Dorfman disease was polyclonal by HUMARA assay but carries MAPK mutations (NRAS, KRAS, MAP2K1, ARAF), and 7% died in the largest series (worse with multifocal extranodal disease). RDD is associated with rheumatological disease, haemolytic anaemia, ALPS and malignancy.
 N: Pizzo: JXG histiocytes express factor XIIIa, fascin, CD14, CD163 and lack CD207 (langerin); PET detects LCH lesions missed by bone scan/X-ray and shows healing after 6–12 weeks; liver LCH shows periportal/biliary hypoechoic or low-signal change (sclerosing cholangitis risk); LCH can follow or precede other malignancies; if LP unsafe in HLH (coagulopathy), brain MRI can show inflammation.
@@ -101,6 +129,10 @@ Q: Which marker profile fits juvenile xanthogranuloma rather than LCH?
 - CD68−, CD163−
 - CD1a+, CD207−
 E: Langerin (CD207) and CD1a mark LCH. JXG is a non-Langerhans (dermal dendritic/macrophage) histiocytosis.
+W: CD1a/CD207/S100 is LCH.
+W: CD30/ALK is ALCL.
+W: JXG is CD68/CD163 positive.
+W: CD1a+ suggests LCH-like.
 Q: Which drug was FDA-approved for refractory/recurrent primary HLH?
 * Emapalumab (anti-IFN-γ)
 - Rituximab
@@ -108,6 +140,10 @@ Q: Which drug was FDA-approved for refractory/recurrent primary HLH?
 - Imatinib
 - Alemtuzumab
 E: IFN-γ drives HLH hyperinflammation. Alemtuzumab salvage bridged 77% to SCT in one series.
+W: Rituximab is for EBV-HLH.
+W: Tocilizumab is IL-6R.
+W: Imatinib is a TKI.
+W: Alemtuzumab is CD52.
 Q: What does Pizzo say about a ferritin >500 µg/L in HLH?
 * It was 100% sensitive in one review, but at that level it is not specific
 - It is diagnostic on its own
@@ -115,6 +151,10 @@ Q: What does Pizzo say about a ferritin >500 µg/L in HLH?
 - It is only relevant in adults
 - It is specific for primary HLH
 E: Very high ferritin (>10,000) is more specific. Ferritin is one of the HLH-2004 criteria.
+W: It is not diagnostic alone.
+W: It does not exclude.
+W: It applies to children.
+W: It is not specific.
 Q: What do molecular studies show in Rosai–Dorfman disease?
 * Polyclonal by HUMARA assay, yet MAPK pathway mutations (KRAS, NRAS, MAP2K1, ARAF) are found
 - Always BRAF V600E
@@ -122,3 +162,7 @@ Q: What do molecular studies show in Rosai–Dorfman disease?
 - EBV in all cases
 - Clonal TCR rearrangement
 E: RDD is now considered partly neoplastic. Seven percent died in the largest series, mostly those with multifocal extranodal disease.
+W: BRAF V600E is not universal.
+W: IgH is not monoclonal.
+W: EBV is not universal.
+W: TCR is not clonal.

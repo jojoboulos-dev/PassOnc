@@ -14,6 +14,10 @@ Q: In the Euro-EWING 99 R2Pulm comparison for pulmonary metastatic Ewing sarcoma
 - Was stopped early for BuMel superiority
 - Showed both arms had <20% EFS
 E: 3-year EFS ~53% and OS ~68%; WLI is recommended as standard.
+W: BuMel was not clearly superior.
+W: WLI did not cause more deaths.
+W: It was not stopped early.
+W: EFS was higher than 20%.
 Q: After high-dose busulfan, the maximum recommended spinal cord radiation dose in Euro-EWING 99 is:
 * 36 Gy
 - 18 Gy
@@ -21,6 +25,10 @@ Q: After high-dose busulfan, the maximum recommended spinal cord radiation dose 
 - 50 Gy
 - 60 Gy
 E: Myelopathy occurred after 50 Gy to vertebral sites following busulfan.
+W: 18 Gy is below the limit.
+W: 45 Gy exceeds the limit.
+W: 50 Gy exceeds the limit.
+W: 60 Gy exceeds the limit.
 Q: COG AEWS1221 evaluated which radiotherapy technique for metastatic bone sites?
 * Stereotactic body radiotherapy, 5 fractions of 8 Gy
 - Whole-body irradiation
@@ -28,6 +36,10 @@ Q: COG AEWS1221 evaluated which radiotherapy technique for metastatic bone sites
 - Single fraction 1 Gy
 - Craniospinal irradiation
 E: SBRT improves feasibility of treating multiple metastatic sites.
+W: Whole-body RT was not tested.
+W: Brachytherapy was not tested.
+W: 1 Gy single fraction is not it.
+W: CSI is not used for bone sites.
 Q: What usual whole-lung irradiation dose range does Pizzo cite for Ewing pulmonary metastases?
 * 12–18 Gy
 - 2–4 Gy
@@ -35,6 +47,10 @@ Q: What usual whole-lung irradiation dose range does Pizzo cite for Ewing pulmon
 - 45–50 Gy
 - 55.8 Gy
 E: Acute and chronic complications are limited at these doses.
+W: 2–4 Gy is too low.
+W: 30–36 Gy is too high for whole lung.
+W: 45–50 Gy is too high.
+W: 55.8 Gy is a local dose.
 Q: Irradiating more than what proportion of estimated marrow volume causes significant myelosuppression?
 * 50%
 - 5%
@@ -42,6 +58,10 @@ Q: Irradiating more than what proportion of estimated marrow volume causes signi
 - 80%
 - 100%
 E: This matters when treating multiple metastatic bone sites.
+W: 5% is small.
+W: 20% is tolerated.
+W: 80% is beyond the threshold.
+W: 100% is total.
 
 @T h-os-tx | Malignant bone tumors | Advanced osteosarcoma chemotherapy trials (Pizzo) | hard | Pizzo ch. 28
 R: OS is ~3% of childhood cancer; randomised trials take >5 years to accrue and ~10 years for follow-up. Rizzoli (Bologna): adding preoperative ifosfamide to cisplatin/doxorubicin/HD-MTX increased good histologic responses but not survival. EOI BO06/80931: giving 2 vs 3 of 6 cisplatin/doxorubicin cycles preoperatively raised good response from 36% to 50% without changing PFS/OS. Lesson: increasing histologic response by changing preoperative therapy does not improve survival; histologic response is prognostic, not a surrogate to optimise. EURAMOS-1: MAPIE for poor responders no benefit, more toxicity; MAP + pegylated interferon-α2b maintenance for good responders no significant benefit. L-MTP-PE (mifamurtide) improved OS (INT-0133) but not EFS; approved in Europe.
@@ -59,6 +79,10 @@ Q: In the EOI BO06/80931 trial, increasing preoperative chemotherapy raised the 
 - Elimination of lung metastases
 - Higher limb-salvage rates only
 E: Manipulating preoperative therapy to increase necrosis does not improve outcome.
+W: OS did not improve.
+W: Survival was not worse.
+W: Lung metastases were not eliminated.
+W: Limb salvage was not the result.
 Q: The Rizzoli Institute added which drug preoperatively to improve histologic response without improving survival?
 * Ifosfamide
 - Etoposide
@@ -73,6 +97,10 @@ Q: In EURAMOS-1, good histologic responders were randomised to MAP with or witho
 - Ifosfamide/etoposide
 - Zoledronic acid
 E: Poor responders were randomised to MAP vs MAPIE, also without benefit.
+W: Mifamurtide was a different trial.
+W: Denosumab was not tested.
+W: IE was the poor-responder arm.
+W: Zoledronic acid was a French trial.
 Q: Why are randomised osteosarcoma trials slow?
 * OS is rare (~3% of childhood cancer), needing >5 years to accrue and ~10 years of follow-up
 - Ethics committees prohibit randomisation
@@ -80,3 +108,7 @@ Q: Why are randomised osteosarcoma trials slow?
 - No active drugs exist
 - Patients refuse chemotherapy
 E: This drives cooperative-group and international collaboration (e.g., EURAMOS).
+W: Randomisation is permitted.
+W: Surgery can be standardised.
+W: Active drugs exist.
+W: Patients accept chemotherapy.

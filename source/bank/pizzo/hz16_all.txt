@@ -16,6 +16,10 @@ Q: Per Pizzo, what minimum marrow blast percentage is generally required to conf
 - 50%
 - 30%
 E: More than 5% blasts is suggestive, but 20–25% is generally required. Some specific cytogenetic lesions allow a diagnosis below that.
+W: 5% is remission range.
+W: 10% is too low.
+W: 50% is too high.
+W: 30% is not the threshold.
 Q: IKZF1 alterations carry an adverse prognosis in nearly all ALL subtypes. Which exception does Pizzo note?
 * Cases with ERG (DUX4) dysregulation
 - ETV6–RUNX1 ALL
@@ -30,6 +34,10 @@ Q: Which receptor heterodimer is activated by CRLF2 rearrangement in Ph-like ALL
 - CRLF2 with MPL
 - CRLF2 with CD3
 E: CRLF2 rearrangement (P2RY8–CRLF2 or IGH–CRLF2) often co-occurs with JAK1/2 mutations, which makes JAK inhibitors rational.
+W: CD19 is not the partner.
+W: FLT3/KIT are not CRLF2 partners.
+W: MPL is not the partner.
+W: CD3 is not the partner.
 Q: Which BCR-ABL1 protein is usual in pediatric Ph+ ALL?
 * p190 (minor breakpoint)
 - p210 (major breakpoint)
@@ -37,6 +45,10 @@ Q: Which BCR-ABL1 protein is usual in pediatric Ph+ ALL?
 - p120
 - p185 in CML only
 E: p210 is typical of CML (and about a third of adult Ph+ ALL), and p230 of rare neutrophilic CML.
+W: p210 is typical of CML.
+W: p230 is neutrophilic CML.
+W: p120 is not a BCR-ABL1 isoform.
+W: p185 is essentially p190, not CML.
 Q: Nine partner genes account for about what share of KMT2A rearrangements?
 * About 90%
 - About 30%
@@ -44,6 +56,10 @@ Q: Nine partner genes account for about what share of KMT2A rearrangements?
 - 100%
 - About 10%
 E: More than 130 partners are known. AFF1 (t(4;11)) is the commonest partner in ALL.
+W: 30% underestimates.
+W: 50% underestimates.
+W: Not all.
+W: 10% underestimates.
 Q: Near-tetraploid ALL (more than 67 chromosomes) is associated with which subtypes?
 * T-ALL or ETV6–RUNX1+ B-ALL
 - Hypodiploid B-ALL
@@ -51,6 +67,10 @@ Q: Near-tetraploid ALL (more than 67 chromosomes) is associated with which subty
 - Ph+ ALL
 - Low-hypodiploid ALL
 E: Near-tetraploidy is a distinct chromosomal doubling pattern, different from high hyperdiploidy (51–67).
+W: Hypodiploid is not near-tetraploid.
+W: Infant KMT2A is not.
+W: Ph+ is not.
+W: Low hypodiploid is not.
 Q: The development of T-ALL in an X-linked SCID gene therapy trial implicated which oncogene?
 * LMO2, activated by retroviral vector insertion
 - TAL1, through a 1p32 deletion
@@ -58,6 +78,10 @@ Q: The development of T-ALL in an X-linked SCID gene therapy trial implicated wh
 - MYC, through t(8;14)
 - IKZF1, through deletion
 E: Insertional activation of LMO2 caused leukaemia. LMO2 is also activated in T-ALL by TCR translocations or deletions.
+W: TAL1 was not the integration site.
+W: NOTCH1 was not.
+W: MYC was not.
+W: IKZF1 was not.
 Q: Besides TPMT/NUDT15, which polymorphism does Pizzo link most clearly to MTX toxicity?
 * MTHFR C677T
 - CYP2D6*4
@@ -65,6 +89,10 @@ Q: Besides TPMT/NUDT15, which polymorphism does Pizzo link most clearly to MTX t
 - DPYD*2A
 - ABCB1 C3435T
 E: Folate-pathway variants (MTHFR) and the SLCO1B1 transporter are associated with methotrexate toxicity and clearance.
+W: CYP2D6 is not MTX-related.
+W: UGT1A1 is irinotecan.
+W: DPYD is 5-FU.
+W: ABCB1 is less clearly linked.
 Q: With current CNS-directed therapy, what is the incidence of CNS relapse according to Pizzo?
 * Under 8% overall and below 3% in lower-risk patients
 - About 25%
@@ -72,3 +100,7 @@ Q: With current CNS-directed therapy, what is the incidence of CNS relapse accor
 - Under 0.1%
 - About 15%
 E: Most protocols use risk-adapted IT MTX ± HD-MTX. Cranial RT is now limited to very few patients.
+W: 25% overestimates.
+W: 50% overestimates.
+W: 0.1% underestimates.
+W: 15% overestimates.

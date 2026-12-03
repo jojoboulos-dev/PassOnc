@@ -59,6 +59,10 @@ Q: Which event is considered the beginning of modern molecularly targeted cancer
 - Trastuzumab approval in 1998
 - Larotrectinib approval in 2018
 E: ATRA validated the concept earlier, but imatinib launched the precision-oncology era.
+W: ATRA for APL is differentiation therapy, not the milestone cited.
+W: Rituximab is an antibody, not the cited milestone.
+W: Trastuzumab is an adult antibody, not the cited milestone.
+W: Larotrectinib came much later.
 Q: Larotrectinib received tumour-agnostic approval in 2018 for:
 * Solid tumours with NTRK gene fusions in adults and children
 - ALK-positive ALCL
@@ -66,6 +70,10 @@ Q: Larotrectinib received tumour-agnostic approval in 2018 for:
 - Ph+ ALL
 - RET-mutant thyroid cancer only
 E: Entrectinib followed in 2019 for patients ≥12 years.
+W: ALCL is an ALK-driven lymphoma.
+W: BRAF glioma is a BRAF indication.
+W: Ph+ ALL is a BCR-ABL1 indication.
+W: RET thyroid is a RET indication.
 Q: The synthetic-lethal relationship exploited by tazemetostat in rhabdoid tumours is:
 * SMARCB1 (SWI/SNF) loss creates dependence on EZH2 (PRC2)
 - BRCA loss and PARP inhibition
@@ -73,6 +81,10 @@ Q: The synthetic-lethal relationship exploited by tazemetostat in rhabdoid tumou
 - TP53 loss and MDM2
 - ATRX loss and telomerase
 E: EZH2 inhibition reduces H3K27 trimethylation and causes regression in xenografts.
+W: BRCA/PARP is a different pairing.
+W: MYCN/Aurora is a different pairing.
+W: TP53/MDM2 is a different pairing.
+W: ATRX/telomerase is a different pairing.
 Q: How does Pediatric MATCH assign patients to treatment?
 * Tumour NGS identifies an actionable mutation of interest, directing the patient to a matched phase 2 arm
 - Random assignment to any targeted drug
@@ -80,6 +92,10 @@ Q: How does Pediatric MATCH assign patients to treatment?
 - Germline testing only
 - Physician choice without sequencing
 E: Only a minority of childhood cancers carry such actionable alterations.
+W: Assignment is not random.
+W: It is not histology-based.
+W: It is not germline-only.
+W: Sequencing is required.
 Q: Everolimus is approved in tuberous sclerosis for:
 * Subependymal giant cell astrocytoma (and TS seizures, angiomyolipoma)
 - Medulloblastoma
@@ -94,6 +110,10 @@ Q: Why do paediatric cancers have fewer actionable genomic alterations than adul
 - They lack oncogenes
 - Children have more DNA repair
 E: Low mutational burden limits single-agent targeted approaches.
+W: Most are not germline.
+W: Sequencing accuracy is similar.
+W: They have oncogenes.
+W: DNA repair is not the reason.
 Q: ALK fusions are validated targets in which two paediatric tumours?
 * Anaplastic large cell lymphoma and inflammatory myofibroblastic tumour
 - Neuroblastoma and Wilms tumour
@@ -101,3 +121,7 @@ Q: ALK fusions are validated targets in which two paediatric tumours?
 - Medulloblastoma and ATRT
 - Hepatoblastoma and HCC
 E: ALK-mutant neuroblastoma is also targetable but involves point mutations rather than fusions.
+W: Wilms is not ALK-driven; NB uses ALK mutations, not fusions.
+W: Ewing/osteosarcoma are not ALK-driven.
+W: MB/ATRT are not ALK-driven.
+W: Liver tumours are not ALK-driven.
