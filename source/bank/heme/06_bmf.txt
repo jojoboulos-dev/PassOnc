@@ -19,6 +19,10 @@ Q: Which criteria define severe aplastic anaemia?
 - Haemoglobin under 7 g/dL with reticulocytes under 1%
 - Pancytopenia with splenomegaly
 E: SAA requires cellularity under 25% and two of the three cytopenia thresholds; very severe AA has neutrophils under 200/µL.
+W: Cellularity <50% with one cytopenia is too loose (Camitta needs <25% plus two).
+W: These thresholds define milder cytopenias, not SAA.
+W: Hb and retic % alone do not define SAA.
+W: Splenomegaly argues against AA.
 Q: Which neutrophil count defines very severe aplastic anaemia?
 * Under 200/µL
 - Under 1000/µL
@@ -26,6 +30,10 @@ Q: Which neutrophil count defines very severe aplastic anaemia?
 - Under 1500/µL
 - Under 50/µL only
 E: Neutrophils under 200/µL in otherwise severe disease define very severe AA.
+W: <1000 is moderate neutropenia.
+W: <500 defines SAA, not very severe.
+W: <1500 is mild neutropenia.
+W: The VSAA threshold is 200, not 50.
 Q: Which cytokine plays a central role in the pathophysiology of acquired aplastic anaemia?
 * Interferon-gamma
 - Interleukin-6
@@ -33,6 +41,10 @@ Q: Which cytokine plays a central role in the pathophysiology of acquired aplast
 - Thrombopoietin
 - Interleukin-10
 E: T cells secrete IFN-gamma and TNF, which upregulate Fas on stem cells and trigger apoptosis.
+W: IL-6 is not the central mediator.
+W: EPO is a growth factor, raised in AA.
+W: TPO is raised, not causal.
+W: IL-10 is anti-inflammatory.
 Q: What proportion of acquired aplastic anaemia is idiopathic?
 * At least 70%
 - About 10%
@@ -40,6 +52,10 @@ Q: What proportion of acquired aplastic anaemia is idiopathic?
 - About 50%
 - 100%
 E: At least 70% of cases have no identifiable cause.
+W: 10% underestimates.
+W: 30% underestimates.
+W: 50% underestimates.
+W: Some are secondary (drugs, hepatitis).
 Q: A child with pancytopenia has splenomegaly and lymphadenopathy. What does this suggest?
 * A diagnosis other than aplastic anaemia, such as malignancy or storage disease
 - Typical severe aplastic anaemia
@@ -47,6 +63,10 @@ Q: A child with pancytopenia has splenomegaly and lymphadenopathy. What does thi
 - Drug-induced aplasia
 - Post-hepatitis aplastic anaemia
 E: Hepatosplenomegaly and lymphadenopathy are not features of AA and point to malignant, rheumatological or metabolic disease.
+W: AA has no organomegaly.
+W: FA lacks splenomegaly.
+W: Drug aplasia lacks organomegaly.
+W: Post-hepatitis AA lacks lymphadenopathy.
 Q: Post-hepatitis aplastic anaemia is usually associated with which serology?
 * Seronegative (non-A, non-B, non-C) hepatitis
 - Hepatitis A IgM positive
@@ -54,6 +74,10 @@ Q: Post-hepatitis aplastic anaemia is usually associated with which serology?
 - Hepatitis C antibody positive
 - Hepatitis E positive
 E: Lanzkowsky notes that post-hepatitis AA is generally linked to seronegative hepatitis.
+W: Hep A is not the cause.
+W: Hep B is not the cause.
+W: Hep C is not the cause.
+W: Hep E is not the cause.
 Q: Which test screens for paroxysmal nocturnal haemoglobinuria in a child with aplastic anaemia?
 * Flow cytometry for GPI-anchored proteins such as CD59
 - Ham test only
@@ -61,6 +85,10 @@ Q: Which test screens for paroxysmal nocturnal haemoglobinuria in a child with a
 - Direct antiglobulin test
 - Haemoglobin electrophoresis
 E: Flow cytometry for CD59 (and other GPI-linked proteins) detects PNH clones.
+W: The Ham test is obsolete.
+W: Osmotic fragility is for spherocytosis.
+W: DAT is for immune haemolysis.
+W: Electrophoresis is for haemoglobinopathy.
 Q: Why is a bone marrow biopsy (not just aspirate) essential in suspected aplastic anaemia?
 * It is needed to assess cellularity and exclude poor sampling, granulomas, fibrosis or leukaemia
 - It is the only way to test for PNH
@@ -68,6 +96,10 @@ Q: Why is a bone marrow biopsy (not just aspirate) essential in suspected aplast
 - It detects chromosome breakage
 - It is needed to determine HLA type
 E: An aspirate can be dilute; the trephine shows true cellularity and other pathology.
+W: PNH needs flow cytometry.
+W: Telomeres need flow-FISH.
+W: Breakage needs DEB/MMC.
+W: HLA needs blood typing.
 Q: When should HLA typing be done in a child with severe aplastic anaemia?
 * At diagnosis, for the patient and family
 - Only after IST has failed
@@ -75,6 +107,10 @@ Q: When should HLA typing be done in a child with severe aplastic anaemia?
 - After 6 months of transfusions
 - Never; HSCT is not used in aplastic anaemia
 E: Early typing allows a timely transplant; prolonged neutropenia and many transfusions worsen transplant outcomes.
+W: Waiting delays HSCT.
+W: PNH clone is irrelevant.
+W: Waiting increases sensitisation.
+W: HSCT is used.
 Q: Which drug causes predictable, dose-dependent, rapidly reversible marrow suppression rather than idiosyncratic aplasia?
 * Methotrexate
 - Gold
@@ -82,6 +118,10 @@ Q: Which drug causes predictable, dose-dependent, rapidly reversible marrow supp
 - Quinacrine
 - Chlorpropamide
 E: Antimetabolites and alkylators suppress dividing progenitors predictably; gold, phenylbutazone and others cause unpredictable stem-cell damage. Chloramphenicol can do both.
+W: Gold causes idiosyncratic aplasia.
+W: Phenylbutazone causes idiosyncratic aplasia.
+W: Quinacrine causes idiosyncratic aplasia.
+W: Chlorpropamide causes idiosyncratic aplasia.
 Q: What is the approximate incidence of acquired aplastic anaemia in Western countries?
 * About 2 per million per year
 - About 2 per thousand per year
@@ -89,6 +129,10 @@ Q: What is the approximate incidence of acquired aplastic anaemia in Western cou
 - About 200 per million per year
 - About 1 per billion per year
 E: Incidence is about 2 per million per year in the West and higher in parts of Asia.
+W: Per thousand overestimates.
+W: 20 per million overestimates; even Asian rates are only about 4–6.
+W: 200 per million overestimates.
+W: Per billion underestimates.
 
 
 Q: In suspected acquired aplastic anaemia, which finding helps exclude hypocellular MDS?
@@ -96,15 +140,23 @@ Q: In suspected acquired aplastic anaemia, which finding helps exclude hypocellu
 - A raised HbF
 - A positive DAT
 - Splenomegaly
-- GM-CSF and IL-3
+- A low reticulocyte count
 E: Clonal cytogenetic abnormalities and dysplasia favour MDS. AA has a normal karyotype, and expert haematopathology helps.
+W: HbF is raised in both.
+W: DAT is irrelevant.
+W: Splenomegaly suggests another diagnosis.
+W: Low retics occur in both.
 Q: Which cytokines mediate marrow suppression in acquired aplastic anaemia?
 * IFN-γ and TNF-α, mainly by Fas-mediated apoptosis of progenitors
 - IL-6 and IL-1
 - TPO and EPO
 - IL-10 and TGF-β only
-- Read at 24 hours; any wheal is negative
+- GM-CSF and IL-3
 E: Activated T cells release IFN-γ and TNF-α, which induce Fas on CD34+ cells and apoptosis. This is why immunosuppression works.
+W: IL-6/IL-1 are not the key mediators.
+W: TPO/EPO are growth factors.
+W: IL-10/TGF-β are not the main mediators.
+W: GM-CSF/IL-3 stimulate haematopoiesis.
 
 @T hm-aa-supp | Bone marrow failure | Aplastic anaemia: supportive care | easy | Lanzkowsky 7e, Ch 6
 R: Minimise but do not withhold transfusions. Do extended red cell typing before transfusing, avoid family donors, use leukodepleted (CMV-safe) products and single-donor platelets, and irradiate products after immunosuppression. Suppress menses, avoid aspirin, use soft toothbrushes, avoid rectal temperatures, and use aminocaproic acid for mucosal bleeding (not with haematuria). Treat fever with neutropenia with broad-spectrum antibiotics and add antifungals after 4–7 days of fever. Patients on IST need Pneumocystis prophylaxis.
@@ -125,6 +177,10 @@ Q: Why should blood relatives not be used as transfusion donors in aplastic anae
 - Because relatives have inherited marrow failure
 - Because related blood cannot be irradiated
 E: Transfusions from relatives can sensitise the patient to minor histocompatibility antigens shared with a future sibling donor, increasing graft rejection.
+W: Related blood is not more infectious.
+W: ABO varies.
+W: Relatives do not have AA.
+W: Related blood can be irradiated.
 Q: Why are blood products irradiated in patients who have received immunosuppressive therapy for aplastic anaemia?
 * To prevent transfusion-associated graft-versus-host disease
 - To kill CMV
@@ -132,6 +188,10 @@ Q: Why are blood products irradiated in patients who have received immunosuppres
 - To prevent alloimmunisation
 - To prolong platelet survival
 E: Irradiation inactivates donor lymphocytes, which could otherwise engraft in an immunosuppressed host.
+W: Irradiation does not kill CMV.
+W: It does not prevent iron overload.
+W: Leukodepletion prevents alloimmunisation.
+W: It does not prolong survival.
 Q: What is the main contraindication to epsilon-aminocaproic acid in thrombocytopenic patients?
 * Haematuria
 - Epistaxis
@@ -139,6 +199,10 @@ Q: What is the main contraindication to epsilon-aminocaproic acid in thrombocyto
 - Menorrhagia
 - Petechiae
 E: Antifibrinolytics can cause clots and urinary tract obstruction in patients with haematuria.
+W: Epistaxis is an indication.
+W: Gum bleeding is an indication.
+W: Menorrhagia is an indication.
+W: Petechiae are not a contraindication.
 Q: When should empirical antifungal therapy be added in a febrile neutropenic patient with aplastic anaemia?
 * After 4–7 days of fever despite broad-spectrum antibiotics
 - At the first fever
@@ -146,6 +210,10 @@ Q: When should empirical antifungal therapy be added in a febrile neutropenic pa
 - After 3 weeks of fever
 - Only after a positive fungal culture
 E: Persistent fever for 4–7 days on antibacterials warrants empirical antifungal treatment.
+W: First fever is too early.
+W: 24 hours is too early.
+W: 3 weeks is too late.
+W: Waiting for culture is too late.
 Q: Which prophylaxis is needed for patients receiving immunosuppressive therapy for aplastic anaemia?
 * Pneumocystis jirovecii prophylaxis (co-trimoxazole or pentamidine)
 - Routine penicillin V
@@ -153,6 +221,10 @@ Q: Which prophylaxis is needed for patients receiving immunosuppressive therapy 
 - Routine acyclovir only
 - Isoniazid
 E: IST patients should receive Pneumocystis prophylaxis.
+W: Penicillin is for asplenia.
+W: IVIG is not routine.
+W: Acyclovir alone is not the key prophylaxis.
+W: Isoniazid is not routine.
 Q: How should menstrual bleeding be managed in an adolescent with severe aplastic anaemia?
 * Suppress menses with hormonal contraceptives
 - Give aspirin for cramps
@@ -160,6 +232,10 @@ Q: How should menstrual bleeding be managed in an adolescent with severe aplasti
 - Perform endometrial ablation
 - No intervention is needed
 E: Menses should be suppressed, and platelet-inhibiting drugs such as aspirin avoided.
+W: Aspirin worsens bleeding.
+W: Daily platelets is impractical.
+W: Ablation is inappropriate.
+W: Intervention is needed.
 Q: Which precaution reduces infection risk in neutropenic patients with aplastic anaemia?
 * Avoid rectal temperatures and keep the rectal area clean and free of fissures
 - Routine rectal temperature monitoring
@@ -167,6 +243,10 @@ Q: Which precaution reduces infection risk in neutropenic patients with aplastic
 - Daily enemas
 - Routine bone marrow cultures every week
 E: Rectal temperatures and fissures risk perianal infection; patients should stay out of hospital when possible.
+W: Rectal temperatures risk infection.
+W: Admission is not required throughout.
+W: Enemas risk infection.
+W: Weekly marrow cultures are not done.
 Q: What type of platelet product is preferred in aplastic anaemia when available?
 * Single-donor platelets
 - Pooled random-donor platelets from relatives
@@ -174,6 +254,10 @@ Q: What type of platelet product is preferred in aplastic anaemia when available
 - Fresh frozen plasma
 - Cryoprecipitate
 E: Single-donor platelets reduce donor exposures and sensitisation.
+W: Relatives' platelets sensitise.
+W: Whole blood is not used.
+W: FFP has no platelets.
+W: Cryo has no platelets.
 
 
 Q: How is the ATG skin test interpreted?
@@ -181,15 +265,23 @@ Q: How is the ATG skin test interpreted?
 - Read at 48 hours; any redness is positive
 - Read at 1 minute; a wheal <1 mm is positive
 - It is not used with horse ATG
-- Ceftriaxone raises ciclosporin levels
+- Read at 24 hours; any wheal is negative
 E: A positive test prompts desensitisation or another product. Premedicate with diphenhydramine and paracetamol.
+W: It is read at 10 minutes.
+W: It is not read at 1 minute.
+W: It is used with horse ATG.
+W: It is not read at 24 hours.
 Q: Which antibiotic interaction with ciclosporin does Lanzkowsky highlight?
 * IV trimethoprim–sulfamethoxazole lowers ciclosporin levels
 - Fluconazole lowers ciclosporin levels
 - Vancomycin lowers ciclosporin levels
 - Penicillin raises ciclosporin levels
-- Every 3 months with HLA typing
+- Ceftriaxone raises ciclosporin levels
 E: TMP-SMX IV decreases ciclosporin levels, whereas azoles raise them. Levels guide dosing.
+W: Fluconazole raises levels.
+W: Vancomycin does not lower levels.
+W: Penicillin does not raise levels.
+W: Ceftriaxone is not the highlighted interaction.
 
 @T hm-aa-ist | Bone marrow failure | Aplastic anaemia: ATG, ciclosporin and eltrombopag | easy | Lanzkowsky 7e, Ch 6
 R: Without a matched sibling, give IST: horse ATG 40 mg/kg/day (or rabbit 5 mg/kg/day) on days 1–4 with methylprednisolone and a prednisone taper to prevent serum sickness, plus ciclosporin 10 mg/kg/day aiming for trough 200–400 ng/mL for 6–12 months, then a slow taper. Eltrombopag is approved first-line with ATG/CSA (over 2 years). Response is 75–85% in children at 3–6 months. Partial response means transfusion independence with ANC 500, platelets 20,000 and retics 20,000 or more. G-CSF is no longer routine.
@@ -211,6 +303,10 @@ Q: What is the usual dose of horse ATG (Atgam) for severe aplastic anaemia?
 - 40 mg/kg as a single dose
 - 2 mg/kg/day IV for 14 days
 E: Horse ATG is given at 40 mg/kg/day for 4 days; rabbit ATG is 5 mg/kg/day.
+W: 5 mg/kg is too low.
+W: ATG is IV, not oral.
+W: It is not a single dose.
+W: 2 mg/kg × 14 is not the regimen.
 Q: Why are corticosteroids given with ATG?
 * To prevent serum sickness
 - To treat aplastic anaemia directly
@@ -218,6 +314,10 @@ Q: Why are corticosteroids given with ATG?
 - To prevent ciclosporin toxicity
 - To prevent Pneumocystis infection
 E: Methylprednisolone followed by a prednisone taper prevents serum sickness from the foreign protein.
+W: Steroids do not treat AA.
+W: They do not raise platelets.
+W: They do not prevent ciclosporin toxicity.
+W: They do not prevent PCP.
 Q: When does serum sickness usually occur after ATG?
 * About 7–10 days after administration
 - Within 1 hour
@@ -225,6 +325,10 @@ Q: When does serum sickness usually occur after ATG?
 - After 6 weeks
 - After 6 months
 E: Serum sickness appears about 7–10 days after ATG and is treated by increasing the steroid dose.
+W: Within 1 hour is an infusion reaction.
+W: Day 2 is too early.
+W: 6 weeks is too late.
+W: 6 months is too late.
 Q: What is the target ciclosporin trough level in aplastic anaemia?
 * 200–400 ng/mL
 - 50–100 ng/mL
@@ -232,6 +336,10 @@ Q: What is the target ciclosporin trough level in aplastic anaemia?
 - Over 1000 ng/mL
 - Levels are not monitored
 E: CSA starts at 10 mg/kg/day, adjusted to troughs of 200–400 ng/mL.
+W: 50–100 is too low.
+W: 500–800 is toxic.
+W: >1000 is toxic.
+W: Levels are monitored.
 Q: What is the main criterion for adjusting the ciclosporin dose?
 * A rise in serum creatinine of more than 30% above baseline
 - A fall in platelet count
@@ -239,6 +347,10 @@ Q: What is the main criterion for adjusting the ciclosporin dose?
 - Hirsutism
 - A trough level of 300 ng/mL
 E: Creatinine rise over 30% leads to a 2 mg/kg/day reduction each week until creatinine normalises.
+W: Platelets do not guide dose.
+W: Retics do not guide dose.
+W: Hirsutism is cosmetic.
+W: 300 is in range.
 Q: What is the response rate to ATG plus ciclosporin in children with SAA at 3–6 months?
 * 75–85%
 - 10–20%
@@ -246,6 +358,10 @@ Q: What is the response rate to ATG plus ciclosporin in children with SAA at 3�
 - About 50%
 - 100%
 E: Children respond in 75–85% of cases, though responses can be slow and partial and relapses occur.
+W: 10–20% underestimates.
+W: 30–40% underestimates.
+W: 50% underestimates.
+W: Not all respond.
 Q: Which drug has been approved as first-line treatment for SAA in combination with ATG and ciclosporin?
 * Eltrombopag
 - Romiplostim
@@ -253,6 +369,10 @@ Q: Which drug has been approved as first-line treatment for SAA in combination w
 - Erythropoietin
 - Danazol
 E: The TPO receptor agonist eltrombopag improved overall and complete response rates when added from day 1.
+W: Romiplostim is not approved first line.
+W: G-CSF is not first line.
+W: EPO is not used.
+W: Danazol is for telomeropathy.
 Q: Which drug interaction raises ciclosporin levels?
 * Fluconazole
 - Rifampin
@@ -260,6 +380,10 @@ Q: Which drug interaction raises ciclosporin levels?
 - Carbamazepine
 - Phenobarbital
 E: Azoles, erythromycin, nifedipine and metoclopramide increase CSA levels; enzyme inducers lower them.
+W: Rifampin lowers levels.
+W: Phenytoin lowers levels.
+W: Carbamazepine lowers levels.
+W: Phenobarbital lowers levels.
 Q: What dose adjustment of eltrombopag is needed for patients of East or Southeast Asian ancestry?
 * Reduce the dose by 50%
 - Double the dose
@@ -267,6 +391,10 @@ Q: What dose adjustment of eltrombopag is needed for patients of East or Southea
 - Give it intravenously
 - Avoid it entirely
 E: Pharmacokinetic differences mean Asian patients receive half the standard dose.
+W: Doubling is wrong.
+W: A change is needed.
+W: It is oral only.
+W: It is not avoided.
 Q: What defines a partial response to IST in SAA?
 * Transfusion independence with ANC of 500, platelets of 20,000 and retics of 20,000/µL or more without full normalisation
 - Normal blood counts
@@ -274,6 +402,10 @@ Q: What defines a partial response to IST in SAA?
 - ANC over 200 with continued transfusion needs
 - Reduction of transfusions by half
 E: Partial response is freedom from transfusions and infections with counts above SAA thresholds but not normal.
+W: Normal counts are complete response.
+W: Any rise is insufficient.
+W: Still transfusion-dependent is no response.
+W: Halving transfusions is not the definition.
 Q: Which is a contraindication to immunosuppressive therapy in aplastic anaemia?
 * Serum creatinine more than twice the upper limit of normal
 - Age under 10 years
@@ -281,6 +413,10 @@ Q: Which is a contraindication to immunosuppressive therapy in aplastic anaemia?
 - Prior platelet transfusion
 - Very severe neutropenia
 E: Significant renal impairment, organ failure expected to cause death within 7–10 days and pregnancy are contraindications.
+W: Age is not a contraindication.
+W: Small PNH clone is not.
+W: Prior transfusion is not.
+W: VSAA is not.
 Q: Which side effect is characteristic of ciclosporin?
 * Gingival hyperplasia and hirsutism
 - Alopecia
@@ -288,6 +424,10 @@ Q: Which side effect is characteristic of ciclosporin?
 - Hypermagnesaemia
 - Hypotension
 E: CSA causes nephrotoxicity, tremor, hirsutism, gum hyperplasia, hypertension, hyperkalaemia and hypomagnesaemia.
+W: Alopecia is not typical (hirsutism is).
+W: Hypomagnesaemia, not hypokalaemia, is typical.
+W: Magnesium falls, not rises.
+W: Hypertension, not hypotension.
 
 @T hm-aa-outcome | Bone marrow failure | Aplastic anaemia: HSCT vs IST, clonal evolution and moderate AA | easy | Lanzkowsky 7e, Ch 6
 R: Matched sibling HSCT is first-line for SAA in children and young adults and gives about 95% disease-free survival with flat late survival curves. IST works short-term but carries 10–40% risk of clonal evolution (PNH, MDS, AML), late failures and relapse. Because unrelated donor outcomes now approach sibling results, MUD HSCT at diagnosis is being studied. Moderate AA is observed closely and treated like SAA if it progresses or causes bleeding, infection or transfusion needs.
@@ -305,6 +445,10 @@ Q: What is the first-line treatment for a child with SAA who has an HLA-matched 
 - Androgens
 - Observation
 E: HSCT from a matched related donor is the treatment of choice in children and young adults.
+W: IST is for those without MSD.
+W: Eltrombopag alone is not first line.
+W: Androgens are not first line.
+W: Observation is unsafe.
 Q: What is the main long-term disadvantage of IST compared with HSCT in aplastic anaemia?
 * Clonal evolution to PNH, MDS or AML (10–40%) and late relapse
 - Higher early transplant-related mortality
@@ -312,6 +456,10 @@ Q: What is the main long-term disadvantage of IST compared with HSCT in aplastic
 - Infertility in all patients
 - No response in any patient
 E: IST leaves the abnormal haemopoietic environment, with clonal disorders in 10–40% and frequent late failures.
+W: HSCT has higher early mortality.
+W: GVHD is an HSCT problem.
+W: Infertility is not universal.
+W: Most respond.
 Q: In the EBMT comparison, which malignancies occurred only after IST?
 * Acute leukaemia and MDS
 - Solid tumours only
@@ -319,6 +467,10 @@ Q: In the EBMT comparison, which malignancies occurred only after IST?
 - Skin cancers only
 - No malignancies occurred after IST
 E: Leukaemia and MDS were seen only in IST patients; solid tumour rates were similar.
+W: Solid tumours occurred after HSCT.
+W: Lymphomas were not IST-only.
+W: Skin cancers are not the answer.
+W: Malignancies did occur.
 Q: What disease-free survival does matched related HSCT achieve for SAA in children?
 * About 95%
 - About 30%
@@ -326,6 +478,10 @@ Q: What disease-free survival does matched related HSCT achieve for SAA in child
 - About 70%
 - 100%
 E: Disease-free survival after matched related HSCT is about 95%.
+W: 30% underestimates.
+W: 50% underestimates.
+W: 70% underestimates.
+W: Not all.
 Q: How should moderate aplastic anaemia be managed initially?
 * Supportive care and close follow-up, treating as SAA if it progresses or causes complications
 - Immediate HSCT
@@ -333,6 +489,10 @@ Q: How should moderate aplastic anaemia be managed initially?
 - Splenectomy
 - Androgens for all patients
 E: Most progress, and treatment begins once SAA, severe bleeding, serious infection or transfusion dependence develops.
+W: HSCT is premature.
+W: IST is premature.
+W: Splenectomy is not indicated.
+W: Androgens are not for all.
 Q: A child with SAA has no response to ATG/CSA and a fully matched unrelated donor. What is preferred?
 * Matched unrelated donor HSCT
 - A third course of ATG
@@ -340,6 +500,10 @@ Q: A child with SAA has no response to ATG/CSA and a fully matched unrelated don
 - Long-term G-CSF alone
 - Observation
 E: HSCT is preferred over further IST when a suitable alternative donor is available.
+W: A third ATG course has low yield.
+W: Splenectomy does not help.
+W: G-CSF alone is insufficient.
+W: Observation is unsafe.
 Q: Which ATG source appears superior for IST in aplastic anaemia?
 * Horse ATG
 - Rabbit ATG
@@ -347,6 +511,10 @@ Q: Which ATG source appears superior for IST in aplastic anaemia?
 - Murine anti-CD3
 - They are identical
 E: Studies (mostly adult) suggest horse ATG gives better responses than rabbit ATG.
+W: Rabbit ATG was inferior.
+W: Goat ATG is not used.
+W: Anti-CD3 is not used.
+W: They are not identical.
 
 @T hm-fa-path | Bone marrow failure | Fanconi anaemia: genetics and DNA repair pathway | easy | Lanzkowsky 7e, Ch 6
 R: Fanconi anaemia (FA) is the most common inherited aplastic anaemia. It is autosomal recessive in over 99%, X-linked for FANCB and dominant for FANCR/RAD51. There are 22 complementation groups; FANCA (60–70%), FANCC and FANCG (about 10% each) make up about 90%. The FA core complex monoubiquitinates FANCD2 and FANCI, which stabilise stalled replication forks and recruit downstream repair proteins (FANCD1/BRCA2, FANCN/PALB2, FANCJ, FANCO). FA cells break and arrest in G2/M with DNA cross-linkers (DEB, MMC).
@@ -364,6 +532,10 @@ Q: What is the most common complementation group in Fanconi anaemia?
 - FANCD1
 - FANCG
 E: FANCA accounts for 60–70% of cases; FANCC and FANCG about 10% each.
+W: FANCB is rare.
+W: FANCC is second.
+W: FANCD1 is rare.
+W: FANCG is less common.
 Q: Which FA gene is X-linked?
 * FANCB
 - FANCA
@@ -371,6 +543,10 @@ Q: Which FA gene is X-linked?
 - FANCD2
 - FANCR
 E: FANCB is X-linked recessive (under 1%); FANCR/RAD51 is dominant; the rest are autosomal recessive.
+W: FANCA is AR.
+W: FANCC is AR.
+W: FANCD2 is AR.
+W: FANCR is AD.
 Q: Which FA gene is identical to the breast cancer gene BRCA2?
 * FANCD1
 - FANCD2
@@ -378,6 +554,10 @@ Q: Which FA gene is identical to the breast cancer gene BRCA2?
 - FANCN
 - FANCS
 E: FANCD1 is BRCA2 (FANCS is BRCA1, FANCN is PALB2, FANCJ is BRIP1).
+W: FANCD2 is not BRCA2.
+W: FANCJ is BRIP1.
+W: FANCN is PALB2.
+W: FANCS is BRCA1.
 Q: What is the key step activated by the FA core complex?
 * Monoubiquitination of FANCD2 and FANCI
 - Phosphorylation of p53
@@ -385,6 +565,10 @@ Q: What is the key step activated by the FA core complex?
 - Telomere elongation
 - Ribosomal assembly
 E: The core complex monoubiquitinates FANCD2 and FANCI, which then stabilise stalled forks and recruit repair proteins.
+W: p53 is not the core step.
+W: Histones are not.
+W: Telomeres are DC.
+W: Ribosomes are DBA.
 Q: Which agents are used in the chromosome breakage test for FA?
 * Diepoxybutane (DEB) and mitomycin C (MMC)
 - Bleomycin and etoposide
@@ -392,6 +576,10 @@ Q: Which agents are used in the chromosome breakage test for FA?
 - Methotrexate and 5-FU
 - Hydroxyurea and cytarabine
 E: DEB and MMC are DNA cross-linkers that cause excess breaks and G2/M arrest in FA cells.
+W: Bleomycin/etoposide are not used.
+W: RT/cisplatin are not standard.
+W: MTX/5-FU are not used.
+W: HU/cytarabine are not used.
 Q: A child has strongly suspected FA but a normal blood DEB test. What should be done next?
 * Test cultured skin fibroblasts because of possible somatic mosaicism
 - Exclude FA
@@ -399,6 +587,10 @@ Q: A child has strongly suspected FA but a normal blood DEB test. What should be
 - Perform telomere length testing only
 - Start androgens empirically
 E: Reverted haemopoietic cells can give a false-negative blood test; fibroblasts reveal the true genotype.
+W: FA cannot be excluded.
+W: Repeat blood is unhelpful.
+W: Telomeres test DC.
+W: Empirical androgens are inappropriate.
 Q: Which group carries a founder FANCA mutation?
 * South African Afrikaners
 - Ashkenazi Jews
@@ -406,6 +598,10 @@ Q: Which group carries a founder FANCA mutation?
 - Northern Europeans
 - Japanese
 E: Afrikaners and Spanish Gypsies carry FANCA founder mutations; Ashkenazi Jews and Northern Europeans FANCC; sub-Saharan Blacks FANCG.
+W: Ashkenazi carry FANCC.
+W: Sub-Saharan Africans carry FANCG.
+W: Northern Europeans lack this founder.
+W: Japanese lack this founder.
 Q: Which brain and kidney tumours are linked to specific FA genotypes?
 * Medulloblastoma and Wilms tumour
 - Glioblastoma and renal cell carcinoma
@@ -413,6 +609,10 @@ Q: Which brain and kidney tumours are linked to specific FA genotypes?
 - DIPG and rhabdoid tumour
 - Craniopharyngioma and nephroblastomatosis only
 E: Wilms tumour and medulloblastoma associate with certain FA genotypes (notably FANCD1/BRCA2).
+W: GBM/RCC are not FA-linked.
+W: Ependymoma/CCSK are not linked.
+W: DIPG/rhabdoid are not linked.
+W: Craniopharyngioma is not linked.
 
 @T hm-fa-clin | Bone marrow failure | Fanconi anaemia: clinical features, diagnosis and FA vs TAR | easy | Lanzkowsky 7e, Ch 6
 R: FA usually presents with macrocytosis, then thrombocytopenia and progressive pancytopenia at a median of 8–10 years; leukaemia appears in the teens and solid tumours in young adults. Anomalies include café-au-lait and hypopigmented spots, short stature, radial ray and thumb defects, microcephaly, microphthalmia, renal, cardiac and genital anomalies; up to 40% look normal. AML risk is about 800-fold, and head and neck SCC and gynaecological cancers occur young. Test any child with cytopenias, unexplained macrocytosis, AA, MDS, or VACTERL-type anomalies. In FA the thumb is always abnormal when the radius is; TAR has absent radii with thumbs present.
@@ -429,6 +629,10 @@ Q: What is the median age at haematological presentation of Fanconi anaemia?
 - 2 years
 - 25 years
 E: Marrow failure typically presents at a median of 8–10 years; leukaemia in the teens and solid tumours later.
+W: At birth is too early.
+W: 6 months is too early.
+W: 2 years is too early.
+W: 25 years is too late.
 Q: What is often the first haematological sign of Fanconi anaemia?
 * Macrocytosis
 - Neutropenia with infections
@@ -436,6 +640,10 @@ Q: What is often the first haematological sign of Fanconi anaemia?
 - Eosinophilia
 - Lymphocytosis
 E: Macrocytosis usually comes first, followed by thrombocytopenia and then progressive pancytopenia.
+W: Neutropenia comes later.
+W: Thrombocytosis is not typical.
+W: Eosinophilia is not typical.
+W: Lymphocytosis is not typical.
 Q: What proportion of patients with FA have no obvious physical abnormalities?
 * Up to 40%
 - Under 1%
@@ -443,6 +651,10 @@ Q: What proportion of patients with FA have no obvious physical abnormalities?
 - About 75%
 - All patients have anomalies
 E: Up to 40% lack obvious anomalies, so FA must be considered in any child with cytopenias.
+W: Under 1% underestimates.
+W: 10% underestimates.
+W: 75% overestimates.
+W: Not all have anomalies.
 Q: How does the limb defect in TAR syndrome differ from that in FA?
 * TAR has absent radii with thumbs present; in FA a radial defect always comes with thumb anomalies
 - TAR always has absent thumbs
@@ -450,6 +662,10 @@ Q: How does the limb defect in TAR syndrome differ from that in FA?
 - Both have identical defects
 - TAR affects only the lower limbs
 E: TAR is an intercalary defect with normal thumbs; FA's is terminal, so an abnormal radius always has an abnormal thumb.
+W: TAR has thumbs.
+W: FA does affect the radius.
+W: They differ.
+W: TAR affects upper limbs.
 Q: What is the approximate relative risk of AML in Fanconi anaemia?
 * About 800-fold
 - About 2-fold
@@ -457,6 +673,10 @@ Q: What is the approximate relative risk of AML in Fanconi anaemia?
 - About 50-fold
 - No increased risk
 E: AML risk is nearly 800 times that of the general population, and solid tumour risk may be even higher.
+W: 2-fold underestimates.
+W: 10-fold underestimates.
+W: 50-fold underestimates.
+W: Risk is increased.
 Q: Which solid tumour is particularly characteristic of Fanconi anaemia at a young age?
 * Squamous cell carcinoma of the head and neck
 - Osteosarcoma of the femur
@@ -464,6 +684,10 @@ Q: Which solid tumour is particularly characteristic of Fanconi anaemia at a you
 - Hepatoblastoma
 - Rhabdomyosarcoma
 E: Head and neck SCC, oesophageal and gynaecological cancers occur at unusually young ages.
+W: Osteosarcoma is not characteristic.
+W: NB is not characteristic.
+W: Hepatoblastoma is not characteristic (liver tumours relate to androgens).
+W: RMS is not characteristic.
 Q: Which haematological finding is typical of TAR rather than FA?
 * Thrombocytopenia with eosinophilia and leukaemoid reactions in infancy
 - Pancytopenia at age 8
@@ -471,6 +695,10 @@ Q: Which haematological finding is typical of TAR rather than FA?
 - Positive chromosome breakage test
 - Aplastic marrow
 E: TAR presents in infancy with absent megakaryocytes, eosinophilia and leukaemoid reactions; platelets improve after the first year.
+W: Pancytopenia at 8 is FA.
+W: Raised HbF is FA.
+W: Breakage is FA.
+W: Aplastic marrow is FA.
 Q: Which skin finding is typical of Fanconi anaemia?
 * Café-au-lait spots and hypopigmented areas that increase with age
 - Reticulated hyperpigmentation of the neck with nail dystrophy
@@ -478,6 +706,10 @@ Q: Which skin finding is typical of Fanconi anaemia?
 - Ash-leaf macules only
 - Hemangiomas
 E: Hyper- and hypopigmentation affects about 75% of FA patients; reticulated pigmentation with nail dystrophy suggests DC.
+W: Reticulated pigment with nail dystrophy is DC.
+W: Port-wine stain is Sturge–Weber.
+W: Ash-leaf macules are TSC.
+W: Haemangiomas are not FA.
 Q: Which syndrome should prompt FA testing because of overlapping anomalies?
 * VACTERL association
 - Down syndrome
@@ -485,6 +717,10 @@ Q: Which syndrome should prompt FA testing because of overlapping anomalies?
 - Prader–Willi syndrome
 - Marfan syndrome
 E: Vertebral, anal, cardiac, TE fistula, renal and limb anomalies overlap with FA, so these children should be screened.
+W: Down is not FA-like.
+W: Turner is not FA-like.
+W: PWS is not FA-like.
+W: Marfan is not FA-like.
 Q: Which protein band on Western blot is a screening test for FA?
 * FANCD2-L (monoubiquitinated FANCD2)
 - BRCA1
@@ -492,6 +728,10 @@ Q: Which protein band on Western blot is a screening test for FA?
 - RPS19
 - Neutrophil elastase
 E: Absence of the long, ubiquitinated FANCD2 indicates a defect upstream in the FA pathway.
+W: BRCA1 is not the screen.
+W: Telomerase RNA is DC.
+W: RPS19 is DBA.
+W: Elastase is SCN.
 
 @T hm-fa-tx | Bone marrow failure | Fanconi anaemia: surveillance and treatment | easy | Lanzkowsky 7e, Ch 6
 R: FA needs yearly marrow examination with cytogenetics and FISH (for 1q, 3q, 7q/monosomy 7) and counts every 3–4 months when cytopenias are mild–moderate, more often with clonal changes. HSCT is the only cure for marrow failure; matched sibling HSCT before leukaemia gives about 90% long-term DFS, using reduced-intensity conditioning because FA cells are hypersensitive. Androgens (oxymetholone, danazol) help about half; G-CSF for neutropenia. Avoid carcinogens, vaccinate against HPV, and screen for head and neck and gynaecological cancer.
@@ -513,6 +753,10 @@ Q: What is the only curative treatment for marrow failure in Fanconi anaemia?
 - Ciclosporin
 - Splenectomy
 E: HSCT is the only true treatment for FA cytopenias, though it increases later solid tumour risk.
+W: Androgens are palliative.
+W: G-CSF is supportive.
+W: Ciclosporin is ineffective.
+W: Splenectomy is irrelevant.
 Q: Why is reduced-intensity conditioning used for HSCT in FA?
 * FA cells are hypersensitive to alkylating agents and radiation
 - FA patients never reject grafts
@@ -520,6 +764,10 @@ Q: Why is reduced-intensity conditioning used for HSCT in FA?
 - Standard conditioning does not cross the blood–brain barrier
 - To preserve the FA clone
 E: Defective DNA cross-link repair makes standard doses of chemotherapy and radiation highly toxic.
+W: FA patients can reject.
+W: GVHD occurs.
+W: BBB is irrelevant.
+W: The FA clone is not preserved.
 Q: What proportion of FA patients respond to androgens?
 * About 50%
 - About 5%
@@ -527,6 +775,10 @@ Q: What proportion of FA patients respond to androgens?
 - About 90%
 - None
 E: Oxymetholone (2–5 mg/kg/day) is effective in about half; danazol may cause less virilisation.
+W: 5% underestimates.
+W: 20% underestimates.
+W: 90% overestimates.
+W: Many respond.
 Q: Which monitoring is needed in a patient with FA taking androgens?
 * Liver ultrasound every 6 months
 - Yearly echocardiogram only
@@ -534,6 +786,10 @@ Q: Which monitoring is needed in a patient with FA taking androgens?
 - Weekly bone marrow
 - No specific monitoring
 E: Androgens can cause liver adenomas and hepatoma, so liver ultrasound every 6 months is advised.
+W: Echo is not the key monitoring.
+W: Brain MRI is not needed.
+W: Weekly marrow is excessive.
+W: Monitoring is needed for liver tumours.
 Q: From what age should yearly head and neck cancer screening start in FA?
 * 7 years
 - At birth
@@ -541,6 +797,10 @@ Q: From what age should yearly head and neck cancer screening start in FA?
 - 30 years
 - 50 years
 E: Yearly head and neck examination is recommended from age 7, and gynaecological screening from 16.
+W: At birth is too early.
+W: 16 is too late.
+W: 30 is too late.
+W: 50 is too late.
 Q: Which vaccine is specifically recommended for patients with FA?
 * HPV vaccine
 - BCG
@@ -548,6 +808,10 @@ Q: Which vaccine is specifically recommended for patients with FA?
 - Yellow fever
 - Rabies
 E: HPV vaccination reduces the risk of HPV-related squamous cancers, which are already increased in FA.
+W: BCG is live.
+W: OPV is live.
+W: Yellow fever is live.
+W: Rabies is not specifically indicated.
 Q: What is long-term disease-free survival after matched sibling HSCT for FA performed before leukaemia?
 * About 90%
 - About 20%
@@ -555,6 +819,10 @@ Q: What is long-term disease-free survival after matched sibling HSCT for FA per
 - About 60%
 - 100%
 E: Matched sibling HSCT before overt leukaemia gives about 90% long-term DFS.
+W: 20% underestimates.
+W: 40% underestimates.
+W: 60% underestimates.
+W: Not all.
 Q: What must be done before using a sibling as the stem cell donor for a child with FA?
 * Test the sibling to exclude FA
 - Nothing; siblings are always unaffected
@@ -562,6 +830,10 @@ Q: What must be done before using a sibling as the stem cell donor for a child w
 - Check the sibling's telomere length only
 - Perform splenectomy on the sibling
 E: Siblings can be affected even if physically normal, so FA must be excluded before donation.
+W: Siblings may have FA.
+W: Androgens are irrelevant.
+W: Telomeres test DC.
+W: Splenectomy is absurd.
 Q: How often should bone marrow be examined in FA with mild-to-moderate cytopenias and no cytogenetic abnormality?
 * Yearly
 - Weekly
@@ -569,6 +841,10 @@ Q: How often should bone marrow be examined in FA with mild-to-moderate cytopeni
 - Every 5 years
 - Never
 E: Counts every 3–4 months and marrow yearly; intervals shorten with clonal or dysplastic changes.
+W: Weekly is excessive.
+W: Monthly is excessive.
+W: 5 years is too infrequent.
+W: Surveillance is needed.
 
 
 Q: How often does Lanzkowsky advise bone marrow surveillance in Fanconi anaemia?
@@ -578,6 +854,10 @@ Q: How often does Lanzkowsky advise bone marrow surveillance in Fanconi anaemia?
 - Monthly
 - Only before HSCT
 E: Annual marrow studies detect clonal evolution (for example, 1q gain, 3q, −7). HLA typing should be done at diagnosis.
+W: 5 years is too infrequent.
+W: Waiting for counts misses MDS.
+W: Monthly is excessive.
+W: Surveillance is ongoing.
 
 @T hm-dc | Bone marrow failure | Dyskeratosis congenita and telomere biology disorders | easy | Lanzkowsky 7e, Ch 6
 R: Dyskeratosis congenita (DC) is a telomere biology disorder with the triad of reticulated skin pigmentation (upper chest/neck), nail dystrophy and oral leukoplakia, plus marrow failure, cancer predisposition and pulmonary fibrosis. Very short telomeres support the diagnosis. Inheritance is most often X-linked (DKC1, dyskerin), but also AD (TERC, TERT, TINF2) or AR. Median diagnosis is about 15 years and pancytopenia about 10 years. HSCT results are poor because of organ damage, and IST does not work.
@@ -600,6 +880,10 @@ Q: What is the classic triad of dyskeratosis congenita?
 - Macrocytic anaemia, triphalangeal thumbs and cleft palate
 - Café-au-lait spots, short stature and microphthalmia
 E: Abnormal pigmentation of the upper chest and neck, dysplastic nails and leukoplakia form the triad.
+W: Absent radii is TAR.
+W: Neutropenia/pancreatic/metaphyseal is SDS.
+W: Triphalangeal thumbs is DBA.
+W: CAL/short stature is FA.
 Q: What is the pathophysiological basis of dyskeratosis congenita?
 * Deficient telomerase activity with very short telomeres
 - Defective DNA cross-link repair
@@ -607,6 +891,10 @@ Q: What is the pathophysiological basis of dyskeratosis congenita?
 - Neutrophil elastase mutation
 - Mitochondrial DNA deletion
 E: DC genes act in telomere maintenance; short telomeres affect rapidly dividing tissues.
+W: Cross-link repair is FA.
+W: Ribosomal is DBA.
+W: Elastase is SCN.
+W: mtDNA is Pearson.
 Q: Which gene causes X-linked dyskeratosis congenita?
 * DKC1 (dyskerin)
 - TERC
@@ -614,6 +902,10 @@ Q: Which gene causes X-linked dyskeratosis congenita?
 - TINF2
 - SBDS
 E: DKC1 at Xq28 encodes dyskerin, part of the telomerase complex.
+W: TERC is AD.
+W: TERT is AD/AR.
+W: TINF2 is AD.
+W: SBDS is SDS.
 Q: Which complication is unique to DC among the inherited marrow failure syndromes?
 * Pulmonary fibrosis
 - AML
@@ -621,6 +913,10 @@ Q: Which complication is unique to DC among the inherited marrow failure syndrom
 - Short stature
 - Macrocytosis
 E: Type II pneumocytes need telomerase; about 1 in 5 patients develop pulmonary fibrosis.
+W: AML occurs in all IBMFS.
+W: SCC occurs in FA too.
+W: Short stature is common.
+W: Macrocytosis is common.
 Q: Which screening test helps diagnose DC?
 * Telomere length measurement in blood
 - DEB chromosome breakage
@@ -628,6 +924,10 @@ Q: Which screening test helps diagnose DC?
 - Faecal elastase
 - CD59 flow cytometry
 E: Very short telomeres in leukocyte subsets support DC.
+W: DEB is FA.
+W: eADA is DBA.
+W: Faecal elastase is SDS.
+W: CD59 is PNH.
 Q: Which severe variant of DC features cerebellar hypoplasia, microcephaly and developmental delay?
 * Hoyeraal–Hreidarsson syndrome
 - Revesz syndrome
@@ -635,6 +935,10 @@ Q: Which severe variant of DC features cerebellar hypoplasia, microcephaly and d
 - Shwachman–Diamond syndrome
 - MIRAGE syndrome
 E: Hoyeraal–Hreidarsson is the severe form with median survival about 5 years; Revesz (TINF2) has exudative retinopathy and CNS calcification.
+W: Revesz has retinopathy.
+W: Pearson is mitochondrial.
+W: SDS is not DC.
+W: MIRAGE is SAMD9.
 Q: Why have HSCT outcomes in DC been poor?
 * Pre-existing non-haematological organ damage, especially high risk of interstitial lung disease
 - DC cells are resistant to conditioning
@@ -642,6 +946,10 @@ Q: Why have HSCT outcomes in DC been poor?
 - DC always relapses after HSCT
 - GVHD never occurs
 E: Lung and other organ damage worsen outcomes (5-year OS 59%); immunoablative regimens are being tried.
+W: DC cells are sensitive.
+W: Donors do not always carry DC.
+W: DC does not always relapse.
+W: GVHD occurs.
 Q: What is the role of immunosuppressive therapy in DC?
 * It is ineffective
 - It is curative in most patients
@@ -649,6 +957,10 @@ Q: What is the role of immunosuppressive therapy in DC?
 - It prevents pulmonary fibrosis
 - It lengthens telomeres
 E: IST is ineffective; androgens and growth factors give only transient responses.
+W: It is not curative.
+W: It is not first line.
+W: It does not prevent fibrosis.
+W: It does not lengthen telomeres.
 Q: What is the median survival in DC?
 * About 40–45 years
 - About 5 years
@@ -656,6 +968,10 @@ Q: What is the median survival in DC?
 - About 70 years
 - Normal life expectancy
 E: Median survival is about 40–45 years, but only about 5 years in Hoyeraal–Hreidarsson syndrome.
+W: 5 years underestimates.
+W: 15 years underestimates.
+W: 70 years overestimates.
+W: Life expectancy is reduced.
 
 
 Q: About how many patients with dyskeratosis congenita develop progressive pulmonary fibrosis?
@@ -665,6 +981,10 @@ Q: About how many patients with dyskeratosis congenita develop progressive pulmo
 - None
 - About 1 in 2
 E: Type II alveolar cells express telomerase, so short telomeres cause lung fibrosis. Pulmonary toxicity of HSCT conditioning must be minimised.
+W: 1 in 100 underestimates.
+W: Not nearly all.
+W: Some do.
+W: 1 in 2 overestimates.
 
 @T hm-dba | Bone marrow failure | Diamond–Blackfan anaemia: genetics, features and diagnosis | easy | Lanzkowsky 7e, Ch 6
 R: Diamond–Blackfan anaemia (DBA) is a ribosomopathy: haploinsufficiency of ribosomal proteins (RPS19 in 20–25%, also RPL5, RPL11, RPS10, RPS26) makes erythroid progenitors prone to apoptosis. It is autosomal dominant (GATA1 and TSR2 are X-linked). Over 90% present in the first year (median anaemia at 2 months) with macrocytic anaemia, reticulocytopenia and a normocellular marrow lacking erythroid precursors. About half have anomalies (craniofacial, thumb including triphalangeal, GU, cardiac). eADA is raised in 80–85% and HbF is raised. Cancer risk is about 14% by 45 years.
@@ -685,6 +1005,10 @@ Q: What is the basic defect in Diamond–Blackfan anaemia?
 - Mutant neutrophil elastase
 - Mitochondrial DNA deletion
 E: RP haploinsufficiency makes erythroid progenitors highly sensitive to apoptosis.
+W: Telomerase is DC.
+W: Cross-link repair is FA.
+W: Elastase is SCN.
+W: mtDNA is Pearson.
 Q: Which gene is most commonly mutated in DBA?
 * RPS19
 - RPL11
@@ -692,6 +1016,10 @@ Q: Which gene is most commonly mutated in DBA?
 - SBDS
 - DKC1
 E: RPS19 (19q13.2), the first DBA gene, accounts for 20–25% of cases.
+W: RPL11 is less common.
+W: GATA1 is X-linked rare.
+W: SBDS is SDS.
+W: DKC1 is DC.
 Q: What is the median age at onset of anaemia in DBA?
 * 2 months
 - At birth in all cases
@@ -699,6 +1027,10 @@ Q: What is the median age at onset of anaemia in DBA?
 - 3 years
 - 8 years
 E: Anaemia appears at a median of 2 months, and over 90% present within the first year.
+W: Not all at birth.
+W: 1 year is too late.
+W: 3 years is too late.
+W: 8 years is too late.
 Q: Which red cell enzyme is raised in most patients with DBA?
 * Erythrocyte adenosine deaminase (eADA)
 - Pyruvate kinase
@@ -706,6 +1038,10 @@ Q: Which red cell enzyme is raised in most patients with DBA?
 - Hexokinase
 - Pyrimidine 5′-nucleotidase
 E: eADA is raised in about 80–85% and helps distinguish DBA from TEC and identify silent carriers.
+W: PK is not raised.
+W: G6PD is not raised.
+W: Hexokinase is not raised.
+W: P5'N is not raised.
 Q: Which thumb anomaly is characteristic of DBA?
 * Triphalangeal thumb
 - Absent radius with normal thumb
@@ -713,6 +1049,10 @@ Q: Which thumb anomaly is characteristic of DBA?
 - Syndactyly of toes only
 - Clubbed thumb from hypoxia
 E: Triphalangeal, duplicated or bifid thumbs occur in DBA.
+W: Absent radius with thumb is TAR.
+W: Polydactyly is not typical.
+W: Syndactyly of toes is not typical.
+W: Clubbing is unrelated.
 Q: What does the bone marrow show in classical DBA?
 * Normocellular marrow with selective paucity of erythroid precursors
 - Hypocellular fatty marrow with absent megakaryocytes
@@ -720,6 +1060,10 @@ Q: What does the bone marrow show in classical DBA?
 - Megaloblastic hyperplasia
 - Erythroid hyperplasia with binucleate cells
 E: Myeloid and megakaryocyte lines are normal; red cell precursors are virtually absent.
+W: Fatty marrow is AA.
+W: Ring sideroblasts are SA.
+W: Megaloblastic is B12/folate.
+W: Binucleate erythroblasts are CDA.
 Q: Which X-linked genes can cause DBA?
 * GATA1 and TSR2
 - RPS19 and RPL5
@@ -727,6 +1071,10 @@ Q: Which X-linked genes can cause DBA?
 - FANCB and TSR2
 - ELANE and HAX1
 E: Most DBA genes are autosomal dominant RPs; GATA1 and TSR2 (a chaperone for RPS26) are X-linked.
+W: RPS19/RPL5 are autosomal.
+W: DKC1/WAS are not DBA genes.
+W: FANCB is FA.
+W: ELANE/HAX1 are SCN.
 Q: What is the most common malignancy in DBA?
 * Colorectal and other gastrointestinal cancers
 - Neuroblastoma
@@ -734,6 +1082,10 @@ Q: What is the most common malignancy in DBA?
 - Retinoblastoma
 - Hodgkin lymphoma
 E: Colorectal/GI cancers are most common, followed by osteosarcoma; cancer incidence is about 14% by 45 years.
+W: NB is not typical.
+W: Wilms is not typical.
+W: RB is not typical.
+W: HL is not typical.
 Q: How can congenital parvovirus infection be distinguished from DBA?
 * RT-PCR for parvovirus B19 on bone marrow
 - eADA activity
@@ -741,6 +1093,10 @@ Q: How can congenital parvovirus infection be distinguished from DBA?
 - Telomere length
 - Hb electrophoresis
 E: Transplacental parvovirus can mimic DBA; marrow RT-PCR identifies the virus.
+W: eADA may be normal or not decisive.
+W: Breakage is FA.
+W: Telomeres are DC.
+W: Hb electrophoresis is unhelpful.
 Q: Why should potential sibling donors be tested with Hb, MCV, eADA and mutation analysis?
 * To detect a silent DBA phenotype in an apparently healthy donor
 - To check ABO compatibility
@@ -748,6 +1104,10 @@ Q: Why should potential sibling donors be tested with Hb, MCV, eADA and mutation
 - To check iron overload
 - To test for FA
 E: Dominant inheritance with variable expression means a sibling may carry the mutation without anaemia.
+W: ABO is not the point.
+W: Sickle trait is not the point.
+W: Iron is not the point.
+W: FA testing is irrelevant.
 
 @T hm-dba-tx | Bone marrow failure | Diamond–Blackfan anaemia: steroids, transfusion, HSCT and prognosis | easy | Lanzkowsky 7e, Ch 6
 R: Transfuse until about 1 year of age to avoid steroid toxicity in infancy. Then prednisone 2 mg/kg/day; reticulocytosis appears in 1–2 weeks, and once Hb is about 10 g/dL taper to the lowest alternate-day dose (ideally 0.5 mg/kg/day or less). About 80% respond initially but only half stay on tolerable doses. Chronic transfusion needs chelation (deferoxamine or deferasirox; deferiprone causes neutropenia in DBA). About 20% remit by 25 years. Matched sibling HSCT at 9 years or under gives over 90% survival.
@@ -767,6 +1127,10 @@ Q: Until what age should an infant with DBA be supported with red cell transfusi
 - About 5 years
 - Until puberty
 E: Transfusing until about 1 year avoids steroid toxicity in infants and allows normal growth and immunisations.
+W: 1 month is too early.
+W: 3 months is too early.
+W: 5 years is too late.
+W: Puberty is too late.
 Q: What is the starting prednisone dose for DBA?
 * 2 mg/kg/day
 - 0.1 mg/kg/day
@@ -774,6 +1138,10 @@ Q: What is the starting prednisone dose for DBA?
 - 10 mg/kg/day
 - 30 mg/kg pulse
 E: Prednisone 2 mg/kg/day is used to start; reticulocytosis usually appears within 1–2 weeks.
+W: 0.1 is too low.
+W: 0.5 alternate days is maintenance-type.
+W: 10 is too high.
+W: 30 pulse is not used.
 Q: What proportion of DBA patients respond initially to corticosteroids?
 * About 80%
 - About 10%
@@ -781,6 +1149,10 @@ Q: What proportion of DBA patients respond initially to corticosteroids?
 - About 50%
 - 100%
 E: About 80% respond, but only half of responders can remain on a tolerable steroid dose.
+W: 10% underestimates.
+W: 30% underestimates.
+W: 50% underestimates.
+W: Not all.
 Q: Which iron chelator should be used with extreme caution in DBA?
 * Deferiprone, because of significant neutropenia
 - Deferoxamine
@@ -788,6 +1160,10 @@ Q: Which iron chelator should be used with extreme caution in DBA?
 - All chelators are contraindicated
 - None; deferiprone is first-line in DBA
 E: Deferiprone has caused significant neutropenia in DBA.
+W: Deferoxamine is safe.
+W: Deferasirox is usable.
+W: Not all are contraindicated.
+W: Deferiprone is not first line.
 Q: What is the actuarial remission rate in DBA by age 25?
 * About 20%
 - About 2%
@@ -795,6 +1171,10 @@ Q: What is the actuarial remission rate in DBA by age 25?
 - About 80%
 - 100%
 E: About 20% remit, mostly during the first decade.
+W: 2% underestimates.
+W: 50% overestimates.
+W: 80% overestimates.
+W: Not all.
 Q: What is long-term survival after matched sibling HSCT for DBA performed at age 9 or younger?
 * Over 90%
 - About 30%
@@ -802,6 +1182,10 @@ Q: What is long-term survival after matched sibling HSCT for DBA performed at ag
 - About 70%
 - Under 10%
 E: Matched sibling HSCT at 9 years or under gives over 90% long-term survival.
+W: 30% underestimates.
+W: 50% underestimates.
+W: 70% underestimates.
+W: Under 10% underestimates.
 Q: What is the leading cause of death in DBA patients aged 20–30 years in the DBA Registry?
 * Complications of iron overload
 - AML
@@ -809,6 +1193,10 @@ Q: What is the leading cause of death in DBA patients aged 20–30 years in the 
 - Steroid-induced fractures
 - Spontaneous haemorrhage
 E: Iron overload is the leading cause of death at 20–30 years; chelation adherence is often poor.
+W: AML is not the leading cause.
+W: Osteosarcoma is not the leading cause.
+W: Fractures are not.
+W: Bleeding is not.
 Q: Which contraceptive is considered safe in women with DBA?
 * Progesterone-only contraception
 - Oestrogen-containing pills
@@ -816,6 +1204,10 @@ Q: Which contraceptive is considered safe in women with DBA?
 - High-dose oestrogen patches
 - Androgen implants
 E: Oestrogen worsens the anaemia like pregnancy does; progesterone-only methods have been used safely.
+W: Oestrogen raises thrombosis risk.
+W: Not all are unsafe.
+W: High-dose oestrogen is unsafe.
+W: Androgens are not contraceptives.
 Q: Which steroid complication is most significant in DBA?
 * Growth failure
 - Hyperglycaemia only
@@ -823,6 +1215,10 @@ Q: Which steroid complication is most significant in DBA?
 - Peptic ulcer
 - Avascular necrosis in all patients
 E: Poor growth is the major complication; patients with significant toxicity should switch to transfusions.
+W: Hyperglycaemia is less important.
+W: Hypertension is less important.
+W: PUD is less important.
+W: AVN is not universal.
 
 
 Q: In DBA, when should prednisone be tapered?
@@ -832,6 +1228,10 @@ Q: In DBA, when should prednisone be tapered?
 - Never; full dose is lifelong
 - When the reticulocyte count exceeds 10%
 E: The goal is the lowest effective steroid dose to limit growth and bone toxicity. Steroid dependence above safe doses calls for transfusion or HSCT.
+W: Taper is Hb-driven.
+W: HSCT is not required.
+W: Full dose lifelong is harmful.
+W: Retics do not guide taper.
 
 @T hm-tec | Bone marrow failure | Transient erythroblastopenia of childhood | easy | Lanzkowsky 7e, Ch 6
 R: TEC is an acquired, self-limited red cell aplasia of previously healthy children aged 6 months to 4 years, often 1–2 months after a viral illness. Hb falls to 3–8 g/dL with 0% reticulocytes; WBC and platelets are usually normal. Unlike DBA, MCV, HbF and eADA are normal at diagnosis and there are no anomalies or family history. It is thought to be IgG-mediated suppression of erythroid progenitors. Most recover within 1 month; it rarely recurs. Transfuse only for cardiovascular compromise; steroids are not indicated.
@@ -848,6 +1248,10 @@ Q: What is the typical age range of transient erythroblastopenia of childhood?
 - Adolescence
 - Any age with peak in adults
 E: TEC usually occurs between 6 months and 4 years, increasingly in younger daycare attendees.
+W: Under 3 months suggests DBA.
+W: 5–10 is uncommon.
+W: Adolescence is uncommon.
+W: It is a childhood disorder.
 Q: Which finding at diagnosis best distinguishes TEC from DBA?
 * Normal erythrocyte adenosine deaminase activity
 - Reticulocyte count of 0%
@@ -855,6 +1259,10 @@ Q: Which finding at diagnosis best distinguishes TEC from DBA?
 - Haemoglobin of 5 g/dL
 - Pallor
 E: eADA is normal in TEC but raised in about 85% of DBA; MCV and HbF may rise during TEC recovery.
+W: Retics are 0% in both.
+W: Both lack precursors.
+W: Hb is similar.
+W: Pallor is in both.
 Q: What is the usual course of TEC?
 * Spontaneous recovery, mostly within 1 month, rarely recurring
 - Lifelong transfusion dependence
@@ -862,6 +1270,10 @@ Q: What is the usual course of TEC?
 - Progression to AML
 - Remission only with steroids
 E: Recovery is spontaneous within weeks to months, usually within a month.
+W: It is not lifelong.
+W: It does not progress to AA.
+W: It does not progress to AML.
+W: Steroids are not needed.
 Q: What is the treatment of TEC?
 * Observation, with red cell transfusion only for impending cardiovascular compromise
 - Prednisone 2 mg/kg/day
@@ -869,6 +1281,10 @@ Q: What is the treatment of TEC?
 - Erythropoietin
 - HSCT
 E: Because recovery is prompt, transfusion should be used sparingly and steroids avoided.
+W: Steroids are not used.
+W: IVIG is not used.
+W: EPO is not used.
+W: HSCT is not used.
 Q: What is the proposed mechanism of TEC?
 * IgG antibodies, likely after a viral infection, suppress erythroid progenitors
 - Ribosomal protein mutation
@@ -876,6 +1292,10 @@ Q: What is the proposed mechanism of TEC?
 - Parvovirus infection of every patient
 - Iron deficiency
 E: IgG inhibitors are found in 60–80% of patients, possibly recognising shared viral and erythroid epitopes.
+W: Ribosomal is DBA.
+W: Telomerase is DC.
+W: Parvovirus is not in all.
+W: Iron is not the cause.
 Q: Which history is typical of TEC?
 * A non-specific viral illness 1–2 months earlier
 - Anaemia since birth
@@ -883,6 +1303,10 @@ Q: Which history is typical of TEC?
 - Triphalangeal thumbs
 - Chemotherapy in the past year
 E: TEC usually follows a viral illness by 1–2 months in a previously well child.
+W: Anaemia since birth is DBA.
+W: Parental anaemia suggests inherited.
+W: Triphalangeal thumbs are DBA.
+W: Chemotherapy suggests secondary.
 Q: What proportion of TEC patients have significant neutropenia (ANC under 1000/µL)?
 * About 10%
 - Under 1%
@@ -890,6 +1314,10 @@ Q: What proportion of TEC patients have significant neutropenia (ANC under 1000/
 - About 90%
 - 100%
 E: About 10% have ANC under 1000/µL and 5% have thrombocytopenia, although one series found milder neutropenia more often.
+W: Under 1% underestimates.
+W: 50% overestimates.
+W: 90% overestimates.
+W: Not all.
 
 @T hm-cda | Bone marrow failure | Congenital dyserythropoietic anaemias | easy | Lanzkowsky 7e, Ch 6
 R: CDAs are inherited anaemias with ineffective erythropoiesis: anaemia with inadequate reticulocytes despite erythroid marrow hyperplasia, distinctive erythroblast morphology, jaundice, splenomegaly, gallstones and iron overload. Type I (CDAN1, C15orf41; AR) shows megaloblastoid binucleate cells with internuclear chromatin bridges and responds to interferon-alpha. Type II (HEMPAS; SEC23B; AR) is most common, with 10–30% binucleate normoblasts, and may improve with splenectomy. Type III (KIF23; AD familial) has giant multinucleated erythroblasts with up to 12 nuclei.
@@ -907,6 +1335,10 @@ Q: Which CDA type is the most common?
 - Type IV
 - Type V
 E: Type II, caused by SEC23B mutations, is the most common CDA.
+W: Type I is less common.
+W: Type III is rare.
+W: Type IV is rare.
+W: Type V is not standard.
 Q: Which marrow finding is characteristic of CDA type I?
 * Megaloblastoid binucleate erythroblasts with internuclear chromatin bridges
 - Giant erythroblasts with up to 12 nuclei
@@ -914,6 +1346,10 @@ Q: Which marrow finding is characteristic of CDA type I?
 - Absent erythroid precursors
 - Pure red cell aplasia with giant pronormoblasts
 E: Chromatin bridges between nuclei are typical of type I.
+W: Giant multinucleate cells are type III.
+W: Ring sideroblasts are SA.
+W: Absent precursors is DBA.
+W: Giant pronormoblasts are parvovirus.
 Q: Which treatment improves CDA type I?
 * Interferon-alpha
 - Splenectomy alone in all cases
@@ -921,6 +1357,10 @@ Q: Which treatment improves CDA type I?
 - Erythropoietin
 - Androgens
 E: Recombinant interferon-alpha raises Hb, lowers MCV, RDW, bilirubin and LDH and improves erythroblast morphology in type I.
+W: Splenectomy is not for all.
+W: Iron is contraindicated.
+W: EPO is not effective.
+W: Androgens are not effective.
 Q: Which gene causes CDA type II?
 * SEC23B
 - CDAN1
@@ -928,6 +1368,10 @@ Q: Which gene causes CDA type II?
 - KLF1
 - GATA1
 E: CDA II is due to SEC23B; type I CDAN1/C15orf41; type III KIF23; type IV KLF1; type V GATA1.
+W: CDAN1 is type I.
+W: KIF23 is type III.
+W: KLF1 is type IV.
+W: GATA1 is X-linked.
 Q: What does HEMPAS stand for?
 * Hereditary erythroblastic multinuclearity with positive acidified serum lysis test
 - Hereditary elliptocytosis with membrane protein abnormal spectrin
@@ -935,6 +1379,10 @@ Q: What does HEMPAS stand for?
 - Hepatosplenomegaly, erythroblastosis, monocytosis, purpura, anaemia, splenomegaly
 - Hereditary erythroid macrocytosis and pyruvate abnormality syndrome
 E: HEMPAS describes CDA type II, whose red cells lyse in acidified serum.
+W: It is not elliptocytosis.
+W: It is not pyknocytes.
+W: It is not that acronym.
+W: It is not that acronym.
 Q: Which feature is associated with familial CDA type III?
 * Giant multinucleated erythroblasts and a propensity to monoclonal gammopathy and myeloma
 - Chromatin bridges and syndactyly
@@ -942,6 +1390,10 @@ Q: Which feature is associated with familial CDA type III?
 - Pancreatic insufficiency
 - Pulmonary fibrosis
 E: Type III shows erythroblasts with up to 12 nuclei, angioid streaks and risk of gammopathy/myeloma.
+W: Chromatin bridges are type I.
+W: TAR is unrelated.
+W: Pancreatic insufficiency is SDS/Pearson.
+W: Pulmonary fibrosis is DC.
 Q: Which therapy is contraindicated in CDA?
 * Iron supplementation
 - Folic acid
@@ -949,6 +1401,10 @@ Q: Which therapy is contraindicated in CDA?
 - Red cell transfusion
 - Splenectomy in severe type II
 E: Ineffective erythropoiesis causes progressive iron overload, so iron is contraindicated; folic acid is given.
+W: Folic acid is recommended.
+W: Chelation is used.
+W: Transfusion is used.
+W: Splenectomy helps type II.
 Q: How does CDA differ from DBA in the bone marrow?
 * CDA shows erythroid hyperplasia with abnormal erythroblasts, while DBA lacks erythroid precursors
 - Both show erythroid aplasia
@@ -956,6 +1412,10 @@ Q: How does CDA differ from DBA in the bone marrow?
 - DBA shows binucleate erythroblasts
 - CDA shows ring sideroblasts as the main feature
 E: CDA has many abnormal red cell precursors that die in the marrow (ineffective erythropoiesis); DBA has very few.
+W: CDA has erythroid hyperplasia.
+W: Megakaryocytes are normal.
+W: Binucleate cells are CDA.
+W: Ring sideroblasts are SA.
 
 @T hm-sidero | Bone marrow failure | Sideroblastic anaemias and Pearson syndrome | easy | Lanzkowsky 7e, Ch 6
 R: Sideroblastic anaemias are defined by iron-laden mitochondria in erythroblasts, seen as ring sideroblasts (over 10% of erythroid precursors) on Perls stain. They come from defects of mitochondrial heme synthesis (e.g., erythroid ALA synthase ALAS2 on Xp11.21) or mitochondrial damage. Anaemia is usually microcytic and hypochromic except in Pearson syndrome, which is macrocytic. Pearson syndrome (mitochondrial DNA deletion) combines refractory sideroblastic anaemia, neutropenia, vacuolated marrow precursors, exocrine pancreatic failure and metabolic acidosis; survivors may develop Kearns–Sayre syndrome.
@@ -973,6 +1433,10 @@ Q: What defines a ring sideroblast-positive marrow in sideroblastic anaemia?
 - More than 1% sideroblasts with scattered granules
 - Absence of iron on Perls stain
 E: Ring sideroblasts (over 10% of erythroid precursors) reflect mitochondrial iron accumulation.
+W: Any iron is not enough.
+W: Macrophage iron is storage.
+W: Scattered granules are normal sideroblasts.
+W: Iron is present.
 Q: Which syndrome is a macrocytic sideroblastic anaemia with exocrine pancreatic dysfunction and metabolic acidosis?
 * Pearson syndrome
 - Shwachman–Diamond syndrome
@@ -980,6 +1444,10 @@ Q: Which syndrome is a macrocytic sideroblastic anaemia with exocrine pancreatic
 - Wolfram syndrome only
 - X-linked sideroblastic anaemia
 E: Pearson syndrome is caused by mitochondrial DNA deletion and causes macrocytic sideroblastic anaemia, neutropenia, vacuolated precursors, pancreatic failure and acidosis.
+W: SDS lacks ring sideroblasts.
+W: DBA lacks pancreatic disease.
+W: Wolfram is diabetes/deafness.
+W: XLSA lacks pancreatic disease.
 Q: Which later neurodegenerative disorder may develop in survivors of Pearson syndrome?
 * Kearns–Sayre syndrome
 - Friedreich ataxia
@@ -987,6 +1455,10 @@ Q: Which later neurodegenerative disorder may develop in survivors of Pearson sy
 - Huntington disease
 - Adrenoleukodystrophy
 E: Many patients who survive infancy later develop Kearns–Sayre syndrome.
+W: Friedreich is frataxin.
+W: Wilson is copper.
+W: Huntington is CAG repeat.
+W: ALD is ABCD1.
 Q: Why do porphyrias not cause sideroblastic anaemia?
 * Their enzyme defects are in the cytoplasmic steps of heme synthesis
 - They have no heme synthesis defect
@@ -994,6 +1466,10 @@ Q: Why do porphyrias not cause sideroblastic anaemia?
 - They cause iron deficiency instead
 - They increase ALAS2 activity
 E: Sideroblastic anaemia reflects mitochondrial steps; porphyrias affect cytoplasmic steps.
+W: They do have defects.
+W: They are not liver-only.
+W: They do not cause iron deficiency.
+W: ALAS2 is not increased.
 Q: Which drug is a cause of reversible acquired sideroblastic anaemia?
 * Isoniazid
 - Paracetamol
@@ -1001,6 +1477,10 @@ Q: Which drug is a cause of reversible acquired sideroblastic anaemia?
 - Salbutamol
 - Omeprazole
 E: Isoniazid and chloramphenicol, alcohol, copper deficiency and hypothermia cause reversible sideroblastic anaemia.
+W: Paracetamol is not linked.
+W: Amoxicillin is not linked.
+W: Salbutamol is not linked.
+W: Omeprazole is not linked.
 Q: Excess intake of which mineral can cause sideroblastic anaemia through copper deficiency?
 * Zinc
 - Calcium
@@ -1008,6 +1488,10 @@ Q: Excess intake of which mineral can cause sideroblastic anaemia through copper
 - Selenium
 - Iodine
 E: Zinc ingestion induces copper deficiency, a reversible cause of sideroblastic anaemia.
+W: Calcium does not cause it.
+W: Magnesium does not cause it.
+W: Selenium does not cause it.
+W: Iodine does not cause it.
 Q: Which vitamin may partially correct some sideroblastic anaemias?
 * Pyridoxine (vitamin B6)
 - Vitamin C
@@ -1015,6 +1499,10 @@ Q: Which vitamin may partially correct some sideroblastic anaemias?
 - Vitamin D
 - Vitamin A
 E: ALA synthase needs pyridoxal phosphate; pyridoxine gives partial responses in some congenital and acquired cases.
+W: Vitamin C is not corrective.
+W: Vitamin K is not corrective.
+W: Vitamin D is not corrective.
+W: Vitamin A is not corrective.
 Q: On which chromosome is the erythroid-specific ALA synthase gene (ALAS2)?
 * Xp11.21
 - 3p21.2
@@ -1022,6 +1510,10 @@ Q: On which chromosome is the erythroid-specific ALA synthase gene (ALAS2)?
 - 16p13
 - 19q13.2
 E: ALAS2 is X-linked, explaining X-linked sideroblastic anaemia; ALAS1 (housekeeping) is on 3p21.2.
+W: 3p21 is not ALAS2.
+W: 11p15 is β-globin/BWS.
+W: 16p13 is α-globin.
+W: 19q13 is not ALAS2.
 Q: Where in the erythroid series are ring sideroblasts mainly seen in congenital sideroblastic anaemia?
 * Late normoblasts (polychromatophilic and orthochromatic)
 - Basophilic normoblasts only
@@ -1029,6 +1521,10 @@ Q: Where in the erythroid series are ring sideroblasts mainly seen in congenital
 - Megakaryocytes
 - Mature red cells only
 E: In congenital forms rings are mostly in late normoblasts; in acquired forms they appear in earlier cells.
+W: Basophilic normoblasts are less affected.
+W: Myeloblasts are not erythroid.
+W: Megakaryocytes are not erythroid.
+W: Mature RBCs lack mitochondria.
 
 @T hm-scn | Bone marrow failure | Severe congenital neutropenia, Kostmann syndrome and rare IBMFS | easy | Lanzkowsky 7e, Ch 6
 R: Severe congenital neutropenia (SCN) presents in the first months with severe bacterial infections (omphalitis, pneumonia, abscesses), ANC under 200/µL with monocytosis and eosinophilia, and promyelocyte/myelocyte maturation arrest. About 60% have heterozygous ELANE mutations (dominant-negative elastase causing precursor apoptosis); Kostmann syndrome is the autosomal recessive HAX1 form. G-CSF (start 5 µg/kg/day) works in over 95%, aiming for ANC 1000–1500. About 12% develop MDS/AML (often monosomy 7, acquired CSF3R mutations), more with high G-CSF needs (over 8 µg/kg/day). HSCT for G-CSF refractoriness, high doses, or MDS/AML.
@@ -1051,6 +1547,10 @@ Q: Which gene is mutated in about 60% of patients with severe congenital neutrop
 - CXCR4
 - GATA2
 E: About 60% have heterozygous ELANE mutations; HAX1 causes the recessive Kostmann form.
+W: HAX1 is Kostmann.
+W: SBDS is SDS.
+W: CXCR4 is WHIM.
+W: GATA2 is MonoMAC.
 Q: What is the inheritance and gene of classic Kostmann syndrome?
 * Autosomal recessive, HAX1
 - Autosomal dominant, ELANE
@@ -1058,6 +1558,10 @@ Q: What is the inheritance and gene of classic Kostmann syndrome?
 - Autosomal dominant, CXCR4
 - Mitochondrial
 E: Kostmann's original families had recessive HAX1 mutations; HAX1 normally inhibits apoptosis.
+W: AD ELANE is SCN generally.
+W: WAS is X-linked neutropenia.
+W: CXCR4 is WHIM.
+W: It is not mitochondrial.
 Q: What does the bone marrow show in SCN?
 * Maturation arrest at the promyelocyte or myelocyte stage
 - Absent megakaryocytes
@@ -1065,6 +1569,10 @@ Q: What does the bone marrow show in SCN?
 - Ring sideroblasts
 - Hypocellular fatty marrow with all lines absent
 E: Myelopoiesis arrests at the promyelocyte/myelocyte stage with few mature neutrophils, and monocytes and eosinophils increase.
+W: Megakaryocytes are normal.
+W: Erythroid is normal.
+W: Ring sideroblasts are SA.
+W: All lines are not absent.
 Q: What proportion of SCN patients respond to G-CSF?
 * More than 95%
 - About 10%
@@ -1072,6 +1580,10 @@ Q: What proportion of SCN patients respond to G-CSF?
 - About 60%
 - None
 E: Over 95% respond, transforming survival from death before age 2 to survival into adulthood.
+W: 10% underestimates.
+W: 30% underestimates.
+W: 60% underestimates.
+W: Most respond.
 Q: Which cytogenetic abnormality accounts for about half of clonal changes in SCN?
 * Monosomy 7
 - Trisomy 8
@@ -1079,6 +1591,10 @@ Q: Which cytogenetic abnormality accounts for about half of clonal changes in SC
 - 5q deletion
 - t(15;17)
 E: About 50% of emerging clones are monosomy 7; periodic marrow cytogenetics are needed.
+W: Trisomy 8 is less common.
+W: t(8;21) is de novo AML.
+W: 5q− is adult.
+W: t(15;17) is APL.
 Q: Which acquired mutation correlates with leukaemic transformation in SCN?
 * Somatic mutations in the cytoplasmic domain of the G-CSF receptor (CSF3R)
 - FLT3-ITD in all cases
@@ -1086,6 +1602,10 @@ Q: Which acquired mutation correlates with leukaemic transformation in SCN?
 - BCR-ABL1
 - JAK2 V617F
 E: SCN patients often acquire truncating CSF3R mutations before MDS/AML.
+W: FLT3 is not universal.
+W: NPM1 is not the marker.
+W: BCR-ABL1 is CML.
+W: JAK2 is MPN.
 Q: Which G-CSF requirement indicates higher MDS/AML risk and is an indication for HSCT?
 * More than about 8 µg/kg/day
 - More than 0.5 µg/kg/day
@@ -1093,6 +1613,10 @@ Q: Which G-CSF requirement indicates higher MDS/AML risk and is an indication fo
 - Any dose
 - Less than 5 µg/kg/day
 E: Patients needing high doses had 40% MDS/AML at 10 years vs 11% in good responders.
+W: 0.5 is too low.
+W: 2 is too low.
+W: Not any dose.
+W: Low doses are reassuring.
 Q: What is the target ANC when treating SCN with G-CSF?
 * About 1000–1500/µL
 - Over 10,000/µL
@@ -1100,6 +1624,10 @@ Q: What is the target ANC when treating SCN with G-CSF?
 - About 200/µL
 - Normalisation above 4000/µL
 E: The goal is an ANC of about 1000–1500/µL that keeps the patient infection-free, at the lowest effective dose.
+W: >10,000 is excessive.
+W: >5000 is excessive.
+W: 200 is inadequate.
+W: Normalisation is not required.
 Q: Which syndrome combines warts, hypogammaglobulinaemia, infections and myelokathexis?
 * WHIM syndrome (CXCR4)
 - MonoMac syndrome (GATA2)
@@ -1107,6 +1635,10 @@ Q: Which syndrome combines warts, hypogammaglobulinaemia, infections and myeloka
 - Shwachman–Diamond syndrome (SBDS)
 - Barth syndrome
 E: WHIM syndrome is an autosomal dominant CXCR4 disorder with retention of neutrophils in the marrow.
+W: MonoMAC lacks myelokathexis.
+W: Kostmann lacks warts.
+W: SDS has pancreatic disease.
+W: Barth has cardiomyopathy.
 Q: Which syndrome includes MDS, infection, growth restriction, adrenal hypoplasia, genital anomalies and enteropathy?
 * MIRAGE syndrome (SAMD9)
 - Ataxia–pancytopenia syndrome (SAMD9L)
@@ -1114,6 +1646,10 @@ Q: Which syndrome includes MDS, infection, growth restriction, adrenal hypoplasi
 - Revesz syndrome
 - Dubowitz syndrome
 E: SAMD9 mutations cause MIRAGE; SAMD9L causes ataxia–pancytopenia; both can progress to monosomy 7 MDS.
+W: Ataxia–pancytopenia lacks adrenal hypoplasia.
+W: Pearson is mitochondrial.
+W: Revesz is DC.
+W: Dubowitz is different.
 Q: What is reticular dysgenesis?
 * A stem cell disorder with defective myeloid and lymphoid maturation, severe neutropenia and lymphopenia
 - An isolated red cell aplasia
@@ -1121,6 +1657,10 @@ Q: What is reticular dysgenesis?
 - A telomere disorder
 - A mitochondrial DNA deletion syndrome
 E: Reticular dysgenesis causes severe neutropenia and lymphopenia with absent lymphoid tissue; HSCT can be curative.
+W: It is not red cell aplasia.
+W: It is not TAR.
+W: It is not telomeric.
+W: It is AK2, not mtDNA deletion.
 Q: Which gene is mutated in about 90% of patients with Shwachman–Diamond syndrome?
 * SBDS
 - ELANE
@@ -1128,6 +1668,10 @@ Q: Which gene is mutated in about 90% of patients with Shwachman–Diamond syndr
 - DKC1
 - MPL
 E: About 90% have biallelic SBDS mutations; SDS combines neutropenia and pancreatic insufficiency.
+W: ELANE is SCN.
+W: RPS19 is DBA.
+W: DKC1 is DC.
+W: MPL is CAMT.
 
 Q: In severe congenital neutropenia, acquired mutations in which gene correlate with progression to MDS/AML?
 * CSF3R (G-CSF receptor)
@@ -1136,3 +1680,7 @@ Q: In severe congenital neutropenia, acquired mutations in which gene correlate 
 - G6PC3
 - SBDS
 E: Acquired CSF3R truncating mutations herald leukaemic transformation. Once MDS/AML develops, HSCT is mandatory.
+W: ELANE is germline.
+W: HAX1 is germline.
+W: G6PC3 is germline.
+W: SBDS is SDS.
