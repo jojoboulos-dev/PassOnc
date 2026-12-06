@@ -109,7 +109,7 @@ F: - MDR: non-susceptible to at least one agent in 3 or more antimicrobial class
 F: - XDR: susceptible to only 1–2 classes.
 F: - PDR: non-susceptible to all agents.
 F: - DTR (difficult-to-treat resistance) Pseudomonas: resistant to all first-line β-lactams and fluoroquinolones.
-F: Lanzkowsky only notes adding a second agent (aminoglycoside) for suspected resistant pathogens (ESBL Serratia, Pseudomonas, Acinetobacter, Citrobacter, Enterobacter). The novel agents below are updates beyond Lanzkowsky (IDSA AMR guidance 2023–2024).
+F: Lanzkowsky only notes adding a second agent (aminoglycoside) for suspected resistant pathogens (ESBL Serratia, Pseudomonas, Acinetobacter, Citrobacter, Enterobacter). The agents below are updates beyond Lanzkowsky, following the IDSA AMR guidance of 2026.
 F: ## Risk factors
 F: Prior colonisation or infection, previous broad-spectrum antibiotics (especially carbapenems or fluoroquinolone prophylaxis), prolonged hospitalisation, ICU stay, HSCT, travel or transfer from high-prevalence settings, devices (CVC, urinary catheter, ventilation), and high local prevalence.
 F: ## Diagnosis advances
@@ -119,11 +119,11 @@ F: ## ESBL-producing Enterobacterales
 F: - Carbapenems (meropenem, imipenem, ertapenem when stable) are preferred for serious or bloodstream infection (MERINO trial: piperacillin–tazobactam inferior).
 F: - Cystitis: nitrofurantoin, co-trimoxazole, fosfomycin, aminoglycoside.
 F: - Oral step-down (fluoroquinolone or co-trimoxazole) when stable and susceptible.
-F: - AmpC producers (Enterobacter, Citrobacter freundii, Klebsiella aerogenes): cefepime if MIC 2 or less; carbapenem for higher MICs.
+F: - AmpC producers (Enterobacter cloacae complex, Citrobacter freundii, Klebsiella aerogenes, Hafnia alvei): cefepime if the MIC is 8 µg/mL or less (susceptible or susceptible dose-dependent); carbapenem above that. Avoid ceftriaxone and piperacillin–tazobactam for invasive disease; ceftolozane–tazobactam is not suggested.
 F: ## Carbapenem-resistant Enterobacterales (CRE)
 F: Identify the carbapenemase:
-F: - KPC: ceftazidime–avibactam (paediatric approval), meropenem–vaborbactam, imipenem–cilastatin–relebactam. Cefiderocol as an alternative.
-F: - Metallo-β-lactamases (NDM, VIM, IMP; common in Egypt and South Asia): ceftazidime–avibactam plus aztreonam (aztreonam escapes MBL; avibactam protects it from co-produced ESBL/AmpC), aztreonam–avibactam (approved in the EU 2024), or cefiderocol.
+F: - KPC: ceftazidime–avibactam (paediatric approval), meropenem–vaborbactam or imipenem–cilastatin–relebactam. Resistance emerges on therapy in about 10% with ceftazidime–avibactam against under 3% with the other two. Cefiderocol is an alternative.
+F: - Metallo-β-lactamases (NDM, VIM, IMP; common in Egypt and South Asia): aztreonam–avibactam or cefiderocol are now preferred; ceftazidime–avibactam plus aztreonam is the substitute where aztreonam–avibactam is unavailable (aztreonam escapes the MBL; avibactam protects it from co-produced serine enzymes).
 F: - OXA-48-like: ceftazidime–avibactam (preferred) or cefiderocol.
 F: - Non-carbapenemase CRE: meropenem extended infusion if MIC allows, or novel agents.
 F: - Older options when novel agents are unavailable: polymyxins (colistin; nephrotoxic and neurotoxic; loading dose), tigecycline (not for bacteraemia; low serum levels), aminoglycosides, fosfomycin IV. Combination therapy is used, though monotherapy with a novel agent is preferred.
@@ -133,11 +133,12 @@ F: - MBL-producing Pseudomonas: cefiderocol.
 F: - Aminoglycoside or polymyxin combinations for salvage. Inhaled antibiotics for VAP adjunct.
 F: - Optimise pharmacokinetics: extended or continuous infusion of β-lactams, TDM.
 F: ## Carbapenem-resistant Acinetobacter baumannii (CRAB)
-F: - Sulbactam-based: high-dose ampicillin–sulbactam (sulbactam 6–9 g/day in adults), and sulbactam–durlobactam (FDA 2023), in combination with at least one other active agent (polymyxin B, minocycline or tigecycline, cefiderocol).
-F: - Cefiderocol (inferior mortality signal in CREDIBLE-CR for Acinetobacter, so use within combinations).
+F: - Preferred (2026): sulbactam–durlobactam combined with imipenem or meropenem. Durlobactam inhibits Ambler classes A, C and D (not class B), letting sulbactam reach PBP1a/1b and PBP3 while the carbapenem adds PBP2 binding. ATTACK trial: 28-day survival 81% against 68% for colistin plus imipenem, clinical cure 62% against 40%.
+F: - High-dose ampicillin–sulbactam (9 g/day of the sulbactam component) with at least one other agent is a bridge only, until sulbactam–durlobactam is available.
+F: - Alternatives, always in combination: cefiderocol (concerning trial signal, including CREDIBLE-CR; only about 60% of NDM producers susceptible), minocycline, polymyxin B. Nebulised antibiotics are not suggested.
 F: - Source control and infection control are critical.
 F: ## Stenotrophomonas maltophilia
-F: Co-trimoxazole, minocycline, levofloxacin, cefiderocol, or ceftazidime–avibactam plus aztreonam.
+F: Cefiderocol monotherapy is preferred (2026). Aztreonam–avibactam (preferably with a second agent), levofloxacin, minocycline and co-trimoxazole are alternatives used as part of combination therapy. Ceftazidime is not suggested: the intrinsic L1 metallo-β-lactamase and L2 cephalosporinase destroy it. Co-trimoxazole achieves stasis at best; levofloxacin resistance emerges in about 20%; minocycline is preferred over tigecycline.
 F: ## Supporting principles
 F: - Source control: remove infected CVCs, drain collections.
 F: - Antimicrobial stewardship: de-escalation, avoiding unnecessary carbapenems (carbapenem-sparing), short courses, avoiding fluoroquinolone prophylaxis in high-CRE settings.

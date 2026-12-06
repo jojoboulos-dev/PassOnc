@@ -16,9 +16,10 @@ O: Escalation for MDR risk: colonisation with ESBL/CRE/MDR Pseudomonas, previous
 @W w-mdr | Infections | 15 | Nov 2022 (602B); recalled x3
 Q: Recent advances in management of multidrug-resistant gram-negative infections (ESBL, CRE, MDR Pseudomonas, CRAB).
 O: ESBL: carbapenems (meropenem/ertapenem) preferred for serious infection.
-O: CRE: identify carbapenemase — KPC: ceftazidime–avibactam, meropenem–vaborbactam, imipenem–relebactam; MBL (NDM, VIM): ceftazidime–avibactam plus aztreonam, or cefiderocol; OXA-48: ceftazidime–avibactam. Colistin/polymyxin second line.
+O: CRE: identify carbapenemase — KPC: ceftazidime–avibactam, meropenem–vaborbactam or imipenem–relebactam; MBL (NDM, VIM, IMP): aztreonam–avibactam or cefiderocol (ceftazidime–avibactam plus aztreonam if aztreonam–avibactam unavailable); OXA-48: ceftazidime–avibactam. Tetracyclines are alternatives but not for blood or urine; combination therapy is not routinely suggested.
 O: DTR Pseudomonas: ceftolozane–tazobactam, ceftazidime–avibactam, imipenem–relebactam, cefiderocol; aminoglycoside/polymyxin combinations.
-O: CRAB: high-dose ampicillin–sulbactam (sulbactam–durlobactam), plus polymyxin, tigecycline/minocycline or cefiderocol (combination therapy); infection control and cohorting.
+O: CRAB (IDSA 2026): sulbactam–durlobactam plus imipenem or meropenem is preferred (ATTACK trial: 28-day survival 81% against 68%); high-dose ampicillin–sulbactam with a second agent is a bridge only; cefiderocol, minocycline or polymyxin B in combination are alternatives; infection control and cohorting.
+O: Stenotrophomonas maltophilia: cefiderocol monotherapy preferred; aztreonam–avibactam, levofloxacin, minocycline or co-trimoxazole as part of combination therapy; ceftazidime is not suggested (intrinsic L1 and L2 enzymes).
 O: Stewardship, rapid diagnostics (PCR for carbapenemase genes), source control, therapeutic drug monitoring, extended infusions.
 @W w-mrsa | Infections | 10 | May 2024 (602B); notebook
 Q: Management of MRSA infections, screening, carriage vs colonisation, hand hygiene.

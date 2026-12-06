@@ -1,0 +1,146 @@
+@F w-amr-principles
+F: ## Scope
+F: The 2026 IDSA AMR guidance covers six resistant Gram-negative groups: ESBL-producing Enterobacterales (ESBL-E), AmpC-producing Enterobacterales (AmpC-E), carbapenem-resistant Enterobacterales (CRE), Pseudomonas aeruginosa with difficult-to-treat resistance (DTR P. aeruginosa), carbapenem-resistant Acinetobacter baumannii (CRAB) and Stenotrophomonas maltophilia. It replaces earlier versions, is current to 1 March 2026 and is written for United States practice. Every suggestion assumes the organism has been identified and has tested susceptible in vitro. Where several agents are equally effective, choose on safety, cost, ease of administration and formulary availability.
+F: It applies to adults and children, but dosing tables are for adults only. Paediatric β-lactam dosing for these agents is published separately (Lockowitz CR, Hsu AJ, Chiotos K, et al. J Pediatric Infect Dis Soc 2025;14(2)), and central nervous system dosing in Hsu AJ, et al. Clin Infect Dis 2025;80(5):959–968.
+F: ## Empiric therapy
+F: Empiric choice is guided by the likely pathogens, severity of illness, suspected source and patient factors such as severe β-lactam allergy, profound immunosuppression and renal disease. Three pieces of history should always be sought:
+F: - Organisms and susceptibility results from the previous 12 months.
+F: - Antibiotic exposure in the previous 3 months.
+F: - Local epidemiology and the unit antibiogram for the likely pathogens.
+F: Reassess and narrow as soon as the organism, its susceptibilities and any clinically relevant β-lactamase are known. Note that standard empiric regimens usually have no activity against CRAB or S. maltophilia; adding cover for these organisms should be an individual decision based on previous cultures, host risk, the clinical picture and the toxicity of the drugs involved.
+F: ## Colonisation versus infection
+F: Distinguishing colonisation from infection is essential for every one of these organisms. Treating a coloniser promotes resistance and exposes the patient to avoidable drug toxicity. The problem is greatest with CRAB in ventilated patients or extensive burns, and with S. maltophilia in cystic fibrosis or ventilator dependence, where the organism is often part of a polymicrobial growth.
+F: ## Source control and anatomical triage
+F: - No antibiotic compensates for an undrained abscess, an infected catheter or necrotic tissue. Address source control before concluding that a regimen has failed.
+F: - Pathways diverge by site. Agents that concentrate only in urine — nitrofurantoin, oral fosfomycin, pivmecillinam — fail in bloodstream and tissue infection. Tetracycline derivatives distribute rapidly into tissue and leave low serum and urinary concentrations, so eravacycline and tigecycline are not used for bacteraemia or UTI.
+F: - Uncomplicated UTI (uUTI) means infection confined to the bladder in an afebrile patient. Complicated UTI (cUTI) means anything beyond the bladder: pyelonephritis, febrile or bacteraemic UTI, catheter-associated UTI or prostatitis.
+F: ## Duration of therapy
+F: Durations for resistant organisms are generally the same as for susceptible ones. Two situations arise when susceptibility results show the empiric drug was inactive:
+F: - Uncomplicated cystitis that has improved: no change of drug, no repeat urine culture and no extension of the course.
+F: - Any other infection: switch to an agent the organism tested susceptible to, and count the treatment duration from the day active therapy began.
+F: Host factors — immune status, adequacy of source control and clinical response — still modify duration in individual patients.
+F: ## Transition to oral therapy
+F: Switch when all four conditions are met: the pathogen is susceptible to an available oral agent; the patient is haemodynamically stable; the oral agent is expected to concentrate at the site of infection; and gastrointestinal absorption is intact.
+F: ## Practical points for the paediatric oncology unit
+F: - Rapid diagnostics (blood culture molecular panels, carbapenemase gene detection, immunochromatographic carbapenemase assays) shorten the time to targeted therapy, because the carbapenemase family determines the drug.
+F: - Ask the laboratory to test the newer agents when a resistant organism is isolated; activity varies between agents in the same class.
+F: - Extended or prolonged infusion of β-lactams, and therapeutic drug monitoring where available, improve attainment of pharmacodynamic targets in critically ill and hypoalbuminaemic children.
+F: - Infection prevention — hand hygiene, contact precautions, cohorting, environmental cleaning and antimicrobial stewardship — remains the main defence; treatment guidance does not replace it.
+@F w-amr-esbl
+F: ## ESBL-producing Enterobacterales
+F: ### Definition and microbiology
+F: Extended-spectrum β-lactamases hydrolyse most penicillins, cephalosporins and aztreonam. They do not hydrolyse carbapenems, and they do not act on non-β-lactam agents such as ciprofloxacin, TMP-SMX, gentamicin or doxycycline. However, the plasmids carrying ESBL genes commonly carry other resistance genes, so co-resistance is frequent and susceptibility must always be confirmed.
+F: Any Gram-negative organism can acquire ESBL genes, but they are most prevalent in Escherichia coli, Klebsiella pneumoniae and Klebsiella oxytoca. CTX-M enzymes, particularly CTX-M-15, are the commonest in the United States; TEM and SHV variants also occur.
+F: ### Laboratory identification
+F: Most clinical laboratories do not test for ESBL production, and CLSI does not require it. In practice, an E. coli, K. pneumoniae or K. oxytoca isolate resistant to ceftriaxone (MIC 4 µg/mL or more) is taken as a surrogate for ESBL production.
+F: ### Treatment by site
+F: - Uncomplicated cystitis: a single-dose aminoglycoside, gepotidacin, nitrofurantoin, pivmecillinam, sulopenem or TMP-SMX (no order of preference). Oral fosfomycin is an alternative for ESBL-producing E. coli only, because other species carry fosA. If resistance, availability or intolerance prevent these, use a fluoroquinolone, cefepime-enmetazobactam or a carbapenem.
+F: - Complicated UTI: TMP-SMX, ciprofloxacin or levofloxacin when susceptibility is shown. Cefepime-enmetazobactam or a carbapenem (ertapenem, meropenem, imipenem) when resistance, intolerance or toxicity preclude those. IV fosfomycin, aminoglycosides and piperacillin-tazobactam are alternatives.
+F: - Outside the urinary tract: ertapenem, imipenem or meropenem are preferred. Choose meropenem or imipenem for patients who are critically ill or hypoalbuminaemic, since ertapenem is highly protein-bound and free concentrations are less predictable. Cefepime-enmetazobactam is an alternative. Once the patient has responded, step down to oral ciprofloxacin, levofloxacin or TMP-SMX if susceptible.
+F: ### Agents to avoid
+F: - Piperacillin-tazobactam: if it was started empirically for an uncomplicated UTI and the patient is improving, finish the course unchanged. It is an alternative for complicated UTI in a patient who is neither critically ill nor bacteraemic. It is not suggested for infection outside the urinary tract even when the isolate tests susceptible.
+F: - Cefepime: the same applies — an improving uncomplicated UTI may be completed, but avoid cefepime for complicated UTI and for non-urinary infection even when susceptible, because ESBLs hydrolyse it and the inoculum effect makes in vitro results unreliable.
+F: - Cephamycins (cefoxitin, cefotetan): not suggested until clinical outcome data and optimal dosing are available.
+F: - Aztreonam-avibactam, ceftazidime-avibactam, meropenem-vaborbactam, imipenem-relebactam, ceftolozane-tazobactam and cefiderocol are all effective but should be reserved for carbapenem-resistant organisms.
+F: ## AmpC-producing Enterobacterales
+F: ### Mechanisms
+F: AmpC enzymes are produced at basal level by several Enterobacterales as part of cell wall recycling. Production rises by three mechanisms:
+F: - Inducible chromosomal expression of ampC, triggered by exposure to particular β-lactams.
+F: - Constitutive chromosomal hyperexpression from mutations in ampC promoters or regulators (ampD, ampR, ampG).
+F: - Plasmid-mediated ampC genes (blaACT, blaCMY, blaDHA, blaFOX, blaMIR), sometimes chromosomally integrated. These are found in under 10% of ceftriaxone-non-susceptible United States isolates, mainly CMY-2 in E. coli and CMY or DHA types in K. pneumoniae.
+F: Induction is the clinically dangerous one: an isolate that initially tests ceftriaxone-susceptible can become resistant during therapy, sometimes after only a few doses. The guidance calls these organisms "moderate risk for clinically significant AmpC production".
+F: ### Which organisms
+F: Enterobacter cloacae complex, Klebsiella aerogenes and Citrobacter freundii are the commonly encountered moderate-risk species. In vitro data place Hafnia alvei in the same category.
+F: ### Treatment
+F: - Cefepime is suggested when the cefepime MIC is 8 µg/mL or less (susceptible or susceptible dose-dependent). Cefepime is a weak inducer and is stable to AmpC hydrolysis. If the MIC is higher, use a carbapenem.
+F: - Ceftriaxone, cefotaxime and ceftazidime are not suggested for invasive infection. If ceftriaxone was started empirically for a non-severe infection, the patient is improving and source control is adequate, completing the course may be reasonable.
+F: - Piperacillin-tazobactam is not suggested for invasive infection: piperacillin is a potent inducer and tazobactam does not inhibit AmpC.
+F: - Aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam, meropenem-vaborbactam and cefiderocol are active but reserved for carbapenem-resistant organisms. Ceftolozane-tazobactam is specifically not suggested for AmpC-E.
+F: - Non-β-lactams (TMP-SMX, fluoroquinolones, aminoglycosides, tetracyclines) are not AmpC substrates and remain effective when the isolate tests susceptible, subject to the site of infection, severity and toxicity.
+@F w-amr-cre
+F: ## Definition
+F: CRE are Enterobacterales resistant to at least one carbapenem (ertapenem, imipenem or meropenem) or producing a carbapenemase. Morganella, Proteus and Providencia species have penicillin-binding proteins that bind imipenem poorly, so for these species resistance to a carbapenem other than imipenem is required before the isolate is called CRE.
+F: ## Two mechanisms, two very different problems
+F: - Non-carbapenemase-producing CRE: amplification of non-carbapenemase β-lactamase genes (blaCTX-M, ampC) combined with loss of outer membrane porins (OmpC/OmpF in E. coli and Enterobacter, OmpK35/OmpK36 in K. pneumoniae).
+F: - Carbapenemase-producing CRE: 35–83% of United States CRE, the proportion rising when the definition requires meropenem or imipenem resistance. KPC was historically a K. pneumoniae problem but is increasingly found in E. cloacae and E. coli; NDM-producing isolates have risen sharply since 2021 and OXA-48-like producers more gradually.
+F: ## Enzyme classes
+F: - Serine carbapenemases: KPC (class A) and OXA-48-like (class D). They use an active-site serine and are inhibited to varying degrees by avibactam, relebactam and vaborbactam.
+F: - Metallo-β-lactamases (MBLs): NDM, VIM and IMP (class B). They use one or two zinc ions to activate a water molecule, so the serine-enzyme inhibitors do not touch them. Aztreonam is stable to MBLs but is destroyed by co-produced serine enzymes, which is why it must be paired with avibactam.
+F: Identifying the family — not just "carbapenem-resistant" — is what optimises therapy.
+F: ## Treatment of urinary infection
+F: - Uncomplicated cystitis: a single-dose aminoglycoside, ciprofloxacin, levofloxacin, nitrofurantoin or TMP-SMX, accepting that susceptibility rates to all of these are often low. Colistin, oral fosfomycin (E. coli), gepotidacin and pivmecillinam are alternatives. IV agents (aztreonam-avibactam, cefiderocol, ceftazidime-avibactam, IV fosfomycin, imipenem-relebactam, meropenem-vaborbactam) are likely effective but should be preserved for situations where nothing else can be used.
+F: - Complicated UTI: ciprofloxacin, levofloxacin or TMP-SMX if susceptible; an IV agent from the list above is also preferred, particularly if the patient is unstable. IV fosfomycin and once-daily aminoglycosides (amikacin, gentamicin, plazomicin, tobramycin) are alternatives.
+F: - Colistin is administered as a prodrug that is renally cleared and converted to active drug in the urinary tract; polymyxin B is not, so only colistin is an option for UTI. CLSI gives no susceptible category for either: MICs of 2 µg/mL or less are reported as intermediate.
+F: ## Treatment of invasive infection by enzyme
+F: - No carbapenemase, ertapenem-resistant but meropenem or imipenem MIC 1 µg/mL or less: extended-infusion meropenem or imipenem. If only one of the two is active and the patient is not critically ill with adequate source control, that agent by extended infusion may be used. If no carbapenem is active: aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam, with cefiderocol, eravacycline or tigecycline as alternatives.
+F: - KPC: ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam. Resistance emerging during therapy has been reported in about 10% of cases with ceftazidime-avibactam against under 3% with imipenem-relebactam and meropenem-vaborbactam. Aztreonam-avibactam, cefiderocol, eravacycline and tigecycline are alternatives, the last two not for bloodstream or urinary infection.
+F: - NDM and other MBLs: aztreonam-avibactam or cefiderocol. If aztreonam-avibactam is unavailable, ceftazidime-avibactam plus aztreonam. Eravacycline and tigecycline are alternatives for infections not involving blood or urine.
+F: - OXA-48-like: ceftazidime-avibactam is preferred. Aztreonam-avibactam, cefiderocol, eravacycline and tigecycline are alternatives, the tetracyclines again not for blood or urine.
+F: ## Two recurring rules
+F: - Tetracycline derivatives distribute rapidly into tissue with low serum and urinary concentrations; they are alternatives only, and are not suggested for CRE bacteraemia or UTI.
+F: - Combination therapy — a β-lactam plus an aminoglycoside, fluoroquinolone, IV fosfomycin, tetracycline or polymyxin — is not routinely suggested. Once an active agent is identified, monotherapy is preferred; combinations add toxicity without demonstrated benefit.
+@F w-amr-pseudo
+F: ## Definitions
+F: - Multidrug-resistant (MDR) P. aeruginosa: not susceptible to at least one antibiotic in at least three classes among penicillins, cephalosporins, carbapenems, fluoroquinolones and aminoglycosides.
+F: - Difficult-to-treat resistance (DTR): non-susceptible to all of aztreonam, cefepime, ceftazidime, ciprofloxacin, imipenem, levofloxacin, meropenem and piperacillin-tazobactam.
+F: ## Mechanisms
+F: Resistance is usually chromosomal and additive rather than plasmid-borne:
+F: - Reduced expression of outer membrane porins, particularly OprD, which admits carbapenems.
+F: - Increased production of, or amino acid substitutions within, the Pseudomonas-derived cephalosporinase (PDC, the pseudomonal AmpC).
+F: - Upregulation of efflux pumps such as MexAB-OprM.
+F: - Mutations in penicillin-binding protein targets.
+F: - ESBLs such as OXA-10, and, uncommonly in the United States, carbapenemases such as VIM.
+F: Because isolated OprD loss affects carbapenems but not the other β-lactams, an isolate can be carbapenem-resistant while remaining susceptible to cefepime, ceftazidime, piperacillin-tazobactam or aztreonam.
+F: ## Treatment
+F: - If the isolate is susceptible to both traditional non-carbapenem β-lactams and carbapenems, use the traditional agent in preference to a carbapenem.
+F: - If it is carbapenem-resistant but susceptible to a traditional β-lactam, use that agent at high dose by prolonged infusion. For a critically ill patient, or where source control is poor, using a newer β-lactam to which the isolate tests susceptible (cefiderocol, ceftazidime-avibactam, ceftolozane-tazobactam, imipenem-relebactam) is also reasonable.
+F: - DTR complicated UTI: cefiderocol, ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam, listed alphabetically with no order of preference. Once-daily amikacin or tobramycin are alternatives.
+F: - DTR outside the urinary tract: ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam are preferred, and ceftolozane-tazobactam is the preferred option for pneumonia. Cefiderocol is an alternative.
+F: - Laboratories should test all four newer agents whenever a DTR isolate is found, because their activity against DTR isolates varies.
+F: ## When a carbapenemase is present
+F: Carbapenemase production is still uncommon in United States P. aeruginosa, but it changes therapy:
+F: - KPC-producing: cefiderocol, ceftazidime-avibactam or imipenem-relebactam.
+F: - MBL-producing (NDM, VIM, IMP): cefiderocol is preferred.
+F: ## Resistance during therapy and combination therapy
+F: - Treatment-emergent resistance occurs with every β-lactam used against P. aeruginosa and affects roughly 20% of isolates treated with the newer agents. Repeat cultures and susceptibility testing if the patient does not improve.
+F: - Combination therapy is not suggested once in vitro susceptibility to cefiderocol, ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam has been confirmed.
+F: - Nebulised antibiotics are not suggested routinely for DTR P. aeruginosa pneumonia when an active systemic β-lactam is available; selective adjunctive use may be reasonable in individual cases.
+@F w-amr-crab-steno
+F: ## Carbapenem-resistant Acinetobacter baumannii (CRAB)
+F: ### Why it is difficult
+F: A. baumannii persists in the hospital environment, forms biofilm and accumulates resistance mechanisms rapidly once carbapenem resistance appears:
+F: - A. baumannii-derived cephalosporinases (ADCs) and OXA-type carbapenemases (OXA-23, OXA-24/40, OXA-58).
+F: - Aminoglycoside-modifying enzymes and 16S rRNA methyltransferases, often causing class-wide aminoglycoside resistance.
+F: - Reduced outer membrane permeability from loss or alteration of porins (CarO, OmpA) and an unusually hydrophobic outer membrane.
+F: - Overexpression of efflux pumps (AdeABC, AdeIJK).
+F: - Alterations in PBP1a/1b and PBP3, which reduce sulbactam activity, and gyrase or topoisomerase IV mutations.
+F: It is most often grown from respiratory and wound cultures, where separating colonisation from infection is genuinely difficult, especially in ventilated or burned patients. Invasive disease occurs in critically ill patients with major comorbidity, so outcome reflects host factors as much as the antibiotic.
+F: ### Preferred treatment
+F: Sulbactam-durlobactam combined with imipenem or meropenem is preferred for invasive CRAB infection.
+F: - Sulbactam has intrinsic activity against Acinetobacter but is hydrolysed by class A, C and D enzymes. Durlobactam, a diazabicyclooctane related to avibactam, inhibits classes A, C and D (but not class B metallo-enzymes), allowing sulbactam to bind PBP1a, PBP1b and PBP3.
+F: - Over 95% of United States CRAB isolates are susceptible, which supports starting it empirically while susceptibility testing is awaited.
+F: - Adding imipenem or meropenem gives complementary PBP2 binding while durlobactam protects both drugs; in vitro this lowers sulbactam MICs one- to two-fold and produces more than a 2-log reduction in bacterial counts not seen with sulbactam-durlobactam alone. For prolonged courses such as osteomyelitis, stopping the carbapenem after sustained improvement may be reasonable.
+F: - Evidence: in the randomised ATTACK trial of 125 patients with CRAB pneumonia or bloodstream infection, 28-day survival was 81% (51/63) with sulbactam-durlobactam plus imipenem against 68% (42/62) with colistin plus imipenem, and clinical cure 62% against 40%. The comparator is not itself a recommended regimen, but survival in CRAB trials is frequently below 60%.
+F: - If an MBL gene such as blaNDM is present, or the sulbactam-durlobactam MIC is 16/4 µg/mL or more, use non-sulbactam regimens (combinations of cefiderocol, minocycline, polymyxin B or tigecycline).
+F: ### Alternatives, always in combination
+F: - High-dose ampicillin-sulbactam, 9 g/day of the sulbactam component, with at least one other agent (cefiderocol, minocycline or polymyxin B) — but only as a temporary bridge until sulbactam-durlobactam with a carbapenem can be started.
+F: - Cefiderocol with at least one other agent. Over 90% of CRAB isolates are susceptible, but only about 60% of NDM producers; trial results have been concerning (28-day survival 51% against 82% for mainly polymyxin-based comparators in one trial), while observational data and meta-analyses look more favourable.
+F: - Minocycline with at least one other agent, and polymyxin B with at least one other agent.
+F: - Nebulised antibiotics are not suggested routinely for CRAB pneumonia.
+F: ## Stenotrophomonas maltophilia
+F: ### Why it is difficult
+F: An aerobic, glucose non-fermenting Gram-negative bacillus, ubiquitous in water, that colonises or infects vulnerable hosts after prolonged hospitalisation and heavy antibiotic exposure, particularly carbapenems. Four problems recur:
+F: - Colonisation versus infection is hard to judge, especially in cystic fibrosis or ventilator dependence, and it is often part of a polymicrobial growth. It is nonetheless a true pathogen in haematology patients, where haemorrhagic pneumonia and bacteraemia carry high mortality, and early active therapy improves outcome.
+F: - Intrinsic resistance: the L1 metallo-β-lactamase and L2 cephalosporinase inactivate nearly all conventional β-lactams including carbapenems; chromosomal aminoglycoside acetyltransferases inactivate aminoglycosides; multidrug efflux pumps raise TMP-SMX, tetracycline and fluoroquinolone MICs, and Smqnr genes reduce fluoroquinolone activity further.
+F: - There is no established standard-of-care regimen and no comparative clinical trials.
+F: - Susceptibility testing is problematic, with breakpoints available for only a few agents (cefiderocol, levofloxacin, minocycline, TMP-SMX).
+F: ### Treatment
+F: - Cefiderocol monotherapy is preferred, acknowledging that this rests largely on neutropenic animal infection models rather than clinical outcome studies.
+F: - Aztreonam-avibactam, preferably with a second agent, is an alternative. Aztreonam escapes the L1 metallo-enzyme and avibactam protects it from L2.
+F: - Levofloxacin, minocycline and TMP-SMX are alternatives, each used as part of combination therapy. No study has shown one to be superior, and combinations have not clearly beaten monotherapy with these agents either.
+F: - Ceftazidime is not suggested at all, because L1 and L2 render it inactive.
+F: ### Pitfalls worth remembering
+F: - TMP-SMX achieves bacterial stasis at best against S. maltophilia even at high dose, despite over 90% of isolates testing susceptible.
+F: - Levofloxacin resistance emerges during therapy in about 20% of cases, through Smqnr mutations and Sme efflux pump overexpression; pharmacodynamic modelling shows it often fails to reach killing targets at an MIC of 2 µg/mL.
+F: - Minocycline is preferred over tigecycline because breakpoints and animal pharmacodynamic targets exist for it, about 90% of isolates are susceptible, and oral bioavailability is roughly 95%. Eravacycline and omadacycline are not suggested.
+F: - Step-down to monotherapy with levofloxacin or minocycline should follow only clear and sustained clinical improvement with confirmed susceptibility.
