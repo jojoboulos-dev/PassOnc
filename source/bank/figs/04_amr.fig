@@ -1,4 +1,4 @@
-@G f-amr-principles | MDR Gram-negatives: universal principles | amr-principles | w-amr-principles,w-mdr
+@G f-amr-principles | MDR Gram-negatives: universal principles | amr-principles,amr-agents | w-amr-principles,w-mdr
 C: Three rules apply before any drug is chosen (IDSA AMR guidance 2026).
 H: Culture-confirmed resistant Gram-negative organism
 S: [Pillar 1] !h Source control is paramount || [Pillar 2] !h Anatomical triage || [Pillar 3] !h Step-down criteria
@@ -10,7 +10,7 @@ S: [Uncomplicated cystitis, improving] !g No change of drug, no repeat culture, 
 J: Duration for a resistant organism is the same as for a susceptible one
 J: Treating a coloniser drives resistance and causes avoidable harm — hardest with CRAB in ventilated patients and S. maltophilia in cystic fibrosis
 
-@G f-amr-esbl | ESBL-producing Enterobacterales: treatment pathway | amr-esbl-ampc,amr-principles | w-amr-esbl,w-mdr
+@G f-amr-esbl | ESBL-producing Enterobacterales: treatment pathway | amr-esbl-ampc,amr-principles,amr-esbl-deep | w-amr-esbl,w-mdr
 C: Surrogate for ESBL in E. coli or Klebsiella: ceftriaxone MIC 4 µg/mL or more. CTX-M-15 predominates in the United States.
 H: ESBL-producing Enterobacterales (E. coli, K. pneumoniae, K. oxytoca)
 B: Hydrolyses penicillins, cephalosporins and aztreonam — not carbapenems, not non-β-lactams
@@ -22,7 +22,7 @@ J: !r Do not use for definitive therapy outside the bladder, even if susceptible
 J: An improving uncomplicated cystitis started on piperacillin-tazobactam or cefepime may be completed unchanged
 J: Reserve aztreonam-avibactam, ceftazidime-avibactam, meropenem-vaborbactam, imipenem-relebactam, ceftolozane-tazobactam and cefiderocol for carbapenem-resistant organisms
 
-@G f-amr-ampc | AmpC Enterobacterales: induction and drug choice | amr-esbl-ampc | w-amr-esbl
+@G f-amr-ampc | AmpC Enterobacterales: induction and drug choice | amr-esbl-ampc,amr-esbl-deep | w-amr-esbl
 C: Moderate-risk species: Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii and Hafnia alvei.
 H: The inducible ampC shield, in four steps
 S: [Step 1] Wild type: chromosomal ampC dormant, low-level baseline resistance || [Step 2] Exposure to a potent inducer such as piperacillin-tazobactam || [Step 3] Derepression triggers massive enzyme production || [Step 4] !r Hydrolysis of ceftriaxone, cefotaxime, ceftazidime and piperacillin-tazobactam
@@ -36,7 +36,7 @@ R: Ceftolozane-tazobactam | Not suggested for AmpC-E
 R: Newer agents (aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam, meropenem-vaborbactam, cefiderocol) | Active, but reserved for carbapenem-resistant organisms
 R: TMP-SMX, fluoroquinolones, aminoglycosides, tetracyclines | Not AmpC substrates — usable when susceptible and the site allows
 
-@G f-amr-cre | CRE: carbapenemase-directed treatment | amr-cre-pseudo | w-amr-cre,w-mdr
+@G f-amr-cre | CRE: carbapenemase-directed treatment | amr-cre-pseudo,amr-cre-deep | w-amr-cre,w-mdr
 C: CRE = resistant to at least one carbapenem, or producing a carbapenemase. For Morganella, Proteus and Providencia, resistance to a carbapenem other than imipenem is required.
 H: Carbapenem-resistant Enterobacterales
 S: [Urinary tract] Uncomplicated cystitis: single-dose aminoglycoside, ciprofloxacin, levofloxacin, nitrofurantoin or TMP-SMX || [Invasive or outside the urinary tract] !d Which carbapenemase?
@@ -48,7 +48,7 @@ N: If no carbapenem is active: aztreonam-avibactam, ceftazidime-avibactam, imipe
 J: Eravacycline and tigecycline are alternatives only — never for bloodstream or urinary infection
 J: !r Combination therapy is not routinely suggested once an active agent has been identified
 
-@G f-amr-cre-matrix | CRE: which inhibitor covers which enzyme | amr-cre-pseudo,amr-principles | w-amr-cre
+@G f-amr-cre-matrix | CRE: which inhibitor covers which enzyme | amr-cre-pseudo,amr-principles,amr-cre-deep,amr-agents | w-amr-cre
 C: Serine enzymes (KPC, OXA-48-like) are inhibited by avibactam, relebactam and vaborbactam; metallo-enzymes use zinc and are not.
 T: Agent | KPC (class A) | NDM, VIM, IMP (class B) | OXA-48-like (class D)
 R: Ceftazidime-avibactam | Preferred | No — unless aztreonam is added | Preferred
@@ -59,7 +59,7 @@ R: Cefiderocol | Alternative | Preferred | Alternative
 R: Eravacycline or tigecycline | Alternative, not for blood or urine | Alternative, not for blood or urine | Alternative, not for blood or urine
 J: Identify the carbapenemase family before choosing: the enzyme, not the MIC alone, decides the drug
 
-@G f-amr-pseudo-def | Pseudomonas aeruginosa: MDR against DTR | amr-cre-pseudo | w-amr-pseudo
+@G f-amr-pseudo-def | Pseudomonas aeruginosa: MDR against DTR | amr-cre-pseudo,amr-cre-deep | w-amr-pseudo
 C: Resistance in P. aeruginosa is chromosomal and additive; carbapenemases are still uncommon in the United States.
 S: [MDR] !h Multidrug-resistant || [DTR] !h Difficult-to-treat resistance
 N: Non-susceptible to at least one agent in at least three classes || Non-susceptible to all of: aztreonam, cefepime, ceftazidime, ciprofloxacin, imipenem, levofloxacin, meropenem, piperacillin-tazobactam
@@ -67,7 +67,7 @@ J: !h Four mechanisms, usually combined
 S: [1] Loss of the OprD porin — blocks carbapenems but not other β-lactams || [2] Hyperproduction or mutation of the pseudomonal AmpC (PDC) || [3] Upregulated efflux pumps (MexAB-OprM) || [4] Mutated penicillin-binding protein targets
 J: Because OprD loss affects carbapenems alone, an isolate can be carbapenem-resistant yet still susceptible to cefepime, ceftazidime or piperacillin-tazobactam
 
-@G f-amr-pseudo | DTR Pseudomonas aeruginosa: treatment pathway | amr-cre-pseudo | w-amr-pseudo,w-mdr
+@G f-amr-pseudo | DTR Pseudomonas aeruginosa: treatment pathway | amr-cre-pseudo,amr-cre-deep | w-amr-pseudo,w-mdr
 H: P. aeruginosa, carbapenem-resistant
 D: Still susceptible to a traditional β-lactam (aztreonam, cefepime, ceftazidime, piperacillin-tazobactam)?
 S: [Yes] !g Use the traditional β-lactam at high dose by prolonged infusion || [No — true DTR] !d Site of infection?
@@ -80,7 +80,7 @@ J: Carbapenemase producers: KPC — cefiderocol, ceftazidime-avibactam or imipen
 J: !r Resistance emerges during therapy in about 20% — repeat cultures if the patient does not improve
 J: No combination therapy once susceptibility to an active agent is confirmed; nebulised antibiotics are not suggested routinely
 
-@G f-amr-crab | Carbapenem-resistant Acinetobacter baumannii | amr-crab-steno | w-amr-crab-steno,w-mdr
+@G f-amr-crab | Carbapenem-resistant Acinetobacter baumannii | amr-crab-steno,amr-crab-steno-deep | w-amr-crab-steno,w-mdr
 C: Resistance combines OXA carbapenemases, ADC cephalosporinases, porin loss (CarO, OmpA), efflux (AdeABC, AdeIJK) and PBP changes.
 H: Invasive CRAB infection (bloodstream, pneumonia) — first separate infection from colonisation
 J: !g Preferred: sulbactam-durlobactam PLUS imipenem or meropenem
@@ -92,7 +92,7 @@ J: Alternatives, each always combined with at least one other active agent: cefi
 J: Cefiderocol covers over 90% of CRAB but only about 60% of NDM producers, and trial outcomes have been concerning
 J: !r Nebulised antibiotics are not suggested for CRAB pneumonia
 
-@G f-amr-steno | Stenotrophomonas maltophilia | amr-crab-steno | w-amr-crab-steno
+@G f-amr-steno | Stenotrophomonas maltophilia | amr-crab-steno,amr-crab-steno-deep | w-amr-crab-steno
 C: Intrinsic L1 metallo-β-lactamase and L2 cephalosporinase inactivate nearly all β-lactams, including carbapenems.
 H: Invasive S. maltophilia infection — a true pathogen in haematology patients (haemorrhagic pneumonia, bacteraemia)
 J: !g Preferred: cefiderocol monotherapy (based largely on neutropenic animal models)
@@ -102,7 +102,7 @@ N: Aztreonam escapes L1; avibactam protects it from L2 || Resistance emerges in 
 J: !r Ceftazidime is not suggested at all; eravacycline and omadacycline are not suggested
 J: Step down to monotherapy only after clear and sustained improvement with confirmed susceptibility
 
-@G f-amr-master | MDR Gram-negatives: master reference table | amr-principles,amr-esbl-ampc,amr-cre-pseudo,amr-crab-steno | w-amr-principles,w-mdr
+@G f-amr-master | MDR Gram-negatives: master reference table | amr-principles,amr-esbl-ampc,amr-cre-pseudo,amr-crab-steno,amr-agents | w-amr-principles,w-mdr
 C: One-page summary of the 2026 IDSA AMR guidance. Every choice assumes in vitro susceptibility has been shown.
 T: Organism group | Main resistance mechanism | First line for invasive infection | Oral step-down | Key pitfall
 R: ESBL-E | Extended-spectrum β-lactamase | Ertapenem, imipenem or meropenem | Ciprofloxacin, levofloxacin or TMP-SMX | Piperacillin-tazobactam and cefepime fail outside the bladder even when susceptible
@@ -113,3 +113,22 @@ R: CRE — OXA-48-like | Class D serine carbapenemase | Ceftazidime-avibactam | 
 R: DTR P. aeruginosa | Porin loss, AmpC, efflux, PBP change | Ceftolozane-tazobactam (preferred for pneumonia), ceftazidime-avibactam or imipenem-relebactam | Rarely available | Do not add a second drug once an active agent is confirmed
 R: CRAB | OXA carbapenemases, ADC, porin loss, efflux | Sulbactam-durlobactam plus imipenem or meropenem | Minocycline | Ampicillin-sulbactam combinations are a bridge, not the goal
 R: S. maltophilia | Intrinsic L1 and L2 β-lactamases | Cefiderocol monotherapy | Minocycline or levofloxacin | Ceftazidime is inactive; TMP-SMX gives stasis only
+
+@G f-amr-newagents | Newer agents: what each one is and where it fits | amr-agents,amr-principles | w-amr-esbl,w-amr-cre
+C: Five agents approved or repositioned since 2024, with the single feature that explains each one.
+T: Agent | Class and mechanism | Why it works against resistant organisms | Where it fits
+R: Pivmecillinam | Oral amidinopenicillin, prodrug of mecillinam | Its structure makes it a poor substrate for most β-lactamases | ESBL-E cystitis; over 90% susceptible
+R: Sulopenem etzadroxil // with probenecid | Oral thiopenem; probenecid blocks tubular secretion | Carbapenem-like stability to ESBL enzymes, taken orally | ESBL-E cystitis; over 95% susceptible
+R: Gepotidacin | First triazaacenaphthylene; dual DNA gyrase and topoisomerase IV inhibition | Binding sites differ from those of fluoroquinolones, so single target mutations do not cross-confer | ESBL-E cystitis; watch gonococcal stewardship
+R: Cefiderocol | Catechol-substituted siderophore cephalosporin, binds PBP3 | Carried in by active ferric iron transport, so porin loss does not exclude it | Metallo-enzyme CRE, DTR Pseudomonas, Stenotrophomonas
+R: Aztreonam-avibactam | Monobactam plus diazabicyclooctane | Metallo-enzymes cannot hydrolyse aztreonam; avibactam blocks co-produced serine enzymes | Metallo-enzyme CRE, as one agent
+J: Most of these are given by prolonged 3-hour infusion; cefiderocol moves to every 6 hours when creatinine clearance is 120 mL/min or more
+
+@G f-amr-ptz | Why piperacillin-tazobactam fails outside the bladder | amr-esbl-deep,amr-esbl-ampc | w-amr-esbl
+C: Four separate problems, any one of which can turn a susceptible report into a treatment failure.
+H: Isolate reported susceptible to piperacillin-tazobactam
+S: [1] MIC testing is unreliable !r // Poor reproducibility when ESBL or OXA-1 enzymes are present || [2] Inoculum effect !r // Regrowth at high bacterial density, as in an abscess
+S: [3] Inhibitor is overwhelmed !r // Several β-lactamases, or high-level expression, exceed what tazobactam can block || [4] The breakpoint is the wrong question !r // It rests on piperacillin pharmacodynamics, not on tazobactam restoring activity
+D: Dose ratio is only 8:1 piperacillin to tazobactam, against 2:1 for ceftolozane-tazobactam
+B: Use a carbapenem for ESBL-E infection outside the urinary tract !g
+J: The one exception: an improving uncomplicated cystitis may simply be completed
