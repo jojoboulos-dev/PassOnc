@@ -127,8 +127,8 @@ J: Most of these are given by prolonged 3-hour infusion; cefiderocol moves to ev
 @G f-amr-ptz | Why piperacillin-tazobactam fails outside the bladder | amr-esbl-deep,amr-esbl-ampc | w-amr-esbl
 C: Four separate problems, any one of which can turn a susceptible report into a treatment failure.
 H: Isolate reported susceptible to piperacillin-tazobactam
-S: [1] MIC testing is unreliable !r // Poor reproducibility when ESBL or OXA-1 enzymes are present || [2] Inoculum effect !r // Regrowth at high bacterial density, as in an abscess
-S: [3] Inhibitor is overwhelmed !r // Several β-lactamases, or high-level expression, exceed what tazobactam can block || [4] The breakpoint is the wrong question !r // It rests on piperacillin pharmacodynamics, not on tazobactam restoring activity
+S: [1] !r MIC testing is unreliable // Poor reproducibility when ESBL or OXA-1 enzymes are present || [2] !r Inoculum effect // Regrowth at high bacterial density, as in an abscess
+S: [3] !r Inhibitor is overwhelmed // Several β-lactamases, or high-level expression, exceed what tazobactam can block || [4] !r The breakpoint is the wrong question // It rests on piperacillin pharmacodynamics, not on tazobactam restoring activity
 D: Dose ratio is only 8:1 piperacillin to tazobactam, against 2:1 for ceftolozane-tazobactam
-B: Use a carbapenem for ESBL-E infection outside the urinary tract !g
+B: !g Use a carbapenem for ESBL-E infection outside the urinary tract
 J: The one exception: an improving uncomplicated cystitis may simply be completed

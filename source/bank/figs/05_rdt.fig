@@ -1,0 +1,47 @@
+@G f-rdt-lateralflow | How a lateral flow strip works | amr-lateralflow | w-amr-lateralflow
+C: The same four steps underlie every immunochromatographic test, from carbapenemase detection to cryptococcal antigen.
+H: Sample plus buffer placed in the well
+B: Fluid wicks along the nitrocellulose membrane by capillary action
+B: It meets antibody against the target, conjugated to colloidal gold or latex
+S: [Target present] !g Complex is caught by immobilised antibody at the test line → coloured band || [Target absent] Nothing accumulates at the test line → no band
+B: Control line binds conjugate whether or not target was present
+S: [Control line visible] !g Result valid — read the test window || [No control line] !r INVALID — repeat, whatever the test window shows
+J: 15 minutes · no instrument · no training · detects protein, so an unexpressed gene reads negative
+
+@G f-rdt-carba5 | NG-Test CARBA 5: what it finds, what it misses | amr-lateralflow,amr-genetics | w-amr-lateralflow
+C: A lateral flow assay on a colony, read at 15 minutes, that names the carbapenemase family — and therefore the drug.
+T: Result | Ambler class | What it means for treatment
+R: KPC | A (serine) | Ceftazidime-avibactam, meropenem-vaborbactam or imipenem-relebactam
+R: OXA-48-like | D (serine) | Ceftazidime-avibactam; expanded-spectrum cephalosporins sometimes retained
+R: NDM | B (zinc) | Aztreonam-avibactam or cefiderocol — serine inhibitors do not work
+R: VIM | B (zinc) | Aztreonam-avibactam or cefiderocol
+R: IMP | B (zinc) | Aztreonam-avibactam or cefiderocol
+R: All five negative | — | Does NOT mean susceptible: see below
+D: A negative strip in a carbapenem-resistant isolate
+S: [Minor carbapenemase] !r SME, IMI, GES, FRI — off panel || [No carbapenemase at all] !r β-lactamase hyperproduction plus porin loss
+N: Acinetobacter oxacillinases (OXA-23, OXA-24/40, OXA-58) are also off panel || -
+J: Licensed as an aid to infection control, not to guide or monitor treatment · about 98% agreement with Xpert Carba-R PCR, in a quarter of the time
+
+@G f-rdt-genes | Resistance genes: the enzyme, the vehicle and the consequence | amr-genetics | w-amr-genetics
+C: What makes a resistance gene dangerous is not the enzyme alone but the mobile element carrying it and the genes travelling alongside.
+T: Gene | Class or product | Usual vehicle | Clinical consequence
+R: blaNDM | B — metallo-β-lactamase, // membrane-anchored lipoprotein | IncX3 plasmid, // ISAba125 promoter upstream | All β-lactams but aztreonam; serine inhibitors useless. // Travels with rmtC or armA, abolishing every aminoglycoside
+R: blaKPC | A — serine carbapenemase | Transposon Tn4401, // clonal group 258 | Inhibited by avibactam, relebactam, vaborbactam. // Variants selected by ceftazidime-avibactam may restore meropenem susceptibility
+R: blaOXA-48-like | D — serine | IncL plasmid, // Tn1999 | Strong on penicillins, weak on carbapenems, // spares expanded-spectrum cephalosporins — easily missed
+R: blaVIM, blaIMP | B — metallo | Class 1 integron | Carried with sulphonamide and disinfectant determinants, // so any of several pressures maintains them
+R: blaCTX-M-15 | A — ESBL | ISEcp1, // fit clones such as E. coli ST131 | Commonest ESBL worldwide; plasmid often carries // fluoroquinolone and TMP-SMX resistance too
+R: mcr-1 | Phosphoethanolamine transferase | Plasmid | Modifies lipid A — transferable colistin resistance
+R: mecA, mecC | Altered penicillin-binding protein | SCCmec | Methicillin resistance; mecC can be missed by // methods calibrated to mecA
+R: vanA, vanB | d-Ala-d-Lac ligase operon | Tn1546 (vanA) | vanA: vancomycin and teicoplanin. // vanB: vancomycin, teicoplanin often retained
+J: Gene detected ≠ gene expressed, and a resistant phenotype may have no gene to find — porin loss and hyperproduction are chromosomal
+
+@G f-rdt-biofire | The six BioFire panels at a glance | amr-biofire | w-amr-biofire
+C: One sealed cartridge, nested multiplex PCR, about an hour, roughly two minutes of hands-on time. More than 170 targets across the six panels.
+T: Panel | Specimen | Targets | The point, and the catch
+R: Blood Culture ID 2 // (BCID2) | Positive blood // culture bottle | 43 — 26 bacteria, // 7 yeasts, // 10 resistance genes | Names the organism and enzyme class a day early. // Cannot assign a gene to one organism in a mixed culture; // ~10.6% of bottles hold an off-panel organism
+R: Meningitis / // Encephalitis | Cerebrospinal fluid | 14 — 6 bacteria, // 7 viruses, // Cryptococcus | Sensitivity 94.2%, specificity 99.8%. // No TB, EBV, Toxoplasma, arboviruses or HIV — // so it cannot close the work-up in an immunocompromised child
+R: Pneumonia and // Pneumonia plus | Sputum, endotracheal // aspirate, lavage | 33 or 34, // including 7 // resistance genes | Bacteria reported in bins of 10⁴ to ≥10⁷ copies/mL // to separate infection from colonisation
+R: Respiratory 2.1 plus | Nasopharyngeal swab | 23 | Upper-airway viruses and atypical bacteria
+R: Gastrointestinal | Stool | 22 | Bacteria, viruses and parasites. // C. difficile toxin genes may be colonisation, // especially under 2 years
+R: Joint Infection | 0.2 mL synovial fluid | 39 | Finds fastidious anaerobes that culture misses
+J: Shared limits: a fixed target list, so a negative excludes nothing off it · no MICs · a detection is not a diagnosis

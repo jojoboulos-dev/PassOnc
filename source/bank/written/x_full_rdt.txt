@@ -1,0 +1,107 @@
+@F w-amr-lateralflow
+F: ## The format
+F: A lateral flow, or immunochromatographic, assay is an antibody test performed on a strip of nitrocellulose inside a plastic cassette. The sample is placed in a well with a buffer and moves along the membrane by capillary action. On the way it meets an antibody against the target that has been conjugated to a coloured label, usually colloidal gold or a latex particle. If the target is present, the complex travels on and is caught by a second, immobilised antibody at the test line, where the accumulating label becomes visible as a coloured band. A separate control line, which binds the conjugate whether or not any target was present, proves that the strip ran and the reagents were active.
+F: Two consequences follow. First, a strip with no control line is invalid, whatever the test window shows, and must be repeated. Second, because detection depends on antibody binding to a protein, the test reports what the organism is actually making, not what its genome contains.
+F: The practical attraction is that there is no instrument, no cold chain, no thermocycler and no specialist training, and most assays read in about 15 minutes.
+F: ## Detecting carbapenemases: NG-Test CARBA 5
+F: The leading resistance application is NG-Test CARBA 5, a multiplex lateral flow assay that detects and distinguishes the five main carbapenemase families — KPC, OXA-48-like, VIM, IMP and NDM — directly from bacterial colonies, with the result read at 15 minutes. It was cleared by the FDA in October 2019, with RAPIDEC CARBA NP as its predicate device, and is validated for Enterobacterales and Pseudomonas aeruginosa.
+F: Because it detects the enzyme protein, it is a phenotypic test for enzyme production rather than a genotypic one. Its licensed purpose is as an aid to infection control in identifying carbapenemase producers; the label explicitly states that it is not intended to guide or monitor treatment. In practice, naming the enzyme family does shape therapy, but susceptibility testing is still required.
+F: Performance compares well with molecular detection. Against the Xpert Carba-R PCR assay in over 200 carbapenem-non-susceptible Enterobacterales and P. aeruginosa isolates, overall agreement was 98.2% with accuracy above 99% for each target, and the answer came in 15 minutes rather than about an hour. Across several evaluations CARBA 5 performed best of the available lateral flow assays, particularly for the IMP variants, which are the most difficult because of their sequence diversity.
+F: ## What a carbapenemase lateral flow assay cannot do
+F: - It does not detect the minor carbapenemases: SME, IMI, GES and FRI.
+F: - It is negative when carbapenem resistance arises from β-lactamase hyperproduction combined with porin loss, because there is no carbapenemase to find. A substantial minority of carbapenem-resistant Enterobacterales resist by this route, so a negative strip never means the isolate is susceptible.
+F: - It does not target the Acinetobacter oxacillinases (OXA-23, OXA-24/40, OXA-58, OXA-143, OXA-235), so it has no role in working up carbapenem-resistant A. baumannii.
+F: - A gene present but not expressed gives a negative result.
+F: ## Translating the enzyme into a drug
+F: The value of knowing the family is that it selects the agent:
+F: - KPC (class A): ceftazidime-avibactam, meropenem-vaborbactam or imipenem-relebactam.
+F: - OXA-48-like (class D): ceftazidime-avibactam; expanded-spectrum cephalosporins are sometimes retained, because these enzymes hydrolyse them poorly, although a co-produced ESBL usually removes that advantage.
+F: - NDM, VIM or IMP (class B): aztreonam-avibactam or cefiderocol, because the serine β-lactamase inhibitors have no activity against zinc-dependent enzymes.
+F: ## Fungal antigen on the same platform
+F: **Cryptococcal antigen.** The lateral flow assay on serum or cerebrospinal fluid is both sensitive and specific and has largely replaced latex agglutination. Two limitations matter. The prozone effect means that an enormous antigen load can saturate the antibodies and produce a false-negative result on undiluted sample, so a dilution series is run whenever clinical suspicion is high. Antigen also persists for a long time after successful treatment, so the test is not a measure of response.
+F: **Aspergillus galactomannan.** Serum is conventionally positive at an optical density index of 0.5 or more and bronchoalveolar lavage fluid at 1.0 or more. Sensitivity is highest in neutropenic patients not receiving mould-active drugs, so antifungal prophylaxis blunts the test considerably — a real problem in paediatric oncology, where prophylaxis is routine. Cross-reaction occurs with other moulds, including Histoplasma and Fusarium.
+F: **Histoplasma antigen.** Useful in endemic areas, with cross-reaction with other endemic mycoses.
+F: ## Bacterial and viral antigen tests
+F: - **PBP2a** immunochromatographic testing from a staphylococcal colony confirms methicillin resistance by detecting the altered penicillin-binding protein encoded by mecA.
+F: - **Pneumococcal urinary antigen** is unreliable in young children, because nasopharyngeal carriage of Streptococcus pneumoniae is common and produces false-positive results. It is useful in adults, where carriage is far less frequent.
+F: - **Legionella urinary antigen** detects only Legionella pneumophila serogroup 1; other species and serogroups need culture on buffered charcoal yeast extract agar, or PCR.
+F: - **Influenza and RSV antigen** tests have high specificity but sensitivity of roughly 50–70%. In an immunocompromised child a negative result does not exclude infection and must be confirmed by PCR; repeating the antigen test on the same sample adds nothing.
+F: - **Clostridioides difficile** is tested in two steps. Glutamate dehydrogenase is a sensitive marker of the organism; the toxin line is specific but less sensitive. A GDH-positive, toxin-negative result means the organism is present without detectable free toxin and needs a confirmatory nucleic acid test, interpreted against the clinical picture, since colonisation is common in children under 2 years.
+F: - **Malaria** rapid tests illustrate both failure modes. HRP-2 antigen persists for two to five weeks after cure, so a treated child may test positive; conversely, deletion of the pfhrp2 and pfhrp3 genes means some genuine Plasmodium falciparum infections make no target antigen at all and the test is negative.
+F: ## Place in practice
+F: Lateral flow testing buys time without infrastructure, which makes it particularly valuable in a unit without molecular facilities and as a first step before PCR elsewhere. It is narrower in scope than PCR and, for several targets, less sensitive. It never replaces culture and susceptibility testing, and every result is read alongside the Gram stain and the clinical picture.
+
+@F w-amr-genetics
+F: ## Reading the names
+F: Resistance gene names follow a convention worth knowing. The prefix bla marks a β-lactamase gene; what follows is the enzyme family and then the variant number. blaNDM-1 is therefore the gene for variant 1 of the New Delhi metallo-β-lactamase family. Variant numbers are not cosmetic: a single amino acid substitution can change the spectrum, as the ceftazidime-avibactam-selected KPC variants show.
+F: Plasmids are named by incompatibility group (IncX3, IncL, IncF), insertion sequences by IS number (ISAba1, ISAba125, ISEcp1), transposons by Tn number (Tn4401, Tn1546, Tn1999).
+F: ## The classification that decides treatment
+F: β-lactamases are grouped by amino acid sequence into the four Ambler classes. Classes A (TEM, SHV, CTX-M, KPC), C (AmpC, CMY) and D (the OXA enzymes) use a serine residue at the active site. Class B — NDM, VIM, IMP, and the L1 enzyme of Stenotrophomonas maltophilia — uses zinc.
+F: The whole of modern Gram-negative therapy turns on this distinction. Avibactam, relebactam and vaborbactam are designed against serine enzymes and have no activity against the metallo-enzymes, which is why a metallo-enzyme producer is treated with aztreonam-avibactam, where the monobactam itself escapes hydrolysis, or with cefiderocol.
+F: ## NDM as the worked example
+F: NDM-1 was first described in 2008, in a Klebsiella pneumoniae isolate from a patient who had received healthcare in New Delhi; the name records the geographical link of the index case.
+F: Several features make it formidable:
+F: - **Structure.** Unusually among β-lactamases, NDM is a lipoprotein anchored to the outer membrane rather than floating free in the periplasm. Anchoring stabilises the enzyme and helps it capture zinc when zinc is scarce — as it is inside the host, where the innate immune system actively sequesters metals.
+F: - **Vehicle.** blaNDM is frequently carried on IncX3 plasmids, with the insertion sequence ISAba125 upstream providing a promoter. A successful plasmid can move the gene between species on a single ward, which is an infection-control problem of a different shape from a clonal outbreak.
+F: - **Company.** blaNDM commonly travels with 16S ribosomal RNA methyltransferase genes such as rmtC and armA. These methylate the aminoglycoside binding site on the ribosome and abolish the activity of the entire class, plazomicin included. An NDM producer resistant to amikacin, gentamicin, tobramycin and plazomicin together is explained by one such gene, not by four separate events.
+F: - **Escape from the newer agents.** Four-amino-acid insertions in PBP3 (YRIN, YRIK), especially alongside CMY-type AmpC, reduce affinity for aztreonam, ceftazidime and cefiderocol at once, defeating both preferred options. These have been described in about 30% of NDM-producing E. coli in the mid-Atlantic United States.
+F: ## KPC: when resistance to one drug restores another
+F: KPC is a class A serine carbapenemase, usually carried on the transposon Tn4401, which took it into Klebsiella pneumoniae clonal group 258 and from there around the world. blaKPC-2 and blaKPC-3 predominate.
+F: Point mutations selected under ceftazidime-avibactam pressure — the D179Y substitution in KPC-31 is the familiar example — reduce avibactam binding while simultaneously weakening carbapenem hydrolysis. An isolate that becomes ceftazidime-avibactam-resistant during treatment may therefore have become meropenem-susceptible again. Repeating carbapenem susceptibility testing when ceftazidime-avibactam fails is worth doing for this reason. Resistance emerges in roughly 10% of KPC infections treated with ceftazidime-avibactam, against under 3% with imipenem-relebactam or meropenem-vaborbactam.
+F: ## OXA-48-like: the enzyme that hides
+F: OXA-48-like enzymes are class D, typically on IncL plasmids within Tn1999. They hydrolyse penicillins strongly, carbapenems only weakly, and spare the expanded-spectrum cephalosporins. The result is an isolate whose meropenem MIC may sit close to the susceptible range and whose cephalosporin results look unremarkable, so the enzyme is easily missed unless it is specifically sought. In practice most OXA-48 producers also carry an ESBL, which supplies the cephalosporin resistance and removes the theoretical advantage.
+F: ## The machinery of mobility
+F: - **Conjugative plasmids** carry genes between organisms, including across species, through a pilus.
+F: - **Insertion sequences** supply strong promoters. ISAba1 upstream of blaOXA-23 or of the chromosomal blaADC in Acinetobacter, and ISEcp1 upstream of blaCTX-M in Enterobacterales, can make a gene already present become clinically significant without any new gene being acquired.
+F: - **Transposons** move genes between plasmid and chromosome.
+F: - **Class 1 integrons** are capture platforms: an integrase (intI1) inserts gene cassettes at a common site so that several resistance determinants sit under one promoter. They typically carry blaVIM or blaIMP alongside sulphonamide (sul1) and quaternary-ammonium (qacEΔ1) determinants. Selection for any one maintains all the others, which is why disinfectant or sulphonamide use can sustain carbapenemase genes.
+F: - **Transformation.** Acinetobacter baumannii is naturally competent, taking up free DNA from its environment, which helps explain its appetite for new resistance genes.
+F: ## Clones as well as genes
+F: Gene mobility is only half the story. CTX-M is now the predominant ESBL family worldwide, and blaCTX-M-15 spread largely within particularly fit Escherichia coli clones, above all ST131. A successful clone carrying a mobile gene outcompetes its neighbours, so epidemiology must track both.
+F: ## Beyond the β-lactams
+F: - **mcr-1** encodes a phosphoethanolamine transferase that modifies lipid A so that polymyxins bind less well. Because it is plasmid-borne, colistin resistance can now move horizontally rather than arising only by chromosomal mutation.
+F: - **mecA and mecC**, within the staphylococcal cassette chromosome mec (SCCmec), encode altered penicillin-binding proteins in Staphylococcus aureus. mecC produces lower cefoxitin MICs and can be missed by methods calibrated to mecA.
+F: - **vanA**, usually on transposon Tn1546, gives inducible high-level resistance to both vancomycin and teicoplanin; **vanB** affects vancomycin while teicoplanin is often retained.
+F: ## Genotype against phenotype
+F: The two can disagree in both directions, and each disagreement has a different lesson.
+F: A gene detected but not expressed produces a resistant genotype with a susceptible phenotype — a blaKPC-positive, meropenem-susceptible isolate. This deserves caution rather than dismissal, because expression can be selected for during treatment.
+F: A resistant phenotype with no gene detected is the commoner situation and reflects β-lactamase hyperproduction with porin loss (OmpK35 and OmpK36 in Klebsiella, OmpC and OmpF in E. coli and Enterobacter, OprD in Pseudomonas). These are chromosomal changes with no transferable gene to find, which is why molecular panels are an adjunct and phenotypic susceptibility testing remains the foundation.
+F: ## Why the genetics matters at the bedside
+F: Naming the enzyme class selects the drug. It also predicts co-resistance: aminoglycosides with NDM, fluoroquinolones and TMP-SMX with CTX-M plasmids. And it changes infection control, because a mobile plasmid demands attention to the environment and to other species, not just to the index clone.
+
+@F w-amr-biofire
+F: ## What the test is
+F: The BioFire BCID2 panel is a sealed FilmArray pouch that performs nucleic acid extraction, nested multiplex PCR and melt-curve analysis in one cartridge. It gives qualitative results for 43 targets — 26 bacteria (15 Gram-negative, 11 Gram-positive), 7 yeasts and 10 antimicrobial resistance genes — in about an hour, with roughly two minutes of hands-on time.
+F: Its resistance targets are mecA/mecC with the SCCmec right extremity junction, vanA/vanB, mcr-1 for colistin, CTX-M for extended-spectrum β-lactamase production, and the carbapenemases IMP, KPC, NDM, OXA-48-like and VIM. The first-generation BCID panel carried only mecA, vanA/B and blaKPC; adding Gram-negative determinants and enterococcal species identification is what changed management.
+F: Two limits are structural. It runs on an already-positive blood culture, so it does not shorten the time for the bottle to flag. And it gives no minimum inhibitory concentrations.
+F: ## Interpreting this result
+F: NDM is a class B metallo-β-lactamase. Meropenem is being hydrolysed, so the child is currently on inactive therapy, and the serine β-lactamase inhibitors — avibactam, relebactam, vaborbactam — cannot rescue any β-lactam against it. The panel has delivered this information roughly 24 to 36 hours before conventional identification and susceptibility results would have arrived.
+F: ## Immediate action
+F: - **Change the antibiotic now.** Aztreonam-avibactam or cefiderocol, both preferred for metallo-enzyme-producing CRE; if aztreonam-avibactam is unavailable, ceftazidime-avibactam plus aztreonam, infused simultaneously through a Y-site.
+F: - **Keep the rest of the regimen rational.** Maintain Gram-positive cover according to the unit's febrile neutropenia protocol until the picture is complete, and do not narrow prematurely in a neutropenic child.
+F: - **Tell the laboratory what is suspected,** and request susceptibility testing that includes cefiderocol and aztreonam-avibactam, since these are not on every routine panel.
+F: - **Source control.** Examine the central line. A Gram-negative bacteraemia that fails to clear, or where the line is the probable source, is an indication for removal; this decision should not wait for a third set of cultures.
+F: - **Repeat blood cultures** to document clearance.
+F: - **Isolate and inform infection control.** blaNDM on an IncX3 plasmid can move between species on a ward, so contact precautions and screening of contacts matter as much as the individual prescription.
+F: - **Look back and look sideways.** Review cultures and susceptibilities from the previous 12 months, antibiotic exposure in the previous 3 months, and the local antibiogram. Check the aminoglycoside results specifically: 16S ribosomal RNA methyltransferases travel with blaNDM and abolish amikacin, gentamicin, tobramycin and plazomicin together.
+F: ## Caveats on this particular result
+F: - If the culture is polymicrobial, the panel reports organisms and resistance genes separately and cannot say which organism carries blaNDM.
+F: - About 10.6% of positive cultures in the BCID2 clinical study contained an organism the panel is not designed to detect, so the Gram stain and the culture are still read. Agreement for resistance determinants was 97.9% positive and 99.9% negative.
+F: - Gene detection is highly specific but says nothing about the level of expression, so susceptibility testing is still needed.
+F: - Some NDM-producing isolates carry four-amino-acid PBP3 insertions (YRIN, YRIK) that defeat both aztreonam-avibactam and cefiderocol. If the child does not respond, this possibility must be considered and an individualised combination discussed, using agents such as intravenous fosfomycin, polymyxin B or tigecycline.
+F: ## Strengths of syndromic panels in general
+F: Speed to a name is the whole point: broad empiric therapy can be narrowed or, as here, escalated about a day earlier than culture allows. The panels also have a high negative predictive value for the organisms on their lists, detect fastidious or slow-growing organisms that culture misses, and have been shown to shorten the time to appropriate therapy — but only when the result reaches someone who acts on it, which is why they are paired with antimicrobial stewardship review rather than used alone.
+F: ## Limits in general
+F: - A fixed target list, so a negative result excludes nothing that is not on the list.
+F: - No minimum inhibitory concentrations.
+F: - Difficulty assigning a resistance gene to an organism in a mixed sample.
+F: - Cost.
+F: - The temptation to treat a detection as a diagnosis: colonising Clostridioides difficile in a toddler on the gastrointestinal panel, chromosomally integrated HHV-6 (present in about 1% of people) on the meningitis/encephalitis panel, or an upper-airway coloniser at a low bacterial bin on the pneumonia panel.
+F: ## The other panels in brief
+F: - **Meningitis/Encephalitis:** 14 targets on cerebrospinal fluid — six bacteria (Escherichia coli K1, Haemophilus influenzae, Listeria monocytogenes, Neisseria meningitidis, Streptococcus agalactiae, Streptococcus pneumoniae), seven viruses (CMV, enterovirus, HSV-1, HSV-2, HHV-6, human parechovirus, VZV) and Cryptococcus neoformans/gattii. Overall sensitivity 94.2%, specificity 99.8%. It omits Mycobacterium tuberculosis, Epstein-Barr virus, Toxoplasma, arboviruses and HIV, so a negative panel cannot close the investigation of encephalitis in an immunocompromised child.
+F: - **Pneumonia and Pneumonia plus:** 33 and 34 targets on sputum, endotracheal aspirate or bronchoalveolar lavage, including 7 resistance genes. Bacterial targets are reported semi-quantitatively in bins of roughly 10⁴, 10⁵, 10⁶ or 10⁷ or more copies per millilitre, to help separate infection from colonisation; atypical bacteria and viruses are qualitative.
+F: - **Respiratory 2.1 plus:** 23 targets on a nasopharyngeal swab.
+F: - **Gastrointestinal:** 22 targets on stool.
+F: - **Joint Infection:** 39 targets on 0.2 mL of synovial fluid, including difficult-to-grow anaerobes.
+F: ## Conclusion
+F: The panel changed management within an hour of the bottle flagging, by naming an enzyme class rather than by replacing the laboratory. It is an adjunct to the Gram stain, culture, susceptibility testing, source control and infection control, and its value is realised only when a clinician acts on the result.
