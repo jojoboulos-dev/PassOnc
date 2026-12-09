@@ -1,0 +1,239 @@
+@C col-gen3 | Genetics 3: leukaemia genes
+D: The somatic genetics of acute lymphoblastic leukaemia, acute myeloid leukaemia and the myeloid neoplasms of childhood. Each card gives the locus with its chromosome map, the normal job of the gene, where the name came from, the rearrangement or mutation, how it causes leukaemia, what it does to risk, whether there is a drug, how it changes the phenotype at the flow cytometer, and how common it is.
+S: B-ALL: the favourable group
+@g ETV6::RUNX1 — t(12;21) | ETV6, RUNX1
+sum: The commonest recurrent fusion in childhood B-ALL, cryptic on karyotype, and the most favourable single lesion.
+fn: ETV6 is an ETS-family transcriptional repressor essential for bone marrow haematopoiesis after birth. RUNX1 binds DNA through its runt domain and partners CBFβ to form core binding factor, the master regulator of definitive haematopoiesis.
+hist: ETV6 was cloned in 1994 and named TEL, for translocation ETS leukaemia. RUNX1 is named for the Drosophila segmentation gene runt. The t(12;21) was found in 1994 and only by FISH: the exchanged segments are so similar in size and banding that routine karyotype misses it — which is why the commonest fusion in paediatric ALL was discovered after all the rarer ones.
+mut: A cryptic balanced t(12;21)(p13;q22) joining the ETV6 pointed (dimerisation) domain to almost the whole of RUNX1. Deletion of the second, normal ETV6 allele occurs in most cases as a secondary event.
+mech: The fusion keeps the RUNX1 DNA-binding domain but replaces its activation domain with the ETV6 pointed domain, which recruits the NCoR-mSin3-histone deacetylase co-repressor complex. RUNX1 target genes are therefore actively silenced instead of activated, and B-cell differentiation is blocked. The fusion arises in utero — it has been found in neonatal blood spots years before leukaemia — but needs a second hit, so it is a first hit with a long latency.
+prog: Favourable. Event-free survival above 90% on contemporary protocols, and relapses, when they occur, are often late and still salvageable. Favourable status is partly lost if end-induction measurable residual disease is high.
+tx: No targeted agent; the point of knowing it is de-escalation of treatment.
+phen: CD10-positive common B-ALL, often with aberrant CD13 or CD33 expression and characteristically weak or absent CD9 and CD20. Peak incidence 2 to 5 years.
+freq: About 25% of childhood B-ALL — the single commonest genetic subtype. Rare in infants and in adults.
+@g High hyperdiploidy — 51 to 65 chromosomes | 21q22.12
+sum: Not a mutation but a wholesale gain of chromosomes, and the other favourable group in childhood B-ALL.
+fn: No single gene. The gains are non-random: chromosomes X, 4, 6, 10, 14, 17, 18 and 21 are the ones typically duplicated, and 21 is often present in four copies.
+hist: Recognised in the 1970s as soon as chromosome counting became routine in leukaemia, and among the first cytogenetic findings ever used to assign risk.
+mut: Simultaneous gain of chromosomes in a single abnormal mitotic event rather than sequential accumulation, as shown by the identical allelic patterns of the gained chromosomes. Like ETV6-RUNX1, it can be demonstrated in neonatal blood spots.
+mech: Imperfectly understood. Gene dosage effects on chromosomes 21 (RUNX1) and 14, and increased sensitivity to apoptosis, are the leading explanations. Hyperdiploid blasts accumulate methotrexate polyglutamates more than other blasts, which is a plausible reason for their chemosensitivity.
+prog: Favourable, particularly the "triple trisomy" of chromosomes 4, 10 and 17 used by the Children's Oncology Group, which is the specific combination that carries the best outcome.
+tx: None targeted; the finding supports reduced-intensity therapy.
+phen: CD10-positive common B-ALL in children aged 2 to 10 with a low white cell count — the classic good-risk presentation. May be missed if the karyotype fails, so flow cytometric DNA index (above 1.16) or SNP array is used as a surrogate.
+freq: About 25 to 30% of childhood B-ALL.
+S: B-ALL: the adverse group
+@g BCR::ABL1 — the Philadelphia chromosome | BCR, ABL1
+sum: The first consistent chromosomal abnormality found in any human cancer, and the first to be treated with a designed drug.
+fn: ABL1 is a non-receptor tyrosine kinase involved in cytoskeletal signalling and the DNA damage response; it is tightly autoinhibited by its own N-terminal cap and SH3 domain. BCR is a widely expressed protein with a coiled-coil oligomerisation domain and a RhoGEF domain.
+hist: Peter Nowell and David Hungerford described the small chromosome in Philadelphia in 1960; Janet Rowley showed in 1973 that it was a translocation, not a deletion. ABL is named for the Abelson murine leukaemia virus, BCR for "breakpoint cluster region" — the short stretch of DNA where all the breaks occurred. Imatinib reached the clinic in 1998.
+mut: t(9;22)(q34;q11.2). The breakpoint in BCR decides the product: the minor breakpoint gives p190 (e1a2), typical of paediatric Ph-positive ALL; the major breakpoint gives p210 (b2a2 or b3a2), typical of chronic myeloid leukaemia.
+mech: The BCR coiled-coil domain forces the fusion protein to oligomerise, which triggers trans-autophosphorylation of the ABL1 kinase domain and removes its autoinhibition. The kinase is then constitutively active, driving RAS-MAPK, PI3K-AKT and STAT5.
+prog: Historically the worst subtype of childhood ALL; with tyrosine kinase inhibitors added to chemotherapy, event-free survival has risen from about 30% to around 70%, and transplantation in first remission is no longer automatic.
+tx: The paradigm of targeted therapy. Imatinib, then dasatinib (which crosses into the central nervous system better and is now preferred in paediatric protocols), nilotinib and ponatinib. The T315I gatekeeper mutation resists all but ponatinib and asciminib, which binds the myristoyl pocket rather than the ATP site.
+phen: CD10-positive B-ALL, frequently with CD25 expression and aberrant myeloid markers; often a high white cell count and older age.
+freq: About 3 to 5% of childhood ALL, rising with age to 25% in adults. Chronic myeloid leukaemia accounts for 2 to 3% of childhood leukaemia.
+@g KMT2A rearrangement — 11q23 | KMT2A, AFF1, MLLT3, MLLT1
+sum: More than 100 partner genes, one mechanism, and the defining lesion of infant leukaemia.
+fn: KMT2A (formerly MLL, mixed lineage leukaemia) is a histone methyltransferase that writes H3K4 methylation at the promoters of HOX genes, maintaining their expression during development. Normal haematopoiesis requires HOXA9 and MEIS1 to be switched off as cells mature.
+hist: Cloned in 1991 and named mixed lineage leukaemia because the rearranged leukaemias could show both lymphoid and myeloid features. Renamed KMT2A under the systematic lysine methyltransferase nomenclature. More than 100 fusion partners are now described, of which AFF1 (AF4), MLLT3 (AF9), MLLT1 (ENL) and MLLT10 (AF10) account for most.
+mut: Balanced translocations with the breakpoint cluster region of KMT2A. In infant ALL, t(4;11) KMT2A-AFF1 predominates; in AML, t(9;11) KMT2A-MLLT3. Partial tandem duplication of KMT2A occurs in some AML without a partner gene.
+mech: The fusion loses the KMT2A methyltransferase domain and gains the partner's capacity to recruit the super elongation complex and DOT1L, which writes H3K79 methylation. HOXA9 and MEIS1 are held permanently open, and the cell cannot differentiate. The fusion also depends on the menin-KMT2A interaction to find its targets — the basis of menin inhibitors.
+prog: Adverse in infants, where KMT2A-rearranged ALL in a child under 6 months with a high white cell count defines the worst Interfant risk group. In older children the adverse effect is less marked, and in AML it depends on the partner: t(9;11) is intermediate while t(6;11), t(10;11) and t(4;11) are adverse.
+tx: Menin inhibitors (revumenib, ziftomenib) block the menin-KMT2A interaction and produce remissions in relapsed KMT2A-rearranged leukaemia; revumenib is now approved for this indication. DOT1L inhibition was the earlier attempt and was less successful.
+phen: CD10-negative pro-B ALL with CD19, CD22 and characteristic CD15 and NG2 (chondroitin sulphate proteoglycan) expression — the NG2 marker is almost specific for KMT2A rearrangement. Hyperleucocytosis, central nervous system disease, hepatosplenomegaly and a high rate of lineage switch to AML under treatment.
+freq: About 80% of infant ALL under 1 year, 2% of childhood ALL overall, and 15 to 20% of paediatric AML.
+@g iAMP21 — intrachromosomal amplification of chromosome 21 | 21q22.12
+sum: A chromosome shattered and rebuilt around RUNX1, defining an adverse ALL subtype that needs intensive therapy.
+fn: The amplified region always contains RUNX1, which is used as the FISH probe, though RUNX1 itself is probably not the driver.
+hist: Recognised in 2003 when laboratories noticed extra RUNX1 signals on FISH in children without the expected translocation.
+mut: Five or more copies of RUNX1 on a single abnormal chromosome 21, defined by at least three extra copies on one chromosome. It arises by breakage-fusion-bridge cycles followed by chromothripsis, often beginning with a Robertsonian translocation rob(15;21) in predisposed individuals.
+mech: Not a simple dosage effect; the rearranged chromosome shows a complex pattern of amplification and deletion, and the driver is thought to be the combination of gains with deletion of the subtelomeric region.
+prog: Adverse on standard-risk therapy, with relapse rates above 30%, but outcome is restored to near normal when children are treated on high-risk arms. One of the clearest cases where simply knowing the genetics changes the outcome.
+tx: None targeted; the intervention is treatment intensification.
+phen: Older children (median around 9 to 10 years) with a low white cell count — a presentation that otherwise looks standard risk, which is exactly why it must be sought by FISH in every case.
+freq: About 2% of childhood B-ALL.
+@g Hypodiploidy — under 44 chromosomes | TP53
+sum: Chromosome loss rather than gain, and among the worst genetic findings in childhood ALL.
+fn: Two groups exist: near-haploid (24 to 31 chromosomes) and low hypodiploid (32 to 39). They are biologically distinct.
+hist: Described through the 1990s as cytogenetic series grew large enough to separate the subgroups.
+mut: Near-haploid cases carry RAS-pathway and IKZF3 alterations; low hypodiploid cases carry TP53 mutations — germline in about half — and IKZF2 and RB1 alterations. The hypodiploid clone often doubles itself, producing a masked hyperdiploid karyotype that can be mistaken for the favourable group.
+mech: Massive chromosome loss unmasks recessive mutations and destabilises the genome; in the low hypodiploid group, TP53 loss removes the apoptotic response to chemotherapy.
+prog: Very poor, with event-free survival around 30 to 50%, largely independent of measurable residual disease. Low hypodiploidy with germline TP53 is effectively Li-Fraumeni syndrome presenting as leukaemia.
+tx: None established. Transplantation in first remission is usual. Germline testing is mandatory in low hypodiploidy.
+phen: Nothing distinctive on flow cytometry. The crucial trap is the doubled clone: a DNA index near 2.0 with trisomies of unusual chromosomes should prompt SNP array to exclude masked hypodiploidy.
+freq: About 1 to 2% of childhood ALL; low hypodiploidy is commoner in older children.
+@g CRLF2 rearrangement and Ph-like ALL | CRLF2, P2RY8, IKZF1
+sum: A group of leukaemias with the gene expression profile of BCR-ABL1 but without the fusion, and a different kinase in each case.
+fn: CRLF2 encodes the thymic stromal lymphopoietin receptor alpha chain, which pairs with IL7RA and signals through JAK1 and JAK2 to STAT5. It sits in the pseudoautosomal region 1, present on both the X and Y chromosomes.
+hist: Ph-like (BCR-ABL1-like) ALL was defined in 2009 by two groups independently, from gene expression clustering rather than from cytogenetics — the first leukaemia subtype discovered by its transcriptome.
+mut: Two routes to CRLF2 overexpression: an interstitial deletion of the pseudoautosomal region fusing P2RY8 to CRLF2, or translocation of CRLF2 to the immunoglobulin heavy chain locus at 14q32. Half of CRLF2-rearranged cases also carry an activating JAK2 mutation. Other Ph-like cases carry ABL-class fusions (ABL1, ABL2, CSF1R, PDGFRB), EPOR rearrangement, or mutations in IL7R, FLT3 or SH2B3. IKZF1 deletion accompanies many and worsens outcome independently.
+mech: Either a cytokine receptor is massively overexpressed and signals without ligand, or a kinase is fused to a dimerisation partner. Everything converges on constitutive JAK-STAT or ABL-class kinase signalling.
+prog: Adverse, with high rates of persistent measurable residual disease and relapse. IKZF1 deletion adds further risk, and the IKZF1-plus profile (IKZF1 deletion with CDKN2A, CDKN2B, PAX5 or PAR1 deletion and without ERG deletion) identifies the worst subgroup.
+tx: The reason the category exists. ABL-class fusions respond to imatinib or dasatinib, with large retrospective gains; JAK-pathway cases are being treated with ruxolitinib in frontline trials. Identifying Ph-like ALL has therefore become a therapeutic imperative, not a classification exercise.
+phen: Often older children and adolescents, high white cell count, Hispanic ethnicity over-represented, and a strong association with Down syndrome, where more than half of ALL cases are CRLF2-rearranged.
+freq: About 15% of childhood B-ALL overall, rising to more than 25% in adolescents and young adults. CRLF2 rearrangement accounts for about half of Ph-like cases.
+@g TCF3::PBX1 and TCF3::HLF | TCF3, PBX1, HLF
+sum: Two translocations of the same gene with opposite reputations — one now treatable, one almost uniformly fatal.
+fn: TCF3 (E2A) is a basic helix-loop-helix transcription factor essential for B-cell commitment. PBX1 is a homeobox cofactor; HLF is a leucine-zipper hepatic transcription factor normally silent in lymphoid cells.
+hist: t(1;19) TCF3-PBX1 was characterised in 1990 and was one of the first translocations shown to create a chimeric transcription factor. TCF3-HLF from t(17;19) was described in 1992 and has remained one of the most resistant leukaemias known.
+mut: t(1;19)(q23;p13) fuses the TCF3 transactivation domain to the PBX1 homeodomain; t(17;19)(q22;p13) fuses the same TCF3 region to the HLF leucine zipper.
+mech: In both, the strong TCF3 activation domain is placed in front of a DNA-binding domain that lymphoid cells should not be using, converting it into a potent aberrant activator. TCF3-HLF additionally suppresses apoptosis through its effects on the pro-apoptotic machinery, which explains the chemoresistance.
+prog: TCF3-PBX1 was historically adverse but is now treated successfully with intensified therapy and has a particular tendency to central nervous system relapse. TCF3-HLF has an event-free survival under 20% and is an indication for transplantation and experimental therapy from the outset.
+tx: TCF3-HLF blasts are strikingly sensitive to venetoclax in preclinical work, and BCL2 inhibition combined with chemotherapy or immunotherapy is the current approach. Blinatumomab and CAR T cells are used as a bridge to transplant.
+phen: TCF3-PBX1 gives pre-B ALL with cytoplasmic mu heavy chain, CD19, CD10, strong CD9 and characteristically absent or partial CD20; often a high white count and commoner in children of African ancestry.
+freq: TCF3-PBX1 in about 5% of childhood B-ALL; TCF3-HLF in under 0.5%.
+@g DUX4, MEF2D, ZNF384 and PAX5 subtypes | DUX4, MEF2D, ZNF384, PAX5
+sum: The subtypes found when RNA sequencing was applied to the leukaemias that had no known lesion — now a substantial share of B-ALL.
+fn: DUX4 is a double homeobox gene normally expressed only in early embryo and testis; MEF2D and ZNF384 are transcription factors; PAX5 is the master regulator of B-cell identity.
+hist: All were defined between 2016 and 2019 by transcriptome sequencing of the "B-other" group — leukaemias negative for every known fusion.
+mut: DUX4 rearrangement inserts the gene into the IGH locus, driving its aberrant expression and causing secondary ERG deletion. MEF2D and ZNF384 each have several fusion partners. PAX5 subtypes include PAX5 fusions, intragenic amplification and the specific P80R missense mutation.
+mech: Each creates an aberrant transcription factor that redirects the B-cell differentiation programme. DUX4 expression in a lymphoid cell is entirely ectopic — a gene that should never be on.
+prog: DUX4-rearranged ALL, particularly with ERG deletion, is favourable despite often having detectable measurable residual disease early. MEF2D-rearranged is adverse. ZNF384-rearranged is intermediate. PAX5 P80R is intermediate; PAX5alt is adverse.
+tx: None targeted yet; the practical value is accurate risk assignment in children previously called "B-other".
+phen: ZNF384-rearranged ALL characteristically shows weak CD10 and aberrant myeloid markers CD13 and CD33, and may switch lineage to AML. MEF2D cases show a mature phenotype with cytoplasmic mu and CD10 negativity.
+freq: Together these account for roughly 15 to 20% of childhood B-ALL and most of what used to be unclassified.
+S: T-ALL
+@g NOTCH1 and FBXW7 | NOTCH1, FBXW7
+sum: The commonest mutations in T-ALL, and a rare example in which mutation of a major oncogene carries a favourable prognosis.
+fn: NOTCH1 is a transmembrane receptor. Ligand binding triggers cleavage by gamma-secretase, releasing the intracellular domain, which travels to the nucleus and activates transcription with RBPJ and MAML. Notch signalling specifies T-cell fate in the thymus. FBXW7 is the E3 ligase that degrades the released intracellular domain, along with MYC and cyclin E.
+hist: NOTCH1 was found in 1991 as the gene disrupted by the rare t(7;9) in T-ALL and named TAN1. Its true importance emerged in 2004, when Weng and Aster showed that more than half of T-ALL carry activating mutations without any translocation.
+mut: Heterodimerisation-domain mutations that make the receptor cleavable without ligand, and PEST-domain truncations that prevent degradation. FBXW7 mutations in the substrate-binding pocket have the same net effect from the other direction.
+mech: Constitutive Notch signalling drives MYC, the PI3K pathway and ribosomal biogenesis, blocking thymocyte maturation.
+prog: Favourable in most paediatric series — NOTCH1 or FBXW7 mutation without RAS or PTEN alteration defines a good-risk T-ALL group in several protocols.
+tx: Gamma-secretase inhibitors are mechanistically exact but caused severe secretory diarrhoea from goblet cell metaplasia, and have not entered practice. Interest has shifted to combining them with steroids, which both reduces the toxicity and restores sensitivity.
+phen: No distinctive immunophenotype; mutations occur across all T-ALL stages.
+freq: NOTCH1 mutated in 50 to 60% and FBXW7 in about 15% of paediatric T-ALL.
+@g TAL1, TLX1, TLX3 and LMO2 | TAL1, TLX1, TLX3, LMO2
+sum: Four transcription factors that define the major T-ALL subgroups by which one is switched on, each corresponding to a stage of thymocyte arrest.
+fn: TAL1 is a basic helix-loop-helix factor required for haematopoietic specification but normally silenced in T cells. TLX1 (HOX11) and TLX3 (HOX11L2) are homeobox factors. LMO2 is a LIM-domain adaptor that nucleates a transcription complex with TAL1 and GATA3.
+hist: TAL1 was cloned in 1989 from the t(1;14) of T-ALL and named T-cell acute leukaemia 1. LMO2 became famous for the wrong reason: insertional activation of LMO2 by the retroviral vector caused T-ALL in the first X-linked severe combined immunodeficiency gene therapy trials in 2002, a defining event in the history of gene therapy.
+mut: TAL1 is activated by the STIL-TAL1 interstitial deletion at 1p33 (invisible on karyotype), by translocation to the T-cell receptor loci, or by a somatic mutation creating a new MYB binding site in a small upstream enhancer — the first non-coding driver mutation described in cancer. TLX1 and TLX3 are activated by translocation to T-cell receptor loci.
+mech: Each factor, expressed in a thymocyte that should not express it, assembles an aberrant transcriptional complex and freezes maturation at a specific stage.
+prog: TLX1 is favourable; TAL1 is intermediate; TLX3 is adverse in some series. Early T-cell precursor ALL, which lacks all of these, is defined by its immunophenotype.
+tx: None targeted.
+phen: The subgroups map onto thymic stages: TLX1 and TLX3 to cortical T-ALL (CD1a-positive, CD4 and CD8 double positive), TAL1 to late cortical and mature. Early T-cell precursor ALL is CD1a-negative, CD8-negative, weak CD5, with stem or myeloid markers.
+freq: TAL1 activated in about 30%, TLX3 in 20%, TLX1 in 5 to 10% of paediatric T-ALL.
+S: AML: the core binding factor leukaemias
+@g RUNX1::RUNX1T1 — t(8;21) | RUNX1, RUNX1T1
+sum: The commonest translocation in paediatric AML and, with inv(16), one of the two core binding factor leukaemias that define the favourable group.
+fn: RUNX1 with CBFβ forms core binding factor, the master switch of definitive haematopoiesis. RUNX1T1 (ETO) is a nuclear co-repressor that recruits histone deacetylases.
+hist: Rowley described t(8;21) in 1973, the same year she characterised the Philadelphia translocation. RUNX1T1 was named ETO for "eight twenty-one", the chromosomes involved.
+mut: t(8;21)(q22;q22) fusing the RUNX1 runt domain to almost all of RUNX1T1.
+mech: The fusion retains RUNX1's DNA binding but replaces activation with the ETO repressor module, which recruits NCoR, SMRT and histone deacetylases. Core binding factor target genes are silenced and myeloid differentiation is blocked at the granulocytic stage. Secondary mutations in KIT, FLT3 or RAS supply the proliferative signal.
+prog: Favourable, with overall survival around 85 to 90%, provided high-dose cytarabine is given in consolidation. KIT mutation (exon 17 D816) worsens the outcome and is tested for routinely.
+tx: No fusion-directed drug; the favourable prognosis depends on cytarabine intensification. Gemtuzumab ozogamicin, the anti-CD33 antibody-drug conjugate, gives the greatest benefit in exactly this group.
+phen: AML with maturation (FAB M2), Auer rods, salmon-coloured cytoplasmic granules, and a very characteristic immunophenotype: CD34, CD13, CD33 with aberrant CD19 and CD56 — aberrant B-marker expression on myeloblasts should always prompt a FISH for t(8;21). Myeloid sarcoma is common.
+freq: About 12 to 15% of paediatric AML, more common in older children.
+@g CBFB::MYH11 — inv(16) | CBFB, MYH11
+sum: The other half of core binding factor, disrupted by an inversion that is easy to miss, with a diagnostic morphology.
+fn: CBFβ is the non-DNA-binding partner of RUNX1; it does not touch DNA itself but stabilises RUNX1 on it and protects it from degradation. MYH11 is smooth muscle myosin heavy chain.
+hist: Described in 1983 by Le Beau and colleagues as inv(16) associated with abnormal eosinophils, and cloned in 1993.
+mut: inv(16)(p13.1q22) or the equivalent t(16;16), fusing CBFB to the MYH11 coiled-coil tail.
+mech: The MYH11 tail causes the fusion to multimerise and to sequester RUNX1 in the cytoplasm or into inactive nuclear complexes with co-repressors, producing the same end result as t(8;21) — core binding factor target genes silenced, differentiation blocked.
+prog: Favourable, with high-dose cytarabine; KIT mutation again worsens it.
+tx: As for t(8;21): cytarabine intensification and gemtuzumab ozogamicin.
+phen: Acute myelomonocytic leukaemia with abnormal eosinophils (FAB M4Eo) — eosinophils with large basophilic granules on the marrow smear are the morphological signature. Flow shows two populations, granulocytic and monocytic, with CD2 aberrantly expressed. Beware: the inversion is intrachromosomal and is frequently missed on a suboptimal karyotype, so FISH or RT-PCR is mandatory in any monocytic AML.
+freq: About 7 to 10% of paediatric AML.
+@g PML::RARA — acute promyelocytic leukaemia | PML, RARA
+sum: The leukaemia that kills in the first week and cures thereafter, and the first disease in which understanding the mechanism produced a non-chemotherapy cure.
+fn: RARA is the retinoic acid receptor alpha, a nuclear hormone receptor that binds retinoic acid response elements with RXR; at physiological retinoic acid concentrations it releases co-repressors and activates genes driving granulocytic maturation. PML organises the nuclear body, a structure involved in apoptosis and senescence.
+hist: Hillestad described the clinical entity in 1957. Chinese investigators at Shanghai introduced all-trans retinoic acid in 1988 after laboratory work showed it differentiated the blasts; arsenic trioxide, long used in traditional Chinese medicine, was reintroduced in the 1990s. The fusion was cloned in 1990.
+mut: t(15;17)(q24;q21). Rare variants fuse RARA to ZBTB16 (PLZF), NPM1, NUMA1 or STAT5B; the ZBTB16 variant is retinoic-acid resistant.
+mech: The fusion binds retinoic acid response elements as a homodimer and recruits co-repressors with abnormally high affinity, so physiological retinoic acid cannot displace them and promyelocyte maturation is blocked. Pharmacological ATRA does displace them, releasing the differentiation block. Arsenic binds PML directly, causing the fusion protein to be degraded — so the two drugs attack opposite ends of the same molecule.
+prog: Excellent if the patient survives the presentation. Early death from haemorrhage, driven by disseminated intravascular coagulation and hyperfibrinolysis, is the dominant cause of failure and occurs before any genetic result is available.
+tx: ATRA plus arsenic trioxide cures most patients without conventional chemotherapy — the first and still the best example of molecularly targeted cure. ATRA must be started on clinical suspicion alone, before confirmation. Differentiation syndrome (fever, dyspnoea, pulmonary infiltrates, weight gain) is treated with dexamethasone and is a sign the drug is working.
+phen: Hypergranular promyelocytes with bundles of Auer rods (faggot cells), or the microgranular variant with bilobed nuclei and a high white cell count. Flow: CD33 bright and homogeneous, CD13 heterogeneous, HLA-DR negative, CD34 negative, CD117 variable, CD15 negative — an HLA-DR-negative, CD34-negative myeloid blast population is acute promyelocytic leukaemia until disproved.
+freq: About 5 to 10% of paediatric AML, higher in Hispanic and Latin American populations.
+S: AML: the adverse group
+@g NUP98 fusions | NUP98, NSD1, KDM5A
+sum: A nucleoporin fused to chromatin readers and writers, defining some of the worst paediatric AML.
+fn: NUP98 is a component of the nuclear pore complex; its N-terminal region is rich in phenylalanine-glycine repeats that form a phase-separating, gel-like meshwork.
+hist: NUP98-NSD1 was described in 2001 but recognised as a major paediatric AML subtype only in 2011, when it was found to be cryptic on karyotype and to explain much of the poor outcome in cytogenetically normal AML.
+mut: NUP98-NSD1 from a cryptic t(5;11)(q35;p15); NUP98-KDM5A from t(11;15)(p15;q35); and more than 30 other partners.
+mech: The phenylalanine-glycine repeats drive liquid-liquid phase separation, concentrating the fusion and its partner's chromatin-modifying activity into nuclear condensates at HOXA and HOXB loci. The result, as with KMT2A, is persistent HOXA9 and MEIS1 expression and a block in differentiation.
+prog: Adverse. NUP98-NSD1 usually co-occurs with FLT3-ITD and carries a very low remission rate and poor survival; transplantation in first remission is standard.
+tx: Menin inhibitors are active, because NUP98 fusions depend on the same menin-KMT2A axis as KMT2A rearrangements. This is one of the main reasons menin inhibition has broadened beyond KMT2A.
+phen: NUP98-NSD1 typically presents as cytogenetically normal AML with a high white cell count in older children. NUP98-KDM5A is associated with acute megakaryoblastic and erythroid leukaemia in young children.
+freq: NUP98-NSD1 in about 4 to 7% of paediatric AML, and in 15% of those with a normal karyotype.
+@g CBFA2T3::GLIS2 — infant megakaryoblastic AML | CBFA2T3, GLIS2
+sum: A cryptic inversion of chromosome 16 that defines the worst subtype of non-Down megakaryoblastic leukaemia in infants.
+fn: CBFA2T3 (ETO2) is a co-repressor of the ETO family; GLIS2 is a Krüppel-like zinc-finger transcription factor in the hedgehog-related GLI family, normally expressed in kidney.
+hist: Described in 2012 by two groups simultaneously, in infants with acute megakaryoblastic leukaemia and a normal karyotype — the inv(16)(p13.3q24.3) is entirely cryptic and needs RNA sequencing or targeted FISH.
+mut: inv(16)(p13.3q24.3) fusing CBFA2T3 to GLIS2.
+mech: The fusion drives a bone morphogenetic protein and hedgehog-related transcriptional programme, with very high expression of the surface marker CD56 and of the BMP2 pathway.
+prog: Very poor, with event-free survival around 20 to 30%, and little improvement from transplantation.
+tx: None established. The characteristic high expression of CD56 and of the folate receptor and mesothelin has made these tumours candidates for CAR T-cell and antibody-drug conjugate approaches.
+phen: Acute megakaryoblastic leukaemia in infants and young children without Down syndrome, with marrow fibrosis, a low blast count on aspirate because of the fibrosis, and strong CD56 expression alongside CD41 and CD61. The RAM phenotype — bright CD56, dim or absent CD45, CD38 and HLA-DR — is highly characteristic.
+freq: About 3% of paediatric AML but around 30% of non-Down acute megakaryoblastic leukaemia.
+@g FLT3 — internal tandem duplication and TKD mutation | FLT3
+sum: The commonest signalling mutation in AML, where the amount of mutant matters more than its presence.
+fn: FMS-like tyrosine kinase 3 is a class III receptor tyrosine kinase on haematopoietic progenitors. Its ligand drives proliferation and survival; a juxtamembrane domain folds over the kinase and keeps it autoinhibited until ligand binds.
+hist: Cloned in 1991 and named for its homology to FMS (the CSF1 receptor). Internal tandem duplications were described in 1996 by Nakao in Japan.
+mut: Internal tandem duplication of the juxtamembrane domain, varying from a few to hundreds of base pairs but always in frame; and point mutations in the tyrosine kinase domain, usually D835.
+mech: The duplication lengthens and disrupts the autoinhibitory juxtamembrane domain, releasing the kinase, which signals constitutively through STAT5, RAS-MAPK and PI3K. The tyrosine kinase domain mutations stabilise the active conformation instead.
+prog: The allelic ratio decides. A high mutant-to-wild-type ratio (above 0.4 to 0.5) is strongly adverse and an indication for transplantation; a low ratio, particularly with NPM1 mutation, is not. Tyrosine kinase domain mutations carry much less adverse weight than the duplication.
+tx: FLT3 inhibitors are now standard. Midostaurin, a first-generation multikinase inhibitor, improves survival when added to chemotherapy; gilteritinib and quizartinib are more selective second-generation agents, and sorafenib has been used in paediatric protocols. Resistance arises through tyrosine kinase domain mutations in patients treated with type II inhibitors.
+phen: High white cell count, cytogenetically normal AML or acute promyelocytic leukaemia (where FLT3-ITD is frequent and associated with the microgranular variant).
+freq: FLT3-ITD in about 12 to 15% of paediatric AML, rising with age; in more than 80% of NUP98-NSD1 cases.
+@g NPM1 — nucleophosmin mutation | NPM1
+sum: A mutation that works by moving a protein to the wrong part of the cell, and a favourable marker in otherwise normal-karyotype AML.
+fn: Nucleophosmin is an abundant nucleolar chaperone that shuttles between nucleolus and cytoplasm, carrying ribosomal proteins, and stabilises p14ARF in the nucleolus.
+hist: Falini and colleagues described cytoplasmic nucleophosmin in AML in 2005, having noticed that the protein was in the wrong compartment on immunohistochemistry before anyone knew why.
+mut: A four-base insertion in exon 12, most often type A (TCTG), in essentially every case.
+mech: The insertion destroys the nucleolar localisation signal and creates a new nuclear export signal, so the protein is dragged into the cytoplasm — and drags p14ARF and other partners with it. The leukaemic programme depends on the menin-KMT2A complex maintaining HOXA expression, the same axis as KMT2A fusions.
+prog: Favourable in the absence of a high FLT3-ITD allelic ratio. NPM1-mutated AML with low or absent FLT3-ITD usually does not require transplantation in first remission. It is also an excellent measurable residual disease marker by quantitative PCR.
+tx: Menin inhibitors are active in NPM1-mutant AML, and ziftomenib and revumenib have both shown responses — an unexpected convergence with KMT2A biology.
+phen: Cytogenetically normal AML with monocytic features, cup-shaped nuclear invaginations, and characteristically absent or very low CD34 expression with HLA-DR often retained.
+freq: About 8 to 10% of paediatric AML, rising to 30% in adults.
+@g Monosomy 7 and del(5q) | 21q22.12
+sum: Chromosome losses that unite childhood myelodysplasia, secondary leukaemia and several predisposition syndromes.
+fn: No single gene. Candidate tumour suppressors on 7q include EZH2, SAMD9 and SAMD9L (which explain the mechanism in germline cases), CUX1 and MLL3; on 5q, RPS14 and the microRNAs miR-145 and miR-146a.
+hist: Monosomy 7 has been recognised since the 1970s as the commonest cytogenetic abnormality of childhood myelodysplasia, and as a hallmark of therapy-related myeloid neoplasia after alkylating agents.
+mut: Loss of a whole chromosome 7 or of the long arm, 7q-; deletion of 5q.
+mech: Haploinsufficiency of several genes together rather than loss of one. In SAMD9 and SAMD9L disease, losing chromosome 7 is an adaptive escape from a growth-suppressive mutant allele — which is why monosomy 7 is so strongly linked to germline predisposition in children.
+prog: Adverse in AML and in myelodysplasia, and an indication for transplantation. In juvenile myelomonocytic leukaemia it is less dominant than the RAS-pathway genotype.
+tx: None targeted; transplantation.
+phen: Any child with monosomy 7 should be investigated for a germline cause — GATA2 deficiency accounts for about 70% of paediatric myelodysplasia with monosomy 7, and SAMD9 or SAMD9L for much of the rest.
+freq: Monosomy 7 or 7q- in about 25% of paediatric myelodysplasia and 5% of de novo paediatric AML.
+S: Down syndrome, JMML and the myeloproliferative neoplasms
+@g GATA1 — transient abnormal myelopoiesis and ML-DS | GATA1
+sum: A mutation that truncates a transcription factor rather than destroying it, producing a short isoform that causes leukaemia only in the presence of trisomy 21.
+fn: GATA1 is the master transcription factor of erythroid and megakaryocytic development, partnering FOG1 to drive maturation and silence proliferation genes.
+hist: Wechsler and Crispino described GATA1 mutations in Down syndrome leukaemia in 2002, explaining a clinical association known since the 1950s.
+mut: Truncating mutations in exon 2 which abolish the full-length protein but allow translation to restart at an internal site, producing a short isoform, GATA1s, that lacks the N-terminal activation domain.
+mech: GATA1s can still bind DNA and partner FOG1 but cannot activate a subset of targets. In a fetal liver progenitor already expanded by trisomy 21, this produces transient abnormal myelopoiesis. Additional mutations in cohesin genes (STAG2, RAD21), CTCF, EZH2 or signalling genes convert it into myeloid leukaemia of Down syndrome.
+prog: Transient abnormal myelopoiesis resolves spontaneously in most neonates, but about 20% progress to myeloid leukaemia within 4 years. Myeloid leukaemia of Down syndrome has an excellent outcome, above 85%, with reduced-intensity therapy.
+tx: Low-dose cytarabine for symptomatic transient abnormal myelopoiesis with hyperleucocytosis, liver failure or hydrops. Reduced-intensity AML therapy for the leukaemia — these blasts are unusually sensitive to cytarabine because of reduced cytidine deaminase and increased dosage of the chromosome 21 gene for cystathionine beta-synthase.
+phen: Transient abnormal myelopoiesis presents in the first days of life with circulating blasts, hepatosplenomegaly and sometimes liver fibrosis and hydrops. Myeloid leukaemia of Down syndrome is megakaryoblastic (CD41, CD42b, CD61 positive, CD34 often negative) and is typically preceded by months of myelodysplasia with thrombocytopenia.
+freq: Transient abnormal myelopoiesis occurs in about 10% of neonates with Down syndrome, with GATA1 mutations detectable by sensitive methods in up to 25%.
+@g JMML: the RAS pathway genes | PTPN11, NRAS, KRAS, NF1
+sum: One disease, five mutually exclusive genes, all in the same pathway — the cleanest example in paediatric oncology of a pathway disease.
+fn: All five genes relay or restrain signalling from the GM-CSF receptor through RAS to MAPK in myeloid progenitors.
+hist: The entity was unified in the 1990s from juvenile chronic myeloid leukaemia and the monosomy 7 syndrome; the RAS-pathway basis was established over the following decade and is now part of the diagnostic criteria.
+mut: Somatic PTPN11 (about 35%), NRAS or KRAS (about 20%), germline or somatic NF1 (about 10%), germline CBL with uniparental disomy (about 15%). The lesions are mutually exclusive, which is itself a diagnostic criterion.
+mech: All produce GM-CSF hypersensitivity: in the diagnostic colony assay, myeloid progenitors form colonies at concentrations of GM-CSF far below normal, and STAT5 is phosphorylated at low GM-CSF — a flow cytometric test now used diagnostically.
+prog: Depends on the genotype and on secondary changes. Worst with somatic PTPN11 and with additional mutations in SETBP1 or JAK3; germline CBL and Noonan-associated disease may regress spontaneously; monosomy 7 predicts progression. Age over 2 years, high fetal haemoglobin and low platelets predict poor outcome.
+tx: Allogeneic transplantation is the only curative treatment for the aggressive genotypes, with a relapse rate around 35%. Azacitidine is used as a bridge. MEK inhibition with trametinib is active and is being studied as pre-transplant therapy.
+phen: Infant or toddler with hepatosplenomegaly, monocytosis above 1×10⁹/L, blasts under 20%, raised fetal haemoglobin for age, and often a rash. Clinically it can mimic cytomegalovirus or Epstein-Barr virus infection, which must be excluded.
+freq: About 1 to 2% of childhood leukaemia; 1.2 cases per million children per year.
+@g JAK2, CALR and MPL — myeloproliferative neoplasms | JAK2, CALR, MPL
+sum: Three mutually exclusive genes, one signalling outcome, and a group of diseases that are common in adults and rare in children.
+fn: JAK2 is the kinase attached to the cytoplasmic tail of the erythropoietin, thrombopoietin and GM-CSF receptors. MPL is the thrombopoietin receptor. Calreticulin is normally a calcium-binding chaperone of the endoplasmic reticulum with no signalling role at all.
+hist: JAK2 V617F was found in 2005 by four groups within months of each other. CALR mutations were found in 2013 in the JAK2- and MPL-negative patients, and the mechanism — a chaperone turned receptor agonist — was entirely unexpected.
+mut: JAK2 V617F in the pseudokinase domain, or exon 12 mutations in polycythaemia vera; MPL W515 mutations; CALR exon 9 frameshifts (type 1, a 52-base deletion, and type 2, a 5-base insertion) which all generate the same novel positively charged C-terminal tail.
+mech: V617F disrupts the autoinhibitory pseudokinase domain so JAK2 signals without ligand. Mutant calreticulin binds the thrombopoietin receptor through its new tail and activates it directly — a chaperone converted into a rogue ligand.
+prog: In children, essential thrombocythaemia and polycythaemia vera are rare and many apparently clonal cases are in fact hereditary thrombocytosis or erythrocytosis, which must be excluded. Paediatric cases are more often triple-negative than adult ones.
+tx: Ruxolitinib (JAK1/2 inhibitor) for myelofibrosis and resistant polycythaemia vera; aspirin and venesection; hydroxycarbamide is avoided in children where possible.
+phen: Polycythaemia vera is almost always JAK2-mutated; essential thrombocythaemia is JAK2 in 50%, CALR in 25% and MPL in 5%; primary myelofibrosis is similar. CALR-mutant essential thrombocythaemia has higher platelet counts but fewer thrombotic events.
+freq: Myeloproliferative neoplasms are about 100 times rarer in children than adults; test for a germline cause in any child with apparent essential thrombocythaemia.
+S: Relapse and resistance
+@g NT5C2 and relapse mutations | NT5C2, CREBBP, PRPS1, TP53
+sum: The genes that appear at relapse and not at diagnosis — direct molecular evidence that treatment selects the clone that survives it.
+fn: NT5C2 is a cytosolic 5'-nucleotidase that dephosphorylates purine nucleotides; CREBBP is a histone acetyltransferase and transcriptional co-activator; PRPS1 catalyses the first step of purine synthesis.
+hist: NT5C2 relapse mutations were described in 2013 by two groups studying paired diagnosis and relapse samples — one of the first clear demonstrations in any cancer of a drug-resistance mutation selected in a patient.
+mut: Gain-of-function NT5C2 mutations (R367Q, R238W); loss-of-function CREBBP mutations in the histone acetyltransferase domain; PRPS1 mutations in the feedback-inhibition site; TP53 mutations.
+mech: Mutant NT5C2 dephosphorylates and inactivates thiopurine nucleotides, so 6-mercaptopurine is exported before it can be incorporated — direct thiopurine resistance. CREBBP mutations impair glucocorticoid receptor target gene activation, causing steroid resistance. Mutant PRPS1 escapes feedback inhibition, increasing purine synthesis and outcompeting the drug.
+prog: Their presence at relapse signals a resistant clone and, in the case of NT5C2, predicts early relapse specifically.
+tx: Recognising thiopurine resistance argues for immunotherapy or transplantation rather than re-intensified conventional chemotherapy.
+phen: Not a phenotype but a principle: relapse ALL must be re-sequenced, because its biology is not the biology of diagnosis. Most relapse clones are present as minor subclones at diagnosis and are selected, not created, by treatment.
+freq: NT5C2 mutations in about 20% of early relapse ALL; CREBBP in about 20% of relapsed hyperdiploid ALL.

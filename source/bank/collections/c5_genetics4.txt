@@ -1,0 +1,115 @@
+@C col-gen4 | Genetics 4: lymphoma and histiocytosis genes
+D: The genetics of paediatric lymphoma and of the histiocytic disorders. A different pattern from leukaemia: in mature B-cell lymphoma the characteristic event moves an immunoglobulin enhancer next to an intact oncogene rather than creating a fusion protein, while the histiocytoses turned out to be clonal MAPK-pathway neoplasms rather than immune diseases.
+S: Mature B-cell lymphoma
+@g MYC — t(8;14) and Burkitt lymphoma | MYC
+sum: The archetype of enhancer hijacking: the gene itself is normal, but it is placed next to the most powerful enhancer in a B cell.
+fn: MYC is a basic helix-loop-helix leucine-zipper transcription factor that dimerises with MAX and binds E-box motifs. It is a global amplifier of transcription, raising output at essentially all active genes, and it drives ribosome biogenesis, glycolysis and cell-cycle entry. Normal expression is brief and tightly controlled.
+hist: Denis Burkitt described the jaw tumour in Ugandan children in 1958. The t(8;14) was identified by Zech in 1976, and MYC was mapped to the breakpoint in 1982 — the first demonstration that a translocation could activate a cellular oncogene. The name comes from the v-myc oncogene of avian myelocytomatosis virus.
+mut: t(8;14)(q24;q32) in about 80%, placing MYC next to the immunoglobulin heavy chain enhancer; the variants t(2;8) with the kappa light chain locus and t(8;22) with lambda account for the rest. The MYC coding sequence is usually intact, though mutations in the transactivation domain that stabilise the protein are common.
+mech: The immunoglobulin enhancer drives constitutive, high-level MYC transcription in a cell designed to express antibody at maximal rates. The breaks arise from mistargeted activation-induced cytidine deaminase activity during somatic hypermutation in the germinal centre — the lymphoma is an accident of normal B-cell biology. Burkitt lymphoma also requires a second hit, usually TCF3 or ID3 mutation sustaining tonic B-cell receptor signalling, and in many cases Epstein-Barr virus.
+prog: Burkitt lymphoma in children is highly curable, above 90% in limited stage and around 80% in advanced disease, with short intensive regimens. The danger is tumour lysis syndrome, not chemoresistance.
+tx: Rituximab added to chemotherapy improved survival significantly. No MYC-directed drug exists, despite decades of effort — MYC remains the classic "undruggable" target because it is a protein-protein interaction without a pocket.
+phen: Medium-sized blasts with basophilic vacuolated cytoplasm and a starry-sky appearance from tingible body macrophages; Ki-67 approaching 100%. Immunophenotype CD20, CD10, BCL6 positive and BCL2 negative — BCL2 positivity should prompt a search for a double-hit lymphoma. Endemic form presents with jaw and orbital masses and is almost always EBV-positive; sporadic form presents with abdominal disease, typically ileocaecal.
+freq: Burkitt and Burkitt-like lymphoma account for about 40% of childhood non-Hodgkin lymphoma.
+@g BCL2 — t(14;18) and the apoptotic threshold | BCL2
+sum: The first oncogene that worked by preventing death rather than driving division — a conceptual turning point in cancer biology.
+fn: BCL2 sits in the outer mitochondrial membrane and blocks apoptosis by sequestering the pro-apoptotic effectors BAX and BAK. It is normally expressed in long-lived memory B cells and switched off in germinal centre B cells, which must be able to die if their receptor is useless.
+hist: Cloned in 1984 from the t(14;18) of follicular lymphoma and named B-cell lymphoma 2. Vaux, Cory and Adams showed in 1988 that it immortalised cells without increasing proliferation — the discovery that apoptosis failure is a route to cancer.
+mut: t(14;18)(q32;q21) juxtaposing BCL2 with the immunoglobulin heavy chain enhancer.
+mech: Constitutive BCL2 expression keeps germinal centre B cells alive when they should be deleted, allowing further mutations to accumulate.
+prog: Follicular lymphoma is largely an adult disease; paediatric-type follicular lymphoma is a distinct entity that is BCL2-negative, lacks t(14;18), is usually localised in the head and neck of boys, and has an excellent outcome with minimal treatment. The distinction matters enormously, because the adult disease is incurable and the paediatric one is almost always cured by excision alone.
+tx: Venetoclax, a BH3 mimetic, binds the BCL2 groove and displaces the pro-apoptotic partners — a drug designed directly from the structural mechanism. It is active in paediatric relapsed ALL and AML and in TCF3-HLF leukaemia.
+phen: In lymphoma, BCL2 immunohistochemistry distinguishes follicular lymphoma from reactive follicular hyperplasia, where germinal centres are BCL2-negative. Co-occurrence of MYC and BCL2 rearrangement defines high-grade B-cell lymphoma with double hit — rare in children and aggressive.
+freq: t(14;18) in 85% of adult follicular lymphoma; rare in paediatric lymphoma, and its absence is a defining feature of paediatric-type follicular lymphoma.
+@g ALK — NPM1::ALK and anaplastic large cell lymphoma | ALK, NPM1
+sum: The fusion that named the kinase, and the paediatric lymphoma most clearly defined by a single genetic event.
+fn: ALK is a receptor tyrosine kinase expressed transiently in the developing nervous system and silent in normal lymphocytes. NPM1 (nucleophosmin) is an abundant nucleolar shuttling protein with a strong oligomerisation domain and an active promoter.
+hist: The t(2;5) was described in anaplastic large cell lymphoma in 1989, and the fusion cloned by Morris and Look in 1994. The kinase was named anaplastic lymphoma kinase after the disease in which it was found — only later did it emerge as a driver in neuroblastoma and lung cancer.
+mut: t(2;5)(p23;q35) creating NPM1-ALK in about 80% of ALK-positive cases; variant partners include TPM3, ATIC, CLTC and TFG.
+mech: The NPM1 promoter drives expression in a lymphoid cell that should have none, and the NPM1 oligomerisation domain forces the ALK kinase domains together, causing constitutive trans-autophosphorylation and activation of STAT3, RAS-MAPK and PI3K. Because NPM1 shuttles to the nucleolus, the fusion gives the characteristic combined nuclear and cytoplasmic ALK staining — the pattern that identifies the t(2;5) partner on immunohistochemistry alone.
+prog: Paediatric ALK-positive anaplastic large cell lymphoma has an event-free survival around 70% with a high rate of relapse that remains salvageable. Risk factors are mediastinal, visceral and skin involvement; minimal disseminated disease detected by NPM1-ALK PCR in blood or marrow at diagnosis, and a low anti-ALK antibody titre, are powerful independent predictors.
+tx: Crizotinib produces high response rates in relapsed disease and is being incorporated into frontline trials; brentuximab vedotin targets the uniformly expressed CD30. ALK-positive disease is one of the few paediatric lymphomas with two distinct targeted options.
+phen: Large pleomorphic cells with horseshoe or kidney-shaped nuclei (hallmark cells), strong uniform CD30, EMA positivity, frequent loss of T-cell markers (the "null" phenotype) though clonal T-cell receptor rearrangement is present. The small-cell and lymphohistiocytic variants are associated with worse outcome. Fever and B symptoms are prominent and may mimic infection or haemophagocytic lymphohistiocytosis.
+freq: Anaplastic large cell lymphoma is 10 to 15% of childhood non-Hodgkin lymphoma; about 90% of paediatric cases are ALK-positive.
+@g DUSP22 and TP63 — ALK-negative ALCL | DUSP22, TP63
+sum: Two rearrangements that split ALK-negative anaplastic large cell lymphoma into a good-prognosis and a dismal group.
+fn: DUSP22 is a dual-specificity phosphatase that dephosphorylates ERK and restrains T-cell receptor signalling. TP63 is a p53-family transcription factor controlling epithelial development.
+hist: The DUSP22 rearrangement at 6p25.3 was described in 2011, and TP63 rearrangement shortly afterwards, in the attempt to make sense of the heterogeneous ALK-negative group.
+mut: Rearrangement of DUSP22-IRF4 at 6p25.3, or TP63 rearrangement at 3q28 producing a dominant-negative N-terminally truncated protein.
+mech: DUSP22 rearrangement silences the phosphatase and produces a distinct immunogenic phenotype; TP63 fusions act as dominant negatives over both TP63 and TP53.
+prog: In adults, DUSP22-rearranged disease has a 5-year survival around 90%, comparable with ALK-positive disease, while TP63-rearranged disease is around 17%. The paediatric data are smaller but the direction is the same.
+tx: Brentuximab vedotin for the CD30-positive disease; no rearrangement-specific therapy.
+phen: DUSP22-rearranged cases are often CD30-positive with less cytotoxic marker expression and a monomorphic appearance. Breast implant-associated anaplastic large cell lymphoma is a separate ALK-negative entity not seen in children.
+freq: Among ALK-negative cases, DUSP22 rearrangement in about 30% and TP63 in about 8%.
+@g CD274 and PDCD1LG2 — 9p24.1 in Hodgkin lymphoma | CD274, PDCD1LG2
+sum: The genetic reason that classic Hodgkin lymphoma is the tumour most sensitive to checkpoint blockade.
+fn: CD274 (PD-L1) and PDCD1LG2 (PD-L2) are ligands for the inhibitory receptor PD-1 on T cells. Engaging PD-1 switches the T cell off — a normal mechanism preventing autoimmunity.
+hist: Copy number gain at 9p24.1 in Hodgkin lymphoma was described in 2010, and the therapeutic consequence demonstrated in 2015 when nivolumab produced response rates approaching 90% in relapsed disease.
+mut: Copy gain or amplification of 9p24.1, which contains CD274, PDCD1LG2 and JAK2 together.
+mech: The amplified region increases PD-L1 and PD-L2 directly, and the extra JAK2 copy further raises their transcription through JAK-STAT — a double mechanism from one event. Reed-Sternberg cells, which are a tiny minority of the tumour mass, therefore survive inside an enormous reactive infiltrate by switching off the T cells around them.
+prog: Paediatric Hodgkin lymphoma already has survival above 95%; the genetics matter mainly for relapsed disease and for reducing the long-term toxicity of radiotherapy.
+tx: Nivolumab and pembrolizumab are highly active in relapsed and refractory disease and are moving into frontline risk-adapted trials. Brentuximab vedotin targets the uniform CD30 expression.
+phen: Reed-Sternberg cells make up under 1% of the tumour; the rest is a reactive infiltrate of T cells, eosinophils and plasma cells. CD30 and CD15 positive, PAX5 weak, CD45 negative, CD20 usually negative — nearly the inverse of a normal B cell, because the Reed-Sternberg cell has lost its B-cell transcriptional programme despite being of germinal centre B-cell origin.
+freq: 9p24.1 alterations are found in almost all cases of classic Hodgkin lymphoma by sensitive methods.
+@g MYD88 and EBV-driven lymphoproliferation | MYD88
+sum: The genetics of lymphoma after transplantation and in immunodeficiency, where the virus does much of the work the mutations would otherwise do.
+fn: MYD88 is the adaptor that transmits signals from Toll-like receptors and the interleukin-1 receptor to NF-κB.
+hist: The MYD88 L265P mutation was described in 2011 in Waldenström macroglobulinaemia and activated B-cell diffuse large B-cell lymphoma. Epstein-Barr virus was discovered in 1964 by Epstein, Achong and Barr in Burkitt lymphoma cells — the first human tumour virus.
+mut: MYD88 L265P in a minority of paediatric diffuse large B-cell lymphoma; in post-transplant lymphoproliferative disorder the key event is usually not a mutation at all but unchecked Epstein-Barr virus latency III expression in the absence of T-cell surveillance.
+mech: L265P makes MYD88 self-assemble and activate NF-κB without any receptor signal. Epstein-Barr virus achieves a similar end with its own proteins: LMP1 mimics a constitutively active CD40 receptor, and LMP2A mimics a constitutively signalling B-cell receptor — the virus supplies the oncogenic signalling that a mutation would otherwise have to provide.
+prog: Post-transplant lymphoproliferative disorder responds in many cases to reduction of immunosuppression alone; monomorphic disease needs rituximab with or without chemotherapy.
+tx: Reduction of immunosuppression, rituximab, EBV-specific cytotoxic T lymphocytes (now available as off-the-shelf third-party products), and chemotherapy for refractory disease. Serial EBV viral load monitoring after transplant allows pre-emptive intervention.
+phen: A spectrum from infectious-mononucleosis-like polymorphic proliferation to monomorphic diffuse large B-cell lymphoma. EBER in situ hybridisation is the diagnostic test and should be performed on any lymphoid proliferation in an immunocompromised child.
+freq: Post-transplant lymphoproliferative disorder affects 1 to 2% of solid organ transplant recipients and up to 10% after intestinal or heart-lung transplantation; the risk is highest in EBV-naive recipients of an EBV-positive graft.
+S: T-cell and NK lymphoma
+@g STAT3 and STAT5B — T and NK neoplasms | STAT3, STAT5B
+sum: Activating mutations in the transcription factors themselves rather than in the kinases above them.
+fn: STAT3 and STAT5B are latent cytoplasmic transcription factors; JAK phosphorylation causes them to dimerise through their SH2 domains and enter the nucleus.
+hist: STAT3 mutations in large granular lymphocytic leukaemia were described in 2012, and STAT5B mutations in aggressive NK and T-cell neoplasms soon afterwards.
+mut: Missense mutations in the SH2 domain (STAT3 Y640F, D661Y; STAT5B N642H) that stabilise the active dimer.
+mech: The mutant protein dimerises without upstream signal and drives transcription continuously, so the cell no longer needs cytokine support.
+prog: STAT5B N642H is consistently associated with aggressive disease and poor outcome in T-cell lymphoma, hepatosplenic T-cell lymphoma and NK-cell neoplasms.
+tx: JAK inhibitors are logically upstream of the lesion and only partially effective; direct STAT inhibitors remain experimental.
+phen: Hepatosplenic T-cell lymphoma, a rare and aggressive disease of adolescents often arising after prolonged immunosuppression for inflammatory bowel disease, with sinusoidal infiltration of liver, spleen and marrow, a gamma-delta T-cell phenotype and isochromosome 7q.
+freq: Rare in children but important because the clinical settings — post-transplant, post-thiopurine, chronic EBV — are ones paediatric oncologists encounter.
+S: Histiocytic disorders
+@g BRAF V600E — Langerhans cell histiocytosis | BRAF
+sum: The mutation that converted Langerhans cell histiocytosis from a presumed immune disorder into a myeloid neoplasm.
+fn: BRAF is a serine-threonine kinase in the RAS-RAF-MEK-ERK cascade, relaying signals from RAS to MEK.
+hist: Badalian-Very and colleagues found BRAF V600E in 57% of Langerhans cell histiocytosis lesions in 2010 — the finding that ended a century of argument about whether the disease was reactive or neoplastic. The V600E substitution had been described in melanoma in 2002.
+mut: A single T to A transversion at nucleotide 1799 giving valine to glutamate at codon 600. Other cases carry BRAF deletions, MAP2K1 mutations, ARAF or other MAPK lesions — more than 80% of cases have a MAPK pathway mutation of some kind.
+mech: The substitution mimics the phosphorylation that normally activates BRAF, so the kinase signals as a monomer without RAS input. The cell of origin is a myeloid dendritic precursor, and the stage at which the mutation occurs determines the extent of disease: a mutation in a marrow stem cell gives multisystem risk-organ disease, while one in a tissue-restricted precursor gives single-system bone disease.
+prog: BRAF V600E is associated with risk-organ involvement, resistance to first-line vinblastine and prednisolone, a higher rate of reactivation, and a higher risk of neurodegenerative disease. Circulating cell-free BRAF V600E in plasma is a measurable disease marker.
+tx: BRAF inhibitors (vemurafenib, dabrafenib) produce rapid and dramatic responses in refractory risk-organ disease, but relapse almost always follows withdrawal, so the duration of treatment is unresolved. MEK inhibitors (trametinib, cobimetinib) cover the non-BRAF MAPK mutations.
+phen: Langerhans cells with grooved coffee-bean nuclei; CD1a and langerin (CD207) positive with S100; Birbeck granules on electron microscopy. The clinical spectrum runs from a solitary bone lesion to multisystem disease with liver, spleen and marrow involvement, plus diabetes insipidus from pituitary stalk infiltration and a late neurodegenerative syndrome of the cerebellum and brainstem.
+freq: BRAF V600E in about 50 to 60% of paediatric Langerhans cell histiocytosis; MAP2K1 in a further 25%.
+@g MAP2K1 and ARAF — the non-BRAF histiocytoses | MAP2K1, ARAF
+sum: The other MAPK lesions, which matter because they do not respond to BRAF inhibitors.
+fn: MAP2K1 encodes MEK1, immediately downstream of BRAF; ARAF is a RAF-family kinase.
+hist: MAP2K1 mutations in BRAF-wild-type Langerhans cell histiocytosis and Erdheim-Chester disease were described in 2014.
+mut: In-frame deletions and missense mutations in the negative regulatory region of MEK1; ARAF missense mutations.
+mech: Activation of the pathway below BRAF. Because BRAF inhibitors act above MEK, and in RAS-active cells can paradoxically activate the pathway, they are ineffective or harmful here — the reason genotyping before targeted therapy matters.
+prog: Similar to BRAF-mutant disease.
+tx: MEK inhibitors. Trametinib and cobimetinib are active across the histiocytoses regardless of which MAPK gene is mutated, which has made MEK inhibition the pragmatic choice when sequencing is unavailable.
+phen: Indistinguishable clinically from BRAF-mutant disease; MAP2K1 is over-represented in single-system and in pulmonary disease.
+freq: MAP2K1 in about 25% of BRAF-wild-type Langerhans cell histiocytosis.
+@g HLH genes — perforin and the degranulation pathway | PRF1, UNC13D, STX11, STXBP2
+sum: Four genes in one pathway, all needed to deliver a lethal hit to a target cell, and all causing the same clinical syndrome when they fail.
+fn: Cytotoxic T cells and NK cells kill by releasing granules containing perforin and granzymes. PRF1 encodes perforin, which punches the pore; UNC13D (Munc13-4), STX11 (syntaxin-11) and STXBP2 (Munc18-2) are the machinery that docks and fuses the granule with the membrane.
+hist: Familial haemophagocytic lymphohistiocytosis was described by Farquhar and Claireaux in 1952. PRF1 mutations were identified in 1999, and the degranulation genes over the following decade, establishing that the disease is a failure of cytotoxicity.
+mut: Biallelic loss-of-function mutations in any of the four genes; also the related immunodeficiencies with partial albinism — RAB27A in Griscelli syndrome type 2, LYST in Chédiak-Higashi syndrome, AP3B1 in Hermansky-Pudlak type 2 — and the X-linked genes SH2D1A and XIAP.
+mech: The cytotoxic cell engages its target but cannot kill it. The immunological synapse persists, antigen is never cleared, and the T cell keeps secreting interferon gamma, which drives macrophage activation, haemophagocytosis and the cytokine storm. The disease is therefore not too little immune response but a response that cannot terminate.
+prog: Untreated familial haemophagocytic lymphohistiocytosis is fatal within months. With HLH-2004-type therapy and transplantation, survival is around 60 to 70%; central nervous system involvement at diagnosis is the strongest adverse factor.
+tx: Dexamethasone, etoposide and ciclosporin, then allogeneic transplantation with reduced-intensity conditioning. Emapalumab, an anti-interferon-gamma antibody, is licensed for refractory disease and is mechanism-directed. Anakinra is used in secondary and macrophage activation syndrome forms.
+phen: Fever, splenomegaly, cytopenias in two or more lineages, hypertriglyceridaemia or hypofibrinogenaemia, ferritin above 500 and usually far higher, raised soluble CD25, low or absent NK activity, and haemophagocytosis on marrow examination. Flow cytometric perforin and CD107a degranulation assays give a rapid functional screen and should be sent before genetics. Hypofibrinogenaemia with a very high ferritin in a febrile child is the pattern to recognise.
+freq: About 1 in 50,000 births; higher with consanguinity. Secondary haemophagocytic lymphohistiocytosis triggered by EBV, malignancy or rheumatic disease is much more common than the familial form.
+@g KRAS and ALK — juvenile xanthogranuloma and Rosai-Dorfman | KRAS, ALK
+sum: The non-Langerhans histiocytoses, which have proved to be clonal neoplasms too.
+fn: KRAS is a RAS-family GTPase; ALK is a receptor tyrosine kinase.
+hist: Clonal MAPK mutations were found in Rosai-Dorfman disease and juvenile xanthogranuloma from about 2016, extending the lesson learned in Langerhans cell histiocytosis to the whole histiocytic family.
+mut: KRAS, NRAS, MAP2K1 and ARAF mutations in Rosai-Dorfman disease; ALK translocations define a distinct subset of histiocytosis with neurological involvement.
+mech: MAPK activation in a monocyte-macrophage precursor.
+prog: Most juvenile xanthogranuloma regresses spontaneously; systemic Rosai-Dorfman disease and ALK-positive histiocytosis can be aggressive.
+tx: MEK inhibition for MAPK-mutant disease; ALK inhibitors for ALK-translocated histiocytosis, which can produce complete responses.
+phen: Juvenile xanthogranuloma — yellow cutaneous nodules in infancy, factor XIIIa positive, CD68 positive, CD1a negative (distinguishing it from Langerhans cell histiocytosis); an association with neurofibromatosis type 1 and juvenile myelomonocytic leukaemia. Rosai-Dorfman — massive painless cervical lymphadenopathy with S100-positive, CD1a-negative histiocytes showing emperipolesis, intact lymphocytes within the histiocyte cytoplasm.
+freq: Both uncommon; the genetic findings matter because they offer treatment for the rare aggressive cases.

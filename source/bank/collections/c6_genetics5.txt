@@ -1,0 +1,251 @@
+@C col-gen5 | Genetics 5: solid and CNS tumour genes
+D: The genetics of the extracranial solid tumours and the brain tumours of childhood. Two patterns dominate: the sarcomas are defined by fusions that create aberrant transcription factors, and the embryonal and central nervous system tumours by amplifications, chromatin lesions and developmental pathway mutations. Molecular classification has now replaced the microscope as the final word in several of these diseases.
+S: Neuroblastoma
+@g MYCN — amplification in neuroblastoma | MYCN
+sum: The first oncogene amplification shown to predict outcome in any human cancer, and still the single most important biomarker in neuroblastoma.
+fn: MYCN is a basic helix-loop-helix leucine-zipper transcription factor, the neural counterpart of MYC. It is expressed in the developing neural crest and forebrain and is switched off as cells differentiate. Like MYC, it amplifies transcription globally and drives ribosome biogenesis and cell-cycle entry.
+hist: Discovered in 1983 by Schwab, Bishop and colleagues as an amplified MYC-related sequence in neuroblastoma cell lines, hence N-myc for neuroblastoma. Brodeur showed in 1984 that amplification predicted rapid progression — the first prognostic oncogene in clinical oncology.
+mut: Amplification to tens or hundreds of copies, present either as double minutes (small paired extrachromosomal circles) or as a homogeneously staining region integrated into a chromosome. The coding sequence is normal; it is pure dosage. Defined as more than four-fold increase relative to the chromosome 2 reference by FISH.
+mech: Massive MYCN protein drives proliferation, blocks neural differentiation, suppresses the immune response by reducing MHC class I, and creates dependence on glutamine metabolism and on the aurora kinase A that stabilises the protein.
+prog: The dominant adverse factor. MYCN amplification places almost every patient in the high-risk group irrespective of stage or age — the one exception being some completely resected localised L1 tumours. It is also associated with 1p36 deletion and 17q gain.
+tx: MYCN itself is undruggable. The indirect approaches are aurora kinase A inhibition (which destabilises MYCN), BET bromodomain inhibition (which lowers its transcription), and ODC1 inhibition with difluoromethylornithine, which targets a MYCN target gene and is used in maintenance. Anti-GD2 immunotherapy with dinutuximab is the practical advance that transformed high-risk outcome, though it is not MYCN-directed.
+phen: Undifferentiated or poorly differentiated histology, rapid progression, bone and marrow metastasis, and presentation between 1 and 5 years. MYCN-amplified tumours are rarely the stage MS pattern of infancy.
+freq: About 20% of all neuroblastoma and 40 to 50% of high-risk disease.
+@g 1p36 deletion, 11q deletion and 17q gain | 1p36.32, 17q21.31
+sum: Three segmental chromosomal changes that carry prognostic weight independent of MYCN, and divide high-risk neuroblastoma into two biological routes.
+fn: The 1p36 region contains candidate suppressors including CHD5, KIF1B and CASZ1; the 11q region contains ATM and CADM1; 17q gain increases dosage of BIRC5 (survivin) and NME1.
+hist: 1p deletion was described in the 1980s; the distinct significance of 11q loss emerged in the 1990s and it was incorporated into the International Neuroblastoma Risk Group classification in 2009.
+mut: Segmental chromosomal aberrations — unbalanced loss of 1p36 or 11q and gain of 17q — as opposed to whole-chromosome gains, which carry a good prognosis.
+mech: Two distinct routes to high-risk disease. One is MYCN amplification with 1p36 deletion and 17q gain, in younger children with rapid progression. The other is 11q deletion without MYCN amplification, in older children with a more indolent course that nevertheless relapses. ATM loss within the 11q region is thought to generate the chromosomal instability.
+prog: Any segmental aberration predicts relapse; whole-chromosome aneuploidy alone (hyperdiploidy) predicts an excellent outcome, particularly in infants. 11q deletion is an International Neuroblastoma Risk Group criterion that upgrades risk in the absence of MYCN amplification.
+tx: None targeted.
+phen: The 11q-deleted group is older at diagnosis, has more segmental changes overall and a longer time to relapse — the "slow high-risk" phenotype.
+freq: 1p36 deletion in 25 to 35%, 11q deletion in about 20%, 17q gain in 50 to 70% of neuroblastoma.
+@g TERT and ATRX — telomere maintenance in neuroblastoma | TERT, ATRX
+sum: Every high-risk neuroblastoma must solve the telomere problem, and it does so in one of three mutually exclusive ways.
+fn: TERT is the catalytic subunit of telomerase, which re-extends telomeres. ATRX is a chromatin remodeller that deposits the histone variant H3.3 at telomeres and other repeats.
+hist: TERT rearrangements in neuroblastoma were described in 2015, and ATRX mutations in adolescent neuroblastoma in 2012, together explaining how the apparently different clinical groups all achieve immortality.
+mut: TERT rearrangement placing the gene next to a strong enhancer (enhancer hijacking), or MYCN amplification, which transactivates TERT; or ATRX loss-of-function deletions and mutations, which activate the alternative lengthening of telomeres mechanism.
+mech: Three routes, one outcome: MYCN amplification, TERT rearrangement and ATRX loss are almost completely mutually exclusive and together account for nearly all high-risk tumours, while low-risk tumours have no telomere maintenance mechanism at all and eventually stop dividing. This explains why some infant tumours regress spontaneously — they have no way to sustain proliferation.
+prog: All three confer high risk. ATRX-altered tumours occur in adolescents and young adults and have a chronic, treatment-refractory course with a very long survival punctuated by relapse.
+tx: None established; telomerase and ALT-directed approaches are experimental.
+phen: ATRX-mutant neuroblastoma is the adolescent form: indolent, often without MYCN amplification, with a characteristic undifferentiated morphology and a poor long-term outcome despite slow growth.
+freq: TERT rearrangement in about 25% and ATRX alteration in about 10% of high-risk neuroblastoma.
+S: Ewing sarcoma and the round cell sarcomas
+@g EWSR1::FLI1 — Ewing sarcoma | EWSR1, FLI1
+sum: A fusion that does not merely switch genes on but creates enhancers where none existed, giving a tumour an expression programme no normal cell has.
+fn: EWSR1 is an RNA-binding protein of the FET family with a low-complexity, phase-separating N-terminal domain. FLI1 is an ETS-family transcription factor involved in haematopoiesis and vascular development.
+hist: James Ewing described the "diffuse endothelioma of bone" in 1921. Aurias and Turc-Carel identified the t(11;22) in 1983, and Delattre cloned the fusion in 1992. EWSR1 stands for Ewing sarcoma breakpoint region 1.
+mut: t(11;22)(q24;q12) giving EWSR1-FLI1 in about 85%; t(21;22) giving EWSR1-ERG in about 10%; rarer partners ETV1, ETV4 and FEV. The specific exon combination (type 1, type 2) was once thought prognostic but is not in modern protocols.
+mech: The EWSR1 low-complexity domain forms biomolecular condensates that concentrate transcriptional machinery, while the FLI1 ETS domain binds GGAA microsatellite repeats. Normal cells ignore these repeats; the fusion converts them into powerful de novo enhancers, switching on a programme of several hundred genes found in no normal tissue. It simultaneously represses normal ETS targets. This is why Ewing sarcoma has so few other mutations — one event does everything.
+prog: Localised disease is curable in about 70%; metastatic disease is far worse, with lung-only metastasis better than bone or marrow involvement. Poor histological response to induction chemotherapy (more than 10% viable tumour) and high tumour volume are adverse.
+tx: No fusion-directed drug has reached practice. The condensate mechanism makes the fusion hard to target directly; approaches under study include LSD1 inhibition, PARP inhibition exploiting the DNA repair defect (promising preclinically, disappointing in trials), and IGF1R antibodies, which produced durable responses in a small minority without an identified biomarker.
+phen: Small round blue cells with scant clear cytoplasm, glycogen on PAS staining, strong membranous CD99 and nuclear NKX2.2 and FLI1. Arises in bone (pelvis, femur, chest wall) and in soft tissue; peak age 10 to 15; fever and raised inflammatory markers may suggest osteomyelitis.
+freq: Ewing sarcoma is the second commonest bone sarcoma of childhood, about 3% of paediatric cancers; the fusion is present in essentially all true Ewing sarcomas.
+@g CIC::DUX4 and BCOR::CCNB3 — Ewing-like sarcomas | CIC, DUX4, BCOR, CCNB3
+sum: Round cell sarcomas that look like Ewing sarcoma under the microscope but are separate diseases with different behaviour and different treatment.
+fn: CIC (capicua) is a transcriptional repressor downstream of RAS signalling; DUX4 is the embryonic double homeobox gene also hijacked in B-ALL. BCOR is a BCL6 corepressor and a component of a non-canonical polycomb complex; CCNB3 is a testis-specific cyclin.
+hist: CIC-DUX4 was described in 2006 and BCOR-CCNB3 in 2012, when molecular testing began to show that a proportion of "Ewing sarcoma, FISH-negative" cases were something else entirely. The 2020 WHO classification made them separate entities.
+mut: t(4;19) or t(10;19) giving CIC-DUX4; a paracentric inversion at Xp11.4 giving BCOR-CCNB3.
+mech: CIC-DUX4 converts a repressor into an activator of ETS genes including ETV1 and ETV4. BCOR-CCNB3 produces overexpression of BCOR and dysregulated polycomb repression.
+prog: CIC-DUX4 sarcoma does significantly worse than Ewing sarcoma, with frequent early metastasis and poorer chemosensitivity. BCOR-CCNB3 sarcoma behaves more like Ewing sarcoma and may respond to Ewing-type chemotherapy.
+tx: None targeted. The practical importance is recognising that Ewing protocols may be inappropriate for CIC-DUX4 disease.
+phen: CIC-DUX4: round to epithelioid cells with more pleomorphism than Ewing sarcoma, patchy rather than diffuse CD99, nuclear WT1 and ETV4 positivity, usually soft tissue in older children and young adults. BCOR-CCNB3: spindled and round cells, BCOR and SATB2 positive, usually bone in boys around 12 years.
+freq: Together about 10 to 15% of what used to be called the Ewing family of tumours.
+S: Rhabdomyosarcoma and other soft tissue sarcomas
+@g PAX3::FOXO1 and PAX7::FOXO1 — alveolar rhabdomyosarcoma | PAX3, PAX7, FOXO1
+sum: Fusion status, not histology, is now the primary determinant of risk in rhabdomyosarcoma — a change of classification driven entirely by molecular data.
+fn: PAX3 and PAX7 are paired-box transcription factors controlling the migration and specification of myogenic precursors; FOXO1 is a forkhead transcription factor involved in apoptosis and metabolism, with an exceptionally strong transactivation domain.
+hist: The t(2;13) was described in 1987 and cloned in 1993; PAX7-FOXO1 from t(1;13) shortly afterwards. FOXO1 was formerly called FKHR, forkhead in rhabdomyosarcoma.
+mut: t(2;13)(q35;q14) giving PAX3-FOXO1 in about 60% of alveolar cases, or t(1;13)(p36;q14) giving PAX7-FOXO1 in about 20%; the remainder are fusion-negative. PAX7-FOXO1 is usually amplified as well as translocated.
+mech: The fusion retains the PAX DNA-binding domains and adds the much more powerful FOXO1 transactivation domain, producing a transcription factor 10 to 100 times more potent than wild-type PAX3 at the same target genes. It establishes super-enhancers at myogenic genes including MYOD1 and MYCN, locking the cell in a proliferating myoblast state.
+prog: Fusion status overrides histology. Fusion-positive tumours do significantly worse at every stage; fusion-negative alveolar tumours behave like embryonal tumours and are treated as such. PAX3-FOXO1 is worse than PAX7-FOXO1, which tends to present in younger children with extremity disease and has a longer time to relapse. The Children's Oncology Group and European protocols now assign risk by fusion status.
+tx: No fusion-directed drug. Fusion-positive tumours are being studied for MYCN and CDK4/6 dependence; temsirolimus and other agents are in frontline trials.
+phen: Alveolar histology with small round cells in nests separated by fibrous septa, and strong uniform nuclear myogenin — diffuse strong myogenin on immunohistochemistry predicts fusion positivity. Typical sites are extremity, trunk and parameningeal; older children and adolescents; frequent marrow involvement that can mimic leukaemia.
+freq: Alveolar histology is about 20 to 25% of rhabdomyosarcoma; about 80% of alveolar tumours are fusion-positive.
+@g MYOD1 L122R — spindle cell rhabdomyosarcoma | MYOD1
+sum: A single amino acid change that makes a muscle differentiation factor behave like MYC, defining the worst rhabdomyosarcoma subtype of all.
+fn: MYOD1 is the master basic helix-loop-helix transcription factor of skeletal muscle differentiation; expressing it in a fibroblast converts the cell into a myoblast.
+hist: The L122R mutation was described in 2014 in spindle cell and sclerosing rhabdomyosarcoma, which had previously been thought a favourable variant.
+mut: A recurrent missense mutation, leucine 122 to arginine, in the basic DNA-binding region; frequently with a co-occurring PIK3CA mutation.
+mech: The substitution changes the DNA-binding specificity of MYOD1 so that it recognises an E-box resembling the MYC motif. The protein stops driving muscle differentiation and starts driving a MYC-like proliferative programme — a gain of a new function rather than a loss of the old one.
+prog: Dismal. Event-free survival under 20%, far worse than fusion-positive alveolar rhabdomyosarcoma, and the mutation is now sought routinely in spindle cell and sclerosing tumours and in head and neck rhabdomyosarcoma.
+tx: None established; the PIK3CA co-mutation raises the possibility of PI3K inhibition.
+phen: Spindle cell or sclerosing morphology, often in the head and neck or extremity of older children and adolescents; desmin and MYOD1 positive with patchy myogenin — histology that was once reassuring and is now a warning.
+freq: Uncommon overall, but present in most sclerosing rhabdomyosarcomas and a substantial minority of spindle cell cases outside infancy.
+@g SS18::SSX — synovial sarcoma | SS18, SSX1
+sum: A fusion that works by subverting the SWI/SNF complex, connecting a soft tissue sarcoma to the same chromatin biology as rhabdoid tumours.
+fn: SS18 is a subunit of the BAF (SWI/SNF) chromatin remodelling complex. SSX1 and SSX2 are cancer-testis antigens, normally expressed only in germ cells.
+hist: The t(X;18) was described in 1986 and the fusion cloned in 1994. Despite the name, synovial sarcoma does not arise from synovium — the name is a historical misnomer based on a resemblance to synovial tissue.
+mut: t(X;18)(p11;q11) fusing SS18 to SSX1, SSX2 or rarely SSX4.
+mech: The fusion is incorporated into the BAF complex in place of normal SS18 and evicts the tumour suppressor subunit SMARCB1 (INI1) from the complex, which is then degraded. The result is BAF complexes retargeted to polycomb-repressed genes, including SOX2, which is switched on. The mechanism therefore overlaps with rhabdoid tumour biology, approached from the opposite direction.
+prog: Size over 5 cm, axial location and age over 10 are adverse. Metastasis, usually to lung, may occur many years later, so surveillance must be prolonged.
+tx: Synovial sarcoma expresses the cancer-testis antigens NY-ESO-1 and MAGE-A4 at high frequency, and engineered T-cell receptor therapy against MAGE-A4 (afamitresgene autoleucel) is now approved for advanced disease — the first approved T-cell receptor therapy for a solid tumour. EZH2 inhibition is being studied on the basis of the SMARCB1 mechanism.
+phen: Monophasic spindle cell or biphasic spindle and epithelial pattern; TLE1 positive, variable keratin and EMA, and reduced rather than absent INI1 staining. Typically a slow-growing, painful deep mass near a joint in an adolescent, often present for a long time before diagnosis, with calcification on plain films.
+freq: About 8 to 10% of paediatric soft tissue sarcoma; the commonest non-rhabdomyosarcoma soft tissue sarcoma in adolescents.
+@g ETV6::NTRK3 and the NTRK fusions | ETV6, NTRK3
+sum: The first fusion for which a drug was developed across tumour types rather than for one disease — the model for tissue-agnostic approval.
+fn: NTRK1, NTRK2 and NTRK3 encode the TRKA, TRKB and TRKC neurotrophin receptors, which support neuronal survival and differentiation. ETV6 contributes its pointed oligomerisation domain.
+hist: ETV6-NTRK3 was found in congenital fibrosarcoma in 1998, and subsequently in secretory breast carcinoma, mammary analogue secretory carcinoma of the salivary gland and congenital mesoblastic nephroma — the same fusion in tumours of entirely different tissues.
+mut: t(12;15)(p13;q25) giving ETV6-NTRK3; many other NTRK fusion partners exist across tumour types.
+mech: The ETV6 pointed domain forces oligomerisation of the NTRK kinase domain, giving ligand-independent constitutive activation of RAS-MAPK and PI3K.
+prog: Infantile fibrosarcoma is locally aggressive but rarely metastasises and has an excellent outcome; the significance of the fusion is that mutilating surgery can now be avoided.
+tx: Larotrectinib and entrectinib produce response rates above 75% across all NTRK-fusion tumours and received tissue-agnostic approval — the first drugs licensed by genotype rather than by organ. Used neoadjuvantly in infantile fibrosarcoma, they can shrink a tumour enough to permit limb-sparing surgery. Resistance arises through solvent-front mutations, addressed by second-generation inhibitors such as selitrectinib and repotrectinib.
+phen: Infantile fibrosarcoma presents in the first year of life as a rapidly enlarging, sometimes ulcerated extremity mass that is often mistaken for a vascular malformation. Congenital mesoblastic nephroma, cellular type, is the renal counterpart and shares the fusion.
+freq: NTRK fusions are present in over 90% of infantile fibrosarcoma and cellular mesoblastic nephroma, but under 1% of cancers overall — rare, but worth finding because the treatment is so effective.
+@g ASPSCR1::TFE3 — alveolar soft part sarcoma | ASPSCR1, TFE3
+sum: An unbalanced translocation producing a transcription factor that drives angiogenesis, in a tumour that is indolent, vascular and almost chemoresistant.
+fn: TFE3 is a MiT-family basic helix-loop-helix leucine-zipper transcription factor controlling lysosomal biogenesis and, through MET, cell growth. ASPSCR1 provides a promoter.
+hist: The der(17)t(X;17) was characterised in 2001. The disease was named for its alveolar architecture, with no relation to alveolar rhabdomyosarcoma.
+mut: An unbalanced t(X;17)(p11;q25) — unusually, the reciprocal product is lost.
+mech: Constitutive TFE3 activity drives MET and a strongly angiogenic transcriptional programme, explaining the tumour's extreme vascularity. TFE3 rearrangement also defines a group of paediatric renal cell carcinomas, which are among the commonest renal carcinomas in children.
+prog: Slowly progressive but relentless; metastases to lung and brain may appear 10 to 20 years after the primary, so prolonged surveillance is essential. Conventional chemotherapy is ineffective.
+tx: Anti-angiogenic tyrosine kinase inhibitors (sunitinib, cediranib) produce responses, and immune checkpoint inhibitors (atezolizumab) are approved for advanced disease despite a low mutational burden — one of the few sarcomas where checkpoint blockade works.
+phen: A painless, slowly growing, highly vascular mass in the thigh or buttock of an adolescent, often presenting first with brain metastasis. Histology shows nests of large cells with PAS-positive diastase-resistant crystals and nuclear TFE3 staining.
+freq: Under 1% of soft tissue sarcomas, but over-represented in adolescents and young adults.
+@g EWSR1::WT1 — desmoplastic small round cell tumour | EWSR1, WT1
+sum: A fusion of two famous genes producing one of the most aggressive abdominal tumours of adolescence.
+fn: EWSR1 contributes its phase-separating transactivation domain; WT1 contributes zinc fingers 2 to 4, the DNA-binding region.
+hist: The tumour was defined by Gerald and Rosai in 1989 and the fusion identified in 1994.
+mut: t(11;22)(p13;q12) — note that this is a different chromosome 11 breakpoint from Ewing sarcoma's t(11;22)(q24;q12), so the karyotype must be read carefully.
+mech: The EWSR1 activation domain drives WT1 target genes, including PDGFA, which is thought to cause the dense desmoplastic stroma that gives the tumour its name.
+prog: Very poor. Most patients present with extensive peritoneal disease and overall survival is around 15 to 25% despite aggressive multimodal treatment with chemotherapy, cytoreductive surgery, hyperthermic intraperitoneal chemotherapy and whole abdominal radiotherapy.
+tx: None targeted and established. The tumour expresses B7-H3, and the anti-B7-H3 antibody omburtamab and B7-H3 CAR T cells have been studied.
+phen: Nests of small round cells in abundant desmoplastic stroma, with a characteristic polyphenotypic immunoprofile: desmin in a dot-like paranuclear pattern, keratin, EMA and nuclear WT1 using an antibody to the C-terminus (the fusion retains the C-terminal zinc fingers but loses the N-terminus). Typically an adolescent boy with diffuse abdominal masses and ascites.
+freq: Rare, around 1% of paediatric sarcomas, but a classic examination tumour.
+S: Renal and hepatic tumours
+@g WT1, CTNNB1 and AMER1 — Wilms tumour | WT1, CTNNB1, AMER1
+sum: Three genes that co-operate in the commonest genetic route to Wilms tumour, through failure of nephron maturation.
+fn: WT1 drives the mesenchymal-to-epithelial transition of nephron formation; CTNNB1 encodes β-catenin, the effector of WNT signalling; AMER1 (WTX) is an X-linked component of the β-catenin destruction complex.
+hist: WT1 was cloned in 1990; WTX was identified in 2007 and was notable as the first tumour suppressor shown to be inactivated by a single hit because it is X-linked — one hit in a male, or one hit on the active X in a female.
+mut: WT1 mutation or deletion, CTNNB1 exon 3 mutations at the GSK3β phosphorylation sites, and AMER1 loss. WT1 and CTNNB1 mutations commonly occur together in the same tumour.
+mech: WT1 loss leaves nephrogenic rests that fail to mature; activated WNT signalling then drives their proliferation. Other Wilms tumours take entirely different routes — through microRNA processing genes (DROSHA, DGCR8, DICER1), through the epigenetic 11p15 imprinting changes, or through TRIM28 loss.
+prog: Overall Wilms tumour outcome is excellent, above 90%. The adverse molecular markers are loss of heterozygosity at both 1p and 16q, which prompts treatment intensification in Children's Oncology Group protocols, and 1q gain, which is the strongest adverse marker in recent analyses. Diffuse anaplasia, which usually reflects TP53 mutation, is the main histological adverse factor.
+tx: None targeted; risk-adapted chemotherapy and surgery.
+phen: WT1-mutant tumours are stromal-predominant with heterologous elements such as skeletal muscle, often bilateral, and occur in younger children with genitourinary anomalies. Tumours with 11p15 changes are perilobar-rest-associated. Blastemal-predominant tumours after chemotherapy define SIOP high risk.
+freq: WT1 mutation in 10 to 15%, CTNNB1 in about 15%, AMER1 in about 15 to 20% of Wilms tumour.
+@g CTNNB1 — hepatoblastoma | CTNNB1
+sum: One pathway accounts for almost every hepatoblastoma, which is why the disease is so genetically homogeneous.
+fn: β-catenin has two jobs: a structural role at adherens junctions with E-cadherin, and a signalling role as the transcriptional effector of WNT. In the absence of WNT it is constantly phosphorylated by the APC-axin-GSK3β destruction complex and degraded.
+hist: β-catenin was identified as a WNT effector in the 1990s; CTNNB1 mutations in hepatoblastoma were described in 1999.
+mut: In-frame deletions or missense mutations in exon 3, removing the serine and threonine residues that GSK3β must phosphorylate. In APC-mutant familial adenomatous polyposis the same pathway is activated from above.
+mech: Unphosphorylatable β-catenin escapes degradation, accumulates, enters the nucleus and partners TCF/LEF to drive MYC, cyclin D1 and the hepatic progenitor programme.
+prog: Determined by PRETEXT group, metastasis, alpha-fetoprotein below 100 (poor) and age over 8 years, rather than by genotype. The small cell undifferentiated variant, which is often INI1-negative, has the worst outcome.
+tx: None targeted; cisplatin-based chemotherapy and surgery or transplantation. The WNT pathway has resisted drug development because β-catenin, like MYC, offers no binding pocket.
+phen: Nuclear and cytoplasmic β-catenin on immunohistochemistry (normal liver shows membranous staining only) is effectively diagnostic. Glypican-3 is also positive. A raised alpha-fetoprotein in a toddler with a liver mass is the clinical signature; a normal alpha-fetoprotein should raise concern for the small cell undifferentiated variant or for a different diagnosis.
+freq: CTNNB1 mutations in 70 to 90% of hepatoblastoma. Screen for familial adenomatous polyposis: hepatoblastoma carries a roughly 1 in 100 chance of an underlying APC germline mutation, warranting family colonoscopy.
+S: Bone tumours
+@g TP53 and RB1 in osteosarcoma | TP53, RB1
+sum: A tumour defined not by a single driver but by catastrophic genomic chaos, which is why it has resisted targeted therapy entirely.
+fn: As elsewhere: p53 arrests or kills damaged cells; RB restrains the G1 to S transition.
+hist: The link between retinoblastoma survivors and later osteosarcoma was the first recognised example of a second malignancy driven by germline predisposition.
+mut: TP53 alteration in almost all osteosarcomas, frequently by an unusual mechanism — structural rearrangement of intron 1 rather than point mutation — and RB1 loss in about a third. Chromothripsis and kataegis (localised hypermutation) are characteristic, and the genome typically shows dozens of structural rearrangements with no clean recurrent driver.
+mech: Loss of p53 and RB together removes both the damage checkpoint and the proliferative brake in a rapidly dividing osteoblast precursor, and the resulting genomic instability generates a different set of changes in every tumour.
+prog: Determined by metastasis at diagnosis and by histological necrosis after neoadjuvant chemotherapy — 90% or more necrosis is a good response. Survival for localised disease has been static at around 70% since the 1980s, and under 30% with metastasis.
+tx: Nothing targeted has worked, which is directly attributable to the absence of a recurrent driver. Mifamurtide is used in some protocols; regorafenib and cabozantinib have modest activity in relapse. The genomic instability has prompted trials of PARP inhibitors and of immunotherapy, so far without success.
+phen: Peak incidence at the adolescent growth spurt, in the metaphysis of the distal femur, proximal tibia or proximal humerus — the sites of greatest growth. Sunburst periosteal reaction and Codman triangle on plain films. Germline TP53 should be considered in any child with osteosarcoma under 10 years or with a family history.
+freq: The commonest primary bone malignancy of childhood. Germline TP53 variants in about 3 to 10% of apparently sporadic cases, higher with young age.
+S: Retinoblastoma and other eye tumours
+@g RB1 and MYCN — retinoblastoma subtypes | RB1, MYCN
+sum: Two genetically distinct diseases that look the same down the ophthalmoscope.
+fn: RB1 restrains E2F; MYCN is the neural transcriptional amplifier.
+hist: The MYCN-amplified, RB1-wild-type subtype was described in 2013, resolving the puzzle of why some unilateral infantile retinoblastomas had no detectable RB1 mutation.
+mut: Biallelic RB1 loss in about 98% of cases; MYCN amplification with intact RB1 in the remaining 1 to 2%.
+mech: Loss of RB in a cone precursor, which uniquely tolerates it, or alternatively massive MYCN dosage producing the same proliferative outcome by a different route.
+prog: MYCN-amplified retinoblastoma presents in very young infants, is always unilateral, is aggressive, and has a distinctive histology; because RB1 is intact there is no germline risk and no risk to siblings — so establishing which subtype is present changes the counselling completely.
+tx: Chemoreduction with local consolidation; intra-arterial and intravitreal chemotherapy for advanced eyes. External beam radiotherapy is avoided in germline disease because of second malignancy risk.
+phen: Leukocoria and strabismus. Germline disease is bilateral or multifocal and presents around 12 months; sporadic RB1 disease is unilateral around 24 months; MYCN-amplified disease is unilateral and presents very early, often under 6 months, with a prominent and aggressive appearance.
+freq: Retinoblastoma affects about 1 in 16,000 births; 40% are germline.
+S: Central nervous system tumours
+@g H3 K27M — diffuse midline glioma | H3-3A, H3C2
+sum: A mutation in a histone protein itself, which redefined a clinical syndrome as a molecular entity and is the clearest example of an epigenetic driver.
+fn: H3-3A (H3F3A) and the clustered HIST1 genes encode histone H3, the structural protein around which DNA is wound. Lysine 27 of histone H3 is the residue methylated by polycomb repressive complex 2 to silence developmental genes.
+hist: Described in 2012 by two groups simultaneously in diffuse intrinsic pontine glioma. The 2016 WHO classification created the entity "diffuse midline glioma, H3 K27M-mutant", and the 2021 revision extended it to H3 K27-altered — one of the first tumour types defined by a single mutation rather than by appearance.
+mut: A heterozygous missense mutation changing lysine 27 to methionine, usually in H3-3A (encoding histone H3.3) and less often in H3C2 (histone H3.1), which has a different clinical profile.
+mech: The mutant histone is only a small fraction of total H3, yet it poisons PRC2 by binding and sequestering its catalytic subunit EZH2 — a dominant negative effect of one mutant protein over an enzyme. H3K27 trimethylation collapses genome-wide, developmental genes that should be silenced are de-repressed, and the cell is locked in a primitive, proliferating state. The equivalent effect can be produced by EZHIP overexpression, which is why the entity is now "K27-altered".
+prog: Uniformly poor. Median survival 9 to 11 months for pontine tumours, essentially unchanged in 50 years. H3.1 K27M tumours occur in younger children, are more often pontine, and survive slightly longer than H3.3 K27M.
+tx: Radiotherapy gives temporary benefit and nothing else is established. ONC201 (dordaviprone), a DRD2 antagonist and ClpP agonist, has produced durable responses in a subset and is in randomised trials — the first agent in decades with a credible signal. GD2-directed CAR T cells given intravenously and intraventricularly have produced striking early responses in trials.
+phen: The classic clinical triad of cranial nerve palsies (especially VI and VII), long tract signs and ataxia, with a short history. Midline location — pons, thalamus, spinal cord. Biopsy is now standard where it was once considered unnecessary, precisely because the molecular result defines the diagnosis and trial eligibility.
+freq: H3 K27M in about 80% of diffuse intrinsic pontine glioma and most thalamic gliomas of childhood.
+@g H3 G34R/V — hemispheric glioma | H3-3A
+sum: The same gene, a different residue, a different tumour, a different age group — a clean demonstration that position within a protein defines the disease.
+fn: Glycine 34 sits next to lysine 36 of histone H3, which is methylated by SETD2 and read by proteins that regulate transcription elongation and DNA repair.
+hist: Described alongside K27M in 2012 in the same sequencing studies.
+mut: Glycine 34 to arginine or valine in H3-3A.
+mech: Unlike K27M, this is a local rather than a global effect: the bulky substitution blocks SETD2 from methylating the neighbouring K36 on the same tail, reducing H3K36me3 in cis. The result is altered transcription of nearby genes, often with co-occurring TP53 and ATRX mutations and alternative lengthening of telomeres.
+prog: Poor but better than K27M; median survival around 18 months.
+tx: None established.
+phen: Cerebral hemispheric high-grade glioma in adolescents and young adults, often with a primitive neuronal appearance that can mimic an embryonal tumour; OLIG2-negative, which is unusual for a glioma.
+freq: About 15% of paediatric hemispheric high-grade glioma.
+@g KIAA1549::BRAF and BRAF V600E — paediatric low-grade glioma | BRAF, 7q34
+sum: Two different BRAF lesions in the same disease, with different behaviour and different drugs — the commonest brain tumour of childhood is a single-pathway disease.
+fn: BRAF relays RAS signalling to MEK.
+hist: The KIAA1549-BRAF fusion was described in 2008 as a tandem duplication at 7q34 and found to be the defining event of pilocytic astrocytoma.
+mut: A tandem duplication at 7q34 fusing KIAA1549 to BRAF, which removes the N-terminal autoinhibitory domain; or the V600E point mutation. The two are mutually exclusive.
+mech: Both produce constitutive MAPK signalling. The fusion drives a senescence-like growth arrest over time, which is why pilocytic astrocytoma often stops growing on its own; V600E does not, and with CDKN2A deletion predisposes to malignant transformation.
+prog: Pilocytic astrocytoma with the fusion has an excellent prognosis and may need no treatment if fully resected; progression-free survival is poor for incompletely resected midline tumours, but overall survival is high. BRAF V600E with CDKN2A deletion marks a group at real risk of transformation to high-grade glioma, with a much worse outcome.
+tx: This disease has been transformed. MEK inhibitors (selumetinib, trametinib) are active across both genotypes and are replacing carboplatin-vincristine in frontline trials. BRAF inhibitors (dabrafenib, vemurafenib) work for V600E but must not be used alone in fusion-positive tumours, where they cause paradoxical MAPK activation and accelerated growth. Dabrafenib plus trametinib is now licensed first-line for BRAF V600E low-grade glioma and outperformed chemotherapy in a randomised trial.
+phen: Pilocytic astrocytoma: biphasic pattern with Rosenthal fibres and eosinophilic granular bodies, typically cerebellar or optic pathway. NF1-associated optic pathway glioma is a distinct, more indolent group. V600E is enriched in extracerebellar sites, in pleomorphic xanthoastrocytoma and in ganglioglioma.
+freq: The KIAA1549-BRAF fusion in about 70% of pilocytic astrocytoma; V600E in about 10 to 15% of paediatric low-grade glioma overall.
+@g Medulloblastoma: CTNNB1, PTCH1, MYC and MYCN | CTNNB1, PTCH1, MYC, MYCN
+sum: One name, four diseases — the tumour that proved molecular subgrouping should replace histology.
+fn: CTNNB1 is the WNT effector; PTCH1 the hedgehog receptor; MYC and MYCN the transcriptional amplifiers.
+hist: Transcriptional profiling between 2006 and 2010 established four consensus subgroups — WNT, SHH, Group 3 and Group 4 — ratified in a 2012 consensus conference and adopted by the WHO in 2016. Further subdivision into 12 subtypes followed in 2017.
+mut: WNT tumours carry CTNNB1 exon 3 mutations with monosomy 6, or germline APC. SHH tumours carry PTCH1, SMO or SUFU mutations, GLI2 or MYCN amplification, and TP53 mutation in the adverse group. Group 3 is defined by MYC amplification and GFI1 or GFI1B enhancer hijacking. Group 4 by KDM6A mutation, PRDM6 enhancer hijacking and isochromosome 17q.
+mech: Four distinct cells of origin and pathways: WNT from the lower rhombic lip and dorsal brainstem, SHH from cerebellar granule neuron precursors in the external granular layer, Groups 3 and 4 from the upper rhombic lip progenitors.
+prog: WNT has a survival above 95% and is the subject of de-escalation trials to reduce radiotherapy damage. SHH depends on age and TP53 status: infant SHH does well, TP53-mutant SHH in older children does badly. Group 3 with MYC amplification is the worst, with frequent metastasis. Group 4 is intermediate and the commonest.
+tx: SMO inhibitors for SHH tumours with mutations upstream of SMO, limited by growth-plate toxicity in children and useless in SUFU-mutant disease. Nothing targeted for Groups 3 and 4; the main advance is de-escalation of therapy for WNT tumours.
+phen: WNT tumours are classic histology, in older children, midline, with nuclear β-catenin staining. SHH tumours are desmoplastic or nodular, in infants or adults, laterally placed in the cerebellar hemisphere. Group 3 is often large cell or anaplastic with metastasis at diagnosis. Group 4 is classic histology, midline, in older children.
+freq: WNT about 10%, SHH about 30%, Group 3 about 25%, Group 4 about 35%.
+@g ZFTA::RELA and YAP1 fusions — ependymoma | ZFTA, RELA, YAP1
+sum: Supratentorial ependymoma split into two fusion-defined groups with opposite outcomes, while posterior fossa ependymoma is defined by methylation alone.
+fn: ZFTA (formerly C11orf95) is a zinc-finger protein; RELA is the p65 subunit of NF-κB; YAP1 is the Hippo pathway co-activator.
+hist: ZFTA-RELA was identified in 2014 from chromothripsis of chromosome 11q13 — a tumour created by a chromosome shattering and reassembling.
+mut: ZFTA-RELA fusion in about 70% of supratentorial ependymoma; YAP1 fusions (usually to MAMLD1) in a smaller group.
+mech: The ZFTA-RELA fusion is a constitutively nuclear NF-κB transcription factor, driving NF-κB target genes without any upstream signal; YAP1 fusions drive the Hippo pathway output.
+prog: ZFTA-RELA tumours do poorly; YAP1-fusion tumours occur in very young children and have an excellent outcome despite their appearance. Posterior fossa group A (PFA), defined by a globally low H3K27me3 and often EZHIP overexpression — the same biology as H3 K27M by a different route — occurs in infants and does badly. Posterior fossa group B (PFB) occurs in older children and does well. Extent of resection remains the strongest modifiable factor throughout.
+tx: None targeted; gross total resection followed by focal radiotherapy. Chemotherapy has limited benefit, which is unusual among paediatric brain tumours.
+phen: Perivascular pseudorosettes and true ependymal rosettes; EMA shows dot-like cytoplasmic positivity. Loss of H3K27me3 staining identifies PFA. Posterior fossa tumours present with hydrocephalus; supratentorial tumours with seizures and focal signs.
+freq: Ependymoma is about 10% of paediatric brain tumours; two-thirds are posterior fossa.
+@g C19MC amplification — embryonal tumour with multilayered rosettes | 19q13.42, LIN28B
+sum: A cluster of microRNAs amplified in an infant brain tumour, and the reason for the LIN28A stain.
+fn: C19MC is the largest human microRNA cluster, normally expressed only in placenta and embryonic tissue. LIN28A and LIN28B are RNA-binding proteins that block maturation of the let-7 microRNA family, which normally restrains MYC and RAS.
+hist: The entity was unified in 2014 from three tumours previously considered separate — ependymoblastoma, medulloepithelioma and embryonal tumour with abundant neuropil and true rosettes — when all were found to share C19MC amplification.
+mut: Amplification or fusion of the C19MC locus at 19q13.42; a minority have DICER1 mutations instead.
+mech: The amplified microRNAs drive LIN28A expression, which blocks let-7 maturation and releases MYC — connecting this tumour to the same let-7 axis disrupted in DICER1 syndrome and in Perlman syndrome.
+prog: Dismal; median survival around 12 months, and the tumours occur in children under 4 in whom radiotherapy is poorly tolerated.
+tx: None established.
+phen: Multilayered rosettes with abundant neuropil; strong cytoplasmic LIN28A immunostaining is the practical diagnostic marker and prompted the recognition of the entity.
+freq: Rare, but one of the commonest brain tumours of the first two years of life.
+@g SMARCB1 — atypical teratoid/rhabdoid tumour | SMARCB1
+sum: The brain counterpart of the rhabdoid tumour, and the one paediatric brain tumour defined entirely by the loss of a single protein.
+fn: A core subunit of the BAF chromatin remodelling complex.
+hist: Biallelic SMARCB1 loss in atypical teratoid/rhabdoid tumour was shown in 1998, the same work that established the renal rhabdoid tumour connection.
+mut: Biallelic inactivation of SMARCB1 at 22q11.2; a small number of SMARCB1-intact cases have SMARCA4 loss instead. About a third are germline.
+mech: Loss of BAF function leaves polycomb repression unopposed at differentiation genes; the genome is otherwise almost unmutated.
+prog: Poor, particularly under 3 years. Methylation subgrouping into ATRT-TYR, ATRT-SHH and ATRT-MYC has prognostic value, with ATRT-TYR in infants doing relatively better.
+tx: EZH2 inhibition with tazemetostat is the rational approach and is in trials. Intensive multimodal therapy with high-dose chemotherapy and stem cell rescue cures a minority.
+phen: Rhabdoid cells with eccentric nuclei, prominent nucleoli and eosinophilic cytoplasmic inclusions, in a polyphenotypic background expressing EMA, smooth muscle actin and GFAP. Loss of nuclear INI1 staining with retained staining in endothelial cells as an internal control is diagnostic. Typically infratentorial in infants.
+freq: About 1 to 2% of paediatric brain tumours but 10 to 20% of brain tumours under 3 years.
+S: Germ cell tumours
+@g KIT, SALL4 and isochromosome 12p | KIT, SALL4, 12p13.31
+sum: The marker chromosome of germ cell tumours and the pathways that drive them.
+fn: KIT is the stem cell factor receptor, required for primordial germ cell migration and survival. SALL4 is a stem cell transcription factor maintaining pluripotency, with OCT3/4 and NANOG.
+hist: Isochromosome 12p was described in testicular germ cell tumours in 1982 and remains the most consistent cytogenetic marker in oncology for any tumour group.
+mut: Isochromosome 12p — two copies of the short arm of chromosome 12 joined at the centromere — in most post-pubertal germ cell tumours, amplifying the pluripotency genes NANOG and the cyclin CCND2 that lie there. Activating KIT mutations occur in seminoma and dysgerminoma, especially bilateral disease.
+mech: Failure of a migrating primordial germ cell to either reach the gonad or shut down its pluripotency programme. The midline distribution of extragonadal germ cell tumours — sacrococcygeal, mediastinal, pineal, suprasellar — traces the migration route.
+prog: Excellent overall. Adverse features are older adolescence, extragonadal site (particularly mediastinal), a very high alpha-fetoprotein, and poor marker decline on treatment. Cisplatin-based chemotherapy cures most patients.
+tx: KIT inhibitors in rare refractory seminoma. The important therapeutic point is the opposite — to avoid over-treatment, since cure rates are so high and cisplatin ototoxicity is lifelong.
+phen: Alpha-fetoprotein is produced by yolk sac tumour and beta-hCG by choriocarcinoma and some germinomas; half-lives of about 5 to 7 days and 1 to 2 days respectively, which is what makes marker kinetics a sensitive measure of response. SALL4 and OCT3/4 are the immunohistochemical markers of malignant germ cell tumour; glypican-3 marks yolk sac tumour. Infantile sacrococcygeal and testicular tumours lack isochromosome 12p and are biologically distinct from the post-pubertal group.
+freq: Germ cell tumours are about 3% of childhood cancer, with peaks in infancy and adolescence.
+S: Adrenal and endocrine tumours
+@g IGF2 and TP53 — adrenocortical carcinoma | IGF2, TP53
+sum: A rare tumour with an extraordinarily high rate of germline predisposition, which is why every case needs genetic testing.
+fn: IGF2 is the imprinted fetal growth factor at 11p15; p53 is the damage checkpoint.
+hist: The association with Li-Fraumeni syndrome was recognised in the 1980s. The Brazilian founder TP53 R337H variant was described in 2001 and explains an incidence of paediatric adrenocortical carcinoma in southern Brazil 10 to 15 times the world rate.
+mut: Somatic 11p15 changes causing IGF2 overexpression in about 90%, with TP53 mutation (germline in about half of paediatric cases) and CTNNB1 mutation.
+mech: Massive IGF2 overexpression drives proliferation of the adrenal cortex while loss of p53 removes the checkpoint.
+prog: Depends on stage, tumour weight above 200 g, Ki-67 and completeness of resection. Localised, completely resected tumours do well; advanced disease responds poorly to mitotane and chemotherapy.
+tx: Surgery, mitotane and cisplatin-based chemotherapy; nothing targeted.
+phen: Virilisation is the usual presentation in young children — pubic hair, clitoromegaly, accelerated growth — often preceding the palpable mass; Cushingoid features are commoner in older children. Any child with virilisation and an adrenal mass needs germline TP53 testing whatever the family history, and a positive result changes surveillance for the whole family.
+freq: About 0.2 per million children per year worldwide, far higher in southern Brazil. Germline TP53 in 50 to 80% of paediatric cases.
