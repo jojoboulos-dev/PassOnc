@@ -60,25 +60,48 @@ for f in sorted(glob.glob(root+'/written/*.txt')):
         else: E.append((f,ln[:60]))
 wids=[w['id'] for w in W]
 print('written',len(W),'dupW',set(i for i in wids if wids.count(i)>1),'noQ',[w['id'] for w in W if not w['q'] or not w['o']], E[-5:])
-C=[];cc=None
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import ideo as _ideo
+GFIELDS=[('fn','Normal function'),('hist','Discovery and name'),('mut','The change in cancer'),
+         ('mech','Mechanism'),('prog','Prognosis'),('tx','Targeted therapy'),
+         ('phen','Effect on phenotype'),('freq','How common'),('note','Note')]
+GKEYS={k for k,_ in GFIELDS}
+C=[];cc=None;gene=None;BADG=[]
+def _flush():
+    global gene
+    if gene is None: return
+    recs=[r for r in (_ideo.resolve(t) for t in gene['loci']) if r]
+    for t in gene['loci']:
+        if not _ideo.resolve(t): BADG.append((gene['name'],t))
+    body=gene.get('sum','')
+    txt=' '.join([body]+[gene[k] for k,_ in GFIELDS if gene.get(k)])
+    item=[gene['name'], txt, {'g':1,'loci':recs,'sum':body,
+          'f':[[lab,gene[k]] for k,lab in GFIELDS if gene.get(k)],
+          'loc':gene.get('loc') or _ideo.locus_text(recs)}]
+    cc['s'][-1]['i'].append(item); gene=None
 for f in sorted(glob.glob(root+'/collections/*.txt')):
     for ln in open(f,encoding='utf8'):
         ln=ln.rstrip('\n')
         if not ln.strip(): continue
         if ln.startswith('@C '):
-            p=[x.strip() for x in ln[3:].split('|')]; cc={'id':p[0],'title':p[1],'d':'','s':[]}; C.append(cc)
-        elif ln.startswith('D: '): cc['d']=ln[3:]
-        elif ln.startswith('S: '): cc['s'].append({'h':ln[3:],'i':[]})
+            _flush(); p=[x.strip() for x in ln[3:].split('|')]; cc={'id':p[0],'title':p[1],'d':'','s':[]}; C.append(cc)
+        elif ln.startswith('@g '):
+            _flush(); p=[x.strip() for x in ln[3:].split('|')]
+            gene={'name':p[0],'loci':[x.strip() for x in p[1].split(',')] if len(p)>1 and p[1] else []}
+        elif ln.startswith('D: '): _flush(); cc['d']=ln[3:]
+        elif ln.startswith('S: '): _flush(); cc['s'].append({'h':ln[3:],'i':[]})
         elif ln.startswith('I: '):
-            a,b=ln[3:].split(' :: ',1); cc['s'][-1]['i'].append([a,b])
+            _flush(); a,b=ln[3:].split(' :: ',1); cc['s'][-1]['i'].append([a,b])
+        elif gene is not None and ':' in ln.split(' ',1)[0] and ln.split(':',1)[0] in GKEYS|{'sum','loc'}:
+            k,v=ln.split(':',1); gene[k]=v.strip()
         else: E.append((f,ln[:60]))
-print('collections',len(C),sum(len(x['i']) for c in C for x in c['s']),'items')
+_flush()
+print('collections',len(C),sum(len(x['i']) for c in C for x in c['s']),'items','badloci',BADG[:8])
 if len(sys.argv)>2:
     sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import figs as _figs
     FG=_figs.load(root); tid={t['id'] for t in T}; wid={w['id'] for w in W}
     print('figs',len(FG),'badref',[(g['id'],x) for g in FG for x in g['topics'] if x not in tid]+[(g['id'],x) for g in FG for x in g['written'] if x not in wid])
     import time as _t
-    body={'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C,'figs':FG}
+    body={'topics':T,'questions':Q,'legacy':legacy,'written':W,'collections':C,'figs':FG,'ideo':_ideo.chrom_table()}
     h=hashlib.sha1(json.dumps(body,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:12]
     prev={}
     try: prev=json.load(open(sys.argv[2]))

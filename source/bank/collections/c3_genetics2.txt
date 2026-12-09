@@ -1,0 +1,361 @@
+@C col-gen2 | Genetics 2: cancer predisposition genes
+D: The germline genes. Each card gives the locus with its chromosome map, what the protein normally does, where the name came from, the change that causes disease, how it drives cancer, what it means for prognosis and treatment, how it changes the phenotype, and how common it is. About 8 to 10% of children with cancer carry a germline predisposition variant, so these are not rarities.
+S: The guardians: p53 and the cell cycle
+@g TP53 — Li-Fraumeni syndrome | TP53
+sum: The single most important cancer predisposition gene in paediatrics. Germline loss gives a lifetime cancer risk near 100% in women and about 75% in men, with the first tumour often before the age of 5.
+fn: A sequence-specific transcription factor, switched on by DNA damage, hypoxia and oncogene stress. It transcribes CDKN1A (p21) to arrest the cell cycle, and BAX, PUMA and NOXA to trigger apoptosis. It also controls senescence, metabolism and ferroptosis. In an unstressed cell MDM2 keeps it degraded within minutes, so the protein is almost undetectable.
+hist: The p53 protein was found in 1979 by several groups at once — Lane and Crawford in London, Linzer and Levine in Princeton — as a cellular protein bound to the SV40 large T antigen. The name is simply its apparent molecular weight on a gel, 53 kilodaltons. It was mistaken for an oncogene for a decade because the clones first studied happened to be mutants. Li-Fraumeni syndrome was described in 1969 by Frederick Li and Joseph Fraumeni from four families with childhood sarcoma and early breast cancer; Malkin and colleagues linked it to germline TP53 in 1990.
+mut: Most germline changes are missense substitutions in the DNA-binding domain, clustering at codons 175, 245, 248, 249, 273 and 282. A minority are truncating or whole-gene deletions. Somatic TP53 mutation is also the commonest mutation in human cancer overall.
+mech: Missense mutants are not simply inactive. They lose DNA binding, poison the remaining wild-type protein by forming mixed tetramers (a dominant negative effect), and some acquire new functions that promote invasion. Loss of p53 removes both the brake on a damaged cell and the apoptotic response that chemotherapy and radiotherapy depend on.
+prog: Adverse wherever it is found. Somatic TP53 mutation marks the highest-risk groups in SHH medulloblastoma, in hypodiploid ALL (where it is germline in about half), in relapsed ALL and in osteosarcoma. Germline carriers face a high risk of radiation-induced second cancers.
+tx: No direct drug. The practical interventions are avoidance of radiotherapy wherever an alternative exists, and intensive surveillance: the Toronto protocol (whole-body MRI, brain MRI, abdominal ultrasound, biochemistry) roughly halves cancer mortality and is the strongest evidence for surveillance of any predisposition syndrome.
+phen: The core tumours are adrenocortical carcinoma, choroid plexus carcinoma, rhabdomyosarcoma and osteosarcoma in childhood, then pre-menopausal breast cancer and brain tumours in adults. An adrenocortical carcinoma or a choroid plexus carcinoma at any age is an indication for germline testing on its own, whatever the family history.
+freq: Germline variants in about 1 in 5,000 people. Found in roughly 50% of children with adrenocortical carcinoma, 40% with choroid plexus carcinoma, 10% with hypodiploid ALL and 3 to 4% of apparently sporadic childhood cancers overall. In southern Brazil the founder variant R337H reaches 0.3% of the population.
+@g RB1 — retinoblastoma | RB1
+sum: The first tumour suppressor ever identified, and the gene that gave us the two-hit hypothesis.
+fn: The retinoblastoma protein is the gatekeeper of the restriction point between G1 and S phase. Unphosphorylated RB binds and sequesters the E2F transcription factors, preventing the cell from entering S phase. Cyclin D-CDK4/6 phosphorylates RB and releases E2F when growth signals permit. It is expressed in almost all tissues; the retina is uniquely vulnerable because developing cone precursors tolerate RB loss and keep dividing.
+hist: Knudson deduced the two-hit model in 1971 from the age distribution of bilateral and unilateral retinoblastoma, before any gene was known. The gene itself was cloned in 1986 by Friend, Dryja and Weinberg — the first tumour suppressor to be isolated — and named for the tumour that led to it.
+mut: Point mutations and small deletions scattered across 27 exons, with no useful hotspot; about 10% are whole-gene or 13q14 deletions. Promoter hypermethylation accounts for a few. Somatic RB1 loss also occurs in osteosarcoma, small cell lung cancer and some bladder cancers.
+mech: Both alleles must be lost. Without RB, E2F is permanently free and the cell cycles without permission. Germline carriers have one defective allele in every retinal cell, so a single somatic hit in any of millions of cells is enough — hence early, bilateral and multifocal disease.
+prog: Germline status does not worsen the ocular prognosis but transforms the lifetime risk: about 50% risk of a second malignancy by 50 years, which radiotherapy roughly doubles. Somatic MYCN amplification with wild-type RB1 defines a distinct, aggressive, unilateral infantile subtype.
+tx: No targeted agent in routine use. CDK4/6 inhibitors are logically useless because they act upstream of the lost protein. Management is avoidance of external beam radiotherapy, chemoreduction with local therapy, and lifelong surveillance for second tumours.
+phen: Bilateral or multifocal retinoblastoma is germline until proved otherwise; unilateral disease is germline in about 15%. Trilateral retinoblastoma adds a pineal or suprasellar primitive neuroectodermal tumour. A 13q14 deletion large enough to remove neighbouring genes adds intellectual disability and dysmorphism.
+freq: Retinoblastoma affects about 1 in 16,000 live births; roughly 40% of cases are germline. Essentially all bilateral cases and all familial cases.
+@g CDKN2A — melanoma-astrocytoma syndrome | CDKN2A
+sum: One locus, two proteins, two pathways — which is why its deletion is so damaging.
+fn: Encodes p16INK4a, which inhibits CDK4 and CDK6 and so keeps RB unphosphorylated, and, from an alternative reading frame, p14ARF, which sequesters MDM2 and so stabilises p53. A single deletion therefore disables both the RB and the p53 axes.
+hist: Identified in 1994 by Kamb and by Nobori as a gene deleted in many cancer cell lines, initially called multiple tumour suppressor 1 (MTS1). The alternative reading frame product p14ARF was recognised in 1995 — one of the first demonstrations that a mammalian locus could encode two unrelated proteins from overlapping sequence.
+mut: Germline point mutations cause familial melanoma; homozygous somatic deletion of 9p21 is extremely common in cancer, including about 30% of T-ALL and a substantial minority of B-ALL.
+mech: Loss removes the brake on CDK4/6 so RB is phosphorylated and E2F released, and simultaneously frees MDM2 to degrade p53.
+prog: In paediatric low-grade glioma, CDKN2A deletion alongside BRAF V600E marks a much higher risk of transformation to high-grade glioma and a worse outcome. In ALL its independent prognostic weight is modest.
+tx: CDK4/6 inhibitors (palbociclib, ribociclib) are the rational counter-move and are in paediatric trials for CDKN2A-deleted tumours.
+phen: Germline carriers develop multiple primary melanomas and, with certain variants, astrocytomas. Somatic deletion is a marker of progression rather than a tumour type.
+freq: Germline variants in about 2% of melanoma families and far fewer children. Somatic deletion in roughly a third of paediatric T-ALL.
+S: The RAS pathway and the RASopathies
+@g NF1 — neurofibromatosis type 1 | NF1
+sum: The commonest single-gene cancer predisposition syndrome, and a pure brake failure in the RAS pathway.
+fn: Neurofibromin is a GTPase-activating protein. It accelerates the conversion of active RAS-GTP to inactive RAS-GDP, acting as the off switch for RAS-MAPK signalling. It is expressed widely but most highly in neurons, Schwann cells, oligodendrocytes and leucocytes.
+hist: Friedrich von Recklinghausen described the disease in 1882. The gene was mapped to 17q11.2 and cloned in 1990 by two groups; it is one of the largest human genes, with 60 exons across 280 kilobases, which explains its exceptionally high new-mutation rate.
+mut: Loss of function throughout the gene — nonsense, frameshift, splice-site and whole-gene deletion. About half of all cases are de novo. A 1.4 Mb microdeletion removing NF1 and neighbouring genes gives a more severe phenotype.
+mech: Without neurofibromin, RAS remains GTP-loaded and MAPK signalling runs continuously. Tumours require loss of the second NF1 allele in the relevant cell type.
+prog: In juvenile myelomonocytic leukaemia, NF1 loss is one of the initiating lesions. Optic pathway glioma in NF1 behaves better than sporadic low-grade glioma and often needs no treatment. Malignant peripheral nerve sheath tumour, which arises in 8 to 13% of patients over a lifetime, carries a poor prognosis.
+tx: MEK inhibitors transformed management: selumetinib is licensed for inoperable symptomatic plexiform neurofibroma and produces durable responses, and MEK inhibition is now standard in NF1-associated low-grade glioma.
+phen: Café-au-lait macules, axillary and inguinal freckling, Lisch nodules, cutaneous and plexiform neurofibromas, optic pathway glioma, long-bone dysplasia, learning difficulty. Tumour risks: optic and other low-grade glioma, malignant peripheral nerve sheath tumour, juvenile myelomonocytic leukaemia, rhabdomyosarcoma, phaeochromocytoma, breast cancer in young women.
+freq: About 1 in 3,000 births. Found in roughly 10 to 15% of children with juvenile myelomonocytic leukaemia.
+@g PTPN11 — Noonan syndrome | PTPN11
+sum: The commonest cause of Noonan syndrome, and a reminder that a mild germline activating mutation can predispose to leukaemia while a strong somatic one causes it outright.
+fn: Encodes SHP-2, a cytoplasmic protein tyrosine phosphatase that sits immediately downstream of receptor tyrosine kinases and is required for full RAS-MAPK activation. Its own N-terminal SH2 domain folds back and blocks the catalytic site until it is engaged by a phosphorylated receptor.
+hist: Jacqueline Noonan, a paediatric cardiologist, described the syndrome in 1963. Tartaglia and colleagues identified PTPN11 as the cause in 2001 — the first RASopathy gene, and the discovery that created the concept.
+mut: Missense substitutions at the interface between the N-SH2 and phosphatase domains, chiefly in exons 3, 8 and 13. Germline changes (for example N308D) are weakly activating; somatic changes in leukaemia (E76K, D61Y) are strongly activating and would be lethal in the germline.
+mech: The mutation prevents the autoinhibitory fold, leaving SHP-2 constitutively active and RAS-MAPK signalling raised.
+prog: Children with Noonan syndrome may develop a myeloproliferative disorder in infancy that resembles juvenile myelomonocytic leukaemia but frequently resolves without treatment — a crucial distinction, since true JMML needs transplantation. Somatic PTPN11 mutation in JMML is among the worst subgroups, with a high relapse rate after transplant.
+tx: MEK inhibition is active in RAS-pathway disease; trametinib is used in refractory JMML. SHP-2 allosteric inhibitors are in early trials.
+phen: Short stature, pulmonary valve stenosis, hypertrophic cardiomyopathy, webbed neck, pectus deformity, cryptorchidism, bleeding tendency, characteristic facies. Tumour risks: juvenile myelomonocytic leukaemia, ALL, neuroblastoma, rhabdomyosarcoma.
+freq: Noonan syndrome affects about 1 in 1,000 to 1 in 2,500; PTPN11 accounts for roughly half. Somatic PTPN11 mutations occur in about 35% of JMML and 5% of AML.
+@g CBL — Noonan-like syndrome with JMML | CBL
+sum: An E3 ubiquitin ligase whose loss leaves activated receptors on the cell surface instead of destroying them.
+fn: CBL tags activated receptor tyrosine kinases with ubiquitin so they are internalised and degraded. It is the disposal arm of growth factor signalling.
+hist: Named Casitas B-lineage lymphoma after the murine retrovirus v-Cbl that causes B-cell lymphoma in mice. Germline CBL mutations were linked to a Noonan-like syndrome with juvenile myelomonocytic leukaemia in 2010.
+mut: Missense mutations in the linker and RING finger domains, especially codons 371 and 384. In JMML the second allele is typically lost by acquired uniparental disomy of 11q.
+mech: The mutant protein cannot ubiquitinate its targets but still binds them, so activated receptors persist and signal — a dominant negative effect on top of loss of function.
+prog: Unusually, CBL-mutated juvenile myelomonocytic leukaemia often regresses spontaneously and may be observed rather than transplanted. Some children later develop vasculitis and other autoimmune disease.
+tx: Watchful waiting in many cases; MEK inhibition if progression occurs.
+phen: Developmental delay, cryptorchidism, facial features overlapping Noonan syndrome, and juvenile myelomonocytic leukaemia. Vasculopathy is a later feature.
+freq: Germline or somatic CBL abnormalities in about 10 to 15% of juvenile myelomonocytic leukaemia.
+@g HRAS — Costello syndrome | HRAS
+sum: The RASopathy with the highest tumour risk, caused by mutation of the RAS protein itself.
+fn: HRAS is one of the three RAS small GTPases, a molecular switch cycling between active GTP-bound and inactive GDP-bound states, relaying signals from receptor tyrosine kinases to RAF.
+hist: HRAS was the first human oncogene isolated, in 1982, from a bladder carcinoma cell line; the name comes from the Harvey rat sarcoma virus. Jack Costello described the syndrome in 1977 in two unrelated children; Aoki and colleagues found germline HRAS mutations in 2005.
+mut: Germline missense at codon 12 or 13 (usually G12S), the same codons mutated somatically in adult carcinomas but with milder substitutions.
+mech: The mutation impairs GTP hydrolysis, so HRAS remains in the active, GTP-bound state.
+prog: The tumour risk, about 15% lifetime, is the highest of the RASopathies and justifies formal surveillance.
+tx: None established; MEK inhibition is under study.
+phen: Severe failure to thrive, coarse facial features, deep palmar and plantar creases, papillomata around the nose and mouth, hypertrophic cardiomyopathy, and a characteristic sociable personality. Tumours: embryonal rhabdomyosarcoma above all, then neuroblastoma and transitional cell carcinoma of the bladder in adolescence.
+freq: Rare, a few hundred reported families, but a recognisable face that should prompt testing.
+S: Chromatin, SWI/SNF and the hedgehog pathway
+@g SMARCB1 — rhabdoid tumour predisposition | SMARCB1
+sum: The clearest single-gene cancer in medicine: lose both copies and a rhabdoid tumour follows, often in the first year of life, with almost no other mutations in the genome.
+fn: Also called INI1, hSNF5 and BAF47. A core subunit of the SWI/SNF (BAF) chromatin remodelling complex, which uses ATP to slide nucleosomes and keep enhancers of differentiation genes open.
+hist: Versteege and colleagues identified biallelic SMARCB1 inactivation in rhabdoid tumours in 1998. SMARC stands for SWI/SNF-related, matrix-associated, actin-dependent regulator of chromatin; INI1 for integrase interactor 1, from its discovery as a protein binding HIV integrase.
+mut: Biallelic truncating mutation or deletion at 22q11.2. Roughly a third of children with a rhabdoid tumour carry a germline variant, often de novo.
+mech: Without SMARCB1 the BAF complex cannot maintain enhancers at differentiation genes, while polycomb repression through EZH2 dominates — a purely epigenetic cancer, with one of the lowest mutation burdens of any human tumour.
+prog: Poor, particularly in infants and with germline disease. Atypical teratoid/rhabdoid tumour of the brain and malignant rhabdoid tumour of the kidney both behave aggressively, though intensive multimodal regimens cure a minority.
+tx: EZH2 inhibition is the rational counter-move: tazemetostat is licensed for SMARCB1-deficient epithelioid sarcoma and is in paediatric trials for rhabdoid tumours.
+phen: Loss of nuclear INI1 staining on immunohistochemistry is diagnostic and is now performed on every undifferentiated paediatric tumour. Rhabdoid morphology — eccentric nuclei with prominent nucleoli and eosinophilic inclusions. Germline carriers may develop synchronous brain and kidney tumours, and schwannomatosis in milder variants.
+freq: Rhabdoid tumours account for 1 to 2% of childhood cancers but up to 20% of brain tumours in infants.
+@g PTCH1 — Gorlin syndrome | PTCH1
+sum: The receptor that keeps hedgehog signalling off; lose it and the pathway runs unopposed.
+fn: Patched-1 is a twelve-pass transmembrane receptor that holds the G-protein-coupled-receptor-like protein smoothened (SMO) inactive. When sonic hedgehog ligand binds PTCH1, that inhibition is lifted, SMO signals, and GLI transcription factors activate proliferation genes. Essential for cerebellar granule cell and skin development.
+hist: The Drosophila gene patched was named for the patchy cuticle of mutant larvae. Robert Gorlin described the naevoid basal cell carcinoma syndrome in 1960; the human PTCH1 gene was cloned and linked to it in 1996.
+mut: Germline truncating mutations and deletions at 9q22.32, with somatic loss of the second allele. Somatic PTCH1 mutation is also the commonest event in sporadic SHH medulloblastoma.
+mech: Loss of the inhibitor leaves SMO constitutively active and GLI1/GLI2 permanently switched on, driving proliferation of cerebellar granule precursors and basal keratinocytes.
+prog: SHH medulloblastoma in children between 3 and 16 years is intermediate risk; in infants the SHH subgroup does comparatively well, whereas SHH tumours with TP53 mutation in older children do badly.
+tx: SMO inhibitors (vismodegib, sonidegib) produce dramatic responses but cause irreversible premature growth-plate fusion, so they are restricted in growing children. Resistance through SMO mutation or downstream GLI2 amplification is usual.
+phen: Macrocephaly, multiple basal cell carcinomas from adolescence, odontogenic keratocysts of the jaw, palmar and plantar pits, falx calcification, bifid ribs, and desmoplastic/nodular medulloblastoma under 3 years. Radiotherapy causes a shower of basal cell carcinomas in the field and must be avoided.
+freq: Gorlin syndrome in about 1 in 31,000. PTCH1 or SUFU germline variants are found in roughly 20% of children with SHH medulloblastoma.
+@g SUFU — SHH medulloblastoma predisposition | SUFU
+sum: The downstream brake on hedgehog signalling, and in infants a more ominous finding than PTCH1.
+fn: Suppressor of fused binds GLI transcription factors in the cytoplasm and prevents them from entering the nucleus — the last line of defence in the hedgehog pathway, acting below SMO.
+hist: Named from the Drosophila mutant that suppresses the fused phenotype. Germline SUFU mutations were linked to medulloblastoma in 2002 and to a Gorlin-like syndrome without the skeletal features.
+mut: Germline truncating mutations at 10q24.32 with somatic loss of 10q.
+mech: Identical pathway outcome to PTCH1 loss, but because SUFU acts downstream of SMO, SMO inhibitors do not work.
+prog: Infant SHH medulloblastoma with SUFU loss behaves worse than the PTCH1-driven form and is now used to separate SHH-infant subgroups.
+tx: SMO inhibitors are ineffective by position in the pathway; GLI-directed approaches remain experimental.
+phen: Medulloblastoma under 3 years, with macrocephaly but usually without jaw cysts or basal cell carcinomas; also meningioma and, rarely, nephroblastomatosis.
+freq: Germline SUFU in about 3% of all medulloblastoma and a higher proportion of infant SHH cases.
+S: Growth, overgrowth and the PI3K pathway
+@g PTEN — PTEN hamartoma tumour syndrome | PTEN
+sum: The principal brake on PI3K signalling, and the gene behind Cowden and Bannayan-Riley-Ruvalcaba syndromes.
+fn: A lipid phosphatase that removes the 3-phosphate from PIP3, reversing the reaction PI3K performs and so switching off AKT and mTOR. It also has nuclear roles in chromosome stability.
+hist: Identified independently in 1997 by three groups and given three names: PTEN (phosphatase and tensin homolog), MMAC1 (mutated in multiple advanced cancers) and TEP1. Cowden syndrome is named after Rachel Cowden, the patient described in 1963.
+mut: Germline truncating and missense mutations at 10q23.31; somatic loss is common in many cancers, including about 10% of T-ALL.
+mech: Without PTEN, PIP3 accumulates, AKT is constitutively phosphorylated and mTOR drives growth and protein synthesis.
+prog: In children the syndrome causes benign overgrowth far more often than malignancy; the cancer risks (thyroid, breast, endometrial, renal) accrue in adulthood.
+tx: mTOR inhibitors (sirolimus, everolimus) for symptomatic overgrowth and vascular anomalies.
+phen: Macrocephaly in essentially all carriers, trichilemmomas, oral papillomas, lipomas, hamartomatous polyps, pigmented macules of the glans penis, autism spectrum disorder with macrocephaly, Lhermitte-Duclos dysplastic cerebellar gangliocytoma. Macrocephaly with developmental delay is the paediatric indication to test.
+freq: About 1 in 200,000. PTEN variants are found in up to 10% of children with macrocephaly and autism.
+@g TSC1 and TSC2 — tuberous sclerosis complex | TSC1, TSC2
+sum: Two genes, one protein complex, and the paediatric syndrome with the most satisfying targeted treatment.
+fn: Hamartin (TSC1) and tuberin (TSC2) form a complex that inactivates the GTPase RHEB and thereby switches off mTOR complex 1. They are the integration point where growth-factor, energy and oxygen signals converge on cell growth.
+hist: Désiré-Magloire Bourneville described tuberous sclerosis in 1880, naming it for the potato-like cortical tubers. TSC2 was cloned in 1993 by a consortium, TSC1 in 1997. Hamartin and tuberin were named for the hamartomas they prevent.
+mut: Inactivating mutations with second-hit loss in lesions. TSC2 disease is generally more severe than TSC1; about two-thirds of cases are de novo. Contiguous deletion of TSC2 with the adjacent PKD1 gene causes tuberous sclerosis with severe polycystic kidney disease.
+mech: Loss of the complex leaves RHEB GTP-bound and mTORC1 constitutively active, driving cell growth, protein synthesis and the hamartomatous lesions.
+prog: Subependymal giant cell astrocytoma is benign histologically but causes obstructive hydrocephalus; outcome is excellent when treated.
+tx: The outstanding example of mechanism-led therapy. Everolimus shrinks subependymal giant cell astrocytoma and renal angiomyolipoma and reduces seizure frequency; vigabatrin is first-line for the infantile spasms, which are highly characteristic.
+phen: Cortical tubers and subependymal nodules, subependymal giant cell astrocytoma, cardiac rhabdomyoma (often detected antenatally and usually regressing), renal angiomyolipoma, facial angiofibroma, shagreen patch, ungual fibroma, hypomelanotic macules, lymphangioleiomyomatosis in women, epilepsy and autism.
+freq: About 1 in 6,000 births.
+@g CDKN1C and IGF2 — Beckwith-Wiedemann spectrum | CDKN1C, IGF2
+sum: Not a mutation at all in most cases, but a failure of imprinting at 11p15 — and the commonest overgrowth cause of Wilms tumour.
+fn: The 11p15 region contains two imprinted domains. IGF2, a fetal growth factor, is expressed only from the paternal allele; H19 and the cyclin-dependent kinase inhibitor CDKN1C (p57KIP2) are expressed only from the maternal allele. The balance sets fetal growth.
+hist: John Bruce Beckwith and Hans-Rudolf Wiedemann described the syndrome independently in 1963 and 1964. The imprinting mechanism was worked out through the 1990s and made this the textbook human imprinting disorder.
+mut: Loss of methylation at imprinting centre 2 (about 50%), paternal uniparental disomy of 11p15 (about 20%), gain of methylation at imprinting centre 1 (about 5%), CDKN1C mutation (about 5%, and the usual cause of familial cases), and chromosomal rearrangement.
+mech: All routes converge on a double dose of IGF2 and a reduced dose of CDKN1C — more growth signal, less cell-cycle brake.
+prog: Tumours are usually curable; the clinical priority is detecting them early by surveillance.
+tx: None targeted. Three-monthly abdominal ultrasound until 7 years is the standard surveillance for Wilms tumour, with serum alpha-fetoprotein to 4 years for hepatoblastoma in the higher-risk molecular subgroups.
+phen: Macroglossia, omphalocele or umbilical hernia, lateralised overgrowth (hemihypertrophy), ear creases and pits, neonatal hypoglycaemia from islet hyperplasia, organomegaly, nephromegaly. Tumour risk is highest with paternal uniparental disomy and with gain of methylation at IC1 (Wilms tumour), and much lower with CDKN1C mutation, which tends instead to neuroblastoma.
+freq: About 1 in 10,000 births. Overall tumour risk roughly 8%, mainly Wilms tumour and hepatoblastoma, almost all before 8 years.
+S: DNA repair and chromosomal instability
+@g ATM — ataxia-telangiectasia | ATM
+sum: The master kinase of the DNA double-strand break response, and the reason these children must never receive standard-dose radiotherapy.
+fn: A large phosphatidylinositol-3-kinase-related kinase recruited to double-strand breaks by the MRN complex. It phosphorylates p53, CHK2, BRCA1, NBN and hundreds of other substrates to arrest the cell cycle and coordinate repair.
+hist: The disease was described by Syllaba and Henner in 1926 and by Louis-Bar in 1941. Savitsky and colleagues cloned the gene in 1995 and named it ataxia-telangiectasia mutated, after the two cardinal clinical features.
+mut: Biallelic truncating mutations cause the disease; heterozygous carriers (about 1% of the population) have a modestly raised breast cancer risk and are not clinically affected.
+mech: Without ATM, double-strand breaks are not signalled, the cell cycle does not arrest, and the lymphoid system — which deliberately creates double-strand breaks during V(D)J recombination and class switching — is particularly vulnerable.
+prog: Lymphoid malignancy in ataxia-telangiectasia is curable but treatment-related mortality is high because of extreme radiosensitivity and poor tolerance of chemotherapy.
+tx: No targeted therapy for the syndrome. ATM-deficient tumours are sensitive to PARP inhibition and to ATR inhibition in trials. Dose-reduced protocols without radiotherapy are essential.
+phen: Progressive cerebellar ataxia from toddlerhood, oculocutaneous telangiectasia, recurrent sinopulmonary infection, raised alpha-fetoprotein, low IgA and IgG2, thymic hypoplasia. Cancers: T-cell leukaemia and lymphoma above all, then Hodgkin lymphoma and later breast cancer.
+freq: About 1 in 40,000 to 1 in 100,000. Cancer develops in about a third of patients.
+@g Fanconi anaemia genes | FANCA, BRCA2
+sum: Twenty-three genes, one pathway, and a disease defined by the inability to repair the crosslinks that alkylating chemotherapy creates.
+fn: The Fanconi pathway repairs interstrand crosslinks. Damage activates a core complex that monoubiquitinates FANCD2 and FANCI; these recruit nucleases and homologous recombination proteins — including BRCA1 (FANCS) and BRCA2 (FANCD1) — to excise and repair the lesion.
+hist: Guido Fanconi described the familial aplastic anaemia in 1927. FANCA, which accounts for most cases, was cloned in 1996. The recognition that BRCA2 is FANCD1 in 2002 united inherited breast cancer with a childhood bone marrow failure syndrome.
+mut: Biallelic loss-of-function in any of the pathway genes, almost always autosomal recessive; FANCB is X-linked. FANCA accounts for about 60 to 70%.
+mech: Unrepaired crosslinks cause chromosome breakage, radial figures and cell death — the basis of the diagnostic diepoxybutane or mitomycin C breakage test. Surviving marrow clones acquire monosomy 7 or 3q gain and progress to myelodysplasia and AML.
+prog: Myelodysplasia or AML develops in about a third by 40 years; the cumulative risk of squamous cell carcinoma of the head, neck and anogenital region is very high and rises steeply after transplantation.
+tx: Androgens and haematopoietic stem cell transplantation with markedly reduced-intensity, usually fludarabine-based, conditioning; standard doses are lethal. Gene therapy is in trials. Biallelic BRCA2 carriers are candidates for PARP inhibition.
+phen: Short stature, radial ray anomalies including absent thumbs, café-au-lait macules, microcephaly, renal anomalies, and progressive marrow failure from a median of 7 years. About a third have no physical anomalies at all, so chromosome breakage testing is mandatory before transplant in any child with aplastic anaemia. Biallelic BRCA2 or PALB2 mutations give a severe infantile phenotype with medulloblastoma, Wilms tumour and AML.
+freq: About 1 in 130,000 births, far higher in some founder populations such as Ashkenazi Jews and Afrikaners.
+@g Mismatch repair genes — CMMRD and Lynch syndrome | MLH1, MSH2, MSH6, PMS2
+sum: Heterozygous loss gives adult Lynch syndrome; biallelic loss gives one of the most aggressive childhood cancer syndromes there is.
+fn: The mismatch repair system proofreads newly replicated DNA. MSH2 pairs with MSH6 to recognise a mismatch; MLH1 pairs with PMS2 to recruit the excision machinery.
+hist: Henry Lynch described the familial cancer clustering in the 1960s. MSH2 was cloned in 1993 and MLH1 in 1994. Constitutional mismatch repair deficiency was delineated in the 1990s as the biallelic counterpart.
+mut: Heterozygous germline loss-of-function in Lynch syndrome; biallelic loss in CMMRD, most often in PMS2 or MSH6, which have the weakest heterozygous phenotype — so the parents are often unaffected and the family history unhelpful.
+mech: Replication errors accumulate, producing microsatellite instability and, over time, an enormous mutational burden — the highest of any childhood tumour, often with secondary POLE or POLD1 mutation producing an ultra-hypermutant genome.
+prog: CMMRD-associated high-grade glioma has a poor prognosis with conventional treatment but is the paediatric tumour most likely to respond to immunotherapy.
+tx: The hypermutant phenotype generates abundant neoantigens, and immune checkpoint inhibition with nivolumab or pembrolizumab produces durable responses in replication-repair-deficient high-grade glioma — one of the few genuine breakthroughs in that disease.
+phen: Café-au-lait macules closely mimicking neurofibromatosis type 1, so CMMRD must be considered in any child with café-au-lait macules and a brain tumour or lymphoma. Tumours: high-grade glioma, T-cell lymphoma and leukaemia, and gastrointestinal cancers in the teens.
+freq: Lynch syndrome affects about 1 in 300; CMMRD is rare but under-recognised, and consanguinity raises the risk.
+@g NBN and BLM — chromosomal instability syndromes | NBN, BLM
+sum: Two recessive conditions in which the cell cannot keep its chromosomes intact, with microcephaly and short stature as the clinical signature.
+fn: Nibrin (NBN) is the regulatory component of the MRE11-RAD50-NBN complex that senses double-strand breaks and recruits ATM. The BLM helicase unwinds DNA at stalled replication forks and dissolves recombination intermediates, preventing excessive sister chromatid exchange.
+hist: Nijmegen breakage syndrome is named after the Dutch city where it was described; NBN was cloned in 1998 and the Slavic founder variant 657del5 accounts for most cases. David Bloom described his syndrome in 1954; Ellis and German cloned BLM in 1995.
+mut: Biallelic hypomorphic mutations; complete loss of either gene is embryonic lethal.
+mech: Failure of double-strand break signalling (NBN) or of replication fork resolution (BLM) produces chromosomal rearrangement. Bloom syndrome cells show a tenfold increase in sister chromatid exchange — the diagnostic test.
+prog: Cancer risk is high and multiplicity common; conventional chemotherapy is poorly tolerated.
+tx: None targeted. Avoid radiotherapy and reduce chemotherapy doses.
+phen: Nijmegen breakage syndrome: severe microcephaly with a sloping forehead, short stature, immunodeficiency and lymphoid malignancy, especially diffuse large B-cell lymphoma. Bloom syndrome: proportionate short stature, sun-sensitive facial erythema, immunodeficiency, diabetes, and cancers of every type at a young age.
+freq: Both rare; NBN carrier frequency reaches 1 in 150 in some Slavic populations.
+S: Inherited bone marrow failure and myeloid predisposition
+@g RUNX1 — familial platelet disorder with myeloid malignancy | RUNX1
+sum: The same gene that is disrupted somatically by t(8;21) causes an inherited thrombocytopenia with a high risk of leukaemia.
+fn: RUNX1 binds DNA through its runt domain, partnering CBFβ to form core binding factor — the master transcriptional regulator of definitive haematopoiesis and of megakaryocyte maturation.
+hist: Named after the Drosophila segmentation gene runt, whose DNA-binding domain it shares; formerly AML1 and CBFA2. Song and colleagues described germline RUNX1 mutations in familial platelet disorder in 1999.
+mut: Germline missense in the runt domain (often dominant negative) or truncating mutations and whole-gene deletions (haploinsufficiency).
+mech: Reduced core binding factor activity impairs megakaryopoiesis, giving lifelong mild thrombocytopenia; a second somatic event — commonly loss of the wild-type allele, or mutation in a second RUNX1 allele, CDC25C or GATA2 — precipitates myelodysplasia or AML.
+prog: Lifetime risk of myeloid malignancy around 40%. Important practically: a related marrow donor must be screened for the familial variant before transplantation.
+tx: No targeted therapy; surveillance with blood counts and marrow examination, and transplantation when a clone emerges.
+phen: Lifelong mild to moderate thrombocytopenia with a platelet function defect, easy bruising, and normal physical appearance — easily mistaken for immune thrombocytopenia, and sometimes treated as such for years.
+freq: Rare but probably under-diagnosed; found in about 1% of adults with myelodysplasia or AML and should be sought in any family with more than one affected member.
+@g GATA2 — GATA2 deficiency | GATA2
+sum: A single gene uniting monocytopenia, mycobacterial infection, lymphoedema and childhood myelodysplasia — four syndromes that turned out to be one.
+fn: A zinc-finger transcription factor required for the generation and maintenance of haematopoietic stem cells, and for lymphatic valve development.
+hist: Described in 2011 from four directions at once: MonoMAC syndrome, DCML deficiency (dendritic cell, monocyte and lymphocyte deficiency), Emberger syndrome with lymphoedema, and familial myelodysplasia. All proved to be GATA2 haploinsufficiency.
+mut: Truncating and missense mutations in the zinc-finger domains, and deletions of a critical intron 5 enhancer — so the enhancer must be sequenced if coding analysis is negative.
+mech: Haploinsufficiency progressively exhausts the stem cell pool. Monosomy 7 or trisomy 8 then appears in the surviving clone, and myelodysplasia follows.
+prog: About 70% develop myelodysplasia or AML, usually in adolescence; monosomy 7 is the commonest accompanying cytogenetic change. Outcome depends on transplanting before organ damage accumulates.
+tx: Allogeneic stem cell transplantation is curative and should be performed early. Related donors must be screened for the variant.
+phen: Severe monocytopenia with absent B and NK cells, disseminated non-tuberculous mycobacterial and HPV infection, pulmonary alveolar proteinosis, primary lymphoedema, deafness. GATA2 deficiency accounts for about 70% of children with myelodysplasia and monosomy 7 — so test every such child.
+freq: The commonest identified germline cause of paediatric myelodysplasia.
+@g SAMD9 and SAMD9L — MIRAGE and ataxia-pancytopenia | SAMD9, SAMD9L
+sum: Gain-of-function genes on chromosome 7 whose mutations explain why monosomy 7 appears in childhood marrow failure — and sometimes why it disappears again.
+fn: Both are interferon-induced growth-restricting proteins that suppress cell proliferation, probably as part of antiviral defence.
+hist: SAMD9 mutations were found in MIRAGE syndrome in 2016 (myelodysplasia, infection, restriction of growth, adrenal hypoplasia, genital phenotypes, enteropathy), and SAMD9L in ataxia-pancytopenia syndrome at about the same time. The genes sit adjacent on 7q21.2.
+mut: Germline gain-of-function missense mutations that make the protein more growth-suppressive than normal.
+mech: The mutant protein restricts the growth of haematopoietic cells. Cells that delete the mutant allele — by losing chromosome 7 entirely, giving monosomy 7, or by acquiring a compensating loss-of-function mutation or uniparental disomy of the normal allele — gain a survival advantage. Monosomy 7 is therefore an escape mechanism, which is why it is so characteristic.
+prog: Depends on which escape route the marrow takes. Revertant mosaicism through uniparental disomy can lead to spontaneous haematological recovery; monosomy 7 leads to myelodysplasia and needs transplantation.
+tx: Transplantation when a monosomy 7 clone emerges; observation when the clone is a benign revertant. Distinguishing the two is the whole clinical problem.
+phen: MIRAGE syndrome: intrauterine growth restriction, adrenal hypoplasia, recurrent infection, enteropathy and genital anomalies, usually fatal in early childhood. SAMD9L: cerebellar ataxia with pancytopenia and a milder course.
+freq: Rare individually, but together they account for a meaningful share of childhood myelodysplasia with monosomy 7.
+@g ETV6 — thrombocytopenia with leukaemia predisposition | ETV6
+sum: The other face of ETV6: somatically it is the commonest fusion partner in childhood ALL, and in the germline it causes familial thrombocytopenia with a risk of the same disease.
+fn: An ETS-family transcriptional repressor required for bone marrow haematopoiesis after birth and for megakaryocyte maturation.
+hist: Cloned in 1994 as the partner in t(5;12) in chronic myelomonocytic leukaemia and named TEL for translocation ETS leukaemia. Germline ETV6 variants causing thrombocytopenia with leukaemia predisposition were described in 2015.
+mut: Germline missense mutations in the ETS DNA-binding domain, acting dominant negatively.
+mech: Impaired repression of ETV6 target genes blocks megakaryocyte maturation; a second somatic hit, often a 12p deletion removing the normal allele, allows leukaemic transformation.
+prog: Lifetime risk of haematological malignancy around 30%, usually B-ALL in childhood.
+tx: None targeted; surveillance and donor screening.
+phen: Mild thrombocytopenia with red cell macrocytosis, often first noticed incidentally, and a family history of ALL. Any child with ALL and long-standing thrombocytopenia in a parent deserves germline ETV6 testing.
+freq: Rare; found in about 1% of children with B-ALL who are tested systematically.
+@g CEBPA — familial AML | CEBPA
+sum: A germline mutation in one part of the gene, a somatic mutation in another, and near-complete penetrance of AML.
+fn: CCAAT/enhancer binding protein alpha is a basic leucine-zipper transcription factor that drives granulocytic differentiation and restrains proliferation. It produces a long active p42 isoform and a short dominant-negative p30 isoform from alternative start sites.
+hist: Identified as a liver transcription factor in 1988; somatic mutations in AML were reported in 2001 and the first germline families in 2004.
+mut: Germline mutations are N-terminal frameshifts that abolish p42 and leave p30; the acquired second hit is typically a C-terminal in-frame mutation in the basic leucine zipper domain of the other allele. Sporadic AML shows the same biallelic pattern somatically.
+mech: Loss of the full-length activator blocks granulocytic differentiation while the short isoform acts dominant negatively.
+prog: Biallelic — or specifically in-frame bZIP — CEBPA mutation is a favourable-risk AML marker in children and adults. Germline carriers have a near 100% lifetime risk of AML but relapses are often genuinely new leukaemias rather than true relapse, and respond again to standard treatment.
+tx: Standard AML therapy; the favourable risk means transplantation in first remission is usually not required, though germline status influences donor choice.
+phen: AML with no preceding cytopenia and usually a normal karyotype, often with aberrant CD7 expression. Blood counts are normal until leukaemia appears, so surveillance is difficult.
+freq: Germline CEBPA accounts for under 1% of AML but must be excluded whenever biallelic CEBPA mutation is found, because the family implications are large.
+S: Embryonal tumour predisposition
+@g WT1 — WAGR and Denys-Drash | WT1
+sum: A transcription factor needed to build the kidney and the gonad; lose it and both fail, with Wilms tumour the consequence.
+fn: A zinc-finger transcription factor expressed in the developing kidney, gonad, spleen and mesothelium. It controls the mesenchymal-to-epithelial transition that forms nephrons, and sex determination. It can act as activator or repressor depending on its splice isoform.
+hist: Max Wilms described the tumour in 1899. The gene was cloned in 1990 from the 11p13 deletions seen in WAGR syndrome, and was the first gene for which Knudson's model was tested in a non-retinal tumour.
+mut: Whole-gene deletion with the neighbouring PAX6 gene in WAGR syndrome; missense mutations in zinc fingers 2 and 3 (often R394W) in Denys-Drash syndrome, acting dominant negatively; and somatic mutation in about 15% of sporadic Wilms tumours, usually with CTNNB1 mutation.
+mech: Failure of nephrogenic rests to mature leaves persistent embryonal tissue — nephrogenic rests — which are the precursor lesion of Wilms tumour.
+prog: WT1-mutant Wilms tumours are often stromal-predominant, bilateral and of favourable histology, but the renal failure from the accompanying nephropathy is the long-term threat.
+tx: None targeted. Nephron-sparing surgery is the priority because of the underlying glomerulopathy.
+phen: WAGR: Wilms tumour, aniridia (from PAX6 deletion), genitourinary anomalies, and range of developmental delay — aniridia in a newborn mandates renal surveillance. Denys-Drash: diffuse mesangial sclerosis with early renal failure, male pseudohermaphroditism and Wilms tumour. Frasier syndrome from intron 9 splice mutations gives focal segmental glomerulosclerosis and gonadoblastoma.
+freq: WT1 abnormalities account for about 10 to 15% of Wilms tumour; aniridia carries a Wilms risk of roughly 50%.
+@g DICER1 — DICER1 syndrome | DICER1
+sum: A mutation in the machinery that makes microRNAs, producing a scattered but highly characteristic set of tumours.
+fn: An RNase III enzyme that cuts precursor microRNA hairpins into mature microRNAs. It has two cutting domains: RNase IIIa makes the 5p strand and RNase IIIb the 3p strand.
+hist: Named in 2001 for its action of dicing double-stranded RNA. Hill and colleagues linked germline DICER1 mutations to familial pleuropulmonary blastoma in 2009.
+mut: A germline loss-of-function mutation anywhere in the gene, plus a somatic missense hotspot mutation in the RNase IIIb domain of the other allele (codons 1705, 1709, 1810, 1813) — a characteristic two-hit pattern in which the second hit is not a loss but a specific change of function.
+mech: The RNase IIIb hotspot mutation selectively abolishes production of 5p-derived microRNAs, including the let-7 family, which normally restrain the oncogenes RAS and MYC. The 3p microRNAs are preserved, so this is a selective, not a global, failure of microRNA processing.
+prog: Pleuropulmonary blastoma type I (purely cystic) in infancy is curable; progression to type II and III (solid) carries a much worse outcome, which is why early detection of lung cysts matters.
+tx: None targeted. Surveillance: chest imaging in infancy, thyroid ultrasound, and pelvic ultrasound through adolescence.
+phen: Pleuropulmonary blastoma, cystic nephroma, multinodular goitre and differentiated thyroid carcinoma, Sertoli-Leydig cell tumour of the ovary, embryonal rhabdomyosarcoma of the cervix, nasal chondromesenchymal hamartoma, pituitary blastoma, pineoblastoma, ciliary body medulloepithelioma. A lung cyst in an infant with a family history of goitre is the classic trigger to test.
+freq: Germline DICER1 variants in about 1 in 10,600 people, with low penetrance for most tumours but near-complete for multinodular goitre in women.
+@g ALK — familial neuroblastoma | ALK
+sum: The one gene that explains most hereditary neuroblastoma, and the only one with a drug.
+fn: Anaplastic lymphoma kinase is a receptor tyrosine kinase expressed transiently in the developing nervous system, where it supports sympathetic neuroblast survival and differentiation; in the adult it is essentially silent.
+hist: Discovered in 1994 as the fusion partner in t(2;5) in anaplastic large cell lymphoma, which gave it its name. Germline ALK mutations were shown to cause familial neuroblastoma in 2008 by Mossé and by Janoueix-Lerosey.
+mut: Germline activating missense in the kinase domain, chiefly R1275Q, F1174L and F1245C. The same codons are mutated somatically in about 8 to 10% of sporadic neuroblastoma, and ALK is also amplified in some MYCN-amplified tumours.
+mech: The mutation stabilises the active conformation of the kinase, giving ligand-independent signalling through RAS-MAPK and PI3K.
+prog: Somatic ALK mutation is associated with worse outcome in high-risk disease, particularly F1174L alongside MYCN amplification. Germline ALK families may have multifocal disease and a younger age at onset.
+tx: The clearest targeted opportunity in neuroblastoma. Crizotinib works poorly against F1174L, but the third-generation inhibitor lorlatinib is active against all the common variants and is now in frontline high-risk trials.
+phen: Familial neuroblastoma, often multifocal or bilateral adrenal, sometimes with congenital central hypoventilation when PHOX2B is involved instead.
+freq: Familial neuroblastoma accounts for 1 to 2% of cases, and ALK explains about 75% of those. Somatic ALK aberrations occur in roughly 14% of high-risk neuroblastoma.
+@g PHOX2B — neuroblastoma with Hirschsprung and hypoventilation | PHOX2B
+sum: The master gene of autonomic nervous system development; its failure explains a triad that would otherwise look like coincidence.
+fn: A paired-like homeobox transcription factor required for the differentiation of all autonomic neurons — sympathetic ganglia, enteric plexus and the brainstem respiratory centres.
+hist: Identified in 2003 as the cause of congenital central hypoventilation syndrome, and in 2004 as the first germline neuroblastoma predisposition gene.
+mut: Polyalanine repeat expansions cause congenital central hypoventilation syndrome; non-polyalanine frameshift and missense mutations are the ones associated with neuroblastoma.
+mech: Loss of the differentiation instruction leaves neural crest precursors undifferentiated and prone to malignant transformation, while the same failure in the brainstem and gut causes hypoventilation and aganglionosis.
+prog: Neuroblastoma in this setting is often of favourable biology, but the respiratory disease dominates management.
+tx: None targeted; ventilatory support and standard neuroblastoma management.
+phen: The "neurocristopathy" triad: congenital central hypoventilation (Ondine's curse, with normal ventilation when awake), Hirschsprung disease, and neuroblastoma or ganglioneuroblastoma. Any infant with hypoventilation and an abdominal mass should be tested.
+freq: Rare; accounts for a small minority of familial neuroblastoma, but almost all cases of the triad.
+@g TRIM28 and other Wilms predisposition genes | TRIM28, REST
+sum: The newer Wilms tumour genes, which together explain many of the familial cases that WT1 does not.
+fn: TRIM28 (KAP1) is a transcriptional co-repressor that silences target genes through heterochromatin; REST is a repressor that keeps neuronal genes switched off in non-neuronal tissue.
+hist: Germline TRIM28 mutations were linked to familial and bilateral Wilms tumour in 2019; REST was identified as a Wilms predisposition gene in 2015.
+mut: Truncating germline mutations with loss of the second allele in the tumour.
+mech: Loss of repression of developmental programmes in the metanephric blastema.
+prog: TRIM28-mutant tumours are characteristically epithelial-type and of favourable histology; they often present in young girls and may be bilateral.
+tx: None targeted; standard Wilms therapy with surveillance of the contralateral kidney.
+phen: Isolated Wilms tumour, often bilateral or multifocal, without overgrowth or syndromic features — which is precisely why these genes were found so late.
+freq: TRIM28 explains about 1 to 2% of Wilms tumour and a higher share of bilateral cases.
+S: Endocrine tumour predisposition
+@g RET — multiple endocrine neoplasia type 2 | RET
+sum: The only cancer predisposition gene for which the genotype dictates the exact age of prophylactic surgery.
+fn: A receptor tyrosine kinase for the GDNF family of ligands, required for the development of the enteric nervous system, the kidney and the neural crest-derived C cells of the thyroid.
+hist: Isolated in 1985 by Takahashi and named RET for "rearranged during transfection", because it was first found as an artificially rearranged gene in a transfection assay. Linked to MEN2 in 1993.
+mut: Activating missense mutations. Cysteine codons in the extracellular domain (609, 611, 618, 620, 634) cause MEN2A by forcing ligand-independent dimerisation; M918T in the kinase domain causes MEN2B and is the most aggressive. Loss-of-function mutations in the same gene cause Hirschsprung disease.
+mech: Constitutive kinase activation drives proliferation of C cells, adrenal medulla and parathyroid.
+prog: Medullary thyroid carcinoma is near-inevitable and determines outcome; it is curable only before it spreads, hence prophylactic thyroidectomy.
+tx: Prophylactic total thyroidectomy timed by mutation: in the first year of life for M918T (MEN2B), before 5 years for codon 634, and later for lower-risk codons. Selective RET inhibitors (selpercatinib, pralsetinib) are highly active in advanced disease and in RET-fusion cancers.
+phen: MEN2A: medullary thyroid carcinoma, phaeochromocytoma, primary hyperparathyroidism. MEN2B: medullary thyroid carcinoma and phaeochromocytoma with a marfanoid habitus, mucosal neuromas of the lips and tongue, and intestinal ganglioneuromatosis — the physical signs often precede the cancer by years and are the reason to look.
+freq: MEN2 affects about 1 in 30,000; MEN2B is usually a de novo mutation.
+@g VHL — von Hippel-Lindau disease | VHL
+sum: An oxygen sensor whose loss makes the cell behave as though permanently hypoxic.
+fn: The VHL protein is the substrate recognition component of an E3 ubiquitin ligase that, in the presence of oxygen, tags hypoxia-inducible factor alpha for destruction. Without oxygen, or without VHL, HIF accumulates and switches on VEGF, erythropoietin and glucose transporters.
+hist: Eugen von Hippel described the retinal angiomas in 1904 and Arvid Lindau the cerebellar lesions in 1926. The gene was cloned in 1993; its role in oxygen sensing earned the 2019 Nobel Prize for Kaelin, Ratcliffe and Semenza.
+mut: Germline loss of function with somatic loss of the second allele. Type 1 variants (truncating) give a low phaeochromocytoma risk; type 2 missense variants give a high one.
+mech: Constitutive HIF signalling drives angiogenesis and glycolysis, producing the characteristically vascular tumours.
+prog: Determined by surveillance: lesions found early are curable, and renal cell carcinoma is the leading cause of death if missed.
+tx: The HIF-2α inhibitor belzutifan is licensed for VHL-associated renal cell carcinoma, haemangioblastoma and pancreatic neuroendocrine tumour, and can defer surgery — mechanism-led treatment arriving a quarter of a century after the gene.
+phen: Retinal and central nervous system haemangioblastoma, clear cell renal cell carcinoma, phaeochromocytoma and paraganglioma, pancreatic cysts and neuroendocrine tumours, endolymphatic sac tumours, epididymal cystadenoma. Surveillance begins in childhood with annual ophthalmoscopy and plasma metanephrines.
+freq: About 1 in 36,000 births.
+@g SDHB and SDHD — hereditary paraganglioma | SDHB, SDHD
+sum: Mitochondrial enzyme subunits that behave as tumour suppressors, and the commonest cause of phaeochromocytoma in children.
+fn: Succinate dehydrogenase is complex II of the respiratory chain and also an enzyme of the Krebs cycle, oxidising succinate to fumarate.
+hist: SDHD was linked to hereditary paraganglioma in 2000 and SDHB in 2001 — the first demonstration that a metabolic enzyme could be a tumour suppressor, which reopened the Warburg hypothesis.
+mut: Germline loss-of-function with somatic loss of the second allele. SDHD shows a striking parent-of-origin effect: disease occurs almost only when inherited from the father.
+mech: Loss of enzyme activity causes succinate to accumulate. Succinate inhibits the alpha-ketoglutarate-dependent dioxygenases, which include the prolyl hydroxylases that mark HIF for destruction and the TET enzymes that demethylate DNA. The result is pseudohypoxia and a hypermethylated genome — an oncometabolite, like 2-hydroxyglutarate in IDH-mutant tumours.
+prog: SDHB mutations carry the highest risk of malignant, metastatic paraganglioma, often abdominal and in young patients; SDHD tumours are usually head and neck and benign but multifocal.
+tx: Surgery; metastatic disease is treated with MIBG or peptide receptor radionuclide therapy. Loss of SDHB staining on immunohistochemistry screens for the whole group, whichever subunit is mutated.
+phen: Phaeochromocytoma and paraganglioma at a young age, multifocal or bilateral; also SDH-deficient gastrointestinal stromal tumour (the Carney triad) and renal cell carcinoma. Any child with a phaeochromocytoma should have germline testing — about 80% carry a germline variant in some series, far more than adults.
+freq: Together the commonest hereditary cause of paraganglioma.
+@g MEN1 — multiple endocrine neoplasia type 1 | MEN1
+sum: Three Ps — parathyroid, pancreas, pituitary — from loss of a single nuclear scaffold protein.
+fn: Menin is a nuclear scaffold protein with no enzymatic activity of its own. It binds the KMT2A (MLL) histone methyltransferase complex and directs it to target genes including the cyclin-dependent kinase inhibitors CDKN1B and CDKN2C.
+hist: The syndrome was described by Paul Wermer in 1954. The gene was cloned in 1997 after a long positional search and named simply for the syndrome; the protein was called menin.
+mut: Truncating germline mutations scattered through the gene, with somatic loss of 11q13.
+mech: Loss of menin removes the KMT2A-dependent expression of cell-cycle inhibitors in endocrine tissue.
+prog: Determined by the pancreatic neuroendocrine tumours, which are the main cause of death; parathyroid disease is almost universal but rarely fatal.
+tx: Surgery and surveillance. The menin-KMT2A interaction is a drug target from the other direction: menin inhibitors (revumenib, ziftomenib) block the menin-KMT2A complex and are active in KMT2A-rearranged and NPM1-mutant leukaemia — the same protein interaction exploited in the opposite direction.
+phen: Primary hyperparathyroidism (usually the first manifestation, often in the teens), pancreatic neuroendocrine tumours including gastrinoma and insulinoma, anterior pituitary adenoma (prolactinoma commonest), and adrenocortical, carcinoid and cutaneous lesions. Surveillance begins at about 5 years with calcium and prolactin.
+freq: About 1 in 30,000.
+S: Chromosomal and miscellaneous predisposition
+@g Trisomy 21 — Down syndrome | 21q22.12
+sum: The commonest genetic cause of leukaemia predisposition in children, with a risk pattern unlike any other.
+fn: Not a gene but an extra copy of chromosome 21. The dosage-sensitive region at 21q22 contains RUNX1, ERG, ETS2, DYRK1A and the microRNA cluster miR-125b-2 — all with roles in haematopoiesis.
+hist: John Langdon Down described the clinical syndrome in 1866; Jérôme Lejeune, Marthe Gautier and Raymond Turpin demonstrated the extra chromosome in 1959, the first chromosomal cause of a human disease.
+mut: Constitutional trisomy 21, usually from maternal meiotic non-disjunction. The leukaemic events are somatic: a truncating GATA1 mutation in exon 2 for transient abnormal myelopoiesis and myeloid leukaemia of Down syndrome, and CRLF2 rearrangement or JAK2 mutation in Down syndrome ALL.
+mech: Trisomy 21 expands fetal liver megakaryocyte-erythroid progenitors; a GATA1 mutation in one of them produces the short truncated GATA1s isoform and causes transient abnormal myelopoiesis. Further mutations in cohesin, EZH2 or signalling genes convert it to myeloid leukaemia.
+prog: Myeloid leukaemia of Down syndrome is exquisitely chemosensitive and has an excellent outcome with reduced-intensity therapy, because the blasts are unusually sensitive to cytarabine. Down syndrome ALL does worse than other ALL, with more treatment-related mortality and more relapse.
+tx: Dose reduction is the key intervention in both: avoid high-dose methotrexate toxicity and anthracycline excess. Children with Down syndrome and ALL are the group in whom JAK inhibition is most often relevant, given the high rate of CRLF2 and JAK2 abnormalities.
+phen: Transient abnormal myelopoiesis affects 10% of neonates with Down syndrome and resolves spontaneously in most, but about 20% of those go on to myeloid leukaemia within 4 years. The leukaemia is typically megakaryoblastic, presents under 4 years, and is often preceded by myelodysplasia.
+freq: Children with Down syndrome have a 10 to 20-fold increased risk of leukaemia overall, about 150-fold for megakaryoblastic AML, and a reduced risk of solid tumours.
+@g GPC3 — Simpson-Golabi-Behmel syndrome | GPC3
+sum: An X-linked overgrowth syndrome that mimics Beckwith-Wiedemann but comes from a cell-surface proteoglycan.
+fn: Glypican-3 is a heparan sulphate proteoglycan tethered to the cell membrane, where it modulates hedgehog, WNT and IGF2 signalling and restrains growth during development.
+hist: Described by Simpson in 1975 and by Golabi and Behmel in 1984; GPC3 mutations identified in 1996.
+mut: Loss-of-function mutations and deletions in GPC3 at Xq26.2; affected boys, carrier mothers usually mildly affected or normal.
+mech: Loss of the brake on hedgehog and IGF2 signalling produces prenatal and postnatal overgrowth with embryonal tumour risk.
+prog: Tumours occur in about 10%, almost all before 10 years and detectable by surveillance.
+tx: None targeted; three-monthly abdominal ultrasound to 7 years, as in Beckwith-Wiedemann syndrome.
+phen: Macrosomia, coarse facies, macroglossia, supernumerary nipples, polydactyly, congenital heart disease, diaphragmatic hernia. Tumours: Wilms tumour, hepatoblastoma, neuroblastoma, gonadoblastoma. GPC3 is also an immunohistochemical marker of hepatoblastoma and yolk sac tumour.
+freq: Rare; consider in any macrosomic boy with a Wilms tumour.
+@g BUB1B — mosaic variegated aneuploidy | BUB1B
+sum: A spindle checkpoint failure that lets cells divide with the wrong number of chromosomes — aneuploidy as an inherited condition.
+fn: BUB1B encodes BUBR1, a core component of the spindle assembly checkpoint, which delays anaphase until every chromosome is correctly attached to the mitotic spindle.
+hist: Mosaic variegated aneuploidy was recognised as a distinct syndrome in the 1980s; biallelic BUB1B mutations were identified as the cause in 2004.
+mut: Biallelic hypomorphic mutations; complete loss is lethal.
+mech: A weakened checkpoint allows chromosomes to missegregate, so different cells carry different random trisomies and monosomies — the "variegated" aneuploidy seen on karyotype of cultured fibroblasts.
+prog: Early childhood cancer risk is very high, and the neurological phenotype is severe.
+tx: None.
+phen: Severe microcephaly, growth restriction, seizures, Dandy-Walker malformation, and a high risk of rhabdomyosarcoma, Wilms tumour and leukaemia in the first years of life. The diagnostic clue is more than 25% aneuploid cells on a karyotype of multiple tissues.
+freq: Very rare, but a definitive example of chromosomal instability causing cancer.
+@g DIS3L2 — Perlman syndrome | DIS3L2
+sum: An RNA-degrading enzyme whose loss gives overgrowth and a very high risk of Wilms tumour.
+fn: A ribonuclease that degrades uridylated messenger RNAs, including the let-7 pre-microRNA — placing it in the same regulatory circuit as DICER1 and LIN28B.
+hist: Perlman described the syndrome in 1973; DIS3L2 mutations were identified in 2012.
+mut: Biallelic loss-of-function mutations and exon deletions at 2q37.1.
+mech: Failure to degrade target messenger RNAs leads to persistent expression of growth-promoting transcripts and expansion of nephrogenic rests.
+prog: Neonatal mortality is high; among survivors the Wilms tumour risk is among the highest of any syndrome, around 30%.
+tx: None targeted; intensive renal surveillance from birth.
+phen: Fetal overgrowth, polyhydramnios, nephromegaly with persistent nephroblastomatosis, characteristic facies with a depressed nasal bridge, neonatal hypotonia and hypoglycaemia.
+freq: Very rare but important, because the surveillance recommendation is more intensive than for Beckwith-Wiedemann syndrome.
