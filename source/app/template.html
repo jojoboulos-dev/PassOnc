@@ -198,6 +198,16 @@ body.insession .actions{bottom:0}
 .card.list{padding:0;overflow:hidden}
 .task .go{margin-left:auto;color:var(--muted);font-size:22px}
 .task{padding:13px 16px}.task b{font-size:15px}
+.fav{background:none;border:0;color:var(--muted);font-size:21px;line-height:1;padding:4px 6px;cursor:pointer;flex:0 0 auto;border-radius:10px}
+.fav.on{color:var(--accent)}
+.fav:active{background:var(--surface-2)}
+.titlerow{display:flex;align-items:flex-start;gap:8px}
+.titlerow h1,.titlerow h2{flex:1;min-width:0}
+.mode .fav{position:absolute;top:6px;right:6px;z-index:2}
+.mode{cursor:pointer}
+.mode{position:relative}
+.favrow{display:flex;align-items:center;gap:8px;width:100%;text-align:left;cursor:pointer}
+.favrow>span:first-child{flex:1;min-width:0}
 .ideo{width:100%;height:auto;display:block;margin:4px 0 2px}
 .ideo text{font:11px var(--font);fill:var(--ink)}
 .ideo .ilab{font-weight:700;fill:var(--brand-2)}
@@ -273,7 +283,7 @@ table.ft tbody tr:nth-child(even) td{background:var(--surface-2)}
 <nav class="tabs" id="tabs" aria-label="Main">
   <button data-t="home" onclick="go('home')"><span>🏠</span>Home</button>
   <button data-t="today" onclick="go('today')"><span>🗓️</span>Today</button>
-  <button data-t="pick-quiz" onclick="go('pick','quiz')"><span>✅</span>Practice</button>
+  <button data-t="pick-quiz" onclick="go('pick','quiz')"><span>✅</span>MCQs</button>
   <button data-t="written" onclick="go('written')"><span>✍️</span>Essays</button>
   <button data-t="more" onclick="go('more')"><span>☰</span>More</button>
 </nav>
@@ -314,7 +324,7 @@ const BANK = window.__BANK;
 const T = {}; BANK.topics.forEach(t => { t.qs = []; T[t.id] = t; });
 BANK.questions.forEach(q => { q.id = q.k; T[q.t].qs.push(q); });
 const LS = 'passonc.v1';
-let store = { ans: {}, level: 'easy', sel: [], subj: 'onc', v: 2 };
+let store = { ans: {}, level: 'easy', sel: [], subj: 'onc', fav: {}, v: 2 };
 try { const s = JSON.parse(localStorage.getItem(LS) || 'null'); if (s) {
   if (!s.v) { const a = {}; Object.entries(s.ans || {}).forEach(([i, v]) => { const k = (BANK.legacy || [])[+i]; if (k) a[k] = v; }); s.ans = a; s.v = 2; s.subj = 'onc'; }
   store = Object.assign(store, s); } } catch (e) {}
@@ -322,7 +332,48 @@ const SUBJ = { onc: { name: 'Oncology', logo: 'Onc', title: 'Pediatric oncology,
 function levelsOf(subj) { return ['easy', 'hard'].filter(l => BANK.topics.some(t => t.subj === subj && t.level === l)); }
 function fixLevel() { const ls = levelsOf(store.subj); if (store.level !== 'both' && !ls.includes(store.level)) store.level = ls[0] || 'easy'; if (store.level === 'both' && ls.length < 2) store.level = ls[0] || 'easy'; }
 fixLevel();
-function setSubj(x) { if (store.subj === x) return; store.subj = x; store.sel = []; fixLevel(); save(); paintHeader(); session = null; home(); window.scrollTo(0, 0); }
+function setSubj(x, re) { if (store.subj === x) return; store.subj = x; store.sel = []; fixLevel(); save(); paintHeader(); session = null; (re === 'today' ? today : home)(); window.scrollTo(0, 0); }
+/* ---- favourites ---- */
+function favKey(kind, id) { return kind + ':' + id; }
+function isFav(kind, id) { store.fav = store.fav || {}; return !!store.fav[favKey(kind, id)]; }
+function toggleFav(kind, id, el) {
+  store.fav = store.fav || {};
+  const k = favKey(kind, id);
+  if (store.fav[k]) delete store.fav[k]; else store.fav[k] = Date.now();
+  save();
+  if (el) { el.classList.toggle('on', !!store.fav[k]); el.textContent = store.fav[k] ? '★' : '☆'; el.setAttribute('aria-label', store.fav[k] ? 'Remove from favourites' : 'Add to favourites'); }
+  else if ((NAV[navIdx] || {}).name === 'favs') favs();
+}
+function favBtn(kind, id) {
+  const on = isFav(kind, id);
+  return `<button class="fav ${on ? 'on' : ''}" onclick="event.stopPropagation();toggleFav('${kind}','${String(id).replace(/'/g, "\\'")}',this)" aria-label="${on ? 'Remove from favourites' : 'Add to favourites'}">${on ? '★' : '☆'}</button>`;
+}
+function favList() {
+  store.fav = store.fav || {};
+  const out = { topic: [], coll: [], fig: [], essay: [] };
+  const W = BANK.written || [], C = BANK.collections || [];
+  Object.keys(store.fav).forEach(k => {
+    const i = k.indexOf(':'), kind = k.slice(0, i), id = k.slice(i + 1);
+    if (kind === 'topic' && T[id]) out.topic.push({ id, name: T[id].topic, sub: T[id].group + ' · ' + T[id].qs.length + ' questions', act: `runStudy(['${id}'])` });
+    if (kind === 'coll') { const c = C.find(x => x.id === id); if (c) out.coll.push({ id, name: c.title, sub: c.s.reduce((n, x) => n + x.i.length, 0) + ' entries', act: `go('collections','${id}')` }); }
+    if (kind === 'fig' && FIG[id]) out.fig.push({ id, name: FIG[id].title, sub: 'Algorithm', act: `showFig('${id}')` });
+    if (kind === 'essay') { const w = W.find(x => x.id === id); if (w) out.essay.push({ id, name: w.q, sub: w.group + ' · ' + w.marks + ' marks', act: `essay('${id}')` }); }
+  });
+  return out;
+}
+function favs() {
+  session = null;
+  const f = favList(), n = f.topic.length + f.coll.length + f.fig.length + f.essay.length;
+  const sec = (title, kind, items) => items.length ? `<h2>${title}</h2><div class="card list">${items.map(x =>
+    `<div class="task favrow" onclick="${x.act}"><span><b>${esc(x.name)}</b><br><span class="hint">${esc(x.sub)}</span></span>${favBtn(kind, x.id)}</div>`).join('')}</div>` : '';
+  $('#app').innerHTML = `<h1>Favourites</h1>
+   <p class="lead">${n ? n + ' saved item' + (n > 1 ? 's' : '') + '. Tap the star anywhere in the app to add or remove.' : 'Nothing saved yet. Tap the ☆ beside any topic, collection, algorithm or essay to keep it here.'}</p>
+   ${sec('Topics', 'topic', f.topic)}
+   ${sec('Collections', 'coll', f.coll)}
+   ${sec('Algorithms', 'fig', f.fig)}
+   ${sec('Essays', 'essay', f.essay)}`;
+  setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+}
 function paintHeader() { $('#logoSub').textContent = SUBJ[store.subj].logo; document.querySelectorAll('#subjSw button').forEach(b => b.classList.toggle('on', b.dataset.s === store.subj)); document.title = 'Pass' + SUBJ[store.subj].logo + ' — Pediatric ' + SUBJ[store.subj].name + ' Question Bank'; }
 function save() { try { localStorage.setItem(LS, JSON.stringify(store)); } catch (e) {} }
 const $ = s => document.querySelector(s);
@@ -341,8 +392,9 @@ function setActions(html) { const a = $('#actions'); if (!html) { a.classList.ad
 let session = null;
 
 function go(view, arg) {
-  window.scrollTo(0, 0);
   if (view === 'home') return home();
+  if (view === 'favs') return favs();
+  if (view === 'settings') return settings();
   if (view === 'pick') return pick(arg);
   if (view === 'about') return about();
   if (view === 'today') return today();
@@ -359,7 +411,7 @@ function home() {
   topicsFor(lv).forEach(t => t.qs.forEach(q => { const a = store.ans[q.id]; if (a) { seen++; a.c ? ok++ : wrong++; } }));
   const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
   const n = c.due + c.learn + c.newLeft, rec = dayRec(), doneToday = rec.n + rec.r, goal = doneToday + n;
-  const tasks = dailyTasks(), nd = tasks.filter(t => t.done).length;
+  const nFav = Object.keys(store.fav || {}).length;
   const tile = (ic, col, title, sub, act, dis) => `<button class="tile" onclick="${act}" ${dis ? 'disabled' : ''}><span class="ti" style="background:${col}">${ic}</span><b>${title}</b><small>${sub}</small></button>`;
   $('#app').innerHTML = `
   <div class="subjrow"><div class="seg sub">${['onc', 'heme', 'pizzo'].map(x => `<button class="${store.subj === x ? 'on' : ''}" onclick="setSubj('${x}')">${SUBJ[x].name}</button>`).join('')}</div></div>
@@ -370,15 +422,13 @@ function home() {
     <div class="bar"><i style="width:${goal ? Math.round(doneToday / goal * 100) : 100}%"></i></div>
     <button class="btn big gold" onclick="startSrs()" ${n ? '' : 'disabled'}>${n ? 'Start session' : 'Come back tomorrow'}</button>
   </section>
-  <div class="sech"><h2>Today</h2><button class="linkbtn" onclick="go('today')">${nd}/${tasks.length} done · Settings</button></div>
-  <div class="card list">${tasks.map(t => `<button class="task ${t.done ? 'done' : ''}" onclick="${t.act}"><span class="tick">${t.done ? '✓' : ''}</span><span><b>${esc(t.title)}</b><br><span class="hint">${esc(t.sub)}</span></span><span class="go">›</span></button>`).join('')}</div>
-  <div class="sech"><h2>Practice</h2></div>
+  <div class="sech"><h2>Study</h2></div>
   ${levelsOf(store.subj).length > 1 ? `<div class="seg">${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy · Lanzkowsky' : l === 'hard' ? 'Hard · Pizzo' : 'Both'}</button>`).join('')}</div>` : ''}
   <div class="tiles">
-    ${tile('✅', '#e7f0ff', 'Test yourself', 'Pick topics, answer MCQs', "go('pick','quiz')")}
+    ${tile('✅', '#e7f0ff', 'MCQs', 'Pick topics or all · 100-Q session', "go('pick','quiz')")}
     ${tile('📖', '#fff4d6', 'Study a topic', 'Summary, diagrams, answers', "go('pick','study')")}
     ${tile('🔁', '#ffe5e1', 'Mistakes', wrong ? wrong + ' to redo' : 'None yet', 'startMistakes()', !wrong)}
-    ${tile('🎲', '#e6f6ec', 'Quick 20', 'Random mix', 'startRandom()')}
+    ${tile('⭐', '#e6f6ec', 'Favourites', nFav ? nFav + ' saved' : 'Star what matters', "go('favs')")}
     ${(BANK.figs || []).length ? tile('🧭', '#efe8ff', 'Algorithms', BANK.figs.length + ' charts & risk tables', "go('figs')") : ''}
     ${store.subj === 'onc' ? tile('🗂️', '#e3f6f8', 'Collections', 'Compare across diseases', "go('collections')") : ''}
     ${store.subj === 'onc' ? tile('✍️', '#fde8f3', 'Essays', (BANK.written || []).length + ' past questions', "go('written')") : ''}
@@ -388,20 +438,70 @@ function home() {
     <div><b>${seen ? Math.round(ok / seen * 100) + '%' : '—'}</b><span>accuracy</span></div>
     <div><b>${Object.keys(store.srs || {}).length}</b><span>in rotation</span></div>
   </div>
-  <footer>Progress is saved on this device. <button class="linkbtn" onclick="resetProgress()">Reset progress</button></footer>`;
+  <footer>Progress is saved on this device.</footer>`;
 }
 function more() {
   setActions('');
   const row = (ic, t, s, a) => `<button class="task" onclick="${a}"><span class="ti sm">${ic}</span><span><b>${t}</b><br><span class="hint">${s}</span></span><span class="go">›</span></button>`;
   $('#app').innerHTML = `<h1>More</h1><div class="card list">
-    ${row('📖', 'Study mode', 'Topic summaries with answers revealed', "go('pick','study')")}
-    ${row('🧭', 'Algorithms & risk tables', (BANK.figs || []).length + ' charts', "go('figs')")}
-    ${row('🗂️', 'Collections', 'Cross-disease comparison sheets', "go('collections')")}
-    ${row('🔁', 'Mistakes', 'Redo what you missed', 'startMistakes()')}
-    ${row('🎲', 'Quick 20', 'Random mix', 'startRandom()')}
-    ${row('⚙️', 'Study settings', 'New cards per day, reminders', "go('today')")}
     ${row('ℹ️', 'About PassOnc', 'Sources and counts', "go('about')")}
+    ${row('⚙️', 'Settings', 'New cards per day, level, reminders', "go('settings')")}
+    ${row('💾', 'Back up progress', 'Save a file, or restore from one', 'backupMenu()')}
+    ${row('🗑️', 'Reset progress', 'Clear answers and scheduling on this device', 'resetProgress()')}
   </div>`;
+}
+function settings() {
+  session = null; const cf = cfg();
+  $('#app').innerHTML = `<h1>Settings</h1>
+   <p class="lead">Subject and level decide which questions appear everywhere in the app.</p>
+   <div class="subjrow"><div class="seg sub">${['onc', 'heme', 'pizzo'].map(x => `<button class="${store.subj === x ? 'on' : ''}" onclick="setSubj('${x}','settings')">${SUBJ[x].name}</button>`).join('')}</div></div>
+   ${levelsOf(store.subj).length > 1 ? `<div class="seg">${['easy', 'hard', 'both'].map(l => `<button class="${store.level === l ? 'on' : ''}" onclick="store.level='${l}';store.sel=[];save();settings()">${l === 'easy' ? 'Easy · Lanzkowsky' : l === 'hard' ? 'Hard · Pizzo' : 'Both'}</button>`).join('')}</div>` : ''}
+   <h2>Spaced repetition</h2>
+   <div class="card setg">
+    <label>New cards per day <select class="num" onchange="setCfg('newPerDay',+this.value,'settings')">${[5, 10, 15, 20, 30, 40, 60].map(v => `<option ${v === cf.newPerDay ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+    <label>Maximum reviews per day <select class="num" onchange="setCfg('maxRev',+this.value,'settings')">${[50, 100, 200, 400, 9999].map(v => `<option value="${v}" ${v === cf.maxRev ? 'selected' : ''}>${v === 9999 ? 'No limit' : v}</option>`).join('')}</select></label>
+    <label>Target recall <select class="num" onchange="setCfg('ret',+this.value,'settings')">${[0.85, 0.9, 0.95].map(v => `<option value="${v}" ${v === cf.ret ? 'selected' : ''}>${v * 100}%</option>`).join('')}</select></label>
+    <label>Cards come from <select class="num" onchange="setCfg('deck',this.value,'settings')"><option value="all" ${cf.deck === 'all' ? 'selected' : ''}>All ${SUBJ[store.subj].name} topics</option><option value="sel" ${cf.deck === 'sel' ? 'selected' : ''}>Topics I tick in MCQs (${store.sel.length})</option></select></label>
+    ${IS_APP ? `<label>Daily reminder <span><input type="checkbox" ${cf.remindOn ? 'checked' : ''} onchange="setCfg('remindOn',this.checked,'settings')"> <input type="time" value="${cf.remind}" onchange="setCfg('remind',this.value,'settings')" class="num"></span></label>` : `<p class="hint" style="margin:6px 0 0">Daily reminders work in the PassOnc Android app.</p>`}
+   </div>
+   <p class="hint">New cards follow the topic order, so you learn a disease section by section. The day resets at 4 am.</p>`;
+  setActions(`<button class="btn ghost full" onclick="go('more')">Back to More</button>`);
+}
+function backupMenu() {
+  session = null;
+  const n = Object.keys(store.ans || {}).length, r = Object.keys(store.srs || {}).length;
+  $('#app').innerHTML = `<h1>Back up progress</h1>
+   <p class="lead">Everything you have done lives in this browser only. A backup file keeps it safe and moves it to another device.</p>
+   <div class="card setg">
+     <p><b>${n}</b> answered questions · <b>${r}</b> cards in rotation · <b>${Object.keys(store.fav || {}).length}</b> favourites · <b>${Object.keys(store.wdone || {}).length}</b> essays marked practised</p>
+   </div>
+   <button class="btn full" style="width:100%;margin:14px 0 8px" onclick="exportBackup()">Save backup file</button>
+   <button class="btn ghost full" style="width:100%" onclick="$('#impf').click()">Restore from a file</button>
+   <input type="file" id="impf" accept="application/json,.json" class="hidden" onchange="importBackup(this)">
+   <p class="hint" style="margin-top:14px">Restoring replaces everything currently stored on this device. The file is plain JSON — keep it anywhere you like.</p>`;
+  setActions(`<button class="btn ghost full" onclick="go('more')">Back to More</button>`);
+}
+function exportBackup() {
+  const blob = new Blob([JSON.stringify({ app: 'PassOnc', v: 1, at: new Date().toISOString(), store }, null, 1)], { type: 'application/json' });
+  const d = new Date(), pad = x => String(x).padStart(2, '0');
+  const name = `PassOnc backup ${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}.json`;
+  const url = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+function importBackup(el) {
+  const f = el.files && el.files[0]; if (!f) return;
+  const rd = new FileReader();
+  rd.onload = () => {
+    try {
+      const d = JSON.parse(rd.result), s = d && d.store ? d.store : d;
+      if (!s || typeof s !== 'object' || !('ans' in s)) throw 0;
+      if (!confirm('Replace all progress on this device with this backup?')) return;
+      store = Object.assign({ ans: {}, level: 'easy', sel: [], subj: 'onc', fav: {}, v: 2 }, s);
+      save(); paintHeader(); alert('Progress restored.'); home();
+    } catch (e) { alert('That file could not be read as a PassOnc backup.'); }
+  };
+  rd.readAsText(f); el.value = '';
 }
 function setLevel(l) { store.level = l; store.sel = []; save(); home(); }
 
@@ -415,13 +515,12 @@ function pick(mode) {
       if (!vis.length) return '';
       const n = vis.reduce((s, t) => s + t.qs.length, 0);
       const allOn = vis.every(t => sel.has(t.id));
-      const hasGene = it.some(y => y[2]);
-      return `<details class="group" ${(f || !hasGene) ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${vis.length} topics · ${n} Qs</span></summary>
+      return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${vis.length} topics · ${n} Qs</span></summary>
         <div class="topic"><button class="linkbtn" data-g="${esc(g)}" onclick="toggleGroup(this)">${allOn ? 'Clear group' : 'Select whole group'}</button></div>
         ${vis.map(t => { const s = tStats(t); const pct = s.n ? s.ok / s.n * 100 : 0;
           return `<div class="topic"><label><input type="checkbox" value="${t.id}" ${sel.has(t.id) ? 'checked' : ''} onchange="toggleTopic(this)">
           <span><span class="tname">${esc(t.topic)}</span><br><span class="meta"><span class="lvl ${t.level}">${t.level === 'easy' ? 'EASY' : 'HARD'}</span>${s.n} Qs · ${s.seen ? s.ok + '/' + s.seen + ' correct' : 'not started'}</span></span></label>
-          <div class="pbar" title="${Math.round(pct)}% mastered"><i style="width:${pct}%"></i></div></div>`; }).join('')}
+          <div class="pbar" title="${Math.round(pct)}% mastered"><i style="width:${pct}%"></i></div>${favBtn('topic', t.id)}</div>`; }).join('')}
       </details>`;
     }).join('');
     $('#list').innerHTML = html || '<p class="hint">No topics match.</p>';
@@ -438,8 +537,9 @@ function pick(mode) {
     const n = [...sel].reduce((s, id) => s + T[id].qs.length, 0), all = topicsFor(lv).reduce((s, t) => s + t.qs.length, 0);
     const sa = $('#selAll'); if (sa) sa.textContent = sel.size && sel.size === topicsFor(lv).length ? 'Clear all' : 'Select all topics';
     if (mode === 'quiz') {
-      setActions(`<select class="num" id="howmany" aria-label="Number of questions">${[10, 20, 40, 'All'].map(v => `<option ${v === 20 ? 'selected' : ''}>${v}</option>`).join('')}</select>
-        <button class="btn full" onclick="startQuiz()">Start · ${n ? n + ' in ' + sel.size + ' topic' + (sel.size > 1 ? 's' : '') : 'all ' + all + ' questions'}</button>`);
+      const avail = n || all, cnt = [10, 20, 40, 100, 200, 'All'];
+      setActions(`<select class="num" id="howmany" aria-label="Number of questions">${cnt.map(v => `<option ${v === 100 ? 'selected' : ''}>${v}</option>`).join('')}</select>
+        <button class="btn full" onclick="startQuiz()">Start · ${sel.size ? avail + ' Qs in ' + sel.size + ' topic' + (sel.size > 1 ? 's' : '') : 'all topics · ' + all + ' Qs'}</button>`);
     } else {
       setActions(`<button class="btn full" ${sel.size ? '' : 'disabled'} onclick="startStudy()">Study ${sel.size ? sel.size + ' topic' + (sel.size > 1 ? 's' : '') : ''}</button>`);
     }
@@ -447,19 +547,19 @@ function pick(mode) {
   window.startQuiz = () => {
     const v = $('#howmany').value; let pool = shuffle((sel.size ? [...sel].map(id => T[id]) : topicsFor(lv)).flatMap(t => t.qs));
     if (v !== 'All') pool = pool.slice(0, +v);
-    runQuiz(pool, 'Custom quiz');
+    runQuiz(pool, sel.size ? 'MCQs · ' + sel.size + ' topic' + (sel.size > 1 ? 's' : '') : 'MCQs · all topics');
   };
+  window.start100 = () => runQuiz(shuffle((sel.size ? [...sel].map(id => T[id]) : topicsFor(lv)).flatMap(t => t.qs)).slice(0, 100), '100 MCQs');
   window.startStudy = () => runStudy([...sel]);
-  $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'Questions mode' : 'Study mode'}</h1>
-   <p class="lead">${mode === 'quiz' ? 'Pick one or more topics, then start.' : 'Pick topics to study — you will see the summary, then each question.'} ${SUBJ[store.subj].name} · <b>${lv === 'both' ? 'Both levels' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
+  $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'MCQs' : 'Study mode'}</h1>
+   <p class="lead">${mode === 'quiz' ? 'Pick topics, or leave everything unticked for a mix from all of them. Choose how many questions at the bottom — 100 is the default session.' : 'Pick topics to study — you will see the summary, then each question.'} ${SUBJ[store.subj].name} · <b>${lv === 'both' ? 'Both levels' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
    <input class="search" id="q" placeholder="${store.subj === 'heme' ? 'Search topics, e.g. hereditary spherocytosis' : 'Search topics, e.g. retinoblastoma genetics'}" oninput="window._r(this.value)">
-   <div class="selrow"><button class="btn ghost" id="selAll" onclick="selAllTopics()">Select all topics</button><span class="hint">${mode === 'quiz' ? 'or just press Start for a mix from every topic' : ''}</span></div>
+   <div class="selrow"><button class="btn ghost" id="selAll" onclick="selAllTopics()">Select all topics</button>${mode === 'quiz' ? `<button class="btn ghost" onclick="start100()">Start 100 now</button>` : ''}</div>
    <div id="list"></div>`;
   window.selAllTopics = () => { const ts = topicsFor(lv); const on = sel.size === ts.length; sel.clear(); if (!on) ts.forEach(t => sel.add(t.id)); store.sel = [...sel]; save(); render($('#q').value); };
   window._r = render; render();
 }
 
-function startRandom() { runQuiz(shuffle(topicsFor(store.level).flatMap(t => t.qs)).slice(0, 20), 'Quick 20'); }
 function startMistakes() {
   const pool = topicsFor(store.level).flatMap(t => t.qs).filter(q => store.ans[q.id] && !store.ans[q.id].c);
   runQuiz(shuffle(pool), 'Mistakes');
@@ -608,7 +708,7 @@ function collections(id) {
       <div id="clist"></div>`;
     const render = f => {
       f = (f || '').toLowerCase().trim();
-      if (!f) { $('#clist').innerHTML = `<div class="grid">${C.map(c => `<button class="mode" onclick="go('collections','${c.id}')"><span class="tag">${c.s.reduce((n, x) => n + x.i.length, 0)} entries</span><h3>${esc(c.title)}</h3><p>${esc(c.d)}</p></button>`).join('')}</div>`; return; }
+      if (!f) { $('#clist').innerHTML = `<div class="grid">${C.map(c => `<div class="mode" role="button" tabindex="0" onclick="go('collections','${c.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();go('collections','${c.id}')}"><span class="tag">${c.s.reduce((n, x) => n + x.i.length, 0)} entries</span>${favBtn('coll', c.id)}<h3>${esc(c.title)}</h3><p>${esc(c.d)}</p></div>`).join('')}</div>`; return; }
       const hits = []; C.forEach(c => c.s.forEach(x => x.i.forEach(([a, b, g]) => { if ((a + ' ' + b).toLowerCase().includes(f)) hits.push([c, x, a, b, g]); })));
       $('#clist').innerHTML = hits.length ? `<div class="card" style="padding:0">${hits.map(([c, x, a, b, g]) => `<div class="ci"><div class="hint">${esc(c.title)} · ${esc(x.h)}</div>${g ? geneCard(a, g, f, hl) : `<b>${hl(a, f)}</b><span>${hl(b, f)}</span>`}</div>`).join('')}</div>` : '<p class="hint">Nothing found.</p>';
     };
@@ -616,12 +716,13 @@ function collections(id) {
   }
   const c = C.find(x => x.id === id);
   setActions(`<button class="btn ghost" onclick="go('collections')">All collections</button><button class="btn ghost full" onclick="home()">Home</button>`);
-  $('#app').innerHTML = `<h1>${esc(c.title)}</h1><p class="lead">${esc(c.d)}</p>
+  $('#app').innerHTML = `<div class="titlerow"><h1>${esc(c.title)}</h1>${favBtn('coll', c.id)}</div><p class="lead">${esc(c.d)}</p>
     <input class="search" id="q" placeholder="Filter this collection" oninput="window._cf(this.value)"><div id="cbody"></div>`;
   const render = f => {
     f = (f || '').toLowerCase().trim();
     $('#cbody').innerHTML = c.s.map(x => { const it = x.i.filter(([a, b]) => !f || (a + ' ' + b).toLowerCase().includes(f)); if (!it.length) return '';
-      return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(x.h)}<span class="count">${it.length}</span></summary>${it.map(([a, b, g]) => g ? geneCard(a, g, f, hl) : `<div class="ci"><b>${hl(a, f)}</b><span>${hl(b, f)}</span></div>`).join('')}</details>`; }).join('') || '<p class="hint">Nothing matches.</p>';
+      const hasGene = it.some(y => y[2]);
+      return `<details class="group" ${(f || !hasGene) ? 'open' : ''}><summary><span class="chev">▸</span>${esc(x.h)}<span class="count">${it.length}</span></summary>${it.map(([a, b, g]) => g ? geneCard(a, g, f, hl) : `<div class="ci"><b>${hl(a, f)}</b><span>${hl(b, f)}</span></div>`).join('')}</details>`; }).join('') || '<p class="hint">Nothing matches.</p>';
   };
   window._cf = render; render('');
 }
@@ -684,7 +785,7 @@ function written() {
       const ws = W.filter(w => w.group === g && (!f || (w.q + ' ' + w.o.join(' ')).toLowerCase().includes(f)));
       if (!ws.length) return '';
       return `<details class="group" ${f ? 'open' : ''}><summary><span class="chev">▸</span>${esc(g)}<span class="count">${ws.filter(w => store.wdone[w.id]).length}/${ws.length} practised</span></summary>
-        ${ws.map(w => `<div class="wq ${store.wdone[w.id] ? 'done' : ''}" id="wq-${w.id}"><div class="wt" onclick="essay('${w.id}')" style="cursor:pointer">${esc(w.q)}</div>
+        ${ws.map(w => `<div class="wq ${store.wdone[w.id] ? 'done' : ''}" id="wq-${w.id}"><div class="titlerow"><div class="wt" onclick="essay('${w.id}')" style="cursor:pointer;flex:1">${esc(w.q)}</div>${favBtn('essay', w.id)}</div>
           <div class="wm">${esc(w.marks)} marks · ${esc(w.seen)}</div>
           <div class="row"><button class="linkbtn" onclick="wToggle('${w.id}')">Show answer outline</button>
           ${w.f && w.f.length ? `<button class="linkbtn" onclick="essay('${w.id}')">Full solution</button>` : ''}
@@ -863,7 +964,7 @@ function essay(id) {
   const outline = `<ul>${w.o.map(o => `<li>${esc(o)}</li>`).join('')}</ul>`;
   $('#app').innerHTML = `<article class="reader-doc">
     <p class="qtopic">${esc(w.group)} · ${k + 1} of ${grp.length}</p>
-    <h1>${esc(w.q)}</h1>
+    <div class="titlerow"><h1>${esc(w.q)}</h1>${favBtn('essay', w.id)}</div>
     <div class="meta">${esc(w.marks)} marks · ${esc(w.seen)}</div>
     <label class="hint"><input type="checkbox" ${store.wdone[w.id] ? 'checked' : ''} onchange="(v=>{if(v)store.wdone['${w.id}']=Date.now();else delete store.wdone['${w.id}'];save()})(this.checked)"> Mark as practised</label>
     ${w.f && w.f.length ? `<details class="outline"><summary>Answer outline (key points)</summary>${outline}</details><h2>Full model answer</h2><div class="wfull">${fullHtml(w.f)}</div>` : `<h2>Answer outline</h2>${outline}`}
@@ -887,6 +988,7 @@ function today() {
   const eod = endOfDay(); deckTopics().forEach(t => t.qs.forEach(q => { const s = (store.srs || {})[q.id]; if (s && s.due > eod) { const d = Math.floor((s.due - eod) / DAY) + 1; if (d < 7) fc[d]++; } }));
   fc[0] = c.due + c.learn; const mx = Math.max(1, ...fc);
   $('#app').innerHTML = `<h1>Today</h1>
+   <div class="subjrow"><div class="seg sub">${['onc', 'heme', 'pizzo'].map(x => `<button class="${store.subj === x ? 'on' : ''}" onclick="setSubj('${x}','today')">${SUBJ[x].name}</button>`).join('')}</div></div>
    <p class="lead">${SUBJ[store.subj].name} · spaced repetition with the FSRS scheduler (the one Anki uses). Cards you know come back less often; cards you miss come back soon.</p>
    <div class="stats">
     <div class="stat"><b style="color:var(--brand-2)">${c.due + c.learn}</b><span>due today</span></div>
@@ -899,18 +1001,10 @@ function today() {
    <div class="card" style="padding:0">${tasks.map(t => `<button class="task ${t.done ? 'done' : ''}" onclick="${t.act}"><span class="tick">${t.done ? '✓' : ''}</span><span><b>${esc(t.title)}</b><br><span class="hint">${esc(t.sub)}</span></span></button>`).join('')}</div>
    <h2>Next 7 days</h2>
    <div class="fc">${fc.map((n, i) => `<div><i style="height:${Math.round(n / mx * 70) + 2}px"></i><b>${n}</b><span>${i ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(Date.now() + i * DAY).getDay()] : 'Today'}</span></div>`).join('')}</div>
-   <h2>Settings</h2>
-   <div class="card setg">
-    <label>New cards per day <select class="num" onchange="setCfg('newPerDay',+this.value)">${[5, 10, 15, 20, 30, 40, 60].map(v => `<option ${v === cf.newPerDay ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-    <label>Maximum reviews per day <select class="num" onchange="setCfg('maxRev',+this.value)">${[50, 100, 200, 400, 9999].map(v => `<option value="${v}" ${v === cf.maxRev ? 'selected' : ''}>${v === 9999 ? 'No limit' : v}</option>`).join('')}</select></label>
-    <label>Target recall <select class="num" onchange="setCfg('ret',+this.value)">${[0.85, 0.9, 0.95].map(v => `<option value="${v}" ${v === cf.ret ? 'selected' : ''}>${v * 100}%</option>`).join('')}</select></label>
-    <label>Cards come from <select class="num" onchange="setCfg('deck',this.value)"><option value="all" ${cf.deck === 'all' ? 'selected' : ''}>All ${SUBJ[store.subj].name} topics</option><option value="sel" ${cf.deck === 'sel' ? 'selected' : ''}>Topics I tick in Questions mode (${store.sel.length})</option></select></label>
-    ${IS_APP ? `<label>Daily reminder <span><input type="checkbox" ${cf.remindOn ? 'checked' : ''} onchange="setCfg('remindOn',this.checked)"> <input type="time" value="${cf.remind}" onchange="setCfg('remind',this.value)" class="num"></span></label>` : `<p class="hint" style="margin:6px 0 0">Daily reminders work in the PassOnc Android app.</p>`}
-   </div>
-   <p class="hint">New cards follow the topic order${store.subj === 'onc' ? ' (high-yield diseases first: ALL, AML, renal, neuroblastoma…)' : ''}, so you learn a disease section by section. Level: ${store.level === 'both' ? 'both' : store.level}. The day resets at 4 am.</p>`;
+   <p class="hint">Level: ${store.level === 'both' ? 'both' : store.level}. New cards follow the topic order, so you learn a disease section by section. The day resets at 4 am. <button class="linkbtn" onclick="go('settings')">Settings</button></p>`;
   setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
 }
-function setCfg(k, v) { cfg()[k] = v; save(); scheduleReminders(); today(); }
+function setCfg(k, v, re) { cfg()[k] = v; save(); scheduleReminders(); (re === 'settings' ? settings : today)(); }
 
 /* ===== Android app bridge (Capacitor) ===== */
 const CAP = window.Capacitor, IS_APP = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
@@ -957,7 +1051,7 @@ function figsFor(tid, collapsed) {
 }
 function showFig(id) {
   const f = FIG[id]; session = null;
-  $('#app').innerHTML = `<h1 style="font-size:24px">${esc(f.title)}</h1><div class="solo">${figHtml(f)}</div>
+  $('#app').innerHTML = `<div class="titlerow"><h1 style="font-size:24px">${esc(f.title)}</h1>${favBtn('fig', f.id)}</div><div class="solo">${figHtml(f)}</div>
    ${f.topics.length ? `<h2>Related topics</h2><div>${f.topics.filter(t => T[t]).map(t => `<button class="pill" style="border:0" onclick="runStudy(['${t}'])">${esc(T[t].topic)}</button>`).join('')}</div>` : ''}`;
   setActions(`<button class="btn ghost" onclick="figList()">All diagrams</button><button class="btn full" onclick="today()">Today</button>`); window.scrollTo(0, 0);
 }
@@ -965,7 +1059,7 @@ function figList() {
   session = null; const F = (BANK.figs || []); const by = {};
   F.forEach(f => { const g = (T[f.topics[0]] || {}).group || 'Other'; (by[g] = by[g] || []).push(f); });
   $('#app').innerHTML = `<h1>Algorithms &amp; diagrams</h1><p class="lead">${F.length} risk-stratification tables, management algorithms and comparison charts. Each also appears in study mode, in MCQ explanations and in the matching essay solutions.</p>
-   ${Object.entries(by).map(([g, fs]) => `<details class="group"><summary><span class="chev">▸</span>${esc(g)}<span class="count">${fs.length}</span></summary>${fs.map(f => `<div class="topic"><button class="linkbtn" style="font-size:15px;text-align:left" onclick="showFig('${f.id}')">${esc(f.title)}</button></div>`).join('')}</details>`).join('')}`;
+   ${Object.entries(by).map(([g, fs]) => `<details class="group"><summary><span class="chev">▸</span>${esc(g)}<span class="count">${fs.length}</span></summary>${fs.map(f => `<div class="topic"><button class="linkbtn" style="font-size:15px;text-align:left;flex:1" onclick="showFig('${f.id}')">${esc(f.title)}</button>${favBtn('fig', f.id)}</div>`).join('')}</details>`).join('')}`;
   setActions(`<button class="btn ghost full" onclick="home()">Home</button>`); window.scrollTo(0, 0);
 }
 
@@ -979,12 +1073,12 @@ document.addEventListener('keydown', e => {
 
 /* ===== Navigation: browser/Android back button, tab bar, header chips ===== */
 const NAV = []; let navIdx = -1, navLock = false;
-const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
-const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startRandom', 'startMistakes'];
+const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'favs', 'settings', 'backupMenu'];
+const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startMistakes'];
 function chrome(name) {
   const inS = !!(session && !session.over);
   document.body.classList.toggle('insession', inS);
-  const tabOf = { home: 'home', today: 'today', pick: (NAV[navIdx] || {}).args && NAV[navIdx].args[0] === 'study' ? 'more' : 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', collections: 'more', figList: 'more', showFig: 'more' }[name];
+  const tabOf = { home: 'home', today: 'today', pick: 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', settings: 'more', backupMenu: 'more', collections: 'home', figList: 'home', showFig: 'home', favs: 'home' }[name];
   if (tabOf) document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === tabOf));
   try { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
     $('#streakChip').textContent = '🔥 ' + (alive ? st.n || 0 : 0); $('#dueChip').textContent = '📚 ' + (c.due + c.learn + c.newLeft); } catch (e) {}
@@ -992,12 +1086,19 @@ function chrome(name) {
 SCREENS.forEach(name => {
   const f = window[name]; if (typeof f !== 'function') return;
   window[name] = function (...args) {
+    let fresh = false;
     if (!navLock) {
       const sig = name + JSON.stringify(SESSIONISH.includes(name) ? [] : args.map(a => typeof a === 'object' ? null : a));
       if (NAV[navIdx] && NAV[navIdx].sig === sig) history.replaceState({ i: navIdx }, '');
-      else { NAV.length = navIdx + 1; NAV.push({ name, args, sig }); navIdx = NAV.length - 1; history.pushState({ i: navIdx }, ''); }
+      else {
+        if (NAV[navIdx]) NAV[navIdx].y = window.scrollY;   // remember where we were
+        NAV.length = navIdx + 1; NAV.push({ name, args, sig }); navIdx = NAV.length - 1;
+        history.pushState({ i: navIdx }, ''); fresh = true;
+      }
     }
-    const r = f.apply(this, args); chrome(name); return r;
+    const r = f.apply(this, args); chrome(name);
+    if (fresh) window.scrollTo(0, 0);
+    return r;
   };
 });
 ['showQ', 'showStudy', 'showSrs', 'endQuiz', 'endSrs'].forEach(name => { const f = window[name]; window[name] = function (...a) { const r = f.apply(this, a); chrome(name); return r; }; });
@@ -1007,7 +1108,8 @@ window.addEventListener('popstate', e => {
   if (!t) { navIdx = -1; navLock = false; home(); return; }
   if (SESSIONISH.includes(t.name) && i > 0) { navIdx = i; history.back(); return; } // don't restart a finished quiz
   navIdx = i; navLock = true; session = null; try { window[t.name].apply(null, t.args); } finally { navLock = false; }
-  window.scrollTo(0, 0);
+  const y = t.y || 0;
+  requestAnimationFrame(() => { window.scrollTo(0, y); requestAnimationFrame(() => window.scrollTo(0, y)); });
 });
 function goBack() { if (navIdx > 0) { history.back(); return true; } return false; }
 if (IS_APP && CAP.Plugins.App) CAP.Plugins.App.addListener('backButton', () => { if (!goBack()) { if ((NAV[navIdx] || {}).name !== 'home') { navLock = false; home(); } else CAP.Plugins.App.exitApp(); } });
