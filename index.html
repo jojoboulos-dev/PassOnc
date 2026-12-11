@@ -269,6 +269,23 @@ table.ft tbody tr:nth-child(even) td{background:var(--surface-2)}
  table.ft:not(.c2) td:not(:first-child)::before{content:attr(data-l);display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
  table.ft td:last-child{padding-bottom:10px}
 }
+body:not(.mpon) .mponly{display:none!important}
+.mpgrid{display:grid;gap:12px;margin:6px 0 12px}@media(min-width:620px){.mpgrid{grid-template-columns:1fr 1fr}}
+.mpgrid .card h3{margin-bottom:4px}.mpgrid .hint{margin:0 0 10px}
+.mplabel{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-top:8px}
+.mpcodein{text-transform:uppercase;letter-spacing:.3em;font-weight:800;font-size:20px;text-align:center}
+.mpcode{font-family:var(--font);font-weight:800;font-size:40px;letter-spacing:.18em;color:var(--brand)}.mpcode.sm{font-size:18px;letter-spacing:.12em}
+.mpcodecard{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.mpresume{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}.mpresume .btn{padding:9px 16px}
+.mperr{color:var(--bad);font-weight:700}
+.mpboard{list-style:none;margin:0;padding:0}
+.mpboard li{display:flex;align-items:center;gap:12px;padding:10px 4px;border-top:1px solid var(--line)}.mpboard li:first-child{border-top:0}
+.mpboard li.me{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:12px;padding:10px 8px}
+.mpboard .rk{width:28px;text-align:center;font-weight:800;font-size:18px;flex:none}
+.mpboard .nm{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.mpboard .nm b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mpboard .sc{text-align:center;flex:none}.mpboard .sc b{display:block;font-size:22px;line-height:1}.mpboard .sc small{font-size:11px;color:var(--muted)}
+.mpbar{display:block;height:6px;border-radius:9px;background:var(--surface-2);overflow:hidden}.mpbar i{display:block;height:100%;background:var(--ok);border-radius:9px}
+.mpstrip{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:14px 0 -6px;padding:8px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:14px;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -402,6 +419,7 @@ function go(view, arg) {
   if (view === 'figs') return figList();
   if (view === 'written') return written();
   if (view === 'collections') return collections(arg);
+  if (view === 'compete') return compete(arg);
 }
 
 function home() {
@@ -426,6 +444,7 @@ function home() {
   ${levelsOf(store.subj).length > 1 ? `<div class="seg">${['easy', 'hard', 'both'].map(l => `<button class="${lv === l ? 'on' : ''}" onclick="setLevel('${l}')">${l === 'easy' ? 'Easy · Lanzkowsky' : l === 'hard' ? 'Hard · Pizzo' : 'Both'}</button>`).join('')}</div>` : ''}
   <div class="tiles">
     ${tile('✅', '#e7f0ff', 'MCQs', 'Pick topics or all · 100-Q session', "go('pick','quiz')")}
+    ${tile('🏆', '#fff0d6', 'Compete', 'Race friends on 20 MCQs', "go('compete')").replace('class="tile"', 'class="tile mponly"')}
     ${tile('📖', '#fff4d6', 'Study a topic', 'Summary, diagrams, answers', "go('pick','study')")}
     ${tile('🔁', '#ffe5e1', 'Mistakes', wrong ? wrong + ' to redo' : 'None yet', 'startMistakes()', !wrong)}
     ${tile('⭐', '#e6f6ec', 'Favourites', nFav ? nFav + ' saved' : 'Star what matters', "go('favs')")}
@@ -444,6 +463,7 @@ function more() {
   setActions('');
   const row = (ic, t, s, a) => `<button class="task" onclick="${a}"><span class="ti sm">${ic}</span><span><b>${t}</b><br><span class="hint">${s}</span></span><span class="go">›</span></button>`;
   $('#app').innerHTML = `<h1>More</h1><div class="card list">
+    ${row('🏆', 'Compete', 'Race friends on 20 MCQs with a live scoreboard', "go('compete')").replace('class="task"', 'class="task mponly"')}
     ${row('ℹ️', 'About PassOnc', 'Sources and counts', "go('about')")}
     ${row('⚙️', 'Settings', 'New cards per day, level, reminders', "go('settings')")}
     ${row('💾', 'Back up progress', 'Save a file, or restore from one', 'backupMenu()')}
@@ -554,7 +574,7 @@ function pick(mode) {
   $('#app').innerHTML = `<h1>${mode === 'quiz' ? 'MCQs' : 'Study mode'}</h1>
    <p class="lead">${mode === 'quiz' ? 'Pick topics, or leave everything unticked for a mix from all of them. Choose how many questions at the bottom — 100 is the default session.' : 'Pick topics to study — you will see the summary, then each question.'} ${SUBJ[store.subj].name} · <b>${lv === 'both' ? 'Both levels' : lv === 'easy' ? 'Easy (Lanzkowsky)' : 'Hard (Pizzo)'}</b>.</p>
    <input class="search" id="q" placeholder="${store.subj === 'heme' ? 'Search topics, e.g. hereditary spherocytosis' : 'Search topics, e.g. retinoblastoma genetics'}" oninput="window._r(this.value)">
-   <div class="selrow"><button class="btn ghost" id="selAll" onclick="selAllTopics()">Select all topics</button>${mode === 'quiz' ? `<button class="btn ghost" onclick="start100()">Start 100 now</button>` : ''}</div>
+   <div class="selrow"><button class="btn ghost" id="selAll" onclick="selAllTopics()">Select all topics</button>${mode === 'quiz' ? `<button class="btn ghost" onclick="start100()">Start 100 now</button><button class="btn ghost mponly" onclick="go('compete')">🏆 Race friends</button>` : ''}</div>
    <div id="list"></div>`;
   window.selAllTopics = () => { const ts = topicsFor(lv); const on = sel.size === ts.length; sel.clear(); if (!on) ts.forEach(t => sel.add(t.id)); store.sel = [...sel]; save(); render($('#q').value); };
   window._r = render; render();
@@ -576,12 +596,13 @@ function runQuiz(pool, title) {
 }
 function showQ() {
   const s = session, q = s.pool[s.i], t = T[q.t];
-  s.done = false;
-  $('#app').innerHTML = `<div class="qhead"><span>${s.i + 1} / ${s.pool.length}</span><div class="prog"><i style="width:${s.i / s.pool.length * 100}%"></i></div><span>${s.right} ✓</span></div>
+  s.done = false; s.qStart = Date.now();
+  $('#app').innerHTML = `${s.mp ? '<div class="mpstrip" id="mpStrip"></div>' : ''}<div class="qhead"><span>${s.i + 1} / ${s.pool.length}</span><div class="prog"><i style="width:${s.i / s.pool.length * 100}%"></i></div><span>${s.right} ✓</span></div>
    <div class="card"><p class="qtopic"><span class="lvl ${t.level}">${t.level.toUpperCase()}</span>${esc(t.group)} · ${esc(t.topic)}</p>
    <p class="qtext">${esc(q.q)}</p><div id="opts">${renderOpts(q)}</div><div id="fb"></div></div>
    <p class="hint" style="margin-top:12px">Keys: <kbd>A</kbd>–<kbd>E</kbd> to answer, <kbd>Enter</kbd> for next.</p>`;
   setActions(`<button class="btn ghost" onclick="endQuiz()">End</button><div class="spacer"></div><button class="btn hidden" id="nextBtn" onclick="nextQ()">${s.i + 1 < s.pool.length ? 'Next' : 'Finish'}</button>`);
+  if (s.mp) mpStripPaint();
 }
 
 function annotateOpts(q, sel) {
@@ -604,6 +625,7 @@ function answer(oi) {
   const q = s.pool[s.i], t = T[q.t], ok = oi === q.a;
   document.querySelectorAll('.opt').forEach(b => { b.disabled = true; const v = +b.dataset.oi; if (v === q.a) b.classList.add('correct'); else if (v === oi) b.classList.add('wrong'); });
   store.ans[q.id] = { c: ok, t: Date.now() }; save();
+  if (s.mp) mpSend(s, q, oi, ok);
   if (ok) s.right++; else s.missed.push({ q, pick: oi });
   annotateOpts(q);
   $('#fb').innerHTML = afterHtml(q, t, ok);
@@ -613,6 +635,7 @@ function answer(oi) {
 function nextQ() { const s = session; if (s.i + 1 < s.pool.length) { s.i++; showQ(); window.scrollTo(0, 0); } else endQuiz(); }
 function endQuiz() {
   const s = session; if (!s) return home();
+  if (s.mp) { session = null; return mpBoard(); }
   const answered = s.i + (s.done ? 1 : 0); const pct = answered ? Math.round(s.right / answered * 100) : 0;
   const weak = {}; s.missed.forEach(m => weak[m.q.t] = (weak[m.q.t] || 0) + 1);
   $('#app').innerHTML = `<div class="card result"><div class="big">${pct}%</div><p>${s.right} of ${answered} correct · ${esc(s.title)}</p></div>
@@ -1063,6 +1086,196 @@ function figList() {
   setActions(`<button class="btn ghost full" onclick="home()">Home</button>`); window.scrollTo(0, 0);
 }
 
+/* ===== Compete: shared MCQ races with a live scoreboard (Google Sheet via Apps Script) ===== */
+const MP_N = 20;
+let MP_URL = null, mpTimer = null, mpLast = null;
+const QK = {}; BANK.questions.forEach(q => { QK[q.k] = q; });
+async function mpUrl() {
+  if (MP_URL !== null) return MP_URL;
+  try { const r = await fetch((IS_APP ? 'https://jojoboulos-dev.github.io/PassOnc/' : '') + 'mp.json?t=' + Date.now(), { cache: 'no-store' }); const j = await r.json(); MP_URL = /^https:\/\/script\.google(usercontent)?\.com\//.test(j.url || '') ? j.url : ''; }
+  catch (e) { return ''; }
+  document.body.classList.toggle('mpon', !!MP_URL);
+  return MP_URL;
+}
+async function mpApi(action, data) {
+  const url = await mpUrl(); if (!url) throw new Error('Compete is not switched on yet.');
+  let r;
+  if (action === 'board') r = await fetch(url + '?action=board&code=' + encodeURIComponent(data.code) + '&t=' + Date.now());
+  else r = await fetch(url, { method: 'POST', body: JSON.stringify(Object.assign({ action }, data)) });
+  const j = await r.json();
+  if (j.error) throw new Error(j.error);
+  return j;
+}
+function mpStop() { if (mpTimer) { clearInterval(mpTimer); mpTimer = null; } }
+function mpPoll(marker, ms, fn) {
+  mpStop();
+  const tick = async () => {
+    if (!document.getElementById(marker)) return mpStop();
+    try { const b = await mpApi('board', { code: store.mp.code }); if (!document.getElementById(marker)) return; mpLast = b; fn(b); } catch (e) {}
+  };
+  mpTimer = setInterval(tick, ms);
+}
+function mpMe(b) { return (b.players || []).find(p => p.id === (store.mp || {}).playerId); }
+function mpIsHost(b) { return !!(store.mp && b.session.hostId === store.mp.playerId); }
+function mpTime(ms) { const s = Math.round(ms / 1000); return s < 60 ? s + 's' : Math.floor(s / 60) + 'm ' + String(s % 60).padStart(2, '0') + 's'; }
+function mpErr(e) { const el = $('#mpErr'); if (el) { el.textContent = e.message || String(e); el.classList.remove('hidden'); } else alert(e.message || e); }
+function mpBusy(btn, on, label) { if (!btn) return; btn.disabled = on; if (label) btn.textContent = label; }
+function mpPoolKeys() {
+  const lv = store.level, sel = (store.sel || []).filter(id => T[id] && (lv === 'both' || T[id].level === lv));
+  const ts = sel.length ? sel.map(id => T[id]) : topicsFor(lv);
+  return { keys: shuffle(ts.flatMap(t => t.qs)).slice(0, MP_N).map(q => q.k), nTopics: sel.length };
+}
+function mpLevelName(subj, lv) { return SUBJ[subj] ? SUBJ[subj].name + ' · ' + (lv === 'both' ? 'both levels' : lv === 'easy' ? 'Easy' : 'Hard') : ''; }
+
+async function compete(code) {
+  mpStop(); session = null;
+  const pre = String(code || '').toUpperCase();
+  $('#app').innerHTML = `<h1>Compete</h1><p class="lead">Race friends on the same ${MP_N} MCQs and watch the scoreboard live.</p><div id="mpBody"><p class="hint">Loading…</p></div>`;
+  setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+  const url = await mpUrl();
+  if (!$('#mpBody')) return;
+  if (!url) { $('#mpBody').innerHTML = `<div class="card"><b>Compete isn't switched on yet.</b><p class="hint" style="margin:6px 0 0">The race server still has to be connected to this app. Please check back soon.</p></div>`; return; }
+  const p = mpPoolKeys(), cur = store.mp;
+  $('#mpBody').innerHTML = `
+   ${cur && cur.code ? `<div class="card mpresume"><span>Your last race: <b class="mpcode sm">${esc(cur.code)}</b></span><button class="btn" onclick="mpOpen()">Open</button></div>` : ''}
+   <label class="mplabel" for="mpName">Your name on the scoreboard</label>
+   <input class="search" id="mpName" maxlength="24" autocomplete="nickname" placeholder="e.g. Dr Mina" value="${esc(store.mpName || '')}">
+   <div class="mpgrid">
+    <div class="card"><h3>Join a race</h3><p class="hint">Type the 6-letter code the host shared.</p>
+      <input class="search mpcodein" id="mpCode" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="CODE" oninput="this.value=this.value.toUpperCase()" value="${esc(pre)}">
+      <button class="btn full" id="mpJoinBtn" onclick="mpJoin()">Join</button></div>
+    <div class="card"><h3>Host a race</h3><p class="hint">${p.keys.length} questions from ${p.nTopics ? p.nTopics + ' ticked topic' + (p.nTopics > 1 ? 's' : '') : 'all topics'} · ${mpLevelName(store.subj, store.level)}.</p>
+      <button class="btn gold full" id="mpHostBtn" onclick="mpCreate()" ${p.keys.length >= 5 ? '' : 'disabled'}>Create race</button>
+      <button class="linkbtn" style="margin-top:8px" onclick="go('pick','quiz')">Choose topics first</button></div>
+   </div>
+   <p class="hint hidden mperr" id="mpErr"></p>`;
+  if (pre) $('#mpName').focus();
+}
+function mpName() {
+  const n = ($('#mpName').value || '').trim().slice(0, 24);
+  if (!n) { $('#mpName').focus(); throw new Error('Please enter your name first.'); }
+  store.mpName = n; save(); return n;
+}
+async function mpCreate() {
+  const btn = $('#mpHostBtn');
+  try {
+    const name = mpName(), p = mpPoolKeys();
+    mpBusy(btn, true, 'Creating…');
+    const title = (p.nTopics ? p.nTopics + ' topic' + (p.nTopics > 1 ? 's' : '') : 'All topics') + ' · ' + mpLevelName(store.subj, store.level);
+    const r = await mpApi('create', { name, keys: p.keys, subj: store.subj, level: store.level, title });
+    store.mp = { code: r.code, playerId: r.playerId, token: r.token }; save(); mpLast = r.board;
+    mpLobby();
+  } catch (e) { mpBusy(btn, false, 'Create race'); mpErr(e); }
+}
+async function mpJoin() {
+  const btn = $('#mpJoinBtn');
+  try {
+    const name = mpName(), code = ($('#mpCode').value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (code.length !== 6) { $('#mpCode').focus(); throw new Error('Race codes have 6 letters and numbers.'); }
+    if (store.mp && store.mp.code === code) return mpOpen();
+    mpBusy(btn, true, 'Joining…');
+    const r = await mpApi('join', { code, name });
+    store.mp = { code: r.code, playerId: r.playerId, token: r.token }; save(); mpLast = r.board;
+    mpOpen(r.board);
+  } catch (e) { mpBusy(btn, false, 'Join'); mpErr(e); }
+}
+async function mpOpen(b) {
+  try { b = b || await mpApi('board', { code: store.mp.code }); } catch (e) { return mpErr(e); }
+  mpLast = b;
+  const missing = b.session.keys.filter(k => !QK[k]).length;
+  if (missing) return mpMissing(missing);
+  const me = mpMe(b);
+  if (b.session.status === 'lobby') return mpLobby();
+  if (b.session.status === 'live' && me && me.answered < b.session.keys.length) return mpPlay();
+  mpBoard();
+}
+function mpMissing(n) {
+  $('#app').innerHTML = `<h1>Update needed</h1><div class="card"><p style="margin:0">This race uses ${n} question${n > 1 ? 's' : ''} that this copy of PassOnc doesn't have yet. Reload to get the newest questions, then open the race again.</p></div>`;
+  setActions(`<button class="btn ghost" onclick="home()">Home</button><button class="btn full" onclick="location.reload()">Reload</button>`);
+}
+function mpPlayersHtml(b, live) {
+  const me = (store.mp || {}).playerId, N = b.session.keys.length;
+  if (!b.players.length) return '<p class="hint">Nobody yet.</p>';
+  return `<ol class="mpboard">${b.players.map((p, i) => {
+    const pct = Math.round(p.answered / N * 100), done = p.answered >= N;
+    return `<li class="${p.id === me ? 'me' : ''}"><span class="rk">${live ? (i < 3 && p.answered ? ['🥇', '🥈', '🥉'][i] : i + 1) : '•'}</span>
+      <span class="nm"><b>${esc(p.name)}</b>${p.id === b.session.hostId ? ' <span class="hint">host</span>' : ''}${p.id === me ? ' <span class="hint">you</span>' : ''}
+      ${live ? `<span class="mpbar"><i style="width:${pct}%"></i></span><span class="hint">${p.answered}/${N} answered${done ? ' · finished' : ''} · ${mpTime(p.ms)}</span>` : ''}</span>
+      ${live ? `<span class="sc"><b>${p.correct}</b><small>correct</small></span>` : ''}</li>`; }).join('')}</ol>`;
+}
+function mpShare() {
+  const code = store.mp.code, link = location.origin + location.pathname + '?join=' + code;
+  const text = 'Join my PassOnc race: code ' + code;
+  if (navigator.share) navigator.share({ title: 'PassOnc race', text, url: link }).catch(() => {});
+  else if (navigator.clipboard) navigator.clipboard.writeText(text + ' · ' + link).then(() => { const b = $('#mpShareBtn'); if (b) b.textContent = 'Link copied ✓'; });
+}
+function mpLobby() {
+  session = null; const b = mpLast; if (!b) return mpOpen();
+  const host = mpIsHost(b);
+  const paint = b => {
+    if (b.session.status !== 'lobby') { mpStop(); return mpOpen(b); }
+    $('#mpLobbyList').innerHTML = mpPlayersHtml(b, false);
+    $('#mpCount').textContent = b.players.length + ' player' + (b.players.length > 1 ? 's' : '') + ' in';
+  };
+  $('#app').innerHTML = `<h1>Race lobby</h1><p class="lead">${esc(b.session.title)} · ${b.session.keys.length} questions</p>
+   <div class="card mpcodecard" id="mpLobby"><span class="hint">Race code</span><div class="mpcode">${esc(b.session.code)}</div>
+   <button class="btn ghost" id="mpShareBtn" onclick="mpShare()">Share invite</button></div>
+   <h2 id="mpCount"></h2><div id="mpLobbyList"></div>
+   <p class="hint">${host ? 'Start when everyone is in. Players can still join after the start.' : 'The race starts when ' + esc(b.session.host) + ' presses Start.'}</p><p class="hint hidden mperr" id="mpErr"></p>`;
+  paint(b);
+  setActions(host ? `<button class="btn ghost" onclick="compete()">Leave</button><button class="btn gold full" id="mpStartBtn" onclick="mpStart()">Start race</button>`
+    : `<button class="btn ghost full" onclick="compete()">Leave</button>`);
+  mpPoll('mpLobby', 3000, paint);
+}
+async function mpStart() {
+  const btn = $('#mpStartBtn'); mpBusy(btn, true, 'Starting…');
+  try { const r = await mpApi('start', store.mp); mpLast = r.board; mpStop(); mpPlay(); } catch (e) { mpBusy(btn, false, 'Start race'); mpErr(e); }
+}
+function mpPlay() {
+  const b = mpLast; if (!b) return mpOpen();
+  const keys = b.session.keys, me = mpMe(b), res = (me && me.results) || '';
+  const pool = keys.map(k => QK[k]);
+  if (pool.some(q => !q)) return mpMissing(pool.filter(q => !q).length);
+  let i = 0; while (i < keys.length && res[i] && res[i] !== '.') i++;
+  if (i >= keys.length) return mpBoard();
+  session = { pool, i, right: me ? me.correct : 0, missed: [], title: 'Race ' + b.session.code, mp: { code: b.session.code } };
+  showQ();
+  mpPoll('mpStrip', 5000, () => mpStripPaint());
+}
+function mpStripPaint() {
+  const el = $('#mpStrip'), b = mpLast; if (!el || !b) return;
+  const idx = b.players.findIndex(p => p.id === store.mp.playerId), lead = b.players[0];
+  const pos = idx >= 0 ? ['1st', '2nd', '3rd'][idx] || (idx + 1) + 'th' : '—';
+  el.innerHTML = `<span>🏁 <b>${pos}</b> of ${b.players.length}</span><span class="hint">${lead && idx !== 0 ? 'Leader: ' + esc(lead.name) + ' · ' + lead.correct + ' correct' : b.session.status === 'ended' ? 'Race ended' : 'You lead'}</span><button class="linkbtn" onclick="mpBoard()">Scoreboard</button>`;
+}
+function mpSend(s, q, oi, ok) {
+  const data = Object.assign({}, store.mp, { i: s.i, choice: oi, correct: ok, ms: Date.now() - (s.qStart || Date.now()) });
+  const tryIt = n => mpApi('answer', data).catch(e => { if (n < 3 && !/ended|closed|not a player/i.test(e.message)) setTimeout(() => tryIt(n + 1), 1500 * (n + 1)); });
+  tryIt(0);
+}
+async function mpBoard() {
+  session = null;
+  $('#app').innerHTML = `<h1>Scoreboard</h1><p class="lead" id="mpBoardLead">Loading…</p><div class="card" id="mpBoardCard"><div id="mpBoardList"></div></div><p class="hint">Ranked by correct answers, then by total time.</p><p class="hint hidden mperr" id="mpErr"></p>`;
+  setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+  const paint = b => {
+    const me = mpMe(b), N = b.session.keys.length, host = mpIsHost(b), st = b.session.status;
+    const allDone = b.players.length && b.players.every(p => p.answered >= N);
+    $('#mpBoardLead').innerHTML = `Race <b>${esc(b.session.code)}</b> · ${esc(b.session.title)} · ${st === 'ended' ? 'ended' : allDone ? 'everyone finished' : st === 'lobby' ? 'not started' : 'live'}`;
+    $('#mpBoardList').innerHTML = mpPlayersHtml(b, true);
+    const canPlay = st === 'live' && me && me.answered < N;
+    setActions(`<button class="btn ghost" onclick="home()">Home</button>${canPlay ? `<button class="btn full" onclick="mpPlay()">Back to questions</button>` : ''}${host && st === 'live' ? `<button class="btn ghost" onclick="mpEnd()">End race</button>` : ''}${!canPlay ? `<button class="btn gold full" onclick="compete()">New race</button>` : ''}`);
+    if (st === 'ended') mpStop();
+  };
+  try { mpLast = await mpApi('board', { code: store.mp.code }); } catch (e) { if (!mpLast) { $('#mpBoardLead').textContent = ''; return mpErr(e); } }
+  if (!$('#mpBoardCard')) return;
+  paint(mpLast);
+  if (mpLast.session.status !== 'ended') mpPoll('mpBoardCard', 3000, paint);
+}
+async function mpEnd() {
+  if (!confirm('End the race for everyone? Answers already given stay on the scoreboard.')) return;
+  try { const r = await mpApi('end', store.mp); mpLast = r.board; mpBoard(); } catch (e) { mpErr(e); }
+}
+
 document.addEventListener('keydown', e => {
   if (session && session.srs) { const k = e.key.toUpperCase(), i = 'ABCDE'.indexOf(k); if (!session.done && i >= 0) answer(session.pool[session.i]._ord[i]); else if (session.done && '1234'.includes(e.key)) { const ok = document.querySelectorAll('.rate').length > 1; if (ok || e.key === '1') srsRate(+e.key); } return; }
   if (!session || session.study) { if (session && session.study) { if (e.key === 'ArrowRight' || e.key === 'Enter') stepStudy(1); if (e.key === 'ArrowLeft') stepStudy(-1); if (e.key === ' ') { e.preventDefault(); revealStudy(); } const k = 'abcde'.indexOf(e.key.toLowerCase()), it = session.items[session.i]; if (k >= 0 && it.kind === 'q' && it.ord && it.ord[k] !== undefined) studyPick(it.ord[k]); } return; }
@@ -1073,12 +1286,12 @@ document.addEventListener('keydown', e => {
 
 /* ===== Navigation: browser/Android back button, tab bar, header chips ===== */
 const NAV = []; let navIdx = -1, navLock = false;
-const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'favs', 'settings', 'backupMenu'];
-const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startMistakes'];
+const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'favs', 'settings', 'backupMenu', 'compete', 'mpLobby', 'mpBoard', 'mpPlay'];
+const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'mpPlay'];
 function chrome(name) {
   const inS = !!(session && !session.over);
   document.body.classList.toggle('insession', inS);
-  const tabOf = { home: 'home', today: 'today', pick: 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', settings: 'more', backupMenu: 'more', collections: 'home', figList: 'home', showFig: 'home', favs: 'home' }[name];
+  const tabOf = { home: 'home', today: 'today', pick: 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', settings: 'more', backupMenu: 'more', collections: 'home', figList: 'home', showFig: 'home', favs: 'home', compete: 'home', mpLobby: 'home', mpBoard: 'home' }[name];
   if (tabOf) document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === tabOf));
   try { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
     $('#streakChip').textContent = '🔥 ' + (alive ? st.n || 0 : 0); $('#dueChip').textContent = '📚 ' + (c.due + c.learn + c.newLeft); } catch (e) {}
@@ -1116,7 +1329,8 @@ if (IS_APP && CAP.Plugins.App) CAP.Plugins.App.addListener('backButton', () => {
 if (IS_APP && CAP.Plugins.StatusBar) { try { CAP.Plugins.StatusBar.setOverlaysWebView({ overlay: false }); CAP.Plugins.StatusBar.setBackgroundColor({ color: '#131e3e' }); CAP.Plugins.StatusBar.setStyle({ style: 'DARK' }); } catch (e) {} }
 paintHeader();
 history.replaceState({ i: 0 }, ''); NAV.push({ name: 'home', args: [], sig: 'home[]' }); navIdx = 0; navLock = true; home(); navLock = false;
-checkNotices(); scheduleReminders();
+{ const jc = new URLSearchParams(location.search).get('join'); if (jc) { history.replaceState({ i: 0 }, '', location.pathname); compete(jc.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6)); } }
+checkNotices(); scheduleReminders(); mpUrl();
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !IS_APP) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
