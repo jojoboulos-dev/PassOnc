@@ -270,7 +270,7 @@ table.ft tbody tr:nth-child(even) td{background:var(--surface-2)}
  table.ft td:last-child{padding-bottom:10px}
 }
 body:not(.mpon) .mponly{display:none!important}
-.mpgrid{display:grid;gap:12px;margin:6px 0 12px}@media(min-width:620px){.mpgrid{grid-template-columns:1fr 1fr}}
+.mpgrid{display:grid;gap:12px;margin:6px 0 12px}
 .mpgrid .card h3{margin-bottom:4px}.mpgrid .hint{margin:0 0 10px}
 .mplabel{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-top:8px}
 .mpcodein{text-transform:uppercase;letter-spacing:.3em;font-weight:800;font-size:20px;text-align:center}
@@ -600,7 +600,7 @@ function showQ() {
   $('#app').innerHTML = `${s.mp ? '<div class="mpstrip" id="mpStrip"></div>' : ''}<div class="qhead"><span>${s.i + 1} / ${s.pool.length}</span><div class="prog"><i style="width:${s.i / s.pool.length * 100}%"></i></div><span>${s.right} ✓</span></div>
    <div class="card"><p class="qtopic"><span class="lvl ${t.level}">${t.level.toUpperCase()}</span>${esc(t.group)} · ${esc(t.topic)}</p>
    <p class="qtext">${esc(q.q)}</p><div id="opts">${renderOpts(q)}</div><div id="fb"></div></div>
-   <p class="hint" style="margin-top:12px">Keys: <kbd>A</kbd>–<kbd>E</kbd> to answer, <kbd>Enter</kbd> for next.</p>`;
+   ${s.mp ? '' : '<p class="hint" style="margin-top:12px">Keys: <kbd>A</kbd>–<kbd>E</kbd> to answer, <kbd>Enter</kbd> for next.</p>'}`;
   setActions(`<button class="btn ghost" onclick="endQuiz()">End</button><div class="spacer"></div><button class="btn hidden" id="nextBtn" onclick="nextQ()">${s.i + 1 < s.pool.length ? 'Next' : 'Finish'}</button>`);
   if (s.mp) mpStripPaint();
 }
@@ -1111,6 +1111,7 @@ function mpPoll(marker, ms, fn) {
   mpStop();
   const tick = async () => {
     if (!document.getElementById(marker)) return mpStop();
+    if (document.hidden) return;
     try { const b = await mpApi('board', { code: store.mp.code }); if (!document.getElementById(marker)) return; mpLast = b; fn(b); } catch (e) {}
   };
   mpTimer = setInterval(tick, ms);

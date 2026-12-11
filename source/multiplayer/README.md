@@ -12,8 +12,12 @@ holds no key or password.
 
 ## One-time setup
 
-1. Open the **PassOnc Multiplayer** sheet in Google Drive.
-2. Extensions → Apps Script. Delete the starter code, paste all of `Code.gs`, and save.
+This works from an Android phone. In Chrome, turn on **Desktop site** in the ⋮ menu first, because the
+Apps Script editor has no phone layout. The script finds the sheet by its id, so it doesn't need to
+be opened from inside the sheet.
+
+1. Go to script.google.com and tap **New project**.
+2. Delete the starter code, paste all of `Code.gs`, and tap Save.
 3. Deploy → New deployment → type **Web app**. Execute as **Me**, Who has access **Anyone**. Deploy,
    then allow the access Google asks for.
 4. Copy the web app URL (it ends in `/exec`) into `mp.json`:
