@@ -1,9 +1,9 @@
 /**
  * PassOnc multiplayer: shared MCQ races with a live scoreboard.
  *
- * Paste this whole file into Extensions > Apps Script of the "PassOnc Multiplayer"
- * Google Sheet, then Deploy > New deployment > Web app
- * (Execute as: Me, Who has access: Anyone). Put the web app URL in mp.json.
+ * Paste this whole file into a new project at script.google.com (or Extensions >
+ * Apps Script in the "PassOnc Multiplayer" sheet), then Deploy > New deployment >
+ * Web app (Execute as: Me, Who has access: Anyone). Put the web app URL in mp.json.
  *
  * What the web app allows, and nothing else:
  *   create  - start a race (host) from 5 to 20 question keys
