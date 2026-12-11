@@ -1,19 +1,7 @@
-/**
- * PassOnc multiplayer: shared MCQ races with a live scoreboard.
- *
- * Paste this whole file into a new project at script.google.com (or Extensions >
- * Apps Script in the "PassOnc Multiplayer" sheet), then Deploy > New deployment >
- * Web app (Execute as: Me, Who has access: Anyone). Put the web app URL in mp.json.
- *
- * What the web app allows, and nothing else:
- *   create  - start a race (host) from 5 to 20 question keys
- *   join    - join a race by its 6-letter code with a display name
- *   start   - the host starts the race (host's own token only)
- *   answer  - record one answer, once per question, with your own token only
- *   end     - the host ends the race
- *   board   - read the race and its scoreboard (no tokens are ever returned)
- * Nothing can be deleted, and nobody can change another player's answers.
- */
+// PassOnc multiplayer: shared 20 MCQ races with a live scoreboard.
+// Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone),
+// then put the web app URL in mp.json. Nothing can be deleted, and nobody can
+// change another player's answers.
 
 var SHEET_ID = '1pE6lnv7K2Lh8UCF2lWo3FX-9Q6gE5QtBUBedb00WVtM';
 var MAX_Q = 20, MIN_Q = 5, MAX_PLAYERS = 60, JOIN_HOURS = 24, PLAY_HOURS = 48;
@@ -51,7 +39,7 @@ function handle_(action, p) {
   }
 }
 
-/* ---------- actions ---------- */
+// actions
 
 function create_(p) {
   rateLimit_('create', 40, 600);
@@ -138,7 +126,7 @@ function board_(code) {
   return out;
 }
 
-/* ---------- helpers ---------- */
+// helpers
 
 function sheet_(name) {
   var ss = SpreadsheetApp.openById(SHEET_ID), sh = ss.getSheetByName(name);
@@ -204,5 +192,5 @@ function dots_(n) { return new Array(n + 1).join('.'); }
 function unique_(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
 function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 
-/** Optional: run this by hand from the editor to check the sheet is reachable. */
+// Optional: run this by hand from the editor to check the sheet is reachable.
 function testSetup() { ['Sessions', 'Players', 'Answers'].forEach(sheet_); Logger.log('PassOnc multiplayer sheet is ready.'); }
