@@ -1,0 +1,209 @@
+@W b1aa0751c3
+E: Rasburicase is contraindicated in G6PD deficiency because the hydrogen peroxide it produces causes haemolysis and methaemoglobinaemia.
+- Allopurinol is safe in G6PD deficiency and is the alternative.
+- Febuxostat, another xanthine oxidase inhibitor, is not an oxidant risk.
+- Saline hydration is the basis of TLS prevention and is safe.
+- Sevelamer binds phosphate in the gut and does not cause haemolysis.
+
+@W 73b8937708
+E: Alkaline urine makes calcium phosphate and xanthine less soluble, so alkalinisation can worsen kidney injury.
+- Alkalinisation does not change how much uric acid is made.
+- Alkalinisation does not raise potassium.
+- Cost is not the reason it was dropped.
+- Alkalinisation does not inactivate rasburicase.
+
+@W 2e11cfaba3
+E: Rasburicase, a recombinant urate oxidase, converts uric acid to soluble allantoin.
+- Xanthine oxidase is blocked by allopurinol and febuxostat.
+- Gut phosphate binding is the action of sevelamer or aluminium hydroxide.
+- Increasing renal uric acid excretion is the action of probenecid, which is not used in TLS.
+- Rasburicase does not block purine synthesis.
+
+@W 1a8d8faba7
+E: Hypocalcaemia in TLS is treated with calcium only when it causes symptoms such as tetany, seizures or arrhythmia.
+- Correcting it right away raises the calcium–phosphate product and risks precipitation.
+- Symptomatic hypocalcaemia must be treated.
+- High phosphate is why caution is needed, but symptoms decide whether to give calcium.
+- Dialysis is not needed before giving calcium for symptoms.
+
+@W 9c4393c0c7
+E: Suspected cord compression needs urgent MRI of the whole spine, since there may be more than one level.
+- Plain X-rays miss most epidural disease.
+- A bone scan shows bone lesions but not the cord or the epidural space.
+- A lumbar puncture below a block can worsen compression.
+- Ultrasound cannot image the spine once the bones have ossified.
+
+@W 3438697367
+E: Typhlitis needs broad Gram-negative and anaerobic cover, such as piperacillin–tazobactam, meropenem, or added metronidazole.
+- Vancomycin alone misses Gram-negative and anaerobic organisms.
+- Oral amoxicillin is too narrow, and these children are too sick for oral treatment.
+- Fluconazole covers only Candida.
+- Bowel rest is part of care but must go with antibiotics.
+
+@W ae9acea674
+E: Bowel wall thickness over 3 mm on ultrasound or CT supports typhlitis; over 10 mm predicts a worse outcome.
+- 15 mm is not the diagnostic threshold.
+- Less than 1 mm is normal.
+- Seeing the bowel on imaging is not a sign of disease.
+- The bowel wall is always present.
+
+@W 8acd64fef4
+E: Malignant rhabdoid tumour of the kidney can secrete PTHrP and cause hypercalcaemia in infants.
+- Wilms tumour rarely causes hypercalcaemia.
+- Neuroblastoma rarely causes hypercalcaemia.
+- Hepatoblastoma rarely causes hypercalcaemia.
+- Retinoblastoma does not cause hypercalcaemia.
+
+@W d362b492f0
+E: Transfusing red cells in hyperleukocytosis raises blood viscosity and the risk of leukostasis.
+- Transfusion does not cause TLS; lysing tumour cells do.
+- Transfusion does not lower platelets.
+- Red cells do not worsen DIC; platelets and plasma are given for it.
+- Stored blood carries some potassium, but viscosity is the main reason.
+
+@W 2079d32e15
+E: A tracheal cross-sectional area under 50% of normal marks high anaesthetic risk with an anterior mediastinal mass.
+- A mass under 2 cm is low risk.
+- Normal peak flow is reassuring.
+- Being able to lie flat without symptoms is reassuring.
+- Posterior mediastinal masses, such as neuroblastoma, usually spare the airway.
+
+@W 2f8f5fa227
+E: The Cairo–Bishop laboratory criterion for hyperkalaemia is potassium of 6 mmol/L or more (or a 25% rise from baseline).
+- 4 mmol/L is normal.
+- 8 mmol/L is far above the threshold and dangerous.
+- 3 mmol/L or less is hypokalaemia.
+- Any small rise is not the criterion.
+
+@W afbf8b5c75
+E: Typhlitis is usually caused by Gram-negative bacteria such as Pseudomonas and E. coli, by Clostridium, and sometimes by fungi.
+- Group A streptococcus is not a typical cause.
+- Viruses are not the usual cause.
+- Mycobacteria are not a typical cause.
+- HSV causes mucositis and oesophagitis, not typhlitis.
+
+@W 45dd8a7b05
+E: Differentiation syndrome is a complication of ATRA or arsenic in APL, ranging from a flu-like illness to SIRS with respiratory distress, fluid retention and kidney injury.
+- Graft failure is loss or absence of donor cells after transplant.
+- TLS in neuroblastoma is a release of cell contents, not differentiation syndrome.
+- Neuroblastoma can mature into ganglioneuroma, but that is tumour biology, not this syndrome.
+- Lymphadenopathy alone is not differentiation syndrome.
+
+@W b592464fbd
+E: Raised intracranial pressure causes morning headache, vomiting and papilloedema, and late on the Cushing triad of hypertension, bradycardia and irregular breathing.
+- Raised pressure causes hypertension and bradycardia, not hypotension and tachycardia.
+- Diarrhoea is not a feature.
+- Fever and rash suggest infection.
+- Polyuria alone suggests diabetes insipidus.
+
+@W d7c85dc791
+E: Status epilepticus in a child with cancer calls for a search for PRES, CNS infection, bleeding, metabolic causes such as low sodium or magnesium, and drug toxicity.
+- Hypercalcaemia is only one possible cause.
+- Hypoglycaemia is only one possible cause.
+- Constipation does not cause seizures.
+- Anaemia does not cause status epilepticus.
+
+@W b2e66d52ff
+E: Antibiotics for febrile neutropenia should be given within 60 minutes, since delay raises the risk of death.
+- 6 hours is far too long.
+- 24 hours is far too long.
+- Waiting for positive cultures is dangerous; antibiotics are empiric.
+- 12 hours is far too long.
+
+@W 9ae7548b4c
+E: Vancomycin is added for haemodynamic instability, suspected catheter or skin infection, pneumonia, or MRSA colonisation.
+- Fever alone is not enough.
+- A short fever is not a reason.
+- Neutropenia defines the condition and is not a reason on its own.
+- Diarrhoea points to C. difficile or typhlitis, not to IV vancomycin.
+
+@W 9ba376edd1
+E: In high-risk febrile neutropenia, empiric antifungal therapy starts after 96 hours of fever despite antibiotics.
+- At the first fever, bacteria are much more likely.
+- Waiting for yeast in blood cultures delays treatment; moulds rarely grow in them.
+- Two weeks is too late.
+- Children do receive antifungals when this criterion is met.
+
+@W 24d18a7f60
+E: Levofloxacin prophylaxis reduced bacteraemia in children having AML induction or relapsed ALL treatment.
+- Penicillin V is used in asplenia, not this setting.
+- Co-trimoxazole at prophylactic doses mainly prevents PJP.
+- Vancomycin is not used as prophylaxis here.
+- Gentamicin is intravenous and not used for prophylaxis.
+
+@W e96e381aa4
+E: Co-trimoxazole is the drug of choice to prevent Pneumocystis pneumonia.
+- Fluconazole does not cover Pneumocystis.
+- Aciclovir prevents HSV and VZV.
+- Amoxicillin does not cover Pneumocystis.
+- Clindamycin is part of a treatment combination with primaquine, not prophylaxis.
+
+@W 2b78b8f835
+E: After significant varicella exposure, a seronegative child on chemotherapy gets VZIG within 10 days, or post-exposure aciclovir or valaciclovir.
+- Live vaccine is contraindicated during chemotherapy.
+- Doing nothing risks disseminated varicella.
+- Measles exposure is a separate indication for immunoglobulin.
+- Oseltamivir treats influenza.
+
+@W 18801f954a
+E: Primary G-CSF prophylaxis is recommended when the expected risk of febrile neutropenia is 20% or more.
+- Not every child needs it; low-risk regimens do not.
+- ALL maintenance is low-risk, and G-CSF is not used there.
+- It is a prophylaxis decision, not reserved for graft failure.
+- It is used in children on dose-intensive regimens.
+
+@W cfdaf7687e
+E: A cumulative doxorubicin dose above 250 mg/m² markedly increases cardiomyopathy risk, so surveillance is more frequent.
+- 25 mg/m² is a single small dose.
+- 50 mg/m² is a low cumulative dose.
+- No dose is fully safe, but risk rises with dose; the question asks for the threshold.
+- 2,000 mg/m² is far beyond any regimen.
+
+@W 3dbb5957db
+E: Growth hormone is the most radiosensitive pituitary axis after cranial irradiation.
+- TSH needs higher doses.
+- ACTH is the most resistant axis.
+- Prolactin rises after hypothalamic damage.
+- Gonadotropins are less sensitive than GH; low doses can even cause early puberty.
+
+@W 10af702a09
+E: After chest irradiation, breast screening with yearly MRI and mammography starts at age 25 or 8 years after radiation, whichever is later.
+- 50 is the general population age and far too late.
+- 40 is too late for this group.
+- Screening is meant to find cancer before symptoms.
+- Screening at 18 regardless of exposure is too early.
+
+@W 9e4337629a
+E: AML after topoisomerase II inhibitors such as etoposide appears after a short latency of about 1–3 years, often with KMT2A (MLL) rearrangement.
+- 10–20 years is the latency of radiation-induced solid tumours.
+- Under 1 month is too short.
+- 30 years is too long.
+- There is a latency.
+
+@W a0f259a9df
+E: For highly emetogenic chemotherapy, an NK1 receptor antagonist such as aprepitant is added to a 5-HT3 antagonist and dexamethasone.
+- Antihistamines alone are inadequate.
+- PPIs are not antiemetics.
+- Benzodiazepines are adjuncts for anticipatory nausea.
+- Cannabinoids are second-line for refractory nausea.
+
+@W 9db5b96c7a
+E: Rhino-orbito-cerebral mucormycosis shows black nasal eschar, swelling around the eye and perforation of the palate, from tissue necrosis.
+- A maculopapular rash is not a feature.
+- Hepatosplenic micro-abscesses suggest chronic disseminated candidiasis.
+- Oral thrush is Candida.
+- A sinus fluid level without necrosis is non-specific.
+
+@W 6a92d285bd
+E: Galactomannan can be measured in serum, urine or bronchoalveolar lavage to detect aspergillosis.
+- β-D-glucan is a broad fungal marker measured mainly in serum.
+- Cryptococcal antigen detects Cryptococcus.
+- Candida mannan detects Candida.
+- Histoplasma antigen detects histoplasmosis.
+
+@W 4590dcb364
+E: Stenotrophomonas maltophilia carries a metallo-β-lactamase that makes it intrinsically resistant to carbapenems.
+- Co-trimoxazole is the first choice for Stenotrophomonas.
+- Levofloxacin is an alternative.
+- Minocycline is an alternative.
+- Cefiderocol is active against it.

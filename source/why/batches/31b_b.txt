@@ -1,0 +1,76 @@
+@W 2dd66b137a
+E: Hepatoblastoma is the commonest malignant liver tumour in children, usually under 3 years old, with a raised AFP.
+- HCC is the second commonest and mostly affects adolescents.
+- Angiosarcoma of the liver is rare in children.
+- Undifferentiated embryonal sarcoma is less common and affects children aged 6–10.
+- Fibrolamellar carcinoma is a rare HCC variant in adolescents and young adults.
+
+@W 6f003356bd
+E: Very low birth weight and extreme prematurity strongly raise hepatoblastoma risk.
+- Post-term delivery is not a risk factor.
+- Macrosomia alone is not a risk factor, though Beckwith–Wiedemann overgrowth is.
+- Maternal diabetes alone is not a recognised risk factor.
+- Breastfeeding is not a risk factor.
+
+@W e8aebad492
+E: In PRETEXT II, two contiguous liver sections are free of tumour.
+- Three free contiguous sections is PRETEXT I.
+- One free section is PRETEXT III.
+- No free section is PRETEXT IV.
+- Four free sections means no tumour.
+
+@W dffe51b8f2
+E: The PRETEXT annotation V means involvement of the hepatic veins or the IVC.
+- P marks portal vein involvement.
+- E marks spread outside the liver.
+- M marks distant metastases.
+- R marks tumour rupture.
+
+@W 9022253e8b
+E: PRETEXT IV hepatoblastoma that stays unresectable after chemotherapy, with no remaining metastases, is treated with primary liver transplantation.
+- Radiotherapy alone does not cure hepatoblastoma, and the liver tolerates radiation poorly.
+- Palliation is not appropriate when transplant offers about 80% survival.
+- Sorafenib is used in HCC and has no proven role in hepatoblastoma.
+- Observation would let the tumour progress.
+
+@W 5044ba219b
+E: SIOPEL-6 treated standard-risk hepatoblastoma with cisplatin alone and showed that sodium thiosulfate reduces hearing loss without lowering survival.
+- Doxorubicin alone is not standard; it is added in high-risk regimens.
+- VAC is a rhabdomyosarcoma regimen.
+- Irinotecan is not first line in hepatoblastoma.
+- Carboplatin and vincristine is a low-grade glioma regimen.
+
+@W c82218405b
+E: Besides a raised AFP, hepatoblastoma often causes thrombocytosis, driven by thrombopoietin and IL-6 from the tumour.
+- Low platelets are not typical; they suggest marrow disease or Kasabach–Merritt.
+- Eosinopenia is not a feature.
+- Hypercalcaemia is rare.
+- Ferritin is not low.
+
+@W ad493a44a3
+E: Fibrolamellar carcinoma is defined by the DNAJB1–PRKACA fusion, from a deletion on chromosome 19.
+- CTNNB1 mutations are typical of hepatoblastoma.
+- ETV6–NTRK3 defines infantile fibrosarcoma and secretory breast cancer.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+
+@W 12d370d472
+E: Tyrosinaemia type 1 carries a high risk of childhood HCC, reduced by nitisinone and liver transplant.
+- PKU is not linked to liver cancer.
+- Gaucher disease is not a classic HCC risk.
+- Galactosaemia is not a recognised HCC risk.
+- Cystic fibrosis causes liver disease but is not a classic HCC risk.
+
+@W e88f6fcd3e
+E: Undifferentiated embryonal sarcoma of the liver appears at 6–10 years, looks cystic on imaging despite being solid, and has a normal AFP.
+- Hepatoblastoma is solid, appears under 3 years and has a high AFP.
+- Fibrolamellar carcinoma affects adolescents and has a normal AFP, but is solid with a central scar.
+- Infantile haemangioma appears in the first months of life.
+- Focal nodular hyperplasia is a benign solid lesion with a central scar.
+
+@W 2c6f332f35
+E: About 80% of hepatoblastomas carry CTNNB1 (β-catenin) mutations, activating the Wnt pathway.
+- TP53 mutations are not typical of hepatoblastoma.
+- KRAS mutations are not typical.
+- BRAF mutations are typical of low-grade glioma and LCH.
+- MYCN amplification is typical of neuroblastoma.

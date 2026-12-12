@@ -1,0 +1,104 @@
+@W c003cdb6b5
+E: Anthracycline cardiomyopathy risk rises with cumulative dose and approaches 100% at 800 mg/m² or more; there is no fully safe dose, and children are more sensitive than adults.
+- 100 mg/m² carries low risk, though not none.
+- 250 mg/m² is a threshold above which surveillance is intensified.
+- 400 mg/m² carries a substantial risk, but well short of 100%.
+- 600 mg/m² is high risk, but not near-universal.
+
+@W 9f982e39bb
+E: Growth hormone is the pituitary hormone most sensitive to cranial irradiation, with deficiency after doses as low as 18 Gy.
+- ACTH is the most resistant axis and is affected only at high doses.
+- TSH is affected at higher doses than GH.
+- Prolactin rises after hypothalamic damage, because dopamine inhibition is lost.
+- ADH (vasopressin) is rarely affected by radiation; DI suggests a tumour such as germinoma or LCH.
+
+@W 7645b4bc7d
+E: Primary hypothyroidism is the most common thyroid problem after neck irradiation, for example in Hodgkin lymphoma.
+- Hyperthyroidism (Graves) occurs but is far less common.
+- Thyroid nodules and cancer increase but are less common than hypothyroidism.
+- Thyroiditis is less common.
+- Central hypothyroidism follows cranial irradiation, not neck irradiation.
+
+@W d4ac531783
+E: By age 50, about 30% of women who had chest irradiation in childhood develop breast cancer, a risk similar to BRCA carriers, so screening starts at 25.
+- 1% badly underestimates the risk.
+- 5% underestimates it.
+- 60% overestimates it.
+- 90% overestimates it.
+
+@W 84b2aa624c
+E: Ifosfamide damages the proximal tubule and can cause a lasting renal Fanconi syndrome with phosphate, glucose and bicarbonate wasting.
+- Cyclophosphamide does not produce chloroacetaldehyde in the same amount and rarely damages the tubules.
+- Vincristine causes neuropathy and inappropriate ADH secretion, not Fanconi syndrome.
+- Doxorubicin causes cardiomyopathy.
+- Bleomycin causes lung fibrosis.
+
+@W 861c848697
+E: The cyclophosphamide equivalent dose adds up exposure to different alkylating agents to estimate the risk of gonadal damage and infertility.
+- Cardiotoxicity is estimated with doxorubicin-equivalent anthracycline doses.
+- Hearing loss is tied to cumulative cisplatin and carboplatin.
+- Etoposide-related AML is a topoisomerase II effect, not captured by the alkylator dose.
+- Neurocognitive risk is tied to cranial irradiation and high-dose or intrathecal methotrexate.
+
+@W f2950e506c
+E: Leydig cells are more resistant to chemotherapy than germ cells, so many boys keep normal testosterone but lose sperm production.
+- Germ cells are the most sensitive and are lost first.
+- Sertoli cells are fairly resistant too, but Leydig cells are the classic resistant population that preserves testosterone.
+- Spermatogonia are germ cells and are highly sensitive.
+- Spermatids are germ cells and are sensitive.
+
+@W c5cb29de4d
+E: Cisplatin ototoxicity damages the outer hair cells at the base of the cochlea first, so high-frequency hearing goes first.
+- Low frequencies are affected later, as damage spreads toward the apex.
+- Vestibular damage is less common with cisplatin; it is typical of aminoglycosides.
+- Cisplatin causes sensorineural loss, not conductive loss.
+- Tinnitus can occur but is not the first measured change.
+
+@W 945c8b2ef7
+E: Carvedilol or an ACE inhibitor such as lisinopril is used to prevent or slow cardiomyopathy in survivors who received anthracyclines.
+- Digoxin may ease symptoms but does not change the course.
+- Amiodarone treats arrhythmias.
+- Furosemide eases fluid overload but does not change the course.
+- Dexrazoxane protects the heart only when given with each anthracycline dose.
+
+@W 1762ceec88
+E: Bleomycin is the drug most linked to lung fibrosis, especially at high cumulative doses or with chest radiation.
+- Vincristine causes neuropathy.
+- Asparaginase causes pancreatitis, clotting and allergy.
+- Methotrexate can cause an acute pneumonitis but rarely fibrosis.
+- Cytarabine causes fever, rash and conjunctivitis, and a capillary leak at high doses.
+
+@W 6298814a73
+E: Survivors drop out of follow-up over time while their risk of late effects keeps rising, so structured lifelong follow-up is needed.
+- Late effects can appear decades later.
+- Weekly visits are unnecessary; follow-up is typically yearly, based on exposures.
+- Primary care can follow survivors with a care plan.
+- Discharge at 5 years misses late effects that appear years later.
+
+@W ea7efcdaf6
+E: Cranial irradiation of 18 Gy or more causes neurocognitive deficits, GH deficiency, obesity and secondary brain tumours such as meningioma.
+- Cranial irradiation causes many late effects.
+- Hearing loss is only one possible effect, more with posterior fossa doses.
+- Cataracts are only one possible effect.
+- Diabetes insipidus is rare after radiation.
+
+@W 8739ee8bf3
+E: Abdominal irradiation and TBI raise the risk of metabolic syndrome and diabetes, partly through pancreatic damage.
+- Hyperthyroidism is not tied to abdominal irradiation or TBI.
+- Hypertrophic cardiomyopathy is genetic; radiation causes restrictive changes.
+- Hearing loss comes from cisplatin or cranial irradiation.
+- Radiation and steroids raise osteoporosis risk; they do not prevent it.
+
+@W 05ccc87a89
+E: Dexrazoxane is an iron chelator that reduces anthracycline cardiotoxicity without reducing anti-tumour effect.
+- Sodium thiosulfate reduces cisplatin ototoxicity.
+- Amifostine and hydration reduce cisplatin kidney damage.
+- No drug prevents vincristine neuropathy.
+- Fertility preservation needs gamete or tissue banking.
+
+@W ce3cdae9ca
+E: Fertility can be preserved before gonadotoxic therapy by sperm banking after puberty, oocyte or ovarian tissue freezing, and, experimentally, testicular tissue freezing.
+- Several options exist and should be offered.
+- Contraception prevents pregnancy but does not protect the gonads.
+- Steroids do not protect fertility.
+- Splenectomy has no bearing on fertility.

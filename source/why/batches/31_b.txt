@@ -1,0 +1,209 @@
+@W 2ca9e9a4f9
+E: Uncomplicated fever and neutropenia is treated empirically with a single antipseudomonal β-lactam such as cefepime, piperacillin–tazobactam or a carbapenem.
+- Vancomycin covers Gram-positive organisms only and misses the Gram-negative bacteria that cause rapid sepsis.
+- Ceftriaxone does not cover Pseudomonas.
+- Oral amoxicillin is too narrow, and oral treatment is only an option for selected low-risk patients.
+- Fluconazole is an antifungal; empiric antifungals come only after persistent fever.
+
+@W 02096284ff
+E: Vancomycin is added for haemodynamic instability, suspected line or skin infection, pneumonia, or after high-dose cytarabine in AML, where viridans streptococcal sepsis is a risk.
+- Adding vancomycin routinely gives no benefit and adds toxicity and resistance.
+- A well child with fever alone during ALL maintenance needs only the β-lactam.
+- Diarrhoea raises concern for C. difficile or typhlitis, which vancomycin IV does not cover.
+- Mucositis alone is not usually an indication without other risk features.
+
+@W 6fb55a8e06
+E: Empiric antifungal therapy is added in high-risk patients whose fever persists about 96 hours (4–7 days) despite broad-spectrum antibiotics.
+- At the first fever, bacteria are far more likely, so antifungals are not started.
+- Fungal cultures are often negative or slow, so waiting delays needed treatment.
+- Fourteen days is too late; invasive fungal infection would progress.
+- High-risk children do need antifungals when fever persists.
+
+@W 828caeef06
+E: Blood products are irradiated to inactivate donor lymphocytes and prevent transfusion-associated GVHD, which is nearly always fatal.
+- CMV transmission is prevented by leukodepletion or CMV-negative products.
+- Febrile reactions are reduced by leukodepletion.
+- Irradiation raises the potassium in stored red cells; it does not remove it.
+- Irradiation slightly shortens red cell storage and does not lengthen platelet survival.
+
+@W 930b76b59e
+E: Trimethoprim–sulfamethoxazole is the drug of choice for PJP prophylaxis.
+- Fluconazole does not cover Pneumocystis, which is not affected by azoles.
+- Aciclovir prevents HSV and VZV, not PJP.
+- Penicillin V prevents pneumococcal infection in asplenia.
+- Azithromycin is not first line; pentamidine, dapsone or atovaquone are the alternatives.
+
+@W 263bae9e84
+E: After varicella exposure, a seronegative child on chemotherapy gets VZIG within 10 days (or IVIG if unavailable), or post-exposure aciclovir or valaciclovir.
+- Live varicella vaccine is contraindicated during chemotherapy.
+- Doing nothing risks disseminated varicella, which can be fatal.
+- Ganciclovir is a CMV drug.
+- Oseltamivir treats influenza.
+
+@W a145318646
+E: Stable oncology patients receive prophylactic platelets when the count falls below 10,000/μL.
+- 50,000/μL is the threshold for procedures or active bleeding.
+- 100,000/μL is the threshold for neurosurgery or CNS bleeding.
+- 1,000/μL is too low and risks spontaneous bleeding.
+- 30,000/μL is not the routine threshold, though it may be used with fever or other risks.
+
+@W 8f8da8bcaf
+E: An ANC of at least 0.2 ×10⁹/L and rising on two consecutive days signals that counts are recovering.
+- One day above 1.5 is not the recovery criterion used here.
+- A rising monocyte count often comes first but is not the criterion.
+- Platelets recover on their own timetable and do not reflect neutrophil recovery.
+- A falling CRP shows the infection is settling, not that neutrophils are recovering.
+
+@W 3f7513afb0
+E: Clindamycin is used less in febrile neutropenia because it carries a high risk of C. difficile infection.
+- Clindamycin covers anaerobes well.
+- Clindamycin is not nephrotoxic.
+- Clindamycin is not ototoxic.
+- Clindamycin covers streptococci; its problem is C. difficile.
+
+@W fa34bf1526
+E: Gram-negative organisms such as Pseudomonas can cause rapid septic shock and death in neutropenia, so empiric cover against them is given at once.
+- Many remain sensitive; resistance is rising but not universal.
+- They are a major cause of bacteraemia.
+- They cause bacteraemia, pneumonia and typhlitis, not only skin infection.
+- Gut Gram-negative bacteria are commensals in health but become pathogens in neutropenia.
+
+@W c3959aa6f3
+E: Low-risk febrile neutropenia includes solid tumours or ALL maintenance with short expected neutropenia, a well-looking child and no comorbidities.
+- AML induction brings long, deep neutropenia and high risk.
+- Relapsed leukaemia is high risk.
+- Allogeneic transplant is high risk.
+- Hypotension makes any episode high risk.
+
+@W 3f21b35e67
+E: Galactomannan is a cell wall antigen of Aspergillus, and a positive test supports invasive aspergillosis.
+- Mucorales do not produce galactomannan, so the test is negative.
+- Candidaemia is diagnosed by culture, with β-D-glucan as support.
+- PJP is diagnosed by PCR or staining, with β-D-glucan as support.
+- Cryptococcus is diagnosed by cryptococcal antigen.
+
+@W 16a776335c
+E: A halo sign on CT, a nodule surrounded by ground-glass haemorrhage, suggests angioinvasive mould infection such as aspergillosis.
+- Viral pneumonia gives diffuse or patchy changes, not halo nodules.
+- PJP gives diffuse ground-glass change.
+- Pulmonary oedema gives diffuse changes and effusions.
+- Metastases are usually sharply defined nodules.
+
+@W 85038b156d
+E: Mucormycosis is treated with liposomal amphotericin B and urgent surgical debridement.
+- Voriconazole has no activity against Mucorales, and breakthrough mucormycosis can occur on it.
+- Fluconazole has no activity against moulds.
+- Echinocandins alone do not treat Mucorales.
+- Co-trimoxazole is for PJP.
+
+@W 6d2d93ddb0
+E: G-CSF is not routinely given in established febrile neutropenia; it shortens neutropenia slightly but does not clearly reduce deaths.
+- It is not mandatory.
+- Antibiotics remain essential.
+- G-CSF is given subcutaneously or intravenously.
+- It has not been shown to reduce mortality.
+
+@W 7d846885ee
+E: For highly emetogenic chemotherapy, an NK1 receptor antagonist such as aprepitant is added to a 5-HT3 antagonist and dexamethasone.
+- H1 antihistamines alone are too weak for highly emetogenic chemotherapy.
+- Benzodiazepines help anticipatory nausea but are too weak alone.
+- PPIs reduce acid, not vomiting.
+- Anticholinergics such as scopolamine are for motion sickness.
+
+@W baf63a2944
+E: Aprepitant moderately inhibits CYP3A4, raising dexamethasone levels, so the dexamethasone dose is halved.
+- Aprepitant inhibits CYP3A4; it does not speed up dexamethasone breakdown.
+- They are not chemically incompatible.
+- Dexamethasone does not block NK1 receptors.
+- The reason is drug levels, not hypoglycaemia; steroids cause hyperglycaemia.
+
+@W 4b89708ef3
+E: Palifermin is recombinant keratinocyte growth factor, which helps the mucosa regenerate and reduces mucositis.
+- 5-HT3 antagonists such as ondansetron treat nausea.
+- Topical anaesthetics such as lidocaine ease mouth pain.
+- Antifungals such as nystatin treat oral candidiasis.
+- Growth hormone analogues are not used for mucositis.
+
+@W 676518ee1f
+E: Highly emetogenic chemotherapy in children 6 months or older needs a 5-HT3 antagonist, dexamethasone and an NK1 antagonist.
+- Ondansetron alone fails to control vomiting with cisplatin or high-dose cyclophosphamide.
+- Metoclopramide alone is weak and causes dystonia.
+- Without prophylaxis, nearly all patients vomit.
+- Lorazepam is an add-on, not a sole antiemetic.
+
+@W 79a5462c89
+E: Olanzapine blocks several receptors, including dopamine and serotonin, and is used for breakthrough or refractory CINV.
+- Olanzapine does not treat diarrhoea.
+- Olanzapine does not treat mucositis.
+- Olanzapine can worsen constipation.
+- Neuropathy is treated with gabapentin or similar drugs.
+
+@W faaa4d2df7
+E: Anticipatory nausea is prevented with good antiemetic control from the first cycle, and treated with lorazepam and behavioural techniques.
+- Ondansetron does not treat learned (conditioned) nausea.
+- Raising the dexamethasone dose does not address the conditioned response.
+- Chemotherapy does not need to stop.
+- Metoclopramide is not the best option for anticipatory nausea.
+
+@W fbb698b140
+E: Ondansetron's main safety concern is QTc prolongation; constipation and headache are common.
+- Agranulocytosis is linked to drugs such as clozapine.
+- Ondansetron rarely harms the liver.
+- Extrapyramidal reactions are typical of metoclopramide.
+- Pancreatitis is linked to asparaginase.
+
+@W f4b6101529
+E: Metoclopramide blocks dopamine receptors and causes extrapyramidal reactions such as dystonia, especially in children.
+- QT prolongation is the main concern with ondansetron.
+- Neutropenia is not typical.
+- Renal failure is not typical, though the dose is reduced in it.
+- Hearing loss is linked to cisplatin.
+
+@W 27806cc52d
+E: Delayed CINV begins more than 24 hours after chemotherapy and is typical of cisplatin.
+- Nausea before chemotherapy is anticipatory.
+- Within the first hour is acute CINV.
+- Within 24 hours is acute CINV.
+- During the infusion is acute CINV.
+
+@W 89c89a0cce
+E: The WHO oral mucositis scale grades soreness, redness, ulcers and whether the child can eat.
+- The Glasgow Coma Scale assesses consciousness.
+- The Deauville scale scores PET response in lymphoma.
+- The Curie score grades MIBG uptake in neuroblastoma.
+- The Lansky score grades performance in children.
+
+@W d3c5e85ad9
+E: Photobiomodulation (low-level laser) is used to prevent oral mucositis in transplant and high-dose chemotherapy.
+- It does not treat nausea.
+- It is not used for neuropathy.
+- It does not prevent TLS; that needs hydration and urate-lowering drugs.
+- It does not treat liver GVHD.
+
+@W a8e5b4f701
+E: Severe mucositis is common with high-dose methotrexate, anthracyclines, high-dose melphalan and actinomycin D.
+- Vincristine causes neuropathy and constipation, not major mucositis.
+- Asparaginase causes pancreatitis, clotting and allergy, not mucositis.
+- Prednisone causes hyperglycaemia and mood change.
+- Rituximab causes infusion reactions and low antibody levels.
+
+@W 17d56b95b9
+E: Moderately emetogenic chemotherapy is covered with a 5-HT3 antagonist and dexamethasone.
+- An NK1 antagonist alone is not enough; it is added for highly emetogenic regimens.
+- Without prophylaxis, most children vomit.
+- Lorazepam is an add-on.
+- Olanzapine alone is not standard first-line.
+
+@W 6775a933db
+E: Cannabinoids such as dronabinol and nabilone are second-line options for refractory CINV.
+- They are not first line, because of side effects and weaker effect.
+- They are not contraindicated in all children.
+- They do not prevent mucositis.
+- They do not replace dexamethasone.
+
+@W 9f54004518
+E: Palifermin is recombinant keratinocyte growth factor (KGF).
+- G-CSF (filgrastim) raises neutrophils.
+- Erythropoietin raises red cells.
+- TPO agonists such as romiplostim raise platelets.
+- Interleukin-11 (oprelvekin) was used to raise platelets.

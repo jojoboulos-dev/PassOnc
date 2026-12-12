@@ -18,77 +18,77 @@ Q: Before giving rasburicase, which test must be checked?
 - DPD activity
 - Serum ferritin
 - Coombs test
-E: Rasburicase generates hydrogen peroxide, causing haemolysis and methaemoglobinaemia in G6PD deficiency.
-W: TPMT is checked before thiopurines.
-W: DPD is checked before fluoropyrimidines.
-W: Ferritin is irrelevant to rasburicase safety.
-W: Coombs test detects immune haemolysis, not G6PD deficiency.
+E: Rasburicase produces hydrogen peroxide as it breaks down uric acid, which can cause severe haemolysis and methaemoglobinaemia in G6PD deficiency, so G6PD status is checked first.
+W: TPMT activity is checked before 6-mercaptopurine or thioguanine, to avoid severe myelosuppression.
+W: DPD activity is checked before 5-FU or capecitabine, to avoid fatal toxicity.
+W: Ferritin reflects iron stores or inflammation and has no bearing on rasburicase safety.
+W: The Coombs test detects antibody-mediated haemolysis, not the oxidant haemolysis of G6PD deficiency.
 Q: How does rasburicase differ from allopurinol?
 * It converts existing uric acid to allantoin, whereas allopurinol only prevents new uric acid formation
 - It inhibits xanthine oxidase more potently
 - It lowers potassium
 - It alkalinises urine
 - It is given orally
-E: Recombinant urate oxidase rapidly lowers existing uric acid; allopurinol leads to xanthine accumulation.
-W: Rasburicase is not a xanthine oxidase inhibitor; that is allopurinol.
-W: It does not lower potassium.
-W: It does not alkalinise urine.
-W: It is given IV.
+E: Rasburicase, a recombinant urate oxidase, breaks down uric acid already present to allantoin; allopurinol only blocks new uric acid formation.
+W: Allopurinol is the xanthine oxidase inhibitor; rasburicase acts one step later, on uric acid itself.
+W: Rasburicase has no effect on potassium; hyperkalaemia needs its own treatment.
+W: Rasburicase does not change urine pH; urine alkalinisation is a separate, now abandoned, measure.
+W: Rasburicase is a protein given intravenously; allopurinol is the oral drug.
 Q: Why is urinary alkalinisation no longer routinely recommended in TLS?
 * High urine pH promotes xanthine and calcium-phosphate precipitation
 - It raises potassium
 - It causes hyperuricaemia
 - It is nephroprotective only in adults
 - It interferes with rasburicase assay
-E: Alkalinisation above pH 7.5 worsens xanthine and calcium phosphate nephropathy.
-W: Alkalinisation does not raise potassium.
-W: It does not cause hyperuricaemia.
-W: It is not recommended at any age.
-W: Assay interference is not the reason.
+E: Alkaline urine makes xanthine and calcium phosphate less soluble, so alkalinisation can cause renal precipitation; with rasburicase, it is no longer needed.
+W: Alkalinisation does not raise potassium; potassium comes from lysed cells.
+W: Alkalinisation was intended to keep uric acid soluble; it does not raise uric acid.
+W: It is not recommended at any age, because the precipitation risk applies to children too.
+W: Interference with the uric acid assay is a sample-handling issue for rasburicase, not the reason to stop alkalinising.
 Q: Asymptomatic hypocalcaemia in TLS with hyperphosphataemia should be:
 * Not corrected; calcium is given only for symptoms
 - Corrected aggressively with calcium infusion
 - Treated with vitamin D
 - Treated with bicarbonate
 - Treated with magnesium
-E: Calcium administration raises the Ca × P product and promotes renal precipitation.
-W: Aggressive calcium risks calcium-phosphate precipitation.
-W: Vitamin D increases phosphate absorption.
-W: Bicarbonate worsens precipitation and lowers ionised calcium.
-W: Magnesium is not the treatment.
+E: Asymptomatic hypocalcaemia in TLS is left alone, because giving calcium with high phosphate drives calcium phosphate deposition in the kidneys and tissues; calcium is given only for symptoms such as tetany or arrhythmia.
+W: Aggressive calcium infusion raises the calcium–phosphate product and risks renal and tissue precipitation.
+W: Vitamin D increases gut phosphate absorption and worsens hyperphosphataemia.
+W: Bicarbonate lowers ionised calcium further and promotes calcium phosphate precipitation.
+W: Magnesium corrects hypomagnesaemia but does not address the calcium–phosphate problem.
 Q: In a hyperleukocytotic leukaemia patient with severe anaemia, red cell transfusion should be:
 * Avoided unless unstable, and if needed given in small aliquots (~5 mL/kg)
 - Given rapidly to Hb 12
 - Given as whole blood
 - Given before leukapheresis in large volume
 - Contraindicated in all cases
-E: RBCs increase viscosity and worsen leukostasis.
-W: Rapid transfusion to Hb 12 raises viscosity.
-W: Whole blood adds volume and viscosity.
-W: Large-volume transfusion before cytoreduction worsens leukostasis.
-W: Small aliquots can be given if unstable.
+E: In hyperleukocytosis, red cells add to blood viscosity and worsen leukostasis, so transfusion is avoided unless the child is unstable, then given slowly in small aliquots of about 5 mL/kg.
+W: Transfusing rapidly to Hb 12 sharply raises viscosity and can precipitate stroke or respiratory failure.
+W: Whole blood adds both volume and cells, worsening viscosity and fluid overload.
+W: Large-volume transfusion before cytoreduction is exactly when leukostasis risk is highest.
+W: Small aliquots are allowed when anaemia causes instability; transfusion is not absolutely forbidden.
 Q: Leukapheresis should be considered in asymptomatic AML when WBC exceeds:
 * 200,000/μL
 - 50,000/μL
 - 100,000/μL
 - 300,000/μL
 - 500,000/μL
-E: AML 200,000; ALL/CML 300,000; any symptomatic patient.
-W: 50,000 is too low for asymptomatic AML.
-W: 100,000 defines hyperleukocytosis, not the leukapheresis threshold.
-W: 300,000 is above the usual threshold.
-W: 500,000 is too high.
+E: In asymptomatic AML, leukapheresis is considered when the WBC exceeds 200,000/μL; symptomatic leukostasis lowers the threshold.
+W: 50,000/μL is below the definition of hyperleukocytosis.
+W: 100,000/μL defines hyperleukocytosis, but not the threshold for leukapheresis in asymptomatic AML.
+W: 300,000/μL is closer to the threshold quoted for asymptomatic ALL, where blasts are smaller.
+W: 500,000/μL is far above the usual threshold; waiting that long risks leukostasis.
 Q: Which lymphoma is at the highest risk of spontaneous tumour lysis syndrome?
 * Burkitt lymphoma
 - Hodgkin lymphoma
 - Follicular lymphoma
 - MALT lymphoma
 - ALCL
-E: Burkitt has an extremely high proliferation rate and tumour burden.
-W: Hodgkin lymphoma rarely causes TLS.
-W: Follicular lymphoma is indolent.
-W: MALT lymphoma is indolent.
-W: ALCL rarely causes spontaneous TLS.
+E: Burkitt lymphoma, with its very high proliferation rate and bulky disease, carries the highest risk of spontaneous TLS.
+W: Hodgkin lymphoma grows slowly and rarely causes TLS.
+W: Follicular lymphoma is an indolent lymphoma, rare in children, with little TLS risk.
+W: MALT lymphoma is indolent and does not cause spontaneous TLS.
+W: ALCL rarely causes spontaneous TLS despite being aggressive.
 
 
 Q: In TLS, how effective are oral phosphate binders?
@@ -97,22 +97,22 @@ Q: In TLS, how effective are oral phosphate binders?
 - They correct hypocalcaemia
 - They replace dialysis
 - They raise serum calcium directly
-E: Severe hyperphosphataemia (calcium–phosphate deposition) may need dialysis.
-W: They do not rapidly lower serum phosphate.
-W: They do not correct hypocalcaemia.
-W: They do not replace dialysis.
-W: They do not raise calcium directly.
+E: Oral phosphate binders block gut absorption of phosphate but do little to lower the serum phosphate released from lysed cells.
+W: They act slowly and modestly; dialysis is needed for rapid lowering.
+W: They do not correct hypocalcaemia; lowering phosphate may help calcium indirectly.
+W: Dialysis is needed for severe hyperphosphataemia; binders cannot replace it.
+W: Binders do not raise serum calcium; calcium-based binders add little absorbed calcium.
 Q: Which potassium finding mandates urgent dialysis in TLS?
 * Persistent hyperkalaemia >6 mEq/L with QRS widening
 - K 5.0 mEq/L without ECG change
 - Any K above 4.5 mEq/L
 - Hypokalaemia
 - K 5.5 mEq/L responding to insulin–glucose
-E: Arrhythmia risk drives the decision. Calcium, insulin–glucose and binders are temporising.
-W: K 5.0 without ECG change is not a dialysis indication.
-W: 4.5 is normal.
-W: Hypokalaemia is not the issue.
-W: K 5.5 responding to medical therapy does not need dialysis.
+E: Hyperkalaemia above 6 mEq/L that persists despite treatment, with QRS widening or arrhythmia, calls for urgent dialysis.
+W: A potassium of 5.0 with a normal ECG needs monitoring and hydration, not dialysis.
+W: A potassium of 4.5 is normal.
+W: Hypokalaemia is not a feature of TLS.
+W: A potassium of 5.5 that responds to insulin and glucose is managed medically.
 
 
 Q: Clinical TLS is defined as laboratory TLS plus one of:
@@ -121,66 +121,66 @@ Q: Clinical TLS is defined as laboratory TLS plus one of:
 - Rash
 - Hypoglycaemia
 - Hypernatraemia
-E: Cairo–Bishop clinical TLS reflects organ injury.
-W: Fever is not part of clinical TLS.
-W: Rash is not part of clinical TLS.
-W: Hypoglycaemia is not a criterion.
-W: Hypernatraemia is not a criterion.
+E: Clinical TLS is laboratory TLS plus renal injury (creatinine at least 1.5 times the upper limit of normal), arrhythmia or sudden death, or a seizure (Cairo–Bishop).
+W: Fever suggests infection and is not a TLS criterion.
+W: Rash is not a TLS criterion.
+W: Hypoglycaemia is not a TLS criterion.
+W: Hypernatraemia is not a TLS criterion; the electrolytes involved are potassium, phosphate and calcium.
 Q: Why does hyperphosphataemia occur in lymphoblastic TLS?
 * Lymphoblasts contain about four times more phosphate than normal lymphocytes
 - Bone resorption
 - Dietary excess
 - Renal phosphate wasting
 - Hyperparathyroidism
-E: Hyperphosphataemia causes secondary hypocalcaemia through calcium phosphate precipitation.
-W: Bone resorption is not the main mechanism.
-W: Diet is irrelevant.
-W: Renal wasting would lower phosphate.
-W: Hyperparathyroidism is not involved.
+E: Lymphoblasts contain about 4 times more phosphate than normal lymphocytes, so their lysis releases a large phosphate load.
+W: Bone resorption drives hypercalcaemia of malignancy, not TLS hyperphosphataemia.
+W: Diet contributes negligibly compared with the cellular load.
+W: Renal phosphate wasting would lower serum phosphate; in TLS, kidney failure raises it.
+W: Hyperparathyroidism is not involved; parathyroid hormone falls as phosphate rises.
 Q: Rasburicase converts uric acid to:
 * Allantoin, which is highly soluble
 - Xanthine
 - Hypoxanthine
 - Urea
 - Creatinine
-E: It also produces hydrogen peroxide, causing haemolysis/methaemoglobinaemia in G6PD deficiency.
-W: Xanthine is a precursor of uric acid.
-W: Hypoxanthine is a precursor.
-W: Urea is not the product.
-W: Creatinine is not the product.
+E: Rasburicase oxidises uric acid to allantoin, which is 5–10 times more soluble and easily excreted.
+W: Xanthine is a precursor of uric acid; it accumulates with allopurinol.
+W: Hypoxanthine is an earlier precursor in purine breakdown.
+W: Urea comes from protein catabolism through the urea cycle.
+W: Creatinine comes from muscle creatine.
 Q: Allopurinol can worsen which problem in TLS?
 * Xanthine nephropathy (xanthine accumulation)
 - Hyperuricaemia
 - Hypocalcaemia
 - Hyperkalaemia directly
 - Hypophosphataemia
-E: Allopurinol blocks xanthine oxidase; it does not remove existing uric acid.
-W: Allopurinol lowers uric acid.
-W: It does not cause hypocalcaemia.
-W: It does not directly raise potassium.
-W: It does not cause hypophosphataemia.
+E: By blocking xanthine oxidase, allopurinol lets xanthine accumulate, and xanthine is poorly soluble, so it can precipitate in the kidneys.
+W: Allopurinol lowers new uric acid production; it does not raise uric acid.
+W: Hypocalcaemia in TLS comes from calcium phosphate precipitation, not allopurinol.
+W: Hyperkalaemia comes from cell lysis, not allopurinol.
+W: TLS causes hyperphosphataemia, and allopurinol does not change that.
 Q: Spontaneous TLS before chemotherapy is most typical of:
 * Burkitt lymphoma and T-ALL with bulky disease
 - Low-grade glioma
 - Wilms tumour stage I
 - Retinoblastoma
 - Hodgkin lymphoma stage IA
-E: High proliferation and tumour bulk drive spontaneous lysis.
-W: Low-grade glioma does not lyse.
-W: Stage I Wilms does not cause spontaneous TLS.
-W: Retinoblastoma does not cause TLS.
-W: Stage IA HL does not cause TLS.
+E: Spontaneous TLS before treatment is typical of tumours with high turnover and bulk, such as Burkitt lymphoma and T-ALL with a large mediastinal mass.
+W: Low-grade glioma grows slowly and does not lyse spontaneously.
+W: Stage I Wilms tumour is small and localised, with no TLS risk.
+W: Retinoblastoma is a small ocular tumour that does not cause TLS.
+W: Stage IA Hodgkin lymphoma is limited and slow-growing.
 Q: The ECG sign that prompts IV calcium in TLS hyperkalaemia is:
 * Peaked T waves, wide QRS or arrhythmia
 - U waves
 - Delta waves
 - ST elevation in V1 only
 - Prolonged PR alone with normal K⁺
-E: Calcium stabilises the myocardium; insulin-glucose and salbutamol shift potassium.
-W: U waves suggest hypokalaemia.
-W: Delta waves suggest WPW.
-W: Isolated V1 ST elevation is not the trigger.
-W: PR prolongation with normal K is not an indication.
+E: Peaked T waves, a wide QRS or arrhythmia in hyperkalaemia call for IV calcium to stabilise the heart muscle.
+W: U waves are a sign of hypokalaemia.
+W: Delta waves are a sign of pre-excitation (WPW).
+W: Isolated ST elevation in V1 suggests a Brugada pattern, not hyperkalaemia.
+W: A long PR interval with normal potassium is not a reason for calcium.
 
 @T em-svc | Oncologic emergencies and supportive care | SVC syndrome, mediastinal mass and other oncologic emergencies | easy | Lanzkowsky ch. 31
 R: Superior mediastinal syndrome: anterior mediastinal mass (NHL — T-LL, HL, T-ALL, GCT, thymoma, thyroid) compressing SVC and trachea. Danger with supine position, sedation and general anaesthesia (loss of muscle tone, airway collapse, cardiovascular collapse). Assess: CXR, CT if tolerated, echo, PFTs; tracheal cross-sectional area <50% predicted or peak flow <50% = high anaesthetic risk. Diagnose by least invasive method (peripheral blood flow, marrow, pleural fluid, node under local), AFP/β-hCG. If unstable, empiric high-dose steroids (methylprednisolone) or low-dose RT; biopsy ideally within 48 h. Spinal cord compression: back pain (80%), dexamethasone, urgent MRI; chemo for chemosensitive tumours, surgery/RT otherwise. Typhlitis: neutropenic caecal necrotising enterocolitis; RLQ pain; US/CT bowel wall thickening; bowel rest, broad-spectrum antibiotics (Gram-negative, anaerobes) ± antifungal; surgery for perforation/bleeding. Haemorrhagic cystitis (cyclophosphamide/ifosfamide acrolein; BK virus post-HSCT): hydration, mesna. PRES: hypertension, seizures, cortical blindness; posterior white matter oedema.
@@ -210,66 +210,66 @@ Q: Which finding indicates high anaesthetic risk in a child with an anterior med
 - Mass width >5 cm
 - Raised LDH
 - Mild cough
-E: Tracheal area or peak expiratory flow <50% predicts airway collapse under anaesthesia.
-W: Effusion alone is not the main predictor.
-W: Mass size alone is less predictive than airway area.
-W: LDH does not predict anaesthetic risk.
-W: Mild cough is not a high-risk sign.
+E: A tracheal cross-sectional area under 50% of predicted marks high anaesthetic risk, because general anaesthesia can cause complete airway collapse.
+W: Pleural effusion adds risk but on its own is not the main predictor.
+W: Mass size predicts risk less well than how much the airway is narrowed.
+W: LDH reflects tumour burden, not airway compromise.
+W: A mild cough is common and does not mark high risk; orthopnoea and stridor do.
 Q: A child with a large mediastinal mass is too unstable for any diagnostic procedure. Appropriate empirical treatment is:
 * High-dose corticosteroids (and/or low-dose RT), with biopsy as soon as feasible
 - Immediate general anaesthesia for thoracotomy
 - Observation
 - Antibiotics only
 - Full-dose multiagent chemotherapy without diagnosis
-E: Steroids/RT can obscure the diagnosis, so tissue should be obtained as soon as safely possible (ideally within 48 h).
-W: GA thoracotomy may be fatal.
-W: Observation risks death.
-W: Antibiotics do not treat lymphoma.
-W: Full-dose chemotherapy without diagnosis is avoided; steroids are the bridge.
+E: When a child is too unstable for any procedure, empirical high-dose steroids (and sometimes low-dose radiation) shrink the mass, with biopsy as soon as it is safe.
+W: General anaesthesia for thoracotomy can cause fatal airway or cardiovascular collapse.
+W: Observing a compressing mass risks sudden death.
+W: Antibiotics do nothing for a lymphoma or leukaemia.
+W: Full-dose chemotherapy without a diagnosis is avoided; steroids act as the bridge.
 Q: Typhlitis classically involves which part of the bowel?
 * Caecum
 - Duodenum
 - Sigmoid colon
 - Rectum
 - Jejunum
-E: Neutropenic enterocolitis localises to the caecum; treat with bowel rest and broad-spectrum antibiotics.
-W: The duodenum is not typical.
-W: The sigmoid is not typical.
-W: The rectum is not typical.
-W: The jejunum is not typical.
+E: Typhlitis (neutropenic enterocolitis) classically involves the caecum, which has poor blood supply and distends easily.
+W: The duodenum is not the typical site.
+W: The sigmoid colon is not the typical site.
+W: The rectum is not the typical site.
+W: The jejunum is not the typical site.
 Q: Haemorrhagic cystitis from cyclophosphamide/ifosfamide is caused by which metabolite?
 * Acrolein
 - Chloroacetaldehyde
 - Phosphoramide mustard
 - 4-hydroxycyclophosphamide
 - Carboxyphosphamide
-E: Acrolein injures urothelium; mesna binds it. Chloroacetaldehyde causes ifosfamide neurotoxicity.
-W: Chloroacetaldehyde causes ifosfamide neurotoxicity/nephrotoxicity.
-W: Phosphoramide mustard is the active alkylator.
-W: 4-OH-cyclophosphamide is an intermediate.
-W: Carboxyphosphamide is inactive.
+E: Acrolein, a metabolite of cyclophosphamide and ifosfamide, damages the bladder lining and causes haemorrhagic cystitis.
+W: Chloroacetaldehyde causes ifosfamide encephalopathy and kidney tubule damage.
+W: Phosphoramide mustard is the active alkylating agent that kills tumour cells.
+W: 4-hydroxycyclophosphamide is the intermediate that splits into phosphoramide mustard and acrolein.
+W: Carboxyphosphamide is an inactive breakdown product.
 Q: Posterior reversible encephalopathy syndrome in children with cancer is typically associated with:
 * Hypertension, seizures and posterior white matter oedema on MRI
 - Hypotension and hyponatraemia only
 - Cerebellar haemorrhage
 - Meningeal enhancement
 - Spinal cord infarction
-E: PRES follows hypertension, calcineurin inhibitors or chemotherapy; it is usually reversible.
-W: PRES is associated with hypertension, not hypotension.
-W: Cerebellar haemorrhage is different.
-W: Meningeal enhancement suggests infection/leptomeningeal disease.
-W: Cord infarction is different.
+E: PRES presents with hypertension, seizures, headache or visual change, and posterior white matter oedema on MRI, often with calcineurin inhibitors or steroids.
+W: PRES is linked to hypertension, not hypotension.
+W: Cerebellar haemorrhage is a bleed, not reversible oedema.
+W: Meningeal enhancement suggests infection or leptomeningeal disease.
+W: Spinal cord infarction is a separate vascular event.
 Q: The first step in managing suspected malignant spinal cord compression is:
 * Dexamethasone and urgent MRI of the spine
 - Lumbar puncture
 - Plain X-ray only
 - Wait for neurologic deficits
 - Immediate laminectomy without imaging
-E: Steroids reduce oedema; MRI defines the level; definitive therapy depends on tumour type.
-W: LP is not the first step.
-W: Plain X-ray is insufficient.
-W: Waiting for deficits worsens outcome.
-W: Surgery without imaging is inappropriate.
+E: Suspected spinal cord compression is treated at once with dexamethasone, followed by urgent MRI of the spine.
+W: Lumbar puncture below a block can worsen compression and is not the first step.
+W: Plain X-rays miss most epidural disease.
+W: Waiting for deficits worsens outcome, since function lost is often not regained.
+W: Surgery needs imaging first to define the level and extent.
 
 
 Q: Why do children develop superior mediastinal syndrome more readily than adults?
@@ -278,11 +278,11 @@ Q: Why do children develop superior mediastinal syndrome more readily than adult
 - Mediastinal tumours are rarer in adults
 - Children have more collateral veins
 - Children have a larger thymus that protects the airway
-E: SVC syndrome and airway compression often coexist in children, so they are grouped as superior mediastinal syndrome.
-W: The SVC wall is not thicker.
-W: Mediastinal tumours occur in adults too.
-W: Collaterals are not more developed.
-W: The thymus does not protect the airway.
+E: Children's trachea and main bronchi are softer and narrower, so they compress more easily under a mediastinal mass.
+W: The SVC wall is not thicker in children.
+W: Mediastinal tumours occur in adults too; that is not the reason.
+W: Children do not have more collateral veins.
+W: The thymus does not protect the airway; an enlarged thymus or a mass can compress it.
 
 
 Q: Superior mediastinal syndrome combines:
@@ -291,88 +291,88 @@ Q: Superior mediastinal syndrome combines:
 - Pleural effusion with ascites
 - Spinal cord compression with SVC obstruction
 - Pulmonary embolism
-E: Children's small, compressible trachea makes airway compromise common.
-W: Tamponade alone is not the definition.
-W: Effusion with ascites is not the definition.
-W: Cord compression is unrelated.
-W: PE is unrelated.
+E: Superior mediastinal syndrome is SVC syndrome together with compression of the trachea.
+W: Tamponade is a separate emergency.
+W: Effusion and ascites are not part of the definition.
+W: Spinal cord compression is a separate emergency.
+W: Pulmonary embolism is a separate emergency.
 Q: The commonest malignant cause of SVC syndrome in children is:
 * Non-Hodgkin lymphoma (lymphoblastic) or T-ALL
 - Wilms tumour
 - Neuroblastoma
 - Hepatoblastoma
 - Retinoblastoma
-E: HL, germ cell tumours and thrombosis around central lines are other causes.
-W: Wilms tumour does not cause SVC syndrome typically.
-W: Neuroblastoma is usually posterior mediastinal.
-W: Hepatoblastoma is abdominal.
-W: Retinoblastoma is ocular.
+E: In children, SVC syndrome is most often caused by non-Hodgkin lymphoma (lymphoblastic) or T-ALL with an anterior mediastinal mass.
+W: Wilms tumour is abdominal; spread through the IVC does not cause SVC syndrome.
+W: Neuroblastoma in the chest is usually posterior mediastinal.
+W: Hepatoblastoma is a liver tumour.
+W: Retinoblastoma is an eye tumour.
 Q: Positioning a child with an anterior mediastinal mass:
 * Upright or lateral; supine position may precipitate airway collapse
 - Supine always
 - Trendelenburg
 - Prone only
 - Any position is safe
-E: Sedation and general anaesthesia should be avoided where possible.
-W: Supine may cause collapse.
-W: Trendelenburg worsens compression.
-W: Prone is not standard.
-W: Positioning matters.
+E: A child with an anterior mediastinal mass is kept upright or on the side, since lying flat can collapse the airway.
+W: Lying flat lets the mass fall onto the airway.
+W: Head-down tilt worsens compression.
+W: Prone positioning is not standard, though some children prefer it.
+W: Position matters greatly in these children.
 Q: Before empirical steroids for a mediastinal mass, the team should obtain:
 * Any safe diagnostic samples (blood, effusion, marrow, peripheral node)
 - PET scan in all
 - General anaesthetic biopsy
 - Cranial MRI
 - Bone scan
-E: Steroids can make lymphoma/leukaemia undiagnosable within 24–48 h.
-W: PET is not required first.
-W: GA biopsy is dangerous.
-W: Cranial MRI is irrelevant.
-W: Bone scan is irrelevant.
+E: Before steroids, the team takes any sample that can be obtained safely, such as blood, effusion, marrow or a peripheral node, since steroids can blur the diagnosis.
+W: PET is not needed before starting treatment.
+W: Biopsy under general anaesthesia is dangerous with a compressed airway.
+W: Cranial MRI does not help diagnose a mediastinal mass.
+W: A bone scan does not help diagnose a mediastinal mass.
 Q: Pericardial tamponade in a child with cancer presents with:
 * Tachycardia, pulsus paradoxus, muffled heart sounds and raised JVP
 - Bradycardia and hypertension
 - Wheeze only
 - Fever and rash
 - Haematuria
-E: Echocardiography and pericardiocentesis are urgent.
-W: Tamponade causes tachycardia and hypotension.
-W: Wheeze is not typical.
-W: Fever and rash are not typical.
-W: Haematuria is unrelated.
+E: Tamponade presents with tachycardia, pulsus paradoxus, muffled heart sounds and a raised JVP.
+W: Bradycardia and hypertension are not features; tamponade causes tachycardia and hypotension.
+W: Wheeze is not a feature of tamponade.
+W: Fever and rash suggest infection or a drug reaction.
+W: Haematuria comes from the urinary tract.
 Q: Catheter-related SVC thrombosis is treated with:
 * Anticoagulation (LMWH) ± catheter removal if non-functional
 - Antibiotics only
 - Radiotherapy
 - Steroids
 - Observation
-E: Thrombolysis is reserved for severe cases.
-W: Antibiotics do not treat thrombosis.
-W: RT is for malignant SVC obstruction.
-W: Steroids do not treat thrombosis.
-W: Observation is inappropriate for symptomatic thrombosis.
+E: Catheter-related SVC thrombosis is treated with anticoagulation, usually low-molecular-weight heparin, and the catheter is removed if it no longer works.
+W: Antibiotics treat line infection, not the clot.
+W: Radiotherapy treats tumour compression, not a clot.
+W: Steroids shrink lymphoid tumours but do not treat a clot.
+W: A symptomatic clot needs treatment.
 Q: Haemorrhagic cystitis from cyclophosphamide/ifosfamide is prevented by:
 * Mesna and hyperhydration with frequent voiding
 - Allopurinol
 - Leucovorin
 - Dexrazoxane
 - Amifostine
-E: Mesna binds acrolein in the bladder.
-W: Allopurinol is for TLS.
-W: Leucovorin rescues MTX toxicity.
-W: Dexrazoxane protects the heart.
-W: Amifostine is a radio/cisplatin protectant.
+E: Mesna binds acrolein in the bladder, and hyperhydration with frequent voiding dilutes and clears it, preventing haemorrhagic cystitis.
+W: Allopurinol prevents uric acid build-up in TLS.
+W: Leucovorin rescues normal cells from high-dose methotrexate.
+W: Dexrazoxane protects the heart from anthracyclines.
+W: Amifostine protects against cisplatin and radiation toxicity.
 Q: Hypercalcaemia of malignancy in children is treated first with:
 * Hydration with saline, then bisphosphonates or calcitonin; treat the tumour
 - Calcium supplements
 - Thiazide diuretics
 - Vitamin D
 - Fluid restriction
-E: ALL, rhabdomyosarcoma and rhabdoid tumours of infancy can cause hypercalcaemia.
-W: Calcium worsens it.
-W: Thiazides raise calcium.
-W: Vitamin D raises calcium.
-W: Fluid restriction worsens it.
+E: Hypercalcaemia of malignancy is treated first with saline hydration, then bisphosphonates or calcitonin, along with treating the tumour.
+W: Calcium supplements make hypercalcaemia worse.
+W: Thiazides reduce calcium excretion and raise serum calcium; loop diuretics are used after hydration.
+W: Vitamin D increases calcium absorption.
+W: Fluid restriction worsens dehydration, and these children are already dehydrated.
 
 @T sc-fn | Oncologic emergencies and supportive care | Fever and neutropenia and infection prophylaxis | easy | Lanzkowsky ch. 32
 R: Fever: single oral temperature ≥38.3°C or ≥38.0°C sustained over 1 hour (or twice in 24 h); neutropenia ANC <500 (or expected to fall). Rectal temperatures discouraged. Empiric monotherapy with an antipseudomonal β-lactam (cefepime, piperacillin–tazobactam, carbapenem) within 1 hour. Add vancomycin for haemodynamic instability, suspected catheter/skin infection, MRSA colonisation, pneumonia, or recent high-dose cytarabine/AML (viridans streptococci). Add anaerobic cover for typhlitis, perianal disease, mucositis. Persistent fever 96 h (4–7 days) in high-risk patients → empiric antifungal (echinocandin or azole) and imaging. PJP prophylaxis with TMP-SMX (alternatives pentamidine, atovaquone, dapsone). Varicella exposure in seronegative child: VZIG within 10 days (or IVIG), or acyclovir/valacyclovir post-exposure; household contacts should be vaccinated. Platelets transfuse <10,000 (prophylactic); irradiated (prevent TA-GVHD) and leukoreduced (CMV-safe, fewer febrile reactions, less alloimmunisation) products.
@@ -392,77 +392,77 @@ Q: Which is the recommended empiric therapy for uncomplicated fever and neutrope
 - Ceftriaxone alone
 - Oral amoxicillin
 - Fluconazole
-E: Cefepime, piperacillin–tazobactam or a carbapenem; vancomycin is added only for specific indications.
-W: Vancomycin alone lacks Gram-negative cover.
-W: Ceftriaxone lacks Pseudomonas cover.
-W: Oral amoxicillin is inadequate.
-W: Fluconazole is antifungal.
+E: Uncomplicated fever and neutropenia is treated empirically with a single antipseudomonal β-lactam such as cefepime, piperacillin–tazobactam or a carbapenem.
+W: Vancomycin covers Gram-positive organisms only and misses the Gram-negative bacteria that cause rapid sepsis.
+W: Ceftriaxone does not cover Pseudomonas.
+W: Oral amoxicillin is too narrow, and oral treatment is only an option for selected low-risk patients.
+W: Fluconazole is an antifungal; empiric antifungals come only after persistent fever.
 Q: In which scenario should vancomycin be added empirically in febrile neutropenia?
 * Haemodynamic instability or recent high-dose cytarabine in AML
 - All patients at onset
 - Isolated fever without other features in ALL maintenance
 - Diarrhoea
 - Mucositis only
-E: Viridans streptococcal sepsis after HD cytarabine and suspected catheter infection are indications.
-W: Routine vancomycin is not recommended.
-W: Uncomplicated fever does not need vancomycin.
-W: Diarrhoea is not an indication.
-W: Mucositis alone is not usually an indication.
+E: Vancomycin is added for haemodynamic instability, suspected line or skin infection, pneumonia, or after high-dose cytarabine in AML, where viridans streptococcal sepsis is a risk.
+W: Adding vancomycin routinely gives no benefit and adds toxicity and resistance.
+W: A well child with fever alone during ALL maintenance needs only the β-lactam.
+W: Diarrhoea raises concern for C. difficile or typhlitis, which vancomycin IV does not cover.
+W: Mucositis alone is not usually an indication without other risk features.
 Q: When should empiric antifungal therapy be started in a high-risk febrile neutropenic patient?
 * After persistent fever for about 96 hours (4–7 days) despite broad-spectrum antibiotics
 - At the first fever
 - Only after positive fungal culture
 - After 14 days
 - Never in children
-E: Echinocandins or triazoles are used with chest/sinus CT evaluation.
-W: Antifungals at first fever are not standard.
-W: Waiting for culture delays treatment.
-W: 14 days is too late.
-W: Children do need antifungals when indicated.
+E: Empiric antifungal therapy is added in high-risk patients whose fever persists about 96 hours (4–7 days) despite broad-spectrum antibiotics.
+W: At the first fever, bacteria are far more likely, so antifungals are not started.
+W: Fungal cultures are often negative or slow, so waiting delays needed treatment.
+W: Fourteen days is too late; invasive fungal infection would progress.
+W: High-risk children do need antifungals when fever persists.
 Q: Why are blood products for oncology patients irradiated?
 * To prevent transfusion-associated graft-versus-host disease
 - To prevent CMV transmission
 - To reduce febrile reactions
 - To remove potassium
 - To increase platelet survival
-E: Irradiation inactivates donor lymphocytes; leukoreduction reduces CMV transmission, febrile reactions and HLA alloimmunisation.
-W: CMV is prevented by leukodepletion/CMV-negative products.
+E: Blood products are irradiated to inactivate donor lymphocytes and prevent transfusion-associated GVHD, which is nearly always fatal.
+W: CMV transmission is prevented by leukodepletion or CMV-negative products.
 W: Febrile reactions are reduced by leukodepletion.
-W: Irradiation does not remove potassium (it increases it).
-W: It does not increase platelet survival.
+W: Irradiation raises the potassium in stored red cells; it does not remove it.
+W: Irradiation slightly shortens red cell storage and does not lengthen platelet survival.
 Q: The drug of choice for Pneumocystis jirovecii prophylaxis is:
 * Trimethoprim–sulfamethoxazole
 - Fluconazole
 - Acyclovir
 - Penicillin V
 - Azithromycin
-E: Alternatives include pentamidine, atovaquone and dapsone.
-W: Fluconazole does not cover PJP.
-W: Acyclovir is antiviral.
-W: Penicillin V is antibacterial.
-W: Azithromycin is not first line.
+E: Trimethoprim–sulfamethoxazole is the drug of choice for PJP prophylaxis.
+W: Fluconazole does not cover Pneumocystis, which is not affected by azoles.
+W: Aciclovir prevents HSV and VZV, not PJP.
+W: Penicillin V prevents pneumococcal infection in asplenia.
+W: Azithromycin is not first line; pentamidine, dapsone or atovaquone are the alternatives.
 Q: A varicella-seronegative child on chemotherapy is exposed to chickenpox. Appropriate prophylaxis includes:
 * VZIG within 10 days (or IVIG), or post-exposure acyclovir/valacyclovir
 - Live varicella vaccine immediately
 - No action
 - Ganciclovir
 - Oseltamivir
-E: Live vaccine is contraindicated during chemotherapy.
-W: Live vaccine is contraindicated.
-W: Action is needed.
-W: Ganciclovir is for CMV.
-W: Oseltamivir is for influenza.
+E: After varicella exposure, a seronegative child on chemotherapy gets VZIG within 10 days (or IVIG if unavailable), or post-exposure aciclovir or valaciclovir.
+W: Live varicella vaccine is contraindicated during chemotherapy.
+W: Doing nothing risks disseminated varicella, which can be fatal.
+W: Ganciclovir is a CMV drug.
+W: Oseltamivir treats influenza.
 Q: The threshold for prophylactic platelet transfusion in stable oncology patients is typically:
 * <10,000/μL
 - <50,000/μL
 - <100,000/μL
 - <1,000/μL
 - <30,000/μL
-E: Higher thresholds apply for bleeding, procedures, APL or hyperleukocytosis (20,000–50,000).
-W: 50,000 is for procedures/bleeding.
-W: 100,000 is for neurosurgery.
-W: 1,000 is too low.
-W: 30,000 is not the routine threshold.
+E: Stable oncology patients receive prophylactic platelets when the count falls below 10,000/μL.
+W: 50,000/μL is the threshold for procedures or active bleeding.
+W: 100,000/μL is the threshold for neurosurgery or CNS bleeding.
+W: 1,000/μL is too low and risks spontaneous bleeding.
+W: 30,000/μL is not the routine threshold, though it may be used with fever or other risks.
 
 
 Q: When does a rising ANC signal impending count recovery in febrile neutropenia?
@@ -471,22 +471,22 @@ Q: When does a rising ANC signal impending count recovery in febrile neutropenia
 - Monocytes appearing alone
 - Platelets rising
 - CRP falling alone
-E: This is a marker of bacterial protection used to de-escalate antibiotics.
-W: One day of ANC ≥1.5 is not the definition here.
-W: Monocytes alone are an early sign but not the criterion.
-W: Platelets do not indicate neutrophil recovery.
-W: CRP is not the criterion.
+E: An ANC of at least 0.2 ×10⁹/L and rising on two consecutive days signals that counts are recovering.
+W: One day above 1.5 is not the recovery criterion used here.
+W: A rising monocyte count often comes first but is not the criterion.
+W: Platelets recover on their own timetable and do not reflect neutrophil recovery.
+W: A falling CRP shows the infection is settling, not that neutrophils are recovering.
 Q: Why is clindamycin used less often in febrile neutropenia?
 * Risk of C. difficile infection
 - Poor anaerobic cover
 - Nephrotoxicity
 - Ototoxicity
 - Poor streptococcal cover
-E: Metronidazole is preferred for anaerobes and for treating C. difficile.
-W: Clindamycin has good anaerobic cover.
-W: It is not nephrotoxic.
-W: It is not ototoxic.
-W: Streptococcal cover is not the issue.
+E: Clindamycin is used less in febrile neutropenia because it carries a high risk of C. difficile infection.
+W: Clindamycin covers anaerobes well.
+W: Clindamycin is not nephrotoxic.
+W: Clindamycin is not ototoxic.
+W: Clindamycin covers streptococci; its problem is C. difficile.
 
 
 Q: Gram-negative organisms in FN are important because:
@@ -495,54 +495,54 @@ Q: Gram-negative organisms in FN are important because:
 - They never cause bacteraemia
 - They only cause skin infections
 - They are commensals only
-E: Empirical cover must include Pseudomonas.
-W: Not always pan-resistant.
-W: They cause bacteraemia.
-W: They cause more than skin infection.
-W: They are pathogens in FN.
+E: Gram-negative organisms such as Pseudomonas can cause rapid septic shock and death in neutropenia, so empiric cover against them is given at once.
+W: Many remain sensitive; resistance is rising but not universal.
+W: They are a major cause of bacteraemia.
+W: They cause bacteraemia, pneumonia and typhlitis, not only skin infection.
+W: Gut Gram-negative bacteria are commensals in health but become pathogens in neutropenia.
 Q: Which patient group qualifies as low-risk FN in many paediatric rules?
 * Solid tumour or ALL maintenance, short expected neutropenia, well-looking, no comorbidities
 - AML induction
 - Relapsed leukaemia
 - Allogeneic HSCT
 - Hypotension
-E: Low-risk patients may receive step-down oral or outpatient therapy.
-W: AML induction is high risk.
+E: Low-risk febrile neutropenia includes solid tumours or ALL maintenance with short expected neutropenia, a well-looking child and no comorbidities.
+W: AML induction brings long, deep neutropenia and high risk.
 W: Relapsed leukaemia is high risk.
-W: HSCT is high risk.
-W: Hypotension is high risk.
+W: Allogeneic transplant is high risk.
+W: Hypotension makes any episode high risk.
 Q: Galactomannan antigen supports diagnosis of:
 * Invasive aspergillosis
 - Mucormycosis
 - Candidaemia only
 - PJP
 - Cryptococcosis
-E: Mould-active azole prophylaxis may lower its sensitivity; mucormycosis is galactomannan-negative.
-W: Mucorales do not produce galactomannan.
-W: Candidaemia is detected by culture/β-D-glucan.
-W: PJP is detected by PCR/β-D-glucan.
-W: Cryptococcus is detected by CrAg.
+E: Galactomannan is a cell wall antigen of Aspergillus, and a positive test supports invasive aspergillosis.
+W: Mucorales do not produce galactomannan, so the test is negative.
+W: Candidaemia is diagnosed by culture, with β-D-glucan as support.
+W: PJP is diagnosed by PCR or staining, with β-D-glucan as support.
+W: Cryptococcus is diagnosed by cryptococcal antigen.
 Q: Halo sign on chest CT in a neutropenic child suggests:
 * Invasive mould infection (angioinvasive aspergillosis)
 - Viral pneumonia
 - PJP
 - Pulmonary oedema
 - Metastases only
-E: Reverse halo suggests mucormycosis.
-W: Viral pneumonia is not a halo sign.
-W: PJP gives ground-glass change.
-W: Oedema is not a halo sign.
-W: Metastases rarely have halos.
+E: A halo sign on CT, a nodule surrounded by ground-glass haemorrhage, suggests angioinvasive mould infection such as aspergillosis.
+W: Viral pneumonia gives diffuse or patchy changes, not halo nodules.
+W: PJP gives diffuse ground-glass change.
+W: Pulmonary oedema gives diffuse changes and effusions.
+W: Metastases are usually sharply defined nodules.
 Q: Mucormycosis is treated with:
 * Liposomal amphotericin B plus urgent surgical debridement
 - Voriconazole
 - Fluconazole
 - Echinocandin alone
 - Co-trimoxazole
-E: Isavuconazole or posaconazole are step-down options; voriconazole is inactive.
-W: Voriconazole is inactive against Mucorales.
-W: Fluconazole is inactive.
-W: Echinocandins alone are inadequate.
+E: Mucormycosis is treated with liposomal amphotericin B and urgent surgical debridement.
+W: Voriconazole has no activity against Mucorales, and breakthrough mucormycosis can occur on it.
+W: Fluconazole has no activity against moulds.
+W: Echinocandins alone do not treat Mucorales.
 W: Co-trimoxazole is for PJP.
 Q: G-CSF in established FN:
 * Is not routinely recommended
@@ -550,11 +550,11 @@ Q: G-CSF in established FN:
 - Replaces antibiotics
 - Is given intrathecally
 - Prevents mortality in all
-E: Primary prophylaxis is reserved for regimens with high FN risk.
+E: G-CSF is not routinely given in established febrile neutropenia; it shortens neutropenia slightly but does not clearly reduce deaths.
 W: It is not mandatory.
-W: It does not replace antibiotics.
-W: It is not given IT.
-W: It does not reduce mortality in all.
+W: Antibiotics remain essential.
+W: G-CSF is given subcutaneously or intravenously.
+W: It has not been shown to reduce mortality.
 
 @T sc-cinv | Oncologic emergencies and supportive care | Chemotherapy-induced nausea and vomiting and mucositis | easy | Lanzkowsky ch. 32
 R: 5-HT3 antagonists (ondansetron, granisetron, palonosetron) are the backbone. For highly emetogenic chemotherapy add an NK1 antagonist (aprepitant/fosaprepitant; adult dosing ≥12 y) ± dexamethasone (halve dexamethasone with aprepitant — CYP3A4 inhibition; avoid in brain tumours and steroid-containing regimens). Olanzapine for breakthrough. Oral mucositis risk: HD-MTX, anthracyclines, HSCT conditioning, RT to head/neck; palifermin (KGF) prevents mucositis in HSCT (adult data); photobiomodulation (low-level laser); good oral care.
@@ -571,33 +571,33 @@ Q: Which antiemetic class is added to a 5-HT3 antagonist for highly emetogenic c
 - Benzodiazepines only
 - Proton pump inhibitors
 - Anticholinergics
-E: Aprepitant prevents acute and delayed CINV; dexamethasone dose is halved when combined.
-W: H1 antihistamines alone are insufficient.
-W: Benzodiazepines alone are insufficient.
-W: PPIs are not antiemetics.
-W: Anticholinergics are not standard.
+E: For highly emetogenic chemotherapy, an NK1 receptor antagonist such as aprepitant is added to a 5-HT3 antagonist and dexamethasone.
+W: H1 antihistamines alone are too weak for highly emetogenic chemotherapy.
+W: Benzodiazepines help anticipatory nausea but are too weak alone.
+W: PPIs reduce acid, not vomiting.
+W: Anticholinergics such as scopolamine are for motion sickness.
 Q: Why should dexamethasone be halved when given with aprepitant?
 * Aprepitant inhibits CYP3A4, increasing dexamethasone levels
 - Aprepitant induces dexamethasone metabolism
 - They are chemically incompatible
 - Dexamethasone blocks NK1 receptors
 - To prevent hypoglycaemia
-E: Moderate CYP3A4 inhibition doubles dexamethasone exposure.
-W: Aprepitant inhibits, not induces, CYP3A4.
-W: They are compatible.
-W: Dexamethasone does not block NK1.
-W: Hypoglycaemia is not the reason.
+E: Aprepitant moderately inhibits CYP3A4, raising dexamethasone levels, so the dexamethasone dose is halved.
+W: Aprepitant inhibits CYP3A4; it does not speed up dexamethasone breakdown.
+W: They are not chemically incompatible.
+W: Dexamethasone does not block NK1 receptors.
+W: The reason is drug levels, not hypoglycaemia; steroids cause hyperglycaemia.
 Q: Palifermin, used to prevent oral mucositis, is a:
 * Recombinant keratinocyte growth factor
 - 5-HT3 antagonist
 - Topical anaesthetic
 - Antifungal
 - Growth hormone analogue
-E: KGF promotes epithelial proliferation; it reduces mucositis after HSCT conditioning.
-W: It is not a 5-HT3 antagonist.
-W: It is not an anaesthetic.
-W: It is not an antifungal.
-W: It is not a GH analogue.
+E: Palifermin is recombinant keratinocyte growth factor, which helps the mucosa regenerate and reduces mucositis.
+W: 5-HT3 antagonists such as ondansetron treat nausea.
+W: Topical anaesthetics such as lidocaine ease mouth pain.
+W: Antifungals such as nystatin treat oral candidiasis.
+W: Growth hormone analogues are not used for mucositis.
 
 
 Q: Highly emetogenic chemotherapy (e.g. cisplatin, high-dose cyclophosphamide) prophylaxis in children ≥6 months:
@@ -606,87 +606,87 @@ Q: Highly emetogenic chemotherapy (e.g. cisplatin, high-dose cyclophosphamide) p
 - Metoclopramide alone
 - No prophylaxis
 - Lorazepam alone
-E: Omit dexamethasone if contraindicated (e.g. it is part of the regimen or in some CNS tumours).
-W: Ondansetron alone is insufficient for HEC.
-W: Metoclopramide alone is insufficient.
-W: Prophylaxis is required.
-W: Lorazepam alone is insufficient.
+E: Highly emetogenic chemotherapy in children 6 months or older needs a 5-HT3 antagonist, dexamethasone and an NK1 antagonist.
+W: Ondansetron alone fails to control vomiting with cisplatin or high-dose cyclophosphamide.
+W: Metoclopramide alone is weak and causes dystonia.
+W: Without prophylaxis, nearly all patients vomit.
+W: Lorazepam is an add-on, not a sole antiemetic.
 Q: Olanzapine is useful for:
 * Breakthrough or refractory CINV
 - Diarrhoea
 - Mucositis
 - Constipation
 - Neuropathy
-E: Sedation is the main side effect.
-W: Olanzapine is not for diarrhoea.
-W: It does not treat mucositis.
-W: It does not treat constipation.
-W: It does not treat neuropathy.
+E: Olanzapine blocks several receptors, including dopamine and serotonin, and is used for breakthrough or refractory CINV.
+W: Olanzapine does not treat diarrhoea.
+W: Olanzapine does not treat mucositis.
+W: Olanzapine can worsen constipation.
+W: Neuropathy is treated with gabapentin or similar drugs.
 Q: Anticipatory nausea is best managed with:
 * Optimal prophylaxis from the first cycle, lorazepam and behavioural techniques
 - Ondansetron alone
 - Higher dexamethasone
 - Stopping chemotherapy
 - Metoclopramide
-E: It is a conditioned response to prior poorly controlled CINV.
-W: Ondansetron alone does not treat conditioned nausea.
-W: Higher steroids are not the answer.
-W: Stopping chemotherapy is not necessary.
-W: Metoclopramide is not the best option.
+E: Anticipatory nausea is prevented with good antiemetic control from the first cycle, and treated with lorazepam and behavioural techniques.
+W: Ondansetron does not treat learned (conditioned) nausea.
+W: Raising the dexamethasone dose does not address the conditioned response.
+W: Chemotherapy does not need to stop.
+W: Metoclopramide is not the best option for anticipatory nausea.
 Q: Ondansetron's main safety concern is:
 * QTc prolongation (and constipation, headache)
 - Agranulocytosis
 - Hepatotoxicity
 - Extrapyramidal reactions
 - Pancreatitis
-E: Avoid combining with other QT-prolonging drugs where possible.
-W: Agranulocytosis is not typical.
-W: Hepatotoxicity is not typical.
-W: EPS is typical of metoclopramide.
-W: Pancreatitis is not typical.
+E: Ondansetron's main safety concern is QTc prolongation; constipation and headache are common.
+W: Agranulocytosis is linked to drugs such as clozapine.
+W: Ondansetron rarely harms the liver.
+W: Extrapyramidal reactions are typical of metoclopramide.
+W: Pancreatitis is linked to asparaginase.
 Q: Metoclopramide in children is limited by:
 * Extrapyramidal reactions (dystonia)
 - QT prolongation only
 - Neutropenia
 - Renal failure
 - Hearing loss
-E: Dystonia is treated with diphenhydramine.
-W: QT prolongation is not its main limitation.
+E: Metoclopramide blocks dopamine receptors and causes extrapyramidal reactions such as dystonia, especially in children.
+W: QT prolongation is the main concern with ondansetron.
 W: Neutropenia is not typical.
-W: Renal failure is not typical.
-W: Hearing loss is not typical.
+W: Renal failure is not typical, though the dose is reduced in it.
+W: Hearing loss is linked to cisplatin.
 Q: Delayed CINV is defined as nausea/vomiting occurring:
 * More than 24 hours after chemotherapy
 - Before chemotherapy
 - Within the first hour
 - Within 24 hours
 - Only during infusion
-E: NK1 antagonists and dexamethasone help delayed phase.
-W: Before chemotherapy is anticipatory.
-W: Within the first hour is acute.
-W: Within 24 hours is acute.
-W: During infusion is acute.
+E: Delayed CINV begins more than 24 hours after chemotherapy and is typical of cisplatin.
+W: Nausea before chemotherapy is anticipatory.
+W: Within the first hour is acute CINV.
+W: Within 24 hours is acute CINV.
+W: During the infusion is acute CINV.
 Q: Oral mucositis grading uses:
 * WHO scale (soreness, erythema, ulcers, ability to eat)
 - Glasgow Coma Scale
 - Deauville scale
 - Curie score
 - Lansky score
-E: Severe mucositis may need opioids and parenteral nutrition.
-W: GCS assesses consciousness.
-W: Deauville assesses PET response.
-W: Curie scores MIBG.
-W: Lansky scores performance.
+E: The WHO oral mucositis scale grades soreness, redness, ulcers and whether the child can eat.
+W: The Glasgow Coma Scale assesses consciousness.
+W: The Deauville scale scores PET response in lymphoma.
+W: The Curie score grades MIBG uptake in neuroblastoma.
+W: The Lansky score grades performance in children.
 Q: Photobiomodulation (low-level laser) is used to:
 * Prevent oral mucositis in HSCT and high-dose chemotherapy
 - Treat CINV
 - Treat neuropathy
 - Prevent TLS
 - Treat GVHD of liver
-E: Recommended by MASCC/ISOO and paediatric guidelines.
-W: It does not treat CINV.
-W: It does not treat neuropathy.
-W: It does not prevent TLS.
+E: Photobiomodulation (low-level laser) is used to prevent oral mucositis in transplant and high-dose chemotherapy.
+W: It does not treat nausea.
+W: It is not used for neuropathy.
+W: It does not prevent TLS; that needs hydration and urate-lowering drugs.
 W: It does not treat liver GVHD.
 Q: Which drugs commonly cause severe mucositis?
 * High-dose methotrexate, anthracyclines, high-dose melphalan, actinomycin D
@@ -694,31 +694,31 @@ Q: Which drugs commonly cause severe mucositis?
 - Asparaginase
 - Prednisone
 - Rituximab
-E: Mucositis also increases bacteraemia risk (viridans streptococci).
-W: Vincristine causes neuropathy, not major mucositis.
-W: Asparaginase does not cause mucositis.
-W: Prednisone does not.
-W: Rituximab does not.
+E: Severe mucositis is common with high-dose methotrexate, anthracyclines, high-dose melphalan and actinomycin D.
+W: Vincristine causes neuropathy and constipation, not major mucositis.
+W: Asparaginase causes pancreatitis, clotting and allergy, not mucositis.
+W: Prednisone causes hyperglycaemia and mood change.
+W: Rituximab causes infusion reactions and low antibody levels.
 Q: Moderately emetogenic chemotherapy prophylaxis in children is:
 * 5-HT3 antagonist + dexamethasone
 - NK1 antagonist alone
 - Nothing
 - Lorazepam alone
 - Olanzapine alone
-E: Add aprepitant if dexamethasone cannot be used.
-W: NK1 alone is insufficient.
-W: Prophylaxis is needed.
-W: Lorazepam alone is insufficient.
-W: Olanzapine alone is not standard.
+E: Moderately emetogenic chemotherapy is covered with a 5-HT3 antagonist and dexamethasone.
+W: An NK1 antagonist alone is not enough; it is added for highly emetogenic regimens.
+W: Without prophylaxis, most children vomit.
+W: Lorazepam is an add-on.
+W: Olanzapine alone is not standard first-line.
 Q: Cannabinoids (dronabinol, nabilone) for CINV in children:
 * Are second-line for refractory symptoms
 - Are first-line
 - Are contraindicated in all
 - Prevent mucositis
 - Replace dexamethasone
-E: Limited paediatric evidence.
-W: They are not first line.
-W: They are not contraindicated in all.
+E: Cannabinoids such as dronabinol and nabilone are second-line options for refractory CINV.
+W: They are not first line, because of side effects and weaker effect.
+W: They are not contraindicated in all children.
 W: They do not prevent mucositis.
 W: They do not replace dexamethasone.
 Q: Palifermin is a recombinant:
@@ -727,11 +727,11 @@ Q: Palifermin is a recombinant:
 - Erythropoietin
 - Thrombopoietin agonist
 - Interleukin-11
-E: Used mainly before high-dose conditioning.
-W: It is not G-CSF.
-W: It is not EPO.
-W: It is not a TPO agonist.
-W: It is not IL-11.
+E: Palifermin is recombinant keratinocyte growth factor (KGF).
+W: G-CSF (filgrastim) raises neutrophils.
+W: Erythropoietin raises red cells.
+W: TPO agonists such as romiplostim raise platelets.
+W: Interleukin-11 (oprelvekin) was used to raise platelets.
 
 @T late-effects | Oncologic emergencies and supportive care | Late effects of childhood cancer therapy | easy | Lanzkowsky ch. 33
 R: Anthracycline cardiomyopathy: dose-dependent (~10% <400 mg/m², 20% 400–599, 50% 600–799, ~100% ≥800), but even <100 mg/m² can cause dysfunction; risk ↑ with female sex, young age, chest RT, time since exposure; screen with echo per COG guidelines; dexrazoxane prevents; carvedilol/ACE inhibitor as secondary prevention. Chest RT: breast cancer ~30% by age 50 (similar to BRCA carriers) — mammography + breast MRI from age 25 or 8 y post-RT. Pulmonary: bleomycin fibrosis (~10% >400 U; seen at 60–100 U/m² in children), nitrosoureas (BCNU/CCNU >600 mg/m²), busulfan; DLCO. Endocrine (>50% of survivors): GH deficiency (most sensitive pituitary axis, ≥18 Gy cranial), central precocious puberty (lower doses, girls), hypothyroidism (commonest after neck RT >20 Gy), gonadal failure (alkylators — cyclophosphamide equivalent dose, CED; Leydig cells more resistant than germ cells). Neurocognitive deficits (cranial RT, IT/HD-MTX): processing speed, attention, memory. Ototoxicity: cisplatin (high-frequency first), carboplatin; nephrotoxicity: ifosfamide (Fanconi syndrome), cisplatin (hypomagnesaemia). Osteonecrosis (dexamethasone, adolescents). Second cancers: t-AML (alkylators, topoisomerase II inhibitors), radiation-induced sarcomas, breast, thyroid, CNS tumours.
@@ -751,110 +751,110 @@ Q: The risk of anthracycline cardiomyopathy approaches 100% at cumulative doses 
 - 250 mg/m²
 - 400 mg/m²
 - 600 mg/m²
-E: Risk rises steeply: ~10% <400, ~20% 400–599, ~50% 600–799 mg/m²; no dose is entirely safe.
-W: 100 mg/m² is low risk.
-W: 250 mg/m² is a threshold for surveillance.
-W: 400 mg/m² carries moderate risk.
-W: 600 mg/m² is high but not near 100%.
+E: Anthracycline cardiomyopathy risk rises with cumulative dose and approaches 100% at 800 mg/m² or more; there is no fully safe dose, and children are more sensitive than adults.
+W: 100 mg/m² carries low risk, though not none.
+W: 250 mg/m² is a threshold above which surveillance is intensified.
+W: 400 mg/m² carries a substantial risk, but well short of 100%.
+W: 600 mg/m² is high risk, but not near-universal.
 Q: Which pituitary hormone is most sensitive to cranial irradiation?
 * Growth hormone
 - ACTH
 - TSH
 - Prolactin
 - ADH
-E: GH deficiency occurs after ≥18 Gy; ACTH and TSH require higher doses.
-W: ACTH is relatively resistant.
-W: TSH is less sensitive.
-W: Prolactin rises rather than falls.
-W: ADH is rarely affected.
+E: Growth hormone is the pituitary hormone most sensitive to cranial irradiation, with deficiency after doses as low as 18 Gy.
+W: ACTH is the most resistant axis and is affected only at high doses.
+W: TSH is affected at higher doses than GH.
+W: Prolactin rises after hypothalamic damage, because dopamine inhibition is lost.
+W: ADH (vasopressin) is rarely affected by radiation; DI suggests a tumour such as germinoma or LCH.
 Q: The most common thyroid sequela of neck radiation is:
 * Hypothyroidism
 - Hyperthyroidism
 - Thyroid cancer
 - Thyroiditis
 - Central hypothyroidism
-E: Most common after >20 Gy; nodules and cancer emerge later.
-W: Hyperthyroidism is uncommon.
-W: Cancer is less common than hypothyroidism.
+E: Primary hypothyroidism is the most common thyroid problem after neck irradiation, for example in Hodgkin lymphoma.
+W: Hyperthyroidism (Graves) occurs but is far less common.
+W: Thyroid nodules and cancer increase but are less common than hypothyroidism.
 W: Thyroiditis is less common.
-W: Central hypothyroidism follows cranial RT.
+W: Central hypothyroidism follows cranial irradiation, not neck irradiation.
 Q: By age 50, the cumulative incidence of breast cancer in women who received chest radiation in childhood is about:
 * 30%
 - 1%
 - 5%
 - 60%
 - 90%
-E: Similar to BRCA mutation carriers, justifying early MRI/mammography screening.
-W: 1% underestimates.
-W: 5% underestimates.
-W: 60% overestimates.
-W: 90% overestimates.
+E: By age 50, about 30% of women who had chest irradiation in childhood develop breast cancer, a risk similar to BRCA carriers, so screening starts at 25.
+W: 1% badly underestimates the risk.
+W: 5% underestimates it.
+W: 60% overestimates it.
+W: 90% overestimates it.
 Q: Which drug classically causes a renal Fanconi syndrome as a late effect?
 * Ifosfamide
 - Cyclophosphamide
 - Vincristine
 - Doxorubicin
 - Bleomycin
-E: Ifosfamide proximal tubulopathy causes phosphate, glucose and bicarbonate wasting and hypophosphataemic rickets.
-W: Cyclophosphamide does not cause Fanconi syndrome.
-W: Vincristine does not.
-W: Doxorubicin does not.
-W: Bleomycin does not.
+E: Ifosfamide damages the proximal tubule and can cause a lasting renal Fanconi syndrome with phosphate, glucose and bicarbonate wasting.
+W: Cyclophosphamide does not produce chloroacetaldehyde in the same amount and rarely damages the tubules.
+W: Vincristine causes neuropathy and inappropriate ADH secretion, not Fanconi syndrome.
+W: Doxorubicin causes cardiomyopathy.
+W: Bleomycin causes lung fibrosis.
 Q: The cyclophosphamide equivalent dose (CED) is used to estimate the risk of:
 * Gonadal toxicity/infertility from alkylating agents
 - Cardiotoxicity
 - Hearing loss
 - Second AML from etoposide
 - Neurocognitive impairment
-E: CED sums exposure to different alkylators to predict gonadal dysfunction.
-W: Cardiotoxicity uses anthracycline equivalence.
-W: Hearing loss is platinum-related.
-W: Etoposide AML is not estimated by CED.
-W: Neurocognition is RT/MTX-related.
+E: The cyclophosphamide equivalent dose adds up exposure to different alkylating agents to estimate the risk of gonadal damage and infertility.
+W: Cardiotoxicity is estimated with doxorubicin-equivalent anthracycline doses.
+W: Hearing loss is tied to cumulative cisplatin and carboplatin.
+W: Etoposide-related AML is a topoisomerase II effect, not captured by the alkylator dose.
+W: Neurocognitive risk is tied to cranial irradiation and high-dose or intrathecal methotrexate.
 Q: In males, which testicular cells are more resistant to chemotherapy?
 * Leydig cells
 - Germ cells
 - Sertoli cells only
 - Spermatogonia
 - Spermatids
-E: Testosterone production is often preserved even when spermatogenesis is lost.
-W: Germ cells are the most sensitive.
-W: Sertoli cells are not "only" the resistant cells.
-W: Spermatogonia are sensitive.
-W: Spermatids are sensitive.
+E: Leydig cells are more resistant to chemotherapy than germ cells, so many boys keep normal testosterone but lose sperm production.
+W: Germ cells are the most sensitive and are lost first.
+W: Sertoli cells are fairly resistant too, but Leydig cells are the classic resistant population that preserves testosterone.
+W: Spermatogonia are germ cells and are highly sensitive.
+W: Spermatids are germ cells and are sensitive.
 Q: Cisplatin ototoxicity first affects:
 * High-frequency hearing
 - Low-frequency hearing
 - Vestibular function only
 - Conductive hearing
 - Tinnitus without hearing loss
-E: Sensorineural loss begins at high frequencies; sodium thiosulfate can reduce it in localised hepatoblastoma.
-W: Low frequencies are affected later.
-W: Vestibular function is not first.
-W: Hearing loss is sensorineural.
-W: Tinnitus without loss is not the first sign.
+E: Cisplatin ototoxicity damages the outer hair cells at the base of the cochlea first, so high-frequency hearing goes first.
+W: Low frequencies are affected later, as damage spreads toward the apex.
+W: Vestibular damage is less common with cisplatin; it is typical of aminoglycosides.
+W: Cisplatin causes sensorineural loss, not conductive loss.
+W: Tinnitus can occur but is not the first measured change.
 Q: Which medication is used for secondary prevention of cardiomyopathy in anthracycline-exposed survivors?
 * Carvedilol or an ACE inhibitor (e.g., lisinopril)
 - Digoxin
 - Amiodarone
 - Furosemide alone
 - Dexrazoxane after completion of therapy
-E: Dexrazoxane is primary prevention during therapy; β-blockers/ACE inhibitors are secondary prevention.
-W: Digoxin is not first line.
-W: Amiodarone is an antiarrhythmic.
-W: Furosemide treats symptoms only.
-W: Dexrazoxane is given during anthracycline therapy.
+E: Carvedilol or an ACE inhibitor such as lisinopril is used to prevent or slow cardiomyopathy in survivors who received anthracyclines.
+W: Digoxin may ease symptoms but does not change the course.
+W: Amiodarone treats arrhythmias.
+W: Furosemide eases fluid overload but does not change the course.
+W: Dexrazoxane protects the heart only when given with each anthracycline dose.
 Q: Which agent is most associated with late pulmonary fibrosis in survivors?
 * Bleomycin
 - Vincristine
 - Asparaginase
 - Methotrexate
 - Cytarabine
-E: Bleomycin (and nitrosoureas, busulfan, chest RT) cause fibrosis with reduced DLCO.
-W: Vincristine does not cause fibrosis.
-W: Asparaginase does not.
-W: Methotrexate causes pneumonitis, rarely fibrosis.
-W: Cytarabine does not.
+E: Bleomycin is the drug most linked to lung fibrosis, especially at high cumulative doses or with chest radiation.
+W: Vincristine causes neuropathy.
+W: Asparaginase causes pancreatitis, clotting and allergy.
+W: Methotrexate can cause an acute pneumonitis but rarely fibrosis.
+W: Cytarabine causes fever, rash and conjunctivitis, and a capillary leak at high doses.
 
 Q: Why do survivorship models stress structured follow-up?
 * Follow-up attendance falls over time while late-effect risk rises
@@ -862,11 +862,11 @@ Q: Why do survivorship models stress structured follow-up?
 - Survivors need oncology visits weekly
 - Primary care cannot see survivors
 - Survivors should be discharged at 5 years
-E: Specialised clinics, shared care and transition models (Table 33.1) aim to keep survivors under risk-based surveillance.
-W: Late effects do not disappear.
-W: Weekly visits are unnecessary.
-W: Primary care can see survivors.
-W: Discharge at 5 years misses late effects.
+E: Survivors drop out of follow-up over time while their risk of late effects keeps rising, so structured lifelong follow-up is needed.
+W: Late effects can appear decades later.
+W: Weekly visits are unnecessary; follow-up is typically yearly, based on exposures.
+W: Primary care can follow survivors with a care plan.
+W: Discharge at 5 years misses late effects that appear years later.
 
 Q: Survivors who received cranial RT ≥18 Gy are at risk of:
 * Neurocognitive deficits, GH deficiency, obesity and secondary brain tumours (meningioma)
@@ -874,42 +874,42 @@ Q: Survivors who received cranial RT ≥18 Gy are at risk of:
 - Only hearing loss
 - Only cataracts
 - Diabetes insipidus in all
-E: Effects are worse with younger age and higher dose.
-W: There are many late effects.
-W: Not only hearing loss.
-W: Not only cataracts.
-W: DI is uncommon.
+E: Cranial irradiation of 18 Gy or more causes neurocognitive deficits, GH deficiency, obesity and secondary brain tumours such as meningioma.
+W: Cranial irradiation causes many late effects.
+W: Hearing loss is only one possible effect, more with posterior fossa doses.
+W: Cataracts are only one possible effect.
+W: Diabetes insipidus is rare after radiation.
 Q: Which late effect is linked with abdominal/TBI radiation?
 * Metabolic syndrome and diabetes
 - Hyperthyroidism
 - Hypertrophic cardiomyopathy
 - Hearing loss
 - Osteoporosis prevention
-E: Survivors need metabolic screening.
-W: Hyperthyroidism is not linked.
-W: HCM is not linked.
-W: Hearing loss is not linked.
-W: Osteoporosis is a risk, not prevented.
+E: Abdominal irradiation and TBI raise the risk of metabolic syndrome and diabetes, partly through pancreatic damage.
+W: Hyperthyroidism is not tied to abdominal irradiation or TBI.
+W: Hypertrophic cardiomyopathy is genetic; radiation causes restrictive changes.
+W: Hearing loss comes from cisplatin or cranial irradiation.
+W: Radiation and steroids raise osteoporosis risk; they do not prevent it.
 Q: Dexrazoxane reduces:
 * Anthracycline cardiotoxicity without reducing efficacy
 - Ototoxicity
 - Nephrotoxicity
 - Neuropathy
 - Infertility
-E: Concerns about secondary malignancy were not confirmed in long-term COG follow-up.
-W: It does not reduce ototoxicity.
-W: It does not reduce nephrotoxicity.
-W: It does not reduce neuropathy.
-W: It does not prevent infertility.
+E: Dexrazoxane is an iron chelator that reduces anthracycline cardiotoxicity without reducing anti-tumour effect.
+W: Sodium thiosulfate reduces cisplatin ototoxicity.
+W: Amifostine and hydration reduce cisplatin kidney damage.
+W: No drug prevents vincristine neuropathy.
+W: Fertility preservation needs gamete or tissue banking.
 Q: Fertility preservation options before gonadotoxic therapy include:
 * Sperm banking (post-pubertal), oocyte or ovarian tissue cryopreservation, testicular tissue (experimental)
 - Nothing
 - Hormonal contraception alone
 - Steroids
 - Splenectomy
-E: Discuss before treatment starts.
-W: Options exist.
-W: Contraception does not preserve fertility.
-W: Steroids do not.
-W: Splenectomy is irrelevant.
+E: Fertility can be preserved before gonadotoxic therapy by sperm banking after puberty, oocyte or ovarian tissue freezing, and, experimentally, testicular tissue freezing.
+W: Several options exist and should be offered.
+W: Contraception prevents pregnancy but does not protect the gonads.
+W: Steroids do not protect fertility.
+W: Splenectomy has no bearing on fertility.
 

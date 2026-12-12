@@ -12,121 +12,121 @@ Q: Which agent is contraindicated in G6PD deficiency during TLS prophylaxis?
 - Febuxostat
 - Normal saline
 - Sevelamer
-E: Rasburicase produces hydrogen peroxide, causing haemolysis and methaemoglobinaemia.
-W: Allopurinol is safe in G6PD deficiency.
-W: Febuxostat is safe.
-W: Saline is safe.
-W: Sevelamer is safe.
+E: Rasburicase is contraindicated in G6PD deficiency because the hydrogen peroxide it produces causes haemolysis and methaemoglobinaemia.
+W: Allopurinol is safe in G6PD deficiency and is the alternative.
+W: Febuxostat, another xanthine oxidase inhibitor, is not an oxidant risk.
+W: Saline hydration is the basis of TLS prevention and is safe.
+W: Sevelamer binds phosphate in the gut and does not cause haemolysis.
 Q: Why is urinary alkalinisation no longer recommended in TLS?
 * It promotes calcium phosphate and xanthine precipitation
 - It increases uric acid production
 - It causes hyperkalaemia
 - It is too expensive
 - It inactivates rasburicase
-E: Hydration without bicarbonate is the standard.
-W: It does not increase uric acid production.
-W: It does not cause hyperkalaemia.
-W: Cost is not the reason.
-W: It does not inactivate rasburicase.
+E: Alkaline urine makes calcium phosphate and xanthine less soluble, so alkalinisation can worsen kidney injury.
+W: Alkalinisation does not change how much uric acid is made.
+W: Alkalinisation does not raise potassium.
+W: Cost is not the reason it was dropped.
+W: Alkalinisation does not inactivate rasburicase.
 Q: What is the mechanism of rasburicase?
 * Converts uric acid to soluble allantoin
 - Inhibits xanthine oxidase
 - Binds phosphate in the gut
 - Increases renal uric acid secretion
 - Inhibits purine synthesis
-E: Allopurinol prevents new uric acid formation but does not remove existing uric acid.
-W: XO inhibition is allopurinol.
-W: Phosphate binding is sevelamer.
-W: Uricosuria is not the mechanism.
-W: Purine synthesis inhibition is not the mechanism.
+E: Rasburicase, a recombinant urate oxidase, converts uric acid to soluble allantoin.
+W: Xanthine oxidase is blocked by allopurinol and febuxostat.
+W: Gut phosphate binding is the action of sevelamer or aluminium hydroxide.
+W: Increasing renal uric acid excretion is the action of probenecid, which is not used in TLS.
+W: Rasburicase does not block purine synthesis.
 Q: When should hypocalcaemia in TLS be treated with calcium?
 * Only when symptomatic (tetany, seizures, arrhythmia)
 - Always immediately
 - Never
 - Only if phosphate is normal
 - Only after dialysis
-E: Calcium infusion with high phosphate risks calcium-phosphate precipitation.
-W: Immediate correction risks precipitation.
+E: Hypocalcaemia in TLS is treated with calcium only when it causes symptoms such as tetany, seizures or arrhythmia.
+W: Correcting it right away raises the calcium–phosphate product and risks precipitation.
 W: Symptomatic hypocalcaemia must be treated.
-W: Phosphate status matters but symptoms decide.
-W: Dialysis is not a prerequisite.
+W: High phosphate is why caution is needed, but symptoms decide whether to give calcium.
+W: Dialysis is not needed before giving calcium for symptoms.
 Q: What is the first-line imaging for suspected spinal cord compression?
 * Urgent MRI of the whole spine
 - Plain X-ray only
 - Bone scan
 - Lumbar puncture
 - Ultrasound
-E: MRI defines all levels of epidural disease.
-W: X-ray is insensitive.
-W: Bone scan does not show the cord.
-W: LP may worsen herniation.
-W: Ultrasound cannot image the spine in older children.
+E: Suspected cord compression needs urgent MRI of the whole spine, since there may be more than one level.
+W: Plain X-rays miss most epidural disease.
+W: A bone scan shows bone lesions but not the cord or the epidural space.
+W: A lumbar puncture below a block can worsen compression.
+W: Ultrasound cannot image the spine once the bones have ossified.
 Q: Which antibiotic coverage is required for typhlitis?
 * Anaerobic coverage (e.g. piperacillin–tazobactam or meropenem, or adding metronidazole)
 - Vancomycin alone
 - Oral amoxicillin
 - Fluconazole alone
 - No antibiotics, only bowel rest
-E: Polymicrobial gut flora including anaerobes and Clostridia are involved.
-W: Vancomycin alone lacks Gram-negative/anaerobic cover.
-W: Oral amoxicillin is inadequate.
-W: Fluconazole alone is antifungal only.
-W: Bowel rest alone is inadequate.
+E: Typhlitis needs broad Gram-negative and anaerobic cover, such as piperacillin–tazobactam, meropenem, or added metronidazole.
+W: Vancomycin alone misses Gram-negative and anaerobic organisms.
+W: Oral amoxicillin is too narrow, and these children are too sick for oral treatment.
+W: Fluconazole covers only Candida.
+W: Bowel rest is part of care but must go with antibiotics.
 Q: What bowel wall thickness on imaging supports typhlitis?
 * More than 3 mm
 - More than 15 mm only
 - Less than 1 mm
 - Any visible bowel
 - Absence of bowel wall
-E: Greater thickness correlates with worse outcome.
-W: 15 mm is not the threshold.
-W: <1 mm is normal.
-W: Visible bowel is not diagnostic.
-W: Bowel wall is present.
+E: Bowel wall thickness over 3 mm on ultrasound or CT supports typhlitis; over 10 mm predicts a worse outcome.
+W: 15 mm is not the diagnostic threshold.
+W: Less than 1 mm is normal.
+W: Seeing the bowel on imaging is not a sign of disease.
+W: The bowel wall is always present.
 Q: Which tumour commonly causes hypercalcaemia via PTHrP in infants?
 * Malignant rhabdoid tumour of the kidney
 - Wilms tumour
 - Neuroblastoma
 - Hepatoblastoma
 - Retinoblastoma
-E: Congenital mesoblastic nephroma can also cause hypercalcaemia.
+E: Malignant rhabdoid tumour of the kidney can secrete PTHrP and cause hypercalcaemia in infants.
 W: Wilms tumour rarely causes hypercalcaemia.
-W: Neuroblastoma rarely causes it.
-W: Hepatoblastoma rarely causes it.
-W: Retinoblastoma does not.
+W: Neuroblastoma rarely causes hypercalcaemia.
+W: Hepatoblastoma rarely causes hypercalcaemia.
+W: Retinoblastoma does not cause hypercalcaemia.
 Q: Why should red cell transfusion be delayed in hyperleukocytosis?
 * It increases blood viscosity and leukostasis risk
 - It causes TLS
 - It lowers platelets
 - It worsens DIC
 - It causes hyperkalaemia only
-E: Keep Hb below about 10 g/dL until WBC falls.
-W: Transfusion does not cause TLS.
-W: It does not lower platelets.
-W: It does not worsen DIC.
-W: Hyperkalaemia is not the main reason.
+E: Transfusing red cells in hyperleukocytosis raises blood viscosity and the risk of leukostasis.
+W: Transfusion does not cause TLS; lysing tumour cells do.
+W: Transfusion does not lower platelets.
+W: Red cells do not worsen DIC; platelets and plasma are given for it.
+W: Stored blood carries some potassium, but viscosity is the main reason.
 Q: Which finding indicates high anaesthetic risk with an anterior mediastinal mass?
 * Tracheal cross-sectional area under 50% of normal
 - Mass under 2 cm
 - Normal peak flow
 - Absent symptoms lying flat
 - Posterior mediastinal location only
-E: Orthopnoea, stridor, SVC obstruction and pericardial effusion are additional red flags.
-W: A small mass is low risk.
+E: A tracheal cross-sectional area under 50% of normal marks high anaesthetic risk with an anterior mediastinal mass.
+W: A mass under 2 cm is low risk.
 W: Normal peak flow is reassuring.
-W: No orthopnoea is reassuring.
-W: Posterior masses spare the airway.
+W: Being able to lie flat without symptoms is reassuring.
+W: Posterior mediastinal masses, such as neuroblastoma, usually spare the airway.
 Q: What is the Cairo–Bishop laboratory threshold for hyperkalaemia in TLS?
 * Potassium ≥6 mmol/L
 - Potassium ≥4 mmol/L
 - Potassium ≥8 mmol/L
 - Potassium ≤3 mmol/L
 - Any rise in potassium
-E: Two or more laboratory abnormalities within the defined window define laboratory TLS.
+E: The Cairo–Bishop laboratory criterion for hyperkalaemia is potassium of 6 mmol/L or more (or a 25% rise from baseline).
 W: 4 mmol/L is normal.
-W: 8 mmol/L is too high a threshold.
-W: ≤3 mmol/L is hypokalaemia.
-W: Any rise is not the criterion.
+W: 8 mmol/L is far above the threshold and dangerous.
+W: 3 mmol/L or less is hypokalaemia.
+W: Any small rise is not the criterion.
 
 
 Q: Which organisms most commonly cause typhlitis?
@@ -135,21 +135,21 @@ Q: Which organisms most commonly cause typhlitis?
 - Viruses only
 - Mycobacteria
 - Herpes simplex virus
-E: Mucosal invasion in profound neutropenia can progress to transmural necrosis and perforation. Ultrasound shows caecal wall thickening.
-W: Group A streptococcus is not typical.
+E: Typhlitis is usually caused by Gram-negative bacteria such as Pseudomonas and E. coli, by Clostridium, and sometimes by fungi.
+W: Group A streptococcus is not a typical cause.
 W: Viruses are not the usual cause.
-W: Mycobacteria are not typical.
-W: HSV is not typical.
+W: Mycobacteria are not a typical cause.
+W: HSV causes mucositis and oesophagitis, not typhlitis.
 Q: What is differentiation syndrome?
 * A complication of ATRA/arsenic in APL, from flu-like illness to SIRS with respiratory distress
 - Graft failure after HSCT
 - Tumour lysis in neuroblastoma
 - Neuroblastoma maturing into ganglioneuroma
 - Painless lymphadenopathy only
-E: It must be distinguished from sepsis, progression or HLH, and is treated with dexamethasone.
-W: Graft failure is different.
-W: TLS is different.
-W: NB maturation is different.
+E: Differentiation syndrome is a complication of ATRA or arsenic in APL, ranging from a flu-like illness to SIRS with respiratory distress, fluid retention and kidney injury.
+W: Graft failure is loss or absence of donor cells after transplant.
+W: TLS in neuroblastoma is a release of cell contents, not differentiation syndrome.
+W: Neuroblastoma can mature into ganglioneuroma, but that is tumour biology, not this syndrome.
 W: Lymphadenopathy alone is not differentiation syndrome.
 
 
@@ -159,22 +159,22 @@ Q: Raised intracranial pressure in a child with a brain tumour presents with:
 - Diarrhoea
 - Fever and rash
 - Polyuria only
-E: Dexamethasone, head elevation and urgent neurosurgery (EVD) are used.
-W: Raised ICP causes hypertension and bradycardia (Cushing).
-W: Diarrhoea is not typical.
-W: Fever and rash are not typical.
-W: Polyuria alone suggests DI.
+E: Raised intracranial pressure causes morning headache, vomiting and papilloedema, and late on the Cushing triad of hypertension, bradycardia and irregular breathing.
+W: Raised pressure causes hypertension and bradycardia, not hypotension and tachycardia.
+W: Diarrhoea is not a feature.
+W: Fever and rash suggest infection.
+W: Polyuria alone suggests diabetes insipidus.
 Q: Status epilepticus in a child with cancer should prompt a search for:
 * PRES, CNS infection, haemorrhage, metabolic causes (hyponatraemia, hypomagnesaemia) and drug toxicity
 - Hypercalcaemia only
 - Hypoglycaemia only
 - Constipation
 - Anaemia
-E: Ifosfamide encephalopathy and IT methotrexate are other causes.
-W: Hypercalcaemia is one cause among many.
-W: Hypoglycaemia is one cause among many.
+E: Status epilepticus in a child with cancer calls for a search for PRES, CNS infection, bleeding, metabolic causes such as low sodium or magnesium, and drug toxicity.
+W: Hypercalcaemia is only one possible cause.
+W: Hypoglycaemia is only one possible cause.
 W: Constipation does not cause seizures.
-W: Anaemia does not cause status.
+W: Anaemia does not cause status epilepticus.
 
 @T fn-deep | Oncologic emergencies and supportive care | Febrile neutropenia, prophylaxis, vaccination and late effects high-yield | easy | Lanzkowsky ch. 32–33
 R: Febrile neutropenia needs an antipseudomonal β-lactam within an hour; vancomycin is added only for specific indications, and empirical antifungals are added for fever persisting beyond 96 hours in high-risk patients. Prophylaxis includes co-trimoxazole for PJP, levofloxacin in AML and relapsed ALL, and mould-active antifungals in high-risk settings. Late effects follow exposure: anthracycline cardiomyopathy, cisplatin hearing loss, alkylator infertility, chest RT breast cancer, cranial RT endocrine and cognitive effects, and secondary leukaemias.
@@ -187,119 +187,119 @@ Q: Within what time should antibiotics be given for febrile neutropenia?
 - Within 24 hours
 - Only after cultures are positive
 - Within 12 hours
-E: Delay increases mortality from Gram-negative sepsis.
-W: 6 hours is too long.
-W: 24 hours is too long.
-W: Waiting for cultures is dangerous.
-W: 12 hours is too long.
+E: Antibiotics for febrile neutropenia should be given within 60 minutes, since delay raises the risk of death.
+W: 6 hours is far too long.
+W: 24 hours is far too long.
+W: Waiting for positive cultures is dangerous; antibiotics are empiric.
+W: 12 hours is far too long.
 Q: Which is an indication to add vancomycin in febrile neutropenia?
 * Haemodynamic instability or suspected catheter infection
 - Any fever
 - Fever lasting 2 hours
 - Absolute neutrophil count under 500
 - Diarrhoea
-E: Routine vancomycin does not improve outcomes.
-W: Not for any fever.
-W: Duration alone is not an indication.
-W: Neutropenia alone is not an indication.
-W: Diarrhoea is not an indication.
+E: Vancomycin is added for haemodynamic instability, suspected catheter or skin infection, pneumonia, or MRSA colonisation.
+W: Fever alone is not enough.
+W: A short fever is not a reason.
+W: Neutropenia defines the condition and is not a reason on its own.
+W: Diarrhoea points to C. difficile or typhlitis, not to IV vancomycin.
 Q: When is empirical antifungal therapy started in high-risk febrile neutropenia?
 * After 96 hours of persistent fever despite antibiotics
 - At the first fever
 - Only if blood cultures grow yeast
 - After 2 weeks
 - Never in children
-E: Investigate with CT and galactomannan as well.
-W: First fever is too early.
-W: Waiting for yeast is too late.
-W: 2 weeks is too late.
-W: Children do receive antifungals.
+E: In high-risk febrile neutropenia, empiric antifungal therapy starts after 96 hours of fever despite antibiotics.
+W: At the first fever, bacteria are much more likely.
+W: Waiting for yeast in blood cultures delays treatment; moulds rarely grow in them.
+W: Two weeks is too late.
+W: Children do receive antifungals when this criterion is met.
 Q: Which prophylaxis reduced bacteraemia in children receiving AML induction?
 * Levofloxacin
 - Penicillin V
 - Co-trimoxazole alone
 - Vancomycin
 - Gentamicin
-E: Levofloxacin prophylaxis is also used in relapsed ALL.
-W: Penicillin V is not effective here.
-W: Co-trimoxazole alone is PJP prophylaxis.
-W: Vancomycin is not prophylaxis.
-W: Gentamicin is not oral prophylaxis.
+E: Levofloxacin prophylaxis reduced bacteraemia in children having AML induction or relapsed ALL treatment.
+W: Penicillin V is used in asplenia, not this setting.
+W: Co-trimoxazole at prophylactic doses mainly prevents PJP.
+W: Vancomycin is not used as prophylaxis here.
+W: Gentamicin is intravenous and not used for prophylaxis.
 Q: Which is the drug of choice for Pneumocystis prophylaxis?
 * Co-trimoxazole
 - Fluconazole
 - Acyclovir
 - Amoxicillin
 - Clindamycin
-E: Pentamidine, dapsone or atovaquone are alternatives.
-W: Fluconazole does not cover PJP.
-W: Acyclovir is antiviral.
-W: Amoxicillin is antibacterial.
-W: Clindamycin is not prophylaxis.
+E: Co-trimoxazole is the drug of choice to prevent Pneumocystis pneumonia.
+W: Fluconazole does not cover Pneumocystis.
+W: Aciclovir prevents HSV and VZV.
+W: Amoxicillin does not cover Pneumocystis.
+W: Clindamycin is part of a treatment combination with primaquine, not prophylaxis.
 Q: What is given after significant varicella exposure in a seronegative child on chemotherapy?
 * Varicella-zoster immune globulin within 10 days, or post-exposure acyclovir
 - Live varicella vaccine immediately
 - Nothing
 - IVIG for measles
 - Oseltamivir
-E: Live vaccines are contraindicated during chemotherapy.
-W: Live vaccine is contraindicated.
-W: Action is needed.
-W: Measles IVIG is not the answer.
-W: Oseltamivir is for influenza.
+E: After significant varicella exposure, a seronegative child on chemotherapy gets VZIG within 10 days, or post-exposure aciclovir or valaciclovir.
+W: Live vaccine is contraindicated during chemotherapy.
+W: Doing nothing risks disseminated varicella.
+W: Measles exposure is a separate indication for immunoglobulin.
+W: Oseltamivir treats influenza.
 Q: When is primary G-CSF prophylaxis recommended?
 * When the expected febrile neutropenia risk is 20% or more
 - In every child on any chemotherapy
 - Only in ALL maintenance
 - Only after HSCT failure
 - Never in children
-E: It is used for intensive solid tumour regimens such as Ewing sarcoma.
-W: Not for every child.
-W: Not only ALL maintenance.
-W: Not only after HSCT failure.
-W: It is used in children.
+E: Primary G-CSF prophylaxis is recommended when the expected risk of febrile neutropenia is 20% or more.
+W: Not every child needs it; low-risk regimens do not.
+W: ALL maintenance is low-risk, and G-CSF is not used there.
+W: It is a prophylaxis decision, not reserved for graft failure.
+W: It is used in children on dose-intensive regimens.
 Q: Which cumulative doxorubicin dose markedly increases cardiomyopathy risk?
 * Above 250 mg/m²
 - Above 25 mg/m²
 - Above 50 mg/m²
 - Any dose
 - Above 2000 mg/m²
-E: Chest RT, young age and female sex add to the risk.
+E: A cumulative doxorubicin dose above 250 mg/m² markedly increases cardiomyopathy risk, so surveillance is more frequent.
 W: 25 mg/m² is a single small dose.
-W: 50 mg/m² is low.
-W: Risk is dose-related.
-W: 2000 mg/m² is far beyond use.
+W: 50 mg/m² is a low cumulative dose.
+W: No dose is fully safe, but risk rises with dose; the question asks for the threshold.
+W: 2,000 mg/m² is far beyond any regimen.
 Q: What is the most radiosensitive pituitary axis after cranial irradiation?
 * Growth hormone
 - TSH
 - ACTH
 - Prolactin
 - Gonadotropins
-E: GH deficiency follows doses above about 18 Gy.
-W: TSH is less sensitive.
-W: ACTH is less sensitive.
-W: Prolactin rises.
-W: Gonadotropins are less sensitive than GH.
+E: Growth hormone is the most radiosensitive pituitary axis after cranial irradiation.
+W: TSH needs higher doses.
+W: ACTH is the most resistant axis.
+W: Prolactin rises after hypothalamic damage.
+W: Gonadotropins are less sensitive than GH; low doses can even cause early puberty.
 Q: When should breast cancer screening start in women who received chest radiotherapy?
 * At age 25 or 8 years after RT, whichever is later
 - At age 50
 - At age 40
 - Only if symptomatic
 - At age 18 regardless of RT
-E: Annual MRI plus mammography is recommended.
-W: 50 is too late.
-W: 40 is too late.
-W: Screening is proactive.
-W: 18 regardless of RT is too early.
+E: After chest irradiation, breast screening with yearly MRI and mammography starts at age 25 or 8 years after radiation, whichever is later.
+W: 50 is the general population age and far too late.
+W: 40 is too late for this group.
+W: Screening is meant to find cancer before symptoms.
+W: Screening at 18 regardless of exposure is too early.
 Q: What is the latency of topoisomerase II inhibitor–related AML?
 * About 1–3 years
 - About 10–20 years
 - Under 1 month
 - About 30 years
 - No latency
-E: Alkylator-related AML occurs later (5–10 years) after an MDS phase.
-W: 10–20 years is too long.
-W: <1 month is too short.
+E: AML after topoisomerase II inhibitors such as etoposide appears after a short latency of about 1–3 years, often with KMT2A (MLL) rearrangement.
+W: 10–20 years is the latency of radiation-induced solid tumours.
+W: Under 1 month is too short.
 W: 30 years is too long.
 W: There is a latency.
 Q: Which antiemetic class is added to a 5-HT₃ antagonist and dexamethasone for highly emetogenic chemotherapy?
@@ -308,11 +308,11 @@ Q: Which antiemetic class is added to a 5-HT₃ antagonist and dexamethasone for
 - Proton pump inhibitor
 - Benzodiazepine only
 - Cannabinoid as first line
-E: Aprepitant raises dexamethasone levels via CYP3A4 inhibition.
-W: Antihistamine alone is inadequate.
+E: For highly emetogenic chemotherapy, an NK1 receptor antagonist such as aprepitant is added to a 5-HT3 antagonist and dexamethasone.
+W: Antihistamines alone are inadequate.
 W: PPIs are not antiemetics.
-W: Benzodiazepines alone are adjuncts.
-W: Cannabinoids are not first line.
+W: Benzodiazepines are adjuncts for anticipatory nausea.
+W: Cannabinoids are second-line for refractory nausea.
 
 
 Q: Which signs suggest rhino-orbito-cerebral mucormycosis?
@@ -321,10 +321,10 @@ Q: Which signs suggest rhino-orbito-cerebral mucormycosis?
 - Hepatosplenic micro-abscesses
 - Oral thrush
 - Isolated sinus fluid level without necrosis
-E: It needs urgent surgical debridement plus amphotericin. Voriconazole has no activity against Mucorales.
-W: Maculopapular rash is not typical.
-W: Hepatosplenic abscesses suggest Candida.
-W: Thrush is Candida.
+E: Rhino-orbito-cerebral mucormycosis shows black nasal eschar, swelling around the eye and perforation of the palate, from tissue necrosis.
+W: A maculopapular rash is not a feature.
+W: Hepatosplenic micro-abscesses suggest chronic disseminated candidiasis.
+W: Oral thrush is Candida.
 W: A sinus fluid level without necrosis is non-specific.
 Q: Which fungal biomarker can be measured in serum, urine or BAL to detect aspergillosis?
 * Galactomannan
@@ -332,11 +332,11 @@ Q: Which fungal biomarker can be measured in serum, urine or BAL to detect asper
 - Cryptococcal antigen
 - Candida mannan
 - Histoplasma antigen
-E: Use galactomannan serially with imaging because false positives occur. β-D-glucan and PCR add sensitivity.
-W: β-D-glucan is not mainly CSF.
-W: CrAg is cryptococcal.
-W: Mannan is Candida.
-W: Histoplasma antigen is histoplasmosis.
+E: Galactomannan can be measured in serum, urine or bronchoalveolar lavage to detect aspergillosis.
+W: β-D-glucan is a broad fungal marker measured mainly in serum.
+W: Cryptococcal antigen detects Cryptococcus.
+W: Candida mannan detects Candida.
+W: Histoplasma antigen detects histoplasmosis.
 
 
 Q: Stenotrophomonas maltophilia is intrinsically resistant to:
@@ -345,11 +345,11 @@ Q: Stenotrophomonas maltophilia is intrinsically resistant to:
 - Levofloxacin
 - Minocycline
 - Cefiderocol
-E: Co-trimoxazole is first choice.
-W: Co-trimoxazole is first choice.
+E: Stenotrophomonas maltophilia carries a metallo-β-lactamase that makes it intrinsically resistant to carbapenems.
+W: Co-trimoxazole is the first choice for Stenotrophomonas.
 W: Levofloxacin is an alternative.
 W: Minocycline is an alternative.
-W: Cefiderocol has activity.
+W: Cefiderocol is active against it.
 
 @T liver-deep | Hepatic tumors | Hepatoblastoma and HCC high-yield: PRETEXT, risk groups, transplant and otoprotection | easy | Lanzkowsky ch. 29
 R: Hepatoblastoma affects infants and toddlers, especially those born very preterm or with Beckwith–Wiedemann syndrome or FAP, and almost always raises AFP. PRETEXT groups (I–IV) count the liver sections involved, and annotation factors (V, P, E, M, F, R, C, N) flag high-risk features. Cisplatin-based neoadjuvant chemotherapy followed by complete resection — or transplantation for unresectable disease — cures most children; sodium thiosulfate protects hearing. HCC occurs in older children, often with underlying liver disease, and needs complete resection; fibrolamellar carcinoma has a DNAJB1–PRKACA fusion and normal AFP.
@@ -361,76 +361,76 @@ Q: What is the commonest malignant liver tumour in children?
 - Angiosarcoma
 - Undifferentiated embryonal sarcoma
 - Fibrolamellar carcinoma
-E: It occurs mostly under 3 years of age.
-W: HCC is less common in young children.
-W: Angiosarcoma is rare.
-W: UESL is less common.
-W: Fibrolamellar is rare.
+E: Hepatoblastoma is the commonest malignant liver tumour in children, usually under 3 years old, with a raised AFP.
+W: HCC is the second commonest and mostly affects adolescents.
+W: Angiosarcoma of the liver is rare in children.
+W: Undifferentiated embryonal sarcoma is less common and affects children aged 6–10.
+W: Fibrolamellar carcinoma is a rare HCC variant in adolescents and young adults.
 Q: Which perinatal factor strongly increases hepatoblastoma risk?
 * Very low birth weight/extreme prematurity
 - Post-term delivery
 - Macrosomia alone
 - Maternal diabetes only
 - Breastfeeding
-E: Incidence has risen with survival of very preterm infants.
-W: Post-term is not a risk.
-W: Macrosomia alone is not.
-W: Maternal diabetes alone is not.
-W: Breastfeeding is not.
+E: Very low birth weight and extreme prematurity strongly raise hepatoblastoma risk.
+W: Post-term delivery is not a risk factor.
+W: Macrosomia alone is not a risk factor, though Beckwith–Wiedemann overgrowth is.
+W: Maternal diabetes alone is not a recognised risk factor.
+W: Breastfeeding is not a risk factor.
 Q: How many contiguous liver sections are free of tumour in PRETEXT II?
 * Two
 - Three
 - One
 - None
 - Four
-E: PRETEXT I has three free sections; IV has none.
-W: Three free sections is PRETEXT I.
+E: In PRETEXT II, two contiguous liver sections are free of tumour.
+W: Three free contiguous sections is PRETEXT I.
 W: One free section is PRETEXT III.
-W: None free is PRETEXT IV.
-W: Four free means no tumour.
+W: No free section is PRETEXT IV.
+W: Four free sections means no tumour.
 Q: What does the PRETEXT annotation "V" denote?
 * Involvement of the hepatic veins/IVC
 - Portal vein involvement
 - Extrahepatic spread
 - Metastases
 - Tumour rupture
-E: P = portal vein, E = extrahepatic, M = metastases, F = multifocal, R = rupture.
-W: Portal vein is P.
-W: Extrahepatic spread is E.
-W: Metastases are M.
-W: Rupture is R.
+E: The PRETEXT annotation V means involvement of the hepatic veins or the IVC.
+W: P marks portal vein involvement.
+W: E marks spread outside the liver.
+W: M marks distant metastases.
+W: R marks tumour rupture.
 Q: What is the treatment for unresectable PRETEXT IV hepatoblastoma without metastases after chemotherapy?
 * Primary liver transplantation
 - Radiotherapy alone
 - Palliative care only
 - Sorafenib alone
 - Observation
-E: Transplant achieves around 80% survival.
-W: RT alone does not cure.
-W: Palliation is not appropriate.
-W: Sorafenib is not effective.
-W: Observation is not appropriate.
+E: PRETEXT IV hepatoblastoma that stays unresectable after chemotherapy, with no remaining metastases, is treated with primary liver transplantation.
+W: Radiotherapy alone does not cure hepatoblastoma, and the liver tolerates radiation poorly.
+W: Palliation is not appropriate when transplant offers about 80% survival.
+W: Sorafenib is used in HCC and has no proven role in hepatoblastoma.
+W: Observation would let the tumour progress.
 Q: Which chemotherapy is used for standard-risk hepatoblastoma in SIOPEL-6?
 * Cisplatin monotherapy with sodium thiosulfate otoprotection
 - Doxorubicin alone
 - VAC
 - Irinotecan
 - Carboplatin and vincristine
-E: Sodium thiosulfate roughly halved hearing loss without compromising survival.
-W: Doxorubicin alone is not standard.
-W: VAC is RMS therapy.
-W: Irinotecan is not first line.
-W: Carboplatin/VCR is LGG therapy.
+E: SIOPEL-6 treated standard-risk hepatoblastoma with cisplatin alone and showed that sodium thiosulfate reduces hearing loss without lowering survival.
+W: Doxorubicin alone is not standard; it is added in high-risk regimens.
+W: VAC is a rhabdomyosarcoma regimen.
+W: Irinotecan is not first line in hepatoblastoma.
+W: Carboplatin and vincristine is a low-grade glioma regimen.
 Q: Which laboratory finding is typical of hepatoblastoma besides raised AFP?
 * Thrombocytosis
 - Thrombocytopenia
 - Eosinopenia
 - Hypercalcaemia always
 - Low ferritin
-E: Tumour-derived thrombopoietin and IL-6 drive platelet counts up.
-W: Thrombocytopenia is not typical.
-W: Eosinopenia is not typical.
-W: Hypercalcaemia is not always present.
+E: Besides a raised AFP, hepatoblastoma often causes thrombocytosis, driven by thrombopoietin and IL-6 from the tumour.
+W: Low platelets are not typical; they suggest marrow disease or Kasabach–Merritt.
+W: Eosinopenia is not a feature.
+W: Hypercalcaemia is rare.
 W: Ferritin is not low.
 Q: Which fusion defines fibrolamellar carcinoma?
 * DNAJB1–PRKACA
@@ -438,41 +438,41 @@ Q: Which fusion defines fibrolamellar carcinoma?
 - ETV6–NTRK3
 - EWSR1–FLI1
 - PAX3–FOXO1
-E: It affects adolescents without cirrhosis and has normal AFP.
-W: CTNNB1 is hepatoblastoma.
-W: ETV6–NTRK3 is infantile fibrosarcoma.
-W: EWSR1–FLI1 is Ewing.
-W: PAX3–FOXO1 is RMS.
+E: Fibrolamellar carcinoma is defined by the DNAJB1–PRKACA fusion, from a deletion on chromosome 19.
+W: CTNNB1 mutations are typical of hepatoblastoma.
+W: ETV6–NTRK3 defines infantile fibrosarcoma and secretory breast cancer.
+W: EWSR1–FLI1 defines Ewing sarcoma.
+W: PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
 Q: Which metabolic disease predisposes to pediatric HCC?
 * Tyrosinaemia type 1
 - Phenylketonuria
 - Gaucher disease
 - Galactosaemia only in adults
 - Cystic fibrosis
-E: Nitisinone reduces the risk; PFIC and glycogen storage disease also predispose.
-W: PKU is not linked.
-W: Gaucher is not linked.
-W: Galactosaemia is not linked.
-W: CF is not linked.
+E: Tyrosinaemia type 1 carries a high risk of childhood HCC, reduced by nitisinone and liver transplant.
+W: PKU is not linked to liver cancer.
+W: Gaucher disease is not a classic HCC risk.
+W: Galactosaemia is not a recognised HCC risk.
+W: Cystic fibrosis causes liver disease but is not a classic HCC risk.
 Q: Which liver tumour is cystic on imaging, arises at 6–10 years and has normal AFP?
 * Undifferentiated embryonal sarcoma of the liver
 - Hepatoblastoma
 - Fibrolamellar carcinoma
 - Infantile haemangioma
 - Focal nodular hyperplasia
-E: It can arise from mesenchymal hamartoma.
-W: Hepatoblastoma is solid with high AFP.
-W: Fibrolamellar is in adolescents.
-W: Haemangioma is in infants.
-W: FNH is benign with a central scar.
+E: Undifferentiated embryonal sarcoma of the liver appears at 6–10 years, looks cystic on imaging despite being solid, and has a normal AFP.
+W: Hepatoblastoma is solid, appears under 3 years and has a high AFP.
+W: Fibrolamellar carcinoma affects adolescents and has a normal AFP, but is solid with a central scar.
+W: Infantile haemangioma appears in the first months of life.
+W: Focal nodular hyperplasia is a benign solid lesion with a central scar.
 Q: Which mutation is present in about 80% of hepatoblastomas?
 * CTNNB1 (β-catenin)
 - TP53
 - KRAS
 - BRAF
 - MYCN
-E: Wnt pathway activation is the central event, also seen with APC in FAP.
-W: TP53 is not typical.
-W: KRAS is not typical.
-W: BRAF is not typical.
-W: MYCN is not typical.
+E: About 80% of hepatoblastomas carry CTNNB1 (β-catenin) mutations, activating the Wnt pathway.
+W: TP53 mutations are not typical of hepatoblastoma.
+W: KRAS mutations are not typical.
+W: BRAF mutations are typical of low-grade glioma and LCH.
+W: MYCN amplification is typical of neuroblastoma.

@@ -1,0 +1,209 @@
+@W 63947d4eb8
+E: Rasburicase produces hydrogen peroxide as it breaks down uric acid, which can cause severe haemolysis and methaemoglobinaemia in G6PD deficiency, so G6PD status is checked first.
+- TPMT activity is checked before 6-mercaptopurine or thioguanine, to avoid severe myelosuppression.
+- DPD activity is checked before 5-FU or capecitabine, to avoid fatal toxicity.
+- Ferritin reflects iron stores or inflammation and has no bearing on rasburicase safety.
+- The Coombs test detects antibody-mediated haemolysis, not the oxidant haemolysis of G6PD deficiency.
+
+@W 44bb22b2df
+E: Rasburicase, a recombinant urate oxidase, breaks down uric acid already present to allantoin; allopurinol only blocks new uric acid formation.
+- Allopurinol is the xanthine oxidase inhibitor; rasburicase acts one step later, on uric acid itself.
+- Rasburicase has no effect on potassium; hyperkalaemia needs its own treatment.
+- Rasburicase does not change urine pH; urine alkalinisation is a separate, now abandoned, measure.
+- Rasburicase is a protein given intravenously; allopurinol is the oral drug.
+
+@W 2ed2beb3f5
+E: Alkaline urine makes xanthine and calcium phosphate less soluble, so alkalinisation can cause renal precipitation; with rasburicase, it is no longer needed.
+- Alkalinisation does not raise potassium; potassium comes from lysed cells.
+- Alkalinisation was intended to keep uric acid soluble; it does not raise uric acid.
+- It is not recommended at any age, because the precipitation risk applies to children too.
+- Interference with the uric acid assay is a sample-handling issue for rasburicase, not the reason to stop alkalinising.
+
+@W 11b65c1590
+E: Asymptomatic hypocalcaemia in TLS is left alone, because giving calcium with high phosphate drives calcium phosphate deposition in the kidneys and tissues; calcium is given only for symptoms such as tetany or arrhythmia.
+- Aggressive calcium infusion raises the calcium–phosphate product and risks renal and tissue precipitation.
+- Vitamin D increases gut phosphate absorption and worsens hyperphosphataemia.
+- Bicarbonate lowers ionised calcium further and promotes calcium phosphate precipitation.
+- Magnesium corrects hypomagnesaemia but does not address the calcium–phosphate problem.
+
+@W 4b2e25b954
+E: In hyperleukocytosis, red cells add to blood viscosity and worsen leukostasis, so transfusion is avoided unless the child is unstable, then given slowly in small aliquots of about 5 mL/kg.
+- Transfusing rapidly to Hb 12 sharply raises viscosity and can precipitate stroke or respiratory failure.
+- Whole blood adds both volume and cells, worsening viscosity and fluid overload.
+- Large-volume transfusion before cytoreduction is exactly when leukostasis risk is highest.
+- Small aliquots are allowed when anaemia causes instability; transfusion is not absolutely forbidden.
+
+@W 19bfe6cc13
+E: In asymptomatic AML, leukapheresis is considered when the WBC exceeds 200,000/μL; symptomatic leukostasis lowers the threshold.
+- 50,000/μL is below the definition of hyperleukocytosis.
+- 100,000/μL defines hyperleukocytosis, but not the threshold for leukapheresis in asymptomatic AML.
+- 300,000/μL is closer to the threshold quoted for asymptomatic ALL, where blasts are smaller.
+- 500,000/μL is far above the usual threshold; waiting that long risks leukostasis.
+
+@W 8458ca5703
+E: Burkitt lymphoma, with its very high proliferation rate and bulky disease, carries the highest risk of spontaneous TLS.
+- Hodgkin lymphoma grows slowly and rarely causes TLS.
+- Follicular lymphoma is an indolent lymphoma, rare in children, with little TLS risk.
+- MALT lymphoma is indolent and does not cause spontaneous TLS.
+- ALCL rarely causes spontaneous TLS despite being aggressive.
+
+@W 3f1296cf7e
+E: Oral phosphate binders block gut absorption of phosphate but do little to lower the serum phosphate released from lysed cells.
+- They act slowly and modestly; dialysis is needed for rapid lowering.
+- They do not correct hypocalcaemia; lowering phosphate may help calcium indirectly.
+- Dialysis is needed for severe hyperphosphataemia; binders cannot replace it.
+- Binders do not raise serum calcium; calcium-based binders add little absorbed calcium.
+
+@W 96eb1529d8
+E: Hyperkalaemia above 6 mEq/L that persists despite treatment, with QRS widening or arrhythmia, calls for urgent dialysis.
+- A potassium of 5.0 with a normal ECG needs monitoring and hydration, not dialysis.
+- A potassium of 4.5 is normal.
+- Hypokalaemia is not a feature of TLS.
+- A potassium of 5.5 that responds to insulin and glucose is managed medically.
+
+@W f3f98469e6
+E: Clinical TLS is laboratory TLS plus renal injury (creatinine at least 1.5 times the upper limit of normal), arrhythmia or sudden death, or a seizure (Cairo–Bishop).
+- Fever suggests infection and is not a TLS criterion.
+- Rash is not a TLS criterion.
+- Hypoglycaemia is not a TLS criterion.
+- Hypernatraemia is not a TLS criterion; the electrolytes involved are potassium, phosphate and calcium.
+
+@W af3ce3286d
+E: Lymphoblasts contain about 4 times more phosphate than normal lymphocytes, so their lysis releases a large phosphate load.
+- Bone resorption drives hypercalcaemia of malignancy, not TLS hyperphosphataemia.
+- Diet contributes negligibly compared with the cellular load.
+- Renal phosphate wasting would lower serum phosphate; in TLS, kidney failure raises it.
+- Hyperparathyroidism is not involved; parathyroid hormone falls as phosphate rises.
+
+@W 467ff50fb3
+E: Rasburicase oxidises uric acid to allantoin, which is 5–10 times more soluble and easily excreted.
+- Xanthine is a precursor of uric acid; it accumulates with allopurinol.
+- Hypoxanthine is an earlier precursor in purine breakdown.
+- Urea comes from protein catabolism through the urea cycle.
+- Creatinine comes from muscle creatine.
+
+@W c2a35c53d7
+E: By blocking xanthine oxidase, allopurinol lets xanthine accumulate, and xanthine is poorly soluble, so it can precipitate in the kidneys.
+- Allopurinol lowers new uric acid production; it does not raise uric acid.
+- Hypocalcaemia in TLS comes from calcium phosphate precipitation, not allopurinol.
+- Hyperkalaemia comes from cell lysis, not allopurinol.
+- TLS causes hyperphosphataemia, and allopurinol does not change that.
+
+@W 70b10560ff
+E: Spontaneous TLS before treatment is typical of tumours with high turnover and bulk, such as Burkitt lymphoma and T-ALL with a large mediastinal mass.
+- Low-grade glioma grows slowly and does not lyse spontaneously.
+- Stage I Wilms tumour is small and localised, with no TLS risk.
+- Retinoblastoma is a small ocular tumour that does not cause TLS.
+- Stage IA Hodgkin lymphoma is limited and slow-growing.
+
+@W 0d3c1522e8
+E: Peaked T waves, a wide QRS or arrhythmia in hyperkalaemia call for IV calcium to stabilise the heart muscle.
+- U waves are a sign of hypokalaemia.
+- Delta waves are a sign of pre-excitation (WPW).
+- Isolated ST elevation in V1 suggests a Brugada pattern, not hyperkalaemia.
+- A long PR interval with normal potassium is not a reason for calcium.
+
+@W defad5f75b
+E: A tracheal cross-sectional area under 50% of predicted marks high anaesthetic risk, because general anaesthesia can cause complete airway collapse.
+- Pleural effusion adds risk but on its own is not the main predictor.
+- Mass size predicts risk less well than how much the airway is narrowed.
+- LDH reflects tumour burden, not airway compromise.
+- A mild cough is common and does not mark high risk; orthopnoea and stridor do.
+
+@W e97c6f15a7
+E: When a child is too unstable for any procedure, empirical high-dose steroids (and sometimes low-dose radiation) shrink the mass, with biopsy as soon as it is safe.
+- General anaesthesia for thoracotomy can cause fatal airway or cardiovascular collapse.
+- Observing a compressing mass risks sudden death.
+- Antibiotics do nothing for a lymphoma or leukaemia.
+- Full-dose chemotherapy without a diagnosis is avoided; steroids act as the bridge.
+
+@W 1076763f8b
+E: Typhlitis (neutropenic enterocolitis) classically involves the caecum, which has poor blood supply and distends easily.
+- The duodenum is not the typical site.
+- The sigmoid colon is not the typical site.
+- The rectum is not the typical site.
+- The jejunum is not the typical site.
+
+@W 70ab6f2c83
+E: Acrolein, a metabolite of cyclophosphamide and ifosfamide, damages the bladder lining and causes haemorrhagic cystitis.
+- Chloroacetaldehyde causes ifosfamide encephalopathy and kidney tubule damage.
+- Phosphoramide mustard is the active alkylating agent that kills tumour cells.
+- 4-hydroxycyclophosphamide is the intermediate that splits into phosphoramide mustard and acrolein.
+- Carboxyphosphamide is an inactive breakdown product.
+
+@W c8809d06e6
+E: PRES presents with hypertension, seizures, headache or visual change, and posterior white matter oedema on MRI, often with calcineurin inhibitors or steroids.
+- PRES is linked to hypertension, not hypotension.
+- Cerebellar haemorrhage is a bleed, not reversible oedema.
+- Meningeal enhancement suggests infection or leptomeningeal disease.
+- Spinal cord infarction is a separate vascular event.
+
+@W d5669885b6
+E: Suspected spinal cord compression is treated at once with dexamethasone, followed by urgent MRI of the spine.
+- Lumbar puncture below a block can worsen compression and is not the first step.
+- Plain X-rays miss most epidural disease.
+- Waiting for deficits worsens outcome, since function lost is often not regained.
+- Surgery needs imaging first to define the level and extent.
+
+@W afa013140c
+E: Children's trachea and main bronchi are softer and narrower, so they compress more easily under a mediastinal mass.
+- The SVC wall is not thicker in children.
+- Mediastinal tumours occur in adults too; that is not the reason.
+- Children do not have more collateral veins.
+- The thymus does not protect the airway; an enlarged thymus or a mass can compress it.
+
+@W fb165074f4
+E: Superior mediastinal syndrome is SVC syndrome together with compression of the trachea.
+- Tamponade is a separate emergency.
+- Effusion and ascites are not part of the definition.
+- Spinal cord compression is a separate emergency.
+- Pulmonary embolism is a separate emergency.
+
+@W 40251daef2
+E: In children, SVC syndrome is most often caused by non-Hodgkin lymphoma (lymphoblastic) or T-ALL with an anterior mediastinal mass.
+- Wilms tumour is abdominal; spread through the IVC does not cause SVC syndrome.
+- Neuroblastoma in the chest is usually posterior mediastinal.
+- Hepatoblastoma is a liver tumour.
+- Retinoblastoma is an eye tumour.
+
+@W 4a6a4ee6fe
+E: A child with an anterior mediastinal mass is kept upright or on the side, since lying flat can collapse the airway.
+- Lying flat lets the mass fall onto the airway.
+- Head-down tilt worsens compression.
+- Prone positioning is not standard, though some children prefer it.
+- Position matters greatly in these children.
+
+@W 0326e5f59b
+E: Before steroids, the team takes any sample that can be obtained safely, such as blood, effusion, marrow or a peripheral node, since steroids can blur the diagnosis.
+- PET is not needed before starting treatment.
+- Biopsy under general anaesthesia is dangerous with a compressed airway.
+- Cranial MRI does not help diagnose a mediastinal mass.
+- A bone scan does not help diagnose a mediastinal mass.
+
+@W 4f0a195060
+E: Tamponade presents with tachycardia, pulsus paradoxus, muffled heart sounds and a raised JVP.
+- Bradycardia and hypertension are not features; tamponade causes tachycardia and hypotension.
+- Wheeze is not a feature of tamponade.
+- Fever and rash suggest infection or a drug reaction.
+- Haematuria comes from the urinary tract.
+
+@W 446fef134f
+E: Catheter-related SVC thrombosis is treated with anticoagulation, usually low-molecular-weight heparin, and the catheter is removed if it no longer works.
+- Antibiotics treat line infection, not the clot.
+- Radiotherapy treats tumour compression, not a clot.
+- Steroids shrink lymphoid tumours but do not treat a clot.
+- A symptomatic clot needs treatment.
+
+@W 649d5cf160
+E: Mesna binds acrolein in the bladder, and hyperhydration with frequent voiding dilutes and clears it, preventing haemorrhagic cystitis.
+- Allopurinol prevents uric acid build-up in TLS.
+- Leucovorin rescues normal cells from high-dose methotrexate.
+- Dexrazoxane protects the heart from anthracyclines.
+- Amifostine protects against cisplatin and radiation toxicity.
+
+@W b0bc27b4a4
+E: Hypercalcaemia of malignancy is treated first with saline hydration, then bisphosphonates or calcitonin, along with treating the tumour.
+- Calcium supplements make hypercalcaemia worse.
+- Thiazides reduce calcium excretion and raise serum calcium; loop diuretics are used after hydration.
+- Vitamin D increases calcium absorption.
+- Fluid restriction worsens dehydration, and these children are already dehydrated.
