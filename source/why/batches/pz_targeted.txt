@@ -1,0 +1,48 @@
+@W 4cd48ca655
+E: The FDA approval of imatinib for CML in 2001 is taken as the start of modern molecularly targeted cancer therapy. ATRA had shown the idea earlier, but imatinib began the era of precision oncology.
+- ATRA for APL (late 1980s) is differentiation therapy that targets PML-RARA indirectly; it showed the idea but is not the milestone cited.
+- Rituximab (1997) is an anti-CD20 antibody for B-cell lymphoma, not the milestone cited.
+- Trastuzumab (1998) is an anti-HER2 antibody for adult breast cancer, not the milestone cited.
+- Larotrectinib (2018) came much later and was the first tumour-agnostic approval in children.
+
+@W 24dbaade8b
+E: In 2018, larotrectinib received tumour-agnostic approval for solid tumours with NTRK gene fusions in adults and children. Entrectinib followed in 2019 for patients aged 12 and over.
+- ALK-positive ALCL is treated with ALK inhibitors such as crizotinib.
+- BRAF V600E glioma is treated with BRAF inhibitors such as dabrafenib, with trametinib.
+- Ph+ ALL is treated with BCR-ABL1 inhibitors such as imatinib or dasatinib.
+- RET-mutant thyroid cancer is treated with RET inhibitors such as selpercatinib.
+
+@W 25360daa50
+E: Tazemetostat exploits a synthetic-lethal link in rhabdoid tumours: SMARCB1 (SWI/SNF) loss makes the cells depend on EZH2 (PRC2). EZH2 inhibition lowers H3K27 trimethylation and shrinks xenografts.
+- BRCA loss with PARP inhibition is the synthetic-lethal pair used in BRCA-mutant breast and ovarian cancer.
+- MYCN amplification with Aurora kinase A inhibition (alisertib) is the pair explored in neuroblastoma.
+- TP53 loss does not pair with MDM2 inhibition; MDM2 inhibitors need wild-type TP53.
+- ATRX loss leads to alternative lengthening of telomeres, which does not use telomerase.
+
+@W 3c73224ee5
+E: Pediatric MATCH sequences the tumour, and an actionable alteration directs the patient to a matched phase 2 arm. Only a minority of childhood cancers carry such alterations.
+- Assignment is by the tumour's alteration, not random.
+- It is not based on histology; that is the point of the design.
+- Germline findings are reported, but assignment depends on tumour sequencing.
+- Tumour sequencing is required; assignment is not by physician choice.
+
+@W 5a6462fef7
+E: In tuberous sclerosis, everolimus is approved for subependymal giant cell astrocytoma, and also for TSC-related seizures and renal angiomyolipoma. mTOR inhibition targets the loss of TSC1 or TSC2.
+- Medulloblastoma is not a tuberous sclerosis tumour; its syndromes are Gorlin, FAP and Li–Fraumeni.
+- Optic pathway glioma is linked to NF1 and is treated with chemotherapy or MEK inhibitors.
+- Ependymoma is linked to NF2 (spinal ependymoma), not tuberous sclerosis.
+- Choroid plexus carcinoma is linked to germline TP53 (Li–Fraumeni syndrome).
+
+@W cf22fc9940
+E: Childhood cancers have fewer actionable alterations because they develop over a shorter time and gather fewer mutations. This low mutation burden limits single-agent targeted therapy.
+- Most are not germline; about 8–10% of children with cancer carry a germline predisposition.
+- Sequencing is as accurate in children as in adults.
+- They do have oncogenes, often activated by fusions such as BCR-ABL1 or ETV6-NTRK3.
+- Children do not have more DNA repair; the short time to develop is the reason.
+
+@W 7aef34fe81
+E: ALK fusions are validated targets in anaplastic large cell lymphoma (NPM1-ALK) and inflammatory myofibroblastic tumour. ALK is also targetable in neuroblastoma, but through point mutations rather than fusions.
+- Neuroblastoma has ALK point mutations or amplification, not fusions, and Wilms tumour is not ALK-driven.
+- Ewing sarcoma is driven by EWSR1-FLI1, and osteosarcoma by complex copy-number changes, not ALK.
+- Medulloblastoma and ATRT are not ALK-driven; ATRT is driven by SMARCB1 loss.
+- Hepatoblastoma is driven by CTNNB1, and HCC is not ALK-driven.

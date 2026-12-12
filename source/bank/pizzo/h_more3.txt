@@ -13,55 +13,55 @@ Q: What is the median age at diagnosis of paediatric hepatocellular carcinoma?
 - 3 years
 - 6 years
 - 18 years
-E: HB occurs mostly <3 y; HCC is the second commonest paediatric liver malignancy.
-W: 1 year is hepatoblastoma age.
-W: 3 years is hepatoblastoma age.
-W: 6 years is too young.
-W: 18 years is too old.
+E: The median age at diagnosis of paediatric hepatocellular carcinoma is about 12 years. Hepatoblastoma, the commonest primary liver cancer of childhood, occurs mostly before age 3.
+W: 1 year is a typical age for hepatoblastoma.
+W: 3 years is the upper end of the usual hepatoblastoma age range.
+W: 6 years is too young; HCC is mainly a disease of older children and adolescents.
+W: 18 years is too old for the median, though fibrolamellar HCC is common in adolescents and young adults.
 Q: Which benign liver lesion shows a central stellate scar on imaging?
 * Focal nodular hyperplasia
 - Mesenchymal hamartoma
 - Infantile hepatic haemangioma
 - Hepatic adenoma
 - Regenerative nodule
-E: Mesenchymal hamartoma is multicystic with septa; haemangioma shows peripheral enhancement.
-W: Mesenchymal hamartoma is cystic.
-W: IHH is vascular.
-W: Adenoma lacks a scar.
-W: Regenerative nodules lack a scar.
+E: Focal nodular hyperplasia shows a central stellate scar on imaging.
+W: Mesenchymal hamartoma is a multicystic mass with septa in young children.
+W: Infantile hepatic haemangioma enhances from the periphery inwards and may raise AFP slightly.
+W: Hepatic adenoma has no central scar; it is linked to glycogen storage disease, anabolic steroids and the contraceptive pill.
+W: Regenerative nodules occur in cirrhosis and have no central scar.
 Q: A liver mass with normal AFP in a toddler raises particular concern for:
 * Rhabdoid tumour (among others: fibrolamellar HCC, sarcoma, metastasis, benign lesions)
 - Typical hepatoblastoma
 - Yolk sac tumour
 - Transitional liver cell tumour
 - Tyrosinaemia-related HCC
-E: Normal AFP shifts the differential away from typical HB.
-W: Hepatoblastoma has high AFP.
-W: YST has high AFP.
-W: TLCT has high AFP.
-W: Tyrosinaemia HCC has high AFP.
+E: A liver mass with a normal AFP in a toddler raises concern for rhabdoid tumour, as well as fibrolamellar HCC, sarcoma, metastasis or a benign lesion. A normal AFP moves the differential away from typical hepatoblastoma.
+W: Typical hepatoblastoma has a high AFP; a low AFP hepatoblastoma (under 100 ng/mL) is the rare small cell undifferentiated type with a poor outcome.
+W: Yolk sac tumour has a high AFP.
+W: Transitional liver cell tumour, between hepatoblastoma and HCC in older children, has a high AFP.
+W: HCC in tyrosinaemia has a high AFP; AFP is monitored to detect it.
 Q: Which benign lesions can modestly raise AFP?
 * Mesenchymal hamartoma and infantile haemangioma
 - Focal nodular hyperplasia only
 - Simple hepatic cyst
 - Hepatic adenoma in adults
 - Haemangioendothelioma never
-E: Levels are usually lower than in hepatoblastoma.
-W: FNH does not raise AFP.
-W: Cysts do not.
-W: Adult adenoma does not.
-W: Haemangioendothelioma can.
+E: Mesenchymal hamartoma and infantile haemangioma can raise AFP modestly, usually far less than hepatoblastoma.
+W: Focal nodular hyperplasia does not raise AFP.
+W: A simple hepatic cyst does not raise AFP.
+W: Hepatic adenoma in adults does not raise AFP.
+W: Haemangioendothelioma (infantile haemangioma) can raise AFP, so "never" is wrong.
 Q: The most "common" malignant liver lesion in children overall is:
 * Metastatic disease (e.g., neuroblastoma, Wilms)
 - Hepatoblastoma
 - HCC
 - UESL
 - Angiosarcoma
-E: Pizzo notes metastases outnumber primary liver tumours.
-W: Hepatoblastoma is the commonest primary.
-W: HCC is less common.
-W: UESL is less common.
-W: Angiosarcoma is rare.
+E: Overall, metastatic disease, from tumours such as neuroblastoma and Wilms tumour, is the most common malignant liver lesion in children. Pizzo notes that metastases outnumber primary liver tumours.
+W: Hepatoblastoma is the most common primary liver cancer, not the most common malignant liver lesion overall.
+W: HCC is the second most common primary liver cancer in children.
+W: Undifferentiated embryonal sarcoma of the liver is a rarer primary tumour of older children.
+W: Angiosarcoma is very rare and linked to vinyl chloride in adults and to transformation of haemangioma in children.
 
 @T h-embryonal | Central nervous system tumors | Infant medulloblastoma, SHH subtypes and CNS embryonal tumours (Pizzo) | hard | Pizzo ch. 22B
 R: Medulloblastoma >60% of CNS embryonal tumours; remainder ATRT, former sPNETs, ETMR and others. SHH subtypes: SHHα (3–16 y; TP53 mutations, GLI2/MYCN amplification — TP53 adversity confined here), SHHβ (infants; metastases, focal PTEN deletions, amplifications — worse), SHHγ (infants; MBEN histology, quiet genome — better), SHHδ (adults, TERT promoter). Infant SHH also split iSHH-I/iSHH-II (both PTCH1). Up to 35% of MB occur <3 y. Surgery typically the day after high-dose steroids unless obtunded. 23.4 Gy CSI + 54 Gy boost with cisplatin/vincristine/CCNU gave >80% control (pilot and COG). Proton CSI reduces dose to heart, thyroid and GI tract; hippocampal/temporal sparing planned. Infant chemo-only era: Baby POG first showed RT delay; CCG 9921 5-y PFS for MB 32%; young children with M0 desmoplastic/MBEN do well with chemo alone (including IT/IV methotrexate).
@@ -78,66 +78,66 @@ Q: Which SHH medulloblastoma subtype occurs in children 3–16 years and harbour
 - SHHγ
 - SHHδ
 - iSHH-II
-E: The adverse effect of TP53 mutation is largely confined to SHHα.
-W: SHHβ is infant.
-W: SHHγ is infant.
-W: SHHδ is adult.
-W: iSHH-II is infant.
+E: SHHα medulloblastoma occurs in children aged 3–16 and carries TP53 mutations with GLI2 or MYCN amplification. The poor prognosis of TP53 mutation is largely confined to this subtype.
+W: SHHβ occurs in infants and often metastasises, with PTEN deletions.
+W: SHHγ occurs in infants, often with MBEN histology and a quiet genome, and has a good prognosis.
+W: SHHδ occurs in adults and often has TERT promoter mutations.
+W: iSHH-II is an infant SHH subtype in another classification, not the TP53-mutant group of older children.
 Q: Infant SHH medulloblastoma with MBEN histology and a quiet genome most often belongs to:
 * SHHγ
 - SHHα
 - SHHβ
 - SHHδ
 - Group 3
-E: SHHγ carries a better prognosis than SHHβ (metastases, PTEN deletions).
-W: SHHα is older children.
-W: SHHβ is infant with worse prognosis.
-W: SHHδ is adult.
-W: Group 3 is not SHH.
+E: Infant SHH medulloblastoma with MBEN histology and a quiet genome most often belongs to SHHγ, which has a better prognosis than SHHβ.
+W: SHHα occurs in older children, with TP53 mutations and GLI2 or MYCN amplification.
+W: SHHβ occurs in infants but has more metastases and PTEN deletions and a worse prognosis.
+W: SHHδ occurs in adults.
+W: Group 3 is not an SHH subgroup; it is often MYC-amplified, with poor outcome.
 Q: Up to what proportion of medulloblastomas are diagnosed in children younger than 3 years?
 * 35%
 - 5%
 - 15%
 - 60%
 - 80%
-E: Their outcomes are worse partly because RT is delayed or avoided.
-W: 5% underestimates.
-W: 15% underestimates.
-W: 60% overestimates.
-W: 80% overestimates.
+E: Up to 35% of medulloblastomas are diagnosed before age 3. Their outcomes are worse partly because radiotherapy is delayed or avoided.
+W: 5% underestimates it.
+W: 15% underestimates it.
+W: 60% overestimates it.
+W: 80% overestimates it.
 Q: In CCG 9921, 5-year PFS for infants with medulloblastoma treated with chemotherapy (delayed RT) was about:
 * 32%
 - 10%
 - 60%
 - 80%
 - 95%
-E: Desmoplastic/MBEN infants fare much better with chemotherapy-based approaches.
-W: 10% underestimates.
-W: 60% overestimates.
-W: 80% overestimates.
-W: 95% overestimates.
+E: In CCG 9921, infants with medulloblastoma treated with chemotherapy and delayed radiotherapy had a 5-year PFS of about 32%. Infants with desmoplastic or MBEN histology did much better with chemotherapy-based treatment.
+W: 10% underestimates it.
+W: 60% overestimates it for the whole group.
+W: 80% is closer to the outcome of desmoplastic or MBEN infants in later chemotherapy-only trials.
+W: 95% overestimates it.
 Q: Proton craniospinal irradiation, compared with photons, notably reduces dose to:
 * Heart, thyroid and gastrointestinal tract
 - The posterior fossa boost volume
 - The spinal cord itself
 - The cerebellum
 - The hippocampus only
-E: Exit dose is eliminated anterior to the spine.
-W: The boost volume still receives dose.
-W: The cord is the target.
-W: Cerebellum is in field.
-W: Not hippocampus only.
+E: Proton craniospinal irradiation cuts the dose to the heart, thyroid and gastrointestinal tract, because protons stop before leaving the body in front of the spine.
+W: The posterior fossa boost volume is a target and still gets full dose.
+W: The spinal cord and its meninges are the target of craniospinal irradiation.
+W: The cerebellum lies in the treated field.
+W: Sparing the hippocampus is a separate planning aim and not the main benefit named.
 Q: The first prospective study to show chemotherapy could delay radiotherapy in infants with malignant brain tumours was:
 * Baby POG
 - Head Start I
 - HIT-SKK
 - ACNS0331
 - SJMB03
-E: Later trials (CCG 9921, Head Start, HIT-SKK) built on it.
-W: Head Start came later.
-W: HIT-SKK came later.
-W: ACNS0331 is average risk.
-W: SJMB03 is risk-adapted.
+E: Baby POG was the first prospective study to show that chemotherapy could delay radiotherapy in infants with malignant brain tumours. Later trials such as CCG 9921, Head Start and HIT-SKK built on it.
+W: Head Start I came later and used high-dose chemotherapy with stem cell rescue.
+W: HIT-SKK came later and added intraventricular methotrexate.
+W: ACNS0331 studied reduced boost volume and dose in average-risk medulloblastoma in older children.
+W: SJMB03 was a risk-adapted trial in children over 3.
 
 @T h-transfusion | Oncologic emergencies and supportive care | Transfusion support in paediatric oncology (Pizzo) | hard | Pizzo ch. 35
 R: Cancer anaemia: marrow infiltration, chemo/RT suppression, inflammatory cytokines and blunted EPO response, occult bleeding, parvovirus B19 red cell aplasia. Leukoreduction: <5 × 10⁶ leukocytes per RBC unit (AABB); universal in Canada/much of Europe, ~85% of products at US children's hospitals; reduces febrile non-haemolytic reactions and CMV transmission (and HLA alloimmunisation). Irradiation (caesium-137/cobalt-60 gamma or x-ray; minimum 25 Gy/2500 cGy) prevents TA-GVHD by stopping donor T-cell proliferation; many TA-GVHD cases occurred in non-immunocompromised recipients of fresh (<10 days), non-leukoreduced, non-irradiated components. Directed donors: similar infection marker rates when first-time donor status is considered; concern about undisclosed health info; parental donation can sensitise a child who may later need a family HSCT donor. Chronic stable severe thrombocytopenia (MDS, aplastic anaemia, refractoriness) often has little bleeding; delays obtaining HLA-matched platelets in alloimmunised patients were linked to severe haemorrhage.
@@ -154,52 +154,52 @@ Q: The minimum irradiation dose that inactivates T lymphocytes in blood products
 - 5 Gy
 - 10 Gy
 - 50 Gy
-E: Gamma (Cs-137, Co-60) or x-ray sources are used.
-W: 2.5 Gy is too low.
+E: The minimum dose that inactivates T lymphocytes in blood products is 25 Gy (2500 cGy), given with gamma (caesium-137, cobalt-60) or x-ray sources, to prevent transfusion-associated GVHD.
+W: 2.5 Gy is far too low.
 W: 5 Gy is too low.
 W: 10 Gy is too low.
-W: 50 Gy is excessive.
+W: 50 Gy is the upper limit allowed, not the minimum.
 Q: AABB defines leukoreduced red cells as containing fewer than:
 * 5 × 10⁶ leukocytes per unit
 - 5 × 10⁹ leukocytes per unit
 - 1 × 10³ leukocytes per unit
 - 5 × 10⁸ leukocytes per unit
 - No residual leukocytes
-E: Leukoreduction cuts febrile reactions and CMV transmission.
-W: 5 × 10⁹ is too many.
-W: 10³ is stricter than standard.
-W: 5 × 10⁸ is too many.
-W: Some remain.
+E: The AABB defines leukoreduced red cells as having fewer than 5 × 10⁶ leukocytes per unit. Leukoreduction lowers febrile reactions, HLA alloimmunisation and CMV transmission.
+W: 5 × 10⁹ is about the leukocyte content of whole blood before leukoreduction.
+W: 1 × 10³ is far below the standard.
+W: 5 × 10⁸ is about the content of a red cell unit with only the buffy coat removed.
+W: Some leukocytes always remain after filtration.
 Q: Most reported TA-GVHD cases involved which type of component?
 * Fresh (<10 days), non-leukoreduced, non-irradiated cellular products
 - Irradiated platelets
 - Fresh frozen plasma
 - Cryoprecipitate
 - Albumin
-E: Many recipients were not known to be immunocompromised.
-W: Irradiated platelets are safe.
-W: FFP is acellular.
-W: Cryo is acellular.
-W: Albumin is acellular.
+E: Most reported cases of transfusion-associated GVHD involved fresh (under 10 days), non-leukoreduced, non-irradiated cellular products, and many recipients were not known to be immunocompromised.
+W: Irradiated platelets do not cause TA-GVHD, because irradiation stops the lymphocytes dividing.
+W: Fresh frozen plasma has no viable lymphocytes and does not need irradiation.
+W: Cryoprecipitate has no viable lymphocytes and does not need irradiation.
+W: Albumin is a fractionated product with no cells.
 Q: Why should parents be cautious about serving as directed blood donors for a child with cancer?
 * Transfusion can sensitise the child against a relative who may later be the HSCT donor
 - Parental blood carries more infections
 - ABO incompatibility is universal
 - It causes TRALI in all cases
 - It is illegal in the US
-E: Directed donations also risk undisclosed donor health information.
-W: Not more infectious.
-W: ABO is not universal.
-W: TRALI is not universal.
-W: It is not illegal.
+E: Parents should be cautious about being directed donors because transfusion can sensitise the child to a relative who may later be the stem cell donor. If family blood is used, it must be irradiated.
+W: Blood from parents does not carry more infections than volunteer blood, though it is not safer either.
+W: ABO incompatibility between parent and child is not universal.
+W: TRALI is not universal, though antibodies in maternal plasma can cause it.
+W: Directed donation is legal in the US.
 Q: Which virus can cause red cell aplasia in children receiving chemotherapy?
 * Parvovirus B19
 - HHV-6
 - BK virus
 - Adenovirus
 - RSV
-E: Immunocompromised hosts may have persistent B19 infection.
-W: HHV-6 causes encephalitis.
-W: BK causes cystitis.
-W: Adenovirus causes hepatitis/cystitis.
-W: RSV is respiratory.
+E: Parvovirus B19 can cause red cell aplasia in children on chemotherapy, and in immunocompromised hosts the infection can persist. IVIG can help clear it.
+W: HHV-6 causes encephalitis and delayed engraftment after HSCT.
+W: BK virus causes haemorrhagic cystitis and nephropathy after HSCT.
+W: Adenovirus causes hepatitis, pneumonia, gastroenteritis and haemorrhagic cystitis in immunocompromised children.
+W: RSV causes respiratory infection, which can be severe in immunocompromised children.

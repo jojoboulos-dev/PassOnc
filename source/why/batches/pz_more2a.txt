@@ -1,0 +1,125 @@
+@W d4e460e791
+E: Desmoid fibromatosis develops in about 10% of patients with FAP. APC loss stabilises β-catenin; sporadic desmoids instead carry CTNNB1 mutations.
+- 1% underestimates it.
+- 30% overestimates it.
+- 60% overestimates it.
+- 90% is closer to the lifetime colorectal cancer risk in untreated FAP.
+
+@W 44dfec569d
+E: Pizzo cites a lifetime MPNST risk of 6–13% in NF1. Lanzkowsky quotes up to 15%, so both sources agree on roughly one in ten.
+- Under 1% underestimates it; it is closer to the risk in the general population.
+- 25–30% overestimates it.
+- 50% is the chance that a child of a parent with NF1 inherits it.
+- 80% overestimates it.
+
+@W 7fd0a5f24e
+E: In ARST0332, long-term survival for metastatic NRSTS was about 15%. Intermediate-risk patients had about 50%, and low-risk patients did very well.
+- 50% is the survival of the intermediate-risk group.
+- 75% overestimates it.
+- 90% is closer to the outcome of the low-risk group.
+- 2% underestimates it.
+
+@W decc283dc7
+E: In intermediate-risk NRSTS, patients with unresectable tumours mostly die from local tumour progression. Large high-grade tumours that are resected, by contrast, fail mainly with distant metastases.
+- Distant metastases are the main failure in large high-grade tumours that were resected.
+- Treatment toxicity causes fewer deaths.
+- Second malignancies cause fewer deaths in this group.
+- Infection causes fewer deaths.
+
+@W 4dcf123f21
+E: Clear cell sarcoma and epithelioid sarcoma have regional nodal metastasis rates above 15%, so sentinel node biopsy or nodal sampling is recommended. Rhabdomyosarcoma, especially alveolar, also spreads to nodes.
+- Synovial sarcoma and MPNST spread mainly to the lungs and rarely to nodes.
+- Infantile fibrosarcoma and DFSP are locally aggressive and rarely spread to nodes.
+- Liposarcoma and leiomyosarcoma rarely spread to nodes.
+- Alveolar soft part sarcoma spreads to the lungs and brain; desmoid does not metastasise.
+
+@W 2fae3297fc
+E: Soft-tissue sarcoma is graded more reliably on an incisional biopsy than on a needle biopsy, and fresh tissue allows cytogenetic and molecular tests.
+- Fine-needle aspiration gives too little tissue to grade reliably.
+- Imaging can suggest the type but cannot grade the tumour.
+- A frozen section can confirm that the sample has tumour but is limited for grading.
+- No serum markers exist for grading soft-tissue sarcoma.
+
+@W 9cae2c2c8f
+E: In CCSS, survivors had more than a ninefold higher risk of a second sarcoma than the general population. Earlier radiotherapy and high doses of anthracyclines and alkylating agents raised the risk further.
+- The risk is raised, not equal.
+- It is much more than twofold.
+- It is not 100-fold for all survivors.
+- The risk is higher, not lower.
+
+@W e3f7602a96
+E: Central diabetes insipidus is not typical of a benign pituitary adenoma and suggests germinoma, LCH or craniopharyngioma instead.
+- Bitemporal hemianopia is typical of a macroadenoma pressing on the optic chiasm.
+- Delayed puberty is typical, from hypogonadism caused by the adenoma or high prolactin.
+- Headache is typical of an adenoma.
+- Galactorrhoea is typical of a prolactinoma.
+
+@W f2559c0acb
+E: A prolactin over 250 ng/mL makes a prolactinoma highly likely. A level out of keeping with the tumour size raises stalk compression, macroprolactin or the hook effect.
+- 25 ng/mL is about the upper limit of normal.
+- 50 ng/mL is non-specific and can come from stress, drugs or stalk compression.
+- 100 ng/mL is suggestive but not highly specific.
+- 1000 ng/mL is not required; levels this high suggest a large macroprolactinoma.
+
+@W 003f49a56d
+E: Severe primary hypothyroidism can cause pituitary hyperplasia with high prolactin that mimics an adenoma, because excess TRH stimulates thyrotrophs and lactotrophs. Hypothyroidism should always be excluded first.
+- Graves disease suppresses TSH and TRH, so it does not cause this.
+- Addison disease raises ACTH but does not cause pituitary hyperplasia with high prolactin.
+- Diabetes mellitus does not cause pituitary hyperplasia.
+- Turner syndrome causes ovarian failure; it does not cause pituitary hyperplasia with high prolactin.
+
+@W 09a7291a37
+E: Medullary thyroid carcinoma in children is almost always hereditary and driven by RET in MEN2A or MEN2B. The most common MEN2A codon is 634, and MEN2B is M918T.
+- It is usually hereditary in children, unlike in adults.
+- It is not EBV-associated; EBV is linked to nasopharyngeal carcinoma.
+- DICER1 syndrome is linked to multinodular goitre and differentiated thyroid cancer, not medullary carcinoma.
+- Radiation causes papillary thyroid carcinoma, not medullary carcinoma.
+
+@W 017fde6c16
+E: Thyroglobulin antibodies are present in up to 25% of patients and make thyroglobulin levels unreliable, so they are always measured together. Thyroglobulin can be trusted only when antibodies are absent.
+- They do not indicate metastases, though rising titres can suggest persistent disease.
+- They do not predict response to radioiodine.
+- They do not themselves cause hypothyroidism.
+- The tumour markers for medullary carcinoma are calcitonin and CEA.
+
+@W dc3e8babd5
+E: Children with differentiated thyroid cancer have a 10-year survival of almost 100%, even with distant metastases. Micronodular, iodine-avid lung metastases carry the best outlook.
+- About 50% underestimates it.
+- About 70% underestimates it.
+- About 30% underestimates it.
+- About 10% underestimates it; this is closer to the outcome of anaplastic thyroid cancer in adults.
+
+@W fd482fac40
+E: An atypical pituitary adenoma shows extensive p53 staining, a high mitotic index and Ki-67 over 3%. A pituitary tumour with distant metastases is a pituitary carcinoma.
+- Distant metastases define a pituitary carcinoma, not an atypical adenoma.
+- Calcification suggests craniopharyngioma.
+- Prolactin secretion defines a prolactinoma, not an atypical adenoma.
+- Cystic change suggests a Rathke cleft cyst or craniopharyngioma.
+
+@W 18e02b3916
+E: NUT carcinoma is most often defined by BRD4-NUTM1 from t(15;19), in over 75% of cases. Median survival is under a year.
+- BRD3-NUTM1 from t(9;15) is the less common fusion.
+- EWSR1-WT1 defines desmoplastic small round cell tumour.
+- ETV6-NTRK3 defines infantile fibrosarcoma and secretory breast carcinoma.
+- SS18-SSX defines synovial sarcoma.
+
+@W 6f1ec9d7c7
+E: Rare tumours as a group make up about 24% of cancers in people under 20, and about 14% under 15.
+- About 2% underestimates it.
+- About 50% overestimates it.
+- About 10% underestimates it.
+- About 5% underestimates it.
+
+@W e45d10b9cc
+E: In the US, nasopharyngeal carcinoma in children is more common in African-American and Asian children. Endemic areas include Southeast Asia and Alaskan Inuit populations.
+- Hispanic children are not the group at highest risk.
+- White children have a lower rate.
+- Native Hawaiian children are not the only group at higher risk.
+- There is clear ethnic variation.
+
+@W 049160bec3
+E: Nasopharyngeal carcinoma makes up 35–50% of nasopharyngeal cancers in children, though only about 1% of all NPC occurs before age 19.
+- 1% is the share of all NPC that occurs before age 19.
+- 10% underestimates it.
+- 80% overestimates it.
+- 100% is wrong; rhabdomyosarcoma and lymphoma also arise in the nasopharynx.
