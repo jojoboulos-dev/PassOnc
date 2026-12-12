@@ -1459,13 +1459,13 @@ W: Friedreich ataxia comes from a frataxin (FXN) GAA repeat.
 W: Wilson disease comes from ATP7B mutations and copper build-up.
 W: Huntington disease comes from a CAG repeat in HTT.
 W: Adrenoleukodystrophy comes from ABCD1 mutations and very long chain fatty acid build-up.
-Q: Why do porphyrias not cause sideroblastic anaemia?
-* Their enzyme defects are in the cytoplasmic steps of heme synthesis
+Q: Why do the porphyrias with cytosolic enzyme defects (e.g. HMBS, UROD) not cause sideroblastic anaemia?
+* Sideroblastic anaemia arises from defects at the mitochondrial steps of haem synthesis
 - They have no heme synthesis defect
 - They only affect the liver
 - They cause iron deficiency instead
 - They increase ALAS2 activity
-E: Lanzkowsky explains that sideroblastic anaemia comes from defects at mitochondrial steps of haem synthesis, while the porphyrias it lists affect cytoplasmic steps. Note that ferrochelatase, defective in erythropoietic protoporphyria, is itself mitochondrial, yet ring sideroblasts are not typical.
+E: Ring sideroblasts form when haem synthesis fails inside the mitochondrion, as in ALAS2 deficiency, so iron accumulates there. The porphyrias with cytosolic defects (ALAD, HMBS, UROS, UROD) block later cytoplasmic steps and spare that process. CPOX, PPOX and ferrochelatase are themselves mitochondrial, yet ring sideroblasts are still not typical of those porphyrias.
 W: Porphyrias do have haem synthesis defects.
 W: Porphyrias are not liver-only; some are erythropoietic.
 W: Porphyrias do not cause iron deficiency.

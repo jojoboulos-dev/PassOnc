@@ -113,7 +113,15 @@ the 18_all epidemiology block were rewritten (batches pz_more.txt, pz_more2.txt,
 all_epi.txt). `python3 tools/build.py bank /tmp/check.json` reports 3888 questions,
 errs [].
 
-## Flagged for Joseph's review
+## Flagged items — all resolved 12 Dec 2026
+Joseph asked for these to be edited rather than left flagged. What changed:
+- zz_coldrills coldrill-srbct: the "LEMON-W" question (answer "Memory trick") deleted; the mnemonic is still in the Collections text.
+- heme/14_vascular: the two near-duplicate pairs reduced to one question each — the EHE fusion question kept in its singular form (its explanation names both WWTR1-CAMTA1 and YAP1-TFE3), and one KMP triad question kept.
+- heme/04 (was 4b962f7254): stem no longer lists diabetes insipidus and optic atrophy, so it describes TRMA (Rogers, SLC19A2) rather than Wolfram; the explanation now contrasts the two. Key changes, so this question's saved progress resets.
+- heme/06_bmf (was ffc690fe3b): stem now asks about the porphyrias with cytosolic defects specifically, and the keyed answer states that sideroblastic anaemia comes from the mitochondrial steps. The explanation notes that CPOX, PPOX and ferrochelatase are mitochondrial yet still do not give ring sideroblasts. Key changes, so progress resets.
+- pizzo/h_more1 8f0e7e0da3: stem now attributes the 40% figure to Pizzo, so the newer chronic neutrophilic leukaemia data no longer makes the keyed answer ambiguous. Key changes, so progress resets.
+
+## Original flag list (for reference)
 - zz_essaydrills, pineal region and intracranial germ cell essays: two distractors were valid key points for the stem (an NGGCT treatment point under the pineal essay, and a pineal-tumour treatment point under the germ cell essay). Both replaced with choroid plexus key points.
 - zz_coldrills, coldrill-srbct 88db81567b: the "LEMON-W" mnemonic is set as a question whose answer is "Memory trick", and "Memory trick" also appears as a distractor in other SRBCT drills. Left as written; consider dropping the mnemonic from the drill.
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
