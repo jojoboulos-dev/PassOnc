@@ -25,10 +25,10 @@ Q: On the Deauville scale, uptake greater than mediastinal blood pool but less t
 - 4
 - 5
 E: Deauville 3 is uptake above mediastinal blood pool but not above liver; 1 is none, 2 at or below mediastinum, 4 moderately above liver, 5 markedly above liver or new lesions.
-W: Deauville 1 is no uptake at all.
-W: Deauville 2 is uptake at or below the mediastinal blood pool, not above it.
-W: Deauville 4 is uptake moderately above liver, not at or below liver.
-W: Deauville 5 is uptake markedly above liver or new lesions.
+W: A score of 1 means no uptake at all above background.
+W: A score of 2 means uptake at or below the mediastinal blood pool.
+W: A score of 4 means uptake moderately above the liver.
+W: A score of 5 means uptake markedly above the liver, or any new lesion.
 Q: Which serum chemokine correlates with HL disease bulk and declines with response?
 * TARC (CCL17)
 - IL-6
@@ -79,10 +79,10 @@ Q: Which EBV latency pattern, expressing only EBNA-1 and EBERs, is seen in Burki
 - Type IV
 - Lytic
 E: Type II (EBNA-1, LMP-1/2, EBERs) is seen in Hodgkin RS cells and NPC; type III in PTLD.
-W: Type II is HL/NPC.
-W: Type III is PTLD.
-W: Type IV is not standard.
-W: Lytic is replication.
+W: Type II latency, with EBNA-1, LMP-1, LMP-2 and the EBERs, is seen in Hodgkin Reed-Sternberg cells and in nasopharyngeal carcinoma.
+W: Type III latency expresses all nine latent proteins and is seen in post-transplant lymphoproliferative disease, where T-cell surveillance has failed.
+W: Type IV is not a standard latency category in the classification.
+W: Lytic infection is viral replication with production of infectious virions, the opposite of latency.
 Q: Expression of all nine EBV latent proteins (type III latency) is typical of:
 * Post-transplant lymphoproliferative disease and lymphoblastoid cell lines
 - Burkitt lymphoma
@@ -90,10 +90,10 @@ Q: Expression of all nine EBV latent proteins (type III latency) is typical of:
 - Nasopharyngeal carcinoma
 - Healthy carriers
 E: Highly immunogenic type III latency occurs only when T-cell surveillance is impaired.
-W: Burkitt is type I.
-W: HL is type II.
-W: NPC is type II.
-W: Healthy carriers are type 0/I.
+W: Burkitt lymphoma shows type I latency, expressing only EBNA-1 and the EBERs, which keeps it almost invisible to T cells.
+W: Hodgkin lymphoma shows type II latency, with LMP-1 mimicking a constitutively active CD40 receptor.
+W: Nasopharyngeal carcinoma also shows type II latency, with LMP-1 driving NF-kappaB in epithelial cells.
+W: Healthy carriers maintain latency 0 or I in resting memory B cells, expressing little or nothing.
 Q: Denis Burkitt linked endemic Burkitt lymphoma to regions with:
 * High rainfall and warm temperatures where malaria is endemic
 - High altitude and cold climate
@@ -112,10 +112,10 @@ Q: Genomic studies show EBV-positive Burkitt lymphoma has a mutational signature
 - BRAF V600E
 - Microsatellite instability
 E: EBV status predicted the signature better than geographic origin.
-W: TCF3/ID3 are more common in EBV-negative BL.
-W: TP53 germline is not the signature.
-W: BRAF is not involved.
-W: MSI is not typical.
+W: TCF3 and ID3 driver mutations are commoner in virus-negative Burkitt lymphoma, where tonic B-cell receptor signalling must be achieved mutationally.
+W: Germline TP53 mutation is a predisposition syndrome and is not a mutational signature within the tumour.
+W: BRAF V600E drives Langerhans cell histiocytosis, low-grade glioma and melanoma, not Burkitt lymphoma.
+W: Microsatellite instability is the signature of mismatch repair deficiency, seen in constitutional mismatch repair deficiency and Lynch syndrome.
 Q: In COG ALCL studies, which factors were confirmed as poor prognostic features?
 * Bone marrow involvement and histologic variants (small cell/lymphohistiocytic)
 - Visceral, skin and mediastinal involvement
@@ -134,7 +134,7 @@ Q: Which two EBV latent proteins are considered essential for B-cell immortalisa
 - EBNA-3B and BZLF1
 - LMP-2A and EBNA-LP
 E: EBNA-2 and LMP-1 drive proliferation and survival.
-W: EBNA-1 maintains episomes; LMP-2B is not essential.
-W: EBERs are non-coding.
-W: BZLF1 is lytic.
-W: LMP-2A/EBNA-LP are not the essential pair.
+W: EBNA-1 maintains the viral episome through cell division but does not drive proliferation; LMP-2B is a regulatory variant rather than an essential one.
+W: The EBERs are small non-coding RNAs, used diagnostically by in situ hybridisation, and are not immortalising proteins.
+W: EBNA-3B is in fact a tumour suppressor-like latent protein whose loss aids immune escape, and BZLF1 is the lytic switch.
+W: LMP-2A mimics a tonically signalling B-cell receptor and EBNA-LP is a co-activator, but neither is among the two essential proteins.

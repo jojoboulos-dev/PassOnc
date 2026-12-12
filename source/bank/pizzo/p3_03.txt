@@ -8,10 +8,10 @@ Q: What distinguishes the E2A-PBX1 fusion protein?
 - It deletes PBX1 entirely
 - It is identical to E2A-HLF
 E: t(1;19) occurs in pre-B ALL. In transgenic mice the same fusion causes T-cell and myeloid leukaemias, showing that cell context matters.
-W: The E2A DNA-binding region is lost, not retained.
-W: Neither partner is a kinase; the product is a transcription factor.
-W: The homeodomain of the partner is retained, not deleted.
-W: The other fusion uses a different partner and behaves differently.
+W: Keeping both DNA-binding domains is not what happens; the E2A basic helix-loop-helix region is lost and replaced by the PBX1 homeodomain.
+W: Neither partner is a kinase; E2A and PBX1 are both transcription factors, so the product acts on gene expression rather than on phosphorylation.
+W: The homeodomain of PBX1 is retained, not deleted; it is what gives the fusion its new target specificity.
+W: E2A-HLF arises from t(17;19) and uses a leucine-zipper partner, giving a far worse prognosis and a distinct anti-apoptotic mechanism.
 Q: Which receptor mutation did Pizzo describe as the first receptor tyrosine kinase mutation found in rhabdomyosarcoma?
 * FGFR4
 - ALK
@@ -19,10 +19,10 @@ Q: Which receptor mutation did Pizzo describe as the first receptor tyrosine kin
 - MET
 - NTRK1
 E: FGFR4 and its downstream STAT3 became candidate targets. RMS generally converges on an RTK/RAS/PI3K axis.
-W: That kinase is the target in anaplastic large cell lymphoma and neuroblastoma.
-W: That kinase drives gastrointestinal stromal tumours and mastocytosis.
-W: That kinase is altered in renal and some other tumours.
-W: Fusions of that kinase family occur in infantile fibrosarcoma, not as the first described receptor mutation here.
+W: ALK is the target in anaplastic large cell lymphoma, where it is fused to NPM1, and in neuroblastoma, where it is mutated or amplified.
+W: KIT drives gastrointestinal stromal tumour and systemic mastocytosis, and the D816 mutation worsens core binding factor leukaemia.
+W: MET is altered in papillary renal cell carcinoma and in some gliomas, and is a resistance mechanism in lung cancer.
+W: NTRK1 is a fusion partner in infantile fibrosarcoma and other NTRK-fusion tumours, targetable with larotrectinib.
 Q: In what proportion of DIPG did Pizzo report ACVR1 (ALK2) mutations?
 * About 32%
 - About 2%
@@ -30,10 +30,10 @@ Q: In what proportion of DIPG did Pizzo report ACVR1 (ALK2) mutations?
 - None
 - About 60%
 E: ACVR1 encodes a BMP type I receptor and is mutated in the same gene as fibrodysplasia ossificans progressiva. It usually co-occurs with H3.1 K27M.
-W: 2% greatly underestimates.
-W: 80% greatly overestimates.
-W: These mutations are found in a substantial minority.
-W: 60% overestimates.
+W: About 2% greatly understates it; ACVR1 mutation is common enough to define a distinct subgroup.
+W: About 80% greatly overstates it; H3 K27M is the near-universal lesion, while ACVR1 is found in roughly a third.
+W: None is wrong; these mutations were a notable discovery linking a brain tumour to a skeletal dysplasia gene.
+W: About 60% overstates it by roughly double.
 Q: What evidence shows EWSR1-FLI1 is required for the Ewing sarcoma phenotype?
 * Antisense DNA or siRNA knockdown reduces proliferation and tumourigenicity
 - Knockout mice develop Ewing sarcoma
@@ -41,10 +41,10 @@ Q: What evidence shows EWSR1-FLI1 is required for the Ewing sarcoma phenotype?
 - Overexpression of wild-type FLI1 is sufficient
 - It is only found after chemotherapy
 E: Knockdown reverses the transcriptional programme, which is why degraders and transcription-targeting agents are being pursued.
-W: Knockout mice do not develop this tumour, which is one reason modelling it is hard.
-W: The fusion is present in tumour cells by definition.
-W: The wild-type transcription factor alone does not transform cells.
-W: It is present at diagnosis, not induced by treatment.
+W: Knockout mice do not develop Ewing sarcoma, which is one reason the disease has been so difficult to model.
+W: The fusion being absent from tumour cells contradicts the diagnostic criterion; it is present in essentially every case.
+W: Overexpression of wild-type FLI1 is not sufficient to transform cells, which is exactly the point: the EWSR1 portion is required.
+W: Being found only after chemotherapy is wrong; the fusion is the initiating event and is present at diagnosis.
 Q: What does the second protein encoded at the CDKN2A locus (p14ARF) do?
 * It regulates TP53 stability by inhibiting MDM2
 - It phosphorylates RB
@@ -52,10 +52,10 @@ Q: What does the second protein encoded at the CDKN2A locus (p14ARF) do?
 - It repairs double-strand breaks
 - It is a transcription factor for MYC
 E: A 9p21 deletion therefore disables both the RB (p16INK4A) and p53 (p14ARF) pathways, and often CDKN2B/p15 too.
-W: Phosphorylation of the retinoblastoma protein is done by cyclin-dependent kinases.
-W: The other product of this locus inhibits, rather than activates, those kinases.
-W: Double-strand break repair is handled by other pathways.
-W: It does not act as a transcription factor for that oncogene.
+W: Phosphorylating RB is the job of the cyclin D-CDK4/6 complexes, which the other product of this locus, p16, inhibits.
+W: Activating CDK4 is the opposite of what the locus does; p16 inhibits CDK4 and CDK6.
+W: Repairing double-strand breaks is handled by the homologous recombination and non-homologous end joining machinery.
+W: Acting as a transcription factor for MYC is not its role; it is a nucleolar protein that sequesters MDM2.
 Q: Why does overexpression of wild-type SS18 fail to transform cells, unlike SS18-SSX?
 * The SSX-derived portion is required for transformation
 - Wild-type SS18 is not expressed in humans
@@ -63,7 +63,7 @@ Q: Why does overexpression of wild-type SS18 fail to transform cells, unlike SS1
 - SSX is a tumour suppressor
 - Wild-type SS18 is degraded immediately
 E: SS18-SSX inserts into the SWI/SNF complex and evicts PRC1, redirecting chromatin occupancy.
-W: The wild-type gene is expressed normally in human tissue.
-W: Neither partner is a kinase.
-W: The partner sequence contributes to, rather than suppresses, transformation.
-W: The wild-type protein is stable.
+W: Wild-type SS18 is expressed normally in human tissue as part of the BAF chromatin remodelling complex.
+W: Neither partner is a kinase; SS18 is a chromatin complex subunit and SSX a cancer-testis antigen.
+W: The SSX portion contributes to transformation rather than suppressing it, by redirecting the BAF complex and evicting SMARCB1.
+W: The wild-type protein is stable; the difference lies in function, not in degradation.

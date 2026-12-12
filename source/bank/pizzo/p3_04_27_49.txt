@@ -8,10 +8,10 @@ Q: About what proportion of Ewing sarcoma translocations arise through chromople
 - None
 - About 15%
 E: Chromoplexy creates the fusion in one catastrophic event. This may explain early dissemination and complex karyotypes.
-W: 1% greatly underestimates.
-W: 90% greatly overestimates.
-W: This mechanism does account for a substantial share.
-W: 15% underestimates.
+W: About 1% greatly understates it; chromoplexy accounts for a substantial share of these fusions.
+W: About 90% greatly overstates it; most of the remainder arise through simple reciprocal translocation.
+W: None is wrong; chromoplexy was specifically described in Ewing sarcoma as a chained rearrangement mechanism.
+W: About 15% understates it; the reported figure is nearer 40%.
 Q: Which COG trial tested the IGF-1R antibody ganitumab in metastatic Ewing sarcoma?
 * AEWS1221
 - AEWS0031
@@ -19,10 +19,10 @@ Q: Which COG trial tested the IGF-1R antibody ganitumab in metastatic Ewing sarc
 - AOST0331
 - ARST0531
 E: Ewing cells depend on IGF signalling, but ganitumab added to interval-compressed chemotherapy did not improve EFS and increased pneumonitis.
-W: That trial tested interval compression in localised disease.
-W: That trial tested a different question in localised disease.
-W: That trial number belongs to an osteosarcoma study.
-W: That trial number belongs to a rhabdomyosarcoma study.
+W: AEWS0031 tested interval compression in localised Ewing sarcoma, and that strategy succeeded.
+W: AEWS1031 tested a different chemotherapy question in localised disease.
+W: AOST0331 is the EURAMOS-1 osteosarcoma trial, testing interferon and ifosfamide-etoposide by histological response.
+W: ARST0531 is a rhabdomyosarcoma trial, testing vincristine-irinotecan in intermediate-risk disease.
 Q: Which strategy improved EFS in localised Ewing sarcoma in COG AEWS0031?
 * Interval compression (cycles every 2 weeks with G-CSF)
 - Dose intensification of alkylators
@@ -30,10 +30,10 @@ Q: Which strategy improved EFS in localised Ewing sarcoma in COG AEWS0031?
 - High-dose chemotherapy with stem cell rescue
 - Omitting ifosfamide
 E: The same drugs given more often improved 5-year EFS (about 73% vs 65%) without more toxicity.
-W: Alkylator dose escalation was not the successful strategy.
-W: Topotecan was added in other settings without this benefit.
-W: Stem cell rescue did not show benefit in localised disease.
-W: Ifosfamide remained part of therapy.
+W: Alkylator dose escalation has repeatedly failed in Ewing sarcoma and adds toxicity without benefit.
+W: Adding topotecan has been studied in other settings, including relapse, without producing this frontline gain.
+W: High-dose chemotherapy with stem cell rescue has not shown benefit in localised disease and remains unproven.
+W: Omitting ifosfamide would weaken the regimen; it remained part of the backbone in both arms.
 @T pz3-cellbio | Advanced genomics across paediatric cancers | Pizzo: cancer cell signalling, apoptosis and epigenetics | hard | Pizzo ch. 4
 R: Pizzo's cancer biology chapter, high-yield points. BCL2-family anti-apoptotic proteins (BCL2, BCL-XL, BCL-W, A1, MCL1) antagonise BAX and BAK. BH3-only proteins (BID, BIM) can directly activate BAX/BAK. MOMP releases cytochrome c and commits the cell to apoptosis, which is why venetoclax (a BCL2 inhibitor) works. Almost all glioblastomas lack p16INK4A through deletion or silencing of CDKN2A. Pediatric GISTs, unlike adult GISTs (KIT/PDGFRA), are usually SDH-deficient. Methylation signatures define AML subsets. H3K27M blocks PRC2/EZH2, globally reducing H3K27me3. SS18-SSX assembles into SWI/SNF, evicting PRC1 and increasing chromatin occupancy. RAS GEFs (such as SOS) load GTP to activate RAS, and GAPs inactivate it. PTEN turns off PI3K signalling by converting PIP3 to PIP2.
 N: Pizzo: RAS-MAPK, PI3K-AKT-mTOR, MYC and WNT all boost translation through eIF4F; checkpoints include CIP/KIP inhibitors at replication and blocks before mitosis; BET inhibitors (JQ1) suppress core regulatory circuitry enhancers in MYCN neuroblastoma and other tumours; hedgehog — PTCH1 releases SMO, which frees GLI1/2 from SUFU; p53 is activated by DNA damage, hypoxia, oxidative stress, nucleotide depletion and starvation; BCR-ABL recruits SOS directly.
@@ -44,10 +44,10 @@ Q: How do pediatric GISTs usually differ molecularly from adult GISTs?
 - Pediatric GISTs are always imatinib-sensitive
 - Adult GISTs are SDH-deficient
 E: SDH-deficient GISTs (Carney triad, Carney–Stratakis) are gastric, multifocal, spread to nodes and respond poorly to imatinib. Surgery is central.
-W: The paediatric tumours are usually wild-type for that receptor.
-W: That kinase mutation is not the typical paediatric finding.
-W: They are typically resistant rather than sensitive.
-W: The enzyme deficiency characterises the paediatric, not adult, form.
+W: Both being KIT exon 11-mutant is the adult pattern; paediatric tumours are usually wild-type for both KIT and PDGFRA.
+W: BRAF V600E occurs in a small subset of wild-type adult gastrointestinal stromal tumours, not as the typical paediatric lesion.
+W: Being always imatinib-sensitive is the reverse of the clinical problem; succinate dehydrogenase-deficient tumours respond poorly.
+W: Adult tumours being enzyme-deficient reverses the two groups entirely.
 Q: Which protein family directly activates BAX and BAK?
 * BH3-only activators such as BID and BIM
 - BCL2 and BCL-XL
@@ -55,10 +55,10 @@ Q: Which protein family directly activates BAX and BAK?
 - Caspase-3
 - Survivin
 E: Anti-apoptotic BCL2 proteins sequester these activators. BH3 mimetics such as venetoclax release them to trigger apoptosis.
-W: Those proteins are anti-apoptotic and block the process.
-W: That protein is anti-apoptotic.
-W: That enzyme acts downstream, after mitochondrial release.
-W: That protein inhibits apoptosis.
+W: BCL2 and BCL-XL are anti-apoptotic guardians that sequester the activators and prevent pore formation.
+W: MCL1 is likewise anti-apoptotic, and is a common resistance mechanism against venetoclax.
+W: Caspase-3 is the executioner protease, acting downstream after cytochrome c release.
+W: Survivin is an inhibitor of apoptosis protein, blocking rather than triggering the cascade.
 Q: Which lipid phosphatase is the main off-switch for PI3K signalling?
 * PTEN, which converts PIP3 to PIP2
 - SHP-2
@@ -66,10 +66,10 @@ Q: Which lipid phosphatase is the main off-switch for PI3K signalling?
 - INPP4B, which converts PIP2 to PIP3
 - AKT
 E: PTEN loss (Cowden syndrome, glioma) activates AKT. mTOR inhibitors act downstream.
-W: That phosphatase acts on tyrosine residues in RAS signalling.
-W: That serine/threonine phosphatase is not the main lipid off-switch.
-W: That enzyme acts on a different phosphoinositide and in the opposite direction as written.
-W: That kinase is the downstream effector, not the off-switch.
+W: SHP-2 is a protein tyrosine phosphatase acting on phosphotyrosine residues in RAS signalling, encoded by PTPN11.
+W: PP2A is a serine-threonine phosphatase with broad roles, not the lipid phosphatase that reverses PI3K.
+W: INPP4B dephosphorylates the 4-position of a different phosphoinositide, and as written the direction is reversed.
+W: AKT is the downstream kinase activated by PIP3, the effector rather than the off-switch.
 @T pz3-cit | Oncologic emergencies and supportive care | Pizzo: complementary and integrative therapies | hard | Pizzo ch. 49
 R: Pizzo's complementary and integrative therapy (CIT) chapter, recovered after incomplete extraction. The Society for Integrative Oncology (founded 2003) defines integrative oncology as patient-centred, evidence-informed cancer care that uses mind–body practices, natural products and lifestyle changes alongside conventional treatment. The older term "CAM" separated complementary from alternative medicine. CIT is used mostly to cure the cancer, manage symptoms or support conventional therapy. The Joint Commission requires medication reconciliation to include over-the-counter drugs, vitamins and supplements. Clinicians should ask about CIT without judgement and check it does not interfere with therapy. THC is psychoactive (relaxation, appetite), whereas CBD is not and may reduce pain and inflammation. Curcumin acts mainly through WNT/β-catenin. Children's multivitamins often far exceed the RDA.
 Q: Which cannabis component is non-psychoactive and may reduce pain and inflammation?
@@ -79,10 +79,10 @@ Q: Which cannabis component is non-psychoactive and may reduce pain and inflamma
 - Nabilone
 - Anandamide
 E: THC is the psychoactive component (relaxation, appetite, antiemesis). Most products contain variable mixtures. Dronabinol and nabilone are synthetic THC analogues used for CINV.
-W: That component is the psychoactive one.
-W: That synthetic agent is a psychoactive analogue used for nausea.
-W: That synthetic agent is a psychoactive analogue used for nausea.
-W: That endocannabinoid is an endogenous ligand, not a plant component.
+W: Tetrahydrocannabinol is the psychoactive component, responsible for the relaxation, appetite stimulation and antiemetic effect.
+W: Dronabinol is a synthetic form of the psychoactive component, licensed for chemotherapy-induced nausea.
+W: Nabilone is another synthetic psychoactive analogue used for the same indication.
+W: Anandamide is an endogenous cannabinoid ligand made by the body, not a plant constituent.
 Q: How should a clinician respond when a family is already using a complementary therapy?
 * Non-judgementally, checking that it does not interfere with conventional therapy (interactions, toxicity, delay)
 - Insist it is stopped immediately
@@ -90,7 +90,7 @@ Q: How should a clinician respond when a family is already using a complementary
 - Report the family to child protection
 - Stop chemotherapy until it is discontinued
 E: Ask about it routinely, including at medication reconciliation. Coordinate with CIT providers where safe. A family refusing conventional curative therapy for alternatives is a different situation that needs ethics input.
-W: An immediate demand to stop usually damages trust.
-W: Ignoring it risks missing a dangerous interaction.
-W: Child protection is not warranted for a non-harmful therapy.
-W: Stopping proven treatment harms the child.
+W: Demanding immediate discontinuation usually damages trust and encourages families to conceal what they are using.
+W: Ignoring it risks missing a dangerous interaction, such as St John's wort inducing cytochrome enzymes.
+W: Involving child protection is disproportionate for a therapy that is not itself harmful and does not displace treatment.
+W: Stopping chemotherapy until the therapy is abandoned harms the child and inverts the priorities.

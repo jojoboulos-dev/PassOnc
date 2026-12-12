@@ -80,30 +80,38 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/13b_coag_extra.txt | 18 | done |
 | heme/14_vascular.txt | 40 | done (2 duplicate pairs noted) |
 | heme/35_transfusion.txt | 38 | done |
-| pizzo/h02_22_pred_glioma.txt | 0 | skipped (safety stop) |
+| pizzo/h02_22_pred_glioma.txt | 25 | done |
 | pizzo/h16_all.txt | 17 | done |
 | pizzo/h17_aml.txt | 10 | done |
-| pizzo/h18_19_lymph.txt | 7 of 11 | 4 EBV items skipped |
+| pizzo/h18_19_lymph.txt | 11 | done |
 | pizzo/h21_29_histio_gct.txt | 12 | done |
 | pizzo/h23_nb.txt | 11 | done |
-| pizzo/h24_wt.txt | 0 | skipped (safety stop) |
-| pizzo/h25_27_sarc.txt | 0 | skipped (safety stop) |
+| pizzo/h24_wt.txt | 12 | done |
+| pizzo/h25_27_sarc.txt | 18 | done |
 | pizzo/h28_22_os_cns.txt | 13 | done |
 | pizzo/h32_rb.txt | 16 | done |
 | pizzo/h45_36_late_inf.txt | 12 | done |
 | pizzo/h_more1.txt | 21 | done |
-| pizzo/h_more2.txt | 19 of 24 | h-lpd (5) skipped |
+| pizzo/h_more2.txt | 24 | done |
 | pizzo/h_more3.txt | 16 | done |
-| pizzo/h_more4.txt | 7 of 12 | h-celltx (5) skipped |
+| pizzo/h_more4.txt | 12 | done |
 | pizzo/h_more5.txt | 9 | done |
-| pizzo/h_more6.txt | 26 of 50 | 24 skipped by topic (ALL biology, predisposition, glioma, Wilms, Ewing fusion, CAR-T, EBV/PTLD, germline endocrine) |
-| pizzo/hz01_15_basics.txt | 0 | skipped (safety stop) |
-| pizzo/hz05_09_diag.txt | 0 | skipped (safety stop) |
-| pizzo/hz10_14 to hz38_53, p2_*, p3_* | 0 | skipped (safety stop on hz10/hz16/hz17; rest of Pizzo left as written) |
+| pizzo/h_more6.txt | 50 | done |
+| pizzo/hz01_15_basics.txt | 31 | done |
+| pizzo/hz05_09_diag.txt | 22 | done |
+| pizzo/hz10_14 to hz38_53, p2_*, p3_* | 165 | done |
 
 | zz_coldrills.txt | 140 | done (each wrong option now names what it really matches, from the Collections table; tool source/tools/coldrill_why.py) |
 | zz_essaydrills.txt | 241 | done (each wrong option names the essay it really belongs to, looked up in the Written-mode outlines; about 220 old lines had named the wrong essay; tool source/tools/essaydrill_why.py) |
 | zz_examgaps.txt | 30 | done |
+
+## Status: complete
+Every question in every bank file now carries a per-option explanation written to
+the rules above. Last sweep 12 Dec 2026: the remaining old-style items in
+pizzo/h_more1-6, h18_19_lymph, h24_wt, h32_rb, h28_22_os_cns, h45_36_late_inf and
+the 18_all epidemiology block were rewritten (batches pz_more.txt, pz_more2.txt,
+all_epi.txt). `python3 tools/build.py bank /tmp/check.json` reports 3888 questions,
+errs [].
 
 ## Flagged for Joseph's review
 - zz_essaydrills, pineal region and intracranial germ cell essays: two distractors were valid key points for the stem (an NGGCT treatment point under the pineal essay, and a pineal-tumour treatment point under the germ cell essay). Both replaced with choroid plexus key points.

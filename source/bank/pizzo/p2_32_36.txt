@@ -8,10 +8,10 @@ Q: When does the AAP recommend the first red reflex examination?
 - At age 6 with school screening
 - Never in infancy
 E: Leukocoria is the commonest presenting sign of RB. A family history warrants a formal dilated examination.
-W: Age 3 is far too late for first screening.
-W: Screening should not wait for a parental observation.
-W: School age is far too late.
-W: Examination in infancy is specifically recommended.
+W: Only at age 3 is far too late; most retinoblastomas have presented by then and bilateral disease presents around 12 months.
+W: Waiting for a parent to notice leukocoria abandons screening to chance and delays diagnosis.
+W: School-age screening is far too late for a tumour of infancy and early childhood.
+W: Never examining in infancy contradicts the recommendation and would miss the window in which eyes can be saved.
 Q: What mortality did Pizzo cite for retinoblastoma extending up to the lamina cribrosa?
 * About 29%
 - About 1%
@@ -19,10 +19,10 @@ Q: What mortality did Pizzo cite for retinoblastoma extending up to the lamina c
 - About 50%
 - 0%
 E: Optic nerve invasion beyond the lamina cribrosa, or to the surgical margin, is a key high-risk pathology feature that leads to adjuvant chemotherapy.
-W: 1% greatly underestimates.
-W: 90% greatly overestimates.
-W: 50% overestimates.
-W: Mortality is not zero at that level of invasion.
+W: About 1% greatly understates the mortality associated with optic nerve invasion.
+W: About 90% greatly overstates it; most children with invasion only to the lamina cribrosa survive.
+W: About 50% overstates it; the quoted figure is about 29%.
+W: Zero mortality is wrong; any optic nerve invasion raises risk, which is why adjuvant chemotherapy is given.
 Q: In a prospective study of 115 IAC procedures, how often did serious adverse events occur?
 * In about 20% of procedures
 - In under 1%
@@ -30,10 +30,10 @@ Q: In a prospective study of 115 IAC procedures, how often did serious adverse e
 - Never
 - In 50%
 E: Events include vascular, respiratory (bronchospasm) and haemodynamic complications. Fluoroscopy also delivers radiation, and cataracts have been reported.
-W: Under 1% underestimates.
-W: 75% overestimates.
-W: Serious events did occur.
-W: 50% overestimates.
+W: Under 1% understates it and would make the procedure sound safer than the prospective data show.
+W: 75% overstates it; most procedures are uncomplicated.
+W: Never is wrong; vascular, respiratory and haemodynamic events are all described.
+W: 50% overstates it, though the true figure of about one in five is high enough to require informed discussion.
 Q: Which gene duplication is associated with familial chordoma?
 * T (brachyury)
 - SMARCB1
@@ -41,10 +41,10 @@ Q: Which gene duplication is associated with familial chordoma?
 - PTCH1
 - RB1
 E: Brachyury is also the diagnostic immunostain. Proton therapy with surgery gives local control above 90%.
-W: Loss of that gene causes rhabdoid tumours.
-W: That gene causes neurofibromatosis type 2.
-W: That gene causes Gorlin syndrome.
-W: That gene causes retinoblastoma.
+W: SMARCB1 loss causes rhabdoid tumours of kidney and brain, and schwannomatosis in milder forms.
+W: NF2 causes neurofibromatosis type 2, with bilateral vestibular schwannomas, meningiomas and ependymomas.
+W: PTCH1 causes Gorlin syndrome, with basal cell carcinomas, jaw keratocysts and SHH medulloblastoma.
+W: RB1 causes retinoblastoma and later osteosarcoma; it is not linked to chordoma.
 @T pz2-emerg-support | Oncologic emergencies and supportive care | Pizzo scan II: CRS/ICANS, emergencies, transfusion and infection details | hard | Pizzo ch. 34–36
 R: Pizzo, second scan of the emergencies and supportive-care chapters. The ICE score replaces one CARTOX-10 orientation question with a command-following task. Once tocilizumab or steroids are given, fever is no longer required to grade CRS. Severe CRS can show features of macrophage activation syndrome (very high ferritin, coagulopathy, hypofibrinogenaemia, hepatomegaly). TLS also occurs with newer agents (bortezomib, rituximab, venetoclax and others). Malignant hypercalcaemia in children comes with raised BUN and urate and normal or high phosphate. Raised-ICP headaches are classically occipital and wake the child from sleep. Haemorrhagic cystitis can leave bladder fibrosis, contraction, reflux, renal failure and transitional cell carcinoma. DWI detects ischaemia within minutes, and SWI detects haemorrhage.
 N: Pizzo transfusion: RBC storage 21 days (CPD) to 42 days (additive solution); WNV NAT since 2003 has virtually eliminated transmission; no US donor malaria test (deferral by travel); leukostasis can occur below 100,000 in monocytic AML or rapidly rising blasts; severe AHTR — dyspnoea, flank pain, hypotension, shock ± DIC; DSTR = new alloantibody with positive DAT and no haemolysis; HLA-typing donor pools for refractoriness is costly; T2* MRI assesses iron in heart, pancreas, pituitary; ESAs limited in children (mortality concerns in adults; French 2009 guidelines).
@@ -56,10 +56,10 @@ Q: In CRS grading, what changes once the patient has received tocilizumab or ste
 - Only ferritin is used
 - Hypotension is ignored
 E: Antipyretic and anti-cytokine therapy masks fever, so grading uses hypotension and hypoxia.
-W: Severity is still graded by hypotension and hypoxia.
-W: Grading continues after treatment.
-W: Ferritin is a supportive marker, not the grading tool.
-W: Hypotension remains central to grading.
+W: Automatic grade 4 is wrong; severity continues to be graded by the degree of hypotension and hypoxia.
+W: Grading does not stop after treatment; it continues, with the fever criterion removed.
+W: Ferritin is a supportive marker of macrophage activation rather than a grading tool.
+W: Hypotension is not ignored; it becomes the central criterion once fever has been masked.
 Q: How does the ICE score differ from CARTOX-10?
 * It replaces one orientation question with a command-following assessment
 - It removes handwriting
@@ -67,10 +67,10 @@ Q: How does the ICE score differ from CARTOX-10?
 - It is only for adults over 65
 - It grades fever
 E: ICE is used for ICANS grading (with level of consciousness, seizures, motor findings and raised ICP) in children old enough to complete it. CAPD is used for younger children.
-W: Handwriting is retained in the score.
-W: Inflammatory markers are not part of it.
-W: It is used across ages.
-W: Fever is graded separately.
+W: Handwriting is retained; deterioration in handwriting is one of the earliest signs of neurotoxicity.
+W: C-reactive protein is not part of the score, which is a bedside cognitive assessment.
+W: It is used across ages, not restricted to older adults, with a separate tool for young children.
+W: Fever is graded within the cytokine release syndrome scale, not within this cognitive score.
 Q: What laboratory pattern does Pizzo describe in pediatric malignant hypercalcaemia?
 * Raised BUN and urate with normal or high phosphate
 - Low phosphate with high PTH
@@ -78,10 +78,10 @@ Q: What laboratory pattern does Pizzo describe in pediatric malignant hypercalca
 - High PTH and low calcitriol
 - Isolated low magnesium
 E: Unlike primary hyperparathyroidism (low phosphate), cancer-related hypercalcaemia in children often occurs with tumour lysis or bone destruction.
-W: Low phosphate with high parathyroid hormone suggests primary hyperparathyroidism.
-W: Both are raised, not low.
-W: Parathyroid hormone is suppressed in malignant hypercalcaemia.
-W: Magnesium is not the defining abnormality.
+W: Low phosphate with a high parathyroid hormone is the pattern of primary hyperparathyroidism, where the hormone drives renal phosphate loss.
+W: Low urate and low urea are the reverse of what is seen; both are typically raised.
+W: High parathyroid hormone contradicts the physiology; in malignant hypercalcaemia the hormone is suppressed by the high calcium.
+W: Isolated hypomagnesaemia points to drug effects such as cisplatin or amphotericin rather than to hypercalcaemia of malignancy.
 Q: Which antiviral is the alternative to ganciclovir when myelotoxicity or resistance is a concern?
 * Foscarnet
 - Acyclovir
@@ -89,10 +89,10 @@ Q: Which antiviral is the alternative to ganciclovir when myelotoxicity or resis
 - Ribavirin
 - Valacyclovir
 E: Foscarnet is nephrotoxic and causes electrolyte loss (Mg, Ca, K). Letermovir prophylaxis and maribavir are newer options.
-W: That drug covers herpes simplex and varicella, not this virus.
-W: That drug treats influenza.
-W: That drug treats respiratory syncytial virus.
-W: That oral agent covers herpes simplex and varicella.
+W: Acyclovir covers herpes simplex and varicella zoster but has little activity against cytomegalovirus.
+W: Oseltamivir is a neuraminidase inhibitor for influenza and has no antiherpetic activity.
+W: Ribavirin is used for respiratory syncytial virus and some haemorrhagic fevers.
+W: Valacyclovir is the oral prodrug of acyclovir, with the same spectrum and the same gap.
 Q: What is the maximum storage life of red cells in additive solution?
 * 42 days
 - 5 days
@@ -100,7 +100,7 @@ Q: What is the maximum storage life of red cells in additive solution?
 - 1 year
 - 7 days
 E: Red cells in CPD last 21 days and in additive solution up to 42 days. Platelets last 5–7 days, and FFP can be stored for up to a year frozen.
-W: 5 days is the platelet shelf life.
-W: 21 days applies to older storage solutions.
-W: A year applies to frozen components.
-W: 7 days is far too short.
+W: 5 days is the platelet shelf life, limited by the bacterial contamination risk of room-temperature storage.
+W: 21 days applies to red cells in citrate-phosphate-dextrose without an additive solution.
+W: One year applies to fresh frozen plasma held at minus 18 degrees or below.
+W: 7 days is the extended platelet shelf life with bacterial testing, not the red cell figure.

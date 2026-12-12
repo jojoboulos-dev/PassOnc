@@ -8,10 +8,10 @@ Q: A child with T-ALL has telangiectasias and ataxia. Why does this matter?
 - It is caused by vincristine toxicity
 - It excludes T-ALL
 E: ATM deficiency causes hypersensitivity to radiation and DNA damage, so standard therapy is very toxic.
-W: Central nervous system disease does not cause these signs.
-W: Down syndrome has different features.
-W: Vincristine causes a peripheral neuropathy, not telangiectasias.
-W: The syndrome predisposes to, rather than excludes, this leukaemia.
+W: Central nervous system leukaemia causes cranial nerve palsies, headache and papilloedema, not conjunctival telangiectasia with progressive ataxia.
+W: Down syndrome has an entirely different phenotype and predisposes mainly to B-ALL and megakaryoblastic AML rather than T-ALL.
+W: Vincristine causes a peripheral neuropathy with foot drop and areflexia, not telangiectasia or cerebellar ataxia.
+W: The syndrome predisposes to T-cell leukaemia and lymphoma rather than excluding them, which is exactly why recognition matters.
 Q: Why should the diagnostic lumbar puncture in ALL be done by an experienced operator?
 * A traumatic LP with circulating blasts can seed the CSF and predicts poorer outcome
 - It is the only route for MRD testing
@@ -19,10 +19,10 @@ Q: Why should the diagnostic lumbar puncture in ALL be done by an experienced op
 - Traumatic LP prevents IT chemotherapy forever
 - LP must be done before marrow examination
 E: Correct coagulopathy and thrombocytopenia first and consider sedation. Give IT chemotherapy at the first LP.
-W: Minimal residual disease is measured on marrow, not cerebrospinal fluid.
-W: Lumbar puncture does not cause tumour lysis.
-W: Intrathecal therapy continues after a traumatic tap.
-W: Marrow and lumbar puncture are usually done in the same sitting.
+W: Measurable residual disease is assessed on marrow by flow cytometry or PCR, not on cerebrospinal fluid.
+W: Lumbar puncture does not cause tumour lysis; that follows the start of cytoreductive therapy.
+W: A traumatic tap does not prevent future intrathecal therapy; treatment continues, often intensified.
+W: Marrow and lumbar puncture are usually performed in the same anaesthetic, so there is no required order.
 Q: What DNA index corresponds to normal diploid or pseudodiploid leukaemic cells?
 * 1.0
 - 0.5
@@ -30,10 +30,10 @@ Q: What DNA index corresponds to normal diploid or pseudodiploid leukaemic cells
 - 2.0
 - 1.5
 E: A DNA index ≥1.16 indicates high hyperdiploidy, which is favourable.
-W: 0.5 would mean near-haploid cells.
-W: 1.16 or more indicates hyperdiploidy.
-W: 2.0 would mean tetraploid cells.
-W: 1.5 is well above the diploid value.
+W: 0.5 would indicate near-haploid cells, the worst-prognosis group in childhood ALL.
+W: 1.16 or more defines high hyperdiploidy, the favourable group with 51 to 65 chromosomes.
+W: 2.0 would indicate a tetraploid clone, which raises the possibility of a doubled hypodiploid karyotype.
+W: 1.5 is well above diploid and would correspond to a markedly hyperdiploid clone.
 Q: Which 6-mercaptopurine metabolite is associated with hepatotoxicity rather than myelosuppression?
 * 6-methylmercaptopurine (6-MMP)
 - 6-thioguanine nucleotides (6-TGN)
@@ -41,10 +41,10 @@ Q: Which 6-mercaptopurine metabolite is associated with hepatotoxicity rather th
 - 6-thioinosine monophosphate
 - Thioguanosine triphosphate
 E: High TPMT activity shunts toward 6-MMP (hepatotoxic), and low activity toward 6-TGN (myelotoxic).
-W: Thioguanine nucleotides drive marrow suppression and efficacy.
-W: Thiouric acid is an inactive excretion product.
-W: Thioinosine monophosphate is an intermediate, not the toxic species.
-W: Thioguanosine triphosphate is part of the active nucleotide pool.
+W: Thioguanine nucleotides are the active, cytotoxic metabolites responsible for both efficacy and myelosuppression.
+W: Thiouric acid is the inactive end product of xanthine oxidase oxidation, excreted in the urine.
+W: Thioinosine monophosphate is the first activated intermediate produced by HGPRT, not the hepatotoxic species.
+W: Thioguanosine triphosphate is part of the active nucleotide pool and is the substrate dephosphorylated by NUDT15.
 Q: What proportion of newly diagnosed ALL patients now receive cranial radiotherapy?
 * Fewer than 10%
 - About 50%
@@ -52,10 +52,10 @@ Q: What proportion of newly diagnosed ALL patients now receive cranial radiother
 - About 90%
 - None at all
 E: CRT has been replaced by intensified IT and systemic therapy. It is reserved for selected CNS3 or relapsed disease in some protocols.
-W: 50% reflects historical practice, not current protocols.
-W: 30% is higher than current use.
-W: 90% is far above current use.
-W: A small minority still receive it.
+W: About 50% reflects practice in the 1970s and 1980s, when cranial irradiation was standard prophylaxis for all.
+W: About 30% is higher than current use and corresponds to an intermediate historical period.
+W: About 90% is far above any modern protocol and would reintroduce the neurocognitive and second-cancer burden that drove its abandonment.
+W: None at all overstates the change; a small number of children, mainly with overt central nervous system disease or relapse, still receive it.
 @T pz2-aml-mpn | Acute myeloid leukemia | Pizzo scan II: AML genetics, CNS and MPN details | hard | Pizzo ch. 17A–17B
 R: Pizzo, second scan of the AML and MPN chapters. KMT2A (11q23) has more than 20 AML partners. t(9;11) (KMT2A–MLLT3/AF9) is a distinct WHO entity, and KMT2A translocations dominate in infants. Cryptic pediatric fusions include NUP98–NSD1, NUP98–KDM5A and CBFA2T3–GLIS2, plus RBM15–MKL1 t(1;22) in infant AMKL. In inv(3)/t(3;3), RPN1 (3q21) acts as an enhancer driving EVI1/MECOM (3q26). AMKL blasts stain for CD61 and CD42b, which are more sensitive than factor VIIIR. DIC can occur outside APL through release of procoagulants from blasts. Because of falling EFS, COG adopted triple IT therapy from 2019, and CNS-positive patients get 4–6 IT doses. TBI has not been studied prospectively in AML. In the NCI cohort, AML occurred in FA and DC patients but in none of 17 SDS patients.
 N: Pizzo MPN: CML distinguished by disproportionate granulocytic involvement and Ph/BCR-ABL1 (P210); additional clonal changes at progression +Ph, +8, +19, i(17q); ponatinib accelerated approval 2012 for resistant CML; iBFM/COG guidelines for TKI endocrinopathies (growth failure, bone); most patients with molecular relapse after stopping TKI remain TKI-sensitive.
@@ -67,10 +67,10 @@ Q: Which fusion is characteristic of infant acute megakaryoblastic leukaemia wit
 - BCR–ABL1, t(9;22)
 - CBFB–MYH11, inv(16)
 E: CBFA2T3–GLIS2 is another (poor-prognosis) cryptic AMKL fusion. CD61 and CD42b are the sensitive markers.
-W: That translocation defines acute promyelocytic leukaemia.
-W: That translocation is a core-binding factor leukaemia of older children.
-W: That translocation defines chronic myeloid leukaemia and Philadelphia-positive disease.
-W: That inversion is the other core-binding factor leukaemia.
+W: t(15;17) creates PML-RARA and defines acute promyelocytic leukaemia, treated with retinoic acid and arsenic.
+W: t(8;21) creates RUNX1-RUNX1T1, a core binding factor leukaemia of older children with aberrant CD19 and CD56.
+W: t(9;22) creates BCR-ABL1 and defines chronic myeloid leukaemia and Philadelphia-positive acute leukaemia.
+W: inv(16) creates CBFB-MYH11, the other core binding factor leukaemia, with abnormal marrow eosinophils.
 Q: In inv(3)/t(3;3) AML, what drives EVI1 (MECOM) overexpression?
 * Repositioning of the RPN1/GATA2 enhancer at 3q21 next to EVI1 at 3q26
 - EVI1 point mutation
@@ -78,10 +78,10 @@ Q: In inv(3)/t(3;3) AML, what drives EVI1 (MECOM) overexpression?
 - EVI1 fusion with BCR
 - Promoter hypomethylation only
 E: Enhancer hijacking activates EVI1, which carries a very poor prognosis.
-W: A point mutation is not the mechanism.
-W: Deletion would reduce, not increase, expression.
-W: It is not fused to the breakpoint cluster region gene.
-W: Promoter hypomethylation alone does not explain it.
+W: An EVI1 point mutation is not the mechanism; the coding sequence is intact and only its regulation changes.
+W: Deletion would reduce expression, which is the opposite of what happens.
+W: Fusion with BCR is not involved; this is enhancer hijacking rather than the creation of a chimeric protein.
+W: Promoter hypomethylation alone does not explain it; the enhancer is physically relocated by the inversion.
 Q: Why did COG adopt triple intrathecal chemotherapy in AML from 2019?
 * Because of decreased EFS observed in recent COG data
 - Because cytarabine was unavailable
@@ -89,10 +89,10 @@ Q: Why did COG adopt triple intrathecal chemotherapy in AML from 2019?
 - To replace cranial RT
 - Because of new FDA labelling
 E: Approaches differ (IT cytarabine for all, versus risk-based). CNS-positive patients receive 4–6 IT doses.
-W: Drug supply was not the reason.
-W: Relapse in the central nervous system was not zero.
-W: Cranial radiotherapy was already not standard.
-W: Labelling changes were not the driver.
+W: Drug supply was not the reason; cytarabine has remained available.
+W: Central nervous system relapse was not zero, and the change was prompted by worse event-free survival rather than by an absence of relapse.
+W: Cranial radiotherapy was already not standard in paediatric AML, so there was nothing to replace.
+W: Labelling changes do not drive cooperative group protocol amendments; trial data do.
 Q: Which clonal changes accompany progression of CML to accelerated or blast phase?
 * Additional Ph, +8, +19 and i(17q)
 - Loss of the Ph chromosome
@@ -100,10 +100,10 @@ Q: Which clonal changes accompany progression of CML to accelerated or blast pha
 - Monosomy 21
 - inv(16)
 E: These are "major route" abnormalities and indicate clonal evolution.
-W: The Philadelphia chromosome is retained and often duplicated.
-W: That translocation belongs to acute promyelocytic leukaemia.
-W: Monosomy 21 is not characteristic.
-W: That inversion belongs to a core-binding factor leukaemia.
+W: Loss of the Philadelphia chromosome does not occur; it is retained and frequently duplicated as part of clonal evolution.
+W: t(15;17) belongs to acute promyelocytic leukaemia and is not part of chronic myeloid leukaemia progression.
+W: Monosomy 21 is not a recognised major-route abnormality in this disease.
+W: inv(16) defines a core binding factor acute myeloid leukaemia and is not a progression marker here.
 Q: What does Pizzo report about pediatric patients who relapse molecularly after stopping TKIs?
 * Most remain TKI-sensitive on re-treatment
 - Most progress to blast phase
@@ -111,10 +111,10 @@ Q: What does Pizzo report about pediatric patients who relapse molecularly after
 - They need immediate HSCT
 - They never respond again
 E: This is why discontinuation trials are considered relatively safe, though pediatric experience is limited.
-W: Progression to blast phase is not the usual course.
-W: Gatekeeper mutations do not develop in all.
-W: Transplant is not immediately required.
-W: Most do respond again.
+W: Most progressing to blast phase is not the pattern; molecular relapse after discontinuation is generally indolent and responsive.
+W: Universal development of the T315I gatekeeper mutation does not occur; resistance mutations are uncommon in this setting.
+W: Immediate transplantation is not required; restarting the inhibitor usually restores molecular response.
+W: Never responding again is contradicted by the experience that underpins discontinuation trials.
 @T pz2-lymph | Non-Hodgkin lymphoma | Pizzo scan II: NHL emergencies, relapse and follicular lymphoma | hard | Pizzo ch. 19
 R: Pizzo, second scan of the NHL chapter. Emergencies before diagnosis include SVC/IVC obstruction, airway obstruction, cord compression, TLS (especially BL and LBL), pleural or pericardial effusions and intestinal obstruction or intussusception. MYC deregulation is present in all Burkitt lymphoma, and more than half also carry additional cytogenetic changes. Mature B-NHL is now one of the most curable pediatric cancers, but salvage after relapse stays below 20%. Relapsed LBL has an OS below 30%, and autologous transplant does not succeed. ALCL usually involves 5q35 (NPM–ALK), and variant translocations show cytoplasmic-only ALK staining.
 N: Pizzo: pediatric-type follicular lymphoma usually lacks BCL2 overexpression and t(14;18) (adult FL almost always has cytogenetic abnormalities and BCL2); pediatric nodal MZL has monocytoid cells; PMBL hard to separate from HL/DLBCL on small mediastinal biopsies; pediatric mature B-NHL is highly proliferative; NHL in children behaves systemically (haematological dissemination) unlike HL.
@@ -125,10 +125,10 @@ Q: What is the salvage rate for children with relapsed mature B-NHL according to
 - 100% with rituximab
 - About 60%
 E: Frontline cure exceeds 90%, but relapse is rarely salvageable, so palliation is a reasonable option.
-W: 80% greatly overestimates.
-W: 50% overestimates.
-W: No regimen cures all relapses.
-W: 60% overestimates.
+W: About 80% greatly overstates salvage; relapsed mature B-cell lymphoma is one of the hardest situations in paediatric oncology.
+W: About 50% also overstates it; the short, intensive frontline regimens leave little in reserve.
+W: 100% with rituximab is wrong; rituximab improves frontline results but does not cure relapse reliably.
+W: About 60% overstates it and would not support palliation as a reasonable discussion.
 Q: In ALCL with a variant (non-NPM) ALK translocation, how does the ALK stain look?
 * Cytoplasmic-only staining (no nuclear staining)
 - Nuclear and cytoplasmic staining
@@ -136,10 +136,10 @@ Q: In ALCL with a variant (non-NPM) ALK translocation, how does the ALK stain lo
 - Membranous CD20 pattern
 - Nucleolar only
 E: The NPM–ALK t(2;5) gives nuclear plus cytoplasmic staining because NPM shuttles to the nucleus.
-W: Nuclear plus cytoplasmic staining indicates the nucleophosmin partner.
-W: The stain is positive, just differently distributed.
-W: That is a B-cell membrane pattern, not this stain.
-W: A nucleolar pattern is not described.
+W: Nuclear with cytoplasmic staining indicates the nucleophosmin partner of t(2;5), because that protein shuttles to the nucleolus and carries the fusion with it.
+W: Negative staining would indicate ALK-negative disease, which is a separate and generally worse category.
+W: A membranous CD20 pattern is a B-cell marker distribution and is irrelevant to an ALK stain.
+W: A nucleolar-only pattern is not described for any ALK fusion partner.
 Q: How does pediatric-type follicular lymphoma differ from adult FL?
 * It usually lacks BCL2 overexpression and t(14;18)
 - It always has t(14;18)
@@ -147,10 +147,10 @@ Q: How does pediatric-type follicular lymphoma differ from adult FL?
 - It transforms in most cases
 - It expresses CD30
 E: It is typically localised (head and neck, testis) with an excellent prognosis, often after excision alone.
-W: The adult form carries that translocation.
-W: It is usually localised, not disseminated.
-W: Transformation is rare.
-W: That antigen marks anaplastic large cell lymphoma.
+W: Always having t(14;18) describes adult follicular lymphoma, where the translocation drives BCL2 overexpression and prevents germinal centre B cells from dying.
+W: Always being disseminated is the adult pattern; the paediatric type is characteristically localised and often cured by excision.
+W: Transforming in most cases is again the adult concern; transformation is rare in the paediatric type.
+W: Expressing CD30 points to anaplastic large cell lymphoma, not to a follicular lymphoma of either kind.
 Q: What OS does Pizzo quote for relapsed lymphoblastic lymphoma?
 * Less than 30%
 - About 90%
@@ -158,7 +158,7 @@ Q: What OS does Pizzo quote for relapsed lymphoblastic lymphoma?
 - Under 1%
 - About 75%
 E: Allogeneic HSCT after re-induction is the main option, as autologous HSCT fails.
-W: 90% is the figure for newly diagnosed disease.
-W: 60% overestimates.
-W: Under 1% underestimates.
-W: 75% overestimates.
+W: About 90% is the outcome for newly diagnosed lymphoblastic lymphoma, not for relapse.
+W: About 60% overstates post-relapse survival considerably.
+W: Under 1% understates it; a minority are salvaged with reinduction and allogeneic transplantation.
+W: About 75% overstates it and would not justify transplantation as the main option.

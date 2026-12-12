@@ -57,11 +57,11 @@ Q: Inherited polymorphisms in which genes have been linked to ALL susceptibility
 - APC and MUTYH
 - VHL and SDHB
 - PTCH1 and SUFU
-E: Common germline variants in ARID5B and IKZF1 modify ALL risk.
-W: BRCA1/2 predispose to breast/ovarian cancer, not ALL susceptibility in GWAS.
-W: APC and MUTYH cause polyposis syndromes and colorectal cancer.
-W: VHL and SDHB cause renal cancer, haemangioblastoma and paraganglioma.
-W: PTCH1 and SUFU cause Gorlin syndrome and SHH medulloblastoma.
+E: Common germline variants in ARID5B and IKZF1 modify ALL risk; both encode transcription-regulating proteins involved in lymphoid development, and the risk alleles are commoner in Hispanic populations.
+W: BRCA1 and BRCA2 are homologous recombination repair genes, predisposing to breast, ovarian, pancreatic and prostate cancer, not to ALL.
+W: APC and MUTYH cause familial adenomatous polyposis and MUTYH-associated polyposis, with colorectal cancer.
+W: VHL and SDHB cause von Hippel-Lindau disease and hereditary paraganglioma-phaeochromocytoma.
+W: PTCH1 and SUFU are SHH-pathway genes causing Gorlin syndrome and SHH-subgroup medulloblastoma.
 
 
 Q: Childhood ALL accounts for approximately what proportion of all childhood cancers?
@@ -82,10 +82,10 @@ Q: Which population has the highest reported incidence of childhood ALL in the U
 - Non-Hispanic White children of Northern European descent only
 - Native Hawaiian children
 E: Hispanic children have the highest incidence of ALL in the US (partly linked to germline ARID5B, GATA3 and IKZF1 variants) and also poorer outcomes, especially with Ph-like ALL.
-W: Black children have the lowest ALL incidence in the US.
-W: Asian children have intermediate, not the highest, incidence.
-W: White children have high incidence but below Hispanic children.
-W: Native Hawaiian children are not reported as the highest-incidence group.
+W: Black children have a lower reported incidence of ALL than white or Hispanic children in the United States.
+W: Asian children have an intermediate incidence, below that of Hispanic children.
+W: Non-Hispanic white children of Northern European descent have a high incidence but below the Hispanic figure.
+W: Native Hawaiian and Pacific Islander children are not the group with the highest reported incidence.
 Q: Which environmental exposure is an established cause of childhood ALL?
 * Ionising radiation (including in utero exposure)
 - Power-line electromagnetic fields
@@ -93,9 +93,9 @@ Q: Which environmental exposure is an established cause of childhood ALL?
 - Routine childhood vaccination
 - Maternal coffee intake
 E: Ionising radiation is the best-established environmental cause. Electromagnetic fields, vaccinations and dietary exposures have not been shown to be causal.
-W: Large studies have not proven a causal link between power-line fields and ALL.
-W: No convincing evidence links mobile phone use to childhood ALL.
-W: Vaccination is not a cause; early immune stimulation may even be protective.
+W: Power-line electromagnetic fields have been studied repeatedly and no causal relationship has been established.
+W: Mobile phone use has no established link to childhood leukaemia.
+W: Routine childhood vaccination has no causal link; if anything, early infectious exposure may be protective under the delayed-infection hypothesis.
 W: Maternal coffee intake is not an established cause.
 Q: The "delayed infection" hypothesis (Greaves) proposes that common precursor B-ALL arises when:
 * A prenatal pre-leukaemic clone meets an abnormal immune response to infection because of reduced early-life microbial exposure
@@ -137,10 +137,10 @@ Q: Germline variants of which transcription factor gene cause familial thrombocy
 - CEBPA
 - TP53
 E: Germline ETV6 variants cause autosomal dominant thrombocytopenia and B-ALL predisposition. PAX5 and IKZF1 germline variants also cause familial B-ALL.
-W: Germline RUNX1 causes familial platelet disorder with predisposition to myeloid (and occasionally T-) malignancy, not mainly B-ALL.
-W: GATA2 deficiency predisposes to MDS/AML with monocytopenia, not B-ALL thrombocytopenia.
-W: Germline CEBPA causes familial AML.
-W: Germline TP53 (Li–Fraumeni) is linked to low-hypodiploid ALL, not familial thrombocytopenia.
+W: RUNX1 germline mutation causes familial platelet disorder with predisposition to myeloid malignancy, chiefly AML and MDS rather than T-ALL.
+W: GATA2 deficiency causes MonoMAC syndrome with MDS and AML, plus mycobacterial and HPV infection, so the stem's description of it is wrong but so is confining it to AML alone.
+W: CEBPA germline mutation causes familial AML with biallelic somatic loss.
+W: TP53 germline mutation causes Li-Fraumeni syndrome, with sarcoma, breast cancer, adrenocortical carcinoma and hypodiploid ALL.
 Q: Children with Down syndrome have what approximate relative risk of developing ALL?
 * About 10–20 times
 - About 1.5 times
@@ -148,10 +148,10 @@ Q: Children with Down syndrome have what approximate relative risk of developing
 - No increased risk
 - Lower risk than the general population
 E: DS confers ~10–20-fold ALL risk and an even higher (~150-fold) risk of myeloid leukaemia under 4 years.
-W: 1.5-fold is far too low for trisomy 21.
-W: ~100–150-fold applies to myeloid leukaemia (ML-DS) under age 4, not ALL.
-W: DS clearly increases ALL risk.
-W: DS does not protect against ALL; only solid tumours are rarer.
+W: About 1.5 times greatly understates the association, which is one of the strongest known for a constitutional disorder.
+W: About 100 times overstates the ALL risk; that order of magnitude applies to myeloid leukaemia in the first four years.
+W: No increased risk contradicts a well-established association.
+W: A lower risk than the general population reverses the finding entirely.
 Q: The male-to-female ratio in childhood ALL is approximately:
 * 1.2–1.3 : 1, with a stronger male excess in T-ALL
 - 1 : 2
@@ -159,10 +159,10 @@ Q: The male-to-female ratio in childhood ALL is approximately:
 - Exactly 1 : 1
 - Female excess in T-ALL
 E: There is a slight male predominance overall, more marked in T-ALL and in adolescents.
-W: There is a male, not female, predominance.
-W: 3:1 overstates; even T-ALL is about 4:1 only in some series, and B-ALL is ~1.2:1.
-W: A slight male excess exists, so not exactly 1:1.
-W: T-ALL shows a strong male, not female, excess.
+W: A 1:2 ratio would mean a female excess, the reverse of what is observed.
+W: A 3:1 ratio in all subtypes overstates the male excess, which is slight overall.
+W: An exactly 1:1 ratio misses the consistent small male predominance.
+W: A female excess in T-ALL reverses the subtype pattern, since the male excess is strongest in T-ALL.
 Q: Which germline condition presents with café-au-lait spots and predisposes to ALL, lymphoma and early colorectal cancer?
 * Constitutional mismatch repair deficiency (biallelic MMR mutations)
 - Li–Fraumeni syndrome
@@ -949,10 +949,10 @@ Q: An M2 marrow contains what percentage of blasts?
 - >50%
 - 1–5%
 E: Marrow status is graded M1 (≤5% blasts), M2 (5–25%) and M3 (>25%); an M3 marrow after induction is induction failure.
-W: Under 5% blasts is M1, the morphological remission marrow.
-W: Over 25% blasts is M3, which after induction means induction failure.
-W: Over 50% is not a separate category; it falls within M3.
-W: 1–5% blasts is still M1, though MRD testing may show residual disease.
+W: Under 5% blasts defines an M1 marrow, the remission-level response.
+W: Over 25% defines an M3 marrow, which after induction means induction failure.
+W: Over 50% is within the M3 range but is not the defining threshold.
+W: 1 to 5% is within the M1 range rather than a separate category.
 Q: Which MRD method has the highest sensitivity?
 * Next-generation sequencing (1 in 10⁶)
 - Multicolour flow cytometry (1 in 10⁴)
@@ -1050,10 +1050,10 @@ Q: Which sex-related outcome difference has been observed in ALL?
 - Girls require longer therapy
 - Boys have fewer late relapses
 E: Boys have historically had slightly worse outcomes, partly from testicular relapse, so older COG protocols gave boys longer maintenance; newer protocols use the same length for both sexes.
-W: Girls do slightly better, not much worse, so this is reversed.
-W: A small male disadvantage has been observed, so "no difference" is wrong.
-W: Older COG protocols treated boys longer, not girls.
-W: Boys had more late relapses, including testicular relapses, not fewer.
+W: Girls having a much worse prognosis reverses the observed difference, which slightly favours girls.
+W: Saying no difference has ever been observed ignores the finding that led to longer maintenance for boys.
+W: Girls requiring longer therapy is the reverse of the older protocol design, in which boys received the extra year.
+W: Boys having fewer late relapses is also reversed; testicular and late marrow relapse are commoner in boys.
 Q: Which genetic subtype is associated with a favourable prognosis in T-ALL?
 * NOTCH1/FBXW7 mutation without RAS/PTEN alterations
 - ETP-ALL with KMT2A rearrangement
@@ -1241,10 +1241,10 @@ Q: Why is dexamethasone preferred over prednisone in many ALL regimens?
 - Less hyperglycaemia
 - No behavioural side effects
 E: Dexamethasone penetrates the CNS better than prednisone and lowers CNS relapse, at the cost of more infections, osteonecrosis (especially over 10 years) and behavioural effects.
-W: Dexamethasone raises, not lowers, osteonecrosis risk, especially in children over 10.
-W: Dexamethasone causes more infections than prednisone, not fewer.
-W: Dexamethasone causes more hyperglycaemia, not less.
-W: Dexamethasone causes more behavioural and mood effects, not none.
+W: A lower risk of osteonecrosis is the opposite; dexamethasone causes more osteonecrosis, particularly in children over 10.
+W: Fewer infections is also reversed; dexamethasone carries a higher infection risk during induction.
+W: Less hyperglycaemia is not a dexamethasone advantage; steroid-induced hyperglycaemia occurs with both.
+W: Freedom from behavioural side effects is wrong; behavioural disturbance is more pronounced with dexamethasone.
 Q: In maintenance, the target ANC for titrating 6-MP and MTX is generally:
 * 0.5–1.5 × 10⁹/L
 - Over 5 × 10⁹/L
@@ -1354,10 +1354,10 @@ Q: Which T-ALL subgroup carries an excellent prognosis?
 - TP53 mutated
 - Induction failure
 E: TLX1 (HOX11)-rearranged T-ALL, usually t(10;14), has a cortical phenotype and an excellent prognosis.
-W: KMT2A-rearranged ETP-ALL is not favourable; ETP-ALL has stem-cell-like biology.
-W: NUP214–ABL1 T-ALL without a TKI is not favourable; with an ABL inhibitor it may respond.
-W: TP53-mutated leukaemia has an adverse prognosis.
-W: Induction failure is a very high-risk feature in T-ALL.
+W: Early T-cell precursor ALL with KMT2A rearrangement is a high-risk group with poor early response.
+W: NUP214-ABL1 without a tyrosine kinase inhibitor is adverse; the fusion is a target, and leaving it untreated loses that advantage.
+W: TP53 mutation confers chemoresistance and a poor outcome in T-ALL as elsewhere.
+W: Induction failure is the worst prognostic feature in T-ALL and usually leads to transplant.
 Q: NUP214–ABL1 in T-ALL may respond to:
 * ABL kinase inhibitors (imatinib, dasatinib)
 - ATRA
@@ -1473,10 +1473,10 @@ Q: According to Interfant-06, which infants may benefit from HSCT in first remis
 - KMT2A-germline infants
 - No infants benefit; HSCT is contraindicated
 E: Interfant-06 found that only high-risk infants (KMT2A-rearranged, under 6 months, with WBC ≥300 × 10⁹/L or poor prednisone response) may benefit from HSCT in CR1; COG reported about 48% EFS regardless of HSCT.
-W: Not all KMT2A-rearranged infants benefit; only the highest-risk subgroup.
-W: Older infants without other high-risk features did not benefit from transplant.
-W: KMT2A-germline infants do well with chemotherapy alone (EFS about 75% or more).
-W: HSCT is not contraindicated; it may help a defined high-risk subgroup.
+W: All KMT2A-rearranged infants is too broad; the trial showed no benefit for the lower-risk KMT2A-rearranged group.
+W: All infants older than 6 months is the wrong direction; older age is itself a favourable feature.
+W: KMT2A-germline infants have a good prognosis with chemotherapy alone and should not be transplanted in first remission.
+W: Saying no infants benefit and that transplant is contraindicated overstates the negative result.
 
 
 Q: Infant ALL accounts for approximately what proportion of childhood ALL?
@@ -1508,10 +1508,10 @@ Q: Typical presenting features of infant ALL include:
 - Mediastinal mass
 - Hypercalcaemia
 E: Infants with ALL often present with hyperleukocytosis, massive hepatosplenomegaly, CNS disease and leukaemia cutis.
-W: A low WBC without organomegaly is the opposite of infant ALL.
-W: Isolated thrombocytopenia suggests immune thrombocytopenia (ITP), not infant ALL.
-W: A mediastinal mass is typical of T-ALL in older boys.
-W: Hypercalcaemia is linked to TCF3–HLF t(17;19) B-ALL, not infant ALL.
+W: A low white cell count with no organomegaly is the opposite of the usual infant picture.
+W: Isolated thrombocytopenia suggests immune thrombocytopenia rather than infant leukaemia.
+W: A mediastinal mass points to T-ALL or lymphoblastic lymphoma in older children and adolescents.
+W: Hypercalcaemia occurs in some leukaemias and lymphomas but is not a typical infant presenting feature.
 Q: The Interfant regimens combine:
 * ALL-type therapy with AML-type drugs (cytarabine) and high-dose MTX
 - Pure AML therapy only
@@ -1552,10 +1552,10 @@ Q: Which menin inhibitor is approved for relapsed KMT2A-rearranged acute leukaem
 - Ivosidenib
 - Selinexor
 E: Revumenib, a menin inhibitor approved by the FDA in 2024 (age 1 year or more), disrupts menin–KMT2A binding; differentiation syndrome and QTc prolongation are its main toxicities.
-W: Venetoclax is a BCL-2 inhibitor, used in AML and CLL, not a menin inhibitor.
-W: Gilteritinib is a FLT3 inhibitor used in FLT3-mutated AML.
-W: Ivosidenib is an IDH1 inhibitor used in IDH1-mutated AML and cholangiocarcinoma.
-W: Selinexor is an XPO1 (exportin) inhibitor used in myeloma.
+W: Venetoclax is a BCL2 inhibitor, used with hypomethylating agents or chemotherapy in AML.
+W: Gilteritinib is a FLT3 inhibitor for relapsed FLT3-mutated AML.
+W: Ivosidenib is an IDH1 inhibitor for IDH1-mutated AML.
+W: Selinexor is an XPO1 inhibitor used in myeloma and some lymphomas.
 Q: Infant ALL without KMT2A rearrangement has:
 * A much better prognosis, similar to older children
 - A worse prognosis than KMT2A-r ALL
@@ -1563,10 +1563,10 @@ Q: Infant ALL without KMT2A rearrangement has:
 - No CNS disease ever
 - Mandatory HSCT
 E: Infant ALL without KMT2A rearrangement has a much better prognosis, with EFS around 75% or more, close to older children.
-W: KMT2A-germline infants do better, not worse, than KMT2A-rearranged infants.
-W: Infant ALL, with or without KMT2A rearrangement, is B-lineage.
-W: CNS disease can still occur in KMT2A-germline infants.
-W: HSCT is not needed; these infants do well with chemotherapy.
+W: A worse prognosis than KMT2A-rearranged disease reverses the relationship; the rearrangement is the adverse feature.
+W: A T-cell phenotype is not characteristic; infant ALL is almost always B-lineage.
+W: Never having central nervous system disease is wrong; CNS involvement can occur in any infant ALL.
+W: Mandatory transplant is not indicated for a group whose outcome with chemotherapy is good.
 Q: Why are drug doses reduced in infants on ALL therapy?
 * Immature organ function and greater toxicity risk (doses by age or weight)
 - Infants metabolise drugs faster
@@ -1607,10 +1607,10 @@ Q: Maternal exposure most associated with infant KMT2A-rearranged leukaemia in e
 - Maternal smoking cessation
 - Caesarean delivery
 E: Infant KMT2A-rearranged leukaemia resembles therapy-related 11q23 leukaemia, suggesting in utero exposure to topoisomerase II inhibitors (some drugs, dietary flavonoids) as a cause.
-W: Maternal folate supplementation is not a risk factor and may be protective.
-W: Paracetamol in pregnancy has not been linked to KMT2A-rearranged infant leukaemia.
-W: Stopping smoking is not a risk factor for infant leukaemia.
-W: Mode of delivery is not linked to KMT2A-rearranged infant leukaemia.
+W: Maternal folate supplementation is associated with a lower, not higher, risk of childhood leukaemia.
+W: Paracetamol use in pregnancy has no established link to infant leukaemia.
+W: Smoking cessation is protective rather than causative.
+W: Caesarean delivery has been studied in relation to childhood ALL but is not the exposure implicated in KMT2A-rearranged infant disease.
 
 @T all-ds | Acute lymphoblastic leukemia | Down syndrome-associated ALL | easy | Lanzkowsky ch. 18
 R: Children with Down syndrome have a 20-fold increased risk of ALL. DS-ALL lacks T-ALL and is depleted of favourable subtypes (hyperdiploidy, ETV6-RUNX1). About a third have JAK2 mutations and P2RY8-CRLF2 fusion with CRLF2 overexpression. Increased toxicity, especially from high-dose methotrexate, and infection-related mortality. Supportive care: hospitalise through induction until count recovery, check immunoglobulins and give IVIG if low, culture and give antibiotics for any clinical change even without febrile neutropenia.
@@ -1912,10 +1912,10 @@ Q: Which germline variant affects methotrexate clearance and toxicity in ALL?
 - UGT1A1*28
 - DPYD*2A
 E: SLCO1B1 polymorphisms alter the OATP1B1 transporter that handles methotrexate, changing clearance and the risk of gastrointestinal toxicity and delayed elimination.
-W: TPMT*3A affects thiopurine inactivation through S-methylation, not methotrexate transport.
-W: CYP3A5*3 is the non-expresser allele affecting vincristine clearance, and predicts more neuropathy.
-W: UGT1A1*28 reduces glucuronidation of SN-38 and increases irinotecan toxicity, giving diarrhoea and neutropenia.
-W: DPYD*2A impairs dihydropyrimidine dehydrogenase and causes severe fluoropyrimidine toxicity.
+W: TPMT*3A impairs thiopurine methyltransferase and causes mercaptopurine toxicity, not altered methotrexate clearance.
+W: CYP3A5*3 affects tacrolimus and some other drug metabolism, not methotrexate handling.
+W: UGT1A1*28 impairs glucuronidation and causes irinotecan toxicity through SN-38 accumulation.
+W: DPYD*2A impairs dihydropyrimidine dehydrogenase and causes fluoropyrimidine toxicity.
 Q: CYP3A5 non-expressers on vincristine have:
 * Increased neurotoxicity
 - Reduced neurotoxicity

@@ -10,10 +10,10 @@ Q: Why is intrathecal methotrexate dosed by age rather than body surface area?
 - Methotrexate is not distributed in CSF
 - Age dosing allows a higher total dose
 E: Age-based IT dosing gives more consistent CSF exposure and less neurotoxicity.
-W: Cost is not the reason.
-W: Body surface area can be calculated at any age.
-W: The drug does distribute in cerebrospinal fluid.
-W: Age dosing matches compartment volume, not total dose escalation.
+W: Cost is not the reason; the two dosing methods cost the same.
+W: Body surface area can be calculated at any age, so inability to compute it is not the issue.
+W: Methotrexate does distribute through the cerebrospinal fluid, which is the whole basis of intrathecal therapy.
+W: Allowing a higher total dose is not the aim; age-based dosing matches the drug to the compartment volume rather than escalating exposure.
 Q: How do KRAS G12C inhibitors such as sotorasib work?
 * They covalently bind the mutant cysteine and lock KRAS in its inactive GDP-bound state
 - They block farnesylation
@@ -21,10 +21,10 @@ Q: How do KRAS G12C inhibitors such as sotorasib work?
 - They degrade wild-type KRAS
 - They activate GAP proteins
 E: Wild-type KRAS is spared. G12C is rare in pediatric tumours.
-W: Farnesylation inhibitors were an earlier, unsuccessful strategy.
-W: MEK inhibitors act downstream.
-W: They spare the wild-type protein.
-W: They do not restore GTPase-activating protein function.
+W: Blocking farnesylation was the earlier strategy, tested with tipifarnib in juvenile myelomonocytic leukaemia, and it failed because alternative prenylation rescued RAS.
+W: Inhibiting MEK acts downstream of RAS and affects wild-type signalling throughout the body, which is why it causes rash and retinopathy.
+W: Degrading wild-type KRAS is the opposite of the design; sparing the wild-type protein is what makes these inhibitors tolerable.
+W: Activating GTPase-activating proteins would be a way of restoring hydrolysis, but these drugs act by covalent trapping instead.
 Q: How often does HDMTX cause nephrotoxicity despite hydration and alkalinisation?
 * In almost 2% of infusions
 - In 50%
@@ -32,10 +32,10 @@ Q: How often does HDMTX cause nephrotoxicity despite hydration and alkalinisatio
 - In about 20%
 - Only with doses below 1 g/m²
 E: Delayed clearance is treated with high-dose leucovorin, more hydration and glucarpidase.
-W: 50% greatly overestimates.
-W: It does occur despite precautions.
-W: 20% overestimates.
-W: It occurs with high doses, not low ones.
+W: 50% greatly overstates it; nephrotoxicity at that rate would make high-dose methotrexate unusable.
+W: Never is wrong; the hazard persists despite hydration and alkalinisation, which is why levels are monitored.
+W: About 20% overstates it by an order of magnitude.
+W: Occurring only below 1 g/m2 is backwards; nephrotoxicity is a problem of high-dose rather than low-dose therapy.
 Q: How does proton dose deposition differ from photon dose deposition?
 * Protons enter at about 20–30% of the maximal dose and deposit most of it at a set depth (Bragg peak), with little exit dose
 - Protons deposit maximal dose at the skin
@@ -43,10 +43,10 @@ Q: How does proton dose deposition differ from photon dose deposition?
 - Protons and photons are identical
 - Protons only treat superficial tumours
 E: Spreading the Bragg peak (SOBP) covers the target. Proton dose is expressed in cobalt gray equivalents.
-W: Maximal dose is deposited at depth, not at the skin.
-W: The exit dose is smaller, not larger.
-W: The depth–dose profiles differ.
-W: Depth can be adjusted by energy.
+W: Maximal dose at the skin is the pattern of superficial orthovoltage radiotherapy, not of protons, which deposit their peak at depth.
+W: A larger exit dose is the opposite of the proton advantage; essentially no dose is deposited beyond the Bragg peak.
+W: Being identical to photons would remove the entire rationale for proton therapy in children.
+W: Treating only superficial tumours is wrong; the depth of the peak is set by beam energy, so deep targets are reachable.
 Q: When does post-cranial-RT somnolence syndrome typically occur?
 * About 4–8 weeks after irradiation
 - During the first fraction
@@ -54,10 +54,10 @@ Q: When does post-cranial-RT somnolence syndrome typically occur?
 - Within 24 hours
 - Only after spinal RT
 E: Somnolence, anorexia and low-grade fever from transient demyelination are usually self-limited.
-W: The first fraction is far too early.
-W: Five years is the window for late effects.
-W: Within 24 hours is too early.
-W: It follows cranial, not spinal, irradiation.
+W: During the first fraction is far too early; the syndrome reflects transient demyelination that takes weeks to develop.
+W: After 5 years is the window for late effects such as necrosis, vasculopathy, endocrine failure and second tumours.
+W: Within 24 hours is also too early; acute reactions at that point are oedema-related.
+W: Following spinal rather than cranial irradiation is incorrect; the syndrome follows cranial irradiation.
 Q: How often were dyslipidaemia and diabetes found in HSCT survivors in Pizzo's cited cohort?
 * Dyslipidaemia 18% and diabetes 7%
 - Both under 1%
@@ -65,7 +65,7 @@ Q: How often were dyslipidaemia and diabetes found in HSCT survivors in Pizzo's 
 - Neither is increased
 - Diabetes 30% and dyslipidaemia 2%
 E: Metabolic syndrome risk (TBI, abdominal RT, steroids) needs lifelong screening.
-W: Both figures are higher than that.
-W: Both figures are far lower than that.
-W: Both are increased compared with the general population.
-W: The figures are the wrong way round.
+W: Both under 1% would mean no excess over the general population, which is not what long-term follow-up shows.
+W: Dyslipidaemia 70% and diabetes 50% overstates both by several-fold.
+W: Neither being increased contradicts the metabolic consequences of total body irradiation, abdominal irradiation and prolonged steroids.
+W: Diabetes 30% with dyslipidaemia 2% reverses the two and exaggerates the diabetes figure.

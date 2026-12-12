@@ -13,10 +13,10 @@ Q: In the International Immunodeficiency Cancer Registry, which PID accounted fo
 - SCID
 - X-linked agammaglobulinaemia
 E: Followed by CVID 24% and WAS 16%.
-W: CVID is less.
-W: WAS is less.
-W: SCID is less.
-W: XLA is less.
+W: Common variable immunodeficiency accounted for about 24%, the second largest share, with lymphoma and gastric carcinoma predominating.
+W: Wiskott-Aldrich syndrome accounted for about 16%, with EBV-driven lymphoma the typical malignancy.
+W: Severe combined immunodeficiency contributed a smaller share, partly because affected infants are transplanted or die early.
+W: X-linked agammaglobulinaemia contributed a small share; the absence of B cells removes the usual substrate for lymphoma.
 Q: XLP type 1 is caused by mutations in:
 * SH2D1A (SAP)
 - BIRC4 (XIAP)
@@ -24,10 +24,10 @@ Q: XLP type 1 is caused by mutations in:
 - ATM
 - WAS
 E: XLP2 is caused by XIAP/BIRC4; both present with EBV-driven HLH.
-W: XIAP is XLP2.
-W: PRF1 is FHL2.
-W: ATM is AT.
-W: WAS is WAS.
+W: XIAP (BIRC4) mutation causes XLP type 2, which presents with haemophagocytosis, splenomegaly, uveitis and very early-onset inflammatory bowel disease rather than lymphoma.
+W: PRF1 encodes perforin and causes familial haemophagocytic lymphohistiocytosis type 2, with an identical clinical syndrome but no X-linked inheritance.
+W: ATM causes ataxia-telangiectasia, with cerebellar ataxia, telangiectasia and radiosensitivity.
+W: WAS causes Wiskott-Aldrich syndrome, with eczema, microthrombocytopenia and immunodeficiency.
 Q: The cardinal presentation of XLP1 after primary EBV infection is:
 * Fulminant infectious mononucleosis/EBV-HLH with liver failure
 - Isolated thrombocytopenia
@@ -35,10 +35,10 @@ Q: The cardinal presentation of XLP1 after primary EBV infection is:
 - Recurrent pyogenic infections only
 - Eczema and microthrombocytopenia
 E: Lymphoma and dysgammaglobulinaemia are other phenotypes.
-W: Isolated thrombocytopenia is not it.
-W: Burkitt at birth is wrong.
-W: Pyogenic infections are not cardinal.
-W: Eczema/microthrombocytopenia is WAS.
+W: Isolated thrombocytopenia is not the cardinal presentation; the characteristic event is an overwhelming, often fatal, response to primary infection.
+W: Burkitt lymphoma at birth is not described; lymphoma in this syndrome occurs later and is usually a B-cell lymphoma after EBV exposure.
+W: Recurrent pyogenic infection is the pattern of antibody deficiency such as X-linked agammaglobulinaemia, not of this condition.
+W: Eczema with microthrombocytopenia is the Wiskott-Aldrich triad, a different X-linked disorder.
 Q: ATM, mutated in ataxia-telangiectasia, belongs to which kinase family?
 * Phosphatidylinositol 3-kinase–related kinases
 - Receptor tyrosine kinases
@@ -46,10 +46,10 @@ Q: ATM, mutated in ataxia-telangiectasia, belongs to which kinase family?
 - MAP kinases
 - JAK kinases
 E: ATM activates checkpoints and p53 after double-strand breaks.
-W: Not RTK.
-W: Not CDK.
-W: Not MAPK.
-W: Not JAK.
+W: Receptor tyrosine kinases such as FLT3, KIT and ALK sit at the cell surface and signal from outside; ATM is a nuclear DNA-damage sensor.
+W: Cyclin-dependent kinases drive the cell cycle and are the targets of palbociclib and ribociclib.
+W: MAP kinases relay RAS signalling to the nucleus, the pathway targeted by MEK inhibitors.
+W: JAK kinases associate with cytokine receptors and are targeted by ruxolitinib.
 Q: Prolonged iatrogenic immunosuppression increases the risk of which virus-associated solid tumour?
 * HHV-8 associated Kaposi sarcoma
 - EBV-negative Wilms tumour
@@ -57,10 +57,10 @@ Q: Prolonged iatrogenic immunosuppression increases the risk of which virus-asso
 - Hepatitis B neuroblastoma
 - HTLV-1 osteosarcoma
 E: HPV-associated squamous carcinomas also increase.
-W: Wilms is not virus-associated.
-W: HPV does not cause RB.
-W: HBV does not cause NB.
-W: HTLV-1 causes ATLL.
+W: Wilms tumour is not virus-associated at all; it arises from persistent nephrogenic rests.
+W: Retinoblastoma is caused by biallelic RB1 loss and has no viral association.
+W: Neuroblastoma is not caused by hepatitis B or any other virus; it arises from neural crest precursors.
+W: HTLV-1 causes adult T-cell leukaemia/lymphoma, not osteosarcoma.
 
 @T h-nrsts | Rhabdomyosarcoma and soft-tissue sarcomas | Advanced NRSTS epidemiology, risk and surgery (Pizzo) | hard | Pizzo ch. 26
 R: ~7% of STS patients have monogenic predisposition (higher in children): Li–Fraumeni, hereditary RB, Werner, NF1 (MPNST lifetime 6–13%), FAP (desmoid fibromatosis ~10%). CCSS: secondary sarcoma risk >9-fold; risk factors primary sarcoma, prior SMN, RT, high-dose anthracyclines/alkylators. Grading more reliable on incisional than needle biopsy. Metastases uncommon, mostly lung; bone/liver/brain <10% of metastatic; marrow exceedingly rare. ARST0332: high risk (metastatic) ~15% survival; intermediate (unresectable, or high-grade >5 cm) ~50% — unresectable tumours die of local progression, large high-grade of distant spread. Surgery: en bloc excision including reactive zone without breaching pseudocapsule; whole compartment removal almost never needed; amputation for e.g. ray resection in digital epithelioid sarcoma or infant with tumour encasing knee neurovascular bundle. Nodal metastases <10% overall; >15% only in clear cell and epithelioid sarcoma → sentinel node biopsy.
@@ -78,10 +78,10 @@ Q: Desmoid fibromatosis develops in approximately what proportion of patients wi
 - 60%
 - 90%
 E: Desmoid fibromatosis develops in about 10% of patients with FAP. APC loss stabilises β-catenin; sporadic desmoids instead carry CTNNB1 mutations.
-W: 1% underestimates it.
-W: 30% overestimates it.
-W: 60% overestimates it.
-W: 90% is closer to the lifetime colorectal cancer risk in untreated FAP.
+W: 1% greatly understates it; desmoids are common enough in familial adenomatous polyposis to be a leading cause of death after colectomy.
+W: 30% overstates it by threefold.
+W: 60% overstates it considerably and would make desmoid disease almost universal.
+W: 90% is far above any reported figure.
 Q: The lifetime risk of MPNST in NF1 cited by Pizzo is:
 * 6–13%
 - <1%
@@ -89,10 +89,10 @@ Q: The lifetime risk of MPNST in NF1 cited by Pizzo is:
 - 50%
 - 80%
 E: Pizzo cites a lifetime MPNST risk of 6–13% in NF1. Lanzkowsky quotes up to 15%, so both sources agree on roughly one in ten.
-W: Under 1% underestimates it; it is closer to the risk in the general population.
-W: 25–30% overestimates it.
-W: 50% is the chance that a child of a parent with NF1 inherits it.
-W: 80% overestimates it.
+W: Under 1% badly understates the risk and would not justify surveillance of plexiform neurofibromas.
+W: 25 to 30% overstates it; most people with neurofibromatosis type 1 never develop a malignant nerve sheath tumour.
+W: 50% greatly overstates it.
+W: 80% is far above any published estimate.
 Q: In ARST0332, long-term survival of metastatic NRSTS was approximately:
 * 15%
 - 50%
@@ -100,10 +100,10 @@ Q: In ARST0332, long-term survival of metastatic NRSTS was approximately:
 - 90%
 - 2%
 E: In ARST0332, long-term survival for metastatic NRSTS was about 15%. Intermediate-risk patients had about 50%, and low-risk patients did very well.
-W: 50% is the survival of the intermediate-risk group.
-W: 75% overestimates it.
-W: 90% is closer to the outcome of the low-risk group.
-W: 2% underestimates it.
+W: 50% is the figure for the intermediate-risk group, not for metastatic disease.
+W: 75% overstates metastatic outcome substantially; that range fits localised, resected disease.
+W: 90% is close to the low-risk outcome, not the metastatic one.
+W: 2% greatly understates it; a minority of children with metastatic non-rhabdomyosarcoma soft tissue sarcoma are cured.
 Q: In intermediate-risk NRSTS, patients with unresectable tumours typically die from:
 * Local tumour progression
 - Distant metastases
@@ -111,10 +111,10 @@ Q: In intermediate-risk NRSTS, patients with unresectable tumours typically die 
 - Second malignancies
 - Infection
 E: In intermediate-risk NRSTS, patients with unresectable tumours mostly die from local tumour progression. Large high-grade tumours that are resected, by contrast, fail mainly with distant metastases.
-W: Distant metastases are the main failure in large high-grade tumours that were resected.
-W: Treatment toxicity causes fewer deaths.
-W: Second malignancies cause fewer deaths in this group.
-W: Infection causes fewer deaths.
+W: Distant metastases are the dominant failure pattern in large, high-grade tumours that have been resected, not in the unresectable group.
+W: Treatment toxicity is not the usual cause of death in this group.
+W: Second malignancies occur years later and are not the cause of death in this setting.
+W: Infection is a treatment complication rather than the typical mode of failure.
 Q: Which NRSTS subtypes have regional nodal metastasis rates consistently above 15%?
 * Clear cell sarcoma and epithelioid sarcoma
 - Synovial sarcoma and MPNST
@@ -133,10 +133,10 @@ Q: Grading of soft-tissue sarcoma is more reliable on:
 - Frozen section only
 - Serum markers
 E: Soft-tissue sarcoma is graded more reliably on an incisional biopsy than on a needle biopsy, and fresh tissue allows cytogenetic and molecular tests.
-W: Fine-needle aspiration gives too little tissue to grade reliably.
-W: Imaging can suggest the type but cannot grade the tumour.
-W: A frozen section can confirm that the sample has tumour but is limited for grading.
-W: No serum markers exist for grading soft-tissue sarcoma.
+W: Fine-needle aspiration gives cytology only and cannot assess architecture, mitotic count or necrosis, all of which grading requires.
+W: Imaging alone cannot grade a sarcoma, though it guides the choice of biopsy site.
+W: Frozen section is used to confirm that diagnostic tissue has been obtained, not to grade the tumour.
+W: Serum markers do not exist for soft tissue sarcoma, unlike for germ cell or hepatic tumours.
 Q: In CCSS, survivors' risk of secondary sarcoma compared with the general population is:
 * More than ninefold higher
 - Equal
@@ -144,10 +144,10 @@ Q: In CCSS, survivors' risk of secondary sarcoma compared with the general popul
 - 100-fold in all
 - Lower
 E: In CCSS, survivors had more than a ninefold higher risk of a second sarcoma than the general population. Earlier radiotherapy and high doses of anthracyclines and alkylating agents raised the risk further.
-W: The risk is raised, not equal.
-W: It is much more than twofold.
-W: It is not 100-fold for all survivors.
-W: The risk is higher, not lower.
+W: Equal risk contradicts the central finding of survivorship studies and would remove the rationale for long-term follow-up.
+W: A twofold increase understates the risk substantially.
+W: A hundredfold increase in all survivors overstates it; the figure varies by exposure and is nearer ninefold overall.
+W: A lower risk reverses the finding entirely.
 
 @T h-endo | Rare tumors and endocrine tumors | Paediatric endocrine tumours (Pizzo) | hard | Pizzo ch. 30
 R: Pituitary adenomas 1.6–2.7% of paediatric supratentorial tumours; >75% in children >12 y, more girls. Primary hypothyroidism can cause pituitary hyperplasia mimicking adenoma and hyperprolactinaemia. Central DI is NOT typical of a benign sellar mass (suggests craniopharyngioma, germinoma, LCH). Atypical adenoma: p53 staining, high mitoses, Ki-67 >3%. Prolactin >250 ng/mL ≈ prolactinoma; discordance → stalk effect, macroprolactin, high-dose hook effect; check IGF-1 for GH co-secretion. Cushing disease refractory → bilateral adrenalectomy (Nelson syndrome risk). Differentiated thyroid cancer (PTC) in children: often nodal and lung (micronodular, basal) metastases yet 10-y survival ~100%; age <10 may recur more; total thyroidectomy ± prophylactic central (level VI) neck dissection for Bethesda V–VI; thyroglobulin with TG antibodies (positive in up to 25%); RAI-refractory → VEGFR TKIs; RET inhibitors (BLU-667/pralsetinib). MTC in children is essentially hereditary (RET): MEN2A codons 609, 611, 618, 620 (exon 10) and 634 (exon 11, commonest); MEN2B M918T.
@@ -165,10 +165,10 @@ Q: Which presentation is NOT typical of a benign pituitary adenoma and should su
 - Headache
 - Galactorrhoea
 E: Central diabetes insipidus is not typical of a benign pituitary adenoma and suggests germinoma, LCH or craniopharyngioma instead.
-W: Bitemporal hemianopia is typical of a macroadenoma pressing on the optic chiasm.
-W: Delayed puberty is typical, from hypogonadism caused by the adenoma or high prolactin.
-W: Headache is typical of an adenoma.
-W: Galactorrhoea is typical of a prolactinoma.
+W: Bitemporal hemianopsia results from chiasmal compression by a suprasellar mass and is entirely typical of a pituitary adenoma.
+W: Delayed puberty follows gonadotrophin deficiency from an enlarging adenoma and is a recognised presentation.
+W: Headache is common with any sellar mass and does not discriminate.
+W: Galactorrhoea follows prolactin excess, either from a prolactinoma or from stalk compression, and is typical rather than atypical.
 Q: A prolactin level above which value makes prolactinoma highly likely?
 * 250 ng/mL
 - 25 ng/mL
@@ -176,10 +176,10 @@ Q: A prolactin level above which value makes prolactinoma highly likely?
 - 100 ng/mL
 - 1000 ng/mL only
 E: A prolactin over 250 ng/mL makes a prolactinoma highly likely. A level out of keeping with the tumour size raises stalk compression, macroprolactin or the hook effect.
-W: 25 ng/mL is about the upper limit of normal.
-W: 50 ng/mL is non-specific and can come from stress, drugs or stalk compression.
-W: 100 ng/mL is suggestive but not highly specific.
-W: 1000 ng/mL is not required; levels this high suggest a large macroprolactinoma.
+W: 25 ng/mL is only marginally above normal and is seen with stress, drugs or stalk compression.
+W: 50 ng/mL remains in the range explained by stalk effect or medication.
+W: 100 ng/mL is suggestive but not conclusive; it may still reflect stalk compression by a non-secreting mass.
+W: Requiring over 1000 ng/mL sets the bar too high and would miss many microprolactinomas.
 Q: Which condition can cause pituitary hyperplasia that mimics an adenoma with hyperprolactinaemia?
 * Severe primary hypothyroidism
 - Graves disease
@@ -198,10 +198,10 @@ Q: Paediatric medullary thyroid carcinoma should be regarded as:
 - A DICER1 manifestation
 - Radiation-induced
 E: Medullary thyroid carcinoma in children is almost always hereditary and driven by RET in MEN2A or MEN2B. The most common MEN2A codon is 634, and MEN2B is M918T.
-W: It is usually hereditary in children, unlike in adults.
-W: It is not EBV-associated; EBV is linked to nasopharyngeal carcinoma.
-W: DICER1 syndrome is linked to multinodular goitre and differentiated thyroid cancer, not medullary carcinoma.
-W: Radiation causes papillary thyroid carcinoma, not medullary carcinoma.
+W: Being usually sporadic is the adult pattern; in children a germline RET mutation is found in almost every case.
+W: Epstein-Barr association belongs to nasopharyngeal carcinoma and to some lymphomas, not to medullary thyroid carcinoma.
+W: DICER1 syndrome causes differentiated thyroid carcinoma and multinodular goitre, arising from follicular rather than parafollicular cells.
+W: Radiation induction is characteristic of papillary thyroid carcinoma after neck irradiation, not of medullary carcinoma.
 Q: Why must thyroglobulin antibodies be measured with thyroglobulin in differentiated thyroid cancer follow-up?
 * They occur in up to 25% of patients and make TG levels uninterpretable
 - They indicate metastases
@@ -209,10 +209,10 @@ Q: Why must thyroglobulin antibodies be measured with thyroglobulin in different
 - They cause hypothyroidism
 - They are a tumour marker for MTC
 E: Thyroglobulin antibodies are present in up to 25% of patients and make thyroglobulin levels unreliable, so they are always measured together. Thyroglobulin can be trusted only when antibodies are absent.
-W: They do not indicate metastases, though rising titres can suggest persistent disease.
-W: They do not predict response to radioiodine.
-W: They do not themselves cause hypothyroidism.
-W: The tumour markers for medullary carcinoma are calcitonin and CEA.
+W: Indicating metastases is wrong; the antibodies reflect thyroid autoimmunity and say nothing about tumour burden.
+W: Predicting radioiodine response is not their role; response is judged by scanning and by thyroglobulin trends.
+W: Causing hypothyroidism is a function of thyroid peroxidase antibodies in autoimmune thyroiditis, not of thyroglobulin antibodies in this context.
+W: Being a marker for medullary carcinoma is wrong; calcitonin and carcinoembryonic antigen serve that purpose.
 Q: The 10-year survival of children with differentiated thyroid cancer, even with distant metastases, is:
 * Almost 100%
 - About 50%
@@ -220,10 +220,10 @@ Q: The 10-year survival of children with differentiated thyroid cancer, even wit
 - About 30%
 - About 10%
 E: Children with differentiated thyroid cancer have a 10-year survival of almost 100%, even with distant metastases. Micronodular, iodine-avid lung metastases carry the best outlook.
-W: About 50% underestimates it.
-W: About 70% underestimates it.
-W: About 30% underestimates it.
-W: About 10% underestimates it; this is closer to the outcome of anaplastic thyroid cancer in adults.
+W: About 50% badly understates it and would misrepresent one of the most curable cancers of childhood.
+W: About 70% still understates it considerably.
+W: About 30% is far below the true figure and corresponds more closely to anaplastic thyroid carcinoma in adults.
+W: About 10% is far too low for any form of differentiated thyroid cancer in children.
 Q: An atypical pituitary adenoma is characterised by:
 * Extensive p53 staining, high mitotic index and Ki-67 >3%
 - Distant metastases
@@ -231,10 +231,10 @@ Q: An atypical pituitary adenoma is characterised by:
 - Prolactin secretion only
 - Cystic change
 E: An atypical pituitary adenoma shows extensive p53 staining, a high mitotic index and Ki-67 over 3%. A pituitary tumour with distant metastases is a pituitary carcinoma.
-W: Distant metastases define a pituitary carcinoma, not an atypical adenoma.
-W: Calcification suggests craniopharyngioma.
-W: Prolactin secretion defines a prolactinoma, not an atypical adenoma.
-W: Cystic change suggests a Rathke cleft cyst or craniopharyngioma.
+W: Distant metastases define a pituitary carcinoma, a much rarer and more serious diagnosis than an atypical adenoma.
+W: Calcification is a feature of craniopharyngioma rather than of pituitary adenoma.
+W: Prolactin secretion alone describes a prolactinoma and says nothing about atypia.
+W: Cystic change is common in several sellar lesions and is not a criterion for atypia.
 
 @T h-rare | Rare tumors and endocrine tumors | Rare paediatric carcinomas: nasopharyngeal and NUT carcinoma (Pizzo) | hard | Pizzo ch. 33
 R: "Rare" tumours (e.g., PPB, pancreatoblastoma, adult-type early-onset cancers) together make up 14% of cancers <15 y and 24% <20 y. NPC: only 1% of all NPC occurs <19 y, but it is 35–50% of paediatric nasopharyngeal malignancies; endemic in Southeast Asia (25–50/100,000) and Alaskan Inuit (15–20/100,000). WHO types: I keratinising SCC (sporadic), II non-keratinising, III undifferentiated (lymphoepithelioma — almost universal in children, EBV+). Clonal EBV DNA in tumour cells; IgA/IgG anti-EBV serology used for screening/monitoring. In the US, higher in African-American and Asian children. Presents with nasal obstruction, epistaxis, headache, cervical mass; MRI to supraclavicular fossa, CT for skull base, chest CT. NUT carcinoma: >75% BRD4-NUTM1 t(15;19); remainder BRD3-NUT or unknown (NUT-variant, perhaps more indolent); midline (mediastinum, upper aerodigestive tract); median survival <1 year.
@@ -262,10 +262,10 @@ Q: NUT carcinoma is most commonly defined by which fusion?
 - ETV6-NTRK3
 - SS18-SSX
 E: NUT carcinoma is most often defined by BRD4-NUTM1 from t(15;19), in over 75% of cases. Median survival is under a year.
-W: BRD3-NUTM1 from t(9;15) is the less common fusion.
-W: EWSR1-WT1 defines desmoplastic small round cell tumour.
-W: ETV6-NTRK3 defines infantile fibrosarcoma and secretory breast carcinoma.
-W: SS18-SSX defines synovial sarcoma.
+W: BRD3-NUTM1 is a genuine but less common variant fusion, accounting for a minority of cases.
+W: EWSR1-WT1 defines desmoplastic small round cell tumour of the abdomen.
+W: ETV6-NTRK3 defines infantile fibrosarcoma and cellular mesoblastic nephroma.
+W: SS18-SSX defines synovial sarcoma, arising from t(X;18).
 Q: Rare tumours as a group account for what proportion of cancers in patients younger than 20 years?
 * About 24%
 - About 2%
@@ -273,10 +273,10 @@ Q: Rare tumours as a group account for what proportion of cancers in patients yo
 - About 10%
 - About 5%
 E: Rare tumours as a group make up about 24% of cancers in people under 20, and about 14% under 15.
-W: About 2% underestimates it.
-W: About 50% overestimates it.
-W: About 10% underestimates it.
-W: About 5% underestimates it.
+W: About 2% greatly understates the share; rare tumours collectively are far from rare.
+W: About 50% overstates it by roughly double.
+W: About 10% understates it considerably.
+W: About 5% is far below the figure and would not justify the dedicated rare tumour committees that exist.
 Q: Pizzo notes paediatric NPC in the US is more frequent in:
 * African-American and Asian children
 - Hispanic children only
@@ -284,10 +284,10 @@ Q: Pizzo notes paediatric NPC in the US is more frequent in:
 - Native Hawaiian children only
 - No ethnic variation
 E: In the US, nasopharyngeal carcinoma in children is more common in African-American and Asian children. Endemic areas include Southeast Asia and Alaskan Inuit populations.
-W: Hispanic children are not the group at highest risk.
-W: White children have a lower rate.
-W: Native Hawaiian children are not the only group at higher risk.
-W: There is clear ethnic variation.
+W: Hispanic children alone is not the pattern; the excess is described in African-American and Asian children.
+W: White children have the lowest rather than the highest incidence of this tumour.
+W: Native Hawaiian children alone is too narrow, although Pacific Islander populations are affected.
+W: No ethnic variation contradicts one of the most striking epidemiological features of this cancer.
 Q: Paediatric NPC accounts for what proportion of nasopharyngeal malignancies in children?
 * 35–50%
 - 1%
@@ -295,7 +295,7 @@ Q: Paediatric NPC accounts for what proportion of nasopharyngeal malignancies in
 - 80%
 - 100%
 E: Nasopharyngeal carcinoma makes up 35–50% of nasopharyngeal cancers in children, though only about 1% of all NPC occurs before age 19.
-W: 1% is the share of all NPC that occurs before age 19.
-W: 10% underestimates it.
-W: 80% overestimates it.
-W: 100% is wrong; rhabdomyosarcoma and lymphoma also arise in the nasopharynx.
+W: 1% is the proportion of all nasopharyngeal carcinoma that occurs under 19 years, a different denominator.
+W: 10% understates the paediatric share of nasopharyngeal malignancies.
+W: 80% overstates it; lymphoma and rhabdomyosarcoma account for much of the remainder.
+W: 100% is wrong, since nasopharyngeal lymphoma and sarcoma also occur in children.

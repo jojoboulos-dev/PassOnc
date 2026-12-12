@@ -14,10 +14,10 @@ Q: In the Euro-EWING 99 R2Pulm comparison for pulmonary metastatic Ewing sarcoma
 - Was stopped early for BuMel superiority
 - Showed both arms had <20% EFS
 E: In Euro-EWING 99 R2Pulm, whole-lung irradiation and busulfan–melphalan (BuMel) gave no significant overall difference, with 3-year EFS about 53% and OS about 68%. Whole-lung irradiation was less toxic and better for poor histologic responders, so it is recommended as standard.
-W: BuMel was not clearly better overall.
-W: Whole-lung irradiation did not cause more deaths; BuMel was the more toxic arm.
-W: The trial was not stopped early for BuMel superiority.
-W: EFS in both arms was about 50%, well above 20%.
+W: Busulfan-melphalan being clearly superior is not the result; the two arms did not differ significantly overall.
+W: Whole-lung irradiation causing more deaths reverses the toxicity finding, which favoured irradiation.
+W: Early stopping for superiority of the transplant arm did not occur.
+W: Both arms having under 20% event-free survival understates the results, which were around 53% at 3 years.
 Q: After high-dose busulfan, the maximum recommended spinal cord radiation dose in Euro-EWING 99 is:
 * 36 Gy
 - 18 Gy
@@ -25,10 +25,10 @@ Q: After high-dose busulfan, the maximum recommended spinal cord radiation dose 
 - 50 Gy
 - 60 Gy
 E: After high-dose busulfan, Euro-EWING 99 limited the spinal cord dose to 36 Gy, because myelopathy occurred after 50 Gy to vertebral sites following busulfan.
-W: 18 Gy is well below the limit.
-W: 45 Gy is the usual cord tolerance without busulfan, so it exceeds the limit after busulfan.
-W: 50 Gy is the dose after which myelopathy occurred.
-W: 60 Gy exceeds cord tolerance by far.
+W: 18 Gy is well below the usual therapeutic dose to a vertebral primary and would undertreat the tumour.
+W: 45 Gy is the conventional cord tolerance without prior busulfan, and is too high after it.
+W: 50 Gy is the dose at which myelopathy was in fact observed following busulfan, which is why the limit was lowered.
+W: 60 Gy is far above cord tolerance in any circumstance.
 Q: COG AEWS1221 evaluated which radiotherapy technique for metastatic bone sites?
 * Stereotactic body radiotherapy, 5 fractions of 8 Gy
 - Whole-body irradiation
@@ -36,10 +36,10 @@ Q: COG AEWS1221 evaluated which radiotherapy technique for metastatic bone sites
 - Single fraction 1 Gy
 - Craniospinal irradiation
 E: COG AEWS1221 tested stereotactic body radiotherapy for metastatic bone sites, given as 5 fractions of 8 Gy, which makes treating several sites more feasible.
-W: Whole-body irradiation was not tested.
-W: Brachytherapy was not tested and is not used for bone metastases in Ewing sarcoma.
-W: A single 1 Gy fraction would have no effect on tumour.
-W: Craniospinal irradiation is used for CNS tumours such as medulloblastoma, not bone metastases.
+W: Whole-body irradiation is a transplant conditioning technique, not a way of treating individual metastatic deposits.
+W: Brachytherapy requires implantation within or next to the tumour and is impractical for multiple bone sites.
+W: A single 1 Gy fraction is far too low to control a sarcoma deposit.
+W: Craniospinal irradiation treats the neuraxis in tumours that seed the cerebrospinal fluid, which Ewing sarcoma does not.
 Q: What usual whole-lung irradiation dose range does Pizzo cite for Ewing pulmonary metastases?
 * 12–18 Gy
 - 2–4 Gy
@@ -58,10 +58,10 @@ Q: Irradiating more than what proportion of estimated marrow volume causes signi
 - 80%
 - 100%
 E: Irradiating more than about 50% of the estimated marrow volume causes significant myelosuppression, which matters when several metastatic bone sites are treated.
-W: 5% is a small volume with little effect on counts.
-W: 20% is usually tolerated.
-W: 80% is beyond the threshold.
-W: 100% is total marrow irradiation, which needs stem cell support.
+W: 5% is a trivial fraction and would cause no measurable change in counts.
+W: 20% can usually be irradiated without significant cytopenia.
+W: 80% would cause profound and prolonged aplasia, well beyond the threshold at which the problem begins.
+W: 100% is effectively total marrow irradiation and would require stem cell rescue.
 
 @T h-os-tx | Malignant bone tumors | Advanced osteosarcoma chemotherapy trials (Pizzo) | hard | Pizzo ch. 28
 R: OS is ~3% of childhood cancer; randomised trials take >5 years to accrue and ~10 years for follow-up. Rizzoli (Bologna): adding preoperative ifosfamide to cisplatin/doxorubicin/HD-MTX increased good histologic responses but not survival. EOI BO06/80931: giving 2 vs 3 of 6 cisplatin/doxorubicin cycles preoperatively raised good response from 36% to 50% without changing PFS/OS. Lesson: increasing histologic response by changing preoperative therapy does not improve survival; histologic response is prognostic, not a surrogate to optimise. EURAMOS-1: MAPIE for poor responders no benefit, more toxicity; MAP + pegylated interferon-α2b maintenance for good responders no significant benefit. L-MTP-PE (mifamurtide) improved OS (INT-0133) but not EFS; approved in Europe.
@@ -79,10 +79,10 @@ Q: In the EOI BO06/80931 trial, increasing preoperative chemotherapy raised the 
 - Elimination of lung metastases
 - Higher limb-salvage rates only
 E: In EOI BO06/80931, more intensive preoperative chemotherapy raised the good histologic response rate from 36% to 50% but made no difference to progression-free or overall survival. Changing preoperative therapy to increase necrosis does not improve outcome.
-W: Overall survival did not improve.
-W: Survival was not worse.
-W: Lung metastases were not eliminated; the lung remains the main site of relapse.
-W: Limb salvage rates were not the result reported.
+W: A 20% improvement in overall survival was the hoped-for result and did not occur.
+W: Worse survival was not found either; the arms were equivalent in outcome.
+W: Eliminating lung metastases is not something a change in preoperative schedule achieves.
+W: Higher limb-salvage rates alone was not the finding, and surgical outcome was not the endpoint.
 Q: The Rizzoli Institute added which drug preoperatively to improve histologic response without improving survival?
 * Ifosfamide
 - Etoposide
@@ -112,7 +112,7 @@ Q: Why are randomised osteosarcoma trials slow?
 - No active drugs exist
 - Patients refuse chemotherapy
 E: Randomised osteosarcoma trials are slow because the disease is rare, about 3% of childhood cancer, so trials need over 5 years to enrol and about 10 years of follow-up. This is why international groups such as EURAMOS collaborate.
-W: Ethics committees allow randomisation; the limit is the number of patients.
-W: Surgery can be standardised.
-W: Active drugs exist: methotrexate, doxorubicin and cisplatin (MAP).
-W: Patients do accept chemotherapy.
+W: Ethics committees do not prohibit randomisation in osteosarcoma; several international randomised trials have been completed.
+W: Surgery can be standardised, and trials specify resection margins and reconstruction options.
+W: Active drugs do exist; methotrexate, doxorubicin and cisplatin form an effective backbone.
+W: Patients do not refuse chemotherapy as a rule; accrual is limited by the rarity of the disease.

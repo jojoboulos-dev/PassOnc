@@ -8,10 +8,10 @@ Q: Why must micronutrient levels be read alongside CRP in children with cancer?
 - Micronutrients are only measured in urine
 - CRP has no effect
 E: Zinc, iron indices, vitamin A and others fall during the acute phase response.
-W: Inflammation lowers rather than raises these levels.
-W: The effect is physiological, not an assay artefact.
-W: They are measured in plasma.
-W: There is a clear effect.
+W: Inflammation lowers rather than raises these levels, which is why a low value during an acute illness may be misleading.
+W: Chemical interference with the assay is not the mechanism; the fall is a genuine physiological redistribution.
+W: Micronutrients are measured in plasma rather than urine for these purposes.
+W: Having no effect contradicts the acute phase response, which lowers zinc, iron indices and vitamin A among others.
 Q: What proportion of oral mucositis episodes may be due to HSV-1 reactivation in seropositive patients?
 * Up to about half
 - Under 1%
@@ -19,10 +19,10 @@ Q: What proportion of oral mucositis episodes may be due to HSV-1 reactivation i
 - About 5%
 - None
 E: Acyclovir prophylaxis is considered for seropositive patients on highly mucotoxic regimens (for example, AML and HSCT).
-W: Under 1% greatly underestimates.
-W: Not all episodes are viral.
-W: 5% underestimates.
-W: Reactivation does contribute.
+W: Under 1% greatly understates it and would not justify considering acyclovir prophylaxis.
+W: All episodes being viral is wrong; direct mucosal toxicity from methotrexate, cytarabine and conditioning accounts for many.
+W: About 5% understates it considerably.
+W: None is wrong; reactivation is common enough to prompt prophylaxis in seropositive patients on mucotoxic regimens.
 Q: When converting from parenteral morphine to methadone, how does the methadone dose fraction change as the morphine dose increases?
 * It decreases (proportionally less methadone at higher morphine doses)
 - It increases
@@ -30,10 +30,10 @@ Q: When converting from parenteral morphine to methadone, how does the methadone
 - It is always 50%
 - Methadone cannot replace morphine
 E: Methadone has incomplete cross-tolerance and a long, variable half-life, so conversion uses sliding ratios and close monitoring.
-W: The fraction falls rather than rises with higher opioid doses.
-W: It is not a fixed conversion.
-W: A single fixed ratio is unsafe.
-W: Rotation to this opioid is standard practice.
+W: Increasing the fraction reverses the relationship and would cause dangerous overdose at high morphine doses.
+W: A fixed 100% conversion ignores incomplete cross-tolerance and would be unsafe.
+W: A fixed 50% ratio is likewise unsafe, because the correct ratio varies with the starting dose.
+W: Methadone cannot replace morphine is wrong; opioid rotation to methadone is standard, particularly for neuropathic pain.
 Q: Which anthropometric measure is highly predictive of mortality and used for famine triage?
 * Mid-upper arm circumference (MUAC)
 - BMI alone
@@ -41,10 +41,10 @@ Q: Which anthropometric measure is highly predictive of mortality and used for f
 - Height velocity
 - Waist-to-hip ratio
 E: In children with large tumours, weight is falsely reassuring, so MUAC and triceps skinfold reveal malnutrition.
-W: Body mass index alone is less predictive in this setting.
-W: Head circumference tracks brain growth.
-W: Height velocity reflects chronic nutrition.
-W: That ratio is used for adult cardiovascular risk.
+W: Body mass index alone is less predictive here, and is distorted by tumour mass, oedema and organomegaly.
+W: Head circumference tracks brain growth in infancy and is not a nutritional triage measure.
+W: Height velocity reflects chronic rather than acute nutrition and takes months to change.
+W: Waist-to-hip ratio is an adult cardiovascular risk measure and has no role in paediatric malnutrition triage.
 Q: What is the approximate live birth rate per transferred embryo after embryo cryopreservation?
 * 30–40%
 - 90%
@@ -52,7 +52,7 @@ Q: What is the approximate live birth rate per transferred embryo after embryo c
 - 60–70%
 - 100%
 E: Embryo freezing needs a partner or donor and ovarian stimulation. Oocyte freezing and ovarian tissue cryopreservation are the other options (the latter for prepubertal girls).
-W: 90% greatly overestimates.
-W: Under 5% greatly underestimates.
-W: 60–70% overestimates.
-W: No technique guarantees a live birth.
+W: 90% greatly overstates it; no assisted reproductive technique approaches that rate per embryo.
+W: Under 5% greatly understates it and would make embryo preservation hardly worth offering.
+W: 60 to 70% overstates it by roughly double.
+W: 100% is impossible; implantation failure and miscarriage remain common.

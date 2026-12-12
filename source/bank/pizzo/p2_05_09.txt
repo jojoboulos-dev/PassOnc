@@ -9,10 +9,10 @@ Q: Which immune checkpoint knockout in mice causes lethal lymphoproliferation?
 - IL-2
 - FOXP3 overexpression
 E: CTLA4 binds B7-1/B7-2 with higher affinity than CD28 and dampens costimulation, so its blockade amplifies T-cell responses.
-W: Loss of that receptor causes organ-specific autoimmunity, not lethal early lymphoproliferation.
-W: Loss of that costimulatory molecule impairs activation.
-W: Loss of that cytokine causes autoimmunity through regulatory T-cell failure.
-W: Overexpression of that transcription factor increases regulatory T cells.
+W: PD-1 loss causes organ-specific autoimmunity such as myocarditis or lupus-like disease in mice, not the lethal early lymphoproliferation of CTLA4 knockout.
+W: CD28 loss impairs T-cell activation, producing immunodeficiency rather than lymphoproliferation.
+W: IL-2 loss causes autoimmunity through failure of regulatory T cells, a different and later phenotype.
+W: FOXP3 overexpression increases regulatory T cells and would suppress rather than cause lymphoproliferation; FOXP3 loss causes IPEX syndrome.
 Q: Which B-ALL translocation causes eosinophilia through IL-3 overproduction?
 * t(5;14)(q31;q32), IGH–IL3
 - t(12;21)
@@ -20,10 +20,10 @@ Q: Which B-ALL translocation causes eosinophilia through IL-3 overproduction?
 - t(9;22)
 - t(4;11)
 E: The eosinophilia can dominate the picture and cause cardiac damage, even with few blasts.
-W: t(12;21) is ETV6-RUNX1.
-W: t(1;19) is TCF3-PBX1.
-W: t(9;22) is BCR-ABL1.
-W: t(4;11) is KMT2A-AFF1.
+W: t(12;21) creates ETV6-RUNX1, the commonest and most favourable fusion in childhood B-ALL, with no eosinophilia.
+W: t(1;19) creates TCF3-PBX1, giving pre-B ALL with cytoplasmic mu and a tendency to central nervous system relapse.
+W: t(9;22) creates BCR-ABL1, treated with a tyrosine kinase inhibitor added to chemotherapy.
+W: t(4;11) creates KMT2A-AFF1, the dominant lesion of infant ALL, with a pro-B CD10-negative phenotype.
 Q: Which transcription factors are typically absent from cHL Hodgkin/Reed–Sternberg cells?
 * OCT2 and BOB.1 (with dim PAX5 retained)
 - PAX5 and CD15
@@ -31,10 +31,10 @@ Q: Which transcription factors are typically absent from cHL Hodgkin/Reed–Ster
 - MUM1 and CD15
 - BCL6 and CD10
 E: Weak PAX5 with loss of OCT2/BOB.1 supports cHL over PMBL or DLBCL.
-W: PAX5 is retained dimly; CD15 is often positive.
-W: CD30 and IRF4 are positive.
-W: MUM1 and CD15 are positive.
-W: BCL6/CD10 are not the classic absent pair.
+W: PAX5 is retained, though dimly, and is one of the few B-cell markers surviving in Reed-Sternberg cells; CD15 is usually positive rather than absent.
+W: CD30 and IRF4 are both positive in classic Hodgkin lymphoma, and CD30 is the target of brentuximab vedotin.
+W: MUM1 (IRF4) and CD15 are both positive, so neither is the missing pair.
+W: BCL6 and CD10 are germinal centre markers, useful in follicular and Burkitt lymphoma; their absence is not the classic Hodgkin signature.
 Q: Which markers can make RMS a diagnostic pitfall among small round blue cell tumours?
 * Aberrant CD99, CD19, CD20 and NSE expression
 - Myogenin negativity in all cases
@@ -42,10 +42,10 @@ Q: Which markers can make RMS a diagnostic pitfall among small round blue cell t
 - CD45 positivity
 - S100 diffuse positivity
 E: Myogenin, MyoD1 and desmin, plus FOXO1 fusion testing, confirm RMS.
-W: Myogenin is positive.
-W: Cytokeratin is not universal.
-W: CD45 is negative.
-W: S100 is not diffuse.
+W: Myogenin negativity in all cases is wrong; nuclear myogenin is the key positive marker, and strong diffuse staining predicts fusion positivity.
+W: Cytokeratin in every tumour is not the case; focal keratin can occur but is not universal and would suggest a carcinoma or desmoplastic small round cell tumour.
+W: CD45 positivity would indicate a haematolymphoid tumour and is negative in rhabdomyosarcoma.
+W: Diffuse S100 positivity suggests melanoma, nerve sheath tumour or Langerhans cell histiocytosis rather than rhabdomyosarcoma.
 Q: How does FDG-PET compare with MIBG for detecting neuroblastoma metastases?
 * FDG-PET is less accurate than MIBG for most neuroblastomas
 - FDG-PET is always superior
@@ -53,10 +53,10 @@ Q: How does FDG-PET compare with MIBG for detecting neuroblastoma metastases?
 - MIBG cannot detect bone metastases
 - FDG-PET is contraindicated
 E: FDG-PET is used for MIBG non-avid tumours. In other tumours FDG-PET beats bone scan for bone and marrow disease.
-W: It is not superior for most tumours.
-W: They perform differently.
-W: The other scan does detect bone disease.
-W: It is used when the other scan is negative.
+W: FDG-PET being always superior is not the case; MIBG exploits noradrenaline transporter uptake and is more specific for neuroblastoma.
+W: Identical performance is incorrect; the two use entirely different uptake mechanisms and differ in sensitivity.
+W: MIBG does detect bone metastases, and the Curie score based on it is used to quantify skeletal disease.
+W: FDG-PET being contraindicated is wrong; it is specifically used when the tumour is MIBG non-avid, which happens in about 10%.
 Q: In which BL subtype is EBV present in only about 20–30% of cases?
 * Sporadic Burkitt lymphoma (the commonest form in the US)
 - Endemic (African) Burkitt
@@ -64,7 +64,7 @@ Q: In which BL subtype is EBV present in only about 20–30% of cases?
 - Post-transplant Burkitt-like PTLD
 - None; EBV is always present
 E: Endemic BL is almost always EBV-positive. Immunodeficiency BL is frequently EBV-positive and often involves the CNS.
-W: The African endemic form is almost always virus-positive.
-W: Immunodeficiency-associated cases are variable, not universally positive.
-W: Post-transplant disease is virus-driven in nearly all cases.
-W: The virus is not present in every case.
+W: Endemic African Burkitt lymphoma is virtually always Epstein-Barr positive, and presents with jaw and orbital masses.
+W: Immunodeficiency-associated Burkitt lymphoma is frequently but not universally virus-positive, and often involves the central nervous system.
+W: Post-transplant Burkitt-like disease is virus-driven in nearly all cases, since it arises from failed T-cell control of the virus.
+W: Saying the virus is always present ignores the sporadic form, where it is found in only a minority.

@@ -80,10 +80,10 @@ Q: Size of 13q deletions in RB patients, per comparative genomic hybridisation s
 - Recurrent 1-Mb deletion in all
 - Only whole-chromosome monosomy
 E: Comparative genomic hybridisation shows 13q deletions in retinoblastoma ranging from about 4 kb to 33 Mb, with breakpoints that differ from patient to patient. Larger deletions cause the 13q deletion syndrome with dysmorphic features and developmental delay.
-W: Deletions are not limited to 13q14.2; many extend well beyond it.
-W: Deletions are not always over 50 Mb; many are small.
-W: No single recurrent 1-Mb deletion exists; breakpoints are non-recurrent.
-W: Whole-chromosome monosomy 13 is not the usual finding.
+W: A deletion confined to 13q14.2 in every patient is not what is seen; the breakpoints vary widely between individuals.
+W: Always exceeding 50 Mb is wrong; many deletions are small and remove only part of the gene.
+W: A recurrent 1 Mb deletion in all patients would imply a common breakpoint mechanism, which does not exist here.
+W: Whole-chromosome monosomy is not the pattern; it would usually be lethal to the cell.
 
 @T h-rb-clin | Retinoblastoma | Advanced clinical and prognostic aspects of retinoblastoma (Pizzo) | hard | Pizzo ch. 32
 R: In developed countries >97–98% survive; second cancers are now the leading cause of death in RB survivors there. Spontaneous hyphema without trauma (rubeosis iridis) warrants evaluation for RB; glaucoma from neovascular angle, synechiae, or forward iris–lens displacement; pseudohypopyon from anterior seeding; intraocular RB is painless unless glaucoma/inflammation. Diffuse infiltrating RB: older children, unilateral sporadic, mimics uveitis/endophthalmitis, no calcified mass; good prognosis after enucleation — any child with endophthalmitis should be considered to have it until proven otherwise. Histology: viable cells cuff vessels within 90–110 µm (pseudorosettes), necrosis with dystrophic calcification; basophilic DNA deposits on vessel walls. Diagnostic FNAB only for atypical presentations, with precautions. Most important pathologic predictors of metastasis: tumour at the optic nerve transection margin and extrascleral orbital extension; severe anaplasia adds risk. Trilateral RB: 1/180 heritable patients receiving IV chemo developed pineoblastoma vs 3/35 not receiving it — protective effect debated; pineoblastoma survival improved from <5% to ~40% (chemo + autologous SCT). Ophthalmic artery chemosurgery (Kaneko, Japan; Abramson, US) gives superior salvage of advanced eyes vs systemic chemo. EBRT in young heritable patients nearly triples second cancers; reserved for monocular patients with exhausted options.
@@ -145,10 +145,10 @@ Q: In Pizzo, viable retinoblastoma cells form perivascular cuffs extending appro
 - 1–2 mm
 - 5 mm
 E: Viable retinoblastoma cells form cuffs about 90–110 µm thick around blood vessels, with necrosis and calcification beyond them, because the cells depend on nearby blood supply.
-W: 10–20 µm is only one or two cells thick.
-W: 500 µm is too large.
-W: 1–2 mm is too large; this is the scale of small tumours, not perivascular cuffs.
-W: 5 mm is too large.
+W: 10 to 20 micrometres is far too thin; the viable rim extends about ten times that distance.
+W: 500 micrometres overstates it by roughly fivefold and would leave little necrosis to explain the calcification.
+W: 1 to 2 millimetres greatly overstates the diffusion distance for oxygen and nutrients from a capillary.
+W: 5 millimetres is far beyond the diffusion limit of any tissue.
 Q: With intensive chemotherapy and autologous stem cell transplant, survival of trilateral retinoblastoma (pineoblastoma) has improved to approximately:
 * 40%
 - <5%
@@ -156,10 +156,10 @@ Q: With intensive chemotherapy and autologous stem cell transplant, survival of 
 - 70%
 - 90%
 E: With intensive chemotherapy and autologous stem cell rescue, survival in trilateral retinoblastoma has risen to about 40%, from under 5% in earlier series.
-W: Under 5% was the survival in earlier series before intensive therapy.
-W: 15% underestimates the current figure.
-W: 70% overestimates it.
-W: 90% is closer to survival for intraocular retinoblastoma.
+W: Under 5% was the historical outcome before intensive chemotherapy with stem cell rescue, and it is what the improvement is measured against.
+W: 15% understates the modern result.
+W: 70% overstates it; trilateral disease remains far worse than intraocular retinoblastoma.
+W: 90% is close to the outcome of intraocular disease, not of a pineal primitive neuroectodermal tumour.
 Q: The concept of selective ophthalmic artery chemotherapy was originally developed by:
 * Kaneko in Japan, later introduced to the US by Abramson
 - Knudson in the US

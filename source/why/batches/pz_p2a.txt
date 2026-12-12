@@ -1,0 +1,160 @@
+@W a3001b3195
+- SDHD lies on chromosome 11q23, not on the Y chromosome; Y-linked transmission would affect only sons and would not involve silencing.
+- Mitochondrial compensation is not the mechanism; although succinate dehydrogenase is a mitochondrial enzyme, the gene is nuclear and the effect is genomic imprinting.
+- The maternal allele is silenced rather than deleted; the DNA is present and can be passed on, which is why unaffected carriers transmit risk.
+- SDHD is autosomal, not X-linked; an X-linked pattern would give a sex-specific distribution rather than a parent-of-origin one.
+@W 25e1df8644
+- Polyuria points to diabetes insipidus or to renal disease, not to an endolymphatic sac tumour.
+- Hypertension alone in von Hippel-Lindau disease suggests phaeochromocytoma, which is screened for with plasma metanephrines.
+- Haematuria suggests clear cell renal cell carcinoma, the leading cause of death in this syndrome and screened for by abdominal imaging.
+- Headache alone suggests a cerebellar or spinal haemangioblastoma, the lesion von Hippel and Lindau originally described.
+@W 78aedb9a8f
+- 50% is the recurrence risk when the mother carries a CDKN1C mutation, since the gene is maternally expressed.
+- 25% corresponds to autosomal recessive inheritance, which does not apply to this imprinting disorder.
+- 100% would require an inherited mutation with complete penetrance, which paternal uniparental disomy is not.
+- About 10% overstates it; a post-zygotic mosaic event is essentially a chance occurrence and is not expected to recur.
+@W f5a1915f84
+- About 50% greatly overstates the environmental contribution and would imply most childhood cancer is preventable, which it is not.
+- Most childhood cancers cannot be attributed to known exposures; the great majority arise from chance developmental events.
+- About 30% of ALL is not the figure either; ionising radiation and the other identified exposures explain only a small fraction.
+- All embryonal tumours is clearly wrong; these arise from errors in normal development rather than from environmental damage.
+@W 93fc8794ea
+- Cutting methylated DNA describes a methylation-sensitive restriction enzyme assay, a different and older approach.
+- Converting methylcytosine to thymine reverses the chemistry; it is the unmethylated cytosine that is converted, and methylcytosine is protected.
+- Detecting histone marks requires chromatin immunoprecipitation, which is a quite different technique.
+- Selective amplification of methylated DNA describes methylation-specific PCR, which uses bisulfite conversion first rather than replacing it.
+@W f895ab0c58
+- None responding is the opposite of the result; the experiment is cited precisely because the response rate was high.
+- All developing graft-versus-host disease was not the outcome; antigen-specific T cells carry a low alloreactivity risk, which is their main advantage.
+- Responses depending on rituximab is not what happened; these were patients in whom the cell therapy itself produced remission.
+- Half dying of cytokine release syndrome is not described; virus-specific T cells cause far less cytokine release than CAR-T products.
+@W bc8b5da1ae
+- PD-1 loss causes organ-specific autoimmunity such as myocarditis or lupus-like disease in mice, not the lethal early lymphoproliferation of CTLA4 knockout.
+- CD28 loss impairs T-cell activation, producing immunodeficiency rather than lymphoproliferation.
+- IL-2 loss causes autoimmunity through failure of regulatory T cells, a different and later phenotype.
+- FOXP3 overexpression increases regulatory T cells and would suppress rather than cause lymphoproliferation; FOXP3 loss causes IPEX syndrome.
+@W 828e45d626
+- t(12;21) creates ETV6-RUNX1, the commonest and most favourable fusion in childhood B-ALL, with no eosinophilia.
+- t(1;19) creates TCF3-PBX1, giving pre-B ALL with cytoplasmic mu and a tendency to central nervous system relapse.
+- t(9;22) creates BCR-ABL1, treated with a tyrosine kinase inhibitor added to chemotherapy.
+- t(4;11) creates KMT2A-AFF1, the dominant lesion of infant ALL, with a pro-B CD10-negative phenotype.
+@W 31b1f15f08
+- PAX5 is retained, though dimly, and is one of the few B-cell markers surviving in Reed-Sternberg cells; CD15 is usually positive rather than absent.
+- CD30 and IRF4 are both positive in classic Hodgkin lymphoma, and CD30 is the target of brentuximab vedotin.
+- MUM1 (IRF4) and CD15 are both positive, so neither is the missing pair.
+- BCL6 and CD10 are germinal centre markers, useful in follicular and Burkitt lymphoma; their absence is not the classic Hodgkin signature.
+@W e1b54ff401
+- Myogenin negativity in all cases is wrong; nuclear myogenin is the key positive marker, and strong diffuse staining predicts fusion positivity.
+- Cytokeratin in every tumour is not the case; focal keratin can occur but is not universal and would suggest a carcinoma or desmoplastic small round cell tumour.
+- CD45 positivity would indicate a haematolymphoid tumour and is negative in rhabdomyosarcoma.
+- Diffuse S100 positivity suggests melanoma, nerve sheath tumour or Langerhans cell histiocytosis rather than rhabdomyosarcoma.
+@W 31eb28b9a2
+- FDG-PET being always superior is not the case; MIBG exploits noradrenaline transporter uptake and is more specific for neuroblastoma.
+- Identical performance is incorrect; the two use entirely different uptake mechanisms and differ in sensitivity.
+- MIBG does detect bone metastases, and the Curie score based on it is used to quantify skeletal disease.
+- FDG-PET being contraindicated is wrong; it is specifically used when the tumour is MIBG non-avid, which happens in about 10%.
+@W a9aa1ff5e7
+- Endemic African Burkitt lymphoma is virtually always Epstein-Barr positive, and presents with jaw and orbital masses.
+- Immunodeficiency-associated Burkitt lymphoma is frequently but not universally virus-positive, and often involves the central nervous system.
+- Post-transplant Burkitt-like disease is virus-driven in nearly all cases, since it arises from failed T-cell control of the virus.
+- Saying the virus is always present ignores the sporadic form, where it is found in only a minority.
+@W ea2d81ca42
+- Cost is not the reason; the two dosing methods cost the same.
+- Body surface area can be calculated at any age, so inability to compute it is not the issue.
+- Methotrexate does distribute through the cerebrospinal fluid, which is the whole basis of intrathecal therapy.
+- Allowing a higher total dose is not the aim; age-based dosing matches the drug to the compartment volume rather than escalating exposure.
+@W 5dc5b50259
+- Blocking farnesylation was the earlier strategy, tested with tipifarnib in juvenile myelomonocytic leukaemia, and it failed because alternative prenylation rescued RAS.
+- Inhibiting MEK acts downstream of RAS and affects wild-type signalling throughout the body, which is why it causes rash and retinopathy.
+- Degrading wild-type KRAS is the opposite of the design; sparing the wild-type protein is what makes these inhibitors tolerable.
+- Activating GTPase-activating proteins would be a way of restoring hydrolysis, but these drugs act by covalent trapping instead.
+@W 41a737dae9
+- 50% greatly overstates it; nephrotoxicity at that rate would make high-dose methotrexate unusable.
+- Never is wrong; the hazard persists despite hydration and alkalinisation, which is why levels are monitored.
+- About 20% overstates it by an order of magnitude.
+- Occurring only below 1 g/m2 is backwards; nephrotoxicity is a problem of high-dose rather than low-dose therapy.
+@W b211fa4577
+- Maximal dose at the skin is the pattern of superficial orthovoltage radiotherapy, not of protons, which deposit their peak at depth.
+- A larger exit dose is the opposite of the proton advantage; essentially no dose is deposited beyond the Bragg peak.
+- Being identical to photons would remove the entire rationale for proton therapy in children.
+- Treating only superficial tumours is wrong; the depth of the peak is set by beam energy, so deep targets are reachable.
+@W a52c7786f7
+- During the first fraction is far too early; the syndrome reflects transient demyelination that takes weeks to develop.
+- After 5 years is the window for late effects such as necrosis, vasculopathy, endocrine failure and second tumours.
+- Within 24 hours is also too early; acute reactions at that point are oedema-related.
+- Following spinal rather than cranial irradiation is incorrect; the syndrome follows cranial irradiation.
+@W c6ed1f1177
+- Both under 1% would mean no excess over the general population, which is not what long-term follow-up shows.
+- Dyslipidaemia 70% and diabetes 50% overstates both by several-fold.
+- Neither being increased contradicts the metabolic consequences of total body irradiation, abdominal irradiation and prolonged steroids.
+- Diabetes 30% with dyslipidaemia 2% reverses the two and exaggerates the diabetes figure.
+@W 193b15722e
+- Central nervous system leukaemia causes cranial nerve palsies, headache and papilloedema, not conjunctival telangiectasia with progressive ataxia.
+- Down syndrome has an entirely different phenotype and predisposes mainly to B-ALL and megakaryoblastic AML rather than T-ALL.
+- Vincristine causes a peripheral neuropathy with foot drop and areflexia, not telangiectasia or cerebellar ataxia.
+- The syndrome predisposes to T-cell leukaemia and lymphoma rather than excluding them, which is exactly why recognition matters.
+@W 68186456c2
+- Measurable residual disease is assessed on marrow by flow cytometry or PCR, not on cerebrospinal fluid.
+- Lumbar puncture does not cause tumour lysis; that follows the start of cytoreductive therapy.
+- A traumatic tap does not prevent future intrathecal therapy; treatment continues, often intensified.
+- Marrow and lumbar puncture are usually performed in the same anaesthetic, so there is no required order.
+@W 846cbf0846
+- 0.5 would indicate near-haploid cells, the worst-prognosis group in childhood ALL.
+- 1.16 or more defines high hyperdiploidy, the favourable group with 51 to 65 chromosomes.
+- 2.0 would indicate a tetraploid clone, which raises the possibility of a doubled hypodiploid karyotype.
+- 1.5 is well above diploid and would correspond to a markedly hyperdiploid clone.
+@W 1fc535665e
+- Thioguanine nucleotides are the active, cytotoxic metabolites responsible for both efficacy and myelosuppression.
+- Thiouric acid is the inactive end product of xanthine oxidase oxidation, excreted in the urine.
+- Thioinosine monophosphate is the first activated intermediate produced by HGPRT, not the hepatotoxic species.
+- Thioguanosine triphosphate is part of the active nucleotide pool and is the substrate dephosphorylated by NUDT15.
+@W ceb89ff585
+- About 50% reflects practice in the 1970s and 1980s, when cranial irradiation was standard prophylaxis for all.
+- About 30% is higher than current use and corresponds to an intermediate historical period.
+- About 90% is far above any modern protocol and would reintroduce the neurocognitive and second-cancer burden that drove its abandonment.
+- None at all overstates the change; a small number of children, mainly with overt central nervous system disease or relapse, still receive it.
+@W dc284af85c
+- t(15;17) creates PML-RARA and defines acute promyelocytic leukaemia, treated with retinoic acid and arsenic.
+- t(8;21) creates RUNX1-RUNX1T1, a core binding factor leukaemia of older children with aberrant CD19 and CD56.
+- t(9;22) creates BCR-ABL1 and defines chronic myeloid leukaemia and Philadelphia-positive acute leukaemia.
+- inv(16) creates CBFB-MYH11, the other core binding factor leukaemia, with abnormal marrow eosinophils.
+@W a0ea046d4e
+- An EVI1 point mutation is not the mechanism; the coding sequence is intact and only its regulation changes.
+- Deletion would reduce expression, which is the opposite of what happens.
+- Fusion with BCR is not involved; this is enhancer hijacking rather than the creation of a chimeric protein.
+- Promoter hypomethylation alone does not explain it; the enhancer is physically relocated by the inversion.
+@W 45a20824e3
+- Drug supply was not the reason; cytarabine has remained available.
+- Central nervous system relapse was not zero, and the change was prompted by worse event-free survival rather than by an absence of relapse.
+- Cranial radiotherapy was already not standard in paediatric AML, so there was nothing to replace.
+- Labelling changes do not drive cooperative group protocol amendments; trial data do.
+@W 55df1da5fa
+- Loss of the Philadelphia chromosome does not occur; it is retained and frequently duplicated as part of clonal evolution.
+- t(15;17) belongs to acute promyelocytic leukaemia and is not part of chronic myeloid leukaemia progression.
+- Monosomy 21 is not a recognised major-route abnormality in this disease.
+- inv(16) defines a core binding factor acute myeloid leukaemia and is not a progression marker here.
+@W d29b2ae510
+- Most progressing to blast phase is not the pattern; molecular relapse after discontinuation is generally indolent and responsive.
+- Universal development of the T315I gatekeeper mutation does not occur; resistance mutations are uncommon in this setting.
+- Immediate transplantation is not required; restarting the inhibitor usually restores molecular response.
+- Never responding again is contradicted by the experience that underpins discontinuation trials.
+@W 29ed8a12c8
+- About 80% greatly overstates salvage; relapsed mature B-cell lymphoma is one of the hardest situations in paediatric oncology.
+- About 50% also overstates it; the short, intensive frontline regimens leave little in reserve.
+- 100% with rituximab is wrong; rituximab improves frontline results but does not cure relapse reliably.
+- About 60% overstates it and would not support palliation as a reasonable discussion.
+@W c3e9c79881
+- Nuclear with cytoplasmic staining indicates the nucleophosmin partner of t(2;5), because that protein shuttles to the nucleolus and carries the fusion with it.
+- Negative staining would indicate ALK-negative disease, which is a separate and generally worse category.
+- A membranous CD20 pattern is a B-cell marker distribution and is irrelevant to an ALK stain.
+- A nucleolar-only pattern is not described for any ALK fusion partner.
+@W 3c4ade25cb
+- Always having t(14;18) describes adult follicular lymphoma, where the translocation drives BCL2 overexpression and prevents germinal centre B cells from dying.
+- Always being disseminated is the adult pattern; the paediatric type is characteristically localised and often cured by excision.
+- Transforming in most cases is again the adult concern; transformation is rare in the paediatric type.
+- Expressing CD30 points to anaplastic large cell lymphoma, not to a follicular lymphoma of either kind.
+@W ba826bcd60
+- About 90% is the outcome for newly diagnosed lymphoblastic lymphoma, not for relapse.
+- About 60% overstates post-relapse survival considerably.
+- Under 1% understates it; a minority are salvaged with reinduction and allogeneic transplantation.
+- About 75% overstates it and would not justify transplantation as the main option.

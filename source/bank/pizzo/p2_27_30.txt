@@ -8,10 +8,10 @@ Q: Why is EWSR1–ERG Ewing sarcoma sometimes missed by karyotyping?
 - It is always a small point mutation
 - Karyotyping cannot see chromosome 22
 E: Molecular confirmation (FISH break-apart, RT-PCR, NGS) is essential.
-W: That partner gene is on chromosome 21, not the Y chromosome.
-W: The fusion is present and detectable by molecular methods.
-W: It is a rearrangement, not a point mutation.
-W: Chromosome 22 is visible; the rearrangement is subtle.
+W: ERG lies on chromosome 21q22, not on the Y chromosome; the Y carries no Ewing fusion partner.
+W: The fusion is present and detectable by break-apart FISH, RT-PCR or sequencing; it is the karyotype that fails to show it.
+W: It is a rearrangement rather than a point mutation; the fusion joins two genes and could never be produced by a single base change.
+W: Chromosome 22 is perfectly visible on karyotype; the difficulty is that the rearrangement is complex or interstitial and too subtle to see.
 Q: What may explain why Ewing sarcoma is largely restricted to humans?
 * Only humans have GGAA microsatellites positioned near critical EWSR1–FLI1 target genes
 - Only humans express FLI1
@@ -19,10 +19,10 @@ Q: What may explain why Ewing sarcoma is largely restricted to humans?
 - Human cells lack TP53
 - Only humans have CD99
 E: Deleting these microsatellites in Ewing cell lines abolishes oncogenic target expression.
-W: Other species do express the transcription factor.
-W: Other species have the partner gene.
-W: The tumour suppressor is present in human cells.
-W: The surface marker is not the explanation.
+W: Other species do express FLI1, which is a conserved ETS transcription factor involved in haematopoiesis and vascular development.
+W: Mice have the EWSR1 orthologue; the difference lies in the distribution of the GGAA repeats the fusion needs.
+W: Human cells have TP53, and its loss is a secondary event in a minority of Ewing sarcomas rather than a species difference.
+W: CD99 is a diagnostic marker expressed widely and is not the reason the tumour is restricted to humans.
 Q: Which fractionation did CESS 86 and EI-CESS 92 use for Ewing sarcoma?
 * Hyperfractionated 1.6 Gy twice daily, with a 10-day break after 22.4 Gy
 - Single 8 Gy fraction
@@ -30,10 +30,10 @@ Q: Which fractionation did CESS 86 and EI-CESS 92 use for Ewing sarcoma?
 - Stereotactic 3 × 10 Gy
 - Brachytherapy only
 E: The split-course design reduced toxicity. Later trials returned to conventional 1.8 Gy fractions.
-W: A single large fraction is a palliative technique.
-W: Conventional daily fractionation was not the schedule used.
-W: Stereotactic treatment came much later.
-W: Brachytherapy was not the method.
+W: A single 8 Gy fraction is a palliative technique for pain from bone metastases, not a curative schedule.
+W: Conventional 2 Gy daily fractions to 70 Gy is a head and neck or prostate schedule, well above the Ewing dose range.
+W: Stereotactic three-fraction treatment is a much later technique used for oligometastatic disease.
+W: Brachytherapy has a limited role in some sarcomas but was not the method in these cooperative group trials.
 Q: Which telomere-maintenance mechanism is especially common in osteosarcoma?
 * Alternative lengthening of telomeres (ALT), often with ATRX loss
 - TERT promoter mutation in all cases
@@ -41,10 +41,10 @@ Q: Which telomere-maintenance mechanism is especially common in osteosarcoma?
 - Telomerase gene amplification
 - No telomere maintenance
 E: Most cancers use telomerase, but a large fraction of osteosarcomas use ALT.
-W: Promoter mutations are not universal in this tumour.
-W: Amplification-driven telomerase expression is typical of neuroblastoma.
-W: Amplification of the telomerase gene is not the mechanism.
-W: Telomeres are maintained by an alternative route.
+W: TERT promoter mutation in all cases is wrong; promoter mutations are a telomerase route found in melanoma and glioma rather than in osteosarcoma.
+W: MYCN-driven telomerase expression is the neuroblastoma mechanism, where MYCN transactivates TERT directly.
+W: Telomerase gene amplification is not how osteosarcoma solves the problem; it uses a recombination-based route instead.
+W: Having no telomere maintenance would mean the cells eventually stopped dividing, which they clearly do not.
 @T pz2-gct-endo | Extracranial germ cell tumors | Pizzo scan II: GCT management details and endocrine tumours | hard | Pizzo ch. 29–30
 R: Pizzo, second scan of the GCT and endocrine chapters. Sacrococcygeal teratoma is the commonest prepubertal GCT site, and 75% of patients are female. Long-term national studies report bowel and urinary incontinence after SCT surgery. About 20% of testicular tumours present with a hydrocele, and ultrasound separates simple from tumour-associated hydrocele. For stage I seminoma in young adults, active surveillance is the expert-preferred option (relapse 15–20% after orchiectomy). Gonadoblastoma, made of PLAP/OCT4-positive germ cells mixed with sex cord cells, often gives rise to germinoma (dysgenetic gonads). Microscopic yolk sac foci in immature teratoma (30% on central review) did not worsen outcome. Morcellation of ovarian tumours prevents assessment of the capsule. In a trial of 3 cycles of BEP versus 4 of PEb, reduced bleomycin gave inferior EFS and OS. Choriocarcinoma in infants is often accompanied by metastatic choriocarcinoma in the mother (60%).
 N: Pizzo endocrine: TSH-secreting adenomas — high α-subunit:TSH ratio; GEP-NET supportive care with octreotide/lanreotide (antitumour activity, prolong PFS); VIPoma — fasting VIP >75 pg/mL with watery diarrhoea; PHEO = adrenal medulla chromaffin tumour, PGL = extra-adrenal; preoperative α-blockade then β-blockade with an experienced anaesthetist; clonidine suppression and glucagon stimulation not validated in children; metastatic PHEO/PGL may appear ~9 years later (long follow-up); pediatric DTC — Bethesda V/VI → surgery, PTC spreads to neck nodes then lung, FTC haematogenous; parathyroid carcinoma <1% of hyperparathyroidism (CDC73/parafibromin); ACC — mitotane, EDP, gemcitabine/capecitabine salvage.
@@ -55,10 +55,10 @@ Q: What is the sex ratio of sacrococcygeal teratoma?
 - Almost exclusively male
 - About 95% female
 E: SCT is the commonest prepubertal GCT site. Late recurrence (often YST) needs AFP monitoring, and long-term bowel and bladder dysfunction is reported.
-W: The ratio is the other way round.
-W: The sexes are not affected equally.
-W: It is not almost exclusively one sex.
-W: 95% overstates the female excess.
+W: About 75% male reverses the sex ratio entirely.
+W: Equal distribution is incorrect; the female excess is one of the most consistent features of this tumour.
+W: Almost exclusively male is wrong on both count and direction.
+W: About 95% female overstates the excess; roughly three in four are girls.
 Q: In the 3BEP versus 4PEb trial, what was the effect of reducing bleomycin?
 * EFS and OS were significantly inferior with reduced bleomycin
 - Equal outcomes with less lung toxicity
@@ -66,10 +66,10 @@ Q: In the 3BEP versus 4PEb trial, what was the effect of reducing bleomycin?
 - No difference in EFS but worse toxicity
 - The trial stopped for cardiotoxicity
 E: Bleomycin contributes meaningfully to cure in GCT, despite its pulmonary risk.
-W: Outcomes were not equal.
-W: The shorter regimen was not better.
-W: Event-free survival did differ.
-W: Lung, not cardiac, toxicity is the concern with that drug.
+W: Equal outcomes with less lung toxicity is what the de-escalation hoped for, but event-free and overall survival both fell.
+W: Better outcomes with the shorter regimen is the reverse of the result.
+W: No difference in event-free survival is contradicted by the trial, which found a significant difference.
+W: Stopping for cardiotoxicity misattributes the concern; bleomycin's dose-limiting toxicity is pulmonary fibrosis.
 Q: What is the significance of microscopic yolk sac foci in immature teratoma?
 * Found in about 30% on central review, without adverse impact on outcome in the pediatric series
 - They always require 6 cycles of BEP
@@ -77,10 +77,10 @@ Q: What is the significance of microscopic yolk sac foci in immature teratoma?
 - They predict 100% relapse
 - They are never found in children
 E: This supports surgery and observation for many pediatric immature teratomas.
-W: Chemotherapy is not automatically required.
-W: Microscopic foci do not change the histological diagnosis.
-W: Relapse is not universal.
-W: They are found in children.
+W: Requiring six cycles of chemotherapy is not the implication; the finding supports surgery and observation for many of these tumours.
+W: Changing the diagnosis to choriocarcinoma is wrong; microscopic yolk sac foci do not reclassify an immature teratoma.
+W: Predicting universal relapse contradicts the data, which showed no adverse impact on outcome.
+W: Never being found in children is wrong; they were identified in about 30% on central review.
 Q: Which test result helps diagnose a TSH-secreting pituitary adenoma?
 * A high ratio of α-subunit to TSH
 - Suppressed TSH with high T4
@@ -88,10 +88,10 @@ Q: Which test result helps diagnose a TSH-secreting pituitary adenoma?
 - High calcitonin
 - Low IGF-1
 E: Inappropriately normal or high TSH with high T4/T3 points to a TSH-oma rather than thyroid disease.
-W: Suppressed thyroid-stimulating hormone indicates primary thyroid overactivity.
-W: Prolactin is not the discriminator.
-W: Calcitonin marks medullary thyroid carcinoma.
-W: Growth factor levels relate to growth hormone excess.
+W: Suppressed thyroid-stimulating hormone with a high thyroxine is the pattern of primary thyroid overactivity, such as Graves disease.
+W: Low prolactin is not a discriminator; prolactin matters for a different pituitary adenoma.
+W: High calcitonin marks medullary thyroid carcinoma arising from parafollicular C cells.
+W: Low IGF-1 relates to growth hormone deficiency, the opposite axis from a thyrotroph adenoma.
 Q: Why do PHEO/PGL patients need prolonged follow-up even after apparently curative surgery?
 * Metastases can be confirmed on average about 9 years after diagnosis
 - Recurrence always occurs within 1 month
@@ -99,7 +99,7 @@ Q: Why do PHEO/PGL patients need prolonged follow-up even after apparently curat
 - Malignancy is defined at surgery only
 - Catecholamines rise permanently after surgery
 E: Malignancy is defined by metastasis to sites lacking chromaffin tissue. SDHB carriers are at the highest risk.
-W: Recurrence within a month is not the pattern.
-W: Surgery is usually complete.
-W: Malignancy is defined by metastasis, which may appear late.
-W: Catecholamines normalise after successful surgery.
+W: Recurrence within a month is not the pattern; the whole point is that metastases may appear many years later.
+W: Surgery usually does remove the tumour completely; the issue is occult distant disease rather than incomplete resection.
+W: Defining malignancy at surgery is not possible, because histology cannot distinguish benign from malignant phaeochromocytoma; only metastasis can.
+W: Catecholamines normalise after successful surgery, which is why their later rise is a useful marker of recurrence.

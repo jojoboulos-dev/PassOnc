@@ -1,0 +1,81 @@
+@W cf89aeb403
+E: Common germline variants in ARID5B and IKZF1 modify ALL risk; both encode transcription-regulating proteins involved in lymphoid development, and the risk alleles are commoner in Hispanic populations.
+- BRCA1 and BRCA2 are homologous recombination repair genes, predisposing to breast, ovarian, pancreatic and prostate cancer, not to ALL.
+- APC and MUTYH cause familial adenomatous polyposis and MUTYH-associated polyposis, with colorectal cancer.
+- VHL and SDHB cause von Hippel-Lindau disease and hereditary paraganglioma-phaeochromocytoma.
+- PTCH1 and SUFU are SHH-pathway genes causing Gorlin syndrome and SHH-subgroup medulloblastoma.
+@W e648ff83c2
+- Black children have a lower reported incidence of ALL than white or Hispanic children in the United States.
+- Asian children have an intermediate incidence, below that of Hispanic children.
+- Non-Hispanic white children of Northern European descent have a high incidence but below the Hispanic figure.
+- Native Hawaiian and Pacific Islander children are not the group with the highest reported incidence.
+@W 4839c02274
+- Power-line electromagnetic fields have been studied repeatedly and no causal relationship has been established.
+- Mobile phone use has no established link to childhood leukaemia.
+- Routine childhood vaccination has no causal link; if anything, early infectious exposure may be protective under the delayed-infection hypothesis.
+- Maternal coffee intake is not an established cause.
+@W e22da48545
+- RUNX1 germline mutation causes familial platelet disorder with predisposition to myeloid malignancy, chiefly AML and MDS rather than T-ALL.
+- GATA2 deficiency causes MonoMAC syndrome with MDS and AML, plus mycobacterial and HPV infection, so the stem's description of it is wrong but so is confining it to AML alone.
+- CEBPA germline mutation causes familial AML with biallelic somatic loss.
+- TP53 germline mutation causes Li-Fraumeni syndrome, with sarcoma, breast cancer, adrenocortical carcinoma and hypodiploid ALL.
+@W 24bcd1972b
+- About 1.5 times greatly understates the association, which is one of the strongest known for a constitutional disorder.
+- About 100 times overstates the ALL risk; that order of magnitude applies to myeloid leukaemia in the first four years.
+- No increased risk contradicts a well-established association.
+- A lower risk than the general population reverses the finding entirely.
+@W 4bf351a99b
+- A 1:2 ratio would mean a female excess, the reverse of what is observed.
+- A 3:1 ratio in all subtypes overstates the male excess, which is slight overall.
+- An exactly 1:1 ratio misses the consistent small male predominance.
+- A female excess in T-ALL reverses the subtype pattern, since the male excess is strongest in T-ALL.
+@W 9ddcb7c931
+- Under 5% blasts defines an M1 marrow, the remission-level response.
+- Over 25% defines an M3 marrow, which after induction means induction failure.
+- Over 50% is within the M3 range but is not the defining threshold.
+- 1 to 5% is within the M1 range rather than a separate category.
+@W e8ca27ec96
+- Girls having a much worse prognosis reverses the observed difference, which slightly favours girls.
+- Saying no difference has ever been observed ignores the finding that led to longer maintenance for boys.
+- Girls requiring longer therapy is the reverse of the older protocol design, in which boys received the extra year.
+- Boys having fewer late relapses is also reversed; testicular and late marrow relapse are commoner in boys.
+@W 59f7d778e3
+- A lower risk of osteonecrosis is the opposite; dexamethasone causes more osteonecrosis, particularly in children over 10.
+- Fewer infections is also reversed; dexamethasone carries a higher infection risk during induction.
+- Less hyperglycaemia is not a dexamethasone advantage; steroid-induced hyperglycaemia occurs with both.
+- Freedom from behavioural side effects is wrong; behavioural disturbance is more pronounced with dexamethasone.
+@W 55ade575cf
+- Early T-cell precursor ALL with KMT2A rearrangement is a high-risk group with poor early response.
+- NUP214-ABL1 without a tyrosine kinase inhibitor is adverse; the fusion is a target, and leaving it untreated loses that advantage.
+- TP53 mutation confers chemoresistance and a poor outcome in T-ALL as elsewhere.
+- Induction failure is the worst prognostic feature in T-ALL and usually leads to transplant.
+@W bb7ad1e404
+- All KMT2A-rearranged infants is too broad; the trial showed no benefit for the lower-risk KMT2A-rearranged group.
+- All infants older than 6 months is the wrong direction; older age is itself a favourable feature.
+- KMT2A-germline infants have a good prognosis with chemotherapy alone and should not be transplanted in first remission.
+- Saying no infants benefit and that transplant is contraindicated overstates the negative result.
+@W f8edd234dd
+- A low white cell count with no organomegaly is the opposite of the usual infant picture.
+- Isolated thrombocytopenia suggests immune thrombocytopenia rather than infant leukaemia.
+- A mediastinal mass points to T-ALL or lymphoblastic lymphoma in older children and adolescents.
+- Hypercalcaemia occurs in some leukaemias and lymphomas but is not a typical infant presenting feature.
+@W c9a8ca11ec
+- Venetoclax is a BCL2 inhibitor, used with hypomethylating agents or chemotherapy in AML.
+- Gilteritinib is a FLT3 inhibitor for relapsed FLT3-mutated AML.
+- Ivosidenib is an IDH1 inhibitor for IDH1-mutated AML.
+- Selinexor is an XPO1 inhibitor used in myeloma and some lymphomas.
+@W 709745cc58
+- A worse prognosis than KMT2A-rearranged disease reverses the relationship; the rearrangement is the adverse feature.
+- A T-cell phenotype is not characteristic; infant ALL is almost always B-lineage.
+- Never having central nervous system disease is wrong; CNS involvement can occur in any infant ALL.
+- Mandatory transplant is not indicated for a group whose outcome with chemotherapy is good.
+@W c4ef0bc2a7
+- Maternal folate supplementation is associated with a lower, not higher, risk of childhood leukaemia.
+- Paracetamol use in pregnancy has no established link to infant leukaemia.
+- Smoking cessation is protective rather than causative.
+- Caesarean delivery has been studied in relation to childhood ALL but is not the exposure implicated in KMT2A-rearranged infant disease.
+@W 6926634cd9
+- TPMT*3A impairs thiopurine methyltransferase and causes mercaptopurine toxicity, not altered methotrexate clearance.
+- CYP3A5*3 affects tacrolimus and some other drug metabolism, not methotrexate handling.
+- UGT1A1*28 impairs glucuronidation and causes irinotecan toxicity through SN-38 accumulation.
+- DPYD*2A impairs dihydropyrimidine dehydrogenase and causes fluoropyrimidine toxicity.

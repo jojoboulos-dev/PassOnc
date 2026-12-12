@@ -9,10 +9,10 @@ Q: Why do SDHD mutation carriers develop paragangliomas only when the mutation i
 - The maternal allele is always deleted
 - SDHD is X-linked
 E: A carrier who inherited SDHD from the mother is at low risk, but can pass it to children, who are at risk if it comes through that carrier as their father.
-W: It is on chromosome 11, not the Y chromosome.
-W: Mitochondrial inheritance is not the mechanism.
-W: The maternal allele is silenced, not deleted.
-W: It is autosomal, not X-linked.
+W: SDHD lies on chromosome 11q23, not on the Y chromosome; Y-linked transmission would affect only sons and would not involve silencing.
+W: Mitochondrial compensation is not the mechanism; although succinate dehydrogenase is a mitochondrial enzyme, the gene is nuclear and the effect is genomic imprinting.
+W: The maternal allele is silenced rather than deleted; the DNA is present and can be passed on, which is why unaffected carriers transmit risk.
+W: SDHD is autosomal, not X-linked; an X-linked pattern would give a sex-specific distribution rather than a parent-of-origin one.
 Q: Which symptom in a VHL patient should prompt imaging for an endolymphatic sac tumour?
 * Any change in hearing, tinnitus or balance
 - Polyuria
@@ -20,10 +20,10 @@ Q: Which symptom in a VHL patient should prompt imaging for an endolymphatic sac
 - Haematuria
 - Headache alone
 E: Endolymphatic sac tumours can cause irreversible deafness, so early detection by inner-ear MRI/CT matters.
-W: Polyuria is not the clue.
-W: Hypertension suggests phaeochromocytoma.
-W: Haematuria suggests RCC.
-W: Headache alone suggests CNS haemangioblastoma.
+W: Polyuria points to diabetes insipidus or to renal disease, not to an endolymphatic sac tumour.
+W: Hypertension alone in von Hippel-Lindau disease suggests phaeochromocytoma, which is screened for with plasma metanephrines.
+W: Haematuria suggests clear cell renal cell carcinoma, the leading cause of death in this syndrome and screened for by abdominal imaging.
+W: Headache alone suggests a cerebellar or spinal haemangioblastoma, the lesion von Hippel and Lindau originally described.
 Q: What recurrence risk do parents face after a child with BWS caused by paternal uniparental disomy?
 * Very low (well under 1%)
 - 50%
@@ -31,10 +31,10 @@ Q: What recurrence risk do parents face after a child with BWS caused by paterna
 - 100%
 - About 10%
 E: Paternal UPD is a post-zygotic mosaic event. Familial CDKN1C mutations or imprinting-centre deletions carry higher recurrence risks.
-W: 50% is for maternal CDKN1C mutation.
-W: 25% is not it.
-W: Not 100%.
-W: 10% overestimates.
+W: 50% is the recurrence risk when the mother carries a CDKN1C mutation, since the gene is maternally expressed.
+W: 25% corresponds to autosomal recessive inheritance, which does not apply to this imprinting disorder.
+W: 100% would require an inherited mutation with complete penetrance, which paternal uniparental disomy is not.
+W: About 10% overstates it; a post-zygotic mosaic event is essentially a chance occurrence and is not expected to recur.
 Q: What do known environmental risk factors (such as ionising radiation) explain?
 * Less than 10% of childhood cancer cases
 - About 50%
@@ -42,10 +42,10 @@ Q: What do known environmental risk factors (such as ionising radiation) explain
 - About 30% of ALL only
 - All embryonal tumours
 E: Germline predisposition (8–10%) and stochastic developmental events explain more.
-W: 50% overestimates.
-W: They do not explain most.
-W: Not 30% of ALL.
-W: Not all embryonal tumours.
+W: About 50% greatly overstates the environmental contribution and would imply most childhood cancer is preventable, which it is not.
+W: Most childhood cancers cannot be attributed to known exposures; the great majority arise from chance developmental events.
+W: About 30% of ALL is not the figure either; ionising radiation and the other identified exposures explain only a small fraction.
+W: All embryonal tumours is clearly wrong; these arise from errors in normal development rather than from environmental damage.
 Q: How does bisulfite sequencing identify DNA methylation?
 * Bisulfite deaminates unmethylated cytosine to uracil but leaves 5-methylcytosine unchanged
 - It cuts methylated DNA
@@ -53,10 +53,10 @@ Q: How does bisulfite sequencing identify DNA methylation?
 - It only detects histone marks
 - It amplifies methylated DNA selectively
 E: Methylation profiling (for example, the CNS tumour classifier) is built on this chemistry or on arrays.
-W: It does not cut DNA.
-W: Methylcytosine is protected.
-W: It does not detect histones.
-W: It does not amplify selectively.
+W: Cutting methylated DNA describes a methylation-sensitive restriction enzyme assay, a different and older approach.
+W: Converting methylcytosine to thymine reverses the chemistry; it is the unmethylated cytosine that is converted, and methylcytosine is protected.
+W: Detecting histone marks requires chromatin immunoprecipitation, which is a quite different technique.
+W: Selective amplification of methylated DNA describes methylation-specific PCR, which uses bisulfite conversion first rather than replacing it.
 Q: What happened when EBV-specific T cells were given to 13 patients with active EBV-PTLD?
 * 11 achieved complete remission without recurrence
 - None responded
@@ -64,7 +64,7 @@ Q: What happened when EBV-specific T cells were given to 13 patients with active
 - Responses occurred only with rituximab
 - Half died of CRS
 E: The two non-responders had extensive CNS disease or a tumour with EBNA3B deletion (antigen escape).
-W: Most patients did respond.
-W: Graft-versus-host disease was not the outcome.
-W: Responses did not depend on an anti-CD20 antibody.
-W: Cytokine release syndrome did not dominate.
+W: None responding is the opposite of the result; the experiment is cited precisely because the response rate was high.
+W: All developing graft-versus-host disease was not the outcome; antigen-specific T cells carry a low alloreactivity risk, which is their main advantage.
+W: Responses depending on rituximab is not what happened; these were patients in whom the cell therapy itself produced remission.
+W: Half dying of cytokine release syndrome is not described; virus-specific T cells cause far less cytokine release than CAR-T products.

@@ -10,10 +10,10 @@ Q: Why should household contacts of immunocompromised children receive IPV rathe
 - IPV protects against varicella too
 - OPV causes neutropenia in contacts
 E: Contacts should also get inactivated influenza and can safely get MMR and varicella vaccines, unless a varicella rash develops.
-W: Cost is not the reason.
-W: The oral vaccine is effective in adults.
-W: Neither vaccine covers varicella.
-W: The concern is transmission, not neutropenia.
+W: Cost is not the reason; the inactivated vaccine is generally more expensive.
+W: The oral vaccine is effective in adults; the objection is viral shedding, not failure of immunogenicity.
+W: Neither polio vaccine protects against varicella, which needs its own live vaccine.
+W: Neutropenia in contacts is not the concern; transmission of vaccine virus to the immunocompromised child is.
 Q: How fast does muscle strength decline with complete bed rest?
 * About 1–1.5% per day (10–15% per week)
 - About 10% per day
@@ -21,10 +21,10 @@ Q: How fast does muscle strength decline with complete bed rest?
 - It does not change for 6 weeks
 - About 50% per week
 E: Early mobilisation and physiotherapy limit deconditioning during intensive therapy.
-W: 10% per day greatly overestimates.
-W: 1% per month greatly underestimates.
-W: Loss begins within days.
-W: 50% per week greatly overestimates.
+W: About 10% per day greatly overestimates the rate and would mean total loss within two weeks.
+W: About 1% per month greatly underestimates it and would make deconditioning a trivial problem.
+W: No change for 6 weeks is wrong; measurable loss begins within days of immobility.
+W: About 50% per week is far too fast and is incompatible with observed recovery times.
 Q: In the classic 3+3 phase 1 design, how is the MTD defined?
 * The dose level immediately below the one at which 2 of 3–6 patients have a DLT
 - The highest dose given
@@ -32,10 +32,10 @@ Q: In the classic 3+3 phase 1 design, how is the MTD defined?
 - The dose with any toxicity
 - The adult dose multiplied by body surface area
 E: Pediatric phase 1 trials often start at 80% of the adult MTD. Model-based designs (CRM, BOIN) are more efficient.
-W: The highest dose given may be above the tolerated level.
-W: Response rate defines activity, not tolerability.
-W: Any toxicity is not the same as dose-limiting toxicity.
-W: Paediatric doses are determined by the trial, not extrapolated arithmetic.
+W: The highest dose given may lie above the tolerated level, which is precisely why the maximum tolerated dose is defined one level below.
+W: A 50% response rate defines activity rather than tolerability, and belongs to phase 2.
+W: Any toxicity is not the criterion; only protocol-defined dose-limiting toxicity counts.
+W: Multiplying an adult dose by body surface area is an extrapolation, not a trial-determined maximum tolerated dose.
 Q: What is the difference between a basket trial and an umbrella trial?
 * A basket trial tests one targeted drug or alteration across many histologies; an umbrella trial tests many targeted drugs within one histology
 - They are the same design
@@ -43,10 +43,10 @@ Q: What is the difference between a basket trial and an umbrella trial?
 - An umbrella trial tests only immunotherapy
 - A basket trial uses no biomarkers
 E: Pediatric MATCH is a basket-style trial, and Lung-MAP is an umbrella trial.
-W: The two designs differ.
-W: Randomisation is not what defines the design.
-W: Neither design is restricted to one drug class.
-W: Biomarkers are central to the design.
+W: Being the same design ignores the distinction, which is whether the constant is the drug or the histology.
+W: Randomisation does not define a basket trial; most are single-arm.
+W: Restriction to immunotherapy applies to neither design; both are used across drug classes.
+W: Using no biomarkers is the opposite of the basket concept, which selects patients by molecular alteration.
 Q: In Pizzo's analysis of chemotherapy errors, which category was commonest?
 * Dosing or prescribing errors (about 42%)
 - Roadmap errors (26%)
@@ -54,10 +54,10 @@ Q: In Pizzo's analysis of chemotherapy errors, which category was commonest?
 - Timing errors (12%)
 - Patient identification errors (50%)
 E: CPOE with built-in warnings and independent double checks reduce these errors.
-W: Roadmap errors were less common.
-W: Supportive care errors were less common.
-W: Timing errors were less common.
-W: Identification errors were far less common.
+W: Roadmap errors, where the wrong element of a complex schedule is given, were less common at about 26%.
+W: Supportive care errors accounted for about 15%, a smaller share.
+W: Timing errors accounted for about 12%, smaller again.
+W: Patient identification errors were far less common than 50%, which is why barcode checking targets a different part of the process.
 Q: How does failure mode and effects analysis (FMEA) differ from root cause analysis?
 * FMEA is prospective, finding where a process could fail before harm occurs, whereas RCA is retrospective after an event
 - FMEA is done only after death
@@ -65,10 +65,10 @@ Q: How does failure mode and effects analysis (FMEA) differ from root cause anal
 - They are identical
 - FMEA is legal, RCA clinical
 E: Both are core high-reliability tools in chemotherapy safety.
-W: It is used before harm occurs, not only after death.
-W: Root cause analysis looks backwards at an event.
-W: They serve different purposes.
-W: Both are clinical quality tools.
+W: Being done only after a death is wrong; the whole point of failure mode and effects analysis is to act before harm occurs.
+W: Root cause analysis looks backwards at an event that has already happened, rather than predicting future failures.
+W: Being identical ignores the prospective and retrospective distinction between them.
+W: Describing one as legal and the other clinical is wrong; both are clinical quality improvement tools.
 Q: Under the World Bank classification quoted by Pizzo, what GNI per capita defines a middle-income country?
 * USD 1,006–12,235
 - Under USD 270
@@ -76,7 +76,7 @@ Q: Under the World Bank classification quoted by Pizzo, what GNI per capita defi
 - USD 100–500
 - Exactly USD 5,000
 E: Most of the world's children live in LMICs. Abandonment, late diagnosis and drug access drive the survival gap there.
-W: That figure is the low-income threshold.
-W: That figure is far above the middle-income band.
-W: That range is below the band.
-W: The band is a range, not a single figure.
+W: Under 1,006 United States dollars is the low-income threshold, below the middle-income band.
+W: Over 50,000 dollars is well into the high-income range.
+W: 100 to 500 dollars lies below the band entirely.
+W: A single figure of 5,000 dollars falls within the band but is not the definition, which is a range.

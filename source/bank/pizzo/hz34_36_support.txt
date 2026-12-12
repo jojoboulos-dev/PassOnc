@@ -9,10 +9,10 @@ Q: Which single feature best distinguishes cerebral salt wasting from SIADH?
 - Urine osmolality
 - Serum potassium
 E: Both have hyponatraemia with high urine sodium. CSW needs salt and volume replacement, whereas SIADH needs fluid restriction.
-W: Sodium is low in both.
-W: Urine sodium is high in both.
-W: Urine osmolality is high in both.
-W: Potassium does not separate them.
+W: Serum sodium is low in both conditions, which is exactly why the distinction is difficult and why it matters.
+W: Urine sodium is inappropriately high in both, so it cannot separate them.
+W: Urine osmolality is high in both, reflecting concentrated urine in the face of hyponatraemia.
+W: Serum potassium does not distinguish them; neither condition characteristically alters it.
 Q: An intrathecal chemotherapy overdose is recognised within 2 hours. What is the first step?
 * Drain as much CSF as possible, which removes about 30–50% of the drug, then consider ventriculolumbar perfusion
 - Give IV leucovorin only
@@ -20,10 +20,10 @@ Q: An intrathecal chemotherapy overdose is recognised within 2 hours. What is th
 - Give intrathecal hydrocortisone
 - Start IV dexamethasone and wait
 E: For MTX overdose, intrathecal glucarpidase can also be given. Vincristine given intrathecally is usually fatal.
-W: IV leucovorin alone does not remove CSF drug.
-W: Observation wastes time.
-W: IT hydrocortisone is not the first step.
-W: Waiting is wrong.
+W: Intravenous leucovorin rescues systemic tissues after methotrexate but does not remove drug already in the cerebrospinal fluid, and it penetrates the central nervous system poorly.
+W: Observation wastes the only window in which drainage can remove a substantial fraction of the dose.
+W: Intrathecal hydrocortisone may reduce arachnoiditis but does nothing to remove the drug, which is the priority.
+W: Starting dexamethasone and waiting again addresses inflammation rather than the drug itself, and delay makes the outcome worse.
 Q: What was the main finding of the PLADO trial?
 * Prophylactic platelet dose (low, medium or high) did not change the rate of significant bleeding
 - High-dose platelets halved bleeding
@@ -31,10 +31,10 @@ Q: What was the main finding of the PLADO trial?
 - Therapeutic-only transfusion was harmful
 - Children bled less than adults at every dose
 E: Children had more bleeding than adults across doses. Lower doses mean more frequent but smaller transfusions.
-W: Higher doses did not halve bleeding.
-W: Low dose did not increase deaths.
-W: That was not the PLADO question.
-W: Children bled more, not less.
+W: High-dose platelets halving bleeding is the hypothesis the trial disproved; bleeding rates were similar across all three doses.
+W: Low-dose platelets increasing deaths was not found; the lower dose simply meant more frequent transfusions.
+W: Therapeutic-only transfusion was the question in other trials such as TOPPS, not in PLADO, which compared prophylactic doses.
+W: Children bleeding less than adults reverses one of the striking findings; children bled more at every dose.
 Q: Before prophylaxis was routine, how often did Pneumocystis pneumonia occur in children with ALL?
 * About 22–43%
 - Under 1%
@@ -42,10 +42,10 @@ Q: Before prophylaxis was routine, how often did Pneumocystis pneumonia occur in
 - About 80%
 - About 60–70%
 E: Co-trimoxazole prophylaxis nearly eliminated PCP. It is diagnosed from induced sputum or BAL by immunofluorescence or PCR.
-W: Under 1% underestimates.
-W: 5% underestimates.
-W: 80% overestimates.
-W: 60–70% overestimates.
+W: Under 1% is the rate achieved after routine co-trimoxazole prophylaxis, not the rate before it.
+W: About 5% understates the historical incidence considerably.
+W: About 80% overstates it; even without prophylaxis, most children with ALL did not develop pneumocystis pneumonia.
+W: About 60 to 70% also overstates it, and would have made ALL therapy almost untenable before prophylaxis existed.
 Q: Why should acalculous cholecystitis be considered in neutropenic patients?
 * It occurs in 0.4% of neutropenic patients and up to 4.8% of those with acute leukaemia
 - It never occurs in cancer patients
@@ -53,10 +53,10 @@ Q: Why should acalculous cholecystitis be considered in neutropenic patients?
 - It only follows asparaginase
 - It always needs immediate cholecystectomy
 E: Right upper quadrant pain with fever during neutropenia warrants ultrasound.
-W: It does occur.
-W: It is not the commonest cause.
-W: Not only after asparaginase.
-W: Surgery is not always immediate.
+W: Never occurring in cancer patients is wrong; it is specifically over-represented in acute leukaemia, at up to 4.8%.
+W: Being the commonest cause of febrile neutropenia is wrong; most episodes have no identified source, and bacteraemia is the commonest proven cause.
+W: Occurring only after asparaginase is incorrect, although asparaginase-related biliary sludge and pancreatitis are separate recognised problems.
+W: Always needing immediate cholecystectomy overstates it; percutaneous cholecystostomy and antibiotics are often preferred in a thrombocytopenic, neutropenic child.
 Q: Why might an IVIG-treated patient test positive for anti-HBc without HBV infection?
 * Passive transfer of anti-HBc antibodies in IVIG
 - IVIG contains live HBV
@@ -64,7 +64,7 @@ Q: Why might an IVIG-treated patient test positive for anti-HBc without HBV infe
 - IVIG suppresses HBsAg
 - It indicates vaccine failure
 E: Interpreting hepatitis serology after IVIG needs NAT (HBV DNA) for confirmation.
-W: Immunoglobulin products are screened and virally inactivated.
-W: Hepatitis A serology does not cross-react this way.
-W: It does not suppress surface antigen.
-W: It reflects passive antibody, not vaccine failure.
+W: Immunoglobulin containing live hepatitis B virus is not the explanation; products are screened and virally inactivated.
+W: Cross-reaction with hepatitis A serology does not occur in this way; the anti-HBc result reflects genuine antibody, merely not the patient's own.
+W: Suppressing surface antigen is not a property of immunoglobulin, and would not explain a positive core antibody.
+W: Indicating vaccine failure is wrong on two counts: vaccination produces anti-HBs, not anti-HBc, and the antibody here is passively acquired.

@@ -14,10 +14,10 @@ Q: In SJLIFE, the cumulative incidence of severe, life-threatening or fatal chro
 - 70%
 - 10%
 E: In SJLIFE, the cumulative incidence of a severe, life-threatening or fatal chronic health condition by age 50 was about 96%. Survivors had on average 4.7 such conditions, against 2.3 in community controls.
-W: 25% underestimates it by far.
-W: 50% underestimates it.
-W: 70% underestimates it.
-W: 10% underestimates it by far.
+W: 25% badly understates it; the striking finding of long-term follow-up is how nearly universal chronic conditions become.
+W: 50% still understates it by roughly half.
+W: 70% understates it, although it approaches the figure at earlier ages.
+W: 10% is far below any reported figure and would suggest survivorship care was unnecessary.
 Q: Besides redox cycling, which molecular target has been proposed to mediate anthracycline cardiomyocyte injury?
 * Topoisomerase IIβ
 - Topoisomerase I
@@ -25,10 +25,10 @@ Q: Besides redox cycling, which molecular target has been proposed to mediate an
 - Tubulin
 - Ribonucleotide reductase
 E: Besides redox cycling with free radicals and iron, topoisomerase IIβ in cardiomyocytes is proposed to mediate anthracycline heart injury. Dexrazoxane binds topoisomerase IIβ and also chelates iron.
-W: Topoisomerase I is the target of irinotecan and topotecan.
-W: HER2 is the target of trastuzumab, whose cardiotoxicity is usually reversible.
-W: Tubulin is the target of vinca alkaloids and taxanes.
-W: Ribonucleotide reductase is the target of hydroxyurea.
+W: Topoisomerase I is the target of irinotecan and topotecan, which are not cardiotoxic.
+W: HER2 is the target of trastuzumab, which is itself cardiotoxic, but through a different mechanism and not the proposed anthracycline target.
+W: Tubulin is the target of the vinca alkaloids and taxanes, whose toxicity is neurological rather than cardiac.
+W: Ribonucleotide reductase is the target of hydroxycarbamide and gemcitabine.
 Q: Which gene variants have been associated with anthracycline cardiotoxicity susceptibility?
 * RARG, SLC28A3, UGT1A6, CELF4, HAS3
 - TPMT and NUDT15
@@ -47,10 +47,10 @@ Q: Which survivor groups had the highest risk of excess hospitalisation in Pizzo
 - Germ cell tumour survivors
 - Langerhans cell histiocytosis survivors
 E: Survivors of neuroblastoma, hepatoblastoma, CNS tumours and Hodgkin lymphoma had the highest excess risk of hospitalisation. Female sex, chronic conditions, second cancers and earlier radiotherapy also raised the risk.
-W: ALL and Wilms tumour survivors had a lower excess risk.
-W: Retinoblastoma survivors were not singled out as the highest-risk group.
-W: Germ cell tumour survivors had a lower excess risk.
-W: Langerhans cell histiocytosis survivors were not among the groups named.
+W: ALL and Wilms tumour survivors have comparatively lower excess hospitalisation, reflecting less intensive radiotherapy.
+W: Retinoblastoma survivors alone is too narrow, although germline carriers face a high second-cancer risk.
+W: Germ cell tumour survivors have cisplatin-related late effects but are not the highest-risk group for hospitalisation.
+W: Langerhans cell histiocytosis survivors face diabetes insipidus and neurodegeneration but are not the group identified.
 Q: What is the strongest predictor of neurocognitive impairment in childhood cancer survivors?
 * Cranial radiation
 - Vincristine
@@ -58,10 +58,10 @@ Q: What is the strongest predictor of neurocognitive impairment in childhood can
 - Asparaginase
 - G-CSF
 E: Cranial radiation is the strongest predictor of neurocognitive impairment in survivors. The risk rises with dose and is worse with young age at treatment, shunts, seizures and stroke.
-W: Vincristine causes peripheral and autonomic neuropathy, not lasting cognitive impairment.
-W: Anthracyclines cause cardiomyopathy.
-W: Asparaginase causes pancreatitis, thrombosis including cerebral venous thrombosis, and allergy.
-W: G-CSF causes bone pain; it is not neurotoxic.
+W: Vincristine causes peripheral neuropathy rather than central cognitive impairment.
+W: Anthracyclines cause cardiomyopathy, which is the dominant cardiac late effect but not a cognitive one.
+W: Asparaginase causes thrombosis, pancreatitis and hypersensitivity, and any neurological effect is acute rather than a chronic cognitive deficit.
+W: G-CSF supports neutrophil recovery and has no neurocognitive effect.
 Q: Frailty in childhood cancer survivors is hypothesised to arise from:
 * Early cellular senescence, a pro-inflammatory state and mitochondrial dysfunction
 - Vitamin D excess
@@ -112,10 +112,10 @@ Q: Cidofovir remains active against ganciclovir-resistant CMV because:
 - It boosts interferon
 - It is a monoclonal antibody
 E: Cidofovir stays active against ganciclovir-resistant CMV because it does not need the viral kinase (UL97, or thymidine kinase in HSV) for its first phosphorylation. It is also active against adenovirus and thymidine kinase-deficient HSV; probenecid and hydration lower its nephrotoxicity.
-W: It does not block viral entry; it inhibits the viral DNA polymerase.
-W: It is not a protease inhibitor; protease inhibitors are used in HIV and hepatitis C.
-W: It does not boost interferon.
-W: It is not a monoclonal antibody; it is a nucleotide analogue.
+W: Inhibiting viral entry is the mechanism of some antiretrovirals, not of a nucleotide analogue.
+W: Being a protease inhibitor is wrong; cidofovir is an acyclic nucleoside phosphonate acting on the viral DNA polymerase.
+W: Boosting interferon is not its mechanism; it acts directly on viral replication.
+W: Being a monoclonal antibody is wrong; it is a small molecule.
 Q: Which polyomavirus causes haemorrhagic cystitis in HSCT recipients?
 * BK virus
 - JC virus
@@ -123,10 +123,10 @@ Q: Which polyomavirus causes haemorrhagic cystitis in HSCT recipients?
 - HHV-6
 - Parvovirus B19
 E: BK virus, a polyomavirus, causes haemorrhagic cystitis after HSCT. The other human polyomavirus, JC virus, causes progressive multifocal leukoencephalopathy.
-W: JC virus causes progressive multifocal leukoencephalopathy.
-W: Adenovirus (especially type 11) also causes haemorrhagic cystitis, but it is not a polyomavirus.
-W: HHV-6 causes encephalitis and delayed engraftment after HSCT.
-W: Parvovirus B19 causes red cell aplasia.
+W: JC virus is the other human polyomavirus and causes progressive multifocal leukoencephalopathy in the profoundly immunosuppressed.
+W: Adenovirus causes haemorrhagic cystitis as well, but it is not a polyomavirus.
+W: HHV-6 is a herpesvirus causing roseola and post-transplant encephalitis.
+W: Parvovirus B19 is a parvovirus causing red cell aplasia and fifth disease.
 Q: Isavuconazole has no activity against:
 * Scedosporium prolificans
 - Aspergillus fumigatus
@@ -134,10 +134,10 @@ Q: Isavuconazole has no activity against:
 - Some Mucor species
 - Dimorphic fungi
 E: Isavuconazole has no activity against Scedosporium prolificans (Lomentospora prolificans) and limited activity against Fusarium.
-W: It covers Aspergillus fumigatus and is an alternative to voriconazole for invasive aspergillosis.
-W: It covers Candida albicans.
-W: It covers some Mucor species and is used for mucormycosis.
-W: It covers dimorphic fungi such as Histoplasma and Blastomyces.
+W: Aspergillus fumigatus is well covered; isavuconazole is licensed for invasive aspergillosis.
+W: Candida albicans is covered, as it is by the other triazoles.
+W: Some Mucor species are covered; isavuconazole is one of the few agents licensed for mucormycosis.
+W: The dimorphic fungi, including Histoplasma and Blastomyces, are within the triazole spectrum.
 Q: Paediatric studies of levofloxacin prophylaxis during intensive chemotherapy showed:
 * No significant difference in musculoskeletal side effects at 2 or 12 months
 - Frequent arthropathy requiring discontinuation
@@ -145,7 +145,7 @@ Q: Paediatric studies of levofloxacin prophylaxis during intensive chemotherapy 
 - Achilles rupture in 10%
 - Increased mortality
 E: In paediatric studies of levofloxacin prophylaxis during intensive chemotherapy, musculoskeletal side effects did not differ significantly at 2 or 12 months. The benefit may outweigh the theoretical risk to cartilage, but tendinopathy should be watched for.
-W: Arthropathy needing discontinuation was not frequent.
-W: Growth plates were not affected.
-W: Achilles tendon rupture did not occur in 10%; tendon rupture is a rare fluoroquinolone effect mostly in older adults.
-W: Mortality did not increase; levofloxacin reduced bacteraemia.
+W: Frequent arthropathy requiring discontinuation is the theoretical fear from animal cartilage studies, but it was not observed.
+W: Growth plate closure has not been reported with fluoroquinolone prophylaxis in children.
+W: Achilles rupture in 10% greatly overstates a risk that is rare even in adults.
+W: Increased mortality is the opposite of the finding; prophylaxis reduced bacteraemia in high-risk groups.

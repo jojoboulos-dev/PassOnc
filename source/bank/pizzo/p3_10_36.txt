@@ -8,10 +8,10 @@ Q: Why must MTX levels be monitored closely in a child with a large pleural effu
 - MTX cannot reach effusions
 - Effusions cause hypercalcaemia
 E: Drain the collection before HD-MTX where possible, give leucovorin by levels, and consider glucarpidase.
-W: The drug is not inactivated in third-space fluid.
-W: Effusions delay rather than speed elimination.
-W: The drug does enter effusions, which is the problem.
-W: Calcium disturbance is not the issue.
+W: Methotrexate is not inactivated in third-space fluid; it remains active and is slowly released back into the circulation.
+W: Effusions delay rather than accelerate elimination, which is why levels stay high for longer.
+W: The drug does enter effusions readily, which is precisely the problem.
+W: Hypercalcaemia is not caused by effusions and is unrelated to methotrexate handling.
 Q: How does timing of asparaginase affect methotrexate?
 * Asparaginase given before or with MTX antagonises MTX's cytotoxicity
 - It increases MTX potency synergistically when given first
@@ -19,10 +19,10 @@ Q: How does timing of asparaginase affect methotrexate?
 - It blocks MTX renal clearance
 - It converts MTX to polyglutamates
 E: Asparaginase stops protein synthesis and halts cells in G1, which reduces S-phase MTX killing. Giving asparaginase after MTX (Capizzi) is synergistic.
-W: Given first, it antagonises rather than enhances the antifolate.
-W: There is a clear interaction.
-W: The interaction is pharmacodynamic, not renal.
-W: It does not promote polyglutamate formation.
+W: Given first, asparaginase antagonises the antifolate by arresting cells in G1, where methotrexate cannot kill them.
+W: Having no interaction is wrong; the sequence of these two drugs materially changes the effect.
+W: Blocking renal clearance is not the mechanism; the interaction is pharmacodynamic and occurs at the level of the cell cycle.
+W: Promoting polyglutamate formation is not an asparaginase effect; polyglutamation is an intracellular property of methotrexate itself.
 Q: Which germline variants does Pizzo associate with chemotherapy-induced cardiotoxicity?
 * CELF4 and RARG
 - TPMT and NUDT15
@@ -30,10 +30,10 @@ Q: Which germline variants does Pizzo associate with chemotherapy-induced cardio
 - CYP2D6 and CYP2C19
 - ABCB1 only
 E: RARG regulates topoisomerase IIβ expression. These variants may help identify children for dexrazoxane or lower anthracycline exposure.
-W: Those variants predict thiopurine myelosuppression.
-W: Those variants predict fluoropyrimidine and irinotecan toxicity.
-W: Those enzymes affect many drugs but are not the cardiac association.
-W: That transporter gene alone is not the association described.
+W: TPMT and NUDT15 variants predict thiopurine myelosuppression, through failure of inactivation and dephosphorylation respectively.
+W: DPYD and UGT1A1 variants predict fluoropyrimidine and irinotecan toxicity.
+W: CYP2D6 and CYP2C19 affect codeine, tamoxifen and clopidogrel among others, but are not the cardiac association described.
+W: ABCB1 alone is not the described association; the variants named relate to topoisomerase II beta and anthracycline handling.
 Q: How often does hepatic SOS occur with high-dose busulfan plus cyclophosphamide conditioning?
 * Up to about 40%, severe in about a quarter of affected patients
 - Under 1%
@@ -41,10 +41,10 @@ Q: How often does hepatic SOS occur with high-dose busulfan plus cyclophosphamid
 - About 5%, never severe
 - About 80%
 E: Targeted busulfan dosing (AUC monitoring) and defibrotide prophylaxis in high-risk children reduce SOS.
-W: Under 1% greatly underestimates.
-W: It does not occur in every patient.
-W: 5% underestimates, and severe cases do occur.
-W: 80% overestimates.
+W: Under 1% greatly understates it and would make defibrotide prophylaxis unnecessary.
+W: Occurring in all patients overstates it; most children tolerate the conditioning without sinusoidal obstruction.
+W: About 5% and never severe understates both the frequency and the severity, since severe disease carries high mortality.
+W: About 80% overstates the incidence by roughly double.
 @T pz3-infect2 | Oncologic emergencies and supportive care | Pizzo: antiviral, PCP and resistant Gram-positive therapy (third scan) | hard | Pizzo ch. 36
 R: Pizzo's infection chapter, third scan. Letermovir inhibits the CMV terminase complex, has no HSV or VZV activity and is used as CMV prophylaxis after HSCT. Maribavir inhibits pUL97 kinase and is active against CMV and EBV, including refractory/resistant CMV. Antigen- or PCR-guided pre-emptive therapy balances CMV prevention against ganciclovir myelosuppression. CMV antigenaemia can't be used in neutropenic patients, but PCR can. Ganciclovir is too myelotoxic for routine HSV or VZV treatment. Treatment-dose TMP-SMX for PCP is 20 mg/kg/day (TMP component) in four divided doses. If induced sputum is negative, do a BAL and start TMP-SMX empirically. Dapsone prophylaxis fails in 0–21% and causes rash, anaemia and methaemoglobinaemia. In a meta-analysis of 16 pediatric RCTs, prophylactic G-CSF/GM-CSF reduced febrile neutropenia episodes.
 N: Pizzo: vancomycin overuse drove the emergence of VRE (E. faecium, E. faecalis); daptomycin, linezolid and quinupristin–dalfopristin for resistant Gram-positives (linezolid covers MRSA and VRE); C. difficile toxin EIA sensitivity ~80%, specificity ~100%; HSV, CMV and bacteria can coexist with Candida oesophagitis; vesicle base scraping for DFA/PCR; fulminant hepatic necrosis with HSV, CMV and VZV; fungal biomarker performance less established in children; Nocardia (N. asteroides) — nodular pulmonary infiltrates, with brain abscess in some; voriconazole dose-limiting hepatotoxicity; ribavirin for RSV (aerosolised/oral); Hib conjugate vaccines immunogenic during or after ALL therapy; selective gut decontamination preserving anaerobes.
@@ -55,10 +55,10 @@ Q: What is letermovir's mechanism and spectrum?
 - It is a neuraminidase inhibitor
 - It blocks viral entry
 E: Because it doesn't cover HSV/VZV, acyclovir prophylaxis must continue with letermovir after HSCT.
-W: It does not act on the viral polymerase, and its spectrum is narrow.
-W: That kinase is the target of a different drug, and the spectrum is wrong.
-W: That class treats influenza.
-W: It acts late in packaging, not at entry.
+W: Inhibiting the viral DNA polymerase across all herpesviruses describes ganciclovir and foscarnet, with a far broader spectrum.
+W: Inhibiting the pUL97 kinase describes maribavir, and the spectrum named is wrong in any case.
+W: Neuraminidase inhibition is the mechanism of oseltamivir and zanamivir for influenza.
+W: Blocking viral entry is the mechanism of some antiretrovirals; this drug acts late, at DNA packaging into the capsid.
 Q: Why can CMV antigenaemia testing not be used in a neutropenic patient?
 * The pp65 antigenaemia assay needs circulating leukocytes; PCR does not
 - Antigenaemia is always falsely positive
@@ -66,10 +66,10 @@ Q: Why can CMV antigenaemia testing not be used in a neutropenic patient?
 - It only detects HSV
 - It requires a liver biopsy
 E: Quantitative CMV PCR is the standard for pre-emptive monitoring after HSCT.
-W: The assay is not falsely positive; it simply cannot be performed.
-W: Growth factor does not interfere chemically.
-W: It detects this virus, not herpes simplex.
-W: No biopsy is needed.
+W: The assay is not falsely positive; the difficulty is that it cannot be performed at all without leucocytes to stain.
+W: Growth factor does not interfere chemically; it would, if anything, supply the cells the assay needs.
+W: It detects cytomegalovirus, not herpes simplex, so the spectrum statement is wrong.
+W: No biopsy is required; the test is performed on peripheral blood leucocytes.
 Q: What is the treatment dose of TMP-SMX for established Pneumocystis pneumonia?
 * 20 mg/kg/day of the trimethoprim component in four divided doses
 - 5 mg/kg/day three days a week
@@ -77,10 +77,10 @@ Q: What is the treatment dose of TMP-SMX for established Pneumocystis pneumonia?
 - 50 mg/kg/day in one dose
 - 10 mg/kg once weekly
 E: Treat for 21 days. Adjunctive steroids help in hypoxic HIV-associated PCP, but evidence in cancer patients is mixed.
-W: That is the prophylactic dose and schedule.
-W: That dose is far too low for treatment.
-W: That total is too high and the schedule is wrong.
-W: Weekly dosing is not used for treatment.
+W: 5 mg/kg/day three days a week is the prophylactic regimen, roughly a quarter of the treatment dose.
+W: 2 mg/kg once daily is far below any effective treatment dose.
+W: 50 mg/kg/day as a single dose both exceeds the correct total and uses the wrong schedule; divided dosing is required.
+W: Weekly dosing has no role in treating established pneumocystis pneumonia.
 Q: Which antibiotic covers both MRSA and vancomycin-resistant Enterococcus?
 * Linezolid
 - Cefazolin
@@ -88,7 +88,7 @@ Q: Which antibiotic covers both MRSA and vancomycin-resistant Enterococcus?
 - Aztreonam
 - Ceftazidime
 E: Daptomycin is another option, though not for pneumonia. Linezolid causes myelosuppression with prolonged use.
-W: That cephalosporin covers neither resistant organism.
-W: That carbapenem covers neither resistant organism.
-W: That monobactam covers only Gram-negative organisms.
-W: That cephalosporin covers neither resistant organism.
+W: Cefazolin is a first-generation cephalosporin covering methicillin-susceptible staphylococci and streptococci only.
+W: Meropenem has broad Gram-negative and anaerobic cover but no activity against methicillin-resistant staphylococci or resistant enterococci.
+W: Aztreonam is a monobactam active only against aerobic Gram-negative organisms.
+W: Ceftazidime is an anti-pseudomonal cephalosporin with poor Gram-positive activity.

@@ -8,10 +8,10 @@ Q: How does droplet digital PCR compare with NGS for ctDNA monitoring?
 - ddPCR needs no prior knowledge of the mutation
 - Both detect only copy number changes
 E: Tumour cfDNA is diluted by normal cfDNA, so limits of detection matter for MRD-type use.
-W: The targeted method tests specific mutations, not the whole genome.
-W: Sequencing can detect circulating tumour DNA.
-W: The targeted method requires the mutation to be known in advance.
-W: Both can detect point mutations, not only copy number.
+W: Testing all mutations genome-wide describes sequencing, not the targeted droplet assay.
+W: Sequencing can detect circulating tumour DNA; the trade-off is sensitivity against breadth, not ability.
+W: Requiring no prior knowledge of the mutation reverses the position; the droplet assay needs a known target.
+W: Detecting only copy number is wrong; both methods detect point mutations, and sequencing detects structural change as well.
 Q: An adolescent boy has epistaxis and an intensely enhancing hypervascular mass centred on the posterior nasal cavity and sphenopalatine region. What is the most likely diagnosis?
 * Juvenile nasopharyngeal angiofibroma
 - Nasopharyngeal carcinoma
@@ -19,10 +19,10 @@ Q: An adolescent boy has epistaxis and an intensely enhancing hypervascular mass
 - Esthesioneuroblastoma
 - Burkitt lymphoma
 E: Biopsy is avoided because of the bleeding risk. Imaging is diagnostic, and treatment is preoperative embolisation then resection.
-W: That carcinoma occurs in adolescents but is not typically this hypervascular mass.
-W: That sarcoma can arise here but lacks this vascular pattern.
-W: That tumour arises from the olfactory epithelium higher in the nasal vault.
-W: That lymphoma presents as a bulky soft tissue mass without this vascularity.
+W: Nasopharyngeal carcinoma does occur in adolescents and is Epstein-Barr-associated, but it is not this intensely vascular sphenopalatine mass.
+W: Rhabdomyosarcoma can arise in the parameningeal region but lacks the characteristic flow voids and avid enhancement.
+W: Esthesioneuroblastoma arises from olfactory epithelium at the cribriform plate, higher in the nasal vault.
+W: Burkitt lymphoma produces a bulky soft tissue mass with high cellularity and restricted diffusion, not this vascular pattern.
 Q: Which pulmonary lesion after HSCT consists of occlusive vascular lesions with haemorrhagic infarcts and may represent acute pulmonary GVHD?
 * Pulmonary cytolytic thrombi
 - Bronchiolitis obliterans
@@ -30,10 +30,10 @@ Q: Which pulmonary lesion after HSCT consists of occlusive vascular lesions with
 - Aspergilloma
 - PTLD
 E: PCT shows peripheral nodules, often with cutaneous GVHD, and usually responds to immunosuppression.
-W: That lesion is a late airway complication of chronic graft-versus-host disease.
-W: That syndrome is a diffuse non-infectious alveolar injury.
-W: That lesion is a fungal mass in a pre-existing cavity.
-W: That disorder is a lymphoproliferative complication.
+W: Bronchiolitis obliterans is a late airway complication of chronic graft-versus-host disease, giving fixed obstruction rather than nodules.
+W: Idiopathic pneumonia syndrome is a diffuse non-infectious alveolar injury presenting with widespread infiltrates.
+W: An aspergilloma is a fungal ball within a pre-existing cavity, typically with an air crescent sign.
+W: Post-transplant lymphoproliferative disorder is an EBV-driven lymphoid proliferation, not an occlusive vascular lesion.
 Q: Which neuroblastoma profile does Pizzo describe as favourable?
 * Hyperdiploid tumours expressing TRKA (NTRK1) without MYCN overexpression
 - MYCN-amplified tumours with TRKB expression
@@ -41,7 +41,7 @@ Q: Which neuroblastoma profile does Pizzo describe as favourable?
 - Tumours with ATRX deletion in adolescents
 - Tumours with TERT rearrangement
 E: TRKA expression with ploidy gain marks low-stage disease that tends to differentiate or regress. TRKB with BDNF marks aggressive, MYCN-amplified tumours.
-W: Amplification of that oncogene with that receptor marks aggressive disease.
-W: Diploidy with that chromosome arm loss is unfavourable.
-W: Loss of that chromatin gene marks indolent but relentless adolescent disease.
-W: Rearrangement of that telomerase gene marks high-risk disease.
+W: MYCN amplification with TRKB expression marks aggressive disease, because TRKB with its ligand BDNF supports survival and invasion.
+W: Diploidy with 11q loss is the unfavourable segmental pattern found in older children with slowly relapsing disease.
+W: ATRX deletion marks the adolescent group, indolent in tempo but ultimately refractory, using alternative lengthening of telomeres.
+W: TERT rearrangement places a strong enhancer next to the telomerase gene and defines high-risk disease.

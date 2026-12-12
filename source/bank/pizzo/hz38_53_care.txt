@@ -10,10 +10,10 @@ Q: In spinal cord compression treated promptly while the patient is still ambula
 - 100%
 - About 70%
 E: Neurological status at treatment is the strongest predictor, so treatment is urgent.
-W: 50% underestimates.
-W: 20% underestimates.
-W: Not 100%.
-W: 70% underestimates.
+W: About 50% understates it substantially and would weaken the argument for emergency treatment.
+W: About 20% badly understates it, and corresponds more closely to the outcome of patients already paraplegic at presentation.
+W: 100% overstates it; a small proportion deteriorate despite prompt treatment.
+W: About 70% understates the figure, which is 89 to 94% for those still walking when treatment starts.
 Q: Why can FLACC underestimate pain in children with persistent cancer pain?
 * The observed behaviours normalise as the body adapts to ongoing pain
 - It is validated only for adults
@@ -21,10 +21,10 @@ Q: Why can FLACC underestimate pain in children with persistent cancer pain?
 - It uses a 0–100 scale
 - It measures only breathing
 E: Chronic pain needs self-report or tools designed for persistent pain.
-W: It is validated in children.
-W: It is observational.
-W: It uses 0–10.
-W: It measures several behaviours.
+W: Being validated only for adults is wrong; FLACC was developed and validated in young children.
+W: Needing the child to self-report is the opposite of what FLACC is; it is an observational scale precisely for children who cannot self-report.
+W: Using a 0 to 100 scale is incorrect; FLACC scores five behaviours from 0 to 2 for a total of 0 to 10.
+W: Being restricted to infants is wrong; it is used across early childhood and in children with cognitive impairment.
 Q: What age range did the NCI AYA Progress Review Group define for adolescents and young adults?
 * 15–39 years
 - 10–21 years
@@ -32,10 +32,10 @@ Q: What age range did the NCI AYA Progress Review Group define for adolescents a
 - 13–19 years
 - 16–30 years
 E: European TYA definitions use a lower upper limit.
-W: 10–21 is paediatric.
-W: 18–25 is too narrow.
-W: 13–19 is teenage only.
-W: 16–30 is not the definition.
+W: 10 to 21 years is the conventional paediatric age range used by paediatric services, not the adolescent and young adult definition.
+W: 18 to 25 years is too narrow and excludes the adolescents at the centre of the problem.
+W: 13 to 19 years is the teenage range and omits the young adults in whom outcomes lag most.
+W: 16 to 30 years is not the NCI definition, although it overlaps with some European teenage and young adult services.
 Q: Which genetic variant does Pizzo link to symptomatic osteonecrosis in ALL?
 * ACP1 polymorphisms
 - TPMT*3A
@@ -43,10 +43,10 @@ Q: Which genetic variant does Pizzo link to symptomatic osteonecrosis in ALL?
 - CYP3A5*3
 - MTHFR C677T only
 E: ACP1 regulates lipid levels and osteoblast differentiation. Age >10 and dexamethasone are the main clinical risk factors.
-W: TPMT is thiopurine toxicity.
-W: UGT1A1 is bilirubin/irinotecan.
-W: CYP3A5 is vincristine.
-W: MTHFR is MTX toxicity.
+W: TPMT*3A affects thiopurine inactivation and predicts myelosuppression, not bone necrosis.
+W: UGT1A1*28 affects bilirubin conjugation and irinotecan toxicity, giving Gilbert syndrome and diarrhoea.
+W: CYP3A5*3 is the non-expresser allele affecting vincristine clearance and neuropathy.
+W: MTHFR C677T is associated with methotrexate toxicity through the folate pathway, not with osteonecrosis.
 Q: Which term is preferred when discussing resuscitation status with families?
 * "Do not attempt resuscitation" (DNAR)
 - "Do not resuscitate" (DNR)
@@ -54,10 +54,10 @@ Q: Which term is preferred when discussing resuscitation status with families?
 - "Comfort only"
 - "No code"
 E: DNAR reflects that resuscitation may not succeed and avoids implying care is withdrawn.
-W: The older wording implies resuscitation would otherwise succeed.
-W: "Withdrawal of care" wrongly suggests care stops.
-W: "Comfort only" describes goals, not resuscitation status.
-W: "No code" is jargon that families may not understand.
+W: The older wording implies that resuscitation would otherwise succeed, which is usually not the case in advanced cancer.
+W: Withdrawal of care wrongly suggests that care stops altogether, when in fact comfort-directed care intensifies.
+W: Comfort only describes the overall goals of care rather than answering the specific question of resuscitation status.
+W: No code is clinical jargon that families may not understand and that varies between institutions.
 Q: What does Pizzo report about resting energy expenditure in children with ALL?
 * It is not increased (and energy expenditure may be reduced), contributing to weight gain
 - It is doubled during induction
@@ -65,7 +65,7 @@ Q: What does Pizzo report about resting energy expenditure in children with ALL?
 - It cannot be measured
 - It depends only on tumour burden
 E: Reduced activity and steroids drive obesity risk.
-W: It is not doubled.
-W: It is not increased by 50%.
-W: It can be measured.
-W: It is not tumour-dependent only.
+W: Doubling during induction is not what is measured; resting energy expenditure stays level or falls.
+W: Being increased by 50% is likewise contradicted by the measurements, which is why weight gain rather than wasting is the usual problem.
+W: Being unmeasurable is wrong; indirect calorimetry measures it routinely.
+W: Depending only on tumour burden is incorrect; steroids and reduced activity dominate the energy balance during treatment.

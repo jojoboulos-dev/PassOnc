@@ -9,10 +9,10 @@ Q: What is the main risk of retroperitoneal lymph node dissection in boys with t
 - Lymphoedema of both legs in most patients
 - Infertility from orchiectomy of the other testis
 E: Nerve-sparing RPLND should be done only in expert centres. Pediatric staging uses surgical guidelines revised after INT0098.
-W: Renal failure is not typical.
-W: Cord infarction is rare.
-W: Bilateral lymphoedema is not typical.
-W: The other testis is not removed.
+W: Renal failure in 50% is not a recognised consequence; the kidneys are mobilised but not devascularised in a careful dissection.
+W: Spinal cord infarction is a rare catastrophe of extensive retroperitoneal surgery, reported with aortic procedures rather than as a typical risk here.
+W: Bilateral leg lymphoedema can follow extensive pelvic and retroperitoneal dissection but is not the characteristic complication of this operation.
+W: The contralateral testis is not removed; orchiectomy is unilateral and through the inguinal route, which is why fertility concerns centre on ejaculation rather than on gonadal loss.
 Q: What did the French TGM90 trial show when carboplatin replaced cisplatin?
 * Inferior results compared with the earlier cisplatin-based TGM85-89
 - Equal outcomes with less toxicity
@@ -20,10 +20,10 @@ Q: What did the French TGM90 trial show when carboplatin replaced cisplatin?
 - No patients relapsed
 - Lower hearing loss with better EFS
 E: This is why cisplatin stays standard in pediatric malignant GCT, and why carboplatin substitution (AGCT1531) is being tested only in low-risk groups.
-W: Outcomes were not equal.
-W: They were worse, not better.
-W: Relapses did occur.
-W: Event-free survival fell rather than improved.
+W: Equal outcomes with less toxicity is what the substitution was hoping for, but the trial found the carboplatin arm did worse.
+W: Superior outcomes is the reverse of the result and would have made carboplatin the standard.
+W: No relapses is clearly wrong; relapse was the very outcome that was increased.
+W: Lower hearing loss with better event-free survival combines a true advantage with a false one; hearing was better preserved, but event-free survival fell.
 Q: Why can't metastatic medullary thyroid carcinoma be treated with radioiodine?
 * MTC arises from parafollicular C cells, which do not trap iodine
 - Radioiodine is too toxic in children
@@ -31,10 +31,10 @@ Q: Why can't metastatic medullary thyroid carcinoma be treated with radioiodine?
 - It secretes thyroglobulin that blocks iodine uptake
 - MTC is RAS-driven
 E: Hereditary MTC (RET, MEN2) is managed by prophylactic thyroidectomy timed to the RET codon. Vandetanib or selpercatinib treat advanced disease.
-W: Toxicity is not the reason; the cells simply do not take up iodine.
-W: It frequently metastasises.
-W: It secretes calcitonin, not thyroglobulin.
-W: It is RET-driven, and that is not why iodine fails.
+W: Toxicity is not the reason; radioiodine is well tolerated in children treated for differentiated thyroid carcinoma.
+W: Medullary carcinoma frequently metastasises, which is precisely why a systemic treatment would be wanted; the problem is that iodine is not taken up.
+W: It secretes calcitonin and carcinoembryonic antigen rather than thyroglobulin, and neither blocks iodine uptake.
+W: It is RET-driven rather than RAS-driven, but the oncogene is not the reason radioiodine fails; the cell of origin is.
 Q: Which adrenocortical lesion is unique to Carney complex?
 * Primary pigmented nodular adrenocortical disease (PPNAD)
 - Adrenocortical carcinoma with TP53 R337H
@@ -42,10 +42,10 @@ Q: Which adrenocortical lesion is unique to Carney complex?
 - Adrenal neuroblastoma
 - Macronodular hyperplasia from GNAS
 E: Carney complex (PRKAR1A) also causes myxomas, spotty pigmentation and endocrine overactivity.
-W: Adrenocortical carcinoma with that variant is the Brazilian founder syndrome.
-W: Bilateral phaeochromocytoma suggests von Hippel–Lindau or MEN2.
-W: Adrenal neuroblastoma is unrelated.
-W: GNAS-driven hyperplasia is McCune–Albright.
+W: Adrenocortical carcinoma with the TP53 R337H variant is the southern Brazilian founder syndrome, where the incidence of this tumour is 10 to 15 times the world rate.
+W: Bilateral phaeochromocytoma points to von Hippel-Lindau disease or MEN2, both of which involve the adrenal medulla rather than the cortex.
+W: Adrenal neuroblastoma arises from sympathetic neuroblasts of the medulla and is unrelated to Carney complex.
+W: Macronodular hyperplasia from GNAS mutation occurs in McCune-Albright syndrome, with café-au-lait macules and fibrous dysplasia.
 Q: Which tracer class is used to image neuroendocrine tumours?
 * Somatostatin receptor analogues (¹¹¹In-octreotide, ⁶⁸Ga-DOTATATE PET)
 - ¹³¹I-sodium iodide
@@ -53,10 +53,10 @@ Q: Which tracer class is used to image neuroendocrine tumours?
 - ⁹⁹ᵐTc-sestamibi only
 - ¹²³I-ioflupane
 E: SSTR imaging also selects patients for peptide receptor radionuclide therapy (¹⁷⁷Lu-DOTATATE).
-W: Iodine is thyroid.
-W: Fluciclovine is prostate.
-W: Sestamibi is parathyroid/cardiac.
-W: Ioflupane is dopamine transporter.
+W: Iodine-131 sodium iodide images and treats differentiated thyroid carcinoma, which concentrates iodine through the sodium-iodide symporter.
+W: Fluciclovine is an amino acid tracer used for recurrent prostate carcinoma.
+W: Technetium sestamibi is used for parathyroid adenoma localisation and for myocardial perfusion.
+W: Ioflupane images the dopamine transporter and is used in parkinsonian syndromes.
 @T hz-rb-rare | Retinoblastoma | Pizzo gap-fill: RB biology and vision outcomes; rare carcinomas | hard | Pizzo ch. 32–33
 R: Pizzo second pass on retinoblastoma and rare tumours. Hypophosphorylated RB binds E2F1, masks its transactivation domain and recruits histone deacetylase. CDK phosphorylation releases E2F, and phosphatases reset RB at the end of the cycle. Intraocular retinoblastoma has a >90% control and cure rate, which falls to <80% with extraocular extension. Bilateral macular tumours cause legal blindness in ~40%. Final vision after IAC is not yet known, and fluoroscopy during IAC has caused cataracts. Aqueous humour contains tumour cfDNA ("liquid biopsy") that can be used for genetic analysis. The oncolytic adenovirus VCN-01 targets the RB pathway, and the RIVERBOAT consortium studies visual outcomes.
 N: Pizzo rare tumours: NPC types I (keratinising SCC), II (non-keratinising) and III (undifferentiated, EBV-associated, clonal EBV DNA, high EBV IgA/IgG) — endemic types II/III; NUT midline carcinoma responded to BET inhibitor OTX015 (3 of 4 patients), International NMC Registry; mucoepidermoid carcinoma MAML2 rearrangement (EGFR pathway); KRAS testing predicts EGFR-therapy response in colorectal cancer; SCCOHT (SMARCA4) overexpresses EZH2; neurocutaneous melanosis — leptomeningeal melanoma in 64%, only 18% long-term survivors; breast sarcomas in youth mostly phyllodes (85%); ~70% of young cervicovaginal adenocarcinomas are clear-cell (in utero DES exposure); cervical SCC rises through adolescence (HPV 16/18).
@@ -67,10 +67,10 @@ Q: What is the cure/control rate of intraocular-confined RB, compared with extra
 - About 70% versus 70%
 - Under 50% versus over 90%
 E: Extraocular extension needs intensive multimodal therapy, including high-dose chemotherapy with stem-cell rescue for metastatic disease.
-W: 50%/10% underestimate.
-W: Extraocular is not 95%.
-W: They differ.
-W: The order is reversed.
+W: 50% against 10% understates both; intraocular disease is cured in over 90% with modern eye-preserving therapy.
+W: 100% against 95% overstates both, particularly extraocular extension, which remains a serious problem.
+W: 70% against 70% denies the difference that drives the urgency of early diagnosis.
+W: Under 50% against over 90% reverses the two groups entirely.
 Q: What is the significance of aqueous humour sampling in retinoblastoma?
 * It contains tumour-derived cfDNA that allows genetic analysis without enucleation
 - It measures intraocular pressure only
@@ -78,10 +78,10 @@ Q: What is the significance of aqueous humour sampling in retinoblastoma?
 - It detects bacterial endophthalmitis
 - It always spreads tumour
 E: This "liquid biopsy" can identify RB1 mutations and prognostic markers (for example, 6p gain) in eyes treated conservatively.
-W: It is not for pressure.
-W: It is not for drug delivery.
-W: It is not for infection.
-W: It does not always spread tumour.
+W: Measuring intraocular pressure is done by tonometry and does not require a sample of aqueous.
+W: Giving intravitreal chemotherapy is a separate procedure, injecting melphalan into the vitreous for seeding, not sampling the anterior chamber.
+W: Detecting bacterial endophthalmitis is done by vitreous tap and culture, in a different clinical setting altogether.
+W: Always spreading tumour is the historical fear that made any intraocular sampling forbidden; careful anterior chamber paracentesis has been shown not to do so.
 Q: Which BET bromodomain inhibitor produced responses in NUT midline carcinoma?
 * OTX015 (MK-8628)
 - Vorinostat only
@@ -89,10 +89,10 @@ Q: Which BET bromodomain inhibitor produced responses in NUT midline carcinoma?
 - Larotrectinib
 - Imatinib
 E: NUT carcinoma (BRD4–NUTM1) is aggressive. Pizzo reports responses in 3 of 4 patients.
-W: Vorinostat is a histone deacetylase inhibitor.
-W: Tazemetostat targets EZH2.
-W: Larotrectinib targets NTRK fusions.
-W: Imatinib targets ABL, KIT and PDGFRA.
+W: Vorinostat is a histone deacetylase inhibitor, acting on a different arm of chromatin regulation.
+W: Tazemetostat inhibits EZH2 and is used in SMARCB1-deficient tumours such as epithelioid sarcoma and rhabdoid tumour.
+W: Larotrectinib is a TRK inhibitor for NTRK-fusion tumours, with tissue-agnostic approval.
+W: Imatinib inhibits ABL, KIT and PDGFRA and is used in chronic myeloid leukaemia and gastrointestinal stromal tumour.
 Q: What is the prognosis of neurocutaneous melanosis once leptomeningeal melanoma develops?
 * Poor: leptomeningeal melanoma occurs in 64% and only 18% survive long term
 - Excellent with surgery
@@ -100,10 +100,10 @@ Q: What is the prognosis of neurocutaneous melanosis once leptomeningeal melanom
 - About 90% survive
 - It does not progress
 E: Large congenital melanocytic naevi with CNS melanosis carry this risk. MRI screening is advised for children with large or multiple naevi.
-W: Surgery does not make it excellent.
-W: It does not regress.
-W: 90% survival overestimates.
-W: It does progress.
+W: Excellent outcome with surgery is not achievable; leptomeningeal melanoma is diffuse and not resectable.
+W: Spontaneous regression does not occur once malignant transformation has taken place, although the naevi themselves may lighten.
+W: About 90% survival greatly overstates it; long-term survival is about 18%.
+W: Not progressing is contradicted by the natural history, which is relentless once leptomeningeal disease is established.
 Q: Which NPC subtype is most strongly linked to EBV and endemic in high-risk regions?
 * Type III (undifferentiated)
 - Type I (keratinising SCC)
@@ -111,7 +111,7 @@ Q: Which NPC subtype is most strongly linked to EBV and endemic in high-risk reg
 - Mucoepidermoid carcinoma
 - Sinonasal undifferentiated carcinoma
 E: Pediatric NPC is mostly type II/III, EBV-positive (clonal EBV DNA), with high EBV IgA titres.
-W: Type I is the keratinising form seen in older, lower-risk populations.
-W: Adenoid cystic carcinoma is a salivary-type tumour.
-W: Mucoepidermoid carcinoma is a salivary-type tumour.
-W: Sinonasal undifferentiated carcinoma is a separate entity.
+W: Type I keratinising squamous carcinoma is the form seen in older patients in low-incidence regions, and it is only weakly associated with Epstein-Barr virus.
+W: Adenoid cystic carcinoma is a salivary-type tumour that may arise in the nasopharynx but is a different entity with perineural spread.
+W: Mucoepidermoid carcinoma is likewise a salivary-type tumour, graded by its mucous and epidermoid components.
+W: Sinonasal undifferentiated carcinoma is a separate aggressive entity of the nasal cavity and sinuses, not an Epstein-Barr-driven nasopharyngeal type.

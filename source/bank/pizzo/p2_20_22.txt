@@ -9,10 +9,10 @@ Q: Which test screens for cytotoxic lymphocyte degranulation defects in suspecte
 - Osmotic fragility
 - Ham test
 E: Familial HLH (UNC13D, STX11, STXBP2) shows reduced CD107a mobilisation. Perforin and SAP/XIAP are tested by flow cytometry.
-W: That stain identifies Langerhans cells.
-W: That oxidation test screens for chronic granulomatous disease.
-W: That test screens for spherocytosis.
-W: That test was used for paroxysmal nocturnal haemoglobinuria.
+W: CD1a staining identifies Langerhans cells and is the diagnostic marker of Langerhans cell histiocytosis, not a functional cytotoxicity test.
+W: The dihydrorhodamine oxidation test measures the neutrophil respiratory burst and screens for chronic granulomatous disease.
+W: Osmotic fragility, now largely replaced by EMA binding, screens for hereditary spherocytosis.
+W: The Ham acidified serum test was the old screen for paroxysmal nocturnal haemoglobinuria, superseded by flow cytometry with FLAER.
 Q: Which immunosuppressants are linked to the highest PTLD incidence?
 * T-cell antibodies such as ATG and alemtuzumab
 - Mycophenolate alone
@@ -20,10 +20,10 @@ Q: Which immunosuppressants are linked to the highest PTLD incidence?
 - Rituximab
 - Azathioprine alone
 E: Calcineurin inhibitors also contribute. Early and polymorphic PTLD respond better to reduced immunosuppression than monomorphic PTLD.
-W: That antimetabolite carries a lower risk.
-W: Low-dose steroid alone carries a low risk.
-W: That anti-CD20 antibody treats rather than causes it.
-W: That purine analogue carries a lower risk.
+W: Mycophenolate alone carries a lower risk, because it suppresses lymphocyte proliferation without the profound T-cell depletion of serotherapy.
+W: Low-dose prednisone alone carries a low risk; steroids contribute but are far less depleting than antibody therapy.
+W: Rituximab treats rather than causes post-transplant lymphoproliferative disorder, by removing the EBV-infected B-cell reservoir.
+W: Azathioprine alone carries a lower risk; like mycophenolate it is an antiproliferative rather than a depleting agent.
 Q: In children with HIV, what is the most common AIDS-defining malignancy?
 * Non-Hodgkin lymphoma
 - Kaposi sarcoma
@@ -31,10 +31,10 @@ Q: In children with HIV, what is the most common AIDS-defining malignancy?
 - Hodgkin lymphoma
 - Leiomyosarcoma
 E: In adults the three AIDS-defining cancers are NHL (including PCNSL), KS and cervical cancer.
-W: That vascular tumour is the commonest in adults with the infection.
-W: Cervical cancer is an adult female cancer.
-W: Hodgkin lymphoma is not an AIDS-defining cancer.
-W: Smooth muscle tumours are characteristic but less common than lymphoma.
+W: Kaposi sarcoma is the commonest AIDS-defining cancer in adults, driven by HHV-8, but is less prominent in children.
+W: Cervical cancer is an HPV-driven AIDS-defining cancer of adult women and cannot apply to a paediatric population.
+W: Hodgkin lymphoma occurs with increased frequency in HIV infection but is not an AIDS-defining malignancy.
+W: Leiomyosarcoma is strikingly over-represented in HIV-infected children, at 13 to 23% of their cancers, but lymphoma is commoner still.
 Q: What does HHV-8 viral IL-6 do?
 * It promotes growth and survival of primary effusion lymphoma cells
 - It blocks EBV replication
@@ -42,10 +42,10 @@ Q: What does HHV-8 viral IL-6 do?
 - It is a tumour suppressor
 - It induces apoptosis of B cells
 E: HHV-8 also drives KS and multicentric Castleman disease.
-W: It does not block another herpesvirus.
-W: It drives a B-cell, not T-cell, lymphoma.
-W: It is a growth factor, not a suppressor.
-W: It prevents rather than induces apoptosis.
+W: Blocking Epstein-Barr virus replication is not a function of this cytokine homologue; the two herpesviruses act independently.
+W: Causing T-cell lymphoma is wrong; primary effusion lymphoma is a B-cell neoplasm, usually plasmablastic and immunoglobulin-negative.
+W: Being a tumour suppressor reverses its role; viral IL-6 is a growth factor that supports proliferation.
+W: Inducing apoptosis of B cells is the opposite of its action, which is to prevent apoptosis and sustain the clone.
 Q: Why is high-resolution chest CT needed in pulmonary LCH?
 * To show the characteristic nodules and cysts that destroy lung tissue
 - To measure lymph nodes only
@@ -53,10 +53,10 @@ Q: Why is high-resolution chest CT needed in pulmonary LCH?
 - To guide pleurodesis in all cases
 - To exclude pulmonary emboli
 E: Young children with diffuse disease can recover lung tissue, unlike adult smokers' LCH.
-W: Nodal measurement is not the purpose.
-W: Calcified granulomas suggest old infection.
-W: Pleurodesis is reserved for recurrent pneumothorax.
-W: Embolism is assessed with a different protocol.
+W: Measuring lymph nodes is not the purpose; the disease destroys lung parenchyma rather than producing nodal masses.
+W: Calcified granulomas suggest previous tuberculosis or histoplasmosis, not histiocytosis.
+W: Pleurodesis is reserved for recurrent pneumothorax, a recognised complication, rather than being guided by routine imaging.
+W: Pulmonary embolism is assessed with a dedicated contrast protocol and is not the question here.
 @T pz2-cns | Central nervous system tumors | Pizzo scan II: CNS demographics, imaging, RT volumes and germ cell tumours | hard | Pizzo ch. 22A–B
 R: Pizzo, second scan of the CNS chapters. Up to 15% of primary CNS tumours have disseminated at diagnosis, especially medulloblastoma, germ cell tumours, ependymoma and HGG. Craniopharyngiomas make up 6–9% of primary CNS tumours. FGFR1-altered LGGs are mostly midline, and NTRK fusions mostly hemispheric. Oligodendrogliomas favour the frontal and temporal lobes. Pilocytic astrocytoma can mimic HGG on perfusion and MRS (high lactate and choline). Medulloblastoma shows high choline and very low NAA on MRS, and ADC correlates inversely with cellularity. DTI helps plan resection of intramedullary spinal cord tumours. Catheter angiography has largely been replaced by MRA.
 N: Pizzo RT: GTV (MRI-defined tumour/bed) → CTV (microscopic margin) → PTV (setup variation); 3D-CRT/IMRT/protons spare normal brain; retina and lens especially radiosensitive; OPG RT highly conformal to chiasm/hypothalamus; H3.3K27M peptide vaccine phase 1 in DIPG.
@@ -68,10 +68,10 @@ Q: Where do intracranial germ cell tumours typically arise in males versus femal
 - Spinal cord in both
 - Cerebral hemispheres in males
 E: Up to 90% occur before age 20, with a peak at 10–16. Bifocal disease suggests germinoma.
-W: The sites are the wrong way round.
-W: The posterior fossa is not a typical site.
-W: The spinal cord is a rare site.
-W: The hemispheres are not typical.
+W: Suprasellar in males and pineal in females reverses the observed pattern.
+W: The posterior fossa is not a typical site for intracranial germ cell tumours, which are midline structures of the third ventricle region.
+W: The spinal cord is a rare site for primary germ cell tumour, though drop metastases occur.
+W: The cerebral hemispheres are not a typical location; a hemispheric mass in this age group suggests glioma or an embryonal tumour.
 Q: When can an intracranial NGGCT be diagnosed without tissue?
 * When serum or CSF AFP and/or β-hCG are elevated above diagnostic thresholds
 - Never; biopsy is always required
@@ -79,10 +79,10 @@ Q: When can an intracranial NGGCT be diagnosed without tissue?
 - When CSF cytology is negative
 - When the patient has diabetes insipidus
 E: Marker-positive NGGCT is treated with chemotherapy plus CSI without needing biopsy.
-W: Marker elevation can establish the diagnosis without tissue.
-W: Imaging alone cannot distinguish the subtypes.
-W: Negative cytology does not make the diagnosis.
-W: That endocrine finding occurs with several tumours.
+W: Biopsy is not always required; a sufficiently raised alpha-fetoprotein or beta-hCG establishes a non-germinomatous tumour and allows treatment to begin.
+W: A pineal mass on MRI could be germinoma, non-germinomatous tumour, pineoblastoma or pineal cyst, so imaging alone cannot decide.
+W: Negative cerebrospinal fluid cytology excludes nothing; it is a staging rather than a diagnostic test.
+W: Diabetes insipidus accompanies suprasellar lesions of several kinds, including germinoma and Langerhans cell histiocytosis.
 Q: What MRS pattern is typical of medulloblastoma?
 * High choline with very low or absent NAA
 - High NAA with no choline
@@ -90,10 +90,10 @@ Q: What MRS pattern is typical of medulloblastoma?
 - High myo-inositol only
 - Normal spectrum
 E: The high cellularity also causes restricted diffusion, since ADC correlates inversely with cellularity.
-W: That pattern suggests normal brain.
-W: An isolated lipid peak suggests necrosis.
-W: That metabolite peak is typical of low-grade glioma.
-W: A normal spectrum argues against tumour.
+W: High N-acetylaspartate with no choline is the spectrum of normal brain, since N-acetylaspartate is a neuronal marker.
+W: An isolated lipid peak suggests necrosis or an abscess rather than viable tumour.
+W: A high myo-inositol peak is more typical of low-grade glioma.
+W: A normal spectrum argues against a densely cellular tumour altogether.
 Q: How does the location of FGFR1-altered LGG differ from NTRK-fused LGG?
 * FGFR1 alterations are mostly midline, while NTRK fusions are typically hemispheric
 - Both are always cerebellar
@@ -101,10 +101,10 @@ Q: How does the location of FGFR1-altered LGG differ from NTRK-fused LGG?
 - Both are spinal
 - Neither has a location preference
 E: Location relates to cell of origin and age. Infant hemispheric gliomas often carry NTRK/ALK/ROS1/MET fusions.
-W: They differ in location.
-W: The locations are the wrong way round.
-W: Neither is predominantly spinal.
-W: There is a clear difference.
+W: Both being cerebellar is wrong; the two groups differ precisely in their distribution.
+W: FGFR1 being hemispheric and NTRK midline reverses the pattern.
+W: Neither group is predominantly spinal; spinal low-grade glioma is uncommon.
+W: Having no location preference denies the association with cell of origin that makes the distinction useful.
 Q: In CCG 921 for high-risk medulloblastoma, which regimen was superior?
 * Vincristine, CCNU and prednisone over the "8-drugs-in-1-day" regimen
 - The "8-in-1" regimen
@@ -112,10 +112,10 @@ Q: In CCG 921 for high-risk medulloblastoma, which regimen was superior?
 - Radiotherapy alone
 - High-dose chemotherapy with stem cell rescue
 E: CCG 921 established VCP (CCNU-based) maintenance as a backbone for later trials.
-W: The multi-agent single-day regimen was inferior.
-W: The two arms differed.
-W: Radiotherapy alone was not an arm.
-W: Stem cell rescue was not compared in this trial.
+W: The eight-drugs-in-one-day regimen was the experimental arm and proved inferior, with more toxicity and no gain.
+W: The two arms were not equal; the trial produced a clear result that shaped subsequent protocols.
+W: Radiotherapy alone was not an arm; craniospinal irradiation was given in both.
+W: High-dose chemotherapy with stem cell rescue was not compared in this trial; it was explored later, mainly in infants.
 Q: At diagnosis, about what proportion of primary CNS tumours have already disseminated within the CNS?
 * Up to 15%
 - Under 1%
@@ -123,7 +123,7 @@ Q: At diagnosis, about what proportion of primary CNS tumours have already disse
 - About 80%
 - None; dissemination only occurs at relapse
 E: This is why spine MRI and CSF cytology are part of staging for MB, GCT, ependymoma and HGG.
-W: Under 1% underestimates.
-W: 50% overestimates.
-W: 80% overestimates.
-W: Dissemination is present at diagnosis in a minority.
+W: Under 1% understates it and would make routine spine imaging and cerebrospinal fluid cytology unnecessary.
+W: About 50% overstates it; most children present with localised disease.
+W: About 80% overstates it considerably and does not match any tumour type except perhaps atypical teratoid/rhabdoid tumour in infants.
+W: Saying dissemination occurs only at relapse is wrong; it is present at diagnosis in a minority and changes both staging and treatment.

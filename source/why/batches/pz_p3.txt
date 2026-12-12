@@ -1,0 +1,200 @@
+@W b0dab15207
+- Keeping both DNA-binding domains is not what happens; the E2A basic helix-loop-helix region is lost and replaced by the PBX1 homeodomain.
+- Neither partner is a kinase; E2A and PBX1 are both transcription factors, so the product acts on gene expression rather than on phosphorylation.
+- The homeodomain of PBX1 is retained, not deleted; it is what gives the fusion its new target specificity.
+- E2A-HLF arises from t(17;19) and uses a leucine-zipper partner, giving a far worse prognosis and a distinct anti-apoptotic mechanism.
+@W 994d4142d3
+- ALK is the target in anaplastic large cell lymphoma, where it is fused to NPM1, and in neuroblastoma, where it is mutated or amplified.
+- KIT drives gastrointestinal stromal tumour and systemic mastocytosis, and the D816 mutation worsens core binding factor leukaemia.
+- MET is altered in papillary renal cell carcinoma and in some gliomas, and is a resistance mechanism in lung cancer.
+- NTRK1 is a fusion partner in infantile fibrosarcoma and other NTRK-fusion tumours, targetable with larotrectinib.
+@W b934f6466f
+- About 2% greatly understates it; ACVR1 mutation is common enough to define a distinct subgroup.
+- About 80% greatly overstates it; H3 K27M is the near-universal lesion, while ACVR1 is found in roughly a third.
+- None is wrong; these mutations were a notable discovery linking a brain tumour to a skeletal dysplasia gene.
+- About 60% overstates it by roughly double.
+@W b63f973d5e
+- Knockout mice do not develop Ewing sarcoma, which is one reason the disease has been so difficult to model.
+- The fusion being absent from tumour cells contradicts the diagnostic criterion; it is present in essentially every case.
+- Overexpression of wild-type FLI1 is not sufficient to transform cells, which is exactly the point: the EWSR1 portion is required.
+- Being found only after chemotherapy is wrong; the fusion is the initiating event and is present at diagnosis.
+@W 9e68b378f4
+- Phosphorylating RB is the job of the cyclin D-CDK4/6 complexes, which the other product of this locus, p16, inhibits.
+- Activating CDK4 is the opposite of what the locus does; p16 inhibits CDK4 and CDK6.
+- Repairing double-strand breaks is handled by the homologous recombination and non-homologous end joining machinery.
+- Acting as a transcription factor for MYC is not its role; it is a nucleolar protein that sequesters MDM2.
+@W ee7ac06bff
+- Wild-type SS18 is expressed normally in human tissue as part of the BAF chromatin remodelling complex.
+- Neither partner is a kinase; SS18 is a chromatin complex subunit and SSX a cancer-testis antigen.
+- The SSX portion contributes to transformation rather than suppressing it, by redirecting the BAF complex and evicting SMARCB1.
+- The wild-type protein is stable; the difference lies in function, not in degradation.
+@W 88a7acc9fa
+- About 1% greatly understates it; chromoplexy accounts for a substantial share of these fusions.
+- About 90% greatly overstates it; most of the remainder arise through simple reciprocal translocation.
+- None is wrong; chromoplexy was specifically described in Ewing sarcoma as a chained rearrangement mechanism.
+- About 15% understates it; the reported figure is nearer 40%.
+@W 6e601346f0
+- AEWS0031 tested interval compression in localised Ewing sarcoma, and that strategy succeeded.
+- AEWS1031 tested a different chemotherapy question in localised disease.
+- AOST0331 is the EURAMOS-1 osteosarcoma trial, testing interferon and ifosfamide-etoposide by histological response.
+- ARST0531 is a rhabdomyosarcoma trial, testing vincristine-irinotecan in intermediate-risk disease.
+@W 2d80413c16
+- Alkylator dose escalation has repeatedly failed in Ewing sarcoma and adds toxicity without benefit.
+- Adding topotecan has been studied in other settings, including relapse, without producing this frontline gain.
+- High-dose chemotherapy with stem cell rescue has not shown benefit in localised disease and remains unproven.
+- Omitting ifosfamide would weaken the regimen; it remained part of the backbone in both arms.
+@W 8f57667614
+- Both being KIT exon 11-mutant is the adult pattern; paediatric tumours are usually wild-type for both KIT and PDGFRA.
+- BRAF V600E occurs in a small subset of wild-type adult gastrointestinal stromal tumours, not as the typical paediatric lesion.
+- Being always imatinib-sensitive is the reverse of the clinical problem; succinate dehydrogenase-deficient tumours respond poorly.
+- Adult tumours being enzyme-deficient reverses the two groups entirely.
+@W 30f8d51f4c
+- BCL2 and BCL-XL are anti-apoptotic guardians that sequester the activators and prevent pore formation.
+- MCL1 is likewise anti-apoptotic, and is a common resistance mechanism against venetoclax.
+- Caspase-3 is the executioner protease, acting downstream after cytochrome c release.
+- Survivin is an inhibitor of apoptosis protein, blocking rather than triggering the cascade.
+@W e391cf072d
+- SHP-2 is a protein tyrosine phosphatase acting on phosphotyrosine residues in RAS signalling, encoded by PTPN11.
+- PP2A is a serine-threonine phosphatase with broad roles, not the lipid phosphatase that reverses PI3K.
+- INPP4B dephosphorylates the 4-position of a different phosphoinositide, and as written the direction is reversed.
+- AKT is the downstream kinase activated by PIP3, the effector rather than the off-switch.
+@W 6f8e307ef3
+- Tetrahydrocannabinol is the psychoactive component, responsible for the relaxation, appetite stimulation and antiemetic effect.
+- Dronabinol is a synthetic form of the psychoactive component, licensed for chemotherapy-induced nausea.
+- Nabilone is another synthetic psychoactive analogue used for the same indication.
+- Anandamide is an endogenous cannabinoid ligand made by the body, not a plant constituent.
+@W c96c015e0f
+- Demanding immediate discontinuation usually damages trust and encourages families to conceal what they are using.
+- Ignoring it risks missing a dangerous interaction, such as St John's wort inducing cytochrome enzymes.
+- Involving child protection is disproportionate for a therapy that is not itself harmful and does not displace treatment.
+- Stopping chemotherapy until the therapy is abandoned harms the child and inverts the priorities.
+@W 9b09c285c2
+- 90% against 80% is far above the observed figures; high-risk neuroblastoma outcomes remain well short of that.
+- 50% against 48% understates the difference, which was large enough to stop the trial early.
+- 30% against 20% is far below both observed arms.
+- 80% against 40% exaggerates the gap; the difference was about 20 percentage points, not 40.
+@W ca8e6c8cfa
+- The target antigen is not expressed on cardiomyocytes; this was true on-target, off-tumour cross-reactivity with a different peptide.
+- Vector integration was not the cause; the problem lay in the specificity of the engineered receptor itself.
+- Cytokine release alone did not explain the deaths, which followed direct cardiac myocyte damage.
+- The hearts were normal before treatment, which is what made the toxicity so unexpected.
+@W f4c96a702c
+- 4-1BB constructs expand more slowly and persist longer, giving later and often milder cytokine release.
+- OX40 is used in experimental third-generation constructs and is not in licensed CD19 products.
+- ICOS is likewise experimental and not part of an approved construct.
+- Timing does differ between constructs, which is clinically relevant for monitoring and pre-emptive tocilizumab.
+@W 59dd008244
+- HLA-C group 1 alleles are recognised by KIR2DL2 and KIR2DL3.
+- HLA-C group 2 alleles are recognised by KIR2DL1.
+- HLA-DR is a class II molecule presented to CD4 helper T cells, not a killer immunoglobulin-like receptor ligand.
+- HLA-E is a non-classical class I molecule recognised by the NKG2A and NKG2C receptors.
+@W a98aa309b6
+- Procalcitonin and D-dimer reflect bacterial infection and coagulation activation, and do not give early prediction here.
+- C-reactive protein rises late and is not predictive on its own, although it tracks the syndrome once established.
+- Ferritin rises rather than falls in cytokine release syndrome, as in macrophage activation generally.
+- The absolute neutrophil count is not predictive, and is in any case suppressed by lymphodepletion.
+@W 6466db0d17
+- Preventing tumour lysis relies on hydration, allopurinol or rasburicase, and is not the purpose of lymphodepletion.
+- Vector insertion happens during manufacture outside the patient, so host conditioning has nothing to do with it.
+- Treating cytokine release syndrome is not its function; if anything, better expansion makes the syndrome more likely.
+- Preventing neurotoxicity is also not its function, for the same reason.
+@W a88b666c24
+- Testing all mutations genome-wide describes sequencing, not the targeted droplet assay.
+- Sequencing can detect circulating tumour DNA; the trade-off is sensitivity against breadth, not ability.
+- Requiring no prior knowledge of the mutation reverses the position; the droplet assay needs a known target.
+- Detecting only copy number is wrong; both methods detect point mutations, and sequencing detects structural change as well.
+@W 6f09ddb8f4
+- Nasopharyngeal carcinoma does occur in adolescents and is Epstein-Barr-associated, but it is not this intensely vascular sphenopalatine mass.
+- Rhabdomyosarcoma can arise in the parameningeal region but lacks the characteristic flow voids and avid enhancement.
+- Esthesioneuroblastoma arises from olfactory epithelium at the cribriform plate, higher in the nasal vault.
+- Burkitt lymphoma produces a bulky soft tissue mass with high cellularity and restricted diffusion, not this vascular pattern.
+@W dae2bbe3af
+- Bronchiolitis obliterans is a late airway complication of chronic graft-versus-host disease, giving fixed obstruction rather than nodules.
+- Idiopathic pneumonia syndrome is a diffuse non-infectious alveolar injury presenting with widespread infiltrates.
+- An aspergilloma is a fungal ball within a pre-existing cavity, typically with an air crescent sign.
+- Post-transplant lymphoproliferative disorder is an EBV-driven lymphoid proliferation, not an occlusive vascular lesion.
+@W 521cfd60a4
+- MYCN amplification with TRKB expression marks aggressive disease, because TRKB with its ligand BDNF supports survival and invasion.
+- Diploidy with 11q loss is the unfavourable segmental pattern found in older children with slowly relapsing disease.
+- ATRX deletion marks the adolescent group, indolent in tempo but ultimately refractory, using alternative lengthening of telomeres.
+- TERT rearrangement places a strong enhancer next to the telomerase gene and defines high-risk disease.
+@W b2baba1cda
+- Methotrexate is not inactivated in third-space fluid; it remains active and is slowly released back into the circulation.
+- Effusions delay rather than accelerate elimination, which is why levels stay high for longer.
+- The drug does enter effusions readily, which is precisely the problem.
+- Hypercalcaemia is not caused by effusions and is unrelated to methotrexate handling.
+@W 1a265f31a2
+- Given first, asparaginase antagonises the antifolate by arresting cells in G1, where methotrexate cannot kill them.
+- Having no interaction is wrong; the sequence of these two drugs materially changes the effect.
+- Blocking renal clearance is not the mechanism; the interaction is pharmacodynamic and occurs at the level of the cell cycle.
+- Promoting polyglutamate formation is not an asparaginase effect; polyglutamation is an intracellular property of methotrexate itself.
+@W 5f243b9e3b
+- TPMT and NUDT15 variants predict thiopurine myelosuppression, through failure of inactivation and dephosphorylation respectively.
+- DPYD and UGT1A1 variants predict fluoropyrimidine and irinotecan toxicity.
+- CYP2D6 and CYP2C19 affect codeine, tamoxifen and clopidogrel among others, but are not the cardiac association described.
+- ABCB1 alone is not the described association; the variants named relate to topoisomerase II beta and anthracycline handling.
+@W 7a4d3d9a12
+- Under 1% greatly understates it and would make defibrotide prophylaxis unnecessary.
+- Occurring in all patients overstates it; most children tolerate the conditioning without sinusoidal obstruction.
+- About 5% and never severe understates both the frequency and the severity, since severe disease carries high mortality.
+- About 80% overstates the incidence by roughly double.
+@W bc0ca6f1f2
+- Inhibiting the viral DNA polymerase across all herpesviruses describes ganciclovir and foscarnet, with a far broader spectrum.
+- Inhibiting the pUL97 kinase describes maribavir, and the spectrum named is wrong in any case.
+- Neuraminidase inhibition is the mechanism of oseltamivir and zanamivir for influenza.
+- Blocking viral entry is the mechanism of some antiretrovirals; this drug acts late, at DNA packaging into the capsid.
+@W 14babdebc7
+- The assay is not falsely positive; the difficulty is that it cannot be performed at all without leucocytes to stain.
+- Growth factor does not interfere chemically; it would, if anything, supply the cells the assay needs.
+- It detects cytomegalovirus, not herpes simplex, so the spectrum statement is wrong.
+- No biopsy is required; the test is performed on peripheral blood leucocytes.
+@W a8da5f3a07
+- 5 mg/kg/day three days a week is the prophylactic regimen, roughly a quarter of the treatment dose.
+- 2 mg/kg once daily is far below any effective treatment dose.
+- 50 mg/kg/day as a single dose both exceeds the correct total and uses the wrong schedule; divided dosing is required.
+- Weekly dosing has no role in treating established pneumocystis pneumonia.
+@W 2cda972894
+- Cefazolin is a first-generation cephalosporin covering methicillin-susceptible staphylococci and streptococci only.
+- Meropenem has broad Gram-negative and anaerobic cover but no activity against methicillin-resistant staphylococci or resistant enterococci.
+- Aztreonam is a monobactam active only against aerobic Gram-negative organisms.
+- Ceftazidime is an anti-pseudomonal cephalosporin with poor Gram-positive activity.
+@W 7ef0734b41
+- A single-institution cohort of 100 patients would be far too small to define risk groups in a rare tumour.
+- Registry data lack the treatment detail, central pathology review and annotation factors the stratification needed.
+- Adult hepatocellular carcinoma trials involve a biologically different disease in cirrhotic livers.
+- A single trial could not provide the numbers; the strength of the dataset came from pooling four study groups.
+@W a632cb5d8f
+- Amifostine was studied as a cytoprotectant against platinum toxicity but did not become standard and was not the agent in this trial.
+- Dexrazoxane protects the heart from anthracycline toxicity by chelating iron and interfering with topoisomerase II beta.
+- Mesna binds acrolein and protects the bladder during ifosfamide and cyclophosphamide.
+- Leucovorin rescues normal cells from methotrexate by supplying reduced folate.
+@W 930e15121d
+- CD99 is the Ewing sarcoma screening marker, strong and membranous but not specific.
+- Myogenin is the rhabdomyosarcoma marker, nuclear and predictive of fusion status when diffuse.
+- Synaptophysin marks neuroendocrine differentiation, useful in neuroblastoma and neuroendocrine tumours.
+- Beta-hCG staining marks trophoblastic tissue, relevant to choriocarcinoma rather than to a low-marker liver mass.
+@W b637338f70
+- ETV6-NTRK3 defines infantile fibrosarcoma and cellular mesoblastic nephroma, and responds to TRK inhibitors.
+- EWSR1-FLI1 defines Ewing sarcoma, binding GGAA microsatellites to create de novo enhancers.
+- PAX3-FOXO1 defines alveolar rhabdomyosarcoma and now drives risk stratification in that disease.
+- KIAA1549-BRAF defines pilocytic astrocytoma, arising from a tandem duplication at 7q34.
+@W 3223a7402d
+- Single-agent platinum is inadequate for metastatic hepatoblastoma, which is why the dose-dense multi-agent regimen was tested.
+- Transplantation remains an important option for unresectable disease confined to the liver after chemotherapy.
+- Outcomes improved rather than worsened compared with the previous generation of trials.
+- Some children with lung metastases were cured, particularly when residual nodules were resected.
+@W b34c9d2489
+- A low alpha-fetoprotein with high let-7 is the low-risk pattern, since let-7 restrains the LIN28B axis.
+- Fetal histology with simple CTNNB1 change marks well-differentiated, low-risk disease.
+- High HNF4A with a normal marker indicates hepatocytic differentiation and favourable biology.
+- A wild-type TERT promoter with NRAS mutation is not the described signature, and NRAS lesions are uncommon in hepatoblastoma.
+@W 4e828c61aa
+- Whole-liver external beam irradiation would exceed hepatic tolerance and cause radiation-induced liver disease.
+- Hepatic artery ligation is an outdated palliative measure, superseded by selective embolisation.
+- Intrathecal chemotherapy treats the central nervous system and has no bearing on liver tumours.
+- Splenectomy does not treat liver tumours and would add infection risk.
+@W f69d333ee0
+- No responses contradicts the small series, where several children responded.
+- All achieving complete response overstates it; the responses were partial.
+- Cardiac toxicity did not end the combination; sorafenib's problems are hand-foot syndrome, hypertension and rash.
+- Responses were not confined to the fibrolamellar variant, which in any case is driven by a distinct fusion.
