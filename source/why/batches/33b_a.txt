@@ -1,0 +1,104 @@
+@W 46e34896aa
+E: Older series reported cardiomyopathy in about 20% of children after a cumulative anthracycline dose of 400–599 mg/m².
+- 1% fits doses well under 250 mg/m².
+- 50% overstates the risk at this dose.
+- Near 100% was reported only at 800 mg/m² or more.
+- 5% fits lower cumulative doses.
+
+@W 3042ec033a
+E: Anthracycline cardiotoxicity is shown by a shortening fraction below 29%, or an absolute fall of 10 points from baseline.
+- A shortening fraction of 40% is normal.
+- An ejection fraction of 65% is normal.
+- Mild tricuspid regurgitation alone is common and not a sign of cardiotoxicity.
+- Sinus tachycardia has many causes.
+
+@W 6b92992700
+E: Cataracts follow lens doses of about 10 Gy, or lower with TBI and steroids.
+- 1 Gy is below the usual threshold, though any dose adds some risk.
+- At 50 Gy cataracts are near certain; the threshold is far lower.
+- 100 Gy is far above the threshold.
+- The lens is one of the most radiosensitive tissues.
+
+@W 7ed2d411b8
+E: Pulmonary fibrosis occurs in about 10% of patients after a cumulative bleomycin dose above 400 units.
+- 10 units is a single small dose.
+- 50 units is too low a cumulative dose for this risk.
+- 4,000 units is far beyond any regimen.
+- Risk rises with dose, although fibrosis can occur at low doses.
+
+@W c15416fea3
+E: Survivors who had abdominal or pelvic radiation of 30 Gy or more need colonoscopy screening, starting at 30 or 5 years after radiation, whichever is later.
+- Vincristine does not raise colorectal cancer risk.
+- Leukaemia treated without radiation is not an indication.
+- Not all survivors need colonoscopy from 18.
+- Any child with qualifying radiation needs screening, not only Wilms survivors.
+
+@W 4739637b2c
+E: In the US, survivors with learning difficulties are supported by an individualized education plan (IEP) or a Section 504 plan.
+- Driving restrictions are unrelated.
+- Home schooling is not required.
+- Formal plans exist and should be requested.
+- Diet plans are unrelated to learning support.
+
+@W 23208d6fb4
+E: After neck radiation of 40 Gy or more, carotid Doppler screening is done 10 years after radiation.
+- Yearly angiography from year 1 is invasive and excessive.
+- Screening is recommended because carotid narrowing is a known risk.
+- A brain MRI does not assess the carotids.
+- Coronary angiography assesses the heart, not the carotids.
+
+@W 1a4fa56601
+E: Over 90% of osteosarcoma patients now have limb-salvage surgery rather than amputation.
+- 10% badly underestimates it.
+- 50% underestimates it.
+- Most patients now keep their limb.
+- Limb salvage is not limited by age, though growth matters in young children.
+
+@W 6d876e980f
+E: Children with one kidney are advised to avoid injuries such as from bicycle handlebars and seatbelts, and some contact sports.
+- Exercise is encouraged.
+- Dialysis is not needed with one healthy kidney.
+- High-protein diets are not advised.
+- Routine kidney biopsy is not needed.
+
+@W 6aec4065eb
+E: Topoisomerase II poisons such as etoposide stop the enzyme rejoining cut DNA, leading to error-prone repair and translocations, often involving KMT2A.
+- They cause chromosome breaks and translocations, not mainly point mutations.
+- They do not change DNA methylation.
+- They do not target telomerase.
+- They do not activate BCR–ABL1.
+
+@W bb865fbad8
+E: In survivors, GH treatment can cause pseudotumour cerebri and worsen existing scoliosis.
+- GH can unmask central hypothyroidism, but it does not cause it.
+- GH does not cause new scoliosis; it can make existing scoliosis progress.
+- GH does not cause haemolysis.
+- GH does not cause neutropenia.
+
+@W ca0f365aea
+E: About 3–12% of survivors develop a second cancer within 20 years, depending on treatment and genetics.
+- 50% overstates the risk.
+- Under 0.1% understates it.
+- 90% overstates it.
+- The risk is a range, not exactly 1%.
+
+@W 0e5806352f
+E: An absolute fall of 10% or more in shortening fraction, or in MUGA LVEF, from the last study counts as significant deterioration.
+- A 1% fall is within measurement error.
+- Heart rate is not a measure of function.
+- Mitral regurgitation alone is not deterioration.
+- A 3% fall is within normal variation.
+
+@W 417e937893
+E: Lanzkowsky ranks 20 Gy cranial radiation with both intrathecal and systemic methotrexate as the most neurotoxic CNS-directed therapy.
+- Intrathecal cytarabine alone is less neurotoxic.
+- Vincristine is not CNS-directed; it causes peripheral neuropathy.
+- Dexamethasone pulses affect mood and behaviour but are less neurotoxic.
+- 6-mercaptopurine is not neurotoxic.
+
+@W b7c07f37b2
+E: Chest radiation injures type II pneumocytes, reducing surfactant, then leads to progressive fibrosis of the alveolar walls and loss of capillaries.
+- Smooth muscle overgrowth in the airways is a feature of asthma.
+- An effusion alone is not the mechanism of lung damage.
+- Eosinophilic pneumonia is a drug or allergic reaction.
+- Pneumothorax is not the mechanism.

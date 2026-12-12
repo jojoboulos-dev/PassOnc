@@ -12,43 +12,43 @@ Q: Which pain scale is used for non-verbal young children?
 - Visual analogue scale for adults
 - Glasgow coma scale
 - APGAR score
-E: Self-report is best whenever the child can give it.
-W: Numeric scales need verbal ability.
-W: VAS is for older children/adults.
-W: GCS assesses consciousness.
-W: APGAR assesses newborns.
+E: The FLACC scale (Face, Legs, Activity, Cry, Consolability) scores pain by observation in non-verbal young children.
+W: A 0–10 numeric scale needs a child who can count and report, usually 8 or older.
+W: A visual analogue scale needs self-report and suits older children and adults.
+W: The Glasgow Coma Scale measures consciousness, not pain.
+W: The APGAR score assesses newborns at birth.
 Q: Which drug should be immediately available when titrating opioids?
 * Naloxone
 - Flumazenil
 - Atropine
 - Protamine
 - Glucagon
-E: Monitor for sedation and respiratory depression.
+E: Naloxone reverses opioid respiratory depression and should be at hand when titrating opioids.
 W: Flumazenil reverses benzodiazepines.
-W: Atropine treats bradycardia.
+W: Atropine treats bradycardia and anticholinesterase poisoning.
 W: Protamine reverses heparin.
-W: Glucagon treats hypoglycaemia/β-blocker toxicity.
+W: Glucagon treats hypoglycaemia and β-blocker overdose.
 Q: Which agents are used for neuropathic cancer pain?
 * Gabapentin and amitriptyline, often with opioids
 - Paracetamol alone
 - Ibuprofen alone
 - Antihistamines
 - Steroids only
-E: A pain service is helpful when available.
-W: Paracetamol alone is inadequate.
-W: Ibuprofen alone is inadequate.
-W: Antihistamines are not neuropathic agents.
-W: Steroids alone are not standard.
+E: Neuropathic cancer pain is treated with gabapentin or amitriptyline, often alongside opioids.
+W: Paracetamol alone does little for neuropathic pain.
+W: Ibuprofen alone does little for neuropathic pain.
+W: Antihistamines do not treat neuropathic pain.
+W: Steroids help pain from nerve compression or swelling but are not the standard neuropathic treatment.
 Q: Which nutritional route is preferred when oral intake is inadequate?
 * Enteral tube feeding before parenteral nutrition
 - Parenteral nutrition first
 - Intravenous dextrose alone
 - No support until weight loss exceeds 20%
 - Rectal feeding
-E: Enteral feeds preserve gut integrity and are cheaper and safer.
-W: PN first increases complications.
-W: Dextrose alone is inadequate nutrition.
-W: Waiting for 20% loss is too late.
+E: When a child cannot eat enough, tube feeding into the gut is preferred before parenteral nutrition, because it keeps the gut working and has fewer complications.
+W: Parenteral nutrition first adds line infection and liver problems.
+W: IV dextrose alone gives no protein or fat.
+W: Waiting for 20% weight loss is far too late.
 W: Rectal feeding is not used.
 Q: What is the role of erythropoietin in pediatric oncology?
 * Not routinely recommended because benefit is unclear and risks exist
@@ -56,53 +56,53 @@ Q: What is the role of erythropoietin in pediatric oncology?
 - Replaces transfusion entirely
 - Used to treat neutropenia
 - Required with every anthracycline
-E: Data on quality of life and cost-effectiveness are lacking.
+E: Erythropoietin is not routinely recommended in children with cancer, because benefit is unclear and there are concerns about clotting and tumour growth.
 W: It is not mandatory.
 W: It does not replace transfusion.
-W: It does not treat neutropenia.
-W: It is not required with anthracyclines.
+W: G-CSF treats neutropenia; erythropoietin acts on red cells.
+W: It has no protective role with anthracyclines.
 Q: Which tube is used when continuous gastric feeds cause persistent vomiting?
 * Post-pyloric (nasojejunal) tube
 - Larger nasogastric tube
 - Rectal tube
 - Oesophageal stent
 - No tube; switch to PN only
-E: Gastrostomy is reserved for long-term needs.
-W: A larger NG tube does not help.
-W: Rectal tubes do not feed.
-W: Stents are not used.
-W: PN is not the first alternative.
+E: If gastric feeds cause persistent vomiting, a post-pyloric (nasojejunal) tube feeds past the stomach.
+W: A larger nasogastric tube still feeds into the stomach.
+W: A rectal tube cannot be used for feeding.
+W: An oesophageal stent treats a stricture.
+W: Parenteral nutrition is a later step if jejunal feeds fail.
 Q: When should palliative care be introduced?
 * Early, alongside cancer-directed therapy
 - Only after all treatment stops
 - Only in the last 24 hours
 - Never in children
 - Only when the family requests it
-E: Early involvement improves symptom control and communication.
-W: Palliative care is not only at the end.
-W: Not only last 24 hours.
-W: It is for children too.
-W: It should be offered proactively.
+E: Palliative care should start early, alongside cancer treatment, to manage symptoms and support the family.
+W: Palliative care is not only for the end of treatment.
+W: The last 24 hours is far too late.
+W: Children benefit from palliative care too.
+W: It should be offered routinely, not only on request.
 Q: What is the symptom parents fear most at the end of their child's life?
 * Pain
 - Loss of appetite
 - Fatigue
 - Constipation
 - Hair loss
-E: Pain control and goals of care are revisited frequently.
-W: Appetite loss is less feared.
-W: Fatigue is common but less feared.
-W: Constipation is less feared.
-W: Hair loss is less feared.
+E: Parents most fear that their child will be in pain at the end of life, so pain control is a central part of palliative care.
+W: Loss of appetite is common but worries parents less.
+W: Fatigue is the most frequent symptom but is less feared.
+W: Constipation is common but less feared.
+W: Hair loss is a treatment effect, not an end-of-life fear.
 Q: Which drug is first-line for palliative sedation in children?
 * Midazolam
 - Propofol
 - Phenobarbital
 - Ketamine
 - Haloperidol
-E: Phenobarbital and propofol are second-line options.
-W: Propofol is not first line.
-W: Phenobarbital is second line.
+E: Midazolam is the first-line drug for palliative sedation in children, because it acts quickly and can be adjusted.
+W: Propofol needs anaesthetic expertise and is not first line.
+W: Phenobarbital is a second-line choice if midazolam fails.
 W: Ketamine is an analgesic adjunct.
 W: Haloperidol treats delirium.
 
@@ -113,66 +113,66 @@ Q: The WHO two-step approach for children's persisting pain means:
 - Tramadol as first choice
 - Only non-drug measures
 - Opioids only by IM injection
-E: Codeine is avoided because of variable CYP2D6 metabolism.
-W: Codeine is no longer recommended.
-W: Tramadol is not first choice.
-W: Drugs are needed for moderate–severe pain.
-W: IM injections are avoided.
+E: The WHO two-step approach uses paracetamol or ibuprofen for mild pain, then low-dose morphine for moderate to severe pain.
+W: Codeine is no longer recommended because its conversion to morphine is unpredictable.
+W: Tramadol is not first choice in children.
+W: Non-drug measures help but are not enough for moderate to severe pain.
+W: Intramuscular injections hurt and are avoided.
 Q: The FLACC scale assesses:
 * Face, legs, activity, cry, consolability
 - Fever, lethargy, appetite, cough, colour
 - Function, liver, albumin, calcium, creatinine
 - Fatigue only
 - Pain intensity by self-report
-E: Used in preverbal or non-verbal children.
-W: That is not FLACC.
-W: That is not FLACC.
-W: Fatigue is not assessed.
-W: FLACC is observational, not self-report.
+E: FLACC scores Face, Legs, Activity, Cry and Consolability.
+W: Fever, lethargy, appetite, cough and colour are not FLACC.
+W: Function, liver, albumin, calcium and creatinine are not FLACC.
+W: FLACC assesses pain, not fatigue.
+W: FLACC is scored by an observer, not by the child.
 Q: Opioid-induced constipation should be:
 * Prevented with regular laxatives from the start
 - Treated only after 7 days without stool
 - Managed with opioid dose increase
 - Ignored
 - Treated with loperamide
-E: Methylnaltrexone is used for refractory cases.
-W: Waiting 7 days is too long.
-W: Increasing opioid worsens constipation.
-W: It should be prevented.
-W: Loperamide causes constipation.
+E: Opioid constipation is prevented with regular laxatives from the first opioid dose, because tolerance to it does not develop.
+W: Waiting 7 days lets it become severe.
+W: Raising the opioid dose worsens constipation.
+W: Ignoring it causes pain, vomiting and refusal of opioids.
+W: Loperamide is an opioid antidiarrhoeal that causes constipation.
 Q: Malnutrition at diagnosis in children with cancer is associated with:
 * More toxicity, infections and worse survival
 - Better outcomes
 - No effect
 - Lower toxicity
 - Shorter neutropenia
-E: Nutritional assessment should be part of the initial work-up.
-W: Outcomes are worse.
-W: There is an effect.
-W: Toxicity is higher.
-W: Neutropenia is not shorter.
+E: Malnutrition at diagnosis is linked to more toxicity and infection and to worse survival.
+W: Outcomes are worse, not better.
+W: Nutrition clearly affects outcome.
+W: Toxicity is higher in malnourished children.
+W: Neutropenia is not shortened by malnutrition.
 Q: Parenteral nutrition is indicated when:
 * The gut cannot be used or enteral feeds fail (e.g. severe mucositis, typhlitis)
 - The child dislikes hospital food
 - As first-line in all
 - Only after HSCT
 - Never in oncology
-E: Enteral feeding is preferred when possible.
-W: Food preferences are not an indication.
-W: PN is not first line.
-W: Not only after HSCT.
-W: PN is used in oncology.
+E: Parenteral nutrition is used when the gut cannot be used or tube feeds fail, for example with severe mucositis or typhlitis.
+W: Not liking hospital food is no reason for PN.
+W: PN is not first line, because enteral feeding is safer.
+W: PN is used in many settings, not only after transplant.
+W: PN is used in oncology when needed.
 Q: Ketamine in paediatric palliative care is used for:
 * Refractory neuropathic pain and opioid tolerance
 - Nausea
 - Constipation
 - Dyspnoea only
 - Seizures only
-E: Low-dose infusion is an adjuvant analgesic.
-W: Ketamine is not for nausea.
-W: It is not for constipation.
-W: It is not mainly for dyspnoea.
-W: It is not for seizures.
+E: In palliative care, low-dose ketamine is used for refractory neuropathic pain and opioid tolerance, as an NMDA antagonist.
+W: Ketamine does not treat nausea and may cause it.
+W: Ketamine does not treat constipation.
+W: Opioids are the mainstay for breathlessness.
+W: Benzodiazepines are used for seizures.
 
 @T sc-cvc-rt | Oncologic emergencies and supportive care | Central venous catheters, catheter thrombosis and acute radiation toxicity | easy | Lanzkowsky ch. 32
 R: Central venous catheters are external tunnelled lines (Broviac/Hickman — cuffed, repairable, need daily flushing and dressings; pheresis-grade for apheresis and CT contrast), implanted ports (subcutaneous reservoir accessed with a Huber needle; fewer infections, needle dislodgement risk) and PICCs. Fibrin forms on catheters within 24 hours; occlusion is treated with low-dose alteplase dwells (repeat once), then imaging for thrombus. A CVC is the biggest single risk factor for venous thrombosis — thrombophilia testing is rarely needed; LMWH or DOACs (rivaroxaban, dabigatran) treat catheter thrombi. Line care bundles with chlorhexidine–alcohol hub scrubs and maximal sterile barriers prevent infections. Acute radiation effects include skin reactions (erythema, dry then moist desquamation), mucositis, xerostomia, nausea, fatigue and marrow suppression (pelvis/spine in children; limbs still contain active marrow).
@@ -187,88 +187,88 @@ Q: What is the first step for a CVC that will not give blood return?
 - Flush forcefully with saline
 - Start full-dose heparin
 - Insert a second line
-E: A second dwell is tried before imaging for mural thrombus.
-W: Removal is premature.
+E: A central line with no blood return is first treated with a low-dose alteplase dwell to clear clot or fibrin sheath.
+W: Removing the line is premature before trying to clear it.
 W: Forceful flushing can rupture the catheter.
-W: Systemic heparin is not first step.
-W: A second line is unnecessary.
+W: Full-dose heparin is for confirmed thrombosis.
+W: A second line is not needed if the first can be cleared.
 Q: Which is the single greatest risk factor for venous thrombosis in pediatric cancer patients?
 * A central venous catheter
 - Inherited thrombophilia
 - Female sex
 - Anaemia
 - Thrombocytosis
-E: Thrombophilia testing is rarely indicated.
-W: Thrombophilia is a smaller contributor.
+E: A central venous catheter is the single greatest risk factor for venous thrombosis in children with cancer.
+W: Inherited thrombophilia adds risk but less than the catheter.
 W: Sex is not a major factor.
 W: Anaemia is not a factor.
-W: Thrombocytosis is not the main factor.
+W: High platelets are not the main factor; asparaginase and steroids add risk.
 Q: What is an advantage of implanted ports over external tunnelled catheters?
 * Lower infection rates and no external dressing care
 - No needle needed for access
 - Better for apheresis
 - Can be repaired externally
 - Allow rapid stem cell collection
-E: Huber needle dislodgement can cause extravasation.
-W: Ports need needle access.
-W: Ports are poor for apheresis.
-W: Ports cannot be repaired externally.
-W: Ports are not for stem cell collection.
+E: Implanted ports have lower infection rates and need no external dressing care, which suits active children.
+W: Ports need a needle through the skin for every access.
+W: Ports are poor for apheresis because they cannot sustain the flow needed.
+W: A damaged port needs surgery; external catheters can be repaired.
+W: Stem cell collection needs a large apheresis catheter.
 Q: Which solution is recommended for hub decontamination?
 * 2% chlorhexidine in 70% isopropyl alcohol (or 70% alcohol)
 - Povidone-iodine only
 - Tap water
 - Hydrogen peroxide
 - Ethanol 10%
-E: Line care bundles reduce bloodstream infections.
-W: Povidone-iodine alone is less preferred.
-W: Tap water is unsafe.
-W: Hydrogen peroxide is not recommended.
-W: 10% ethanol is ineffective.
+E: Catheter hubs are cleaned with 2% chlorhexidine in 70% isopropyl alcohol, or 70% alcohol.
+W: Povidone-iodine alone is less effective than chlorhexidine-alcohol.
+W: Tap water can carry bacteria such as Pseudomonas.
+W: Hydrogen peroxide is not recommended for hubs.
+W: 10% ethanol is too dilute to disinfect.
 Q: Where should the tip of a central line lie?
 * At the junction of the SVC and right atrium
 - In the right ventricle
 - In the subclavian vein
 - In the inferior vena cava below the liver
 - In the internal jugular vein
-E: Malposition raises thrombosis and arrhythmia risk.
-W: The ventricle risks arrhythmia/perforation.
-W: Subclavian tips increase thrombosis.
-W: IVC below the liver is wrong for upper lines.
-W: Jugular tips increase thrombosis.
+E: A central line tip should lie at the junction of the SVC and the right atrium, where blood flow is high.
+W: A tip in the right ventricle risks arrhythmia and perforation.
+W: A tip in the subclavian vein raises thrombosis risk.
+W: An IVC position below the liver is wrong for an upper-body line.
+W: A tip in the internal jugular vein raises thrombosis risk.
 Q: Which oral anticoagulants are increasingly used for pediatric catheter-related thrombosis?
 * Direct oral anticoagulants such as rivaroxaban and dabigatran
 - Aspirin alone
 - Vitamin K
 - Clopidogrel
 - Warfarin is always preferred in infants
-E: LMWH remains widely used.
-W: Aspirin alone is inadequate.
-W: Vitamin K reverses anticoagulation.
-W: Clopidogrel is antiplatelet.
-W: Warfarin is not always preferred.
+E: Direct oral anticoagulants such as rivaroxaban and dabigatran are now approved and increasingly used for catheter-related thrombosis in children.
+W: Aspirin is an antiplatelet drug and not enough for venous clots.
+W: Vitamin K reverses warfarin.
+W: Clopidogrel is an antiplatelet drug.
+W: Warfarin is hard to control in infants and not always preferred.
 Q: Which is the earliest radiation skin reaction?
 * Pruritus, mild erythema and dry desquamation
 - Moist desquamation from day 1
 - Necrosis
 - Fibrosis
 - Telangiectasia
-E: Moist desquamation and ulceration follow with higher doses.
-W: Moist desquamation is later.
-W: Necrosis is severe and late.
-W: Fibrosis is late.
-W: Telangiectasia is late.
+E: The earliest radiation skin reaction is itching, mild redness and dry peeling.
+W: Moist desquamation comes later, at higher doses.
+W: Necrosis is severe and rare.
+W: Fibrosis is a late effect.
+W: Telangiectasia is a late effect.
 Q: Why is RT-related marrow suppression different in children?
 * Children still have active marrow in the limbs as well as the axial skeleton
 - Children have no marrow in the pelvis
 - Children are immune to marrow suppression
 - Marrow is only in the skull in children
 - RT never affects marrow
-E: Pelvic and spinal fields still suppress counts most.
-W: Children do have pelvic marrow.
-W: They are not immune.
-W: Marrow is not only in the skull.
-W: RT does affect marrow.
+E: Children still have active marrow in the long bones as well as the axial skeleton, so wide-field radiation suppresses more of it.
+W: Children do have marrow in the pelvis.
+W: Children are not immune to radiation marrow suppression.
+W: Marrow is not limited to the skull.
+W: Radiation does suppress marrow in the field.
 
 Q: CLABSI is diagnosed when:
 * A recognised pathogen grows from blood in a patient with a central line in place >2 days, with no other source
@@ -276,65 +276,65 @@ Q: CLABSI is diagnosed when:
 - Exit-site redness only
 - Positive tip culture without symptoms
 - Thrombosis only
-E: Differential time to positivity (CVC blood positive ≥2 h earlier) supports catheter source.
-W: Fever alone is not CLABSI.
-W: Exit-site redness is local infection.
-W: Tip colonisation without symptoms is not CLABSI.
-W: Thrombosis alone is not infection.
+E: CLABSI is a recognised pathogen in blood culture in a patient with a central line in for more than 2 days, with no other source.
+W: Fever alone does not define CLABSI.
+W: Redness at the exit site is a local infection.
+W: A positive tip culture without symptoms is colonisation.
+W: A clot alone is not an infection.
 Q: Indications to remove a CVC with infection include:
 * S. aureus, Pseudomonas, fungi, mycobacteria, tunnel infection or persistent bacteraemia >72 h
 - Coagulase-negative staph with quick clearance
 - Any fever
 - Exit-site erythema only
 - Low platelet count
-E: Lock therapy can salvage some lines.
-W: CoNS with rapid clearance can be treated in situ.
-W: Fever alone is not an indication.
-W: Exit-site erythema alone is treated locally.
-W: Low platelets are not an indication.
+E: An infected line should come out for S. aureus, Pseudomonas, fungi, mycobacteria, tunnel infection or bacteraemia persisting beyond 72 hours.
+W: Coagulase-negative staphylococci that clear quickly can often be treated with the line in place.
+W: Fever alone is not a reason to remove the line.
+W: Redness at the exit site alone is treated locally.
+W: A low platelet count is not a reason.
 Q: An occluded CVC without thrombus on imaging is often cleared with:
 * Alteplase instillation
 - Heparin bolus systemically
 - Saline under high pressure
 - Removal immediately
 - Vitamin K
-E: Check for mechanical causes first.
-W: Systemic heparin bolus is not used.
-W: High pressure can rupture the line.
-W: Removal is premature.
-W: Vitamin K is irrelevant.
+E: A blocked line with no clot on imaging is usually cleared with an alteplase dwell.
+W: A systemic heparin bolus is not used to clear a line.
+W: High-pressure saline can rupture the catheter.
+W: Removing the line is premature.
+W: Vitamin K plays no part in clearing a line.
 Q: Ethanol lock therapy aims to:
 * Prevent recurrent CLABSI by sterilising the lumen
 - Dissolve thrombosis
 - Increase flow
 - Deliver chemotherapy
 - Replace antibiotics in sepsis
-E: Not compatible with polyurethane catheters.
-W: Ethanol does not dissolve thrombus reliably.
-W: It does not increase flow.
-W: It does not deliver chemotherapy.
-W: It does not replace antibiotics in sepsis.
+E: Ethanol locks sterilise the catheter lumen to prevent repeat CLABSI.
+W: Ethanol does not reliably dissolve clots.
+W: Ethanol does not improve flow.
+W: Ethanol locks do not deliver chemotherapy.
+W: Sepsis needs systemic antibiotics.
 Q: Radiation recall dermatitis is:
 * Inflammation in a previously irradiated field triggered by later chemotherapy (e.g. doxorubicin, actinomycin)
 - Acute burn on day 1 of RT
 - Infection
 - Allergic reaction to contrast
 - GVHD
-E: It can occur months to years after RT.
-W: It is not an acute burn.
-W: It is not infection.
-W: It is not contrast allergy.
-W: It is not GVHD.
+E: Radiation recall is inflammation in an old radiation field, triggered by later chemotherapy such as doxorubicin or actinomycin D.
+W: It is not an acute burn during radiation.
+W: It is an inflammatory reaction, not an infection.
+W: It is not a contrast reaction.
+W: It is not GVHD, though both can involve the skin.
 Q: Somnolence syndrome after cranial RT occurs:
 * 4–8 weeks after RT with drowsiness and anorexia, resolving spontaneously
 - During the first RT fraction
 - Years later
 - Only with craniospinal RT in adults
 - Never in children
-E: It is benign and self-limiting.
-W: It is not immediate.
-W: It is not years later.
-W: It occurs in children.
+E: Somnolence syndrome appears 4–8 weeks after cranial radiation, with drowsiness and poor appetite, and settles by itself.
+W: It does not occur with the first fraction.
+W: It is a subacute effect, not a late one.
+W: It is common in children after cranial radiation.
 W: It is common in children.
 Q: Radiation pneumonitis typically appears:
 * 1–3 months after thoracic RT, with cough, dyspnoea and fever
@@ -342,9 +342,9 @@ Q: Radiation pneumonitis typically appears:
 - After 10 years
 - Only with bleomycin
 - Never in children
-E: Treated with steroids.
+E: Radiation pneumonitis appears 1–3 months after chest radiation, with cough, breathlessness and fever.
 W: 24 hours is too early.
-W: 10 years describes fibrosis.
-W: It occurs without bleomycin.
+W: Ten years describes fibrosis, not pneumonitis.
+W: Bleomycin adds risk, but pneumonitis occurs without it.
 W: It occurs in children.
 

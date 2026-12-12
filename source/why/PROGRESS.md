@@ -55,6 +55,10 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | 30b_hsct_deep.txt | 45 | 29 done; hsct-celltx-gene (15) and PTLD item bb0b340dc6 left for the end (safety stop) |
 | 31_33_support.txt | 75 | done |
 | 31b_support_deep.txt | 41 | done |
+| 32b_supportive.txt | 30 | done |
+| 33b_late_effects.txt | 15 | done |
+| 34_psychosocial.txt | 11 | done |
+| 36_amr.txt | 62 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.

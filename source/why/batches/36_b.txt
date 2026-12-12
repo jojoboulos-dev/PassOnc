@@ -1,0 +1,209 @@
+@W f3dc65a7a5
+E: Invasive infections from KPC producers are treated with ceftazidime–avibactam, imipenem–relebactam or meropenem–vaborbactam, whose inhibitors block KPC.
+- Aztreonam–avibactam and cefiderocol are preferred for metallo-β-lactamase producers such as NDM.
+- Eravacycline and tigecycline are alternatives only, and not for bloodstream or urinary infection.
+- Polymyxin combinations are more toxic and less effective than the newer β-lactams.
+- Meropenem alone cannot overcome a carbapenemase.
+
+@W 1d0e9e1cf7
+E: Among the KPC agents, ceftazidime–avibactam carries the highest risk of resistance emerging during treatment, in about 10% of cases, often through KPC mutations.
+- Imipenem–relebactam has a rate under 3%.
+- Meropenem–vaborbactam has a rate under 3%.
+- The rates differ markedly between the three.
+- All β-lactams can select for resistance.
+
+@W 7bd8373032
+E: Invasive infections from NDM producers are treated with aztreonam–avibactam or cefiderocol; aztreonam resists metallo-enzymes, and avibactam protects it from accompanying serine enzymes.
+- Avibactam does not inhibit metallo-enzymes, so ceftazidime–avibactam fails alone.
+- Vaborbactam does not inhibit metallo-enzymes.
+- Relebactam does not inhibit metallo-enzymes.
+- Ceftolozane–tazobactam has no activity against metallo-enzyme producers.
+
+@W 66b1e8ac58
+E: If aztreonam–avibactam is unavailable, ceftazidime–avibactam plus aztreonam recreates the same combination for NDM producers.
+- Neither meropenem nor colistin is reliably active against metallo-enzyme producers.
+- Two carbapenems do not overcome a metallo-enzyme.
+- Neither ceftolozane–tazobactam nor gentamicin is reliably active.
+- Tigecycline is not suggested for bloodstream or urinary infection.
+
+@W d8b08655fc
+E: Ceftazidime–avibactam is preferred for OXA-48-like producers, because avibactam inhibits OXA-48.
+- Vaborbactam has poor activity against OXA-48.
+- Relebactam has poor activity against OXA-48.
+- Tigecycline is an alternative only, and not for bacteraemia.
+- Meropenem alone cannot overcome the carbapenemase.
+
+@W 54d4b54a87
+E: If an isolate makes no carbapenemase, is ertapenem-resistant, and has meropenem and imipenem MICs of 1 µg/mL or less, extended-infusion meropenem or imipenem is suggested.
+- Newer agents are kept for isolates that need them.
+- Cefiderocol is an alternative here, not the first choice.
+- Tetracyclines are not suggested for bloodstream or urinary infection.
+- Combination therapy is not routinely suggested for CRE.
+
+@W b5cfac10a1
+E: Eravacycline and tigecycline are not suggested for bloodstream or urinary infections, because they reach low levels in blood and urine.
+- Intra-abdominal infection is an accepted use.
+- Skin and soft tissue infection is an accepted use.
+- Pneumonia is not the specific exclusion, though caution applies.
+- Bone and joint infection is not the specific exclusion.
+
+@W 56407156ae
+E: Combination therapy is not routinely suggested for CRE once an active newer β-lactam is used.
+- An active single agent is enough.
+- Severity of illness does not change this.
+- A single active agent is preferred for bacteraemia.
+- Adding a polymyxin adds kidney toxicity.
+
+@W 1f42ac0cba
+E: If Pseudomonas is carbapenem-resistant but susceptible to cefepime or piperacillin–tazobactam, a high-dose traditional β-lactam by prolonged infusion is suggested for a patient who is not critically ill.
+- Newer agents are kept for true DTR isolates, though they are reasonable if the patient is critically ill.
+- Cefiderocol is not needed when a traditional agent is active.
+- Polymyxin combinations are more toxic and less effective.
+- A higher carbapenem dose does not overcome porin loss.
+
+@W 8b8879cc04
+E: Complicated UTI from DTR Pseudomonas is treated with cefiderocol, ceftazidime–avibactam, ceftolozane–tazobactam or imipenem–relebactam.
+- Nitrofurantoin and fosfomycin are not active against Pseudomonas.
+- Pseudomonas is intrinsically resistant to TMP-SMX.
+- Vaborbactam adds no activity against Pseudomonas.
+- Ertapenem has no antipseudomonal activity.
+
+@W c74dafcd6c
+E: Ceftolozane–tazobactam is preferred for pneumonia caused by DTR Pseudomonas, given its potent antipseudomonal activity and trial data in pneumonia.
+- Cefiderocol is an alternative, not the preferred agent.
+- Polymyxins reach the lung poorly.
+- Nebulised antibiotics are not routinely suggested.
+- Meropenem–vaborbactam adds nothing against Pseudomonas.
+
+@W ad131f2c43
+E: Cefiderocol is preferred when Pseudomonas produces a metallo-β-lactamase such as NDM, VIM or IMP.
+- Avibactam does not inhibit metallo-enzymes.
+- Tazobactam does not inhibit metallo-enzymes.
+- Relebactam does not inhibit metallo-enzymes.
+- Vaborbactam does not inhibit metallo-enzymes, and the combination adds nothing against Pseudomonas.
+
+@W d5a640ccb7
+E: About 20% of DTR Pseudomonas isolates develop resistance to a newer β-lactam during treatment.
+- Under 1% understates the risk.
+- 50% overstates it.
+- 80% overstates it.
+- Resistance does emerge during treatment.
+
+@W d4905995d6
+E: When DTR Pseudomonas is confirmed susceptible to a newer agent, that agent is given alone.
+- Aminoglycosides add kidney toxicity without benefit.
+- Polymyxins add kidney toxicity without benefit.
+- DTR isolates are non-susceptible to fluoroquinolones by definition.
+- Nebulised therapy is not routinely suggested.
+
+@W bd7a2a6aee
+E: Colistin is given as a prodrug that the kidneys clear and convert to active drug in the urinary tract, so it can treat UTI; polymyxin B is cleared outside the kidneys.
+- Polymyxin B is active against Gram-negative organisms but reaches low levels in urine.
+- Both are given by injection.
+- Both are nephrotoxic, and colistin generally more so.
+- Both kill bacteria in vitro.
+
+@W f87eabec08
+E: Invasive CRAB infection is treated with sulbactam–durlobactam plus imipenem or meropenem.
+- High-dose ampicillin–sulbactam is only a bridge and needs another agent.
+- Colistin plus imipenem was the worse arm in the ATTACK trial.
+- Cefiderocol is an alternative and is given in combination.
+- Two tetracyclines add toxicity without benefit.
+
+@W b0c367579a
+E: Durlobactam inhibits Ambler class A, C and D β-lactamases but not class B (metallo-enzymes).
+- It does not inhibit metallo-enzymes.
+- It inhibits serine enzymes, not class B.
+- It inhibits class C and D as well as class A.
+- Class B is specifically not inhibited.
+
+@W 9e57d4b676
+E: Sulbactam binds PBP1a, PBP1b and PBP3, imipenem binds PBP2, and durlobactam protects both from hydrolysis, so the two together cover more targets.
+- A carbapenem alone is inactive against CRAB by definition.
+- Broader therapy raises C. difficile risk.
+- CNS penetration is not the reason.
+- Sulbactam is not notably nephrotoxic.
+
+@W 6753fa97b1
+E: In the ATTACK trial, 28-day survival was 81% with sulbactam–durlobactam plus imipenem against 68% with colistin plus imipenem.
+- 95% against 50% overstates the difference.
+- 60% against 58% understates it.
+- 40% against 70% reverses the result.
+- The arms differed, favouring sulbactam–durlobactam.
+
+@W 1da11ab545
+E: Until sulbactam–durlobactam is available, high-dose ampicillin–sulbactam (9 g/day of sulbactam) with at least one other agent is used as a short bridge.
+- Standard-dose monotherapy is inadequate for invasive disease.
+- Colistin alone performs poorly.
+- Nebulised antibiotics are not suggested.
+- Delaying active treatment raises mortality.
+
+@W c4e72010eb
+E: Cefiderocol is an alternative for invasive CRAB infection and is always combined with at least one other active agent.
+- Trial data do not support cefiderocol alone for CRAB.
+- It is used for invasive infection at other sites, not only urine.
+- Combining it with sulbactam–durlobactam is not the routine approach.
+- Most CRAB isolates are susceptible in vitro.
+
+@W 48b334d29f
+E: About 60% of NDM-producing CRAB isolates remain susceptible to cefiderocol.
+- Over 95% applies to CRAB isolates in general.
+- 80% overstates it for NDM producers.
+- Under 10% understates it.
+- NDM production clearly reduces activity.
+
+@W f7db9357f3
+E: Nebulised antibiotics are not routinely suggested for CRAB pneumonia, since trials have not shown benefit.
+- Systemic therapy remains the basis of treatment.
+- Routine addition is not supported.
+- They do not replace systemic treatment.
+- Systemic drugs reach the lung adequately.
+
+@W 195b694462
+E: The 2026 IDSA guidance prefers cefiderocol alone for invasive Stenotrophomonas infection.
+- TMP-SMX is an alternative and is used in combination.
+- Ceftazidime is destroyed by the intrinsic L1 and L2 enzymes.
+- Levofloxacin is an alternative and is used in combination.
+- Meropenem is broken down by the L1 metallo-enzyme.
+
+@W 84b5c85c9e
+E: Stenotrophomonas carries intrinsic L1 metallo-β-lactamase and L2 cephalosporinase genes that make ceftazidime inactive.
+- It is a Gram-negative bacillus with a cell wall.
+- Ceftazidime is given intravenously.
+- It is an aerobic organism.
+- Ceftazidime is a Gram-negative agent.
+
+@W 06fa8b8dcb
+E: For invasive Stenotrophomonas infection, levofloxacin, minocycline and TMP-SMX are alternatives used as part of combination therapy.
+- The evidence does not support any of them alone for invasive disease.
+- Each has a defined place as an alternative.
+- They are used for invasive infection at any site.
+- They are used for treatment, not prophylaxis.
+
+@W eb4237cddf
+E: Against Stenotrophomonas, TMP-SMX achieves bacterial stasis at best, even at high doses, which is why it is combined.
+- TMP-SMX is not a β-lactam, so L1 does not affect it.
+- It is well absorbed orally.
+- It is active against many Gram-negative organisms.
+- It is used for systemic infection.
+
+@W 48c090ea8a
+E: Minocycline is the preferred tetracycline for Stenotrophomonas because CLSI breakpoints and animal pharmacodynamic targets exist for it.
+- Tigecycline reaches low serum levels and has no breakpoint for this organism.
+- Data for eravacycline are sparse or unfavourable.
+- Data for omadacycline are sparse or unfavourable.
+- Cost is not the basis of the suggestion.
+
+@W 31682e980b
+E: Resistance to levofloxacin emerges in about 20% of Stenotrophomonas infections during treatment.
+- Under 1% understates the risk.
+- 50% overstates it.
+- 80% overstates it.
+- Resistance does emerge during treatment.
+
+@W 48c4dcc6a5
+E: Stenotrophomonas is most likely a true pathogen in patients with haematological cancers, where it causes haemorrhagic pneumonia and bacteraemia.
+- It does not cause ear infections in healthy children.
+- It is an uncommon urinary pathogen.
+- It is not a typical skin pathogen.
+- It has no relation to neonatal jaundice.
