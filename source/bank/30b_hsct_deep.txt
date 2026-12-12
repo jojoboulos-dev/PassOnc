@@ -125,11 +125,11 @@ Q: EBV-PTLD after HSCT is managed initially with:
 - Steroids alone
 - Radiotherapy alone
 - Observation
-E: Pre-emptive rituximab is given for rising EBV DNA; EBV-specific CTLs are an option.
-W: Ganciclovir does not treat PTLD.
-W: Steroids alone are inadequate.
-W: RT alone is inadequate.
-W: Observation is dangerous.
+E: EBV-PTLD after transplant is managed by reducing immunosuppression and giving rituximab, guided by serial EBV PCR; pre-emptive rituximab is given for a rising viral load, and EBV-specific cytotoxic T cells are the next option.
+W: Ganciclovir alone does not treat PTLD, because antivirals act on the lytic cycle while the proliferating cells carry latent virus.
+W: Steroids alone are inadequate and are part of the problem: they deepen the T-cell suppression that allowed the proliferation.
+W: Radiotherapy alone is a local treatment for a systemic, multifocal process; it is used only for a symptomatic mass.
+W: Observation is dangerous, because untreated PTLD progresses to monomorphic lymphoma; the whole point of EBV PCR monitoring is to intervene early.
 Q: BK virus after HSCT typically causes:
 * Haemorrhagic cystitis
 - Pneumonitis
@@ -366,88 +366,88 @@ Q: What is the relationship between pre-HSCT MRD and outcome?
 - MRD-positive patients should never be transplanted
 - Lower MRD predicts worse survival
 - MRD is only relevant in AML
-E: Survival improves stepwise as pre-HSCT MRD falls.
-W: MRD matters.
-W: MRD-positive patients can still be cured.
-W: Higher, not lower, MRD worsens outcome.
-W: MRD matters in ALL too.
+E: Higher measurable residual disease before transplant predicts more relapse afterwards, and survival improves stepwise as the level falls — but transplantation can still cure MRD-positive patients, so a positive result is a reason to intensify, not to abandon the plan.
+W: MRD having no effect contradicts a consistent and graded relationship across paediatric and adult series.
+W: Never transplanting MRD-positive patients would deny cure to a group that still benefits; the better approach is to lower MRD first with blinatumomab or CAR-T.
+W: Lower MRD predicting worse survival reverses the direction; the lower the burden, the better the outcome.
+W: MRD mattering only in AML is wrong; the relationship is best established in ALL, where it is the strongest single prognostic variable.
 Q: Which feature distinguishes CAR-T recognition from native T-cell recognition?
 * CARs recognise surface antigens independently of MHC presentation
 - CARs require MHC class I
 - CARs only recognise peptides
 - CARs act only through NK receptors
 - CARs bind intracellular proteins directly
-E: CARs can also target carbohydrates and glycolipids.
-W: CARs do not require MHC.
-W: CARs recognise surface antigens.
-W: CARs signal via TCR/CD3ζ.
-W: CARs bind surface proteins.
+E: A chimeric antigen receptor recognises its target directly on the cell surface, without MHC presentation, because the recognition domain is an antibody fragment rather than a T-cell receptor. This also lets CARs target carbohydrates and glycolipids such as GD2.
+W: Requiring MHC class I is the limitation of native T-cell receptors, and is precisely what CAR design circumvents — which matters because tumours commonly downregulate MHC.
+W: Recognising only peptides is again the native T-cell receptor's restriction; CARs bind whole surface molecules of any chemical class.
+W: Acting through NK receptors is not how CARs work; they signal through a CD3-zeta endodomain with a costimulatory domain, which is T-cell signalling.
+W: Binding intracellular proteins directly is impossible for a surface receptor; intracellular antigens can only be seen as MHC-presented peptides.
 Q: Which vector type is used for in vivo gene therapy of haemophilia?
 * Adeno-associated virus (AAV)
 - Lentivirus ex vivo only
 - Retrovirus in vivo
 - Plasmid electroporation into HSCs
 - Bacteriophage
-E: AAV vectors are largely non-integrating and target hepatocytes.
-W: Lentivirus is ex vivo for HSCs.
-W: Retroviruses are not used in vivo.
-W: Plasmid electroporation into HSCs is ex vivo.
-W: Bacteriophages are not vectors here.
+E: In vivo gene therapy for haemophilia uses adeno-associated virus, which is largely non-integrating and has a natural tropism for hepatocytes — exactly where factor VIII and factor IX are made.
+W: Lentivirus is used ex vivo, to transduce harvested haematopoietic stem cells which are then returned; it integrates, which is necessary for a dividing stem cell but unnecessary for a long-lived hepatocyte.
+W: Retroviruses are not used in vivo. Gammaretroviruses require dividing cells and were the vectors responsible for insertional oncogenesis in the early X-SCID trials.
+W: Plasmid electroporation into stem cells is an ex vivo technique and gives only transient expression without integration.
+W: Bacteriophages infect bacteria and are not used as vectors for human gene therapy.
 Q: Why must vectors integrate when modifying haematopoietic stem cells?
 * So the transgene is passed to all daughter cells during lifelong proliferation
 - To prevent immune responses
 - To shorten expression
 - To reduce cost
 - To avoid insertional mutagenesis entirely
-E: Integration carries a small risk of insertional oncogenesis.
-W: Integration is not about immune responses.
-W: Integration lengthens expression.
-W: Cost is not the reason.
-W: Integration carries mutagenesis risk.
+E: Vectors must integrate when haematopoietic stem cells are modified, because the stem cell divides for the rest of the patient's life and an episomal transgene would be diluted out. The cost of integration is a small risk of insertional oncogenesis.
+W: Preventing immune responses is not the reason; immunogenicity is managed by vector choice and by the conditioning regimen.
+W: Shortening expression is the opposite of the aim; integration is what makes expression permanent.
+W: Cost is not the consideration; integrating vector manufacture is in fact more complex.
+W: Avoiding insertional mutagenesis entirely is impossible with an integrating vector; self-inactivating lentiviral designs reduce but do not abolish the risk.
 Q: Which tools perform targeted gene editing?
 * Zinc-finger nucleases, TALENs and CRISPR–Cas9
 - Rituximab and blinatumomab
 - AAV and lentivirus only
 - Psoralen and UVA
 - Arsenic and ATRA
-E: Nucleases create a double-strand break repaired by cellular DNA repair pathways.
-W: Rituximab and blinatumomab are antibodies.
-W: Vectors deliver genes but do not edit.
-W: Psoralen/UVA is ECP.
-W: Arsenic/ATRA treat APL.
+E: Zinc-finger nucleases, TALENs and CRISPR-Cas9 are the targeted editing tools. Each creates a double-strand break at a chosen sequence, which the cell then repairs — by non-homologous end joining to disrupt a gene, or by homology-directed repair to correct one.
+W: Rituximab and blinatumomab are antibodies acting on the cell surface; they do not touch DNA.
+W: AAV and lentivirus are delivery vehicles that add a gene somewhere in the genome; they do not cut at a chosen site.
+W: Psoralen with ultraviolet A is extracorporeal photopheresis, used for graft-versus-host disease and cutaneous T-cell lymphoma.
+W: Arsenic trioxide and all-trans retinoic acid treat acute promyelocytic leukaemia by degrading and differentiating around the PML-RARA fusion.
 Q: When is reduced-intensity conditioning preferred?
 * When the patient cannot tolerate myeloablation because of organ dysfunction or comorbidity
 - In all malignant diseases
 - Only in autologous transplants
 - When the donor is a sibling
 - To increase relapse risk deliberately
-E: RIC relies more on graft-versus-tumour effect.
-W: MAC is preferred for many malignancies.
-W: RIC is for allogeneic HSCT.
-W: Donor type is not the criterion.
-W: Relapse is not desired.
+E: Reduced-intensity conditioning is chosen when the patient cannot tolerate myeloablation because of organ dysfunction, comorbidity or prior therapy. It relies more heavily on the graft-versus-tumour effect for disease control.
+W: Using it in all malignant disease would increase relapse; myeloablative conditioning remains preferred where the patient can tolerate it, particularly in ALL.
+W: Being only for autologous transplants is wrong; reduced-intensity conditioning is an allogeneic concept, because it depends on the donor immune system.
+W: A sibling donor is not the criterion; conditioning intensity is chosen by patient fitness and disease, not by donor type.
+W: Deliberately increasing relapse risk is never the aim; the higher relapse rate is the accepted cost of lower toxicity.
 Q: Why does HSCT for metachromatic leukodystrophy need to be early?
 * Enzyme from donor cells must reach the brain before extensive CNS damage
 - Late HSCT causes GVHD
 - Older children cannot be conditioned
 - ARSA disappears with age
 - Enzyme replacement is curative later
-E: Diagnosis requires ARSA deficiency plus raised urinary sulfatides (to exclude pseudodeficiency).
-W: Late HSCT does not specifically cause GVHD.
-W: Conditioning is possible.
-W: ARSA does not disappear with age.
-W: ERT does not cure MLD.
+E: Transplantation for metachromatic leukodystrophy must be early because donor-derived microglia have to populate the brain and deliver arylsulfatase A before irreversible demyelination occurs. Diagnosis needs ARSA deficiency plus raised urinary sulfatides, to exclude harmless pseudodeficiency.
+W: Late transplantation does not specifically cause graft-versus-host disease; the problem is that the neurological damage is already done.
+W: Older children can be conditioned; age is not the barrier, the state of the brain is.
+W: ARSA does not disappear with age; the enzyme is deficient from birth and the deficiency is the disease.
+W: Enzyme replacement does not cure metachromatic leukodystrophy, because infused enzyme does not cross the blood-brain barrier — which is exactly why cell therapy is needed.
 Q: What principle justifies high-dose chemotherapy with stem cell rescue?
 * Tumour kill rises with dose, but marrow toxicity limits escalation unless stem cells are reinfused
 - Stem cells kill tumour directly
 - High doses reduce toxicity
 - Rescue prevents GVHD
 - It shortens treatment time only
-E: Combination agents also overcome heterogeneity and resistance.
-W: Stem cells do not kill tumour.
-W: High doses increase toxicity.
-W: Autologous rescue does not involve GVHD.
-W: It does not shorten treatment.
+E: High-dose chemotherapy with stem cell rescue rests on the steep dose-response of tumour kill: more drug kills more tumour, and marrow toxicity is the limit, so reinfusing stem cells removes that limit. Using several agents together also covers resistance and heterogeneity.
+W: Stem cells do not kill tumour in an autologous setting; they restore haematopoiesis. Graft-versus-tumour is an allogeneic phenomenon.
+W: High doses increase toxicity rather than reduce it; that is the problem the rescue is designed to solve.
+W: Autologous rescue does not involve graft-versus-host disease at all, since the cells are the patient's own.
+W: Shortening treatment is not the rationale; high-dose therapy with rescue is logistically more demanding, not less.
 
 Q: Exagamglogene autotemcel (exa-cel) for sickle cell disease works by:
 * CRISPR editing of the BCL11A erythroid enhancer to raise fetal haemoglobin
@@ -455,74 +455,74 @@ Q: Exagamglogene autotemcel (exa-cel) for sickle cell disease works by:
 - Allogeneic HSCT from a sibling
 - Silencing α-globin
 - Correcting the HbS mutation by base editing in vivo
-E: It needs myeloablative busulfan conditioning; lovo-cel and beti-cel are lentiviral additions.
-W: Lentiviral β-globin addition is lovo-cel/beti-cel.
-W: Exa-cel is autologous.
-W: α-globin silencing is not the mechanism.
-W: It is ex vivo, not in vivo base editing.
+E: Exagamglogene autotemcel uses CRISPR-Cas9 to disrupt the erythroid-specific enhancer of BCL11A, the repressor of fetal haemoglobin. Removing the repressor raises HbF, which inhibits sickle polymerisation. It still needs myeloablative busulfan conditioning.
+W: Adding a normal beta-globin gene with a lentivirus describes lovotibeglogene autotemcel and betibeglogene autotemcel, which add a gene rather than editing a regulator.
+W: Allogeneic transplantation from a sibling is the conventional curative option; exa-cel is autologous, using the patient's own edited cells, which is its advantage.
+W: Silencing alpha-globin is not the mechanism, though reducing alpha-globin excess is a theoretical approach in beta-thalassaemia.
+W: In vivo base editing of the sickle mutation is a future ambition; exa-cel is an ex vivo product, edited outside the body and reinfused.
 Q: Insertional oncogenesis was a complication of:
 * Early gammaretroviral gene therapy (e.g. for X-SCID, WAS)
 - CRISPR editing
 - AAV liver gene therapy
 - Autologous HSCT
 - Cord blood transplant
-E: Self-inactivating lentiviral vectors reduced this risk.
-W: CRISPR has not caused this.
-W: AAV is mostly episomal.
-W: Autologous HSCT does not insert genes.
-W: Cord blood transplant does not insert genes.
+E: Insertional oncogenesis complicated the early gammaretroviral trials for X-linked severe combined immunodeficiency and Wiskott-Aldrich syndrome, where vector integration near LMO2 and other proto-oncogenes caused T-cell leukaemia. Self-inactivating lentiviral vectors, which lack the strong viral enhancer, greatly reduced the risk.
+W: CRISPR editing has not caused insertional oncogenesis, because it modifies a chosen site rather than inserting a transcriptionally active cassette at random.
+W: AAV liver gene therapy carries a much lower risk, because the vector genome remains mostly episomal rather than integrating.
+W: Autologous transplantation inserts no genes at all; it simply returns the patient's own unmodified cells.
+W: Cord blood transplantation likewise involves no genetic modification of the graft.
 Q: Virus-specific T cells (e.g. posoleucel, tabelecleucel) are used for:
 * Refractory viral infections or EBV-PTLD after HSCT
 - GVHD prophylaxis
 - Conditioning
 - Mobilisation
 - SOS
-E: Third-party banked VSTs allow rapid use.
-W: VSTs are not GVHD prophylaxis.
-W: VSTs are not conditioning.
-W: VSTs are not mobilisation.
-W: VSTs do not treat SOS.
+E: Virus-specific T cells such as posoleucel and tabelecleucel treat refractory viral infection and EBV-driven PTLD after transplant, by supplying the specific immunity the patient lacks. Banked third-party products allow use within days rather than weeks.
+W: Graft-versus-host disease prophylaxis uses calcineurin inhibitors, methotrexate, post-transplant cyclophosphamide or serotherapy, not antigen-specific T cells.
+W: Conditioning is the chemotherapy or irradiation given before the graft; virus-specific T cells are given afterwards, for a complication.
+W: Mobilisation uses G-CSF with or without plerixafor to move stem cells into the blood for collection.
+W: Sinusoidal obstruction syndrome is treated with defibrotide, not with cell therapy.
 Q: Donor lymphocyte infusion is limited by:
 * Risk of GVHD
 - Graft failure
 - TLS
 - SOS
 - Ototoxicity
-E: DLI is most effective in CML and early molecular relapse.
-W: Graft failure is not the main risk.
-W: TLS is not typical.
-W: SOS is not typical.
-W: Ototoxicity is irrelevant.
+E: Donor lymphocyte infusion is limited by graft-versus-host disease, because the same alloreactive T cells that produce the graft-versus-leukaemia effect also attack host tissue. It works best in chronic myeloid leukaemia and in early molecular relapse, where the disease burden is low.
+W: Graft failure is not the main risk; adding donor lymphocytes supports rather than threatens the graft.
+W: Tumour lysis syndrome is not typical, because the response develops over weeks rather than hours.
+W: Sinusoidal obstruction syndrome follows conditioning chemotherapy, particularly busulfan and calicheamicin conjugates, not lymphocyte infusion.
+W: Ototoxicity is irrelevant here; it belongs to platinum drugs and aminoglycosides.
 Q: Atidarsagene autotemcel is gene therapy for:
 * Metachromatic leukodystrophy
 - SCID
 - Thalassaemia
 - Haemophilia A
 - Fanconi anaemia
-E: Must be given before symptoms or very early.
-W: SCID gene therapy is different.
-W: Thalassaemia gene therapy is beti-cel.
-W: Haemophilia A uses AAV.
-W: Fanconi gene therapy is experimental.
+E: Atidarsagene autotemcel is ex vivo lentiviral gene therapy for metachromatic leukodystrophy, inserting a working ARSA gene into the patient's own haematopoietic stem cells. It must be given before symptoms, or very early, because established demyelination does not reverse.
+W: Severe combined immunodeficiency gene therapy uses different products, such as the ADA-SCID lentiviral therapy, and corrects a different gene.
+W: Thalassaemia gene therapy is betibeglogene autotemcel, which adds a modified beta-globin gene.
+W: Haemophilia A gene therapy uses an AAV vector delivering factor VIII to hepatocytes, given in vivo rather than ex vivo.
+W: Fanconi anaemia gene therapy remains experimental, and is complicated by the small and fragile stem cell pool available to collect.
 Q: Haemophilia B gene therapy (etranacogene) uses:
 * AAV vector delivering factor IX to hepatocytes
 - Lentiviral HSC transduction
 - CRISPR in marrow
 - Allogeneic HSCT
 - Liver transplant
-E: AAV vectors are mostly non-integrating (episomal).
-W: Lentiviral HSC transduction is not used.
-W: CRISPR in marrow is not used.
-W: HSCT is not used.
-W: Liver transplant is not used.
+E: Etranacogene dezaparvovec delivers a factor IX transgene to hepatocytes in an AAV vector, given as a single intravenous infusion. The vector genome stays mostly episomal, which limits insertional risk but also means the effect may wane over years.
+W: Lentiviral transduction of haematopoietic stem cells is the approach used for metachromatic leukodystrophy and thalassaemia, not for haemophilia.
+W: CRISPR editing in the marrow is the exa-cel approach for sickle cell disease, targeting an erythroid enhancer rather than a clotting factor.
+W: Allogeneic transplantation is not used for haemophilia; the defect is hepatic, not haematopoietic.
+W: Liver transplantation would cure haemophilia in principle, since factor IX is made in the liver, but its risks are far out of proportion to a disease well managed with factor concentrate.
 Q: Why is MRD-negativity before HSCT for ALL important?
 * MRD-positive patients have higher post-transplant relapse
 - It reduces GVHD
 - It improves engraftment
 - It prevents SOS
 - It reduces infections
-E: Blinatumomab or CAR-T may be used to achieve MRD negativity before HSCT.
-W: MRD does not reduce GVHD.
-W: MRD does not improve engraftment.
-W: MRD does not prevent SOS.
-W: MRD does not reduce infections.
+E: Measurable residual disease negativity before transplant matters because residual disease is what relapses afterwards; MRD-positive patients have a markedly higher post-transplant relapse rate. Blinatumomab or CAR-T may be used first to reach MRD negativity.
+W: Reducing graft-versus-host disease is not the mechanism; GVHD risk is set by donor matching, graft source and conditioning.
+W: Improving engraftment is unrelated to residual leukaemia; engraftment depends on the stem cell dose and conditioning.
+W: Preventing sinusoidal obstruction syndrome is a function of the conditioning regimen and prior hepatotoxic exposure, not of disease burden.
+W: Reducing infection is determined by immune reconstitution and prophylaxis, not by MRD status.

@@ -1,0 +1,75 @@
+@W b0aaa35ac7
+- Meropenem-vaborbactam selects resistance in under 3% of treated KPC infections, because vaborbactam binds the enzyme covalently and reversibly in a way less easily escaped by point mutation.
+- Imipenem-relebactam likewise selects resistance in under 3%, and relebactam also restores imipenem activity where porin loss contributes.
+- Cefiderocol is an alternative rather than a preferred agent for KPC, used mainly for metallo-enzyme producers and for difficult-to-treat Pseudomonas.
+- Eravacycline is an alternative tetracycline derivative, and like the other tetracyclines it achieves low serum and urinary levels, so it is not used for bacteraemia or urinary infection.
+@W 31c2258a98
+- About 20% greatly understates cefiderocol activity against NDM producers and would leave almost no treatment option alongside aztreonam-avibactam.
+- About 50% understates it; the surveillance figure is nearer 85%, which is why cefiderocol is listed as a preferred option.
+- About 65% still understates it, though it is closer; the usual quoted figure in United States surveillance is about 85%.
+- Over 99% overstates it. Resistance does occur, most notably through the PBP3 four-amino-acid insertions that also defeat aztreonam-avibactam.
+@W 9414739e5b
+- Equivalence proven in a large randomised trial is not the case; no head-to-head comparison of these two agents in metallo-enzyme infection has been done.
+- Both being inactive and used in desperation is wrong; each is mechanistically rational, aztreonam escaping metallo-hydrolysis and cefiderocol entering by iron transport.
+- Cefiderocol being superior but unavailable is not the position; it is available, and neither agent has been shown superior to the other.
+- Aztreonam-avibactam being superior but too toxic misstates both parts; its tolerability is acceptable and its superiority has not been demonstrated.
+@W 9b9b275110
+- Under 5% greatly understates it; carbapenemase producers are 35 to 83% of CRE in United States series depending on the definition used.
+- About 10% understates it in the same way and would make enzyme-directed therapy largely irrelevant, which it is not.
+- Over 95% overstates it; a substantial minority of CRE resist through beta-lactamase hyperproduction with porin loss and carry no carbapenemase.
+- All of them by definition is wrong, because CRE is defined phenotypically by carbapenem resistance, not by the presence of a carbapenemase gene.
+@W 45c87ffb49
+- OprD is the Pseudomonas aeruginosa porin whose loss gives carbapenem resistance while sparing cefepime, ceftazidime and piperacillin-tazobactam.
+- CarO and OmpA are outer membrane proteins of Acinetobacter baumannii, where their loss contributes to carbapenem resistance alongside the OXA oxacillinases.
+- AdeABC is an efflux pump of Acinetobacter baumannii, not a porin; overexpression exports several drug classes.
+- MexAB-OprM is a Pseudomonas aeruginosa efflux pump, derepressed by mexR mutation; again an exporter rather than a lost channel.
+@W 6bf7e62648
+- Double carbapenem therapy relies on one carbapenem saturating the enzyme to protect the other, which is a KPC strategy and does nothing against a zinc-dependent metallo-enzyme.
+- Ceftolozane-tazobactam has no activity against metallo-enzyme producers, because tazobactam cannot inhibit class B enzymes; it is a Pseudomonas agent.
+- High-dose meropenem alone cannot overcome an enzyme that hydrolyses it; raising the dose does not restore activity against a carbapenemase.
+- Withholding antibiotics in invasive Gram-negative infection is fatal; the guidance instead suggests an individualised combination using intravenous fosfomycin, polymyxin B or tigecycline.
+@W e52162066f
+- The preferred regimen for all NDM infections overstates the evidence; this combination rests on in vitro data with very limited clinical experience.
+- Contraindicated for antagonism is incorrect; there is no antagonism, and the pairing is mechanistically sound — the inhibitor protects aztreonam from co-produced serine enzymes.
+- Equivalent to aztreonam-avibactam has not been shown; the single-agent combination is preferred where available because it is better studied and simpler to give.
+- Suitable only for urinary infection misstates the limitation, which is the thinness of the clinical evidence rather than the site of infection.
+@W 4c6eb2635a
+- Ceftolozane-tazobactam is reserved for genuinely difficult-to-treat isolates. Using it when ceftazidime remains active wastes an agent and selects resistance.
+- Cefiderocol plus tobramycin is combination therapy with a reserve agent, which is not needed when a traditional beta-lactam tests susceptible.
+- Colistin is more toxic and less effective than an active beta-lactam, and is reserved for isolates with no better option.
+- Doubling the meropenem dose does not overcome OprD porin loss, because the drug cannot reach its target in sufficient quantity whatever the serum level.
+@W e6918ce58e
+- Carbapenemase production is uncommon in United States Pseudomonas aeruginosa and is not part of the definition, which is purely phenotypic.
+- Resistance to at least one agent in three or more classes is the definition of multidrug resistance, a broader and less useful category.
+- Colistin resistance is not part of the definition; colistin is a reserve agent and its susceptibility is not among the eight drugs assessed.
+- Biofilm growth is a feature of chronic Pseudomonas infection, particularly in cystic fibrosis, but it is not part of any resistance definition.
+@W 4b5670e5ac
+- Ceftolozane-tazobactam should be tested, because it retains activity against many difficult-to-treat isolates and is a preferred option.
+- Ceftazidime-avibactam should be tested, since avibactam restores activity against AmpC hyperproducers and some carbapenemase producers.
+- Imipenem-relebactam should be tested; relebactam also helps where porin loss contributes to carbapenem resistance.
+- Cefiderocol should be tested, particularly when a metallo-enzyme is suspected or the isolate comes from a region where VIM is common.
+@W 7b4f1f7c66
+- Nebulised tobramycin is not suggested routinely when an active systemic agent is available; it achieves high airway concentrations but has not improved outcomes in trials.
+- Doubling the dose without testing is guesswork, and misses the likeliest explanation, which is that resistance has emerged on treatment.
+- Switching empirically to colistin exposes the patient to nephrotoxicity without knowing whether the isolate is still susceptible to something better.
+- Stopping antibiotics in a deteriorating pneumonia is unsafe; the question is which agent, not whether to treat.
+@W 721f3460da
+- Polymyxin B is active against Gram-negative bacilli, including Pseudomonas and Acinetobacter; its limitation is that it is cleared non-renally and does not reach the urine.
+- Colistin is not less nephrotoxic; both polymyxins cause dose-dependent acute tubular injury, and colistin is arguably worse.
+- Both are parenteral agents; polymyxin B is given intravenously in its active form, while colistin is given as the prodrug.
+- Neither has a susceptible breakpoint against Enterobacterales. CLSI reports an MIC of 2 micrograms/mL or less as intermediate, with no susceptible category at all.
+@W 3efce090a1
+- Adding nebulised antibiotics to every regimen is not supported; trials have not shown benefit when an active systemic agent is given.
+- Replacing intravenous therapy with nebulised drug would leave any bacteraemic or parenchymal component untreated.
+- Ventilation does not change the advice; the route makes delivery easier but does not create an evidence base.
+- Calling them contraindicated goes further than the guidance, which allows selective adjunctive use in individual patients.
+@W a8488a5b32
+- KPC in Pseudomonas is uncommon and, where it occurs, several agents work — ceftazidime-avibactam, imipenem-relebactam or cefiderocol — so it does not force the choice.
+- OXA-48 is an Enterobacterales enzyme carried on IncL plasmids; it is not a typical Pseudomonas carbapenemase.
+- CTX-M is an extended-spectrum beta-lactamase, the commonest worldwide, but it does not hydrolyse carbapenems and is a Enterobacterales enzyme.
+- AmpC hyperproduction contributes to Pseudomonas beta-lactam resistance through derepression, but AmpC is a cephalosporinase, not a carbapenemase.
+@W cfb9ba8147
+- Combinations being always antagonistic is not the finding; the problem is that no consistent benefit has been shown, not that the drugs oppose each other.
+- Penetration is not the issue; the partner agents studied — aminoglycosides, fluoroquinolones, fosfomycin, tetracyclines and polymyxins — reach most sites adequately.
+- Monotherapy does not prevent emergent resistance; roughly 20% of Pseudomonas isolates develop resistance to the newer beta-lactam during treatment whichever strategy is used.
+- Availability is not the reason; the partner drugs are widely available, but adding them increases toxicity without demonstrated benefit.

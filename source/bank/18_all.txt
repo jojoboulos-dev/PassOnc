@@ -1625,33 +1625,33 @@ Q: Compared with other children, children with Down syndrome have what relative 
 - 5-fold
 - 100-fold
 - 500-fold
-E: Down syndrome confers a 20-fold higher risk of ALL (and a much higher risk of myeloid leukaemia).
-W: 2-fold underestimates.
-W: 5-fold underestimates.
-W: 100-fold approaches the myeloid leukaemia risk, not ALL.
-W: 500-fold is far too high.
+E: Down syndrome carries about a 20-fold higher risk of acute lymphoblastic leukaemia. The myeloid risk is far greater still, roughly 150-fold for megakaryoblastic AML.
+W: 2-fold badly underestimates it. A risk of that order would not make Down syndrome the leading constitutional predisposition to childhood leukaemia.
+W: 5-fold still underestimates the ALL risk, and would not explain why 2 to 3% of all childhood ALL occurs in children with Down syndrome.
+W: 100-fold approaches the myeloid figure rather than the lymphoid one; the megakaryoblastic AML risk is roughly 150-fold.
+W: 500-fold is far too high for either lineage, and exceeds even the myeloid leukaemia excess.
 Q: Which genetic feature is enriched in Down syndrome ALL?
 * P2RY8-CRLF2 fusion with JAK2 mutation
 - ETV6-RUNX1 fusion
 - High hyperdiploidy
 - KMT2A rearrangement
 - NOTCH1 mutation in T-ALL
-E: About a third have JAK2 mutation and CRLF2 overexpression; T-ALL and favourable subtypes are rare.
-W: ETV6–RUNX1 is less common in DS-ALL.
-W: High hyperdiploidy is less common in DS-ALL.
-W: KMT2A rearrangements are rare in DS-ALL.
-W: DS-ALL is almost all B-lineage.
+E: About half of Down syndrome ALL cases carry CRLF2 rearrangement, most often the P2RY8-CRLF2 pseudoautosomal deletion, and roughly a third carry an activating JAK2 mutation. T-ALL and the favourable B-ALL subtypes are both rare.
+W: ETV6-RUNX1 is under-represented in Down syndrome ALL. It is the commonest fusion in non-Down childhood B-ALL at about 25%, and its scarcity here is part of why outcomes are worse.
+W: High hyperdiploidy is also less common in Down syndrome ALL. In other children it accounts for 25 to 30% of B-ALL and carries a favourable prognosis.
+W: KMT2A rearrangement is rare in Down syndrome ALL. It is the dominant lesion of infant ALL, and Down syndrome ALL is itself rare in infancy.
+W: NOTCH1 mutation belongs to T-ALL, which is distinctly uncommon in Down syndrome; over 95% of these leukaemias are B-precursor.
 Q: Which supportive care measure is recommended for children with Down syndrome during ALL induction?
 * Remain hospitalised until marrow recovery
 - Omit all intrathecal therapy
 - Give double-dose methotrexate
 - Avoid antibiotics unless febrile and neutropenic
 - Discharge on day 1
-E: High infection risk: hospitalise through induction, monitor immunoglobulins (IVIG if low), and treat any clinical change with cultures and antibiotics.
-W: IT therapy is still needed.
-W: MTX doses are reduced, not doubled, in DS.
-W: Antibiotic prophylaxis is recommended, not withheld.
-W: Early discharge increases infection deaths.
+E: Children with Down syndrome are kept in hospital through induction until marrow recovery, because treatment-related mortality from infection is the main cause of their excess deaths. Immunoglobulins are monitored with IVIG if low, and any clinical change prompts cultures and antibiotics.
+W: Omitting all intrathecal therapy would leave the central nervous system untreated; intrathecal prophylaxis remains essential, and Down syndrome ALL is not a low-risk CNS group.
+W: Double-dose methotrexate is the opposite of what is needed. Methotrexate doses are reduced in Down syndrome because the extra copy of the reduced folate carrier gene on chromosome 21 increases toxicity.
+W: Withholding antibiotics until fever and neutropenia coincide is too late in this group; prophylaxis is recommended, and infection is the principal killer.
+W: Discharge on day 1 increases infection deaths, which is precisely the problem that prolonged inpatient care is intended to prevent.
 
 
 Q: Which feature is less common in DS-ALL than in non-DS ALL?
@@ -1660,132 +1660,132 @@ Q: Which feature is less common in DS-ALL than in non-DS ALL?
 - JAK2 mutations
 - Age 1–10 years
 - B-precursor phenotype
-E: DS-ALL is almost all B-precursor with fewer favourable lesions and more CRLF2/JAK2 and IKZF1 alterations.
-W: CRLF2 rearrangements are more, not less, common in DS-ALL.
-W: JAK2 mutations are enriched in DS-ALL.
-W: Age distribution is similar to non-DS ALL.
-W: B-precursor phenotype is almost universal in DS-ALL.
+E: Favourable cytogenetics — ETV6-RUNX1 and high hyperdiploidy — and T-cell phenotype are all less common in Down syndrome ALL, which is almost entirely B-precursor with more CRLF2, JAK2 and IKZF1 lesions.
+W: CRLF2 rearrangements are more common, not less, occurring in about half of Down syndrome ALL against roughly 5 to 10% of other childhood B-ALL.
+W: JAK2 mutations are enriched in Down syndrome ALL, affecting about a third, usually alongside CRLF2 rearrangement.
+W: Age 1 to 10 years is the usual range in Down syndrome ALL as in other children; the age distribution is broadly similar, apart from the rarity of infant cases.
+W: B-precursor phenotype is almost universal in Down syndrome ALL, so it is more rather than less common than in other children.
 Q: The main cause of excess mortality in DS-ALL is:
 * Treatment-related mortality, especially infection
 - Relapse alone
 - CNS disease
 - Testicular relapse
 - Secondary malignancy
-E: DS children have higher TRM (sepsis, mucositis, MTX toxicity); they also relapse more often.
-W: Relapse contributes but TRM is the main excess.
-W: CNS disease is not the main cause.
-W: Testicular relapse is not the main cause.
-W: Secondary malignancy is not the main cause.
+E: Treatment-related mortality, chiefly from infection, accounts for most of the excess mortality in Down syndrome ALL, alongside mucositis and methotrexate toxicity. Relapse is also commoner, but toxic death is the larger excess.
+W: Relapse alone does contribute, because favourable genetic subtypes are scarce, but it does not account for most of the difference from other children.
+W: CNS disease is not the main cause. Intrathecal therapy is given as usual and central nervous system relapse is not disproportionately frequent.
+W: Testicular relapse is not the main cause; isolated testicular relapse now accounts for only about 2% of relapses overall.
+W: Secondary malignancy is not the main cause of excess death during or after ALL therapy in Down syndrome.
 Q: Which drug toxicity is notably increased in DS-ALL?
 * Methotrexate (mucositis, myelosuppression)
 - Vincristine neuropathy only
 - Asparaginase allergy
 - Cardiotoxicity from steroids
 - Ototoxicity from cytarabine
-E: Reduced folate-transport handling (chromosome 21 RFC gene) increases MTX sensitivity; HD-MTX doses are often reduced.
-W: Vincristine neuropathy is not specifically increased.
-W: Asparaginase allergy is not specifically increased.
-W: Steroids are not cardiotoxic in this sense.
-W: Cytarabine is not ototoxic.
+E: Methotrexate toxicity — mucositis and myelosuppression — is notably increased, because the reduced folate carrier gene lies on chromosome 21 and the extra copy increases cellular uptake. High-dose methotrexate is therefore often dose-reduced.
+W: Vincristine neuropathy is not specifically increased in Down syndrome; it is predicted instead by CEP72 promoter genotype and by CYP3A5 non-expresser status.
+W: Asparaginase allergy is not specifically increased either; it is linked to HLA-DRB1*07:01 and GRIA1 variants.
+W: Steroids are not cardiotoxic. The cardiac concern in Down syndrome is congenital heart disease before anthracyclines, which is why echocardiography is mandatory.
+W: Cytarabine is not ototoxic. Ototoxicity belongs to the platinum drugs and the aminoglycosides.
 Q: Which management modification is recommended in DS-ALL induction?
 * Avoid anthracyclines where possible and enhance infection prophylaxis
 - Double dexamethasone dose
 - Add cranial RT
 - Mandatory HSCT
 - Omit IT therapy
-E: Reduced-intensity induction (avoiding anthracycline in SR) and antibiotic prophylaxis reduce TRM.
-W: Higher steroid doses increase infection risk.
-W: Cranial RT is not indicated.
-W: HSCT is not mandatory.
-W: IT therapy should not be omitted.
+E: Induction is modified by avoiding anthracyclines where risk allows and by enhancing infection prophylaxis, because treatment-related mortality rather than resistant disease drives the worse outcome.
+W: Doubling the dexamethasone dose would increase infection risk and hyperglycaemia, both already elevated in Down syndrome.
+W: Adding cranial radiotherapy is not indicated; intrathecal therapy controls the central nervous system, and radiotherapy adds late neurocognitive and endocrine damage.
+W: Mandatory transplantation is not part of first-line treatment; outcomes with chemotherapy are good when toxic death is avoided, and transplant mortality in Down syndrome is high.
+W: Omitting intrathecal therapy would expose the child to central nervous system relapse and is never part of the modification.
 Q: Which endocrine issue should be monitored in DS children during ALL treatment?
 * Hyperglycaemia and hypothyroidism
 - Hypercalcaemia only
 - Hyperprolactinaemia
 - Hyperaldosteronism
 - Acromegaly
-E: DS children have higher rates of hypothyroidism and steroid-induced diabetes.
-W: Hypercalcaemia is not a specific DS concern.
-W: Hyperprolactinaemia is not linked.
-W: Hyperaldosteronism is not linked.
-W: Acromegaly is not linked.
+E: Hyperglycaemia and hypothyroidism are both monitored: children with Down syndrome have a high background rate of hypothyroidism, and steroid-induced diabetes is commoner in this group.
+W: Hypercalcaemia is not a specific concern in Down syndrome. It arises with bone metastasis, ATRA therapy or certain lymphomas.
+W: Hyperprolactinaemia is not linked to Down syndrome or to ALL therapy; it follows pituitary disease or dopamine antagonist drugs.
+W: Hyperaldosteronism is not linked to Down syndrome or to leukaemia treatment.
+W: Acromegaly is not linked; it results from a growth-hormone-secreting pituitary adenoma.
 Q: DS-ALL outcome compared with non-DS ALL is:
 * Inferior (EFS about 10–15% lower)
 - Superior
 - Identical in all studies
 - Uniformly fatal
 - Better only for T-ALL
-E: DS-ALL has more relapse and TRM.
-W: DS-ALL outcomes are worse, not better.
-W: Studies consistently show inferior outcome.
-W: Most DS-ALL patients are cured.
-W: T-ALL is rare in DS.
+E: Down syndrome ALL has an inferior outcome, with event-free survival about 10 to 15% lower than in other children, from both more relapse and more treatment-related mortality.
+W: Superior is the opposite of what every series shows; the gap persists even in modern protocols with reduced-intensity blocks.
+W: Identical in all studies is not the case; the inferior outcome is a consistent finding across COG, BFM and international registries.
+W: Uniformly fatal is far too pessimistic. Most children with Down syndrome ALL are cured, which is why toxicity reduction rather than intensification is the strategy.
+W: Better only for T-ALL cannot apply, because T-ALL is rare in Down syndrome; over 95% of cases are B-precursor.
 Q: Myeloid leukaemia of DS is distinct from DS-ALL because:
 * It is highly chemosensitive (GATA1 mutation) and treated with reduced intensity
 - It needs HSCT in CR1
 - It occurs only after age 10
 - It is CD10-positive
 - It never relapses
-E: ML-DS (age <4, megakaryoblastic, GATA1s) has excellent outcomes with reduced therapy.
-W: ML-DS does not need HSCT in CR1.
-W: ML-DS occurs under age 4.
-W: ML-DS blasts are megakaryoblastic, not CD10-positive.
-W: Relapse occurs and is very hard to salvage.
+E: Myeloid leukaemia of Down syndrome is highly chemosensitive because of the truncating GATA1 mutation and the associated drug handling, so it is treated with reduced intensity and has an excellent outcome.
+W: Transplantation in first remission is not needed; the disease responds so well to reduced-intensity chemotherapy that transplant would add unjustified mortality.
+W: Occurring only after age 10 is wrong; myeloid leukaemia of Down syndrome occurs under 4 years, usually preceded by months of myelodysplasia.
+W: CD10 positivity belongs to common B-ALL. These blasts are megakaryoblastic, expressing CD41, CD42b and CD61.
+W: Never relapsing is untrue; relapse does occur in a small minority and is very difficult to salvage, which is the one hard problem in this otherwise favourable disease.
 Q: Which cardiac consideration applies to DS-ALL treatment?
 * Screen for congenital heart disease before anthracyclines
 - Anthracyclines are contraindicated in all DS patients
 - DS increases arrhythmia from vincristine
 - No cardiac evaluation needed
 - Avoid steroids due to heart disease
-E: Echocardiography is mandatory; about 40–50% of DS children have congenital heart disease.
-W: Anthracyclines can be used with care.
-W: Vincristine arrhythmia is not a DS issue.
-W: Echo is required.
-W: Steroids are not avoided because of heart disease.
+E: Congenital heart disease affects about 40 to 50% of children with Down syndrome, so echocardiography before anthracyclines is mandatory and influences whether they are given at all.
+W: Anthracyclines are not contraindicated in every patient with Down syndrome; they are used with care after cardiac assessment, and avoided preferentially in standard-risk disease.
+W: Vincristine does not cause arrhythmia, in Down syndrome or otherwise; its dose-limiting toxicity is peripheral and autonomic neuropathy.
+W: No cardiac evaluation is unsafe given the background rate of structural heart disease; echocardiography is required before anthracycline exposure.
+W: Avoiding steroids because of heart disease is not a recognised modification; steroids are reduced or watched because of infection and hyperglycaemia risk.
 Q: Which age-related consideration applies to DS-ALL?
 * DS-ALL is rare in infancy, unlike ML-DS
 - DS-ALL occurs mostly in infants
 - DS-ALL occurs only over 15
 - DS-ALL is equally common in infancy
 - DS children never develop ALL before 5
-E: Age distribution resembles non-DS ALL; infant DS-ALL is very rare.
-W: DS-ALL is not mainly an infant disease.
-W: DS-ALL occurs at all ages, mostly in childhood.
-W: Infant DS-ALL is rare, unlike TAM/ML-DS.
-W: DS-ALL can occur before age 5.
+E: Down syndrome ALL is rare in infancy, unlike transient abnormal myelopoiesis and myeloid leukaemia of Down syndrome, which are diseases of the newborn and the first 4 years. The ALL age distribution otherwise resembles that of other children.
+W: Occurring mostly in infants describes the myeloid, not the lymphoid, disease of Down syndrome.
+W: Occurring only over 15 is wrong; most cases fall in the usual 1 to 10-year childhood peak.
+W: Being equally common in infancy is incorrect; infant Down syndrome ALL is distinctly rare while transient abnormal myelopoiesis affects about 10% of these neonates.
+W: Never developing ALL before 5 is untrue; many cases occur within the usual childhood peak between 2 and 5 years.
 Q: In DS-ALL, standard-risk outcome improvement efforts focus on:
 * Reducing toxicity (e.g. leucovorin rescue enhancement, anthracycline-sparing) rather than intensification
 - Intensifying induction with four drugs
 - Adding cranial RT
 - Using HSCT in CR1
 - Avoiding maintenance therapy
-E: TRM-driven deaths mean de-intensification and supportive care matter most.
-W: Intensification increases TRM in DS.
-W: Cranial RT is not the strategy.
-W: HSCT is not standard in CR1.
-W: Maintenance is still given.
+E: Efforts in standard-risk Down syndrome ALL focus on reducing toxicity — enhanced leucovorin rescue, anthracycline sparing, better infection prophylaxis — because treatment-related death, not resistant leukaemia, drives the excess mortality.
+W: Intensifying induction with four drugs increases treatment-related mortality in this group, which is exactly the problem to be solved.
+W: Adding cranial radiotherapy is not the strategy; it adds late neurocognitive and endocrine toxicity without addressing toxic death.
+W: Transplantation in first remission is not standard, and carries high transplant-related mortality in Down syndrome.
+W: Avoiding maintenance would increase relapse; maintenance is still given, with careful attention to mercaptopurine and methotrexate tolerance.
 Q: Which mutation is frequently co-occurring with CRLF2 rearrangement in DS-ALL?
 * JAK2 activating mutation (e.g. R683)
 - FLT3-ITD
 - NPM1
 - KIT
 - IDH1
-E: CRLF2/JAK2 activation suggests potential for JAK inhibitors.
-W: FLT3-ITD is an AML lesion.
-W: NPM1 is an AML lesion.
-W: KIT is linked to CBF AML.
-W: IDH1 is an adult AML/glioma lesion.
+E: An activating JAK2 mutation, typically at R683, co-occurs with CRLF2 rearrangement in about half of CRLF2-positive Down syndrome ALL. Together they give constitutive JAK-STAT signalling and make JAK inhibition a rational approach.
+W: FLT3-ITD is an acute myeloid leukaemia lesion, an in-frame duplication in the juxtamembrane domain whose allelic ratio determines risk.
+W: NPM1 mutation is also an AML lesion, a four-base insertion in exon 12 that displaces nucleophosmin into the cytoplasm.
+W: KIT mutation accompanies the core binding factor AMLs, t(8;21) and inv(16), where it worsens the otherwise favourable prognosis.
+W: IDH1 mutation occurs in adult AML and in glioma, producing the oncometabolite 2-hydroxyglutarate; it is not a paediatric ALL lesion.
 Q: DS children with ALL have what risk of relapse relative to non-DS children?
 * Higher
 - Lower
 - Equal
 - Zero
 - Only late relapse
-E: Relapse risk is higher, partly due to fewer favourable genetic subtypes.
-W: Relapse risk is higher, not lower.
-W: It is not equal.
-W: Relapses occur.
-W: Relapses are not only late.
+E: Relapse risk is higher in Down syndrome ALL than in other children, largely because the favourable genetic subtypes are under-represented and CRLF2, JAK2 and IKZF1 lesions are over-represented.
+W: Lower is the opposite of the observed pattern and would not fit the 10 to 15% lower event-free survival.
+W: Equal is not what the data show; relapse is consistently more frequent, and adds to the excess treatment-related mortality.
+W: Zero is clearly wrong; relapse is one of the two reasons outcomes are worse.
+W: Only late relapse is not the pattern; relapses occur across the usual time distribution, early as well as late.
 
 @T all-pgx | Acute lymphoblastic leukemia | Pharmacogenomics of thiopurines (TPMT and NUDT15) | easy | Lanzkowsky ch. 18
 R: Thiopurine methyltransferase (TPMT) inactivates 6-mercaptopurine; ~10% of the population carries at least one variant allele, causing high levels of active thioguanine nucleotides and myelotoxicity. NUDT15 polymorphisms (common in East Asian and Hispanic populations) likewise cause thiopurine intolerance. Homozygous-deficient patients need marked 6-MP dose reduction; many protocols screen upfront.
@@ -1799,22 +1799,22 @@ Q: Approximately what proportion of the population carries at least one variant 
 - 1%
 - 25%
 - 50%
-E: About 10% are heterozygous; ~1 in 300 is homozygous deficient.
-W: 0.3% is the frequency of homozygous deficiency (1 in 300).
-W: 1% underestimates heterozygosity.
-W: 25% overestimates.
-W: 50% overestimates.
+E: About 10% of the population carries at least one variant TPMT allele and is an intermediate metaboliser; roughly 1 in 300 is homozygous deficient and needs about a tenth of the standard mercaptopurine dose.
+W: 0.3% is the frequency of homozygous deficiency, 1 in 300, not of carrying a single variant allele.
+W: 1% greatly underestimates heterozygosity, which is about one person in ten.
+W: 25% overestimates it; a quarter of the population does not require dose reduction.
+W: 50% is far too high and would make reduced dosing the norm rather than the exception.
 Q: A child on maintenance has profound myelosuppression on standard 6-MP doses. Polymorphisms in which genes should be tested?
 * TPMT and NUDT15
 - CYP3A4 and CYP2D6
 - DPYD and UGT1A1
 - G6PD and SLCO1B1
 - ABCB1 and MTHFR
-E: TPMT and NUDT15 variants impair 6-MP detoxification; homozygotes need large dose reductions.
-W: CYP3A4/CYP2D6 do not metabolise 6-MP.
-W: DPYD and UGT1A1 affect 5-FU and irinotecan.
-W: G6PD affects rasburicase; SLCO1B1 affects methotrexate.
-W: ABCB1 and MTHFR are not the thiopurine genes.
+E: TPMT and NUDT15 are the genes to test. Variants in either impair mercaptopurine handling and cause profound myelosuppression at standard doses; homozygotes need very large reductions.
+W: CYP3A4 and CYP2D6 do not metabolise mercaptopurine. CYP3A5 is relevant to vincristine clearance, and CYP2D6 to codeine and tamoxifen.
+W: DPYD affects fluoropyrimidines such as 5-fluorouracil and capecitabine, and UGT1A1 affects irinotecan — neither is a thiopurine gene.
+W: G6PD deficiency matters before rasburicase, where it causes haemolysis and methaemoglobinaemia; SLCO1B1 variants affect methotrexate clearance.
+W: ABCB1 and MTHFR have been studied in chemotherapy pharmacogenetics but are not the genes behind thiopurine myelosuppression.
 
 
 Q: TPMT inactivates 6-mercaptopurine by:
@@ -1823,143 +1823,143 @@ Q: TPMT inactivates 6-mercaptopurine by:
 - Acetylation
 - Hydroxylation via CYP2D6
 - Sulfation
-E: TPMT methylates thiopurines to inactive methylmercaptopurine, competing with HPRT activation to thioguanine nucleotides (6-TGN).
-W: Glucuronidation is not the TPMT reaction.
-W: Acetylation is NAT2 (e.g. isoniazid).
-W: CYP2D6 hydroxylation does not inactivate 6-MP.
-W: Sulfation is not the TPMT reaction.
+E: TPMT inactivates mercaptopurine by S-methylation to methylmercaptopurine, a reaction that competes with HPRT-mediated activation to the cytotoxic thioguanine nucleotides.
+W: Glucuronidation is the UGT reaction, relevant to irinotecan's active metabolite SN-38 and to bilirubin conjugation, not to thiopurines.
+W: Acetylation is the NAT2 reaction, which determines slow and fast acetylator status for isoniazid, hydralazine and sulfonamides.
+W: Hydroxylation via CYP2D6 is not how mercaptopurine is cleared; the competing non-TPMT route is oxidation by xanthine oxidase, which is why allopurinol interacts.
+W: Sulfation is a phase II conjugation reaction for other substrates and plays no part in thiopurine inactivation.
 Q: A child homozygous for non-functional TPMT alleles should receive:
 * About 10% of the standard 6-MP dose (or thrice weekly)
 - Double the standard dose
 - The standard dose
 - No 6-MP at all ever
 - 50% of the dose
-E: Homozygous-deficient patients (~1 in 300) develop life-threatening myelosuppression on standard doses.
-W: Doubling would be lethal.
-W: The standard dose causes life-threatening myelosuppression.
-W: Thiopurines can be given at greatly reduced doses.
-W: 50% is the heterozygote range, too much for homozygotes.
+E: A homozygous TPMT-deficient child, about 1 in 300 of the population, should receive roughly 10% of the standard mercaptopurine dose, or the same reduced dose three times weekly, because standard dosing causes life-threatening myelosuppression.
+W: Double the standard dose would be lethal in a patient who cannot inactivate the drug at all.
+W: The standard dose is precisely what causes prolonged, profound and sometimes fatal marrow aplasia in these children.
+W: No thiopurine ever is unnecessarily restrictive; the drug can be given safely at greatly reduced dose with close blood count monitoring.
+W: 50% of the dose is the heterozygote range and is far too much for a homozygous deficient patient.
 Q: TPMT heterozygotes (about 10% of Caucasians) typically need:
 * A starting dose reduction of about 30–50%, then titration
 - Double dosing
 - No change
 - Avoidance of all thiopurines
 - Switching to 6-thioguanine
-E: CPIC guidelines recommend reduced starting doses in intermediate metabolisers.
-W: Doubling would cause myelotoxicity.
-W: No change risks toxicity in some heterozygotes.
-W: Thiopurines are still given.
-W: 6-TG is also TPMT-dependent.
+E: TPMT heterozygotes, about 10% of Caucasians, start at roughly 30 to 50% of the standard dose and are then titrated on blood counts, as recommended by CPIC for intermediate metabolisers.
+W: Double dosing would cause severe myelotoxicity in someone with half-normal inactivating capacity.
+W: No change risks significant toxicity in a proportion of heterozygotes, which is why a reduced starting dose is advised.
+W: Avoiding all thiopurines is unnecessary; most heterozygotes tolerate maintenance well once the dose is adjusted.
+W: Switching to thioguanine does not help, because thioguanine is also a TPMT substrate; it also carries a higher risk of sinusoidal obstruction syndrome.
 Q: NUDT15 variants are particularly common in:
 * East Asian and Hispanic populations
 - Northern Europeans only
 - Sub-Saharan Africans only
 - Ashkenazi Jews only
 - They are absent in all populations
-E: NUDT15 dephosphorylates active thioguanine triphosphate; variants cause thiopurine intolerance.
-W: NUDT15 variants are rare in Northern Europeans.
-W: They are not specific to Sub-Saharan Africans.
-W: They are not specific to Ashkenazi Jews.
-W: They are common in East Asians and Hispanics.
+E: NUDT15 variants are particularly common in East Asian and Hispanic populations. The enzyme dephosphorylates the active thioguanine triphosphate, so loss of function causes severe thiopurine intolerance even when TPMT is normal.
+W: Northern Europeans rarely carry NUDT15 variants; in that population TPMT genotyping captures most of the risk.
+W: Sub-Saharan African populations are not where NUDT15 variants concentrate; the TPMT*3C allele is the relevant variant there.
+W: Ashkenazi Jewish populations are not specifically affected; NUDT15 deficiency is not among the founder variants described in that group.
+W: Being absent in all populations is clearly wrong, since NUDT15 testing is now recommended alongside TPMT precisely because the variants are common in some groups.
 Q: The most common non-functional TPMT allele in Caucasians is:
 * TPMT*3A
 - TPMT*3C
 - TPMT*2
 - TPMT*1
 - NUDT15*3
-E: *3A predominates in Caucasians; *3C in East Asian and African populations.
-W: TPMT*3C predominates in East Asians and Africans.
-W: TPMT*2 is rare.
-W: TPMT*1 is the wild-type allele.
-W: NUDT15*3 is not a TPMT allele.
+E: TPMT*3A is the commonest non-functional allele in Caucasians, carrying two missense changes on the same haplotype. TPMT*3C predominates in East Asian and African populations.
+W: TPMT*3C is the dominant variant allele in East Asian and African populations, not in Caucasians.
+W: TPMT*2 is rare in every population studied and accounts for only a small share of deficiency.
+W: TPMT*1 is the wild-type, fully functional allele, so it cannot be a cause of deficiency.
+W: NUDT15*3 is a variant of a different gene entirely; it causes thiopurine intolerance through failure to dephosphorylate thioguanine triphosphate.
 Q: High TPMT activity ("shunters") on 6-MP may lead to:
 * High methylmercaptopurine levels with hepatotoxicity and low 6-TGN
 - High 6-TGN and severe myelosuppression
 - No metabolite effect
 - Cardiotoxicity
 - Ototoxicity
-E: Allopurinol co-therapy with dose-reduced 6-MP redirects metabolism toward 6-TGN.
-W: High 6-TGN with myelosuppression occurs with low TPMT activity.
-W: Shunting does change metabolites.
-W: Cardiotoxicity is not a thiopurine effect.
-W: Ototoxicity is not a thiopurine effect.
+E: Patients with high TPMT activity shunt mercaptopurine towards methylmercaptopurine, giving hepatotoxicity with low and therapeutically inadequate thioguanine nucleotide levels. Adding allopurinol with a reduced mercaptopurine dose redirects metabolism back towards thioguanine nucleotides.
+W: High thioguanine nucleotides with severe myelosuppression is the picture of low TPMT activity, the opposite metabolic problem.
+W: No metabolite effect is incorrect; the whole point of the shunting phenotype is a measurably skewed metabolite ratio.
+W: Cardiotoxicity is not a thiopurine effect; it belongs to the anthracyclines and to high-dose cyclophosphamide.
+W: Ototoxicity is not a thiopurine effect either; it follows platinum drugs and aminoglycosides.
 Q: Which test is preferred before starting thiopurines?
 * TPMT and NUDT15 genotyping (or TPMT phenotype if not recently transfused)
 - Serum IgG level
 - HLA typing
 - G6PD level
 - Thrombophilia screen
-E: Transfusion invalidates phenotype testing for ~3 months.
-W: IgG levels do not predict thiopurine toxicity.
-W: HLA typing predicts other drug reactions, not thiopurine toxicity.
-W: G6PD is checked before rasburicase.
-W: A thrombophilia screen is not needed for thiopurines.
+E: TPMT and NUDT15 genotyping is preferred before starting thiopurines, or TPMT phenotype if the patient has not been transfused recently — transfused red cells carry donor enzyme and invalidate phenotyping for about 3 months.
+W: Serum IgG does not predict thiopurine toxicity; it is monitored for other reasons, such as after rituximab or CAR-T therapy.
+W: HLA typing predicts other drug reactions — abacavir hypersensitivity with HLA-B*57:01, carbamazepine reactions with HLA-B*15:02 — not thiopurine myelosuppression.
+W: G6PD level is checked before rasburicase, which causes haemolysis and methaemoglobinaemia in deficiency.
+W: A thrombophilia screen has no bearing on thiopurine dosing; it is considered around asparaginase and central venous lines.
 Q: Allopurinol interacts with 6-MP because:
 * It inhibits xanthine oxidase, raising 6-MP levels, so 6-MP must be reduced to 25–33%
 - It induces TPMT
 - It reduces 6-MP absorption
 - It has no interaction
 - It increases renal excretion of 6-MP
-E: Xanthine oxidase metabolises 6-MP; oral 6-TG is not affected.
-W: Allopurinol does not induce TPMT.
-W: It does not reduce absorption.
-W: There is an important interaction.
-W: It does not increase 6-MP excretion.
+E: Allopurinol inhibits xanthine oxidase, one of the two routes that clear mercaptopurine, so levels rise sharply and the dose must be cut to 25 to 33%. Oral thioguanine is not affected, because it does not depend on xanthine oxidase.
+W: Inducing TPMT is not the mechanism; allopurinol acts on the oxidative route, and the paradoxical benefit in shunters comes from redirecting metabolism, not from changing TPMT.
+W: Reducing absorption is not the interaction; the problem is impaired clearance after absorption.
+W: Having no interaction is wrong, and a dangerous assumption: full-dose mercaptopurine with allopurinol produces severe myelosuppression.
+W: Increasing renal excretion is the opposite of the effect; the drug is cleared more slowly, not faster.
 Q: Which germline variant affects methotrexate clearance and toxicity in ALL?
 * SLCO1B1 polymorphisms
 - TPMT*3A
 - CYP3A5*3
 - UGT1A1*28
 - DPYD*2A
-E: SLCO1B1 (OATP1B1) variants alter MTX clearance and GI toxicity.
-W: TPMT affects thiopurines.
-W: CYP3A5 affects vincristine.
-W: UGT1A1 affects irinotecan.
-W: DPYD affects fluoropyrimidines.
+E: SLCO1B1 polymorphisms alter the OATP1B1 transporter that handles methotrexate, changing clearance and the risk of gastrointestinal toxicity and delayed elimination.
+W: TPMT*3A affects thiopurine inactivation through S-methylation, not methotrexate transport.
+W: CYP3A5*3 is the non-expresser allele affecting vincristine clearance, and predicts more neuropathy.
+W: UGT1A1*28 reduces glucuronidation of SN-38 and increases irinotecan toxicity, giving diarrhoea and neutropenia.
+W: DPYD*2A impairs dihydropyrimidine dehydrogenase and causes severe fluoropyrimidine toxicity.
 Q: CYP3A5 non-expressers on vincristine have:
 * Increased neurotoxicity
 - Reduced neurotoxicity
 - Increased cardiotoxicity
 - No effect
 - Increased hepatotoxicity
-E: CYP3A5 expressers (more common in African ancestry) clear vincristine faster and have less neuropathy.
-W: CYP3A5 expressers have less neuropathy; non-expressers have more.
-W: Vincristine is not cardiotoxic.
-W: The effect is clinically relevant.
-W: Hepatotoxicity is not the issue.
+E: CYP3A5 non-expressers clear vincristine more slowly and have increased neurotoxicity. Expressers, who are more common in people of African ancestry, metabolise it faster and have less neuropathy.
+W: Reduced neurotoxicity describes the expresser, not the non-expresser, phenotype; the direction is reversed.
+W: Increased cardiotoxicity is not a vincristine problem; the vinca alkaloids spare the heart, unlike the anthracyclines.
+W: No effect understates a difference that is clinically relevant enough to help explain population differences in vincristine neuropathy.
+W: Hepatotoxicity is not the issue; vincristine is cleared hepatically but its dose-limiting toxicity is neurological.
 Q: Which germline variant predicts vincristine neuropathy?
 * CEP72 promoter polymorphism
 - TPMT*3C
 - NUDT15
 - ARID5B
 - GATA3
-E: Homozygous CEP72 risk alleles increase vincristine-induced neuropathy.
-W: TPMT*3C affects thiopurines.
-W: NUDT15 affects thiopurines.
-W: ARID5B affects ALL susceptibility.
-W: GATA3 affects ALL risk and Ph-like ALL.
+E: A promoter polymorphism in CEP72 predicts vincristine-induced neuropathy; children homozygous for the risk allele have more frequent and more severe neuropathy.
+W: TPMT*3C affects thiopurine inactivation, not tubulin biology or vincristine handling.
+W: NUDT15 variants also affect thiopurines, causing myelosuppression through failure to dephosphorylate thioguanine triphosphate.
+W: ARID5B variants affect susceptibility to developing ALL and are associated with hyperdiploid disease, not with vincristine toxicity.
+W: GATA3 variants affect ALL risk and are linked to Ph-like disease and relapse, again not to neuropathy.
 Q: Germline ARID5B and GATA3 variants are associated with:
 * ALL susceptibility and relapse risk (GATA3 with Ph-like ALL)
 - Asparaginase allergy
 - Anthracycline cardiotoxicity
 - Thiopurine intolerance
 - Hearing loss
-E: GWAS link ARID5B, IKZF1, CEBPE, CDKN2A and GATA3 variants to ALL risk; GATA3 also links to Ph-like ALL and relapse.
-W: Asparaginase allergy is linked to HLA-DRB1*07:01.
-W: Anthracycline cardiotoxicity is linked to other variants (e.g. CBR3, RARG).
-W: Thiopurine intolerance is TPMT/NUDT15.
-W: Hearing loss is linked to TPMT/COMT/ACYP2 with cisplatin.
+E: Germline ARID5B and GATA3 variants affect susceptibility to ALL and the risk of relapse, with GATA3 particularly linked to Ph-like disease. Genome-wide studies implicate ARID5B, IKZF1, CEBPE, CDKN2A and GATA3.
+W: Asparaginase allergy is linked to HLA-DRB1*07:01 and GRIA1 variants, which affect antibody formation against the E. coli enzyme.
+W: Anthracycline cardiotoxicity has been linked to other variants, including CBR3 and RARG, which alter anthracycline metabolism.
+W: Thiopurine intolerance is governed by TPMT and NUDT15, through impaired inactivation and dephosphorylation respectively.
+W: Cisplatin hearing loss has been linked to TPMT, COMT and ACYP2 variants, a separate pharmacogenetic story.
 Q: Which variants are associated with asparaginase hypersensitivity?
 * HLA-DRB1*07:01 and GRIA1 variants
 - TPMT*2
 - CYP2D6
 - G6PD
 - MTHFR only
-E: HLA-DRB1*07:01 increases antibody formation against E. coli asparaginase.
-W: TPMT*2 affects thiopurines.
-W: CYP2D6 affects codeine and others.
-W: G6PD affects rasburicase.
-W: MTHFR is not linked to asparaginase allergy.
+E: HLA-DRB1*07:01 and GRIA1 variants are associated with asparaginase hypersensitivity; the HLA allele increases the formation of antibodies against E. coli asparaginase.
+W: TPMT*2 is a rare non-functional thiopurine allele and has no bearing on asparaginase reactions.
+W: CYP2D6 variation affects codeine activation and tamoxifen, not asparaginase immunogenicity.
+W: G6PD deficiency matters before rasburicase, where it causes haemolysis, not before asparaginase.
+W: MTHFR variants have been studied in methotrexate toxicity with inconsistent results and are not linked to asparaginase allergy.
 
 @T all-relapse | Acute lymphoblastic leukemia | Relapsed ALL, CNS and testicular relapse | easy | Lanzkowsky ch. 18
 R: Relapse sites: marrow (>25% blasts), CNS, testis, combined. Time to relapse and MRD after reinduction are key: relapses <18 months from diagnosis have the most MRD positivity and the worst outcome. UK ALL R3 (mitoxantrone-based reinduction) was superior; COG uses a 3-block reinduction. CNS relapse: 3–8%; risk factors T phenotype, high WBC, CSF blasts at diagnosis, unfavourable genetics; often has submicroscopic marrow disease, so systemic reinduction is mandatory — IT therapy alone fails. Late CNS relapse (CR1 ≥18 months): intensive chemo then cranial RT 18 Gy (4-y EFS 78%); early (<18 months): 24 Gy cranial + 15 Gy spinal or HSCT (EFS 52%). Isolated testicular relapse ~2%; bilateral testicular RT may be avoided if local CR after reinduction.
@@ -1978,66 +1978,66 @@ Q: Which reinduction regimen, tested in the UK ALL R3 trial, proved superior for
 - Clofarabine-based reinduction
 - Blinatumomab alone
 - Imatinib-based reinduction
-E: Mitoxantrone was superior to idarubicin in ALL R3.
-W: Idarubicin was the comparator and was inferior.
-W: Clofarabine was not tested in ALL R3.
-W: Blinatumomab alone was not in ALL R3.
-W: Imatinib was not the intervention.
+E: Mitoxantrone-based reinduction proved superior in the UK ALL R3 trial, improving progression-free and overall survival enough that the idarubicin arm was closed early.
+W: Idarubicin-based reinduction was the comparator arm and performed worse, which is what the trial established.
+W: Clofarabine was not the intervention in ALL R3; it has been studied in other relapse regimens.
+W: Blinatumomab alone was not part of ALL R3; its relapse role was established later, in AALL1331 and in European trials.
+W: Imatinib was not the intervention; tyrosine kinase inhibitors are relevant only to Philadelphia-positive disease, a small subset.
 Q: Why is intrathecal chemotherapy alone inadequate for isolated CNS relapse?
 * Submicroscopic marrow disease is common, and marrow relapse follows in >50% without systemic therapy
 - IT drugs do not reach the brain
 - CNS relapse always responds to radiotherapy alone
 - IT chemotherapy is too toxic
 - CNS relapse is always combined with testicular relapse
-E: Systemic reinduction (dexamethasone, asparaginase, HDMTX, high-dose cytarabine) is essential.
-W: IT drugs do reach the CSF.
-W: RT alone does not prevent marrow relapse.
-W: Toxicity is not the reason.
-W: CNS relapse is not always combined with testicular relapse.
+E: Intrathecal chemotherapy alone is inadequate because submicroscopic marrow disease is almost always present, and more than half go on to marrow relapse without systemic treatment. Full systemic reinduction with dexamethasone, asparaginase, high-dose methotrexate and high-dose cytarabine is essential.
+W: Intrathecal drugs do reach the cerebrospinal fluid; the limitation is that they do not treat the marrow.
+W: Radiotherapy alone does not prevent marrow relapse either, for the same reason: it is a local treatment for an occultly systemic disease.
+W: Toxicity is not the reason intrathecal therapy is insufficient; it is well tolerated and remains part of treatment.
+W: CNS relapse is frequently isolated rather than combined with testicular relapse, so that cannot be the explanation.
 Q: For an isolated CNS relapse occurring 24 months after diagnosis in a child not previously irradiated, the radiotherapy recommended in the POG protocol is:
 * Cranial 18 Gy only, after intensive chemotherapy
 - Craniospinal 24/15 Gy at diagnosis of relapse
 - No radiotherapy
 - Whole-body irradiation
 - Spinal irradiation only
-E: For CR1 ≥18 months: delayed cranial 18 Gy; for CR1 <18 months: 24 Gy cranial + 15 Gy spinal.
-W: Craniospinal RT was used historically; POG gave cranial 18 Gy after chemotherapy.
-W: RT is still recommended in this setting.
-W: TBI is for HSCT conditioning.
-W: Spinal RT alone is not the recommendation.
+E: For an isolated central nervous system relapse after a first remission of at least 18 months in a child not previously irradiated, the POG approach gives intensive chemotherapy first and then delayed cranial irradiation to 18 Gy. With first remission under 18 months, 24 Gy cranial plus 15 Gy spinal is used.
+W: Craniospinal 24/15 Gy given at the time of relapse was the historical approach and is reserved for the shorter-remission group; delaying radiotherapy allows systemic chemotherapy to work first.
+W: No radiotherapy at all would leave the sanctuary site under-treated; irradiation remains part of the plan in this setting.
+W: Whole-body irradiation is a transplant conditioning regimen, not a treatment for isolated central nervous system relapse.
+W: Spinal irradiation alone would miss the cranial compartment, which is the principal site of disease.
 Q: What is the 4-year EFS after isolated CNS relapse when first remission lasted at least 18 months?
 * About 78%
 - About 20%
 - About 40%
 - About 52%
 - About 95%
-E: Overall 70%; 78% if CR1 ≥18 months and 52% if CR1 <18 months.
-W: 20% underestimates late CNS relapse outcomes.
-W: 40% fits early CNS relapse rather than late.
-W: 52% is the figure for shorter first remission.
-W: 95% overstates.
+E: Four-year event-free survival after isolated central nervous system relapse is about 78% when the first remission lasted at least 18 months, against 52% when it was shorter; the overall figure is around 70%.
+W: About 20% is far too pessimistic for late isolated central nervous system relapse, which is among the more salvageable relapse patterns.
+W: About 40% is closer to the outcome of early marrow relapse than to late isolated central nervous system relapse.
+W: About 52% is the figure for a first remission shorter than 18 months, not for the longer-remission group.
+W: About 95% overstates it; this is the first-remission cure rate for newly diagnosed ALL, not post-relapse survival.
 Q: Which is a risk factor for CNS relapse in ALL?
 * T-cell immunophenotype
 - Female sex
 - Age 2–5 years
 - ETV6-RUNX1 fusion
 - Low WBC at diagnosis
-E: T phenotype, high WBC, CSF blasts at diagnosis and unfavourable genetics predict CNS relapse.
-W: Female sex is not a risk factor.
-W: Age 2–5 years is favourable.
-W: ETV6–RUNX1 is favourable.
-W: High, not low, WBC is a risk factor.
+E: T-cell immunophenotype is a recognised risk factor for central nervous system relapse, alongside high white cell count, blasts in the cerebrospinal fluid at diagnosis and unfavourable genetics.
+W: Female sex is not a risk factor for central nervous system relapse; male sex carries the testicular relapse risk instead.
+W: Age 2 to 5 years is a favourable feature in ALL generally and does not increase central nervous system relapse.
+W: ETV6-RUNX1 is the most favourable genetic subtype, associated with a low overall relapse rate.
+W: A low white cell count at diagnosis is favourable; it is hyperleukocytosis that predicts central nervous system relapse.
 Q: Isolated testicular relapse now accounts for approximately what percentage of relapses?
 * About 2%
 - About 15%
 - About 30%
 - About 50%
 - None
-E: Improved frontline therapy has reduced it to ~2%; testicular RT may be avoided if local CR is achieved.
-W: 15% reflects the era before modern systemic therapy.
-W: 30% overestimates.
-W: 50% overestimates.
-W: Testicular relapse still occurs occasionally.
+E: Isolated testicular relapse now accounts for only about 2% of relapses, having fallen as frontline systemic therapy improved. Testicular radiotherapy may be avoided if local complete response is achieved.
+W: About 15% reflects the era before modern systemic therapy, when the testis was a genuine pharmacological sanctuary.
+W: About 30% overestimates it by more than tenfold against contemporary data.
+W: About 50% would make testicular relapse the dominant pattern, which it has not been for decades.
+W: None is wrong; isolated testicular relapse still occurs occasionally and must be looked for on examination.
 
 
 Q: Approximately what proportion of children with ALL relapse?
@@ -2046,99 +2046,99 @@ Q: Approximately what proportion of children with ALL relapse?
 - About 1%
 - About 35%
 - About 70%
-E: Despite >90% cure, relapsed ALL remains a leading cause of childhood cancer death because ALL is so common.
-W: 50% overestimates current relapse rates.
-W: 1% underestimates.
-W: 35% overestimates.
-W: 70% overestimates.
+E: About 10 to 15% of children with ALL relapse. Because ALL is so common, relapsed ALL remains one of the leading causes of cancer death in childhood even though over 90% are cured.
+W: About 50% greatly overestimates the current relapse rate and belongs to the 1970s.
+W: About 1% underestimates it; if relapse were that rare, relapsed ALL would not be a major cause of childhood cancer death.
+W: About 35% overestimates it; that figure fits particular high-risk subgroups rather than ALL as a whole.
+W: About 70% is far too high and is incompatible with overall cure rates above 90%.
 Q: The single most important prognostic factor in first-relapse ALL is:
 * Time from diagnosis to relapse (early vs late)
 - Patient sex
 - Blood group
 - Initial haemoglobin
 - Height
-E: Site (isolated extramedullary better), immunophenotype (T worse) and MRD after reinduction are also important.
-W: Sex is not the main relapse prognostic factor.
-W: Blood group is irrelevant.
-W: Haemoglobin is irrelevant.
-W: Height is irrelevant.
+E: Time from diagnosis to relapse is the single most important prognostic factor: late relapses do far better than early ones. Site (isolated extramedullary better than marrow), T-cell phenotype and measurable residual disease after reinduction also matter.
+W: Patient sex is not the main factor, though boys have the additional risk of testicular relapse.
+W: Blood group has no prognostic value in leukaemia.
+W: Initial haemoglobin is not prognostic at relapse; it reflects the degree of marrow replacement at presentation.
+W: Height is not a prognostic factor; body surface area affects dosing but not outcome.
 Q: In COG definitions, a "late" bone marrow relapse occurs:
 * ≥36 months from diagnosis
 - Within 6 months of diagnosis
 - Within 18 months
 - During induction
 - Only after therapy ends
-E: Early relapse is <36 months; very early <18 months. Late marrow relapse has better salvage (~50–60%).
-W: Relapse within 6 months is very early.
-W: Within 18 months is very early relapse in COG terms.
-W: Relapse during induction is induction failure/refractory disease.
-W: Late is defined from diagnosis, not end of therapy.
+E: In COG definitions a late marrow relapse occurs at least 36 months from diagnosis. Early relapse is under 36 months and very early under 18 months; late marrow relapse is salvageable in roughly 50 to 60%.
+W: Within 6 months of diagnosis is very early relapse, the group with the worst outcome and a clear indication for transplantation.
+W: Within 18 months is also very early in COG terms, well short of the late threshold.
+W: Relapse during induction is not relapse at all but induction failure, a separate and adverse category.
+W: Defining late relapse from the end of therapy rather than from diagnosis is the common misreading; the clock starts at diagnosis.
 Q: Testicular relapse management includes:
 * Systemic reinduction plus local therapy (orchiectomy or testicular RT, 24 Gy) if biopsy-proven residual disease
 - Testicular RT alone
 - Observation
 - Orchiectomy alone without chemotherapy
 - Topical therapy
-E: Systemic relapse risk is high, so full systemic reinduction is mandatory.
-W: Local therapy alone ignores systemic disease.
-W: Observation is inappropriate.
-W: Orchiectomy alone misses systemic disease.
-W: Topical therapy has no role.
+E: Testicular relapse needs full systemic reinduction plus local therapy — orchiectomy or testicular radiotherapy to 24 Gy — if biopsy confirms residual disease after chemotherapy, because occult systemic disease is almost always present.
+W: Testicular radiotherapy alone treats the visible site and ignores the marrow, where submicroscopic disease will cause a systemic relapse.
+W: Observation is inappropriate for any relapse; untreated it progresses to overt marrow disease.
+W: Orchiectomy alone has the same flaw as local radiotherapy, removing the detectable disease but leaving the systemic component.
+W: Topical therapy has no role; the testis is not a surface site and the drug would not reach the tumour.
 Q: AALL1331 showed that in high/intermediate-risk first-relapse B-ALL, blinatumomab compared with chemotherapy blocks:
 * Improved DFS and OS with less toxicity
 - Worsened outcomes
 - Had no difference in toxicity
 - Was inferior in OS
 - Was given only after HSCT
-E: Blinatumomab is now standard bridge to HSCT in first relapse.
-W: Blinatumomab improved outcomes.
-W: It was less toxic.
-W: OS was better.
-W: It was given before HSCT as bridging therapy.
+E: AALL1331 showed that blinatumomab, replacing intensive chemotherapy blocks before transplant in high and intermediate-risk first relapse, improved disease-free and overall survival with less toxicity and better measurable residual disease clearance. It is now the standard bridge to transplant.
+W: Worsened outcomes is the opposite of the trial result, which closed the chemotherapy arm early in favour of blinatumomab.
+W: No difference in toxicity is incorrect; blinatumomab produced markedly less myelosuppression, infection and mucositis.
+W: Inferior overall survival is the reverse of what was found; overall survival favoured blinatumomab.
+W: Given only after transplant is not the design; it was given before transplant, as bridging therapy to achieve a measurable-residual-disease-negative remission.
 Q: Which mutation is enriched at relapse and confers thiopurine resistance?
 * NT5C2 activating mutations
 - ETV6–RUNX1
 - NOTCH1
 - KMT2A
 - JAK2
-E: NT5C2 and PRPS1 mutations arise under thiopurine pressure; CREBBP and NR3C1 lesions mediate steroid resistance.
-W: ETV6–RUNX1 is a diagnostic lesion, not a relapse resistance mutation.
-W: NOTCH1 is a T-ALL driver.
-W: KMT2A is a diagnostic rearrangement.
-W: JAK2 is a Ph-like lesion.
+E: Activating NT5C2 mutations are enriched at relapse and confer thiopurine resistance: the mutant 5'-nucleotidase dephosphorylates thiopurine nucleotides so they are exported before they can act. PRPS1 mutations do the same by another route, while CREBBP and NR3C1 lesions mediate steroid resistance.
+W: ETV6-RUNX1 is a diagnostic fusion present from the outset and is in fact associated with a favourable outcome, not with acquired resistance.
+W: NOTCH1 is a T-ALL driver, mutated in over half of T-ALL at diagnosis, and is associated with a favourable rather than a resistant phenotype.
+W: KMT2A rearrangement is a diagnostic lesion of infant and secondary leukaemia, not a mutation selected by thiopurine exposure.
+W: JAK2 mutation is a Ph-like lesion present at diagnosis, and its relevance is to JAK inhibition rather than to thiopurine handling.
 Q: Indications for HSCT after first relapse of B-ALL include:
 * Early marrow relapse and late relapse with poor MRD response
 - All late isolated CNS relapses
 - Late testicular relapse with good response
 - Any relapse in DS
 - None
-E: Isolated late extramedullary relapse is treated with chemotherapy and local RT.
-W: Late isolated CNS relapses are treated with chemotherapy and RT.
-W: Late testicular relapse with good response does not need HSCT.
-W: DS alone is not an indication.
-W: Early marrow relapse is an indication.
+E: Transplantation after first relapse is indicated for early marrow relapse, and for late relapse with a poor measurable residual disease response to reinduction. Isolated late extramedullary relapse is treated with chemotherapy and local radiotherapy instead.
+W: Not all late isolated central nervous system relapses need transplant; those with a good response are treated with chemotherapy and cranial irradiation.
+W: Late testicular relapse with a good response is likewise managed with systemic chemotherapy and local therapy, without transplantation.
+W: Any relapse in Down syndrome is not an automatic indication; transplant-related mortality is high in this group and the decision follows the same risk criteria.
+W: None is wrong, since early marrow relapse is a clear and accepted indication.
 Q: CNS relapse risk factors include all of the following EXCEPT:
 * ETV6–RUNX1 ALL with low WBC
 - CNS3 at diagnosis
 - T-cell immunophenotype
 - Traumatic LP with blasts
 - High WBC at diagnosis
-E: Traumatic LP with blasts (TLP+) and hyperleukocytosis increase CNS relapse.
-W: CNS3 at diagnosis is a true CNS relapse risk factor, so it is not the exception.
-W: T-cell immunophenotype is a true risk factor.
-W: A traumatic LP with blasts is a true risk factor.
-W: High WBC is a true risk factor.
+E: ETV6-RUNX1 ALL with a low white cell count is the exception: it is the most favourable combination in childhood ALL and carries a low risk of central nervous system relapse. The other options are all genuine risk factors.
+W: CNS3 status at diagnosis, with five or more white cells per microlitre and blasts on cytospin, is a true risk factor and is treated with intensified intrathecal therapy.
+W: T-cell immunophenotype is a true risk factor, which is why T-ALL protocols include more intensive central nervous system directed therapy.
+W: A traumatic lumbar puncture with blasts seeds the cerebrospinal fluid and is a true risk factor, which is why the first lumbar puncture should be performed by an experienced operator.
+W: A high white cell count at diagnosis is a true risk factor; hyperleukocytosis increases the chance of central nervous system involvement.
 Q: Overall survival after first relapse of childhood ALL is approximately:
 * 50%
 - 95%
 - 10%
 - 85%
 - 5%
-E: Late B-ALL relapses fare better; early and T-ALL relapses fare worse.
-W: 95% is first-remission cure, not post-relapse survival.
-W: 10% underestimates.
-W: 85% overestimates.
-W: 5% underestimates.
+E: Overall survival after first relapse of childhood ALL is roughly 50%. Late B-lineage relapses do considerably better, while early relapses and T-ALL relapses do considerably worse.
+W: 95% is the cure rate for newly diagnosed ALL in first remission, not for relapsed disease.
+W: 10% badly underestimates salvage, which has improved with better reinduction, measurable residual disease guided transplantation and immunotherapy.
+W: 85% overestimates it; even the most favourable late isolated extramedullary relapses do not reach this figure across the whole relapse population.
+W: 5% is far too low and reflects neither historical nor contemporary data.
 
 @T all-immunotx | Acute lymphoblastic leukemia | Immunotherapy for B-ALL (blinatumomab, inotuzumab, CAR-T) | easy | Lanzkowsky ch. 18
 R: Blinatumomab: bispecific T-cell engager (CD3 × CD19); short half-life so given as continuous 28-day infusion; CR ~39% after 2 cycles in R/R; superior to chemo in HR first relapse. Inotuzumab ozogamicin: anti-CD22 antibody conjugated to calicheamicin; CR ~67% in R/R; given weekly in 21-day cycles. CAR-T (tisagenlecleucel): autologous T cells with anti-CD19 scFv, T-cell receptor and costimulatory domains via retroviral vector; CR up to 93%, ~50% later relapse. Toxicities: cytokine release syndrome (treat with tocilizumab, anti-IL-6), neurotoxicity, B-cell aplasia needing IVIG. CAR-T cells traffic to the CNS.
@@ -2156,55 +2156,55 @@ Q: Blinatumomab is given as a continuous 28-day infusion because:
 - It must cross the blood–brain barrier
 - It is a prodrug needing slow activation
 - It precipitates in solution
-E: This bispecific CD3×CD19 engager has a short in vivo half-life.
-W: Blinatumomab is not given continuously because of bolus cardiotoxicity.
-W: BBB penetration is not why it is infused continuously.
-W: It is an active antibody construct, not a prodrug.
-W: Precipitation is not the reason.
+E: Blinatumomab is given as a continuous 28-day infusion because its in vivo half-life is only a few hours; intermittent dosing would leave the CD19-CD3 engager absent for most of each day.
+W: Bolus cardiotoxicity is not the reason; blinatumomab is not cardiotoxic, and continuous infusion is driven by pharmacokinetics.
+W: Crossing the blood-brain barrier is not the aim; it penetrates the central nervous system poorly, which is why ICANS is treated with steroids rather than tocilizumab.
+W: It is not a prodrug needing slow activation; it is an active bispecific antibody construct from the moment it is infused.
+W: Precipitation in solution is not the reason; the infusion is stabilised, and the schedule follows the short half-life.
 Q: Inotuzumab ozogamicin targets which antigen?
 * CD22
 - CD19
 - CD20
 - CD33
 - CD38
-E: It is an anti-CD22 antibody linked to calicheamicin, which damages DNA after internalisation.
-W: CD19 is the target of blinatumomab and CAR-T.
-W: CD20 is the target of rituximab.
-W: CD33 is the target of gemtuzumab.
-W: CD38 is the target of daratumumab.
+E: Inotuzumab ozogamicin targets CD22, carrying calicheamicin which is internalised and cleaves double-stranded DNA. CD22 is expressed on B lymphoblasts and is retained after CD19-directed therapy.
+W: CD19 is the target of blinatumomab and of tisagenlecleucel; CD19 loss after those agents is one reason CD22-directed therapy matters.
+W: CD20 is the target of rituximab, used in mature B-cell lymphoma and in some adult B-ALL protocols.
+W: CD33 is the target of gemtuzumab ozogamicin, the equivalent calicheamicin conjugate used in acute myeloid leukaemia.
+W: CD38 is the target of daratumumab, used in myeloma and in some T-ALL and relapsed leukaemia settings.
 Q: Cytokine release syndrome after CAR-T therapy is treated with:
 * Tocilizumab (anti-IL-6 receptor)
 - Rituximab
 - Infliximab
 - Anakinra as first line
 - G-CSF
-E: Tocilizumab is the standard treatment for CRS, which correlates with high tumour burden.
-W: Rituximab depletes B cells and does not treat CRS.
-W: Infliximab (anti-TNF) is not first-line for CRS.
-W: Anakinra is used for refractory CRS/ICANS, not first line.
-W: G-CSF may worsen CRS.
+E: Cytokine release syndrome after CAR-T therapy is treated with tocilizumab, an anti-IL-6 receptor antibody, because macrophage-derived IL-6 drives the fever, hypotension and capillary leak. Severity correlates with tumour burden before infusion.
+W: Rituximab depletes normal and malignant B cells and does nothing for an IL-6-driven cytokine storm.
+W: Infliximab blocks TNF-alpha and is not first-line; the dominant cytokine in this syndrome is IL-6.
+W: Anakinra, an IL-1 receptor antagonist, is used for refractory cytokine release syndrome and for ICANS, not as first-line therapy.
+W: G-CSF may worsen cytokine release syndrome and is generally withheld in the early period after CAR-T infusion.
 Q: Which long-term effect is expected after successful CD19-directed CAR-T therapy?
 * B-cell aplasia requiring immunoglobulin replacement
 - T-cell aplasia
 - Hypothyroidism
 - Neutropenia lasting years in all patients
 - Cardiomyopathy
-E: CD19 is also on normal B cells, so persistent CAR-T cells cause B-cell aplasia; IVIG is given.
-W: CAR-T cells are T cells; T-cell aplasia is not expected.
-W: Hypothyroidism is not a CAR-T effect.
-W: Prolonged cytopenias occur in some but not in all.
-W: Cardiomyopathy is not an expected long-term effect.
+E: B-cell aplasia requiring immunoglobulin replacement is expected, because CD19 is also carried by normal B cells; persistent CAR-T cells keep killing them. Continuing aplasia is in fact a marker that the product is still working.
+W: T-cell aplasia is not expected; the CAR-T cells are themselves T cells, and the construct targets a B-lineage antigen.
+W: Hypothyroidism is not a CAR-T effect. It follows neck or craniospinal irradiation, and immune checkpoint inhibitors.
+W: Prolonged neutropenia occurs in some patients after CAR-T but not in all, and is not the defining long-term consequence.
+W: Cardiomyopathy is an anthracycline late effect, not an expected consequence of CD19-directed cell therapy.
 Q: The CR rate with CD19 CAR-T cells in relapsed/refractory paediatric B-ALL is up to:
 * 93%
 - 20%
 - 39%
 - 50%
 - 67%
-E: CR rates reach 93%, though up to half later relapse.
-W: 20% is far below reported CR rates.
-W: 39% underestimates.
-W: 50% underestimates.
-W: 67% underestimates; ELIANA reported ~81% and some series up to 93%.
+E: Complete remission rates with CD19 CAR-T in relapsed or refractory paediatric B-ALL reach up to 93%, with ELIANA reporting about 81%. Up to half of responders later relapse, which is why loss of B-cell aplasia is monitored.
+W: 20% is far below reported response rates and would not have justified licensing.
+W: 39% underestimates it substantially; this is closer to what intensive chemotherapy achieves in multiply relapsed disease.
+W: 50% underestimates the remission rate, though it is close to the proportion who remain in remission long term.
+W: 67% still underestimates it; the pivotal trial reported about 81% and later series up to 93%.
 
 Q: Blinatumomab is a:
 * Bispecific T-cell engager (CD19 × CD3)
@@ -2212,107 +2212,107 @@ Q: Blinatumomab is a:
 - CD19 CAR-T cell product
 - Anti-CD20 antibody
 - BCL-2 inhibitor
-E: It redirects patient T cells to CD19-positive blasts.
-W: An anti-CD22 ADC is inotuzumab.
-W: A CD19 CAR-T product is tisagenlecleucel.
-W: Anti-CD20 is rituximab.
-W: A BCL-2 inhibitor is venetoclax.
+E: Blinatumomab is a bispecific T-cell engager with one arm binding CD19 on the blast and the other CD3 on the patient's own T cell, forcing an immune synapse between them.
+W: An anti-CD22 antibody-drug conjugate describes inotuzumab ozogamicin, which carries calicheamicin into the cell rather than recruiting T cells.
+W: A CD19 CAR-T product describes tisagenlecleucel, where the patient's T cells are collected, engineered and re-infused.
+W: An anti-CD20 antibody describes rituximab, used in mature B-cell lymphoma and in some adult ALL protocols.
+W: A BCL2 inhibitor describes venetoclax, a BH3 mimetic that lowers the apoptotic threshold rather than engaging T cells.
 Q: The main neurotoxicity of blinatumomab includes:
 * Tremor, encephalopathy, aphasia and seizures
 - Peripheral neuropathy with foot drop
 - Ototoxicity
 - Optic neuritis
 - Cerebellar haemorrhage
-E: Neurotoxicity is managed by interruption and dexamethasone.
-W: Peripheral neuropathy with foot drop is typical of vincristine.
-W: Ototoxicity is typical of platinum drugs.
-W: Optic neuritis is not a recognised blinatumomab toxicity.
-W: Cerebellar haemorrhage is not typical.
+E: Blinatumomab neurotoxicity takes the form of tremor, encephalopathy, aphasia and seizures, typically in the first days of each cycle. It is managed by interrupting the infusion and giving dexamethasone, and usually resolves completely.
+W: Peripheral neuropathy with foot drop is the classic vincristine toxicity, from axonal damage to the longest nerves.
+W: Ototoxicity belongs to the platinum drugs and aminoglycosides, through damage to cochlear hair cells.
+W: Optic neuritis is not a recognised blinatumomab toxicity; the syndrome is one of central rather than cranial nerve dysfunction.
+W: Cerebellar haemorrhage is not typical; high-dose cytarabine causes a cerebellar syndrome, but by toxicity rather than bleeding.
 Q: Inotuzumab ozogamicin's major toxicity relevant to transplant is:
 * Sinusoidal obstruction syndrome (VOD)
 - Cardiomyopathy
 - Haemorrhagic cystitis
 - Pulmonary fibrosis
 - Ototoxicity
-E: Calicheamicin conjugates increase SOS, particularly if HSCT follows with dual alkylator conditioning.
-W: Cardiomyopathy is an anthracycline toxicity.
-W: Haemorrhagic cystitis is caused by oxazaphosphorines and BK virus.
-W: Pulmonary fibrosis is a bleomycin/busulfan toxicity.
-W: Ototoxicity is a platinum toxicity.
+E: Sinusoidal obstruction syndrome is the toxicity that matters before transplant: the calicheamicin payload damages hepatic sinusoidal endothelium, and the risk rises sharply if dual-alkylator conditioning follows.
+W: Cardiomyopathy is an anthracycline toxicity, cumulative and dose-related, not a feature of calicheamicin conjugates.
+W: Haemorrhagic cystitis follows the oxazaphosphorines, cyclophosphamide and ifosfamide, through acrolein, and BK virus after transplant.
+W: Pulmonary fibrosis follows bleomycin and busulfan, and is a reason for careful lung function monitoring in those regimens.
+W: Ototoxicity is a platinum effect; it has no connection to inotuzumab or to transplant conditioning.
 Q: Tisagenlecleucel uses which costimulatory domain?
 * 4-1BB
 - CD28
 - ICOS
 - OX40
 - CTLA-4
-E: 4-1BB gives longer persistence than CD28-based constructs.
-W: CD28 is used in axicabtagene and some other constructs.
-W: ICOS is not used in licensed CD19 CAR-T.
-W: OX40 is not used in tisagenlecleucel.
-W: CTLA-4 is an inhibitory checkpoint, not a costimulatory domain.
+E: Tisagenlecleucel uses a 4-1BB costimulatory domain, which gives slower expansion but longer persistence than CD28-based constructs — and persistence is what sustains remission in B-ALL.
+W: CD28 is the costimulatory domain of axicabtagene ciloleucel and of several other constructs, giving faster, more intense expansion and more cytokine release syndrome.
+W: ICOS is a costimulatory molecule under investigation in CAR design but is not used in any licensed CD19 product.
+W: OX40 is another costimulatory receptor studied in third-generation constructs, not the one in tisagenlecleucel.
+W: CTLA-4 is an inhibitory checkpoint receptor, the target of ipilimumab; building it into a CAR would suppress rather than stimulate the T cell.
 Q: Lymphodepletion before CAR-T typically uses:
 * Fludarabine and cyclophosphamide
 - Busulfan and melphalan
 - TBI 12 Gy
 - High-dose MTX
 - Cytarabine and daunorubicin
-E: Lymphodepletion improves CAR-T expansion.
-W: Busulfan–melphalan is myeloablative conditioning.
-W: TBI 12 Gy is myeloablative HSCT conditioning.
-W: HD-MTX is not lymphodepletion.
-W: Cytarabine–daunorubicin is AML induction.
+E: Lymphodepletion before CAR-T uses fludarabine and cyclophosphamide. Removing host lymphocytes raises homeostatic cytokines such as IL-7 and IL-15 and clears competing cells, so the infused product expands far better.
+W: Busulfan and melphalan is a myeloablative transplant conditioning regimen; it would destroy the marrow, which lymphodepletion is designed not to do.
+W: Total body irradiation at 12 Gy is also myeloablative transplant conditioning, far beyond what lymphodepletion requires.
+W: High-dose methotrexate is used for central nervous system directed therapy and in osteosarcoma; it is not lymphodepleting.
+W: Cytarabine with daunorubicin is acute myeloid leukaemia induction, not a lymphodepleting regimen.
 Q: Early loss of B-cell aplasia after CD19 CAR-T suggests:
 * Loss of CAR-T persistence and increased relapse risk
 - Successful cure
 - CRS onset
 - ICANS
 - Graft failure
-E: Loss of B-cell aplasia within 6 months may prompt consolidative HSCT.
-W: Loss of B-cell aplasia signals loss of CAR-T function, not cure.
-W: CRS occurs early after infusion, not with B-cell recovery.
-W: ICANS is acute neurotoxicity.
-W: CAR-T is not a stem cell graft.
+E: Early return of normal B cells means the CAR-T product has stopped persisting, and predicts relapse. Loss of B-cell aplasia within 6 months may prompt consolidative transplantation.
+W: Successful cure is the opposite reading; continuing B-cell aplasia, not its loss, is the sign that the product is still working.
+W: Cytokine release syndrome occurs within days of infusion, driven by expansion, and has nothing to do with later B-cell recovery.
+W: ICANS is the acute neurotoxicity syndrome of the first two weeks, again unrelated to the timing of B-cell return.
+W: Graft failure is a transplant concept; CAR-T is not a stem cell graft and does not reconstitute haematopoiesis.
 Q: ICANS after CAR-T is first treated with:
 * Corticosteroids (dexamethasone)
 - Tocilizumab alone
 - Intrathecal MTX
 - Rituximab
 - Plasmapheresis
-E: Tocilizumab does not cross the BBB; steroids are first line for isolated ICANS.
-W: Tocilizumab does not cross the BBB well and may worsen isolated ICANS.
-W: IT MTX is not a treatment for ICANS.
-W: Rituximab has no role.
-W: Plasmapheresis is not first line.
+E: Isolated ICANS is treated first with corticosteroids, usually dexamethasone, because tocilizumab does not cross the blood-brain barrier well and may even raise central nervous system IL-6 levels.
+W: Tocilizumab alone is first-line for cytokine release syndrome, not for isolated neurotoxicity, where its poor central penetration limits it.
+W: Intrathecal methotrexate has no role in ICANS; the syndrome is inflammatory, not leukaemic.
+W: Rituximab depletes B cells and does nothing for an acute neuro-inflammatory syndrome.
+W: Plasmapheresis is not first-line; it has been tried in refractory cases but steroids are the established treatment.
 Q: CD19-negative relapse after CAR-T results from:
 * Antigen escape (CD19 splicing/mutation) or lineage switch
 - T-cell overexpansion
 - CNS sanctuary only
 - Lack of lymphodepletion
 - Excess steroids
-E: Dual-targeting CD19/CD22 approaches aim to prevent escape.
-W: T-cell overexpansion does not cause CD19-negative relapse.
-W: CNS sanctuary does not explain antigen loss.
-W: Lymphodepletion affects expansion, not antigen loss.
-W: Steroids do not cause CD19 loss.
+E: CD19-negative relapse results from antigen escape — alternative splicing or mutation of CD19 that removes the epitope — or from lineage switch to a myeloid phenotype. Dual-targeting CD19/CD22 constructs are designed to prevent it.
+W: T-cell overexpansion does not cause antigen loss; if anything, better expansion and persistence reduce relapse.
+W: A central nervous system sanctuary explains relapse at a protected site, but not the disappearance of the antigen from the blasts.
+W: Lack of lymphodepletion impairs CAR-T expansion and persistence, which causes CD19-positive relapse rather than antigen-negative escape.
+W: Excess steroids can impair CAR-T function and persistence, but again that produces CD19-positive relapse, not antigen loss.
 Q: Blinatumomab is given as continuous infusion with dexamethasone premedication to:
 * Reduce cytokine release syndrome
 - Increase CD19 expression
 - Prevent TLS
 - Enhance CNS penetration
 - Prevent infection
-E: Dose step-up and steroid premedication mitigate CRS.
-W: Dexamethasone does not increase CD19 expression.
-W: TLS prevention uses hydration/rasburicase.
-W: CNS penetration is not the aim.
-W: Steroids increase, not prevent, infection risk.
+E: Dexamethasone premedication and stepwise dose escalation are both used to reduce cytokine release syndrome, which is driven by the sudden T-cell activation at the start of infusion and is worst with a high blast burden.
+W: Increasing CD19 expression is not what dexamethasone does; the antigen level is a property of the blast, not of the steroid.
+W: Tumour lysis prophylaxis uses hydration and rasburicase or allopurinol, not steroid premedication.
+W: Enhancing central nervous system penetration is not the aim; blinatumomab penetrates poorly and steroids do not change that.
+W: Preventing infection is the opposite of a steroid effect; dexamethasone increases infection risk, which is accepted to control the cytokine syndrome.
 Q: CAR-T therapy is approved for paediatric B-ALL in which setting?
 * Refractory disease or second or later relapse, up to age 25
 - Newly diagnosed standard-risk ALL
 - T-ALL relapse
 - Infants under 3 months only
 - Ph+ ALL in CR1
-E: Tisagenlecleucel FDA approval (2017).
-W: CAR-T is not frontline therapy for SR ALL.
-W: CD19 CAR-T is for B-ALL.
-W: It is not restricted to young infants.
-W: Ph+ ALL in CR1 is treated with TKI + chemo.
+E: Tisagenlecleucel is approved for B-cell ALL that is refractory, in second or later relapse, or relapsed after transplant, in patients up to 25 years of age — the FDA approval of 2017, the first gene therapy licensed in the United States.
+W: Newly diagnosed standard-risk ALL is cured in over 90% with conventional chemotherapy, so CAR-T is not used frontline.
+W: T-ALL relapse is not covered, because CD19 is a B-lineage antigen; CD7-directed approaches are being studied for T-ALL.
+W: Infants under 3 months only is not the licensed group; the approval spans childhood and young adulthood to 25 years.
+W: Philadelphia-positive ALL in first remission is treated with a tyrosine kinase inhibitor plus chemotherapy, not with cell therapy.

@@ -896,11 +896,11 @@ Q: Post-transplant lymphoproliferative disorder is usually driven by:
 - HTLV-1
 - HHV-8
 - HPV
-E: Reduce immunosuppression; rituximab; EBV-specific CTLs (tabelecleucel).
-W: HIV-associated lymphomas are a different setting.
-W: HTLV-1 causes adult T-cell leukaemia/lymphoma.
-W: HHV-8 causes Kaposi sarcoma and primary effusion lymphoma.
-W: HPV causes epithelial cancers.
+E: Post-transplant lymphoproliferative disorder is driven by EBV proliferating unchecked in B cells once T-cell immunosuppression removes the cytotoxic T cells that normally hold it in latency. Treatment is to reduce immunosuppression, then rituximab, then EBV-specific T cells such as tabelecleucel.
+W: HIV sets up a different context. HIV-associated lymphomas are Burkitt, diffuse large B-cell and primary central nervous system lymphoma, and the treatment is antiretroviral therapy with chemotherapy.
+W: HTLV-1 causes adult T-cell leukaemia/lymphoma, endemic in Japan and the Caribbean, with hypercalcaemia, lytic bone lesions and flower cells.
+W: HHV-8 causes Kaposi sarcoma, primary effusion lymphoma and HHV-8-positive multicentric Castleman disease, mostly in HIV-positive adults.
+W: HPV causes epithelial cancers — cervical, oropharyngeal and anogenital — through E6 and E7 inactivating p53 and RB, not a lymphoproliferation.
 
 @T nhl-clin | Non-Hodgkin lymphoma | Clinical presentation and Murphy staging of NHL | easy | Lanzkowsky ch. 21
 R: ~70% present with advanced disease. Anterior mediastinal mass (~25%, T-LL or PMBL): cough, orthopnoea, SVC syndrome; anaesthesia risk — diagnose by least invasive means (pleural fluid, marrow, peripheral node). Abdominal (~30%, Burkitt): mass, ascites, intussusception (ileocaecal, often resectable). Head and neck 20–30% (Waldeyer's ring). Marrow involvement 10–30% in BL and LL; >25% blasts = leukaemia. Murphy (St Jude) staging: I single extranodal tumour or nodal area (excluding mediastinum/abdomen); II on one side of diaphragm, or resectable GI tumour; III both sides of diaphragm, all primary intrathoracic, extensive intra-abdominal, all paraspinal/epidural; IV CNS or marrow involvement (<25%). LMB-96 groups: A resected I and abdominal II; B others; C CNS+ or marrow >25%. Emergencies: SVC, airway compression, TLS.

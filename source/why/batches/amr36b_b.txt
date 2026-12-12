@@ -1,0 +1,75 @@
+@W a37e2b5371
+- Vancomycin resistance is irrelevant here, because vancomycin has no activity against Gram-negative organisms at all; its target is the D-Ala-D-Ala terminus of Gram-positive peptidoglycan precursors.
+- Poor peritoneal penetration is not the problem; piperacillin-tazobactam reaches adequate peritoneal concentrations. The failure is pharmacodynamic, from inoculum and enzyme, not pharmacokinetic.
+- Allergy to tazobactam would present as rash, urticaria or anaphylaxis within hours, not as a slow failure to clear an abscess.
+- Too high a dose is the opposite concern; if anything these infections call for prolonged infusion and higher exposure, and the inoculum effect persists regardless.
+@W b0229d3dce
+- KPC-2 is a class A carbapenemase; its presence would show up as carbapenem resistance and would take the case out of the ESBL category altogether.
+- NDM-1 is a metallo-carbapenemase, a zinc enzyme that hydrolyses all beta-lactams except aztreonam and is not inhibited by tazobactam at all.
+- VIM-2 is likewise a metallo-carbapenemase, usually integron-borne, and again would be identified by carbapenem resistance rather than by unreliable piperacillin testing.
+- CTX-M-15 is the ESBL itself and is part of the problem, but the enzyme specifically named for making MIC testing poorly reproducible is the co-produced OXA-1.
+@W fa406d0af7
+- Tazobactam does not inhibit all known beta-lactamases; it has no activity against the metallo-enzymes and is overwhelmed by high-level or multiple serine enzymes.
+- Clinical outcome data in ESBL bacteraemia actually favour carbapenems over piperacillin-tazobactam, as the MERINO trial showed, so they cannot be the basis of the breakpoint.
+- Animal model data in neutropenic mice inform pharmacodynamic targets generally, but the breakpoint is set from human piperacillin exposure, not from a mouse thigh model.
+- The 8:1 clinical ratio is part of why the combination fails, but testing uses a fixed 4 micrograms/mL of tazobactam, so the clinical ratio is not what defines the breakpoint.
+@W 723c970e2a
+- Any patient provided the isolate is susceptible is too permissive, because the susceptibility result itself is unreliable in ESBL producers and the inoculum effect is not captured by it.
+- Only those in intensive care inverts the rule; critical illness is one of the two explicit exclusions, along with bacteraemia.
+- Only those with bacteraemia likewise inverts it; concomitant bacteraemia is the other exclusion.
+- None under any circumstances is too absolute; the guidance does allow it as an alternative in complicated urinary infection in the stable, non-bacteraemic patient.
+@W 74dae0a686
+- Only E. coli causing cystitis is untrue; Klebsiella, Proteus, Enterococcus and others all cause urinary infection, which is exactly why the species restriction matters.
+- Absorption depending on the infecting organism is not a mechanism; oral fosfomycin absorption is a property of the gut, not of the pathogen.
+- Intrinsic carbapenem resistance is a different issue and does not bear on fosfomycin; the limiting factor is the chromosomal fosA gene, which inactivates fosfomycin.
+- Licensing is not the stated reason; the restriction is microbiological, because fosA-mediated inactivation makes fosfomycin unreliable in non-E. coli Enterobacterales.
+@W bf73d5b5c0
+- Normal renal function is not the issue; if anything it argues for standard dosing of any of the carbapenems.
+- Age under 2 years is not the criterion; the distinction rests on protein binding and distribution, not on age.
+- Penicillin allergy does not select between them, since all three are beta-lactams with comparable cross-reactivity concerns.
+- A urinary source is dealt with separately in the guidance; the ertapenem caution applies to critical illness and hypoalbuminaemia, because ertapenem is about 95% protein-bound and free levels become unpredictable.
+@W 1a961d97a6
+- Escherichia coli and Proteus mirabilis have only weakly inducible chromosomal AmpC; when they are ceftriaxone-resistant it is usually from a plasmid AmpC such as CMY-2, or from an ESBL.
+- Salmonella typhi and Shigella sonnei are not AmpC inducers; their resistance comes from ESBLs, fluoroquinolone target mutations and azithromycin resistance.
+- Serratia marcescens and Morganella morganii do carry inducible AmpC but are regarded as lower risk in this guidance than the Enterobacter, Klebsiella aerogenes, Citrobacter freundii group.
+- Acinetobacter baumannii and Pseudomonas aeruginosa are not Enterobacterales; both carry chromosomal cephalosporinases, but they fall under separate treatment guidance.
+@W 88c22b393a
+- Stopping ceftriaxone immediately in every case is too rigid; where the patient is improving, the source is controlled and the infection is not severe, completing the course may be reasonable.
+- Continuing ceftriaxone for all invasive infections is unsafe, because derepression during treatment can turn a susceptible isolate resistant; cefepime or a carbapenem is used instead.
+- Doubling the dose does not prevent induction, which is a transcriptional response to the drug rather than a matter of concentration.
+- Adding gentamicin does not prevent AmpC derepression either; the aminoglycoside works by a different mechanism and does not protect the cephalosporin.
+@W 008d72b0bf
+- About 30% overstates it; plasmid ampC accounts for under a tenth of ceftriaxone non-susceptible isolates in United States surveillance.
+- About 50% would make plasmid AmpC as common as ESBL production, which it is not.
+- About 75% greatly overstates it and would change empirical practice, since AmpC and ESBL need different agents.
+- Over 90% is far too high; ESBL production, chiefly CTX-M, accounts for most ceftriaxone non-susceptibility.
+@W 8271bb2c4f
+- Mutations in gyrA and parC alter DNA gyrase and topoisomerase IV and cause fluoroquinolone resistance; they have no effect on beta-lactamase expression.
+- Mutations in rpoB alter the beta subunit of RNA polymerase and cause rifampicin resistance, used diagnostically in tuberculosis.
+- Mutations in the mexR repressor derepress the MexAB-OprM efflux pump in Pseudomonas aeruginosa, raising resistance to several classes by export rather than hydrolysis.
+- Mutations in ompK36 cause porin loss in Klebsiella, which combines with beta-lactamase hyperproduction to produce carbapenem resistance but does not itself increase AmpC expression.
+@W 1d08a7021a
+- A carbapenem is reserved for a cefepime MIC above 8 micrograms/mL; using one at an MIC of 4 escalates unnecessarily and promotes carbapenem resistance.
+- Ceftriaxone risks selecting a derepressed mutant during treatment, which is the central hazard of the inducible AmpC organisms.
+- Piperacillin-tazobactam is a potent AmpC inducer and tazobactam does not inhibit AmpC, so the combination offers no protection.
+- Ceftolozane-tazobactam is specifically not suggested for AmpC-producing Enterobacterales; it is reserved for difficult-to-treat Pseudomonas aeruginosa.
+@W e4b05da7bf
+- Slower growth with resistance to all antibiotics describes persister cells and biofilm tolerance, not the inoculum effect, which is about enzyme quantity.
+- False resistance on testing is the wrong direction; the inoculum effect gives a falsely susceptible result at the standard testing density of 10^5 organisms per mL.
+- Applying only to aminoglycosides is incorrect; the inoculum effect is a beta-lactam phenomenon, driven by the amount of beta-lactamase a dense population produces.
+- Being relevant only in urine inverts the point; abscesses, endovascular infection and other high-density sites are where the effect causes failure, while bladder urine is where the agent may still work.
+@W 3845a26bf8
+- Nitrofurantoin and pivmecillinam concentrate in the bladder and do not reach therapeutic serum levels, so neither can treat bacteraemia.
+- Amoxicillin-clavulanate is hydrolysed by ESBL enzymes, which clavulanate does not reliably restore against at clinical concentrations.
+- Oral cefuroxime is an expanded-spectrum cephalosporin and is hydrolysed readily by CTX-M and other ESBLs.
+- Oral fosfomycin again concentrates only in the urine, and a single dose is designed for cystitis rather than for systemic step-down.
+@W 63e2873e78
+- ESBL enzymes act only on beta-lactams; they cannot hydrolyse a fluoroquinolone or a folate-pathway inhibitor.
+- The targets of both agents — DNA gyrase and dihydrofolate reductase — are present and functional; resistance comes from separate acquired genes.
+- Induction is an AmpC phenomenon, where a beta-lactam switches on enzyme transcription; ESBL expression is constitutive and not induced by fluoroquinolones.
+- The binding sites are entirely unrelated; cephalosporins act on penicillin-binding proteins in the cell wall, far from either of these intracellular targets.
+@W c9d4b9673c
+- Place of acquisition is not the distinction. A community-acquired pyelonephritis is complicated, and a hospital-acquired cystitis in an afebrile patient is not.
+- Sex is not the distinction either, although male urinary infection is more often complicated in practice because of prostatic involvement.
+- The number of organisms does not define it; a polymicrobial bladder infection is still uncomplicated by this definition, and a single-organism pyelonephritis is complicated.
+- Catheter-associated infection is one example of complicated urinary infection, but antibiotic exposure is not part of the definition; extension beyond the bladder is.

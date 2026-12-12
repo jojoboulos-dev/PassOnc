@@ -1,0 +1,80 @@
+@W 87f233e536
+- A carbapenem inhibiting PBP2 does not describe gepotidacin, which never touches the cell wall. Carbapenems are beta-lactams binding PBP2 and PBP3, and gepotidacin is not a beta-lactam at all.
+- A siderophore cephalosporin taken up by iron transporters describes cefiderocol, which chelates ferric iron and enters through TonB-dependent transport before binding PBP3.
+- An aminoglycoside binding the 30S subunit is a protein-synthesis inhibitor such as gentamicin or amikacin; gepotidacin acts on the DNA-unwinding enzymes instead.
+- A polymyxin disrupting the outer membrane describes colistin and polymyxin B, which bind lipid A and permeabilise the membrane; gepotidacin has an entirely intracellular target.
+@W 71a3c348cc
+- Nephrotoxicity is not a gepotidacin problem; it is the dose-limiting toxicity of the aminoglycosides and the polymyxins, which do need renal dose adjustment.
+- Ototoxicity requiring audiometry belongs to the aminoglycosides and to platinum drugs, through damage to cochlear hair cells; gepotidacin does not affect hearing.
+- QT prolongation is not the stewardship concern described for gepotidacin. It is a recognised issue with fluoroquinolones and macrolides, and with ondansetron itself.
+- Red man syndrome from rapid infusion is a vancomycin reaction, caused by direct mast cell degranulation; gepotidacin is an oral agent for uncomplicated cystitis.
+@W 9833ebd497
+- Co-formulation with an inhibitor is how piperacillin-tazobactam and ceftazidime-avibactam work; pivmecillinam contains no inhibitor and relies on its own structure to escape hydrolysis.
+- Not being a beta-lactam is incorrect: pivmecillinam is an amidinopenicillin, a beta-lactam whose unusual side chain binds PBP2 rather than PBP3.
+- Saturating the enzyme with a high dose is not a recognised mechanism of beta-lactamase escape; raising the dose of a hydrolysed drug does not restore activity.
+- Activity depending on acidic urine describes nitrofurantoin and methenamine, whose antibacterial effect does vary with urinary pH; pivmecillinam does not.
+@W 73947ff393
+- Clavulanate is a beta-lactamase inhibitor, paired with amoxicillin and ticarcillin. It protects the partner from hydrolysis but has no effect on renal handling.
+- Cilastatin is paired with imipenem to block renal dehydropeptidase-1, which would otherwise degrade the carbapenem in the proximal tubule — a different problem from secretion.
+- Tazobactam is a penicillanic acid sulfone inhibitor paired with piperacillin and with ceftolozane; it does not alter drug clearance.
+- Vaborbactam is a boronic acid inhibitor paired with meropenem, active against KPC but not against metallo-enzymes; again it is an inhibitor, not a pharmacokinetic booster.
+@W d7b436f3a1
+- Entry through OprD porins alone is precisely what cefiderocol avoids. OprD loss is a common route to carbapenem resistance in Pseudomonas, and cefiderocol was designed to bypass it.
+- Passive diffusion across the outer membrane is how small hydrophilic beta-lactams normally cross, through porin channels; it would be blocked by the same porin loss.
+- Efflux pump reversal is not a drug-entry mechanism; efflux pumps such as MexAB-OprM and AdeABC export drug and contribute to resistance.
+- Disrupting lipopolysaccharide like a polymyxin describes colistin and polymyxin B. Cefiderocol is a cephalosporin whose target is PBP3 in the periplasm.
+@W c815b49b12
+- Loss of the OprD porin is a Pseudomonas aeruginosa mechanism, producing carbapenem resistance while sparing cefepime and piperacillin-tazobactam; it is not the Enterobacterales lesion here.
+- A second metallo-beta-lactamase would not explain cefiderocol failure, because cefiderocol is relatively stable to metallo-enzymes; about 85% of NDM producers remain susceptible.
+- Ribosomal methylation by rmtC or armA abolishes aminoglycoside activity, including plazomicin, and often travels with blaNDM — but it has no effect on beta-lactams.
+- AdeABC efflux pump overexpression is an Acinetobacter baumannii mechanism contributing to multidrug resistance there, not a mechanism in NDM-producing E. coli.
+@W 89af1f51a3
+- Both approaches work against metallo-enzymes; that is the shared principle, since aztreonam escapes hydrolysis and avibactam covers the co-produced serine enzymes.
+- Susceptibility testing is still needed with either option, because PBP3 insertions and other mechanisms can defeat aztreonam-based therapy.
+- Both are intravenous agents given by prolonged infusion; there is no oral formulation of either.
+- Several agents are active against KPC — ceftazidime-avibactam, meropenem-vaborbactam and imipenem-relebactam — so this is not a unique property of aztreonam-avibactam.
+@W 8c1e0c00f2
+- Gastric acid inactivation cannot apply, because piperacillin-tazobactam is given intravenously; it is not an oral drug.
+- Tazobactam does inhibit many beta-lactamases, including most class A ESBLs in vitro; the problem is the ratio, the inoculum and the reproducibility of testing, not an absence of activity.
+- Piperacillin is a beta-lactam, a ureidopenicillin, which is why a beta-lactamase inhibitor is paired with it in the first place.
+- ESBL enzymes hydrolyse piperacillin readily; that is the reason the combination is needed, not a reason it fails.
+@W 470f13d2ef
+- Halving the dose is the opposite of what augmented renal clearance requires; faster clearance means lower concentrations and a need for more frequent dosing.
+- Bolus dosing shortens the time that free drug stays above the MIC, which is the pharmacodynamic target for beta-lactams; the 3-hour infusion exists to lengthen it.
+- Switching to colistin is not indicated by renal clearance, and colistin is more toxic and less effective; augmented clearance is a dosing problem, not a drug-choice problem.
+- Making no change risks systematic underdosing, which is a recognised cause of failure in critically ill patients with augmented renal clearance.
+@W 361528a727
+- Colistin sulfate is the active form, used topically and orally for gut decontamination; it is not the intravenous prodrug.
+- Polymyxin B nonapeptide is a laboratory derivative that permeabilises the outer membrane without killing, used as a research tool rather than a therapy.
+- A methanesulfonate ester of polymyxin B is not the answer, because polymyxin B is a separate drug given in its active form and cleared non-renally.
+- Polymyxin E sulfate is simply another name for colistin sulfate, the active rather than the prodrug form.
+@W 5b6afeaab3
+- Fosfomycin being clearly superior reverses the trial result; the single dose achieved 58% success against nitrofurantoin's 70%.
+- The two being identical is not what was found; the difference was statistically significant and favoured the 5-day nitrofurantoin course.
+- Nitrofurantoin causing more failures reverses the direction of the finding entirely.
+- Neither exceeding 30% success is far below both arms; even the weaker single-dose fosfomycin arm reached 58%.
+@W 1fd5e364dd
+- About 40% greatly understates single-dose aminoglycoside efficacy in cystitis, where urinary concentrations far exceed the MIC.
+- About 60% still understates it; this is nearer the success rate of single-dose oral fosfomycin.
+- About 75% understates it. The pooled figure across 13 studies and 13,804 patients was about 95%.
+- Under 20% is far too low and would not support the use of a single dose at all.
+@W 5633e0c0a6
+- Tobramycin at about 27% is the least active of the four against CRE, which is why it has no routine role in these infections.
+- Gentamicin at about 47% is more active than tobramycin but well below amikacin and plazomicin.
+- Amikacin at about 59% is the most active of the traditional aminoglycosides, but still far below plazomicin's 97%.
+- Equal activity is not the case; the four differ by a factor of more than three, which is why the specific agent must be tested.
+@W a1aec4d140
+- Nitrofurantoin and fosfomycin both over 90% is far too optimistic for CRE; nitrofurantoin susceptibility is about 30%, and fosfomycin is reliable only against E. coli because other species carry fosA.
+- Amoxicillin-clavulanate and cefuroxime over 80% cannot apply to carbapenem-resistant organisms, which hydrolyse these far more easily than they hydrolyse carbapenems.
+- Ertapenem and meropenem over 70% contradicts the definition of CRE, which is carbapenem resistance.
+- Doxycycline and azithromycin are not urinary agents at all; neither reaches adequate urinary concentrations, so neither is used for CRE cystitis.
+@W b26a2be6ed
+- Under 1% is far too low; at that prevalence empiric ESBL cover would never be considered, yet it is a real question in many regions.
+- About 50% overstates the national figure substantially, though some regions and some healthcare-associated populations approach it.
+- About 80% is well beyond any population-level estimate for uncomplicated community urinary E. coli in the United States.
+- Over 95% would mean ESBL production was the norm, which would make first-line oral agents useless.
+@W b590164a31
+- Reducing infusion-site phlebitis is not the reason; dilution and line choice address that, and the schedule is set by pharmacodynamics.
+- Allowing iron chelation applies only to cefiderocol, and chelation happens in the vial and bloodstream regardless of infusion rate.
+- Avoiding a central line is a separate practical question; prolonged infusion does not change the need for central access.
+- Slowing an infusion to reduce anaphylaxis is a strategy for some drugs, but it is not why these agents use a 3-hour schedule.

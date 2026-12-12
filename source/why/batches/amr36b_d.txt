@@ -1,0 +1,70 @@
+@W ca32ec6bf3
+- 90% against 85% is far above what was observed in either arm; CRAB pneumonia and bacteraemia remain lethal even with the better regimen.
+- 45% against 70% reverses the direction of the trial, which favoured sulbactam-durlobactam over colistin.
+- 30% against 25% understates both arms; the observed figures were 62% and 40%.
+- Identical arms is not what the trial found; the difference in cure and in 28-day survival was clear enough to change practice.
+@W 06742999d7
+- Covering every Gram-negative organism is not true; the spectrum is deliberately narrow and aimed at Acinetobacter, with little activity against Enterobacterales or Pseudomonas.
+- Having no adverse effects is never true of an antibiotic; hepatic transaminase rise and anaemia were reported in the trial.
+- Testing being unavailable anywhere is incorrect; susceptibility testing exists and should be requested, with the empirical start justified by the high susceptibility rate rather than by any lack of testing.
+- Cost is not the justification; this is an expensive agent, and the argument for empirical use is the greater than 95% susceptibility of United States isolates.
+@W 6381efa12e
+- A boronic acid describes vaborbactam, paired with meropenem; it inhibits KPC but not OXA enzymes or metallo-enzymes.
+- A penicillanic acid sulfone describes tazobactam and sulbactam itself; these are the older generation of inhibitors with a narrower range.
+- A metallo-enzyme chelator is not what durlobactam is; it inhibits Ambler classes A, C and D, and metallo-enzymes escape it entirely.
+- A siderophore describes the catechol side chain of cefiderocol, which chelates ferric iron for active transport, not a beta-lactamase inhibitor.
+@W b40ff55836
+- Stopping both at 2 weeks regardless of response ignores the infection; osteomyelitis needs a prolonged course guided by the clinical and radiological picture.
+- Adding colistin increases nephrotoxicity without benefit when the patient is already improving on an active regimen.
+- Doubling the dose of both is not indicated by improvement, which is evidence that the current regimen is working.
+- Changing to oral TMP-SMX is not reliable therapy for CRAB osteomyelitis; Acinetobacter susceptibility to TMP-SMX is poor and the bone penetration argument does not rescue it.
+@W 2f0278701f
+- Sulbactam binding PBP2 with imipenem adding PBP3 reverses the two; sulbactam binds PBP1a, PBP1b and PBP3, and imipenem contributes PBP2.
+- Both binding only PBP3 would make the combination pointless; the rationale is that their targets are complementary.
+- Sulbactam binding no PBP is wrong, because sulbactam has genuine intrinsic antibacterial activity against Acinetobacter, unusually for a beta-lactamase inhibitor.
+- Neither binding a PBP is incorrect; both are beta-lactams, and the penicillin-binding proteins are their targets.
+@W 207dd0114d
+- Nothing changing is unsafe, because durlobactam inhibits Ambler classes A, C and D but not class B; a metallo-enzyme defeats the sulbactam-durlobactam combination.
+- Doubling the dose does not overcome a zinc-dependent enzyme that hydrolyses the beta-lactam faster than it can act.
+- Cefiderocol as the most reliable single agent overstates it; only about 60% of NDM-producing isolates are cefiderocol-susceptible, so it is used in combination here.
+- Colistin monotherapy performs poorly in CRAB, as the ATTACK comparator arm showed, and is reserved as part of a combination.
+@W 77f435a8ef
+- 1/4 micrograms/mL or more is within the susceptible range; sulbactam-durlobactam remains the preferred regimen at this MIC.
+- 2/4 micrograms/mL or more is also within the susceptible range and would not prompt a change of regimen.
+- 64/4 micrograms/mL or more is too high a threshold; waiting until that level would mean treating several resistant isolates with an inactive drug.
+- Any detectable MIC is meaningless as a threshold, because every isolate has a measurable MIC, including fully susceptible ones.
+@W 2438fb8cb4
+- Curing every patient is the opposite of what happened; 28-day survival was 51% against 82% for the mainly polymyxin-based comparators in that trial.
+- Fatal nephrotoxicity in most patients was not the problem; cefiderocol is notably less nephrotoxic than the polymyxins it was compared with.
+- Never having been studied in CRAB is untrue; the CREDIBLE-CR trial specifically included carbapenem-resistant Acinetobacter.
+- Superiority to sulbactam-durlobactam has never been shown; the two have not been compared head to head, and the ATTACK data favour the sulbactam combination.
+@W f41669e88e
+- All commonly used antibiotics is far from the case; the shortage of breakpoints is one reason treatment of this organism is so poorly standardised.
+- None at all is wrong; four agents do have breakpoints — cefiderocol, levofloxacin, minocycline and TMP-SMX.
+- Only TMP-SMX understates it by three; the other three agents also have CLSI breakpoints.
+- Only the beta-lactams is wrong on both counts: beta-lactams are largely inactive against this organism because of the L1 and L2 enzymes, and they lack breakpoints.
+@W 847c937c99
+- Avibactam has no intrinsic antibacterial activity; it is a diazabicyclooctane inhibitor, and its only contribution is to protect the partner drug.
+- Toxicity is not the issue; aztreonam is among the better-tolerated beta-lactams and is often used in penicillin allergy.
+- Absorption is irrelevant, because both agents are given intravenously; the pairing addresses enzymatic hydrolysis, not uptake.
+- Outer membrane penetration is not the limiting factor; aztreonam reaches the periplasm, where the L2 cephalosporinase destroys it unless avibactam is present.
+@W 1b4475242b
+- Tigecycline is not inactive in vitro; it has reasonable activity, but no CLSI breakpoint exists and serum levels are too low for bloodstream infection.
+- Neither agent is reliably bactericidal against this organism, so that cannot be the distinction; both are bacteriostatic tetracycline derivatives.
+- Tigecycline is an intravenous agent and is given that way routinely; the relevant point is the reverse, that minocycline has about 95% oral bioavailability.
+- Tetracyclines do not inhibit beta-lactamases at all; they bind the 30S ribosomal subunit, so neither drug affects the L1 enzyme.
+@W bc2882a60c
+- Having no activity is incorrect; levofloxacin is active against most isolates and has a CLSI breakpoint, but resistance emerges in about 20% during treatment.
+- Oral administration is not a limitation; levofloxacin has excellent oral bioavailability, which is why it is useful for step-down.
+- Being contraindicated in adults is wrong; fluoroquinolones are widely used in adults, with tendon and neurological cautions.
+- Inactivation by the L1 enzyme cannot apply, because levofloxacin is not a beta-lactam; L1 is a metallo-beta-lactamase acting on carbapenems and cephalosporins.
+@W 54760ee6a0
+- OprD loss is a Pseudomonas aeruginosa mechanism affecting carbapenem entry, not aminoglycoside activity, and not a Stenotrophomonas mechanism.
+- Ribosomal RNA deletion does not occur; the ribosome is intact, and in other organisms aminoglycoside resistance by this route comes from methylation rather than deletion.
+- A metallo-beta-lactamase, such as the organism's own L1 enzyme, acts on beta-lactams; it has no effect on aminoglycosides.
+- Absence of a cell wall describes Mycoplasma, which is intrinsically resistant to beta-lactams; Stenotrophomonas is a Gram-negative bacillus with a normal cell wall.
+@W f83832d52a
+- Immediately on identification is too early; invasive disease is started on combination therapy, because single-agent treatment selects resistance, particularly with levofloxacin.
+- Never under any circumstances is too absolute; step-down is explicitly allowed once improvement is clear and susceptibility is confirmed.
+- Afebrile for 12 hours is far too short an interval to call improvement sustained in an infection of this kind.
+- The availability of cefiderocol is not the criterion; the decision rests on the clinical response and the susceptibility result.

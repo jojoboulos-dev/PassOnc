@@ -1,0 +1,72 @@
+@W 725cb79e75
+E: B-cell aplasia requiring immunoglobulin replacement is expected, because CD19 is also carried by normal B cells; persistent CAR-T cells keep killing them. Continuing aplasia is in fact a marker that the product is still working.
+- T-cell aplasia is not expected; the CAR-T cells are themselves T cells, and the construct targets a B-lineage antigen.
+- Hypothyroidism is not a CAR-T effect. It follows neck or craniospinal irradiation, and immune checkpoint inhibitors.
+- Prolonged neutropenia occurs in some patients after CAR-T but not in all, and is not the defining long-term consequence.
+- Cardiomyopathy is an anthracycline late effect, not an expected consequence of CD19-directed cell therapy.
+@W c3c02206eb
+E: Complete remission rates with CD19 CAR-T in relapsed or refractory paediatric B-ALL reach up to 93%, with ELIANA reporting about 81%. Up to half of responders later relapse, which is why loss of B-cell aplasia is monitored.
+- 20% is far below reported response rates and would not have justified licensing.
+- 39% underestimates it substantially; this is closer to what intensive chemotherapy achieves in multiply relapsed disease.
+- 50% underestimates the remission rate, though it is close to the proportion who remain in remission long term.
+- 67% still underestimates it; the pivotal trial reported about 81% and later series up to 93%.
+@W f5dba4f567
+E: Blinatumomab is a bispecific T-cell engager with one arm binding CD19 on the blast and the other CD3 on the patient's own T cell, forcing an immune synapse between them.
+- An anti-CD22 antibody-drug conjugate describes inotuzumab ozogamicin, which carries calicheamicin into the cell rather than recruiting T cells.
+- A CD19 CAR-T product describes tisagenlecleucel, where the patient's T cells are collected, engineered and re-infused.
+- An anti-CD20 antibody describes rituximab, used in mature B-cell lymphoma and in some adult ALL protocols.
+- A BCL2 inhibitor describes venetoclax, a BH3 mimetic that lowers the apoptotic threshold rather than engaging T cells.
+@W d2fcfc866e
+E: Blinatumomab neurotoxicity takes the form of tremor, encephalopathy, aphasia and seizures, typically in the first days of each cycle. It is managed by interrupting the infusion and giving dexamethasone, and usually resolves completely.
+- Peripheral neuropathy with foot drop is the classic vincristine toxicity, from axonal damage to the longest nerves.
+- Ototoxicity belongs to the platinum drugs and aminoglycosides, through damage to cochlear hair cells.
+- Optic neuritis is not a recognised blinatumomab toxicity; the syndrome is one of central rather than cranial nerve dysfunction.
+- Cerebellar haemorrhage is not typical; high-dose cytarabine causes a cerebellar syndrome, but by toxicity rather than bleeding.
+@W eff02c1192
+E: Sinusoidal obstruction syndrome is the toxicity that matters before transplant: the calicheamicin payload damages hepatic sinusoidal endothelium, and the risk rises sharply if dual-alkylator conditioning follows.
+- Cardiomyopathy is an anthracycline toxicity, cumulative and dose-related, not a feature of calicheamicin conjugates.
+- Haemorrhagic cystitis follows the oxazaphosphorines, cyclophosphamide and ifosfamide, through acrolein, and BK virus after transplant.
+- Pulmonary fibrosis follows bleomycin and busulfan, and is a reason for careful lung function monitoring in those regimens.
+- Ototoxicity is a platinum effect; it has no connection to inotuzumab or to transplant conditioning.
+@W 499c2eb93c
+E: Tisagenlecleucel uses a 4-1BB costimulatory domain, which gives slower expansion but longer persistence than CD28-based constructs — and persistence is what sustains remission in B-ALL.
+- CD28 is the costimulatory domain of axicabtagene ciloleucel and of several other constructs, giving faster, more intense expansion and more cytokine release syndrome.
+- ICOS is a costimulatory molecule under investigation in CAR design but is not used in any licensed CD19 product.
+- OX40 is another costimulatory receptor studied in third-generation constructs, not the one in tisagenlecleucel.
+- CTLA-4 is an inhibitory checkpoint receptor, the target of ipilimumab; building it into a CAR would suppress rather than stimulate the T cell.
+@W 289fd0d35e
+E: Lymphodepletion before CAR-T uses fludarabine and cyclophosphamide. Removing host lymphocytes raises homeostatic cytokines such as IL-7 and IL-15 and clears competing cells, so the infused product expands far better.
+- Busulfan and melphalan is a myeloablative transplant conditioning regimen; it would destroy the marrow, which lymphodepletion is designed not to do.
+- Total body irradiation at 12 Gy is also myeloablative transplant conditioning, far beyond what lymphodepletion requires.
+- High-dose methotrexate is used for central nervous system directed therapy and in osteosarcoma; it is not lymphodepleting.
+- Cytarabine with daunorubicin is acute myeloid leukaemia induction, not a lymphodepleting regimen.
+@W c0c033fd8b
+E: Early return of normal B cells means the CAR-T product has stopped persisting, and predicts relapse. Loss of B-cell aplasia within 6 months may prompt consolidative transplantation.
+- Successful cure is the opposite reading; continuing B-cell aplasia, not its loss, is the sign that the product is still working.
+- Cytokine release syndrome occurs within days of infusion, driven by expansion, and has nothing to do with later B-cell recovery.
+- ICANS is the acute neurotoxicity syndrome of the first two weeks, again unrelated to the timing of B-cell return.
+- Graft failure is a transplant concept; CAR-T is not a stem cell graft and does not reconstitute haematopoiesis.
+@W 34c166ab91
+E: Isolated ICANS is treated first with corticosteroids, usually dexamethasone, because tocilizumab does not cross the blood-brain barrier well and may even raise central nervous system IL-6 levels.
+- Tocilizumab alone is first-line for cytokine release syndrome, not for isolated neurotoxicity, where its poor central penetration limits it.
+- Intrathecal methotrexate has no role in ICANS; the syndrome is inflammatory, not leukaemic.
+- Rituximab depletes B cells and does nothing for an acute neuro-inflammatory syndrome.
+- Plasmapheresis is not first-line; it has been tried in refractory cases but steroids are the established treatment.
+@W fd3813ddda
+E: CD19-negative relapse results from antigen escape — alternative splicing or mutation of CD19 that removes the epitope — or from lineage switch to a myeloid phenotype. Dual-targeting CD19/CD22 constructs are designed to prevent it.
+- T-cell overexpansion does not cause antigen loss; if anything, better expansion and persistence reduce relapse.
+- A central nervous system sanctuary explains relapse at a protected site, but not the disappearance of the antigen from the blasts.
+- Lack of lymphodepletion impairs CAR-T expansion and persistence, which causes CD19-positive relapse rather than antigen-negative escape.
+- Excess steroids can impair CAR-T function and persistence, but again that produces CD19-positive relapse, not antigen loss.
+@W 2562923ef8
+E: Dexamethasone premedication and stepwise dose escalation are both used to reduce cytokine release syndrome, which is driven by the sudden T-cell activation at the start of infusion and is worst with a high blast burden.
+- Increasing CD19 expression is not what dexamethasone does; the antigen level is a property of the blast, not of the steroid.
+- Tumour lysis prophylaxis uses hydration and rasburicase or allopurinol, not steroid premedication.
+- Enhancing central nervous system penetration is not the aim; blinatumomab penetrates poorly and steroids do not change that.
+- Preventing infection is the opposite of a steroid effect; dexamethasone increases infection risk, which is accepted to control the cytokine syndrome.
+@W 0fe8d546a8
+E: Tisagenlecleucel is approved for B-cell ALL that is refractory, in second or later relapse, or relapsed after transplant, in patients up to 25 years of age — the FDA approval of 2017, the first gene therapy licensed in the United States.
+- Newly diagnosed standard-risk ALL is cured in over 90% with conventional chemotherapy, so CAR-T is not used frontline.
+- T-ALL relapse is not covered, because CD19 is a B-lineage antigen; CD7-directed approaches are being studied for T-ALL.
+- Infants under 3 months only is not the licensed group; the approval spans childhood and young adulthood to 25 years.
+- Philadelphia-positive ALL in first remission is treated with a tyrosine kinase inhibitor plus chemotherapy, not with cell therapy.

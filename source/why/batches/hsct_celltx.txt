@@ -1,0 +1,102 @@
+@W bbfda8f0dd
+E: Post-transplant lymphoproliferative disorder is driven by EBV proliferating unchecked in B cells once T-cell immunosuppression removes the cytotoxic T cells that normally hold it in latency. Treatment is to reduce immunosuppression, then rituximab, then EBV-specific T cells such as tabelecleucel.
+- HIV sets up a different context. HIV-associated lymphomas are Burkitt, diffuse large B-cell and primary central nervous system lymphoma, and the treatment is antiretroviral therapy with chemotherapy.
+- HTLV-1 causes adult T-cell leukaemia/lymphoma, endemic in Japan and the Caribbean, with hypercalcaemia, lytic bone lesions and flower cells.
+- HHV-8 causes Kaposi sarcoma, primary effusion lymphoma and HHV-8-positive multicentric Castleman disease, mostly in HIV-positive adults.
+- HPV causes epithelial cancers — cervical, oropharyngeal and anogenital — through E6 and E7 inactivating p53 and RB, not a lymphoproliferation.
+@W bb0b340dc6
+E: EBV-PTLD after transplant is managed by reducing immunosuppression and giving rituximab, guided by serial EBV PCR; pre-emptive rituximab is given for a rising viral load, and EBV-specific cytotoxic T cells are the next option.
+- Ganciclovir alone does not treat PTLD, because antivirals act on the lytic cycle while the proliferating cells carry latent virus.
+- Steroids alone are inadequate and are part of the problem: they deepen the T-cell suppression that allowed the proliferation.
+- Radiotherapy alone is a local treatment for a systemic, multifocal process; it is used only for a symptomatic mass.
+- Observation is dangerous, because untreated PTLD progresses to monomorphic lymphoma; the whole point of EBV PCR monitoring is to intervene early.
+@W 40c0c187b1
+E: Higher measurable residual disease before transplant predicts more relapse afterwards, and survival improves stepwise as the level falls — but transplantation can still cure MRD-positive patients, so a positive result is a reason to intensify, not to abandon the plan.
+- MRD having no effect contradicts a consistent and graded relationship across paediatric and adult series.
+- Never transplanting MRD-positive patients would deny cure to a group that still benefits; the better approach is to lower MRD first with blinatumomab or CAR-T.
+- Lower MRD predicting worse survival reverses the direction; the lower the burden, the better the outcome.
+- MRD mattering only in AML is wrong; the relationship is best established in ALL, where it is the strongest single prognostic variable.
+@W f1be48d78e
+E: A chimeric antigen receptor recognises its target directly on the cell surface, without MHC presentation, because the recognition domain is an antibody fragment rather than a T-cell receptor. This also lets CARs target carbohydrates and glycolipids such as GD2.
+- Requiring MHC class I is the limitation of native T-cell receptors, and is precisely what CAR design circumvents — which matters because tumours commonly downregulate MHC.
+- Recognising only peptides is again the native T-cell receptor's restriction; CARs bind whole surface molecules of any chemical class.
+- Acting through NK receptors is not how CARs work; they signal through a CD3-zeta endodomain with a costimulatory domain, which is T-cell signalling.
+- Binding intracellular proteins directly is impossible for a surface receptor; intracellular antigens can only be seen as MHC-presented peptides.
+@W 1bd7c1dfdf
+E: In vivo gene therapy for haemophilia uses adeno-associated virus, which is largely non-integrating and has a natural tropism for hepatocytes — exactly where factor VIII and factor IX are made.
+- Lentivirus is used ex vivo, to transduce harvested haematopoietic stem cells which are then returned; it integrates, which is necessary for a dividing stem cell but unnecessary for a long-lived hepatocyte.
+- Retroviruses are not used in vivo. Gammaretroviruses require dividing cells and were the vectors responsible for insertional oncogenesis in the early X-SCID trials.
+- Plasmid electroporation into stem cells is an ex vivo technique and gives only transient expression without integration.
+- Bacteriophages infect bacteria and are not used as vectors for human gene therapy.
+@W 0035e60c74
+E: Vectors must integrate when haematopoietic stem cells are modified, because the stem cell divides for the rest of the patient's life and an episomal transgene would be diluted out. The cost of integration is a small risk of insertional oncogenesis.
+- Preventing immune responses is not the reason; immunogenicity is managed by vector choice and by the conditioning regimen.
+- Shortening expression is the opposite of the aim; integration is what makes expression permanent.
+- Cost is not the consideration; integrating vector manufacture is in fact more complex.
+- Avoiding insertional mutagenesis entirely is impossible with an integrating vector; self-inactivating lentiviral designs reduce but do not abolish the risk.
+@W 9a30ef0bd0
+E: Zinc-finger nucleases, TALENs and CRISPR-Cas9 are the targeted editing tools. Each creates a double-strand break at a chosen sequence, which the cell then repairs — by non-homologous end joining to disrupt a gene, or by homology-directed repair to correct one.
+- Rituximab and blinatumomab are antibodies acting on the cell surface; they do not touch DNA.
+- AAV and lentivirus are delivery vehicles that add a gene somewhere in the genome; they do not cut at a chosen site.
+- Psoralen with ultraviolet A is extracorporeal photopheresis, used for graft-versus-host disease and cutaneous T-cell lymphoma.
+- Arsenic trioxide and all-trans retinoic acid treat acute promyelocytic leukaemia by degrading and differentiating around the PML-RARA fusion.
+@W fad96839fb
+E: Reduced-intensity conditioning is chosen when the patient cannot tolerate myeloablation because of organ dysfunction, comorbidity or prior therapy. It relies more heavily on the graft-versus-tumour effect for disease control.
+- Using it in all malignant disease would increase relapse; myeloablative conditioning remains preferred where the patient can tolerate it, particularly in ALL.
+- Being only for autologous transplants is wrong; reduced-intensity conditioning is an allogeneic concept, because it depends on the donor immune system.
+- A sibling donor is not the criterion; conditioning intensity is chosen by patient fitness and disease, not by donor type.
+- Deliberately increasing relapse risk is never the aim; the higher relapse rate is the accepted cost of lower toxicity.
+@W b432460696
+E: Transplantation for metachromatic leukodystrophy must be early because donor-derived microglia have to populate the brain and deliver arylsulfatase A before irreversible demyelination occurs. Diagnosis needs ARSA deficiency plus raised urinary sulfatides, to exclude harmless pseudodeficiency.
+- Late transplantation does not specifically cause graft-versus-host disease; the problem is that the neurological damage is already done.
+- Older children can be conditioned; age is not the barrier, the state of the brain is.
+- ARSA does not disappear with age; the enzyme is deficient from birth and the deficiency is the disease.
+- Enzyme replacement does not cure metachromatic leukodystrophy, because infused enzyme does not cross the blood-brain barrier — which is exactly why cell therapy is needed.
+@W 008513c564
+E: High-dose chemotherapy with stem cell rescue rests on the steep dose-response of tumour kill: more drug kills more tumour, and marrow toxicity is the limit, so reinfusing stem cells removes that limit. Using several agents together also covers resistance and heterogeneity.
+- Stem cells do not kill tumour in an autologous setting; they restore haematopoiesis. Graft-versus-tumour is an allogeneic phenomenon.
+- High doses increase toxicity rather than reduce it; that is the problem the rescue is designed to solve.
+- Autologous rescue does not involve graft-versus-host disease at all, since the cells are the patient's own.
+- Shortening treatment is not the rationale; high-dose therapy with rescue is logistically more demanding, not less.
+@W 1aec6755b0
+E: Exagamglogene autotemcel uses CRISPR-Cas9 to disrupt the erythroid-specific enhancer of BCL11A, the repressor of fetal haemoglobin. Removing the repressor raises HbF, which inhibits sickle polymerisation. It still needs myeloablative busulfan conditioning.
+- Adding a normal beta-globin gene with a lentivirus describes lovotibeglogene autotemcel and betibeglogene autotemcel, which add a gene rather than editing a regulator.
+- Allogeneic transplantation from a sibling is the conventional curative option; exa-cel is autologous, using the patient's own edited cells, which is its advantage.
+- Silencing alpha-globin is not the mechanism, though reducing alpha-globin excess is a theoretical approach in beta-thalassaemia.
+- In vivo base editing of the sickle mutation is a future ambition; exa-cel is an ex vivo product, edited outside the body and reinfused.
+@W 317e8e2b90
+E: Insertional oncogenesis complicated the early gammaretroviral trials for X-linked severe combined immunodeficiency and Wiskott-Aldrich syndrome, where vector integration near LMO2 and other proto-oncogenes caused T-cell leukaemia. Self-inactivating lentiviral vectors, which lack the strong viral enhancer, greatly reduced the risk.
+- CRISPR editing has not caused insertional oncogenesis, because it modifies a chosen site rather than inserting a transcriptionally active cassette at random.
+- AAV liver gene therapy carries a much lower risk, because the vector genome remains mostly episomal rather than integrating.
+- Autologous transplantation inserts no genes at all; it simply returns the patient's own unmodified cells.
+- Cord blood transplantation likewise involves no genetic modification of the graft.
+@W da136474ee
+E: Virus-specific T cells such as posoleucel and tabelecleucel treat refractory viral infection and EBV-driven PTLD after transplant, by supplying the specific immunity the patient lacks. Banked third-party products allow use within days rather than weeks.
+- Graft-versus-host disease prophylaxis uses calcineurin inhibitors, methotrexate, post-transplant cyclophosphamide or serotherapy, not antigen-specific T cells.
+- Conditioning is the chemotherapy or irradiation given before the graft; virus-specific T cells are given afterwards, for a complication.
+- Mobilisation uses G-CSF with or without plerixafor to move stem cells into the blood for collection.
+- Sinusoidal obstruction syndrome is treated with defibrotide, not with cell therapy.
+@W b53687b9a9
+E: Donor lymphocyte infusion is limited by graft-versus-host disease, because the same alloreactive T cells that produce the graft-versus-leukaemia effect also attack host tissue. It works best in chronic myeloid leukaemia and in early molecular relapse, where the disease burden is low.
+- Graft failure is not the main risk; adding donor lymphocytes supports rather than threatens the graft.
+- Tumour lysis syndrome is not typical, because the response develops over weeks rather than hours.
+- Sinusoidal obstruction syndrome follows conditioning chemotherapy, particularly busulfan and calicheamicin conjugates, not lymphocyte infusion.
+- Ototoxicity is irrelevant here; it belongs to platinum drugs and aminoglycosides.
+@W e64de5e8ae
+E: Atidarsagene autotemcel is ex vivo lentiviral gene therapy for metachromatic leukodystrophy, inserting a working ARSA gene into the patient's own haematopoietic stem cells. It must be given before symptoms, or very early, because established demyelination does not reverse.
+- Severe combined immunodeficiency gene therapy uses different products, such as the ADA-SCID lentiviral therapy, and corrects a different gene.
+- Thalassaemia gene therapy is betibeglogene autotemcel, which adds a modified beta-globin gene.
+- Haemophilia A gene therapy uses an AAV vector delivering factor VIII to hepatocytes, given in vivo rather than ex vivo.
+- Fanconi anaemia gene therapy remains experimental, and is complicated by the small and fragile stem cell pool available to collect.
+@W d1992c41f4
+E: Etranacogene dezaparvovec delivers a factor IX transgene to hepatocytes in an AAV vector, given as a single intravenous infusion. The vector genome stays mostly episomal, which limits insertional risk but also means the effect may wane over years.
+- Lentiviral transduction of haematopoietic stem cells is the approach used for metachromatic leukodystrophy and thalassaemia, not for haemophilia.
+- CRISPR editing in the marrow is the exa-cel approach for sickle cell disease, targeting an erythroid enhancer rather than a clotting factor.
+- Allogeneic transplantation is not used for haemophilia; the defect is hepatic, not haematopoietic.
+- Liver transplantation would cure haemophilia in principle, since factor IX is made in the liver, but its risks are far out of proportion to a disease well managed with factor concentrate.
+@W 34e0d7a479
+E: Measurable residual disease negativity before transplant matters because residual disease is what relapses afterwards; MRD-positive patients have a markedly higher post-transplant relapse rate. Blinatumomab or CAR-T may be used first to reach MRD negativity.
+- Reducing graft-versus-host disease is not the mechanism; GVHD risk is set by donor matching, graft source and conditioning.
+- Improving engraftment is unrelated to residual leukaemia; engraftment depends on the stem cell dose and conditioning.
+- Preventing sinusoidal obstruction syndrome is a function of the conditioning regimen and prior hepatotoxic exposure, not of disease burden.
+- Reducing infection is determined by immune reconstitution and prophylaxis, not by MRD status.

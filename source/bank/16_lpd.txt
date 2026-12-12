@@ -18,88 +18,88 @@ Q: Angioimmunoblastic lymphadenopathy with dysproteinaemia is now classified as:
 - A B-cell lymphoma
 - A histiocytic disorder
 - An autoimmune disease only
-E: It is monoclonal, with CD4+ immunoblasts; median OS is 1.5 years.
-W: It is not benign.
-W: It is T-cell, not B-cell.
-W: It is not histiocytic.
-W: It is a lymphoma.
+E: AILD is monoclonal, with effaced architecture, arborising post-capillary venules and CD4+ immunoblasts; it is now angioimmunoblastic T-cell lymphoma. Median survival is about 1.5 years, though one in five becomes a long-term survivor.
+W: Benign reactive hyperplasia is not what AILD is, because the CD4+ immunoblasts are monoclonal and median survival is 1.5 years. Reactive hyperplasia preserves nodal architecture and germinal centres, which AILD effaces.
+W: A B-cell lymphoma is the wrong lineage for AILD. The proliferating cells are CD4+ T cells; the polyclonal hypergammaglobulinaemia in 70% comes from reactive B cells, not from a B-cell clone.
+W: A histiocytic disorder is not AILD. Histiocytic disorders are proliferations of CD68+ macrophages or CD1a+ Langerhans cells; AILD is a T-cell proliferation with trisomy 3, trisomy 5 and del(8p).
+W: An autoimmune disease only does not cover AILD, which is a lymphoma treated with T-ALL or PTCL regimens. The autoimmune features — Coombs-positive haemolysis, autoantibodies, rash — are secondary to the T-cell clone.
 Q: Which cytokine drives the systemic features of Castleman disease?
 * IL-6
 - IL-2
 - IL-10
 - TNF-β
 - IFN-γ
-E: Siltuximab (anti-IL-6) is first-line for multicentric disease.
-W: IL-2 is a T-cell growth factor.
-W: IL-10 is anti-inflammatory.
-W: TNF-β is lymphotoxin.
-W: IFN-γ drives HLH.
+E: IL-6 drives the fever, anaemia, hypoalbuminaemia and hypergammaglobulinaemia of Castleman disease, which is why siltuximab, an anti-IL-6 antibody, is first-line for multicentric disease.
+W: IL-2 is not the Castleman cytokine. It is the T-cell growth factor used therapeutically in some immunotherapy and produced by activated T cells; blocking it does not treat Castleman disease.
+W: IL-10 does not drive these features. It is an anti-inflammatory cytokine; in Castleman disease it is a secondary accessory marker, raised alongside IL-6 rather than the cause.
+W: TNF-beta is not the driver. Also called lymphotoxin-alpha, it is made by lymphocytes and is involved in lymphoid organ development, not in the Castleman systemic syndrome.
+W: IFN-gamma is not the Castleman cytokine. It is the cytokine that drives macrophage activation in haemophagocytic lymphohistiocytosis, which is why emapalumab targets it there.
 Q: What is the most common histologic type of Castleman disease?
 * Hyaline-vascular (~80%), usually unicentric and asymptomatic
 - Plasma cell (~80%)
 - Mixed (~80%)
 - HHV8-associated plasmablastic
 - TAFRO
-E: The plasma cell variant (~20%) more often causes systemic symptoms.
-W: Plasma cell type is less common (~20%).
-W: Mixed is less common.
-W: HHV8 plasmablastic is rare.
-W: TAFRO is a clinical variant.
+E: Hyaline-vascular Castleman disease accounts for about 80% of cases, is usually a single mediastinal mass, and is over 90% asymptomatic.
+W: Plasma cell type at 80% reverses the proportions. The plasma cell variant is about 20%, usually abdominal, and is the one causing systemic symptoms, anaemia, hypergammaglobulinaemia and raised IL-6.
+W: Mixed at 80% is wrong twice over. Mixed histology is uncommon and is not the dominant type; hyaline-vascular is.
+W: HHV8-associated plasmablastic disease is not the commonest type. It is a distinct multicentric form, almost always in HIV-positive adults; children with multicentric disease are usually HHV8-negative.
+W: TAFRO is not a histological type at all. It is a clinical variant of HHV8-negative multicentric disease — thrombocytopenia, anasarca, fever, reticulin myelofibrosis and organomegaly, with normal immunoglobulins.
 Q: Treatment of unicentric Castleman disease is:
 * Complete surgical resection (curative)
 - Siltuximab first-line
 - Multiagent chemotherapy
 - Rituximab alone
 - HSCT
-E: Prednisone may shrink it before resection; RT is used if unresectable.
-W: Siltuximab is for multicentric disease.
-W: Chemotherapy is for MCD.
-W: Rituximab is for HHV8 MCD.
-W: HSCT is not used.
+E: Unicentric Castleman disease is cured by complete surgical resection. Prednisone may shrink the mass first, and radiotherapy is used if it cannot be resected; some lesions regress on their own.
+W: Siltuximab first-line is the treatment for multicentric, not unicentric, disease. The anti-IL-6 antibody controls the systemic cytokine syndrome, which a single resectable node does not produce.
+W: Multiagent chemotherapy is not needed for a resectable single node. It is reserved for critically ill patients with multicentric disease who fail siltuximab and other second-line agents.
+W: Rituximab alone is a second-line option for multicentric disease, particularly the HHV8-positive form, usually combined with sirolimus, bortezomib, anakinra or thalidomide.
+W: HSCT has no role in Castleman disease at all; it is a non-malignant lymphoid hyperplasia, and surgery or cytokine blockade controls it.
 Q: TAFRO syndrome, a variant of HHV8-negative multicentric Castleman disease, includes:
 * Thrombocytopenia, anasarca, fever, reticulin myelofibrosis and organomegaly
 - Thrombocytosis, anaemia, fever, rash, oedema
 - Tumour, adenopathy, fibrosis, renal failure, osteolysis
 - Hypergammaglobulinaemia in all cases
 - HHV8 positivity
-E: TAFRO typically has normal gammaglobulin levels.
-W: Thrombocytopenia, not thrombocytosis.
-W: Not tumour/osteolysis.
-W: Hypergammaglobulinaemia is often absent.
-W: It is HHV8-negative.
+E: TAFRO stands for thrombocytopenia, anasarca, fever, reticulin myelofibrosis and organomegaly. It is a variant of HHV8-negative multicentric Castleman disease, and unusually the gammaglobulin level is normal.
+W: Thrombocytosis, anaemia, fever, rash and oedema gets the platelet direction wrong. TAFRO is defined by thrombocytopenia; a raised platelet count argues against it.
+W: Tumour, adenopathy, fibrosis, renal failure and osteolysis is not the acronym. Osteosclerotic bone lesions with neuropathy belong to POEMS syndrome, which overlaps with Castleman disease but is a different entity.
+W: Hypergammaglobulinaemia in all cases describes the plasma cell variant, not TAFRO. The normal immunoglobulin level is one of the features that distinguishes TAFRO from classic multicentric disease.
+W: HHV8 positivity is the opposite of TAFRO, which sits within the HHV8-negative, idiopathic group. HHV8-positive multicentric disease is mostly an adult, HIV-associated illness.
 Q: Localised orbital small lymphocytic infiltrates with monotypic immunoglobulin expression carry a dissemination risk of about:
 * 50%
 - 5%
 - 10%
 - 90%
 - 100%
-E: Systemic surveillance every 6 months for 5 years is recommended.
-W: 5% underestimates.
-W: 10% underestimates.
-W: 90% overestimates.
-W: Not all disseminate.
+E: Orbital small lymphocytic infiltrates with monotypic immunoglobulin carry roughly a 50% risk of dissemination, so systemic evaluation is repeated every 6 months for 5 years. Clonality at presentation does not reliably predict the individual outcome.
+W: 5% badly underestimates the risk and would not justify 5 years of surveillance. A figure of this order fits a lesion that is genuinely localised and polyclonal.
+W: 10% still underestimates the risk for a monotypic infiltrate. Monoclonality raises the risk to about half, which is why systemic staging is repeated.
+W: 90% overestimates it. About half of these patients never disseminate, and local radiotherapy alone controls many.
+W: 100% is wrong because dissemination is not inevitable; roughly half remain localised, and initial clonality does not predict which.
 Q: Which organism's DNA has been found in many orbital lymphoid infiltrates, suggesting a role for doxycycline?
 * Chlamydia psittaci
 - Helicobacter pylori
 - Borrelia burgdorferi
 - Bartonella henselae
 - EBV
-E: Local radiotherapy remains common for localised disease.
-W: H. pylori is gastric MALT.
-W: Borrelia is cutaneous MALT.
-W: Bartonella is cat-scratch.
-W: EBV is not implicated.
+E: Chlamydia psittaci DNA is found in many orbital lymphoid infiltrates and ocular adnexal MALT lymphomas, and doxycycline can induce regression. Local radiotherapy remains the usual treatment for localised disease.
+W: Helicobacter pylori is the organism behind gastric MALT lymphoma, where eradication therapy alone can cure early disease — the same principle, a different site and organism.
+W: Borrelia burgdorferi is linked to cutaneous MALT lymphoma, particularly in Europe, not to orbital infiltrates.
+W: Bartonella henselae causes cat-scratch disease, a self-limiting regional lymphadenitis with stellate granulomas; it is not a lymphoma-associated organism.
+W: EBV is not implicated in ocular adnexal MALT lymphoma. It drives post-transplant lymphoproliferative disorder, Burkitt lymphoma and nasal NK/T-cell lymphoma instead.
 Q: Children with multicentric Castleman disease are usually:
 * HHV8-negative, with a good prognosis
 - HHV8-positive with HIV
 - Treated with HSCT
 - Diagnosed with Kaposi sarcoma
 - Asymptomatic
-E: HHV8-positive MCD is mostly an adult, HIV-associated disease.
-W: HHV8/HIV is adult.
-W: HSCT is not used.
-W: Kaposi is HHV8.
-W: They are symptomatic.
+E: Children with multicentric Castleman disease are usually HHV8-negative and have a good prognosis, in contrast to the HHV8-positive, HIV-associated disease of adults.
+W: HHV8-positive with HIV describes the adult form. In children, multicentric disease is nearly always idiopathic and HHV8-negative.
+W: Treatment with HSCT is not used in Castleman disease at any age; it is a non-malignant lymphoid hyperplasia treated with siltuximab, steroids, rituximab or sirolimus.
+W: A diagnosis of Kaposi sarcoma is a different HHV8-driven condition. It can coexist with HHV8-positive multicentric disease in adults with HIV, but not with the paediatric HHV8-negative form.
+W: Asymptomatic describes unicentric hyaline-vascular disease, which is over 90% symptom-free. Multicentric disease is symptomatic by definition, with fever, cytopenias, hypoalbuminaemia and anasarca.
 
 
 Q: Which infection is linked to ocular adnexal (orbital) lymphoma, which may respond to doxycycline?
@@ -108,22 +108,22 @@ Q: Which infection is linked to ocular adnexal (orbital) lymphoma, which may res
 - Borrelia burgdorferi
 - Campylobacter jejuni
 - Mycobacterium marinum
-E: C. psittaci DNA is found in many orbital MALT lymphomas, and antibiotic therapy can induce regression.
-W: H. pylori is gastric MALT.
-W: Borrelia is cutaneous.
-W: Campylobacter is IPSID.
-W: M. marinum is skin.
+E: Chlamydia psittaci DNA is found in many ocular adnexal MALT lymphomas, and doxycycline can induce regression — an antibiotic treating a lymphoma by removing its antigenic drive.
+W: Helicobacter pylori drives gastric MALT lymphoma, where eradication alone cures many early cases. The mechanism is the same, but the site and organism differ.
+W: Borrelia burgdorferi is associated with cutaneous MALT lymphoma in Europe, not with orbital disease.
+W: Campylobacter jejuni is linked to immunoproliferative small intestinal disease (IPSID), the Mediterranean alpha-heavy-chain lymphoma of the small bowel.
+W: Mycobacterium marinum causes fish-tank granuloma, a chronic skin infection from contaminated water; it has no lymphoma association.
 Q: Which feature favours multicentric over unicentric Castleman disease?
 * Anasarca, effusions, cytopenias and constitutional symptoms
 - A single mediastinal mass
 - Cure by excision alone
 - Absence of IL-6 elevation
 - Cure in all cases with rituximab alone
-E: Multicentric disease is systemic, and a minority progress rapidly with haemolysis and fatal infection. Unicentric disease is usually cured by surgery.
-W: Single mass is unicentric.
-W: Excision cures unicentric.
-W: IL-6 is raised in MCD.
-W: Rituximab does not cure all.
+E: Anasarca, effusions, cytopenias and constitutional symptoms mark multicentric disease, which is systemic and driven by IL-6. A minority progress rapidly with haemolysis and fatal infection, while unicentric disease is usually cured by surgery.
+W: A single mediastinal mass is the picture of unicentric disease, which is about 80% hyaline-vascular and over 90% asymptomatic.
+W: Cure by excision alone again describes unicentric disease. Multicentric disease involves several nodal stations and cannot be resected.
+W: Absence of IL-6 elevation points away from multicentric disease, where IL-6 is raised and drives the systemic features; that is the rationale for siltuximab.
+W: Cure in all cases with rituximab alone is not true of either form. Rituximab is a second-line option, most useful in HHV8-positive disease, and responses are partial in many patients.
 
 @T lpd-ebv | Lymphoproliferative disorders | EBV biology and post-transplant lymphoproliferative disorder (PTLD) | easy | Lanzkowsky ch. 16
 R: EBV enters via the oropharynx and infects resting B cells by binding gp350/220 to CD21 (C3d receptor). Latency persists because of few neutralising anti-gp350 antibodies and no CTL response to EBNA1. Immunosuppression upsets the balance → chronic active EBV, HLH, LPD, lymphoma. PTLD after SOT arises from recipient B cells; after HSCT from donor B cells; peak 6–12 months. Treatment: reduce immunosuppression, rituximab, low-intensity CPR (cyclophosphamide, prednisone, rituximab; ANHL0221), EBV-specific CTLs.
@@ -149,121 +149,121 @@ Q: EBV infects B lymphocytes by binding which viral glycoprotein to CD21?
 - LMP1
 - EBNA1
 - BZLF1
-E: CD21 is the C3d complement receptor.
-W: gp120 is HIV.
-W: LMP1 is a latent protein.
-W: EBNA1 is a nuclear antigen.
-W: BZLF1 is a lytic switch.
+E: EBV binds its envelope glycoprotein gp350/220 to CD21, the C3d complement receptor on B cells — which is why the virus is B-lymphotropic.
+W: gp120 is the envelope glycoprotein of HIV, which binds CD4 with CCR5 or CXCR4 as co-receptor. It has nothing to do with EBV entry.
+W: LMP1 is an EBV latent membrane protein, but it acts after entry: it mimics a constitutively active CD40 receptor, activating NF-kappaB and MAPK and driving immortalisation.
+W: EBNA1 is the nuclear antigen that maintains the viral episome during cell division. It is intracellular and, notably, is not recognised by cytotoxic T cells.
+W: BZLF1 is the immediate-early lytic switch protein that moves the virus from latency into replication; it is not a surface attachment protein.
 Q: In PTLD after solid organ transplantation, the malignant lymphocytes usually originate from:
 * The recipient
 - The donor organ's passenger lymphocytes
 - Blood transfusions
 - Cord blood
 - Both equally
-E: After HSCT, PTLD arises from donor lymphocytes.
-W: Donor origin is typical after HSCT, not SOT.
-W: Transfusions are not the source.
-W: Cord blood is not involved.
-W: It is mostly recipient.
+E: After solid organ transplantation the PTLD clone is usually of recipient origin, because the recipient's own B cells carry the virus and the graft supplies the immunosuppression. After HSCT the opposite is true and PTLD is donor-derived.
+W: Passenger lymphocytes from the donor organ account for only a minority after solid organ transplant. Donor origin is the rule after haematopoietic stem cell transplantation, where the whole lymphoid system is replaced.
+W: Blood transfusions are not the source. Transfused lymphocytes do not persist, and leucodepletion removes them; transfusion-associated GVHD, not PTLD, is the transfusion risk.
+W: Cord blood is relevant only as a stem cell source in HSCT, where any resulting PTLD would again be donor-derived; it plays no part in solid organ transplantation.
+W: Both equally is not the case after solid organ transplant, where recipient origin predominates. The distinction matters because reducing immunosuppression works best on recipient-derived disease.
 Q: The highest risk of PTLD after solid organ transplantation occurs in:
 * An EBV-seronegative recipient of an EBV-seropositive organ
 - An EBV-seropositive recipient of a seronegative organ
 - A seropositive recipient and donor
 - A seronegative recipient and donor
 - Recipients on mTOR inhibitors
-E: Primary EBV infection under immunosuppression drives LPD.
-W: Seropositive recipients are lower risk.
-W: Both positive is lower risk.
-W: Both negative is lowest risk.
-W: mTOR inhibitors may lower risk.
+E: An EBV-seronegative recipient of a seropositive organ carries the highest PTLD risk: primary EBV infection arrives at the same time as calcineurin-inhibitor immunosuppression, with no pre-existing EBV-specific T cells.
+W: A seropositive recipient of a seronegative organ is lower risk, because the recipient already has EBV-specific cytotoxic T cells able to control the virus.
+W: A seropositive recipient and donor is lower risk for the same reason: established immunity on the recipient's side keeps the viral load in check.
+W: A seronegative recipient and donor is the lowest-risk combination, since there is no virus to reactivate, though primary infection from the community can still occur later.
+W: Recipients on mTOR inhibitors are at lower, not higher, risk. Sirolimus and everolimus have anti-proliferative effects on EBV-driven B cells, which is why switching to them is used in treatment.
 Q: What is the first-line treatment for PTLD?
 * Reduction or withdrawal of immunosuppression
 - Acyclovir alone
 - Radiotherapy
 - High-dose chemotherapy
 - Splenectomy
-E: This risks GVHD (HSCT) or organ rejection (SOT); rituximab and CPR follow.
-W: Acyclovir alone is ineffective.
-W: RT is not first line.
-W: High-dose chemo is not first line.
-W: Splenectomy is not used.
+E: Reduction or withdrawal of immunosuppression is the first step in PTLD, because restoring EBV-specific T-cell immunity is what controls the clone. It risks graft-versus-host disease after HSCT and rejection after solid organ transplant, so rituximab and low-intensity CPR follow.
+W: Acyclovir alone does not treat PTLD. Antivirals act on the lytic cycle, whereas PTLD is driven by latently infected B cells; they may have a role in prevention after solid organ transplant, not in treatment.
+W: Radiotherapy is not first-line. It is reserved for a symptomatic local problem, such as airway or cord compression from a bulky mass.
+W: High-dose chemotherapy is not first-line and carries high toxicity in an immunosuppressed patient. Low-intensity cyclophosphamide, prednisone and rituximab is the paediatric standard; intensive regimens are kept for transformed, monomorphic lymphoma.
+W: Splenectomy has no role in PTLD. It is used for refractory hypersplenism in other lymphoproliferative conditions, not for an EBV-driven B-cell proliferation.
 Q: Which low-intensity regimen, based on COG ANHL0221, is the treatment of choice for paediatric PTLD in most settings?
 * Cyclophosphamide, prednisone and rituximab (CPR)
 - CHOP alone
 - ABVD
 - BEAM
 - R-ICE
-E: Adult centres often use CHOP; transformed lymphoma needs intensive therapy plus rituximab.
-W: CHOP is more toxic.
-W: ABVD is Hodgkin.
-W: BEAM is conditioning.
-W: R-ICE is salvage.
+E: Low-intensity cyclophosphamide, prednisone and rituximab (CPR), from COG ANHL0221, is the paediatric treatment of choice: it clears most PTLD with far less toxicity than lymphoma-intensity chemotherapy. Transformed disease still needs intensive therapy with rituximab.
+W: CHOP alone is the regimen adult centres often use, but in children it is more toxic than necessary; CPR achieves comparable control with less myelosuppression.
+W: ABVD is the standard regimen for Hodgkin lymphoma — doxorubicin, bleomycin, vinblastine and dacarbazine — and is not used for PTLD.
+W: BEAM is a conditioning regimen (carmustine, etoposide, cytarabine, melphalan) given before autologous transplantation for relapsed lymphoma, not a PTLD treatment.
+W: R-ICE is a salvage regimen for relapsed or refractory aggressive B-cell lymphoma, used to achieve remission before transplant; it is far more intensive than PTLD normally requires.
 Q: Pre-emptive rituximab after HSCT is given for asymptomatic EBV reactivation at a viral load of at least:
 * 1000 genome copies/mL
 - 10 copies/mL
 - 100,000 copies/mL
 - Any detectable level
 - 1 million copies/mL
-E: Dose 375 mg/m²; monitored by quantitative PCR.
-W: 10 is too low.
-W: 100,000 is too high.
-W: Not any level.
-W: 1 million is too high.
+E: Pre-emptive rituximab at 375 mg/m2 is given for asymptomatic EBV reactivation of at least 1000 genome copies/mL after HSCT, detected by serial quantitative PCR — treating before disease appears.
+W: 10 copies/mL is far below the action threshold. Low-level detection is common after transplant and usually clears as immunity reconstitutes.
+W: 100,000 copies/mL is too high a trigger; waiting that long allows overt PTLD to develop, which is the point pre-emptive therapy exists to avoid.
+W: Any detectable level would over-treat, exposing many patients to rituximab and prolonged hypogammaglobulinaemia for transient reactivation.
+W: 1 million copies/mL is far beyond the threshold and would correspond to established, symptomatic disease rather than pre-emptive treatment.
 Q: XMEN syndrome is caused by mutation in:
 * MAGT1 (magnesium transporter 1)
 - SH2D1A
 - XIAP
 - ITK
 - CD40L
-E: X-linked magnesium deficiency with EBV infection and neoplasia; low CD4 T cells.
-W: SH2D1A is XLP1.
-W: XIAP is XLP2.
-W: ITK is AR EBV-LPD.
-W: CD40L is hyper-IgM.
+E: XMEN syndrome is caused by mutation in MAGT1, a magnesium transporter. The name stands for X-linked immunodeficiency with magnesium defect, EBV infection and neoplasia; patients have low CD4 T cells and impaired NKG2D-mediated killing of EBV-infected cells.
+W: SH2D1A causes XLP1, encoding SAP, which binds SLAM on T, B and dendritic cells. Its loss gives EBV-driven haemophagocytic lymphohistiocytosis, lymphoproliferative disease and aplastic anaemia.
+W: XIAP (BIRC4) causes XLP2, which presents with haemophagocytic lymphohistiocytosis, splenomegaly, uveitis and very early-onset inflammatory bowel disease rather than lymphoma.
+W: ITK deficiency is an autosomal recessive cause of EBV-driven lymphoproliferative disease, not X-linked, and does not involve magnesium transport.
+W: CD40L mutation causes X-linked hyper-IgM syndrome, with failure of class switching, Pneumocystis and cryptosporidial infection — a different mechanism and a different infection profile.
 Q: Why does EBV latency persist despite immune responses?
 * Few neutralising antibodies to gp350/220 and no CTL response to EBNA1
 - EBV infects only neurons
 - Absent B-cell infection
 - High interferon production
 - EBV integrates into T cells
-E: EBNA1 maintains the episome during cell division without being recognised by CTLs.
-W: EBV infects B cells, not neurons.
-W: B cells are infected.
-W: Interferon does not explain latency.
-W: EBV is not integrated into T cells.
+E: EBV latency persists because neutralising antibody to gp350/220 is scanty and because EBNA1, the one protein expressed in the most restricted latency programme, is not presented to cytotoxic T cells — so the episome is maintained invisibly through cell division.
+W: EBV infects only neurons is wrong: EBV is B-lymphotropic, entering through gp350/220 binding CD21. Lifelong neuronal latency is the behaviour of herpes simplex and varicella zoster.
+W: Absent B-cell infection contradicts the basic biology; the resting memory B cell is precisely where EBV persists for life.
+W: High interferon production does not explain latency. Interferon is part of the antiviral response and does not account for the virus escaping it.
+W: EBV is not integrated into T cells; it persists as an extrachromosomal episome in B cells. Integration into the host genome is characteristic of retroviruses such as HIV and HTLV-1.
 Q: Without HSCT, what proportion of XLP patients die before age 10?
 * 70%
 - 10%
 - 30%
 - 50%
 - 95%
-E: Allogeneic HSCT is the only curative therapy.
-W: 10% underestimates.
-W: 30% underestimates.
-W: 50% underestimates.
-W: 95% overestimates.
+E: Without transplantation about 70% of patients with X-linked lymphoproliferative syndrome die before the age of 10, from fulminant EBV-driven haemophagocytic lymphohistiocytosis, lymphoma or aplastic anaemia. Allogeneic HSCT is the only cure.
+W: 10% badly underestimates the mortality and would not justify transplanting an asymptomatic boy, which is in fact the recommendation.
+W: 30% still underestimates it. The severity of the first EBV encounter is what makes early transplantation worthwhile.
+W: 50% underestimates the figure, though it is closer; the published proportion dying before 10 years is about 70%.
+W: 95% overestimates it. A minority survive childhood, sometimes passing through several phenotypes sequentially before diagnosis.
 Q: XIAP deficiency (XLP2) differs from XLP1 by more often showing:
 * Splenomegaly, uveitis and very early-onset inflammatory bowel disease
 - Lymphoma in most patients
 - Aplastic anaemia
 - Albinism
 - Absent B cells
-E: Both present with EBV-associated HLH.
-W: Lymphoma is XLP1.
-W: Aplastic anaemia occurs in XLP1.
-W: Albinism is Griscelli/CHS.
-W: Absent B cells is XLA.
+E: XIAP deficiency (XLP2) more often shows splenomegaly, uveitis and very early-onset inflammatory bowel disease. Both XLP1 and XLP2 present with EBV-associated haemophagocytic lymphohistiocytosis, which is why the colitis is the useful discriminator.
+W: Lymphoma in most patients is the XLP1 pattern, where SAP deficiency allows EBV-driven B-cell lymphoproliferation. Lymphoma is distinctly uncommon in XIAP deficiency.
+W: Aplastic anaemia is one of the XLP1 phenotypes, which may occur sequentially in the same patient alongside haemophagocytosis and lymphoma.
+W: Albinism points to the pigment-dilution haemophagocytic syndromes instead — Griscelli syndrome type 2 (RAB27A) and Chediak-Higashi syndrome (LYST), where hair shaft examination makes the diagnosis.
+W: Absent B cells is the hallmark of X-linked agammaglobulinaemia (BTK), which presents with bacterial infection after maternal antibody wanes, not with EBV-driven disease.
 Q: After HSCT, PTLD involves the liver in approximately what proportion of cases?
 * 50%
 - 5%
 - 24%
 - 75%
 - 100%
-E: Organ involvement varies with the type of transplant.
-W: 5% underestimates.
-W: 24% underestimates.
-W: 75% overestimates.
-W: Not all.
+E: After HSCT, PTLD involves the liver in about 50% of cases. Organ distribution varies with the transplant type: the lung in 54% after heart transplant, the central nervous system in 24% after kidney transplant, the kidney in 33% after liver transplant.
+W: 5% greatly underestimates liver involvement, which is the commonest site after haematopoietic transplantation.
+W: 24% is the figure for central nervous system involvement after kidney transplantation, not for the liver after HSCT.
+W: 75% overestimates it; about half is the quoted proportion, with lung involvement next at around 38% after HSCT.
+W: 100% is wrong because PTLD is frequently nodal or extranodal elsewhere, and the liver is spared in about half of cases.
 
 
 Q: Which PTLD risk factor is highest in HSCT?
@@ -272,33 +272,33 @@ Q: Which PTLD risk factor is highest in HSCT?
 - Matched sibling bone marrow without serotherapy
 - Recipient EBV seropositivity with seronegative donor
 - Matched sibling peripheral blood stem cells
-E: T-cell depletion removes EBV-specific immunity (PTLD 6–12% after mismatched HSCT). Depleting B cells as well lowers the risk.
-W: Autologous unmanipulated grafts are low risk.
-W: MSD BM without serotherapy is low risk.
-W: Recipient-positive/donor-negative is not the highest risk.
-W: MSD PBSC without T-depletion is low risk.
+E: The highest PTLD risk after HSCT comes from HLA-mismatched or T-cell-depleted grafts and from ATG or alemtuzumab conditioning, because T-cell depletion removes exactly the EBV-specific immunity that controls the virus — PTLD reaches 6 to 12% after mismatched transplant. Depleting B cells as well lowers the risk, by removing the latent reservoir.
+W: Autologous unmanipulated grafts carry a low risk, because the patient's own EBV-specific T cells return with the graft; PTLD has been reported mainly after CD34-selected autologous transplants.
+W: Matched sibling bone marrow without serotherapy is the lowest-risk setting, with no T-cell depletion and rapid immune reconstitution.
+W: A recipient who is EBV-seropositive with a seronegative donor is not the highest-risk combination after HSCT. The seronegative-recipient, seropositive-donor mismatch is the dangerous one after solid organ transplantation.
+W: Matched sibling peripheral blood stem cells without T-cell depletion are low risk; PBSC grafts in fact contain more T cells than marrow and reconstitute immunity faster.
 Q: Which agent was approved in the EU (2022) for EBV+ PTLD after rituximab failure, beyond what Lanzkowsky describes?
 * Tabelecleucel (off-the-shelf EBV-specific T cells)
 - Brentuximab vedotin
 - Ganciclovir
 - Blinatumomab
 - Cidofovir
-E: Lanzkowsky describes donor or third-party EBV-CTLs as investigational. Tabelecleucel is the approved off-the-shelf product, and its status varies by region.
-W: Brentuximab targets CD30.
-W: Ganciclovir does not treat PTLD.
-W: Blinatumomab is for ALL.
-W: Cidofovir is antiviral.
+E: Tabelecleucel is an off-the-shelf allogeneic EBV-specific T-cell product approved in the EU in 2022 for EBV-positive PTLD after rituximab failure. Lanzkowsky describes donor or third-party EBV-specific cytotoxic T cells as investigational; availability still varies by region.
+W: Brentuximab vedotin is an antibody-drug conjugate against CD30, used in Hodgkin lymphoma and anaplastic large cell lymphoma. PTLD is not reliably CD30-positive.
+W: Ganciclovir acts on the lytic cycle and does not clear latently infected B cells, which is why antivirals do not treat established PTLD.
+W: Blinatumomab is a CD19-CD3 bispecific T-cell engager licensed for B-cell acute lymphoblastic leukaemia; it is not the approved agent for PTLD.
+W: Cidofovir is an antiviral used for resistant CMV and adenovirus, with significant nephrotoxicity; like other antivirals it has no effect on latent EBV.
 Q: Which immunosuppressant switch may help treat PTLD after solid organ transplant?
 * Changing from calcineurin inhibitors to an mTOR inhibitor (sirolimus/everolimus)
 - Adding tacrolimus
 - Adding mycophenolate
 - Adding high-dose steroids alone
 - Stopping all immunosuppression and adding ciclosporin
-E: mTOR inhibitors keep graft protection while having anti-proliferative effects on EBV-driven B cells.
-W: Adding tacrolimus increases risk.
-W: Adding MMF increases immunosuppression.
-W: Steroids alone are not the switch.
-W: Ciclosporin is a CNI.
+E: Switching from a calcineurin inhibitor to an mTOR inhibitor, sirolimus or everolimus, keeps the graft protected while adding an anti-proliferative effect on EBV-driven B cells — immunosuppression that works against the lymphoproliferation rather than for it.
+W: Adding tacrolimus raises the risk. Calcineurin inhibitors suppress exactly the T-cell response needed to control EBV and are among the strongest PTLD risk factors.
+W: Adding mycophenolate deepens immunosuppression and does not target the B-cell proliferation; the aim in PTLD is to reduce net immunosuppression, not increase it.
+W: Adding high-dose steroids alone is not the described switch. Steroids are part of PTLD chemotherapy regimens such as CPR, but as background immunosuppression they work against viral control.
+W: Stopping everything and adding ciclosporin simply substitutes one calcineurin inhibitor for another, keeping the same risk profile.
 
 @T alps | Lymphoproliferative disorders | Autoimmune lymphoproliferative syndrome (ALPS) | easy | Lanzkowsky ch. 16
 R: ALPS = defective FAS-mediated lymphocyte apoptosis → chronic (>6 months) non-malignant lymphadenopathy/splenomegaly, autoimmunity (>80%, mostly cytopenias) and lymphoma risk (<10%, mostly FAS). Hallmark: raised TCRαβ+ CD4−CD8− double-negative T cells (DNTs, normally <1%). Gold standard: genetic testing (FAS, FASLG, CASP10). Sirolimus is the chronic drug of choice; avoid splenectomy.
@@ -317,99 +317,99 @@ Q: The characteristic laboratory finding in ALPS is an increase in:
 - γδ T cells only
 - NK cells
 - Eosinophils
-E: DNTs are normally <1% of T cells; marked elevation is nearly pathognomonic.
-W: CD5+ B cells are CLL.
-W: γδ T cells are not the marker.
-W: NK cells are not the marker.
-W: Eosinophils are not the marker.
+E: The characteristic finding in ALPS is an expansion of TCR alpha-beta positive, CD4-negative, CD8-negative double-negative T cells, normally under 1% of T cells. At 1.5% of lymphocytes or 2.5% of T cells it is a required diagnostic criterion.
+W: CD19+CD5+ B cells are the phenotype of chronic lymphocytic leukaemia and mantle cell lymphoma, and of the normal B1 subset; they are not the ALPS marker.
+W: Gamma-delta T cells are a small normal subset enriched in gut epithelium; the ALPS criterion specifically requires the alpha-beta T-cell receptor on the double-negative cells.
+W: NK cells are not expanded in ALPS. Defective NK function points instead to familial haemophagocytic lymphohistiocytosis, where perforin and degranulation assays are the tests.
+W: Eosinophils are not involved. Eosinophilia suggests hypereosinophilic syndrome, parasitic infection or atopy, none of which is part of ALPS.
 Q: What is the most common genetic type of ALPS?
 * Germline FAS mutation (ALPS-FAS), 60–70%
 - Somatic FAS
 - FASLG
 - CASP10
 - CASP8
-E: Somatic FAS (ALPS-sFAS) is second (~10%).
-W: Somatic FAS is second.
-W: FASLG is rare.
-W: CASP10 is rare.
-W: CASP8 is no longer ALPS.
+E: Germline FAS mutation, ALPS-FAS, accounts for 60 to 70% of cases and is the commonest genetic type. Somatic FAS mutation confined to the double-negative T cells, ALPS-sFAS, is second at about 10%.
+W: Somatic FAS is the second commonest type at roughly 10%, and is the one that gives a falsely normal apoptosis assay because the mutation sits only in the double-negative cells.
+W: FASLG mutations are a rare cause, and unlike death-domain FAS mutations they are not particularly linked to secondary lymphoma.
+W: CASP10 mutation (ALPS-CASP10) is rare, accounting for a very small minority of cases.
+W: CASP8 deficiency is no longer classified as ALPS; it was reclassified as CASP8 deficiency state, an immunodeficiency with defective lymphocyte activation.
 Q: Why is the in vitro Fas-mediated apoptosis assay falsely normal in ALPS-sFAS?
 * The somatic mutation is confined to DNTs, which do not survive in routine culture
 - FAS is normal in all cells
 - The assay detects only FASL defects
 - Apoptosis is excessive
 - B cells carry the mutation
-E: Diagnosis is made by sequencing sorted DNTs.
-W: FAS is mutated in DNTs.
-W: The assay tests FAS signalling.
-W: Apoptosis is defective.
-W: The mutation is in DNTs.
+E: The in vitro Fas-mediated apoptosis assay is falsely normal in ALPS-sFAS because the somatic mutation is confined to the double-negative T cells, which do not survive routine culture — so the cells tested are genetically normal. Diagnosis needs sequencing of sorted double-negative cells.
+W: FAS being normal in all cells is not the case; it is mutated, but only in the double-negative population, which is precisely the subtlety.
+W: The assay testing only FASL defects is incorrect; it measures Fas signalling after receptor cross-linking, which is why a germline FAS mutation gives an abnormal result.
+W: Apoptosis being excessive is the opposite of the ALPS defect. Failure of Fas-mediated apoptosis is what lets the double-negative cells accumulate.
+W: B cells carrying the mutation is wrong; the somatic mutation arises in a T-cell precursor and is found in the double-negative T cells.
 Q: The drug of choice for chronic ALPS therapy is:
 * Sirolimus
 - Rituximab
 - Cyclophosphamide
 - Hydroxyurea
 - Imatinib
-E: Target trough 5–15 ng/mL; steroids are for short-term flares only.
-W: Rituximab risks hypogammaglobulinaemia.
-W: Cyclophosphamide is not standard.
-W: Hydroxyurea is not used.
-W: Imatinib is not used.
+E: Sirolimus is the drug of choice for chronic ALPS, with a target trough of 5 to 15 ng/mL. It reduces the double-negative T-cell population and controls autoimmune cytopenias; steroids are kept for short-term flares.
+W: Rituximab is effective for the cytopenias but causes prolonged and sometimes permanent hypogammaglobulinaemia in ALPS, which is why it is avoided as long-term therapy.
+W: Cyclophosphamide is not standard in ALPS. Its toxicity and leukaemogenic risk are unjustified in a non-malignant condition that responds to sirolimus.
+W: Hydroxyurea has no role in ALPS. It is used in sickle cell disease and in the myeloproliferative neoplasms to reduce cell counts.
+W: Imatinib is not used in ALPS. It is a tyrosine kinase inhibitor for BCR-ABL1-positive and KIT-driven disease.
 Q: Why should splenectomy be avoided in ALPS?
 * Very high risk of post-splenectomy sepsis despite vaccination and prophylaxis
 - It worsens lymphadenopathy
 - It causes lymphoma
 - It is technically impossible
 - It eliminates DNTs needed for diagnosis
-E: It is reserved for refractory severe hypersplenism.
-W: It does not worsen nodes.
-W: It does not cause lymphoma.
-W: It is possible.
-W: It does not eliminate DNTs.
+E: Splenectomy is avoided in ALPS because the risk of post-splenectomy sepsis is very high despite vaccination and penicillin prophylaxis — higher than in other indications. It is reserved for refractory, severe hypersplenism.
+W: It worsens lymphadenopathy is not the reason; removing the spleen does not drive nodal disease, and sirolimus is what reduces the lymphoproliferation.
+W: It causes lymphoma is incorrect; the lymphoma risk in ALPS comes from dominant-negative FAS death-domain mutations, not from surgery.
+W: It is technically impossible is untrue — the operation is feasible, often laparoscopically; the objection is the lifelong infection risk afterwards.
+W: It eliminates DNTs needed for diagnosis is wrong; double-negative T cells circulate and are measured in blood, so splenectomy does not remove the diagnostic test.
 Q: Which biomarker is a secondary accessory criterion for ALPS?
 * Plasma vitamin B12 >1500 ng/L
 - Ferritin >10,000
 - IgE >1000
 - Low IL-10
 - Low soluble FASL
-E: Others: sFASL >200 pg/mL, IL-10 >20 pg/mL, IL-18 >500 pg/mL.
-W: Ferritin is HLH.
-W: IgE is not the criterion.
-W: IL-10 is raised, not low.
-W: sFASL is raised, not low.
+E: Plasma vitamin B12 above 1500 ng/L is a secondary accessory criterion for ALPS, alongside soluble FAS ligand above 200 pg/mL, IL-10 above 20 pg/mL and IL-18 above 500 pg/mL.
+W: Ferritin above 10,000 is a hallmark of haemophagocytic lymphohistiocytosis, where it is both diagnostic and a measure of disease activity; it is not an ALPS criterion.
+W: IgE above 1000 points to hyper-IgE syndrome, atopy or parasitic infection, none of which features in the ALPS criteria.
+W: Low IL-10 is the wrong direction; IL-10 is raised in ALPS, above 20 pg/mL, as an accessory criterion.
+W: Low soluble FAS ligand is also the wrong direction; sFASL is raised above 200 pg/mL, reflecting the failure of Fas-mediated apoptosis.
 Q: Somatic NRAS/KRAS mutations in lymphocytes with an ALPS-like JMML-like picture define:
 * RAS-associated autoimmune leukoproliferative disease (RALD)
 - ALPS-FAS
 - CHAI
 - ALPS-CASP10
 - XLP
-E: Formerly called ALPS type IV.
-W: ALPS-FAS is FAS.
-W: CHAI is CTLA4.
-W: CASP10 is ALPS-CASP10.
-W: XLP is SAP/XIAP.
+E: Somatic NRAS or KRAS mutation in lymphocytes, with an ALPS-like picture overlapping juvenile myelomonocytic leukaemia, defines RAS-associated autoimmune leukoproliferative disease (RALD), formerly called ALPS type IV.
+W: ALPS-FAS is caused by germline FAS mutation and is defined by a raised double-negative T-cell count with defective Fas-mediated apoptosis, not by RAS-pathway mutation.
+W: CHAI is CTLA4 haploinsufficiency with autoimmune infiltration — lymphoproliferation with enteropathy, cytopenias and lung infiltrates — treated with abatacept.
+W: ALPS-CASP10 is the rare caspase-10 form of ALPS, again a defect in the apoptotic pathway rather than in RAS signalling.
+W: XLP is caused by SH2D1A or XIAP mutation and presents with EBV-driven haemophagocytic lymphohistiocytosis, not with a JMML-like monocytosis.
 Q: Which FAS mutations particularly predispose to secondary lymphoma?
 * Dominant-negative mutations in the intracellular death domain (exon 9)
 - Extracellular domain truncations
 - Somatic FAS in DNTs only
 - FASLG mutations
 - CASP10 mutations
-E: Malignancy occurs in <10% of ALPS, mostly ALPS-FAS.
-W: Extracellular truncations carry lower risk.
-W: Somatic FAS is less linked.
-W: FASLG is not linked.
-W: CASP10 is not linked.
+E: Dominant-negative mutations in the intracellular death domain, encoded by exon 9, carry the highest risk of secondary lymphoma, because one mutant subunit poisons the whole Fas trimer. Malignancy still occurs in under 10% of ALPS, nearly all in ALPS-FAS.
+W: Extracellular domain truncations produce haploinsufficiency rather than a dominant-negative effect and carry a lower lymphoma risk and lower penetrance.
+W: Somatic FAS confined to the double-negative T cells is not linked to lymphoma in the same way; the mutation is not present in the B-cell compartment.
+W: FASLG mutations are rare and are not associated with the increased lymphoma risk seen with death-domain FAS mutations.
+W: CASP10 mutations are a rare cause of ALPS and carry no particular lymphoma predisposition.
 Q: More than 80% of ALPS patients develop autoimmunity, most commonly:
 * Autoimmune cytopenias (ITP, AIHA, neutropenia)
 - Type 1 diabetes
 - Thyroiditis
 - Uveitis
 - Glomerulonephritis
-E: Urticaria occurs in ~10%.
-W: T1DM is uncommon.
-W: Thyroiditis is uncommon.
-W: Uveitis is uncommon.
-W: GN is uncommon.
+E: Over 80% of patients with ALPS develop autoimmunity, most often autoimmune cytopenias — immune thrombocytopenia, autoimmune haemolytic anaemia and neutropenia, frequently in combination as Evans syndrome. Urticaria occurs in about 10%.
+W: Type 1 diabetes is uncommon in ALPS. Autoimmunity here is directed at blood cells rather than at endocrine tissue.
+W: Thyroiditis is uncommon in ALPS, unlike in the common variable immunodeficiency and IPEX-type disorders where endocrine autoimmunity is prominent.
+W: Uveitis is uncommon in ALPS; it is a recognised feature of XIAP deficiency (XLP2) instead.
+W: Glomerulonephritis is uncommon in ALPS. It occurs in systemic lupus erythematosus, which shares the lymphadenopathy and cytopenias but has a different serology.
 
 Q: What fraction of circulating T cells are normally TCRαβ+ double-negative T cells?
 * Less than 1%
@@ -417,19 +417,19 @@ Q: What fraction of circulating T cells are normally TCRαβ+ double-negative T 
 - About 25%
 - About 50%
 - About 75%
-E: An elevated DNT count (≥1.5% of total lymphocytes, or ≥2.5% of T cells) is a required ALPS criterion.
-W: 10% overestimates.
-W: 25% overestimates.
-W: 50% overestimates.
-W: 75% overestimates.
+E: TCR alpha-beta positive double-negative T cells are normally under 1% of circulating T cells. The diagnostic threshold for ALPS is at least 1.5% of total lymphocytes or 2.5% of T cells, which is a required criterion.
+W: About 10% is far above the normal range and would itself meet the ALPS criterion several times over.
+W: About 25% is well into the pathological range; such counts are seen only in florid ALPS.
+W: About 50% is implausible for a normal subset, since CD4 and CD8 single-positive cells make up the great majority of circulating T cells.
+W: About 75% would leave almost no conventional helper or cytotoxic T cells, which is incompatible with normal immunity.
 Q: Why can a heterozygous FAS mutation cause ALPS?
 * The mutant protein acts dominant-negatively on wild-type Fas
 - It causes complete gene deletion on both alleles
 - It increases Fas ligand
 - It blocks perforin
 - It deletes the FAS ligand gene on both alleles
-E: The Fas receptor is a trimer, so one mutant subunit impairs signalling. Penetrance still varies.
-W: One allele is mutated.
-W: FASL is not increased.
-W: Perforin is unrelated.
-W: FASLG is not deleted.
+E: A single mutant subunit is enough because the Fas receptor signals as a trimer, so a mutant protein assembled into the complex blocks signalling by the wild-type subunits — a dominant-negative effect. Penetrance still varies within families.
+W: Complete deletion of both alleles is not what happens; ALPS-FAS is heterozygous, and biallelic loss produces a far more severe, early-onset phenotype.
+W: Increasing Fas ligand is not the mechanism. Soluble FAS ligand is raised in ALPS, but as a consequence of the signalling block, not as its cause.
+W: Blocking perforin is the mechanism of familial haemophagocytic lymphohistiocytosis, where cytotoxic granule delivery fails; ALPS is a defect of apoptosis instead.
+W: Deleting the FAS ligand gene on both alleles describes the rare ALPS-FASLG form, which is recessive and does not explain how a heterozygous FAS mutation causes disease.

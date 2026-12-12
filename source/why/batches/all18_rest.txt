@@ -1,0 +1,288 @@
+@W cf776e6939
+E: Down syndrome carries about a 20-fold higher risk of acute lymphoblastic leukaemia. The myeloid risk is far greater still, roughly 150-fold for megakaryoblastic AML.
+- 2-fold badly underestimates it. A risk of that order would not make Down syndrome the leading constitutional predisposition to childhood leukaemia.
+- 5-fold still underestimates the ALL risk, and would not explain why 2 to 3% of all childhood ALL occurs in children with Down syndrome.
+- 100-fold approaches the myeloid figure rather than the lymphoid one; the megakaryoblastic AML risk is roughly 150-fold.
+- 500-fold is far too high for either lineage, and exceeds even the myeloid leukaemia excess.
+@W a09a048414
+E: About half of Down syndrome ALL cases carry CRLF2 rearrangement, most often the P2RY8-CRLF2 pseudoautosomal deletion, and roughly a third carry an activating JAK2 mutation. T-ALL and the favourable B-ALL subtypes are both rare.
+- ETV6-RUNX1 is under-represented in Down syndrome ALL. It is the commonest fusion in non-Down childhood B-ALL at about 25%, and its scarcity here is part of why outcomes are worse.
+- High hyperdiploidy is also less common in Down syndrome ALL. In other children it accounts for 25 to 30% of B-ALL and carries a favourable prognosis.
+- KMT2A rearrangement is rare in Down syndrome ALL. It is the dominant lesion of infant ALL, and Down syndrome ALL is itself rare in infancy.
+- NOTCH1 mutation belongs to T-ALL, which is distinctly uncommon in Down syndrome; over 95% of these leukaemias are B-precursor.
+@W 4fd8b73e19
+E: Children with Down syndrome are kept in hospital through induction until marrow recovery, because treatment-related mortality from infection is the main cause of their excess deaths. Immunoglobulins are monitored with IVIG if low, and any clinical change prompts cultures and antibiotics.
+- Omitting all intrathecal therapy would leave the central nervous system untreated; intrathecal prophylaxis remains essential, and Down syndrome ALL is not a low-risk CNS group.
+- Double-dose methotrexate is the opposite of what is needed. Methotrexate doses are reduced in Down syndrome because the extra copy of the reduced folate carrier gene on chromosome 21 increases toxicity.
+- Withholding antibiotics until fever and neutropenia coincide is too late in this group; prophylaxis is recommended, and infection is the principal killer.
+- Discharge on day 1 increases infection deaths, which is precisely the problem that prolonged inpatient care is intended to prevent.
+@W 32122908e8
+E: Favourable cytogenetics — ETV6-RUNX1 and high hyperdiploidy — and T-cell phenotype are all less common in Down syndrome ALL, which is almost entirely B-precursor with more CRLF2, JAK2 and IKZF1 lesions.
+- CRLF2 rearrangements are more common, not less, occurring in about half of Down syndrome ALL against roughly 5 to 10% of other childhood B-ALL.
+- JAK2 mutations are enriched in Down syndrome ALL, affecting about a third, usually alongside CRLF2 rearrangement.
+- Age 1 to 10 years is the usual range in Down syndrome ALL as in other children; the age distribution is broadly similar, apart from the rarity of infant cases.
+- B-precursor phenotype is almost universal in Down syndrome ALL, so it is more rather than less common than in other children.
+@W c8f5e95855
+E: Treatment-related mortality, chiefly from infection, accounts for most of the excess mortality in Down syndrome ALL, alongside mucositis and methotrexate toxicity. Relapse is also commoner, but toxic death is the larger excess.
+- Relapse alone does contribute, because favourable genetic subtypes are scarce, but it does not account for most of the difference from other children.
+- CNS disease is not the main cause. Intrathecal therapy is given as usual and central nervous system relapse is not disproportionately frequent.
+- Testicular relapse is not the main cause; isolated testicular relapse now accounts for only about 2% of relapses overall.
+- Secondary malignancy is not the main cause of excess death during or after ALL therapy in Down syndrome.
+@W b4610c2e38
+E: Methotrexate toxicity — mucositis and myelosuppression — is notably increased, because the reduced folate carrier gene lies on chromosome 21 and the extra copy increases cellular uptake. High-dose methotrexate is therefore often dose-reduced.
+- Vincristine neuropathy is not specifically increased in Down syndrome; it is predicted instead by CEP72 promoter genotype and by CYP3A5 non-expresser status.
+- Asparaginase allergy is not specifically increased either; it is linked to HLA-DRB1*07:01 and GRIA1 variants.
+- Steroids are not cardiotoxic. The cardiac concern in Down syndrome is congenital heart disease before anthracyclines, which is why echocardiography is mandatory.
+- Cytarabine is not ototoxic. Ototoxicity belongs to the platinum drugs and the aminoglycosides.
+@W 3753fb17ce
+E: Induction is modified by avoiding anthracyclines where risk allows and by enhancing infection prophylaxis, because treatment-related mortality rather than resistant disease drives the worse outcome.
+- Doubling the dexamethasone dose would increase infection risk and hyperglycaemia, both already elevated in Down syndrome.
+- Adding cranial radiotherapy is not indicated; intrathecal therapy controls the central nervous system, and radiotherapy adds late neurocognitive and endocrine damage.
+- Mandatory transplantation is not part of first-line treatment; outcomes with chemotherapy are good when toxic death is avoided, and transplant mortality in Down syndrome is high.
+- Omitting intrathecal therapy would expose the child to central nervous system relapse and is never part of the modification.
+@W bc85e21c13
+E: Hyperglycaemia and hypothyroidism are both monitored: children with Down syndrome have a high background rate of hypothyroidism, and steroid-induced diabetes is commoner in this group.
+- Hypercalcaemia is not a specific concern in Down syndrome. It arises with bone metastasis, ATRA therapy or certain lymphomas.
+- Hyperprolactinaemia is not linked to Down syndrome or to ALL therapy; it follows pituitary disease or dopamine antagonist drugs.
+- Hyperaldosteronism is not linked to Down syndrome or to leukaemia treatment.
+- Acromegaly is not linked; it results from a growth-hormone-secreting pituitary adenoma.
+@W be282f9ea1
+E: Down syndrome ALL has an inferior outcome, with event-free survival about 10 to 15% lower than in other children, from both more relapse and more treatment-related mortality.
+- Superior is the opposite of what every series shows; the gap persists even in modern protocols with reduced-intensity blocks.
+- Identical in all studies is not the case; the inferior outcome is a consistent finding across COG, BFM and international registries.
+- Uniformly fatal is far too pessimistic. Most children with Down syndrome ALL are cured, which is why toxicity reduction rather than intensification is the strategy.
+- Better only for T-ALL cannot apply, because T-ALL is rare in Down syndrome; over 95% of cases are B-precursor.
+@W d17196bbb0
+E: Myeloid leukaemia of Down syndrome is highly chemosensitive because of the truncating GATA1 mutation and the associated drug handling, so it is treated with reduced intensity and has an excellent outcome.
+- Transplantation in first remission is not needed; the disease responds so well to reduced-intensity chemotherapy that transplant would add unjustified mortality.
+- Occurring only after age 10 is wrong; myeloid leukaemia of Down syndrome occurs under 4 years, usually preceded by months of myelodysplasia.
+- CD10 positivity belongs to common B-ALL. These blasts are megakaryoblastic, expressing CD41, CD42b and CD61.
+- Never relapsing is untrue; relapse does occur in a small minority and is very difficult to salvage, which is the one hard problem in this otherwise favourable disease.
+@W 701d9fedaf
+E: Congenital heart disease affects about 40 to 50% of children with Down syndrome, so echocardiography before anthracyclines is mandatory and influences whether they are given at all.
+- Anthracyclines are not contraindicated in every patient with Down syndrome; they are used with care after cardiac assessment, and avoided preferentially in standard-risk disease.
+- Vincristine does not cause arrhythmia, in Down syndrome or otherwise; its dose-limiting toxicity is peripheral and autonomic neuropathy.
+- No cardiac evaluation is unsafe given the background rate of structural heart disease; echocardiography is required before anthracycline exposure.
+- Avoiding steroids because of heart disease is not a recognised modification; steroids are reduced or watched because of infection and hyperglycaemia risk.
+@W 62121bf7a8
+E: Down syndrome ALL is rare in infancy, unlike transient abnormal myelopoiesis and myeloid leukaemia of Down syndrome, which are diseases of the newborn and the first 4 years. The ALL age distribution otherwise resembles that of other children.
+- Occurring mostly in infants describes the myeloid, not the lymphoid, disease of Down syndrome.
+- Occurring only over 15 is wrong; most cases fall in the usual 1 to 10-year childhood peak.
+- Being equally common in infancy is incorrect; infant Down syndrome ALL is distinctly rare while transient abnormal myelopoiesis affects about 10% of these neonates.
+- Never developing ALL before 5 is untrue; many cases occur within the usual childhood peak between 2 and 5 years.
+@W 6526330990
+E: Efforts in standard-risk Down syndrome ALL focus on reducing toxicity — enhanced leucovorin rescue, anthracycline sparing, better infection prophylaxis — because treatment-related death, not resistant leukaemia, drives the excess mortality.
+- Intensifying induction with four drugs increases treatment-related mortality in this group, which is exactly the problem to be solved.
+- Adding cranial radiotherapy is not the strategy; it adds late neurocognitive and endocrine toxicity without addressing toxic death.
+- Transplantation in first remission is not standard, and carries high transplant-related mortality in Down syndrome.
+- Avoiding maintenance would increase relapse; maintenance is still given, with careful attention to mercaptopurine and methotrexate tolerance.
+@W f1d9391faf
+E: An activating JAK2 mutation, typically at R683, co-occurs with CRLF2 rearrangement in about half of CRLF2-positive Down syndrome ALL. Together they give constitutive JAK-STAT signalling and make JAK inhibition a rational approach.
+- FLT3-ITD is an acute myeloid leukaemia lesion, an in-frame duplication in the juxtamembrane domain whose allelic ratio determines risk.
+- NPM1 mutation is also an AML lesion, a four-base insertion in exon 12 that displaces nucleophosmin into the cytoplasm.
+- KIT mutation accompanies the core binding factor AMLs, t(8;21) and inv(16), where it worsens the otherwise favourable prognosis.
+- IDH1 mutation occurs in adult AML and in glioma, producing the oncometabolite 2-hydroxyglutarate; it is not a paediatric ALL lesion.
+@W 1d3c431e3c
+E: Relapse risk is higher in Down syndrome ALL than in other children, largely because the favourable genetic subtypes are under-represented and CRLF2, JAK2 and IKZF1 lesions are over-represented.
+- Lower is the opposite of the observed pattern and would not fit the 10 to 15% lower event-free survival.
+- Equal is not what the data show; relapse is consistently more frequent, and adds to the excess treatment-related mortality.
+- Zero is clearly wrong; relapse is one of the two reasons outcomes are worse.
+- Only late relapse is not the pattern; relapses occur across the usual time distribution, early as well as late.
+@W 0c79583c38
+E: About 10% of the population carries at least one variant TPMT allele and is an intermediate metaboliser; roughly 1 in 300 is homozygous deficient and needs about a tenth of the standard mercaptopurine dose.
+- 0.3% is the frequency of homozygous deficiency, 1 in 300, not of carrying a single variant allele.
+- 1% greatly underestimates heterozygosity, which is about one person in ten.
+- 25% overestimates it; a quarter of the population does not require dose reduction.
+- 50% is far too high and would make reduced dosing the norm rather than the exception.
+@W 4fc0e79cb3
+E: TPMT and NUDT15 are the genes to test. Variants in either impair mercaptopurine handling and cause profound myelosuppression at standard doses; homozygotes need very large reductions.
+- CYP3A4 and CYP2D6 do not metabolise mercaptopurine. CYP3A5 is relevant to vincristine clearance, and CYP2D6 to codeine and tamoxifen.
+- DPYD affects fluoropyrimidines such as 5-fluorouracil and capecitabine, and UGT1A1 affects irinotecan — neither is a thiopurine gene.
+- G6PD deficiency matters before rasburicase, where it causes haemolysis and methaemoglobinaemia; SLCO1B1 variants affect methotrexate clearance.
+- ABCB1 and MTHFR have been studied in chemotherapy pharmacogenetics but are not the genes behind thiopurine myelosuppression.
+@W 1040e6e8b9
+E: TPMT inactivates mercaptopurine by S-methylation to methylmercaptopurine, a reaction that competes with HPRT-mediated activation to the cytotoxic thioguanine nucleotides.
+- Glucuronidation is the UGT reaction, relevant to irinotecan's active metabolite SN-38 and to bilirubin conjugation, not to thiopurines.
+- Acetylation is the NAT2 reaction, which determines slow and fast acetylator status for isoniazid, hydralazine and sulfonamides.
+- Hydroxylation via CYP2D6 is not how mercaptopurine is cleared; the competing non-TPMT route is oxidation by xanthine oxidase, which is why allopurinol interacts.
+- Sulfation is a phase II conjugation reaction for other substrates and plays no part in thiopurine inactivation.
+@W cd6c2471c6
+E: A homozygous TPMT-deficient child, about 1 in 300 of the population, should receive roughly 10% of the standard mercaptopurine dose, or the same reduced dose three times weekly, because standard dosing causes life-threatening myelosuppression.
+- Double the standard dose would be lethal in a patient who cannot inactivate the drug at all.
+- The standard dose is precisely what causes prolonged, profound and sometimes fatal marrow aplasia in these children.
+- No thiopurine ever is unnecessarily restrictive; the drug can be given safely at greatly reduced dose with close blood count monitoring.
+- 50% of the dose is the heterozygote range and is far too much for a homozygous deficient patient.
+@W 0ec21903ea
+E: TPMT heterozygotes, about 10% of Caucasians, start at roughly 30 to 50% of the standard dose and are then titrated on blood counts, as recommended by CPIC for intermediate metabolisers.
+- Double dosing would cause severe myelotoxicity in someone with half-normal inactivating capacity.
+- No change risks significant toxicity in a proportion of heterozygotes, which is why a reduced starting dose is advised.
+- Avoiding all thiopurines is unnecessary; most heterozygotes tolerate maintenance well once the dose is adjusted.
+- Switching to thioguanine does not help, because thioguanine is also a TPMT substrate; it also carries a higher risk of sinusoidal obstruction syndrome.
+@W 02a6140beb
+E: NUDT15 variants are particularly common in East Asian and Hispanic populations. The enzyme dephosphorylates the active thioguanine triphosphate, so loss of function causes severe thiopurine intolerance even when TPMT is normal.
+- Northern Europeans rarely carry NUDT15 variants; in that population TPMT genotyping captures most of the risk.
+- Sub-Saharan African populations are not where NUDT15 variants concentrate; the TPMT*3C allele is the relevant variant there.
+- Ashkenazi Jewish populations are not specifically affected; NUDT15 deficiency is not among the founder variants described in that group.
+- Being absent in all populations is clearly wrong, since NUDT15 testing is now recommended alongside TPMT precisely because the variants are common in some groups.
+@W 11af69e837
+E: TPMT*3A is the commonest non-functional allele in Caucasians, carrying two missense changes on the same haplotype. TPMT*3C predominates in East Asian and African populations.
+- TPMT*3C is the dominant variant allele in East Asian and African populations, not in Caucasians.
+- TPMT*2 is rare in every population studied and accounts for only a small share of deficiency.
+- TPMT*1 is the wild-type, fully functional allele, so it cannot be a cause of deficiency.
+- NUDT15*3 is a variant of a different gene entirely; it causes thiopurine intolerance through failure to dephosphorylate thioguanine triphosphate.
+@W b83f250adf
+E: Patients with high TPMT activity shunt mercaptopurine towards methylmercaptopurine, giving hepatotoxicity with low and therapeutically inadequate thioguanine nucleotide levels. Adding allopurinol with a reduced mercaptopurine dose redirects metabolism back towards thioguanine nucleotides.
+- High thioguanine nucleotides with severe myelosuppression is the picture of low TPMT activity, the opposite metabolic problem.
+- No metabolite effect is incorrect; the whole point of the shunting phenotype is a measurably skewed metabolite ratio.
+- Cardiotoxicity is not a thiopurine effect; it belongs to the anthracyclines and to high-dose cyclophosphamide.
+- Ototoxicity is not a thiopurine effect either; it follows platinum drugs and aminoglycosides.
+@W 6eb80e7072
+E: TPMT and NUDT15 genotyping is preferred before starting thiopurines, or TPMT phenotype if the patient has not been transfused recently — transfused red cells carry donor enzyme and invalidate phenotyping for about 3 months.
+- Serum IgG does not predict thiopurine toxicity; it is monitored for other reasons, such as after rituximab or CAR-T therapy.
+- HLA typing predicts other drug reactions — abacavir hypersensitivity with HLA-B*57:01, carbamazepine reactions with HLA-B*15:02 — not thiopurine myelosuppression.
+- G6PD level is checked before rasburicase, which causes haemolysis and methaemoglobinaemia in deficiency.
+- A thrombophilia screen has no bearing on thiopurine dosing; it is considered around asparaginase and central venous lines.
+@W 647aafe119
+E: Allopurinol inhibits xanthine oxidase, one of the two routes that clear mercaptopurine, so levels rise sharply and the dose must be cut to 25 to 33%. Oral thioguanine is not affected, because it does not depend on xanthine oxidase.
+- Inducing TPMT is not the mechanism; allopurinol acts on the oxidative route, and the paradoxical benefit in shunters comes from redirecting metabolism, not from changing TPMT.
+- Reducing absorption is not the interaction; the problem is impaired clearance after absorption.
+- Having no interaction is wrong, and a dangerous assumption: full-dose mercaptopurine with allopurinol produces severe myelosuppression.
+- Increasing renal excretion is the opposite of the effect; the drug is cleared more slowly, not faster.
+@W 6926634cd9
+E: SLCO1B1 polymorphisms alter the OATP1B1 transporter that handles methotrexate, changing clearance and the risk of gastrointestinal toxicity and delayed elimination.
+- TPMT*3A affects thiopurine inactivation through S-methylation, not methotrexate transport.
+- CYP3A5*3 is the non-expresser allele affecting vincristine clearance, and predicts more neuropathy.
+- UGT1A1*28 reduces glucuronidation of SN-38 and increases irinotecan toxicity, giving diarrhoea and neutropenia.
+- DPYD*2A impairs dihydropyrimidine dehydrogenase and causes severe fluoropyrimidine toxicity.
+@W bb831965eb
+E: CYP3A5 non-expressers clear vincristine more slowly and have increased neurotoxicity. Expressers, who are more common in people of African ancestry, metabolise it faster and have less neuropathy.
+- Reduced neurotoxicity describes the expresser, not the non-expresser, phenotype; the direction is reversed.
+- Increased cardiotoxicity is not a vincristine problem; the vinca alkaloids spare the heart, unlike the anthracyclines.
+- No effect understates a difference that is clinically relevant enough to help explain population differences in vincristine neuropathy.
+- Hepatotoxicity is not the issue; vincristine is cleared hepatically but its dose-limiting toxicity is neurological.
+@W 29636884d5
+E: A promoter polymorphism in CEP72 predicts vincristine-induced neuropathy; children homozygous for the risk allele have more frequent and more severe neuropathy.
+- TPMT*3C affects thiopurine inactivation, not tubulin biology or vincristine handling.
+- NUDT15 variants also affect thiopurines, causing myelosuppression through failure to dephosphorylate thioguanine triphosphate.
+- ARID5B variants affect susceptibility to developing ALL and are associated with hyperdiploid disease, not with vincristine toxicity.
+- GATA3 variants affect ALL risk and are linked to Ph-like disease and relapse, again not to neuropathy.
+@W cf33dd78f4
+E: Germline ARID5B and GATA3 variants affect susceptibility to ALL and the risk of relapse, with GATA3 particularly linked to Ph-like disease. Genome-wide studies implicate ARID5B, IKZF1, CEBPE, CDKN2A and GATA3.
+- Asparaginase allergy is linked to HLA-DRB1*07:01 and GRIA1 variants, which affect antibody formation against the E. coli enzyme.
+- Anthracycline cardiotoxicity has been linked to other variants, including CBR3 and RARG, which alter anthracycline metabolism.
+- Thiopurine intolerance is governed by TPMT and NUDT15, through impaired inactivation and dephosphorylation respectively.
+- Cisplatin hearing loss has been linked to TPMT, COMT and ACYP2 variants, a separate pharmacogenetic story.
+@W e9601b534b
+E: HLA-DRB1*07:01 and GRIA1 variants are associated with asparaginase hypersensitivity; the HLA allele increases the formation of antibodies against E. coli asparaginase.
+- TPMT*2 is a rare non-functional thiopurine allele and has no bearing on asparaginase reactions.
+- CYP2D6 variation affects codeine activation and tamoxifen, not asparaginase immunogenicity.
+- G6PD deficiency matters before rasburicase, where it causes haemolysis, not before asparaginase.
+- MTHFR variants have been studied in methotrexate toxicity with inconsistent results and are not linked to asparaginase allergy.
+@W e9232a2de0
+E: Mitoxantrone-based reinduction proved superior in the UK ALL R3 trial, improving progression-free and overall survival enough that the idarubicin arm was closed early.
+- Idarubicin-based reinduction was the comparator arm and performed worse, which is what the trial established.
+- Clofarabine was not the intervention in ALL R3; it has been studied in other relapse regimens.
+- Blinatumomab alone was not part of ALL R3; its relapse role was established later, in AALL1331 and in European trials.
+- Imatinib was not the intervention; tyrosine kinase inhibitors are relevant only to Philadelphia-positive disease, a small subset.
+@W 962174c7f5
+E: Intrathecal chemotherapy alone is inadequate because submicroscopic marrow disease is almost always present, and more than half go on to marrow relapse without systemic treatment. Full systemic reinduction with dexamethasone, asparaginase, high-dose methotrexate and high-dose cytarabine is essential.
+- Intrathecal drugs do reach the cerebrospinal fluid; the limitation is that they do not treat the marrow.
+- Radiotherapy alone does not prevent marrow relapse either, for the same reason: it is a local treatment for an occultly systemic disease.
+- Toxicity is not the reason intrathecal therapy is insufficient; it is well tolerated and remains part of treatment.
+- CNS relapse is frequently isolated rather than combined with testicular relapse, so that cannot be the explanation.
+@W ceb425e52b
+E: For an isolated central nervous system relapse after a first remission of at least 18 months in a child not previously irradiated, the POG approach gives intensive chemotherapy first and then delayed cranial irradiation to 18 Gy. With first remission under 18 months, 24 Gy cranial plus 15 Gy spinal is used.
+- Craniospinal 24/15 Gy given at the time of relapse was the historical approach and is reserved for the shorter-remission group; delaying radiotherapy allows systemic chemotherapy to work first.
+- No radiotherapy at all would leave the sanctuary site under-treated; irradiation remains part of the plan in this setting.
+- Whole-body irradiation is a transplant conditioning regimen, not a treatment for isolated central nervous system relapse.
+- Spinal irradiation alone would miss the cranial compartment, which is the principal site of disease.
+@W 3bd80cd998
+E: Four-year event-free survival after isolated central nervous system relapse is about 78% when the first remission lasted at least 18 months, against 52% when it was shorter; the overall figure is around 70%.
+- About 20% is far too pessimistic for late isolated central nervous system relapse, which is among the more salvageable relapse patterns.
+- About 40% is closer to the outcome of early marrow relapse than to late isolated central nervous system relapse.
+- About 52% is the figure for a first remission shorter than 18 months, not for the longer-remission group.
+- About 95% overstates it; this is the first-remission cure rate for newly diagnosed ALL, not post-relapse survival.
+@W 877c1382d5
+E: T-cell immunophenotype is a recognised risk factor for central nervous system relapse, alongside high white cell count, blasts in the cerebrospinal fluid at diagnosis and unfavourable genetics.
+- Female sex is not a risk factor for central nervous system relapse; male sex carries the testicular relapse risk instead.
+- Age 2 to 5 years is a favourable feature in ALL generally and does not increase central nervous system relapse.
+- ETV6-RUNX1 is the most favourable genetic subtype, associated with a low overall relapse rate.
+- A low white cell count at diagnosis is favourable; it is hyperleukocytosis that predicts central nervous system relapse.
+@W 8982b90291
+E: Isolated testicular relapse now accounts for only about 2% of relapses, having fallen as frontline systemic therapy improved. Testicular radiotherapy may be avoided if local complete response is achieved.
+- About 15% reflects the era before modern systemic therapy, when the testis was a genuine pharmacological sanctuary.
+- About 30% overestimates it by more than tenfold against contemporary data.
+- About 50% would make testicular relapse the dominant pattern, which it has not been for decades.
+- None is wrong; isolated testicular relapse still occurs occasionally and must be looked for on examination.
+@W 9cba792385
+E: About 10 to 15% of children with ALL relapse. Because ALL is so common, relapsed ALL remains one of the leading causes of cancer death in childhood even though over 90% are cured.
+- About 50% greatly overestimates the current relapse rate and belongs to the 1970s.
+- About 1% underestimates it; if relapse were that rare, relapsed ALL would not be a major cause of childhood cancer death.
+- About 35% overestimates it; that figure fits particular high-risk subgroups rather than ALL as a whole.
+- About 70% is far too high and is incompatible with overall cure rates above 90%.
+@W 882414c187
+E: Time from diagnosis to relapse is the single most important prognostic factor: late relapses do far better than early ones. Site (isolated extramedullary better than marrow), T-cell phenotype and measurable residual disease after reinduction also matter.
+- Patient sex is not the main factor, though boys have the additional risk of testicular relapse.
+- Blood group has no prognostic value in leukaemia.
+- Initial haemoglobin is not prognostic at relapse; it reflects the degree of marrow replacement at presentation.
+- Height is not a prognostic factor; body surface area affects dosing but not outcome.
+@W c76471ac08
+E: In COG definitions a late marrow relapse occurs at least 36 months from diagnosis. Early relapse is under 36 months and very early under 18 months; late marrow relapse is salvageable in roughly 50 to 60%.
+- Within 6 months of diagnosis is very early relapse, the group with the worst outcome and a clear indication for transplantation.
+- Within 18 months is also very early in COG terms, well short of the late threshold.
+- Relapse during induction is not relapse at all but induction failure, a separate and adverse category.
+- Defining late relapse from the end of therapy rather than from diagnosis is the common misreading; the clock starts at diagnosis.
+@W ad2e671e30
+E: Testicular relapse needs full systemic reinduction plus local therapy — orchiectomy or testicular radiotherapy to 24 Gy — if biopsy confirms residual disease after chemotherapy, because occult systemic disease is almost always present.
+- Testicular radiotherapy alone treats the visible site and ignores the marrow, where submicroscopic disease will cause a systemic relapse.
+- Observation is inappropriate for any relapse; untreated it progresses to overt marrow disease.
+- Orchiectomy alone has the same flaw as local radiotherapy, removing the detectable disease but leaving the systemic component.
+- Topical therapy has no role; the testis is not a surface site and the drug would not reach the tumour.
+@W 245c700d62
+E: AALL1331 showed that blinatumomab, replacing intensive chemotherapy blocks before transplant in high and intermediate-risk first relapse, improved disease-free and overall survival with less toxicity and better measurable residual disease clearance. It is now the standard bridge to transplant.
+- Worsened outcomes is the opposite of the trial result, which closed the chemotherapy arm early in favour of blinatumomab.
+- No difference in toxicity is incorrect; blinatumomab produced markedly less myelosuppression, infection and mucositis.
+- Inferior overall survival is the reverse of what was found; overall survival favoured blinatumomab.
+- Given only after transplant is not the design; it was given before transplant, as bridging therapy to achieve a measurable-residual-disease-negative remission.
+@W ae3cf0ad31
+E: Activating NT5C2 mutations are enriched at relapse and confer thiopurine resistance: the mutant 5'-nucleotidase dephosphorylates thiopurine nucleotides so they are exported before they can act. PRPS1 mutations do the same by another route, while CREBBP and NR3C1 lesions mediate steroid resistance.
+- ETV6-RUNX1 is a diagnostic fusion present from the outset and is in fact associated with a favourable outcome, not with acquired resistance.
+- NOTCH1 is a T-ALL driver, mutated in over half of T-ALL at diagnosis, and is associated with a favourable rather than a resistant phenotype.
+- KMT2A rearrangement is a diagnostic lesion of infant and secondary leukaemia, not a mutation selected by thiopurine exposure.
+- JAK2 mutation is a Ph-like lesion present at diagnosis, and its relevance is to JAK inhibition rather than to thiopurine handling.
+@W 569a94f1fd
+E: Transplantation after first relapse is indicated for early marrow relapse, and for late relapse with a poor measurable residual disease response to reinduction. Isolated late extramedullary relapse is treated with chemotherapy and local radiotherapy instead.
+- Not all late isolated central nervous system relapses need transplant; those with a good response are treated with chemotherapy and cranial irradiation.
+- Late testicular relapse with a good response is likewise managed with systemic chemotherapy and local therapy, without transplantation.
+- Any relapse in Down syndrome is not an automatic indication; transplant-related mortality is high in this group and the decision follows the same risk criteria.
+- None is wrong, since early marrow relapse is a clear and accepted indication.
+@W a04ed79b2c
+E: ETV6-RUNX1 ALL with a low white cell count is the exception: it is the most favourable combination in childhood ALL and carries a low risk of central nervous system relapse. The other options are all genuine risk factors.
+- CNS3 status at diagnosis, with five or more white cells per microlitre and blasts on cytospin, is a true risk factor and is treated with intensified intrathecal therapy.
+- T-cell immunophenotype is a true risk factor, which is why T-ALL protocols include more intensive central nervous system directed therapy.
+- A traumatic lumbar puncture with blasts seeds the cerebrospinal fluid and is a true risk factor, which is why the first lumbar puncture should be performed by an experienced operator.
+- A high white cell count at diagnosis is a true risk factor; hyperleukocytosis increases the chance of central nervous system involvement.
+@W 528ef8f6a0
+E: Overall survival after first relapse of childhood ALL is roughly 50%. Late B-lineage relapses do considerably better, while early relapses and T-ALL relapses do considerably worse.
+- 95% is the cure rate for newly diagnosed ALL in first remission, not for relapsed disease.
+- 10% badly underestimates salvage, which has improved with better reinduction, measurable residual disease guided transplantation and immunotherapy.
+- 85% overestimates it; even the most favourable late isolated extramedullary relapses do not reach this figure across the whole relapse population.
+- 5% is far too low and reflects neither historical nor contemporary data.
+@W 040cffa305
+E: Blinatumomab is given as a continuous 28-day infusion because its in vivo half-life is only a few hours; intermittent dosing would leave the CD19-CD3 engager absent for most of each day.
+- Bolus cardiotoxicity is not the reason; blinatumomab is not cardiotoxic, and continuous infusion is driven by pharmacokinetics.
+- Crossing the blood-brain barrier is not the aim; it penetrates the central nervous system poorly, which is why ICANS is treated with steroids rather than tocilizumab.
+- It is not a prodrug needing slow activation; it is an active bispecific antibody construct from the moment it is infused.
+- Precipitation in solution is not the reason; the infusion is stabilised, and the schedule follows the short half-life.
+@W 334deea7e5
+E: Inotuzumab ozogamicin targets CD22, carrying calicheamicin which is internalised and cleaves double-stranded DNA. CD22 is expressed on B lymphoblasts and is retained after CD19-directed therapy.
+- CD19 is the target of blinatumomab and of tisagenlecleucel; CD19 loss after those agents is one reason CD22-directed therapy matters.
+- CD20 is the target of rituximab, used in mature B-cell lymphoma and in some adult B-ALL protocols.
+- CD33 is the target of gemtuzumab ozogamicin, the equivalent calicheamicin conjugate used in acute myeloid leukaemia.
+- CD38 is the target of daratumumab, used in myeloma and in some T-ALL and relapsed leukaemia settings.
+@W 32450ae930
+E: Cytokine release syndrome after CAR-T therapy is treated with tocilizumab, an anti-IL-6 receptor antibody, because macrophage-derived IL-6 drives the fever, hypotension and capillary leak. Severity correlates with tumour burden before infusion.
+- Rituximab depletes normal and malignant B cells and does nothing for an IL-6-driven cytokine storm.
+- Infliximab blocks TNF-alpha and is not first-line; the dominant cytokine in this syndrome is IL-6.
+- Anakinra, an IL-1 receptor antagonist, is used for refractory cytokine release syndrome and for ICANS, not as first-line therapy.
+- G-CSF may worsen cytokine release syndrome and is generally withheld in the early period after CAR-T infusion.
