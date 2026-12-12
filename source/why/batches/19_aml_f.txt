@@ -1,0 +1,104 @@
+@W c9188df606
+E: In AAML0531, adding gemtuzumab ozogamicin (an anti-CD33 antibody linked to calicheamicin) to frontline induction improved EFS; CD33 is expressed in about 90% of AML.
+- Inotuzumab ozogamicin targets CD22 and is used in relapsed B-ALL.
+- Brentuximab vedotin targets CD30 in Hodgkin lymphoma and ALCL.
+- Blinatumomab is a CD19×CD3 bispecific used in B-ALL.
+- Rituximab targets CD20 in mature B-cell lymphoma.
+
+@W 7d065a0b73
+E: Favourable-risk AML, such as t(8;21) with a good MRD response, is not transplanted in first remission, because chemotherapy alone cures most patients and HSCT adds late effects.
+- FLT3-ITD with a high allelic ratio carries high relapse risk and benefits from HSCT.
+- Monosomy 7 is adverse and an HSCT indication.
+- Persistent MRD after induction marks high relapse risk and directs HSCT.
+- t(6;11) KMT2A–AFDN is very high risk and an HSCT indication.
+
+@W 321a5aaeb8
+E: After HSCT for AML, 5-year OS is about 47% for patients transplanted in remission, 28% in relapse and 17% after primary induction failure.
+- 17% is the figure for primary induction failure.
+- 28% is the figure for patients transplanted in relapse.
+- 75% overestimates post-transplant survival in AML.
+- 90% overestimates; it fits APL with modern therapy, not AML transplant.
+
+@W 7e211d109d
+E: COG AAML1831 adds gilteritinib, a selective second-generation FLT3 inhibitor, for FLT3-positive AML; sorafenib and midostaurin are older multikinase agents.
+- Imatinib targets BCR–ABL1 and KIT, used in CML and Ph-positive ALL.
+- Ruxolitinib targets JAK1/2, used in MPNs, GVHD and some Ph-like ALL.
+- Crizotinib targets ALK and ROS1, used in ALK-positive ALCL and inflammatory myofibroblastic tumour.
+- Larotrectinib targets TRK fusions, as in infantile fibrosarcoma.
+
+@W ed9bb49f7b
+E: Overall survival for childhood AML is about 60–70%; APL (above 95%) and Down syndrome myeloid leukaemia (about 80% or more) do much better.
+- 20% fits relapsed or refractory AML, not newly diagnosed AML.
+- 40% underestimates current survival.
+- 85–90% fits childhood ALL or ML-DS, not AML overall.
+- Above 95% fits APL, not AML as a whole.
+
+@W 3d41113f28
+E: CPX-351 is a liposome carrying cytarabine and daunorubicin in a fixed 5:1 molar ratio; it persists in the marrow and may cause less cardiotoxicity.
+- Liposomal vincristine contains only vincristine and is used in ALL.
+- Pegylated liposomal doxorubicin contains only doxorubicin.
+- Liposomal irinotecan contains only irinotecan and is used in solid tumours.
+- Mylotarg is gemtuzumab ozogamicin, an anti-CD33 conjugate, not a liposome.
+
+@W 4812cb701d
+E: AML induction combines cytarabine with an anthracycline, often with etoposide (ADE or 7+3-based regimens); two inductions are followed by high-dose cytarabine intensification, without maintenance.
+- Vincristine, prednisone and asparaginase is ALL induction.
+- ATRA is the backbone of APL treatment, combined with arsenic.
+- Imatinib is for Ph-positive disease such as CML and Ph-positive ALL.
+- R-CHOP is for mature B-cell lymphoma.
+
+@W 94b77c6a86
+E: Gemtuzumab ozogamicin targets CD33; in AAML0531 it improved EFS, especially in KMT2A-rearranged AML and with high CD33 expression.
+- CD19 is targeted by blinatumomab and tisagenlecleucel in B-ALL.
+- CD22 is targeted by inotuzumab in B-ALL.
+- CD123 is an investigational AML target, not gemtuzumab's.
+- CD20 is targeted by rituximab in B-cell lymphoma.
+
+@W eb25db4641
+E: Maintenance gives no benefit in non-APL paediatric AML and is omitted; AML therapy is short and intensive, lasting about 6 months.
+- Two to three years of maintenance is the ALL approach.
+- Daily 6-MP with weekly methotrexate is ALL maintenance.
+- Post-transplant maintenance, such as with FLT3 inhibitors, is used in trials, not routinely.
+- Core-binding factor AML does not receive maintenance either.
+
+@W 1ae95c9a8f
+E: AML MRD by flow cytometry is measured at the end of induction 1 and 2; MRD of 0.1% or more after induction 1 predicts relapse and directs therapy, including HSCT.
+- Day 8 peripheral blood MRD is an ALL measure.
+- MRD is measured after treatment; a diagnostic sample only sets the leukaemia-associated phenotype.
+- AML has no maintenance phase.
+- Measuring at 2 years is too late to guide therapy.
+
+@W b4e5272c8e
+E: HSCT in first remission is recommended for AML with high-risk cytogenetic or molecular lesions or persistent MRD; low-risk AML is spared HSCT because of its late effects.
+- Core-binding factor AML with a good MRD response does well with chemotherapy alone.
+- APL is cured with ATRA and arsenic without transplant.
+- Down syndrome myeloid leukaemia is cured with reduced-intensity chemotherapy.
+- NPM1-mutated AML is favourable and not transplanted in first remission.
+
+@W 7337dc52e3
+E: About 85–90% of children with AML reach complete remission after two inductions; failures come from induction death (about 2–3%) and resistant disease.
+- 30% is far below expected remission rates.
+- 50% is too low for current therapy.
+- Remission is not universal; induction deaths and resistant disease still occur.
+- 60% is closer to overall survival than to the remission rate.
+
+@W 6a5b8fa3fd
+E: Gilteritinib is approved for adults with FLT3-mutated AML and is being studied in children (AAML1831 and HOVON); sorafenib and midostaurin also target FLT3-ITD.
+- Imatinib targets BCR–ABL1 and KIT.
+- Ruxolitinib targets JAK1/2.
+- Crizotinib targets ALK and ROS1.
+- Ibrutinib targets BTK in B-cell malignancies and chronic GVHD.
+
+@W 27e2157f14
+E: All AML patients get intrathecal cytarabine, with more doses for CNS-positive disease; with high-dose systemic cytarabine this keeps CNS relapse low.
+- Intrathecal cytarabine is part of standard AML therapy.
+- It is part of frontline therapy, not only after relapse.
+- Cranial radiation is not required in AML.
+- It is given in non-APL AML; in APL, CNS prophylaxis is reserved for high-WBC disease.
+
+@W 900f05a82e
+E: CPX-351 is studied in paediatric AML because it may reduce cardiotoxicity while keeping efficacy; AAML1831 compared it with daunorubicin-based induction.
+- CPX-351 contains cytarabine, so it doesn't remove it.
+- It is given intravenously, not orally.
+- It is a cytotoxic liposome, not a FLT3 inhibitor.
+- It does not prevent infections; it causes prolonged neutropenia like other inductions.

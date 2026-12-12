@@ -1,0 +1,104 @@
+@W 90131ed49d
+E: Reaching a second complete remission is the strongest predictor of survival in relapsed AML; the length of first remission also matters.
+- WBC at relapse matters less than whether a second remission is reached.
+- Sex is not prognostic in relapsed AML.
+- FAB subtype matters less than genetics and response to reinduction.
+- CNS involvement at diagnosis does not change outcome in AML.
+
+@W ba5dbb84ee
+E: AML relapsing within 12 months of diagnosis has about 13% 5-year survival, compared with about 36% after a later relapse.
+- 36% is the figure for relapse after a longer first remission.
+- 50% overestimates survival after early relapse.
+- 65% is close to survival for newly diagnosed AML, not relapsed AML.
+- 3% underestimates; some early relapses are still salvaged with HSCT.
+
+@W 45b0ae6feb
+E: Menin inhibitors target KMT2A-rearranged and NPM1-mutated AML, whose leukaemogenic programme depends on the menin–KMT2A interaction; DOT1L inhibitors also target this group.
+- APL is treated with ATRA and arsenic trioxide.
+- Down syndrome myeloid leukaemia is chemosensitive and cured with reduced chemotherapy.
+- Core-binding factor AML does not depend on menin.
+- FLT3-ITD is targeted by FLT3 inhibitors such as gilteritinib.
+
+@W 6c1c7766a8
+E: A second HSCT after post-transplant AML relapse is reserved for patients in MRD-negative second remission, because transplanting with residual disease gives poor results.
+- Transplanting at any time after relapse, with active disease, gives poor results.
+- Blasts below 20% are still active disease.
+- Active GVHD is a contraindication to a second transplant.
+- The choice of donor is a separate question; disease status is what decides eligibility.
+
+@W 04bc6bc535
+E: FLAG-Ida combines fludarabine (a purine analogue) with high-dose cytarabine, G-CSF and idarubicin, and is the standard salvage regimen for relapsed AML.
+- ADE (cytarabine, daunorubicin, etoposide) is frontline AML induction.
+- MEC (mitoxantrone, etoposide, cytarabine) is an adult salvage regimen without a purine analogue.
+- CEV (carboplatin, etoposide, vincristine) is a retinoblastoma regimen.
+- VAC (vincristine, actinomycin D, cyclophosphamide) is a sarcoma regimen.
+
+@W 47fa891654
+E: TARGET found mesothelin in about 25–35% of paediatric AML, making it a new target for agents such as anetumab ravtansine.
+- 1% underestimates mesothelin expression in paediatric AML.
+- 90% is closer to CD33 expression, not mesothelin.
+- 50–60% overestimates mesothelin expression.
+- 5% underestimates mesothelin expression.
+
+@W 02b876b6bd
+E: Revumenib, a menin inhibitor, was approved by the FDA in 2024 for relapsed or refractory KMT2A-rearranged acute leukaemia in patients aged 1 year or older. Lanzkowsky discusses DOT1L inhibition for KMT2A-rearranged leukaemia instead, so this is a newer update.
+- Gilteritinib targets FLT3 and is approved for relapsed FLT3-mutated AML in adults.
+- Midostaurin targets FLT3 and is used with frontline chemotherapy in adult FLT3-mutated AML.
+- Enasidenib targets IDH2-mutated AML, rare in children.
+- Imatinib targets BCR–ABL1 and KIT.
+
+@W e2af9e4496
+E: MDM2 is overexpressed in up to half of AML and inactivates TP53; MDM2 inhibitors aim to restore p53 function in TP53-wild-type disease.
+- MDM2 inactivates TP53, not RB1, which is controlled by CDK4/6 and cyclin D.
+- MDM2 does not activate FLT3; FLT3 is activated by ITD or TKD mutations.
+- MDM2 is an oncogene, not a tumour suppressor.
+- MDM2 does not activate MYC, and it is not overexpressed in every case.
+
+@W af141df928
+E: Relapsed AML is usually salvaged with FLAG or FLAG-Ida (fludarabine, high-dose cytarabine, G-CSF, with or without idarubicin) and then HSCT; adding liposomal daunorubicin to FLAG improved early response (Relapsed AML 2001/01).
+- Vincristine and prednisone are ALL drugs.
+- ATRA treats APL, combined with arsenic.
+- Rituximab targets CD20 on B cells and has no role in AML.
+- Imatinib is for BCR–ABL1-positive disease, not AML.
+
+@W 4fee424af5
+E: In paediatric relapsed AML, venetoclax (a BCL-2 inhibitor) is combined with azacitidine or cytarabine-based chemotherapy and gives promising responses as a bridge to HSCT.
+- It is not frontline monotherapy; alone it has limited activity.
+- It is not an APL drug.
+- It is used before HSCT to reach remission, not only after.
+- It is used in children, in trials and as salvage.
+
+@W 7b4b9a23da
+E: Ivosidenib targets IDH1-mutated AML; IDH mutations are rare in children.
+- Enasidenib targets IDH2, not IDH1.
+- Gilteritinib targets FLT3.
+- Revumenib targets menin in KMT2A-rearranged and NPM1-mutated leukaemia.
+- Gemtuzumab ozogamicin targets CD33.
+
+@W 89329ee8ea
+E: Overall survival after first relapse of paediatric AML is about 35–40%; early relapse and failure of reinduction predict a poor outcome.
+- 90% overestimates; it fits APL or low-risk ALL, not relapsed AML.
+- 5% underestimates; many patients are salvaged with reinduction and HSCT.
+- 70% is above survival for newly diagnosed AML.
+- Some patients are salvaged, so survival is not zero.
+
+@W e1195e1226
+E: Menin inhibitors such as revumenib can cause differentiation syndrome and QTc prolongation, so both are monitored.
+- Haemorrhagic cystitis comes from cyclophosphamide and ifosfamide, or BK virus after transplant.
+- Ototoxicity comes from cisplatin and carboplatin.
+- Pulmonary fibrosis comes from bleomycin, busulfan and carmustine.
+- Peripheral neuropathy comes from vincristine and other vinca alkaloids.
+
+@W a22717043a
+E: CAR-T targets explored in AML include CD123, CD33, FLT3 and mesothelin; their overlap with normal blood stem cells limits myeloid CAR-T.
+- CD19 is the B-cell target of CAR-T in B-ALL.
+- CD20 is a B-cell target used in lymphoma.
+- GD2 is the neuroblastoma target of dinutuximab.
+- BCMA is the plasma cell target in multiple myeloma.
+
+@W 6a7f916465
+E: Donor lymphocyte infusion after HSCT works through the graft-versus-leukaemia effect and is most effective for molecular or early relapse.
+- DLI is cellular immunotherapy, not cytotoxic chemotherapy.
+- Hormonal suppression is used in breast and prostate cancer, not AML.
+- DLI does not act by blocking angiogenesis.
+- Stem cell rescue restores marrow after high-dose therapy; DLI gives mature donor lymphocytes, not stem cells.

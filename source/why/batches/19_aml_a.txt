@@ -1,0 +1,104 @@
+@W 6ad2276048
+E: Fanconi anaemia carries the highest myeloid risk of the inherited marrow failure syndromes, cited as roughly 50% for MDS/AML by adulthood, and these patients need reduced chemotherapy and conditioning doses.
+- Diamond–Blackfan anaemia raises MDS/AML risk, but far less than Fanconi; its main problem is pure red cell aplasia with thumb and craniofacial anomalies.
+- Severe congenital neutropenia carries about a 20% cumulative MDS/AML risk, usually after an acquired CSF3R mutation.
+- Shwachman–Diamond syndrome carries a lower risk, around 20–30% over decades, alongside pancreatic insufficiency and skeletal changes.
+- Dyskeratosis congenita causes marrow failure, nail dystrophy, leukoplakia and squamous cancers; its AML risk is lower than Fanconi's.
+
+@W 3f387da898
+E: AML after epipodophyllotoxins (topoisomerase II inhibitors such as etoposide) appears after a short latency of about 6–36 months, has no MDS phase, is usually monocytic (M4/M5) and carries a KMT2A (11q23) rearrangement.
+- A long latency of 5–10 years with monosomy 7 is the pattern of alkylator-related t-AML.
+- A preceding MDS phase is typical of alkylator-related t-AML, not topo II-related disease.
+- t(15;17) can follow topo II inhibitors, but most topo II cases are KMT2A-rearranged.
+- Therapy-related AML has a poor prognosis, not a favourable one.
+
+@W abde137446
+E: In the two-hit model, class I mutations such as FLT3, RAS and KIT drive proliferation and survival, while class II mutations block differentiation.
+- Class II mutations such as RUNX1 fusions and KMT2A rearrangements impair differentiation rather than drive proliferation.
+- Epigenetic mutations such as DNMT3A and TET2 were added later as a third group; they are not the proliferative class.
+- Germline TP53 is an inherited predisposition (Li–Fraumeni), not the proliferative hit of the model.
+- Mitochondrial mutations are not part of the two-hit model.
+
+@W 6f3846ea02
+E: In severe congenital neutropenia, an acquired CSF3R (G-CSF receptor) mutation often precedes progression to AML; loss of chromosome 7 is also common.
+- ELANE mutations are the germline cause of most severe congenital neutropenia, not the event that leads to AML.
+- GATA1 mutations drive transient abnormal myelopoiesis and myeloid leukaemia of Down syndrome.
+- NPM1 is a de novo AML mutation with a favourable outlook, not a marker of SCN progression.
+- Germline CEBPA mutations cause familial AML, separate from SCN.
+
+@W ceacd055ed
+E: Childhood AML has two peaks, in the first year or two of life and in adolescence, unlike ALL, which peaks at 2–5 years.
+- 2–5 years is the ALL peak.
+- AML incidence dips, rather than peaks, in mid-childhood.
+- Adolescence is one peak, but infancy is the other.
+- Incidence is not uniform across childhood.
+
+@W 506f995f69
+E: AML after epipodophyllotoxins is typically monocytic (M4/M5) with an 11q23 (KMT2A) rearrangement, appearing within 1–3 years and without an MDS phase.
+- APL with t(15;17) can follow topo II inhibitors, but it is the less common form.
+- M7 with GATA1 mutation is myeloid leukaemia of Down syndrome.
+- t(8;21) M2 is mostly a de novo lesion, and a 10-year latency doesn't fit topo II exposure.
+- A complex karyotype after a long latency fits alkylator or radiation-related t-AML.
+
+@W 0166a6062f
+E: AML is about 15–20% of childhood leukaemia but accounts for a larger share of leukaemia deaths.
+- 2% is closer to the share of CML in children.
+- 50% overestimates; ALL is by far the commoner leukaemia.
+- About 75–80% is the ALL share.
+- 35% overestimates the AML share.
+
+@W c8d39c7079
+E: Alkylator-related t-AML appears after 5–7 years, often with an MDS phase and loss of chromosome 5 or 7.
+- Topoisomerase II inhibitors cause short-latency t-AML (1–3 years) without MDS, with KMT2A or RUNX1 rearrangements.
+- Antimetabolites such as methotrexate and 6-MP are not classic leukaemogens.
+- Vinca alkaloids cause neuropathy and are not leukaemogenic.
+- Asparaginase causes pancreatitis and thrombosis and is not leukaemogenic.
+
+@W 6e7c05cec6
+E: Germline RUNX1 mutations cause familial platelet disorder with thrombocytopenia, platelet dysfunction and a high lifetime MDS/AML risk; related donors must be screened before HSCT.
+- GATA1 mutations occur in Down syndrome TAM and ML-DS, and germline GATA1 causes X-linked thrombocytopenia with dyserythropoiesis.
+- NF1 predisposes to JMML, not familial platelet disorder.
+- Germline WT1 mutations cause Wilms tumour syndromes such as Denys–Drash and WAGR.
+- NPM1 mutations are acquired in AML, not inherited.
+
+@W 5811b5b718
+E: Germline GATA2 deficiency causes monocytopenia, B and NK lymphopenia, mycobacterial infections (MonoMAC), warts, lymphoedema (Emberger syndrome) and MDS/AML, often with monosomy 7.
+- GATA2 deficiency causes cytopenias, not thrombocytosis; thrombocytosis suggests reactive causes or an MPN.
+- It lowers monocytes; neutrophilia with eosinophilia points to infection, allergy or other myeloid disease.
+- Iron overload follows transfusion or haemochromatosis, not GATA2 deficiency.
+- Café-au-lait spots suggest NF1 or CMMRD.
+
+@W 03bf235bf8
+E: Neurofibromatosis type 1, with café-au-lait spots, predisposes to JMML and AML through the RAS pathway, as does Noonan syndrome (PTPN11).
+- Tuberous sclerosis has ash-leaf macules and predisposes to SEGA, renal angiomyolipoma and cardiac rhabdomyoma.
+- Sturge–Weber has a facial port-wine stain with leptomeningeal angioma.
+- Von Hippel–Lindau causes haemangioblastomas, renal cell carcinoma and phaeochromocytoma.
+- Gorlin syndrome causes basal cell carcinomas and medulloblastoma.
+
+@W a5fce70e77
+E: APL makes up a larger share of childhood AML in Hispanic and Southern European (Italian, Spanish) children.
+- Northern Europeans have a lower APL proportion.
+- East Asian children are not the high-APL group.
+- Black children do not have the highest APL share.
+- Ashkenazi Jewish ancestry is linked to BRCA and Bloom syndrome, not to APL.
+
+@W 8261d239d8
+E: Bloom syndrome, Fanconi anaemia and Li–Fraumeni syndrome all cause genomic instability that raises MDS/AML risk; Fanconi anaemia also needs reduced conditioning for HSCT.
+- These syndromes are not limited to lymphoma, though Bloom raises lymphoma risk too.
+- They increase leukaemia risk; nothing about them protects against it.
+- They also cause solid tumours, but myeloid malignancy is the shared feature here.
+- ALL risk is raised in some of them, such as low-hypodiploid ALL in Li–Fraumeni, but it is not the common feature.
+
+@W 9cd2ad18c7
+E: Aplastic anaemia treated with immunosuppressive therapy evolves to MDS/AML in about 10–15%, often with monosomy 7.
+- Iron deficiency causes microcytic anaemia and does not evolve to AML.
+- Immune thrombocytopenia is antibody-mediated platelet destruction and does not evolve to AML.
+- Autoimmune haemolytic anaemia does not typically evolve to AML, though it can come with lymphoproliferative disease.
+- Thalassaemia trait is benign.
+
+@W ac87610a9b
+E: Benzene, ionising radiation and prior chemotherapy are established causes of AML; maternal alcohol and pesticides are suggested associations.
+- Mobile phones have not been linked to leukaemia.
+- Fluoridated water has not been linked to AML; fluoride has been studied for osteosarcoma.
+- Vaccines are not linked to AML.
+- Power lines have been studied as a weak possible link to childhood leukaemia, but they are not a proven cause.

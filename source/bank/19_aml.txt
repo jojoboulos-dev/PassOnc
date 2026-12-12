@@ -12,32 +12,32 @@ Q: Which inherited marrow failure syndrome carries roughly a 50% risk of AML?
 - Severe congenital neutropenia
 - Shwachman–Diamond syndrome
 - Dyskeratosis congenita
-E: Fanconi anaemia patients have ~50% AML risk and increased chemotherapy toxicity requiring protocol modification.
-W: DBA mainly causes red cell aplasia; AML/MDS risk is increased but far below 50%.
-W: SCN carries ~20% cumulative MDS/AML risk, usually after CSF3R mutation.
-W: Shwachman–Diamond has a lower MDS/AML risk (~20–30%).
-W: Dyskeratosis congenita causes marrow failure and squamous cancers; AML risk is lower.
+E: Fanconi anaemia carries the highest myeloid risk of the inherited marrow failure syndromes, cited as roughly 50% for MDS/AML by adulthood, and these patients need reduced chemotherapy and conditioning doses.
+W: Diamond–Blackfan anaemia raises MDS/AML risk, but far less than Fanconi; its main problem is pure red cell aplasia with thumb and craniofacial anomalies.
+W: Severe congenital neutropenia carries about a 20% cumulative MDS/AML risk, usually after an acquired CSF3R mutation.
+W: Shwachman–Diamond syndrome carries a lower risk, around 20–30% over decades, alongside pancreatic insufficiency and skeletal changes.
+W: Dyskeratosis congenita causes marrow failure, nail dystrophy, leukoplakia and squamous cancers; its AML risk is lower than Fanconi's.
 Q: AML following epipodophyllotoxin exposure is characterised by:
 * Short latency (6–36 months), monocytic (M4/M5) morphology and KMT2A rearrangement
 - Long latency (5–10 years) with monosomy 7
 - Preceding MDS phase in all cases
 - t(15;17) in most cases
 - Favourable prognosis
-E: Topoisomerase II inhibitor t-AML has short latency, 11q23/KMT2A, and monocytic phenotype; alkylator t-AML has longer latency and −5/−7.
-W: Long latency with monosomy 7 describes alkylator-related t-AML.
-W: An MDS phase is typical of alkylator t-AML, not topo II t-AML.
-W: t(15;17) can follow topo II inhibitors but most cases are KMT2A-rearranged.
-W: Therapy-related AML has a poor prognosis.
+E: AML after epipodophyllotoxins (topoisomerase II inhibitors such as etoposide) appears after a short latency of about 6–36 months, has no MDS phase, is usually monocytic (M4/M5) and carries a KMT2A (11q23) rearrangement.
+W: A long latency of 5–10 years with monosomy 7 is the pattern of alkylator-related t-AML.
+W: A preceding MDS phase is typical of alkylator-related t-AML, not topo II-related disease.
+W: t(15;17) can follow topo II inhibitors, but most topo II cases are KMT2A-rearranged.
+W: Therapy-related AML has a poor prognosis, not a favourable one.
 Q: Which type of mutation in the multihit model of AML confers a proliferative advantage without altering differentiation?
 * Class I (e.g., FLT3, RAS, KIT)
 - Class II (e.g., RUNX1, KMT2A)
 - Class III epigenetic
 - Germline TP53 only
 - Mitochondrial mutations
-E: Class I mutations drive proliferation/survival; class II mutations impair differentiation.
-W: Class II mutations (RUNX1, KMT2A) impair differentiation.
-W: "Class III epigenetic" is a later category (DNMT3A, TET2) and not the proliferation class.
-W: Germline TP53 is a predisposition, not the proliferative class.
+E: In the two-hit model, class I mutations such as FLT3, RAS and KIT drive proliferation and survival, while class II mutations block differentiation.
+W: Class II mutations such as RUNX1 fusions and KMT2A rearrangements impair differentiation rather than drive proliferation.
+W: Epigenetic mutations such as DNMT3A and TET2 were added later as a third group; they are not the proliferative class.
+W: Germline TP53 is an inherited predisposition (Li–Fraumeni), not the proliferative hit of the model.
 W: Mitochondrial mutations are not part of the two-hit model.
 Q: In severe congenital neutropenia, progression to AML is often preceded by acquired mutation of which gene?
 * CSF3R (G-CSF receptor)
@@ -45,22 +45,22 @@ Q: In severe congenital neutropenia, progression to AML is often preceded by acq
 - GATA1
 - NPM1
 - CEBPA
-E: Acquired CSF3R mutations commonly precede AML; partial/total loss of chromosome 7 occurs in about half.
-W: ELANE mutations cause SCN itself (germline), not the progression event.
-W: GATA1 mutations are seen in DS myeloid disorders.
-W: NPM1 is a de novo AML mutation.
-W: CEBPA germline mutations cause familial AML.
+E: In severe congenital neutropenia, an acquired CSF3R (G-CSF receptor) mutation often precedes progression to AML; loss of chromosome 7 is also common.
+W: ELANE mutations are the germline cause of most severe congenital neutropenia, not the event that leads to AML.
+W: GATA1 mutations drive transient abnormal myelopoiesis and myeloid leukaemia of Down syndrome.
+W: NPM1 is a de novo AML mutation with a favourable outlook, not a marker of SCN progression.
+W: Germline CEBPA mutations cause familial AML, separate from SCN.
 Q: The age distribution of childhood AML shows peaks:
 * In the neonatal period and in adolescence
 - At 2–5 years only
 - At 5–10 years
 - Only in adolescence
 - Uniform throughout childhood
-E: AML peaks in infancy and adolescence, unlike ALL's 2–5-year peak.
+E: Childhood AML has two peaks, in the first year or two of life and in adolescence, unlike ALL, which peaks at 2–5 years.
 W: 2–5 years is the ALL peak.
-W: AML is not concentrated at 5–10 years.
-W: There is also an infant peak.
-W: Incidence is not uniform.
+W: AML incidence dips, rather than peaks, in mid-childhood.
+W: Adolescence is one peak, but infancy is the other.
+W: Incidence is not uniform across childhood.
 
 
 Q: Epipodophyllotoxin-related secondary AML is typically which subtype?
@@ -69,11 +69,11 @@ Q: Epipodophyllotoxin-related secondary AML is typically which subtype?
 - FAB M7 with GATA1
 - FAB M2 with t(8;21) after 10 years
 - FAB M0 with complex karyotype after 15 years
-E: Topo II inhibitor AML is monocytic with KMT2A rearrangement, has no MDS phase and appears within 1–3 years.
-W: APL with t(15;17) can follow topo II exposure but is not the typical form.
-W: M7 with GATA1 is ML-DS.
-W: t(8;21) is a de novo lesion and the latency is too long.
-W: Complex karyotype after 15 years fits alkylator/radiation t-AML.
+E: AML after epipodophyllotoxins is typically monocytic (M4/M5) with an 11q23 (KMT2A) rearrangement, appearing within 1–3 years and without an MDS phase.
+W: APL with t(15;17) can follow topo II inhibitors, but it is the less common form.
+W: M7 with GATA1 mutation is myeloid leukaemia of Down syndrome.
+W: t(8;21) M2 is mostly a de novo lesion, and a 10-year latency doesn't fit topo II exposure.
+W: A complex karyotype after a long latency fits alkylator or radiation-related t-AML.
 
 
 Q: AML accounts for approximately what proportion of childhood leukaemias?
@@ -82,43 +82,43 @@ Q: AML accounts for approximately what proportion of childhood leukaemias?
 - About 50%
 - About 75%
 - About 35%
-E: AML is ~15–20% of childhood leukaemia but causes a disproportionate share of leukaemia deaths.
-W: 2% underestimates.
-W: 50% overestimates.
-W: 75% is the ALL proportion.
-W: 35% overestimates.
+E: AML is about 15–20% of childhood leukaemia but accounts for a larger share of leukaemia deaths.
+W: 2% is closer to the share of CML in children.
+W: 50% overestimates; ALL is by far the commoner leukaemia.
+W: About 75–80% is the ALL share.
+W: 35% overestimates the AML share.
 Q: Which chemotherapy class causes therapy-related AML with a long latency (5–7 years) and preceding MDS with chromosome 5/7 loss?
 * Alkylating agents
 - Topoisomerase II inhibitors
 - Antimetabolites
 - Vinca alkaloids
 - Asparaginase
-E: Alkylator-related t-AML has latency of 5–7 years, MDS phase and −5/−7; topo II inhibitor t-AML has short latency (1–3 years), no MDS and 11q23/KMT2A or 21q22 rearrangements.
-W: Topo II inhibitors cause short-latency t-AML without MDS (KMT2A, RUNX1).
-W: Antimetabolites are not classical leukaemogens.
-W: Vinca alkaloids are not leukaemogenic.
-W: Asparaginase is not leukaemogenic.
+E: Alkylator-related t-AML appears after 5–7 years, often with an MDS phase and loss of chromosome 5 or 7.
+W: Topoisomerase II inhibitors cause short-latency t-AML (1–3 years) without MDS, with KMT2A or RUNX1 rearrangements.
+W: Antimetabolites such as methotrexate and 6-MP are not classic leukaemogens.
+W: Vinca alkaloids cause neuropathy and are not leukaemogenic.
+W: Asparaginase causes pancreatitis and thrombosis and is not leukaemogenic.
 Q: Which germline predisposition causes familial platelet disorder with propensity to myeloid malignancy?
 * RUNX1
 - GATA1
 - NF1
 - WT1
 - NPM1
-E: Germline RUNX1 causes thrombocytopenia, platelet dysfunction and MDS/AML risk; related donors must be screened before HSCT.
-W: GATA1 mutations occur in DS TAM/ML-DS and some congenital cytopenias.
-W: NF1 predisposes to JMML.
-W: WT1 germline mutations cause Wilms/Denys–Drash.
-W: NPM1 mutations are somatic.
+E: Germline RUNX1 mutations cause familial platelet disorder with thrombocytopenia, platelet dysfunction and a high lifetime MDS/AML risk; related donors must be screened before HSCT.
+W: GATA1 mutations occur in Down syndrome TAM and ML-DS, and germline GATA1 causes X-linked thrombocytopenia with dyserythropoiesis.
+W: NF1 predisposes to JMML, not familial platelet disorder.
+W: Germline WT1 mutations cause Wilms tumour syndromes such as Denys–Drash and WAGR.
+W: NPM1 mutations are acquired in AML, not inherited.
 Q: Germline GATA2 deficiency typically presents with:
 * Monocytopenia, B/NK lymphopenia, MonoMAC (mycobacterial infections), lymphoedema and MDS/AML
 - Thrombocytosis
 - Neutrophilia with eosinophilia
 - Iron overload
 - Café-au-lait spots
-E: GATA2 haploinsufficiency (Emberger syndrome with lymphoedema) frequently evolves to MDS with monosomy 7.
-W: GATA2 deficiency causes cytopenias, not thrombocytosis.
-W: It causes monocytopenia, not neutrophilia/eosinophilia.
-W: Iron overload is not a feature.
+E: Germline GATA2 deficiency causes monocytopenia, B and NK lymphopenia, mycobacterial infections (MonoMAC), warts, lymphoedema (Emberger syndrome) and MDS/AML, often with monosomy 7.
+W: GATA2 deficiency causes cytopenias, not thrombocytosis; thrombocytosis suggests reactive causes or an MPN.
+W: It lowers monocytes; neutrophilia with eosinophilia points to infection, allergy or other myeloid disease.
+W: Iron overload follows transfusion or haemochromatosis, not GATA2 deficiency.
 W: Café-au-lait spots suggest NF1 or CMMRD.
 Q: Which syndrome with café-au-lait spots predisposes to JMML and AML?
 * Neurofibromatosis type 1
@@ -126,43 +126,43 @@ Q: Which syndrome with café-au-lait spots predisposes to JMML and AML?
 - Sturge–Weber
 - Von Hippel–Lindau
 - Gorlin syndrome
-E: NF1 (and Noonan syndrome, PTPN11) are Ras-pathway disorders predisposing to JMML.
-W: Tuberous sclerosis has ash-leaf macules, not café-au-lait spots.
-W: Sturge–Weber has a port-wine stain.
-W: VHL causes haemangioblastomas and RCC.
-W: Gorlin syndrome causes basal cell carcinoma and medulloblastoma.
+E: Neurofibromatosis type 1, with café-au-lait spots, predisposes to JMML and AML through the RAS pathway, as does Noonan syndrome (PTPN11).
+W: Tuberous sclerosis has ash-leaf macules and predisposes to SEGA, renal angiomyolipoma and cardiac rhabdomyoma.
+W: Sturge–Weber has a facial port-wine stain with leptomeningeal angioma.
+W: Von Hippel–Lindau causes haemangioblastomas, renal cell carcinoma and phaeochromocytoma.
+W: Gorlin syndrome causes basal cell carcinomas and medulloblastoma.
 Q: Which ethnic group has a higher incidence of APL among children with AML?
 * Hispanic and Italian/Mediterranean children
 - Northern Europeans
 - East Asians
 - Black children
 - Ashkenazi Jews
-E: APL makes up a larger share of AML among Hispanic and Southern European populations.
-W: Northern Europeans have lower APL proportions.
-W: East Asians are not the high-APL group.
+E: APL makes up a larger share of childhood AML in Hispanic and Southern European (Italian, Spanish) children.
+W: Northern Europeans have a lower APL proportion.
+W: East Asian children are not the high-APL group.
 W: Black children do not have the highest APL share.
-W: Ashkenazi Jews are not specifically affected.
+W: Ashkenazi Jewish ancestry is linked to BRCA and Bloom syndrome, not to APL.
 Q: Bloom syndrome, Fanconi anaemia and Li–Fraumeni syndrome share which predisposition?
 * Increased AML/MDS risk due to genomic instability
 - Only lymphoma risk
 - Protection against leukaemia
 - Only solid tumour risk
 - Only ALL risk
-E: DNA repair defects predispose to myeloid malignancy; Fanconi anaemia needs reduced conditioning for HSCT.
-W: These syndromes are not limited to lymphoma.
-W: They increase, not protect against, leukaemia.
-W: They also increase haematological cancers.
-W: AML/MDS risk is shared; ALL risk is not the common feature.
+E: Bloom syndrome, Fanconi anaemia and Li–Fraumeni syndrome all cause genomic instability that raises MDS/AML risk; Fanconi anaemia also needs reduced conditioning for HSCT.
+W: These syndromes are not limited to lymphoma, though Bloom raises lymphoma risk too.
+W: They increase leukaemia risk; nothing about them protects against it.
+W: They also cause solid tumours, but myeloid malignancy is the shared feature here.
+W: ALL risk is raised in some of them, such as low-hypodiploid ALL in Li–Fraumeni, but it is not the common feature.
 Q: Which acquired marrow failure state may evolve to AML/MDS, often with monosomy 7?
 * Aplastic anaemia after immunosuppressive therapy
 - Iron deficiency
 - Immune thrombocytopenia
 - Autoimmune haemolytic anaemia
 - Thalassaemia trait
-E: Clonal evolution occurs in ~10–15% of aplastic anaemia treated with IST.
-W: Iron deficiency does not evolve to AML.
-W: ITP does not evolve to AML.
-W: AIHA does not typically evolve to AML.
+E: Aplastic anaemia treated with immunosuppressive therapy evolves to MDS/AML in about 10–15%, often with monosomy 7.
+W: Iron deficiency causes microcytic anaemia and does not evolve to AML.
+W: Immune thrombocytopenia is antibody-mediated platelet destruction and does not evolve to AML.
+W: Autoimmune haemolytic anaemia does not typically evolve to AML, though it can come with lymphoproliferative disease.
 W: Thalassaemia trait is benign.
 Q: Which environmental exposures are associated with AML?
 * Benzene, ionising radiation and prior chemotherapy
@@ -170,11 +170,11 @@ Q: Which environmental exposures are associated with AML?
 - Fluoridated water
 - Vaccines
 - Power lines (proven)
-E: Benzene, radiation and chemotherapy are established; maternal alcohol and pesticides are suggested associations.
-W: Mobile phones are not linked.
-W: Fluoridated water is not linked.
-W: Vaccines are not linked.
-W: Power lines are not proven causes.
+E: Benzene, ionising radiation and prior chemotherapy are established causes of AML; maternal alcohol and pesticides are suggested associations.
+W: Mobile phones have not been linked to leukaemia.
+W: Fluoridated water has not been linked to AML; fluoride has been studied for osteosarcoma.
+W: Vaccines are not linked to AML.
+W: Power lines have been studied as a weak possible link to childhood leukaemia, but they are not a proven cause.
 
 @T aml-clin | Acute myeloid leukemia | Clinical presentation, extramedullary disease and CNS involvement in AML | easy | Lanzkowsky ch. 19
 R: Median WBC 20,000/μL; ~20% >100,000. Auer rods suggest AML (especially M2/M3). Hb <9 g/dL in 50%; platelets <100,000 in 75%. WHO: ≥20% blasts, except t(8;21), inv(16)/t(16;16), t(15;17) define AML at any blast count. Coagulopathy: low fibrinogen, factors V, IX, X. TLS less common than in ALL, more in M4/M5. Extramedullary disease (myeloid sarcoma/chloroma, gingival hypertrophy, leukaemia cutis, orbit, paraspinal) in 10–20%; associated with t(8;21), inv(16), KMT2A; treat with AML therapy even without marrow involvement. CNS disease 5–10%; associated with hyperleukocytosis, M4/M5 (incl. M4eo/inv(16)), KMT2A, age <2 y; unlike ALL it does not affect OS or risk group. All patients receive IT therapy.
@@ -191,66 +191,66 @@ Q: Which cytogenetic abnormality allows a diagnosis of AML even if marrow blasts
 - FLT3-ITD
 - Trisomy 8
 - del(5q)
-E: t(8;21), inv(16)/t(16;16) and t(15;17) define AML regardless of blast percentage.
-W: Monosomy 7 is adverse but does not define AML below 20% blasts.
-W: FLT3-ITD is a mutation, not a defining cytogenetic abnormality.
-W: Trisomy 8 does not define AML regardless of blast count.
-W: del(5q) does not define AML with low blasts.
+E: t(8;21), inv(16)/t(16;16) and t(15;17) define AML whatever the blast percentage, so AML can be diagnosed with fewer than 20% marrow blasts.
+W: Monosomy 7 is an adverse lesion common in MDS, GATA2 deficiency and JMML, but on its own it doesn't define AML below 20% blasts.
+W: FLT3-ITD is an adverse mutation that affects risk and treatment, not a lesion that defines AML at low blast counts.
+W: Trisomy 8 is common in MDS and AML but does not define AML.
+W: del(5q) is mostly an adult MDS lesion and does not define AML at low blast counts.
 Q: Gingival hypertrophy and leukaemia cutis are most typical of which AML subtype?
 * Monocytic (FAB M4/M5)
 - M3 promyelocytic
 - M7 megakaryoblastic
 - M6 erythroleukaemia
 - M0 undifferentiated
-E: Monocytic leukaemias infiltrate gums and skin and are associated with CNS disease.
-W: APL presents with DIC, not gum hypertrophy.
-W: M7 presents with marrow fibrosis, often in DS infants.
-W: M6 is erythroid.
-W: M0 is undifferentiated and does not infiltrate tissues characteristically.
+E: Monocytic AML (FAB M4/M5) infiltrates gums and skin (leukaemia cutis) and is more often linked to CNS disease and hyperleukocytosis.
+W: APL (M3) presents with DIC and bleeding, not gum hypertrophy.
+W: Megakaryoblastic AML (M7) presents with marrow fibrosis and dry taps, often in young children with or without Down syndrome.
+W: Erythroleukaemia (M6) is defined by erythroid precursors and is rare in children.
+W: M0 is minimally differentiated, MPO-negative AML without a typical tissue infiltration pattern.
 Q: How does CNS involvement at diagnosis affect AML risk stratification?
 * It does not change the risk group or overall survival, though isolated CNS relapse is more frequent
 - It places the patient in the very high-risk group
 - It mandates cranial irradiation
 - It mandates HSCT in CR1
 - It is the strongest adverse prognostic factor
-E: Unlike ALL, CNS disease does not affect OS in AML; patients get intensified IT therapy.
-W: CNS disease does not make AML very high risk.
-W: Cranial RT is not mandated.
-W: HSCT is not mandated by CNS disease alone.
-W: Genetics and MRD are stronger prognostic factors.
+E: In AML, CNS involvement at diagnosis does not change the risk group or overall survival, though isolated CNS relapse is more frequent; it is treated with intensified intrathecal therapy.
+W: CNS disease does not place AML in the very high-risk group; genetics and MRD do.
+W: Cranial irradiation is not required; intensified intrathecal therapy is used instead.
+W: HSCT in first remission is not indicated for CNS disease alone.
+W: Cytogenetics, molecular lesions and MRD response are the strongest prognostic factors.
 Q: A myeloid sarcoma (chloroma) without marrow involvement should be treated with:
 * A systemic AML chemotherapy protocol
 - Local radiotherapy only
 - Surgical excision only
 - Observation
 - ALL therapy
-E: Isolated myeloid sarcoma should be treated with an AML protocol because marrow disease follows otherwise.
-W: Local RT alone allows systemic relapse.
-W: Surgery alone allows systemic relapse.
-W: Observation is inappropriate.
-W: Myeloid sarcoma is AML, not ALL.
+E: An isolated myeloid sarcoma (chloroma) is treated with a full systemic AML protocol, because marrow disease almost always follows if it is treated locally.
+W: Local radiotherapy alone leaves the systemic disease untreated; it is kept for residual or compressive lesions.
+W: Surgical excision alone also leaves systemic disease untreated.
+W: Observation would allow progression to marrow AML.
+W: Myeloid sarcoma is AML and is treated as AML, not with ALL therapy.
 Q: Extramedullary disease in AML is associated with which cytogenetic abnormality?
 * t(8;21)
 - t(15;17)
 - t(1;22)
 - Monosomy 5
 - Trisomy 21
-E: EMD is linked with t(8;21), inv(16) and KMT2A rearrangements.
-W: t(15;17) is APL, not linked to chloroma.
-W: t(1;22) is infant M7.
-W: Monosomy 5 is adverse but not linked to EMD.
-W: Trisomy 21 relates to DS.
+E: Extramedullary disease in AML is linked with t(8;21), inv(16) and KMT2A rearrangements, and with monocytic subtypes.
+W: t(15;17) APL presents with DIC; extramedullary disease is rare except CNS relapse in high-WBC APL.
+W: t(1;22) is non-Down syndrome megakaryoblastic AML in infants, presenting with marrow fibrosis.
+W: Monosomy 5 is an adverse lesion of therapy-related disease, not linked to extramedullary disease.
+W: Constitutional trisomy 21 relates to TAM and ML-DS, not to chloromas.
 Q: Which coagulation factor deficiencies are commonly seen at diagnosis of AML?
 * Hypofibrinogenaemia with reduced factors V, IX and X
 - Isolated factor VIII deficiency
 - Factor XIII deficiency
 - Protein C excess
 - Isolated vWF deficiency
-E: Lanzkowsky lists hypofibrinogenaemia and low factors V, IX and X.
-W: Isolated FVIII deficiency suggests haemophilia A.
-W: FXIII deficiency is not typical.
-W: Protein C falls in DIC.
-W: Isolated vWF deficiency suggests vWD.
+E: Lanzkowsky lists hypofibrinogenaemia with low factors V, IX and X at AML diagnosis, part of the consumptive coagulopathy seen especially in APL and monocytic AML.
+W: An isolated factor VIII deficiency suggests haemophilia A.
+W: Factor XIII deficiency causes umbilical stump and intracranial bleeding with a normal PT and APTT; it is not typical of AML.
+W: Protein C is consumed and falls in DIC; it is not raised.
+W: An isolated von Willebrand factor deficiency suggests von Willebrand disease.
 
 
 Q: Can extramedullary disease (myeloid sarcoma) in AML occur before marrow involvement?
@@ -259,11 +259,11 @@ Q: Can extramedullary disease (myeloid sarcoma) in AML occur before marrow invol
 - Only in APL
 - Only in Down syndrome
 - Only in infant AML
-E: EMD is usually concurrent, but isolated myeloid sarcoma can precede leukaemia and should be treated as AML.
-W: Myeloid sarcoma can precede marrow involvement.
-W: It is not restricted to APL.
-W: It is not restricted to DS.
-W: It is not restricted to infants.
+E: Myeloid sarcoma usually occurs with marrow disease, but it can come first, before the marrow is involved, and is then treated as AML.
+W: It does not always follow marrow relapse; it can precede marrow disease.
+W: It is not limited to APL; it is linked to t(8;21), inv(16), KMT2A and monocytic AML.
+W: It is not limited to Down syndrome.
+W: It is not limited to infants, though skin involvement is common in neonatal AML.
 
 
 Q: Which presenting feature is more common in AML than in ALL?
@@ -272,88 +272,88 @@ Q: Which presenting feature is more common in AML than in ALL?
 - Testicular infiltration
 - Lymphadenopathy as the main finding
 - Bone pain in most patients
-E: AML more often shows gingival/skin infiltration (monocytic), myeloid sarcoma and DIC (APL); lymphadenopathy and organomegaly are less prominent.
-W: A mediastinal mass is typical of T-ALL.
-W: Testicular infiltration is typical of ALL.
-W: Lymphadenopathy is more typical of ALL.
-W: Bone pain is more typical of ALL.
+E: Compared with ALL, AML more often shows gum and skin infiltration (monocytic subtypes), myeloid sarcoma and DIC (especially APL); lymphadenopathy and organomegaly are less prominent.
+W: A mediastinal mass is typical of T-ALL and lymphoblastic lymphoma.
+W: Testicular infiltration is typical of ALL, at diagnosis or relapse.
+W: Prominent lymphadenopathy is more typical of ALL.
+W: Bone pain is more typical of ALL, in about a quarter of patients.
 Q: Orbital chloroma in a child is classically associated with:
 * t(8;21) RUNX1–RUNX1T1
 - inv(16)
 - t(15;17)
 - Monosomy 7
 - KMT2A–MLLT3
-E: t(8;21) AML (FAB M2) is linked to orbital and paraspinal myeloid sarcomas.
-W: inv(16) is linked to CNS disease and eosinophilia.
-W: t(15;17) is APL.
-W: Monosomy 7 is not linked to orbital chloroma.
-W: KMT2A–MLLT3 is linked to monocytic AML and skin disease.
+E: t(8;21) RUNX1–RUNX1T1 AML (FAB M2) is classically linked to orbital and paraspinal myeloid sarcomas.
+W: inv(16) CBFB–MYH11 (M4Eo) is linked to abnormal eosinophils and CNS disease rather than orbital chloroma.
+W: t(15;17) is APL, which presents with DIC.
+W: Monosomy 7 is adverse and is not linked to orbital chloroma.
+W: KMT2A–MLLT3 t(9;11) is linked to monocytic AML with skin and gum infiltration.
 Q: Which blood finding may be seen in t(8;21) AML?
 * Auer rods with dysplastic granulocytes and salmon-coloured granules
 - Faggot cells only
 - Abnormal eosinophils with basophilic granules
 - Blasts with cytoplasmic blebs
 - Hairy projections
-E: M2 with t(8;21) shows Auer rods and maturation; CD19 and CD56 may be co-expressed.
-W: Faggot cells are APL.
-W: Abnormal eosinophils characterise inv(16).
-W: Cytoplasmic blebs suggest megakaryoblasts.
-W: Hairy projections describe hairy cell leukaemia.
+E: t(8;21) AML (M2) shows blasts with long Auer rods and salmon-coloured granules plus dysplastic maturing granulocytes; blasts often co-express CD19 and CD56.
+W: Faggot cells, with bundles of Auer rods, are typical of APL.
+W: Abnormal eosinophils with large basophilic granules characterise inv(16) M4Eo.
+W: Cytoplasmic blebs suggest megakaryoblasts (M7).
+W: Hairy cytoplasmic projections describe hairy cell leukaemia, an adult B-cell disorder.
 Q: AML with CNS involvement at diagnosis is more frequent with:
 * Monocytic subtypes (M4/M5), hyperleukocytosis and young age
 - t(8;21) in older children
 - APL in all cases
 - M7 in DS
 - M0
-E: CNS disease is commoner with M4/M5, inv(16), KMT2A and high WBC; treated with intensified IT therapy.
-W: t(8;21) in older children is not the main CNS association.
-W: APL rarely involves the CNS at diagnosis.
-W: M7 in DS is not linked to CNS involvement.
-W: M0 is not linked.
+E: CNS involvement at AML diagnosis is commoner with monocytic subtypes (M4/M5), inv(16), KMT2A rearrangements, hyperleukocytosis and young age.
+W: t(8;21) is linked to orbital and paraspinal chloromas rather than to CNS disease.
+W: APL rarely involves the CNS at diagnosis; CNS relapse is seen mainly with high-WBC APL.
+W: Megakaryoblastic leukaemia of Down syndrome is not linked to CNS involvement.
+W: M0 is not linked to CNS involvement.
 Q: Which emergency is most typical of acute monoblastic leukaemia with hyperleukocytosis?
 * Leukostasis (pulmonary and CNS) and early haemorrhage
 - Hypercalcaemia
 - SVC syndrome
 - Spinal cord compression
 - Testicular torsion
-E: Monoblasts are large and sticky; leukostasis occurs at lower WBC than in ALL (>100 × 10⁹/L).
-W: Hypercalcaemia is not typical.
-W: SVC syndrome suggests mediastinal masses (T-ALL/lymphoma).
-W: Cord compression is not typical.
-W: Torsion is unrelated.
+E: Monoblasts are large and adhesive, so acute monoblastic leukaemia with hyperleukocytosis causes pulmonary and CNS leukostasis and early haemorrhage, at lower counts than ALL.
+W: Hypercalcaemia is not typical of monoblastic AML; in childhood leukaemia it is linked to TCF3–HLF ALL.
+W: SVC syndrome comes from a mediastinal mass, as in T-ALL and lymphoma.
+W: Spinal cord compression comes from epidural masses such as neuroblastoma or lymphoma, not from leukostasis.
+W: Testicular torsion has no link to leukaemia.
 Q: Hyperleukocytosis in AML is generally defined as WBC above:
 * 100 × 10⁹/L
 - 20 × 10⁹/L
 - 30 × 10⁹/L
 - 500 × 10⁹/L
 - 1,000 × 10⁹/L
-E: Symptomatic leukostasis is more frequent in AML than ALL at the same count.
-W: 20 is far too low.
-W: 30 is too low.
-W: 500 is too high for the definition.
-W: 1,000 is too high for the definition.
+E: Hyperleukocytosis is a WBC above 100 × 10⁹/L; at the same count, symptomatic leukostasis is more frequent in AML than in ALL.
+W: 20 × 10⁹/L is far below the threshold.
+W: 30 × 10⁹/L is far below the threshold.
+W: 500 × 10⁹/L is above the definition, though such counts carry very high leukostasis risk.
+W: 1,000 × 10⁹/L is far above the definition.
 Q: Which test is needed to diagnose APL urgently?
 * Peripheral smear review and PML–RARA FISH/RT-PCR (or PML immunostaining)
 - Bone marrow trephine only
 - CSF cytology
 - Karyotype after 2 weeks
 - Serum lysozyme
-E: Treatment with ATRA starts on suspicion before genetic confirmation.
-W: A trephine is slower and not required.
-W: CSF cytology is not diagnostic and LP is risky in APL.
-W: Waiting 2 weeks for karyotype delays treatment.
-W: Lysozyme is raised in monocytic leukaemia.
+E: APL is diagnosed urgently from the blood smear and PML–RARA by FISH or RT-PCR (or PML immunostaining); ATRA is started on suspicion, before genetic confirmation.
+W: A trephine biopsy is slower and not needed to make the diagnosis.
+W: CSF cytology is not diagnostic, and a lumbar puncture risks bleeding during the coagulopathy.
+W: Waiting about 2 weeks for a karyotype delays ATRA and risks fatal bleeding.
+W: Raised serum lysozyme points to monocytic leukaemia, not APL.
 Q: Which organ involvement is typical of neonatal AML (often monocytic, KMT2A-r)?
 * Blueberry muffin skin lesions (leukaemia cutis)
 - Mediastinal mass
 - Bone lesions only
 - Retinal detachment
 - Intestinal obstruction
-E: Congenital leukaemia cutis may occasionally regress spontaneously, especially with t(8;16).
-W: Mediastinal mass suggests T-ALL.
-W: Bone lesions are not typical.
-W: Retinal detachment is not typical.
-W: Intestinal obstruction is not typical.
+E: Neonatal AML, often monocytic with KMT2A rearrangement, typically shows blueberry muffin skin lesions (leukaemia cutis); some cases regress spontaneously, especially with t(8;16).
+W: A mediastinal mass suggests T-ALL or lymphoma.
+W: Isolated bone lesions are not typical of neonatal AML.
+W: Retinal detachment suggests retinoblastoma or trauma, not neonatal AML.
+W: Intestinal obstruction is not a feature; neonatal abdominal masses suggest neuroblastoma.
 
 @T aml-class | Acute myeloid leukemia | FAB/WHO classification and morphology of AML | easy | Lanzkowsky ch. 19
 R: FAB: M0 undifferentiated; M1 without maturation; M2 with maturation (t(8;21)); M3 APL (hypergranular, multiple Auer rods/faggot cells), M3v microgranular with bilobed nuclei; M4 myelomonocytic, M4eo with abnormal eosinophils (inv(16)); M5 monocytic (common <2 y); M6 erythroleukaemia; M7 megakaryoblastic (CD41, CD42, CD61; myelofibrosis; Down syndrome; t(1;22) RBM15-MKL1 in non-DS infants; platelet peroxidase on EM). M5 and M7 are commoner in early childhood. Myeloblasts: larger, 2–5 distinct nucleoli, granules, Auer rods, lower N:C ratio than lymphoblasts. Pediatric AML differs from adult: DNMT3A and TP53 mutations rare; GATA2, FLT3, CBL, KRAS/NRAS, WT1 common.
@@ -371,55 +371,55 @@ Q: Which immunophenotype is characteristic of acute megakaryoblastic leukaemia (
 - Glycophorin A positive
 - MPO strongly positive with HLA-DR negative
 - CD19 and CD10 positive
-E: M7 blasts express platelet glycoproteins CD41/CD42/CD61; EM shows platelet peroxidase.
-W: CD14/CD64 are monocytic markers.
-W: Glycophorin A is erythroid.
-W: MPO strong positivity is myeloid (not megakaryoblastic, which is MPO-negative).
-W: CD19/CD10 are B-lineage markers.
+E: Megakaryoblasts (FAB M7) express the platelet glycoproteins CD41, CD42 and CD61; they are MPO-negative, and electron microscopy shows platelet peroxidase.
+W: CD14 and CD64 mark monocytic blasts (M4/M5).
+W: Glycophorin A marks erythroid cells (M6).
+W: Strong MPO marks granulocytic blasts; megakaryoblasts are MPO-negative.
+W: CD19 and CD10 mark B-lineage blasts, as in B-ALL.
 Q: Which translocation is classically associated with M7 AML in infants WITHOUT Down syndrome?
 * t(1;22) RBM15-MKL1
 - t(8;21) RUNX1-RUNX1T1
 - t(15;17) PML-RARA
 - inv(16) CBFB-MYH11
 - t(6;9) DEK-NUP214
-E: t(1;22) occurs in infant megakaryoblastic leukaemia (non-DS) with myelofibrosis.
-W: t(8;21) is CBF AML of older children.
-W: t(15;17) is APL.
-W: inv(16) is CBF AML.
-W: t(6;9) is an adverse AML lesion not typical of infant M7.
+E: t(1;22) RBM15–MKL1 is the classic lesion of megakaryoblastic AML in infants without Down syndrome, often with marrow fibrosis and hepatosplenomegaly.
+W: t(8;21) RUNX1–RUNX1T1 is core-binding factor AML (M2) of older children, with a good prognosis.
+W: t(15;17) PML–RARA is APL.
+W: inv(16) CBFB–MYH11 is core-binding factor AML with abnormal eosinophils (M4Eo).
+W: t(6;9) DEK–NUP214 is an adverse AML lesion with basophilia, seen in older children.
 Q: Which mutations, common in adult AML, are nearly absent in paediatric AML?
 * DNMT3A and TP53
 - FLT3 and KIT
 - NRAS and KRAS
 - WT1 and GATA2
 - CBL and MYC-ITD
-E: TARGET data showed DNMT3A and TP53 mutations are rare in children, who have more fusions and focal deletions.
-W: FLT3 and KIT mutations occur in children.
-W: NRAS/KRAS are common in children.
-W: WT1 mutations occur in children.
-W: CBL and MYC-ITD occur in paediatric AML.
+E: DNMT3A and TP53 mutations, common in adult AML, are nearly absent in childhood AML, which instead has more fusions and focal deletions (TARGET data).
+W: FLT3 mutations (ITD and TKD) and KIT mutations are frequent in children; KIT is common in core-binding factor AML.
+W: NRAS and KRAS mutations are among the commonest in paediatric AML.
+W: WT1 and GATA2 mutations occur in children; WT1 often comes with FLT3-ITD.
+W: CBL mutations and MYC-ITD are lesions found more in paediatric than adult AML.
 Q: FAB M4eo with abnormal eosinophils is associated with:
 * inv(16) / CBFB-MYH11
 - t(8;21)
 - t(9;11)
 - t(15;17)
 - Monosomy 7
-E: M4eo shows abnormal eosinophils with basophilic granules and carries inv(16)/t(16;16), a favourable core-binding factor leukaemia.
-W: t(8;21) is M2.
-W: t(9;11) is monocytic AML.
-W: t(15;17) is APL.
-W: Monosomy 7 is not M4eo.
+E: M4Eo, with abnormal eosinophils carrying large basophilic granules, carries inv(16) or t(16;16) CBFB–MYH11, a favourable core-binding factor AML.
+W: t(8;21) is the other core-binding factor AML, usually M2 with orbital chloromas.
+W: t(9;11) KMT2A–MLLT3 is monocytic AML (M5) of infants and young children.
+W: t(15;17) is APL (M3).
+W: Monosomy 7 is an adverse lesion of MDS and therapy-related AML, not M4Eo.
 Q: Which morphologic feature distinguishes myeloblasts from lymphoblasts?
 * Auer rods and 2–5 distinct nucleoli
 - Scant cytoplasm with high N:C ratio
 - Absent granules
 - Homogeneous smooth chromatin
 - Smaller size (10 μm)
-E: Myeloblasts are larger with granules, Auer rods and prominent nucleoli.
-W: A high N:C ratio is typical of lymphoblasts.
-W: Myeloblasts may have granules.
-W: Smooth chromatin is non-specific.
-W: Myeloblasts are larger than lymphoblasts.
+E: Myeloblasts are larger than lymphoblasts, with more cytoplasm, fine granules, Auer rods and 2–5 prominent nucleoli.
+W: A scant cytoplasm with a high N:C ratio is typical of lymphoblasts.
+W: Myeloblasts often contain granules; agranular cytoplasm favours lymphoblasts.
+W: Chromatin pattern alone does not separate the two lineages.
+W: Myeloblasts are larger; small 10 μm blasts favour lymphoblasts.
 
 
 Q: FAB M0 AML is defined by:
@@ -428,42 +428,42 @@ Q: FAB M0 AML is defined by:
 - Monocytic differentiation
 - Erythroid predominance
 - Megakaryoblasts
-E: M0 requires flow cytometry (CD13, CD33, CD117) and lacks lymphoid markers.
-W: Strong MPO positivity excludes M0.
-W: Monocytic differentiation is M4/M5.
-W: Erythroid predominance is M6.
-W: Megakaryoblasts are M7.
+E: FAB M0 is AML with minimal differentiation: MPO-negative by cytochemistry, so flow cytometry is needed to show myeloid markers (CD13, CD33, CD117) without lymphoid markers.
+W: Strong MPO positivity excludes M0 and fits M1–M3.
+W: Monocytic differentiation defines M4 and M5.
+W: Erythroid predominance defines M6.
+W: Megakaryoblasts define M7.
 Q: Which cytochemical stain identifies monocytic blasts?
 * Non-specific esterase (α-naphthyl butyrate), inhibited by fluoride
 - Myeloperoxidase
 - PAS block positivity
 - Sudan black B only
 - Tartrate-resistant acid phosphatase
-E: NSE positivity defines monocytic lineage (M4, M5).
-W: MPO marks granulocytic lineage.
-W: PAS block positivity suggests lymphoblasts or erythroid cells.
-W: Sudan black B marks granulocytic lineage.
-W: TRAP is positive in hairy cell leukaemia.
+E: Non-specific esterase (α-naphthyl butyrate), inhibited by sodium fluoride, identifies monocytic blasts in M4 and M5.
+W: Myeloperoxidase marks the granulocytic lineage.
+W: Block PAS positivity suggests lymphoblasts or erythroid precursors (M6).
+W: Sudan black B, like MPO, marks the granulocytic lineage.
+W: Tartrate-resistant acid phosphatase is positive in hairy cell leukaemia.
 Q: The WHO threshold for AML diagnosis without a defining genetic abnormality is:
 * ≥20% blasts in marrow or blood
 - ≥5% blasts
 - ≥10% blasts
 - ≥30% blasts
 - ≥50% blasts
-E: WHO-HAEM5 removed blast thresholds for most genetically defined AML; ICC uses ≥10% for many.
-W: 5% is the remission threshold.
-W: 10% is used in ICC for some genetic categories.
+E: Without a defining genetic lesion, AML needs at least 20% blasts in marrow or blood; WHO-HAEM5 removed the threshold for most genetically defined AML, and ICC uses at least 10% for many.
+W: 5% blasts is the upper limit of a remission (M1) marrow.
+W: 10% is the ICC threshold for AML with recurrent genetic lesions, not for AML without one.
 W: 30% was the old FAB threshold.
-W: 50% is not a threshold.
+W: 50% blasts is not a diagnostic threshold.
 Q: FAB M6 is:
 * Acute erythroid leukaemia
 - Acute megakaryoblastic leukaemia
 - Acute monocytic leukaemia
 - APL
 - AML with maturation
-E: Pure erythroid leukaemia is very rare in children.
-W: Megakaryoblastic is M7.
-W: Monocytic is M5.
+E: FAB M6 is acute erythroid leukaemia; pure erythroid leukaemia is very rare in children.
+W: Acute megakaryoblastic leukaemia is M7.
+W: Acute monocytic leukaemia is M5.
 W: APL is M3.
 W: AML with maturation is M2.
 Q: Which FAB subtype is APL?
@@ -472,66 +472,66 @@ Q: Which FAB subtype is APL?
 - M2
 - M4
 - M5
-E: Hypergranular M3 and microgranular variant (M3v, bilobed nuclei, high WBC).
+E: APL is FAB M3, either hypergranular or the microgranular variant (M3v) with bilobed nuclei and a high WBC.
 W: M1 is AML without maturation.
-W: M2 is AML with maturation.
-W: M4 is myelomonocytic.
-W: M5 is monocytic.
+W: M2 is AML with maturation, often t(8;21).
+W: M4 is myelomonocytic, with M4Eo carrying inv(16).
+W: M5 is monocytic, common in infants with KMT2A rearrangement.
 Q: Which flow profile is characteristic of acute megakaryoblastic leukaemia?
 * CD41, CD42b and CD61 positive
 - CD3 and CD7
 - CD19 and CD10
 - Glycophorin A only
 - CD14 and CD64 only
-E: M7 often has marrow fibrosis causing dry taps; trephine biopsy is needed.
-W: CD3 and CD7 are T markers.
-W: CD19 and CD10 are B markers.
-W: Glycophorin A is erythroid.
-W: CD14/CD64 are monocytic.
+E: Megakaryoblastic leukaemia expresses CD41, CD42b and CD61; marrow fibrosis often gives a dry tap, so a trephine biopsy is needed.
+W: CD3 and CD7 are T-cell markers, as in T-ALL.
+W: CD19 and CD10 are B-cell markers, as in B-ALL.
+W: Glycophorin A marks erythroid cells (M6).
+W: CD14 and CD64 mark monocytic cells (M4/M5).
 Q: Myelodysplastic syndrome in children differs from adults in that:
 * Refractory cytopenia of childhood is often hypocellular and germline predisposition is common
 - It is always hypercellular
 - Ring sideroblasts are typical
 - Del(5q) is the commonest abnormality
 - It never transforms
-E: Paediatric MDS frequently has monosomy 7 and GATA2/SAMD9/SAMD9L germline lesions.
-W: Paediatric MDS is often hypocellular.
-W: Ring sideroblasts are uncommon in children.
-W: Monosomy 7, not del(5q), is the commonest abnormality.
-W: Paediatric MDS can transform to AML.
+E: Childhood MDS, mostly refractory cytopenia of childhood, is often hypocellular, commonly shows monosomy 7, and frequently has a germline cause such as GATA2, SAMD9/SAMD9L or an inherited marrow failure syndrome.
+W: Childhood MDS is often hypocellular, which makes it hard to tell from aplastic anaemia.
+W: Ring sideroblasts are a feature of adult MDS and are uncommon in children.
+W: del(5q) is an adult MDS lesion; monosomy 7 is the commonest abnormality in children.
+W: Childhood MDS can progress to AML, which is why HSCT is often used.
 Q: Which acute leukaemia expresses both MPO and cytoplasmic CD3?
 * T/myeloid mixed phenotype acute leukaemia
 - APL
 - ETP-ALL without MPO
 - M7
 - Biphenotypic B-ALL with CD13
-E: MPAL requires lineage-defining markers for two lineages.
-W: APL is MPO-positive but cCD3-negative.
-W: ETP-ALL without MPO is not MPAL.
-W: M7 does not express cCD3.
-W: CD13 alone does not define myeloid lineage.
+E: T/myeloid MPAL expresses both MPO (myeloid-defining) and cytoplasmic CD3 (T-defining).
+W: APL is MPO-positive but does not express cytoplasmic CD3.
+W: ETP-ALL expresses stem and myeloid markers such as CD13, CD33 and CD117, but without MPO it remains T-ALL, not MPAL.
+W: Megakaryoblastic AML expresses CD41 and CD61, not cytoplasmic CD3.
+W: CD13 is a myeloid-associated marker that does not define myeloid lineage, so CD13-positive B-ALL is not MPAL.
 Q: Which subtype shows "faggot cells"?
 * APL
 - M7
 - M5a
 - M0
 - M2 without Auer rods
-E: Bundles of Auer rods characterise hypergranular APL.
-W: M7 does not show faggot cells.
-W: M5a is monoblastic without bundles of Auer rods.
-W: M0 lacks Auer rods.
-W: M2 may have single Auer rods, not bundles.
+E: Faggot cells, with bundles of Auer rods, are the hallmark of hypergranular APL.
+W: Megakaryoblasts (M7) lack Auer rods.
+W: M5a is monoblastic and does not show bundles of Auer rods.
+W: M0 is minimally differentiated and lacks Auer rods.
+W: M2 can show single Auer rods, especially with t(8;21), but not bundles.
 Q: M5a vs M5b distinction is:
 * Monoblastic (≥80% monoblasts) vs monocytic (more promonocytes/monocytes)
 - Erythroid vs megakaryocytic
 - With vs without Auer rods
 - With vs without eosinophilia
 - CD34-positive vs negative
-E: M5 is commonest in infants.
-W: Erythroid vs megakaryocytic is M6 vs M7.
-W: Auer rods do not distinguish M5a/b.
-W: Eosinophilia defines M4eo.
-W: CD34 does not define M5a/b.
+E: M5a is monoblastic (80% or more monoblasts among monocytic cells), while M5b has more promonocytes and monocytes; M5 is the commonest AML subtype in infants.
+W: Erythroid versus megakaryocytic separates M6 from M7.
+W: Auer rods do not separate M5a from M5b and are rare in monocytic leukaemia.
+W: Eosinophilia defines M4Eo with inv(16).
+W: CD34 expression does not define the M5 subtypes.
 
 @T aml-genetics | Acute myeloid leukemia | Cytogenetic and molecular risk groups in AML | easy | Lanzkowsky ch. 19
 R: Favourable: t(8;21) RUNX1-RUNX1T1 (~15%, M2, chloromas) and inv(16)/t(16;16) CBFB-MYH11 (core-binding factor leukaemias), t(15;17) PML-RARA, NPM1 mutation, biallelic/bZIP CEBPA, GATA1s (DS). Unfavourable: FLT3-ITD with high allelic ratio (15–30% of paediatric AML; high WBC, normal karyotype), monosomy 7, del(5q)/−5, inv(3)/t(3;3) MECOM, t(6;9) DEK-NUP214, NUP98 fusions, CBFA2T3-GLIS2, KMT2A-AFDN t(6;11), t(10;11) MLLT10, t(4;11), FUS-ERG, ETV6 fusions. KMT2A-r affects 15–20% of childhood AML with variable outcome: t(1;11) EFS >90%, t(6;11) ~10%.
@@ -546,55 +546,55 @@ Q: Which AML genetic lesion is considered favourable risk?
 - Monosomy 7
 - CBFA2T3-GLIS2
 - NUP98 fusion
-E: NPM1 and CEBPA mutations, core-binding factor fusions and PML-RARA are favourable.
-W: High-AR FLT3-ITD is adverse.
-W: Monosomy 7 is adverse.
-W: CBFA2T3–GLIS2 is very adverse.
-W: NUP98 fusions are adverse.
+E: NPM1 mutation is favourable risk, as are bZIP CEBPA mutations, core-binding factor fusions and PML–RARA.
+W: FLT3-ITD with a high allelic ratio is adverse and may lead to HSCT and a FLT3 inhibitor.
+W: Monosomy 7 is adverse and supports HSCT in first remission.
+W: CBFA2T3–GLIS2 is a cryptic fusion of infant non-Down megakaryoblastic AML with a very poor outcome.
+W: NUP98 fusions such as NUP98–NSD1 are adverse and often come with FLT3-ITD.
 Q: FLT3-ITD in paediatric AML is associated with:
 * High WBC, normal karyotype and poorer prognosis
 - Low WBC and favourable outcome
 - t(15;17) exclusively
 - Down syndrome
 - Myeloid sarcoma of the orbit
-E: FLT3-ITD (15–30%) causes ligand-independent kinase activation; high allelic ratio is unfavourable and may indicate HSCT.
-W: FLT3-ITD is associated with high WBC and poor outcome.
-W: It is not exclusive to APL.
-W: It is not linked to DS.
-W: It is not linked to orbital chloroma.
+E: FLT3-ITD, in about 15–30% of paediatric AML, drives ligand-independent kinase signalling and is linked to a high WBC, normal karyotype and poorer outcome, especially with a high allelic ratio.
+W: FLT3-ITD goes with a high WBC and worse outcome, not a low WBC and good outcome.
+W: It is common in APL with a high WBC, but it is not exclusive to APL.
+W: It is not linked to Down syndrome, whose myeloid leukaemia carries GATA1 mutations.
+W: Orbital chloroma is linked to t(8;21), not FLT3-ITD.
 Q: Within KMT2A-rearranged AML, which fusion partner has an excellent outcome (EFS >90%)?
 * t(1;11)
 - t(6;11)
 - t(10;11)
 - t(4;11)
 - t(11;19)
-E: AAML0531 showed wide variation: t(1;11) >90% EFS versus ~10% for t(6;11).
-W: t(6;11) KMT2A–AFDN is adverse.
+E: KMT2A-rearranged AML varies widely by partner: in AAML0531, t(1;11) KMT2A–MLLT11 had EFS above 90%, while t(6;11) had about 10%.
+W: t(6;11) KMT2A–AFDN has a very poor outcome.
 W: t(10;11) KMT2A–MLLT10 is adverse.
-W: t(4;11) is adverse in AML.
-W: t(11;19) is intermediate.
+W: t(4;11) KMT2A–AFF1 is adverse in AML and is better known as the infant ALL lesion.
+W: t(11;19) fusions have an intermediate outcome.
 Q: Which is a core-binding factor (CBF) leukaemia?
 * t(8;21) RUNX1-RUNX1T1
 - t(9;11) KMT2A-MLLT3
 - t(6;9) DEK-NUP214
 - inv(3) MECOM
 - t(1;22) RBM15-MKL1
-E: t(8;21) and inv(16) disrupt core-binding factor subunits and have high long-term remission rates.
-W: t(9;11) is KMT2A-rearranged, not CBF.
-W: t(6;9) DEK–NUP214 is adverse, not CBF.
-W: inv(3) MECOM is adverse, not CBF.
-W: t(1;22) is infant M7.
+E: t(8;21) RUNX1–RUNX1T1 is a core-binding factor leukaemia; with inv(16) CBFB–MYH11 it disrupts the core-binding factor complex and has high long-term remission rates.
+W: t(9;11) KMT2A–MLLT3 is a KMT2A rearrangement of monocytic AML, not CBF.
+W: t(6;9) DEK–NUP214 is an adverse lesion with basophilia, not CBF.
+W: inv(3) MECOM is adverse, linked to high platelets and dysplastic megakaryocytes, not CBF.
+W: t(1;22) RBM15–MKL1 is infant non-Down megakaryoblastic AML.
 Q: Which of these is an unfavourable-risk cytogenetic abnormality in paediatric AML?
 * Monosomy 7
 - t(8;21)
 - inv(16)
 - t(15;17)
 - t(1;11)
-E: Monosomy 7 and del(5q) are unfavourable.
-W: t(8;21) is favourable.
-W: inv(16) is favourable.
-W: t(15;17) is APL with excellent outcome.
-W: t(1;11) is a favourable KMT2A fusion.
+E: Monosomy 7 is unfavourable in paediatric AML, as are del(5q) and complex karyotypes.
+W: t(8;21) is a favourable core-binding factor lesion.
+W: inv(16) is a favourable core-binding factor lesion.
+W: t(15;17) is APL, which has an excellent outcome with ATRA and arsenic.
+W: t(1;11) is the favourable KMT2A fusion.
 
 
 Q: inv(16)/t(16;16) produces which fusion?
@@ -603,54 +603,54 @@ Q: inv(16)/t(16;16) produces which fusion?
 - PML–RARA
 - KMT2A–MLLT3
 - NUP98–NSD1
-E: CBF AML (inv(16) and t(8;21)) is favourable-risk; KIT mutations may modify risk.
-W: RUNX1–RUNX1T1 results from t(8;21).
-W: PML–RARA results from t(15;17).
-W: KMT2A–MLLT3 results from t(9;11).
-W: NUP98–NSD1 results from cryptic t(5;11).
+E: inv(16) or t(16;16) creates CBFB–MYH11, a favourable core-binding factor AML; KIT mutations may modify the risk.
+W: RUNX1–RUNX1T1 comes from t(8;21).
+W: PML–RARA comes from t(15;17).
+W: KMT2A–MLLT3 comes from t(9;11).
+W: NUP98–NSD1 comes from the cryptic t(5;11).
 Q: NPM1 mutation without FLT3-ITD in paediatric AML is:
 * Favourable risk
 - Adverse risk
 - Defines APL
 - Always with complex karyotype
 - Indication for HSCT in CR1
-E: NPM1 and biallelic/bZIP CEBPA mutations are favourable.
-W: NPM1 without FLT3-ITD is favourable.
-W: APL is defined by PML–RARA.
-W: NPM1 AML usually has normal karyotype.
-W: HSCT is not indicated in favourable-risk CR1.
+E: NPM1 mutation without FLT3-ITD is favourable risk, as are bZIP CEBPA mutations.
+W: It is favourable, not adverse; FLT3-ITD with a high allelic ratio is the adverse partner lesion.
+W: APL is defined by PML–RARA, not by NPM1.
+W: NPM1 AML usually has a normal karyotype, not a complex one.
+W: HSCT is not indicated in first remission for favourable-risk AML.
 Q: Which cryptic fusion is common in paediatric AML and associated with FLT3-ITD and poor prognosis?
 * NUP98–NSD1
 - ETV6–RUNX1
 - BCR–ABL1
 - CBFB–MYH11
 - RBM15–MKL1 only in DS
-E: NUP98–NSD1 is cryptic (t(5;11)) and high risk.
-W: ETV6–RUNX1 is a B-ALL fusion.
-W: BCR–ABL1 is rare in AML.
-W: CBFB–MYH11 is favourable and visible.
-W: RBM15–MKL1 is non-DS infant M7.
+E: NUP98–NSD1, from the cryptic t(5;11), is common in paediatric AML, often comes with FLT3-ITD and WT1 mutations, and carries a poor prognosis.
+W: ETV6–RUNX1 is a favourable B-ALL fusion.
+W: BCR–ABL1 defines CML and Ph-positive ALL and is rare in AML.
+W: CBFB–MYH11 from inv(16) is favourable and visible on a karyotype.
+W: RBM15–MKL1 is infant non-Down megakaryoblastic AML, not Down syndrome disease.
 Q: CBFA2T3–GLIS2 fusion (inv(16)(p13.3q24.3)) is associated with:
 * Non-DS infant megakaryoblastic AML with very poor prognosis
 - Favourable APL
 - DS-ML
 - Adult AML only
 - T-ALL
-E: It is a cryptic high-risk lesion, often with RAM immunophenotype (CD56 bright, CD45 dim).
-W: It is not associated with APL.
-W: DS-ML has GATA1 mutations.
-W: It occurs in children, not only adults.
-W: It is a myeloid, not T-lineage, lesion.
+E: CBFA2T3–GLIS2, a cryptic inv(16)(p13.3q24.3), occurs in infant megakaryoblastic AML without Down syndrome and has a very poor prognosis; it often shows the RAM phenotype (bright CD56, dim CD45).
+W: It is not linked to APL, which is PML–RARA.
+W: Myeloid leukaemia of Down syndrome carries GATA1 mutations and has a good outcome.
+W: It is a paediatric lesion, mostly in infants.
+W: It is a myeloid lesion, not T-lineage.
 Q: Monosomy 7 in paediatric AML is:
 * Adverse risk
 - Favourable risk
 - Neutral
 - Seen only in DS
 - Defines APL
-E: −7, −5/del(5q) and complex karyotypes are adverse; HSCT in CR1 is recommended.
-W: Monosomy 7 is adverse.
-W: It is not neutral.
-W: It occurs in non-DS AML.
+E: Monosomy 7 is adverse risk in paediatric AML, as are −5/del(5q) and complex karyotypes, and HSCT in first remission is recommended.
+W: It is adverse, not favourable.
+W: It is not neutral; it raises relapse risk.
+W: It occurs in non-Down AML and in MDS, GATA2 deficiency and SAMD9/SAMD9L syndromes.
 W: APL is defined by PML–RARA.
 Q: The FLT3-ITD allelic ratio is prognostic because:
 * High allelic ratio (>0.4) predicts high relapse risk
@@ -658,55 +658,55 @@ Q: The FLT3-ITD allelic ratio is prognostic because:
 - Ratio has no relevance
 - It predicts APL
 - It predicts DS-ML
-E: High-AR FLT3-ITD without NPM1 is high risk; FLT3 inhibitors are added.
-W: Low ratio is less adverse.
-W: The ratio is prognostic.
-W: It does not predict APL.
-W: It does not predict DS-ML.
+E: A high FLT3-ITD allelic ratio (above about 0.4) predicts a high relapse risk, so these patients get a FLT3 inhibitor and often HSCT, especially without NPM1.
+W: A low allelic ratio is less adverse.
+W: The ratio is prognostic and guides treatment.
+W: APL is diagnosed by PML–RARA, not by the FLT3 ratio.
+W: Myeloid leukaemia of Down syndrome is defined by trisomy 21 with GATA1 mutation.
 Q: Which KMT2A fusion is associated with poor outcome in paediatric AML?
 * KMT2A–MLLT10 or KMT2A–MLLT4 (AFDN)
 - KMT2A–MLLT11 (AF1Q)
 - KMT2A–MLLT3 in all cases
 - KMT2A–ELL favourable only
 - None
-E: t(1;11) KMT2A–MLLT11 is favourable; t(10;11), t(6;11) and t(4;11) are adverse.
-W: KMT2A–MLLT11 t(1;11) is favourable.
-W: KMT2A–MLLT3 is intermediate.
-W: KMT2A–ELL is not uniformly favourable.
-W: Some KMT2A fusions are adverse.
+E: KMT2A–MLLT10 t(10;11) and KMT2A–AFDN t(6;11) carry a poor outcome; t(4;11) is also adverse, while t(1;11) KMT2A–MLLT11 is favourable.
+W: KMT2A–MLLT11 t(1;11) is the favourable KMT2A fusion.
+W: KMT2A–MLLT3 t(9;11), the commonest, is intermediate.
+W: KMT2A–ELL t(11;19) is not reliably favourable; it is intermediate.
+W: Some KMT2A fusions are clearly adverse.
 Q: KIT mutations in CBF AML:
 * May confer higher relapse risk and are targetable (dasatinib)
 - Are always favourable
 - Define APL
 - Occur only in M7
 - Are germline
-E: KIT exon 17 mutations are linked to relapse in t(8;21) in some studies.
-W: KIT mutations are not always favourable.
-W: They do not define APL.
-W: They are linked to CBF AML, not M7.
-W: They are somatic.
+E: KIT mutations, especially in exon 17, are linked to higher relapse risk in t(8;21) AML in some studies and can be targeted with dasatinib.
+W: They are not always favourable; they can blunt the good prognosis of core-binding factor AML.
+W: APL is defined by PML–RARA.
+W: They are linked to core-binding factor AML, not megakaryoblastic AML.
+W: They are somatic in AML; germline KIT mutations cause familial GIST and mastocytosis.
 Q: WT1 mutations in paediatric AML are associated with:
 * FLT3-ITD and poorer outcome
 - Excellent outcome
 - APL only
 - DS-ML
 - Wilms tumour development
-E: WT1 mutations co-occur with FLT3-ITD and NUP98–NSD1.
-W: WT1 mutations are adverse.
-W: They are not restricted to APL.
-W: They are not linked to DS-ML.
-W: Somatic WT1 mutation in AML does not cause Wilms tumour.
+E: WT1 mutations in paediatric AML co-occur with FLT3-ITD and NUP98–NSD1 and carry a poorer outcome.
+W: They are adverse, not linked to an excellent outcome.
+W: They are not limited to APL.
+W: They are not linked to Down syndrome myeloid leukaemia, which carries GATA1 mutations.
+W: A somatic WT1 mutation in leukaemic cells does not cause Wilms tumour; germline WT1 lesions do, as in Denys–Drash or WAGR.
 Q: Which test identifies cryptic fusions such as NUP98 or CBFA2T3–GLIS2?
 * RNA sequencing or targeted RT-PCR/FISH
 - Conventional karyotype
 - Flow cytometry alone
 - Cytochemistry
 - Marrow trephine
-E: Cryptic lesions escape G-banding; modern protocols use transcriptome sequencing.
-W: Karyotype misses cryptic fusions.
-W: Flow cannot detect fusions.
-W: Cytochemistry cannot detect fusions.
-W: Trephine histology cannot detect fusions.
+E: Cryptic fusions such as NUP98 rearrangements and CBFA2T3–GLIS2 are missed by G-banding and need RNA sequencing or targeted RT-PCR or FISH.
+W: A conventional karyotype misses cryptic fusions, which is why they are called cryptic.
+W: Flow cytometry shows the immunophenotype, such as the RAM pattern, but cannot detect fusions.
+W: Cytochemistry shows lineage, such as MPO or NSE, but not fusions.
+W: Trephine histology shows cellularity and fibrosis, not fusions.
 
 @T aml-support | Acute myeloid leukemia | Supportive care, hyperleukocytosis and cardioprotection in AML | easy | Lanzkowsky ch. 19
 R: Deaths in the first 2 weeks: leukostasis and haemorrhage; later: bacterial infection. Up to 70% have a bacterial infection each course; viridans streptococcal bacteraemia >40% (high-dose cytarabine, mucositis); invasive fungal ~20%. Measures: hospitalise until ANC recovery, empiric antibiotics for first fever 38.4°C, cefepime/vancomycin prophylaxis after chemo until count recovery, PJP prophylaxis, antifungal escalation, chlorhexidine, ethanol locks, G-CSF. Platelets <10,000 or bleeding; RBC if Hb <8. Hyperleukocytosis (>100,000): leukostasis (CNS, pulmonary); leukapheresis lowers blasts but does not correct metabolic problems or anaemia; exchange transfusion <10 kg. Anthracycline cardiotoxicity risks: female, young age, high cumulative dose, time since exposure. Dexrazoxane (iron chelator) at 10:1 ratio to doxorubicin before each dose.
@@ -727,66 +727,66 @@ Q: What is the most common cause of death in the first 2 weeks after AML diagnos
 - Fungal pneumonia
 - Cardiotoxicity
 - Tumour lysis
-E: Early deaths are due to the disease itself (leukostasis, haemorrhage); later deaths are mostly from bacterial infection.
-W: Sepsis kills later in therapy, not usually in the first 2 weeks.
-W: Fungal pneumonia is a later complication.
-W: Cardiotoxicity is cumulative and late.
-W: TLS is less common in AML than in ALL.
+E: In the first 2 weeks after AML diagnosis, deaths come mostly from the disease itself, through leukostasis and haemorrhage; later deaths are mostly from bacterial infection.
+W: Bacterial sepsis is the main cause of death later, during neutropenia after intensive courses.
+W: Invasive fungal pneumonia comes later, after prolonged neutropenia.
+W: Anthracycline cardiotoxicity is dose-related and appears later, not in the first 2 weeks.
+W: Tumour lysis is less common in AML than in ALL or Burkitt and is rarely the cause of early death.
 Q: Bacteraemia with which organism is particularly associated with high-dose cytarabine and mucositis in AML?
 * Viridans streptococci
 - Pseudomonas aeruginosa
 - Staphylococcus aureus
 - Klebsiella pneumoniae
 - Enterococcus faecium
-E: The cumulative incidence of viridans streptococcal bacteraemia exceeds 40%.
-W: Pseudomonas is important but not the classic HD-cytarabine organism.
-W: S. aureus is linked to CVC infections.
-W: Klebsiella is a Gram-negative pathogen without this specific link.
-W: Enterococcus faecium is not the classic association.
+E: Viridans streptococcal bacteraemia is closely linked to high-dose cytarabine and mucositis in AML, with a cumulative incidence above 40%.
+W: Pseudomonas aeruginosa is an important Gram-negative cause of neutropenic sepsis, but it is not the organism tied to cytarabine mucositis.
+W: Staphylococcus aureus is linked mainly to central line and skin infections.
+W: Klebsiella pneumoniae is a gut-derived Gram-negative pathogen, often multidrug-resistant, without this specific link.
+W: Enterococcus faecium is linked to prolonged broad-spectrum antibiotics and vancomycin resistance.
 Q: Leukapheresis in AML with hyperleukocytosis:
 * Rapidly reduces circulating blasts but does not correct metabolic derangements or anaemia
 - Corrects hyperkalaemia and hyperuricaemia
 - Is mandatory for any WBC >50,000
 - Replaces the need for chemotherapy
 - Is preferred in infants <10 kg
-E: It lowers blasts within 24 h; metabolic issues need separate management; small infants may need partial exchange transfusion.
-W: Leukapheresis does not correct metabolic derangements.
-W: It is not mandatory at 50,000.
-W: It does not replace chemotherapy.
-W: It is technically difficult in small infants.
+E: Leukapheresis lowers circulating blasts within about 24 hours, but it does not fix metabolic problems or anaemia; small infants may need partial exchange transfusion instead.
+W: Hyperkalaemia and hyperuricaemia need hydration, rasburicase and electrolyte management, not leukapheresis.
+W: It is not mandatory at a WBC of 50,000; it is considered at much higher counts or with leukostasis.
+W: It is a bridge to chemotherapy, which must still start promptly.
+W: It is technically difficult in infants under 10 kg, who may get exchange transfusion instead.
 Q: How does dexrazoxane protect against anthracycline cardiotoxicity?
 * It chelates iron, reducing iron-dependent free radical formation
 - It blocks β-adrenergic receptors
 - It is an ACE inhibitor
 - It accelerates anthracycline excretion
 - It stabilises the cardiac membrane sodium channel
-E: Dexrazoxane chelates free and anthracycline-bound iron; given at a 10:1 ratio 30 minutes before the anthracycline.
-W: Dexrazoxane is not a β-blocker.
-W: It is not an ACE inhibitor.
-W: It does not accelerate excretion.
-W: It does not act on sodium channels.
+E: Dexrazoxane chelates free and anthracycline-bound iron, reducing iron-dependent free radical injury, and also blocks topoisomerase IIβ in cardiomyocytes; it is given at a 10:1 ratio 30 minutes before the anthracycline.
+W: β-blockers such as carvedilol are used to treat established cardiomyopathy, but dexrazoxane is not one.
+W: ACE inhibitors such as enalapril are used for late cardiomyopathy, but dexrazoxane is not one.
+W: It does not speed anthracycline excretion.
+W: It does not act on cardiac sodium channels.
 Q: Which is a risk factor for anthracycline cardiotoxicity?
 * Female sex
 - Male sex
 - Older age at exposure
 - Lower cumulative dose
 - Concurrent dexrazoxane
-E: Female sex, younger age, higher cumulative dose and longer time since exposure increase risk.
-W: Female, not male, sex is the risk factor.
-W: Younger, not older, age is the risk factor.
-W: Higher, not lower, cumulative dose increases risk.
-W: Dexrazoxane is protective.
+E: Female sex is a risk factor for anthracycline cardiotoxicity, along with younger age at exposure, higher cumulative dose, chest radiation and longer time since treatment.
+W: Male sex carries lower risk than female sex.
+W: Younger children are at higher risk, not older ones.
+W: Risk rises with higher cumulative dose, not lower.
+W: Dexrazoxane is protective, not a risk factor.
 Q: Invasive fungal infection occurs in approximately what proportion of children treated for AML?
 * 20%
 - 2%
 - 50%
 - 70%
 - 5%
-E: About 20%, versus up to 70% with bacterial infection per course.
-W: 2% underestimates.
-W: 50% overestimates.
-W: 70% overestimates.
-W: 5% underestimates.
+E: About 20% of children treated for AML develop invasive fungal infection, while bacterial infection occurs in up to 70% per course.
+W: 2% far underestimates fungal risk in AML.
+W: 50% overestimates fungal infection.
+W: 70% is the bacterial infection rate per course, not the fungal rate.
+W: 5% underestimates fungal risk in AML.
 
 
 Q: When should PJP prophylaxis start in AML?
@@ -795,11 +795,11 @@ Q: When should PJP prophylaxis start in AML?
 - Only if lymphopenic below 200
 - Never during AML therapy
 - At the start of maintenance only
-E: Lanzkowsky advises prophylaxis from the start. An echocardiogram before each anthracycline cycle monitors cardiotoxicity.
-W: PJP prophylaxis is needed during AML therapy, not only post-HSCT.
-W: Lymphocyte thresholds are not used to start it in AML.
-W: It should be given.
-W: AML has no maintenance phase.
+E: PJP prophylaxis should start at diagnosis with co-trimoxazole, or pentamidine if co-trimoxazole can't be used.
+W: Prophylaxis is needed during AML chemotherapy, not only after HSCT.
+W: Lymphocyte thresholds like CD4 below 200 guide PJP prophylaxis in HIV, not in AML.
+W: PJP prophylaxis should be given during AML therapy.
+W: AML has no maintenance phase, unlike ALL.
 
 
 Q: The standard antibacterial prophylaxis shown to reduce bacteraemia in paediatric AML is:
@@ -808,88 +808,88 @@ Q: The standard antibacterial prophylaxis shown to reduce bacteraemia in paediat
 - Daily vancomycin
 - Co-trimoxazole only
 - No prophylaxis
-E: ACCL0934 showed levofloxacin reduced bacteraemia in AML and relapsed ALL.
-W: Penicillin V is not the evidence-based prophylaxis.
-W: Daily vancomycin promotes resistance.
-W: Co-trimoxazole alone is PJP prophylaxis.
-W: Prophylaxis reduced bacteraemia.
+E: ACCL0934 showed that levofloxacin prophylaxis during neutropenia reduced bacteraemia in AML and relapsed ALL.
+W: Oral penicillin V is used in sickle cell disease and after splenectomy, not as AML prophylaxis.
+W: Daily vancomycin promotes resistance and is not standard prophylaxis.
+W: Co-trimoxazole is PJP prophylaxis, not antibacterial prophylaxis against bacteraemia.
+W: Prophylaxis does reduce bacteraemia in AML.
 Q: Antifungal prophylaxis in AML is best given with:
 * A mould-active azole (posaconazole or voriconazole) or echinocandin
 - Fluconazole only
 - Nystatin mouthwash
 - Amphotericin B lipid daily without indication
 - None
-E: ACCL0933 showed caspofungin reduced invasive fungal disease versus fluconazole.
-W: Fluconazole does not cover moulds.
-W: Nystatin is not systemic.
-W: Daily liposomal amphotericin is not standard.
-W: Prophylaxis is recommended.
+E: Antifungal prophylaxis in AML should be mould-active, with posaconazole, voriconazole or an echinocandin; ACCL0933 showed caspofungin reduced invasive fungal disease compared with fluconazole.
+W: Fluconazole covers Candida but not moulds such as Aspergillus.
+W: Nystatin mouthwash is not absorbed and gives no systemic protection.
+W: Daily liposomal amphotericin is not standard prophylaxis and adds nephrotoxicity.
+W: Prophylaxis is recommended because invasive fungal infection occurs in about 20%.
 Q: Why should children with AML remain hospitalised until count recovery in some centres?
 * High risk of sepsis-related death during neutropenia
 - To give oral chemotherapy
 - To protect from radiation
 - For daily CSF sampling
 - Only for nutrition
-E: Inpatient care until ANC recovery reduces infectious mortality in some series.
-W: AML therapy is IV, not oral.
-W: Radiation protection is irrelevant.
-W: Daily LPs are not done.
-W: Nutrition is not the main reason.
+E: Some centres keep children with AML in hospital until count recovery because sepsis-related death during neutropenia is a major risk.
+W: AML chemotherapy is intravenous, so oral drugs are not the reason.
+W: Radiation protection has no role in AML chemotherapy.
+W: Daily lumbar punctures are not done in AML.
+W: Nutrition matters, but infection risk is the main reason.
 Q: Which cardiotoxicity monitoring is essential in AML therapy?
 * Echocardiography (ejection/shortening fraction) before each anthracycline course
 - ECG only at diagnosis
 - Troponin once a year
 - Chest X-ray monthly
 - Holter for all
-E: Cumulative anthracycline doses are high (~400–450 mg/m² DNR-equivalents).
-W: A single ECG is insufficient.
-W: Troponin once a year is not standard.
-W: Chest X-ray is not cardiac monitoring.
-W: Holter is not routine.
+E: AML uses high cumulative anthracycline doses (about 400–450 mg/m² daunorubicin equivalents), so an echocardiogram (ejection or shortening fraction) is done before each anthracycline course.
+W: One ECG at diagnosis doesn't detect developing cardiomyopathy.
+W: Yearly troponin is not a standard monitoring tool.
+W: A chest X-ray is not cardiac function monitoring.
+W: Holter monitoring is for arrhythmia and is not routine.
 Q: Viridans streptococcal sepsis in AML can cause:
 * Septic shock and ARDS
 - Isolated urinary infection
 - Meningitis only
 - Osteomyelitis only
 - Endocarditis in all cases
-E: Mucositis from high-dose cytarabine facilitates invasion; vancomycin is added for suspected cases.
-W: Viridans streptococci cause bacteraemia, not isolated UTI.
+E: Viridans streptococcal sepsis in AML can cause septic shock and ARDS; mucositis from high-dose cytarabine lets the organism invade, so vancomycin is added when it is suspected.
+W: Viridans streptococci cause bacteraemia from the mouth and gut, not isolated urinary infection.
 W: Meningitis is not the typical complication.
 W: Osteomyelitis is not typical.
-W: Endocarditis is not universal.
+W: Endocarditis can occur but is not universal; shock and ARDS are the feared complications.
 Q: Exchange transfusion or leukapheresis in hyperleukocytosis should avoid:
 * Red cell transfusion that raises viscosity before cytoreduction
 - Platelet transfusion
 - Hydration
 - Allopurinol
 - Rasburicase
-E: Keep Hb low (<8–10 g/dL) until WBC falls.
-W: Platelet transfusion is needed to prevent haemorrhage.
-W: Hydration is essential.
-W: Allopurinol is part of TLS prophylaxis.
-W: Rasburicase is part of TLS prophylaxis.
+E: In hyperleukocytosis, red cell transfusion should be avoided before cytoreduction, because it raises blood viscosity; haemoglobin is kept low (under about 8–10 g/dL) until the WBC falls.
+W: Platelet transfusion is needed, because it lowers the risk of haemorrhage without much effect on viscosity.
+W: Hydration is essential to lower viscosity and prevent tumour lysis.
+W: Allopurinol is part of tumour lysis prophylaxis.
+W: Rasburicase is part of tumour lysis management, once G6PD deficiency is excluded.
 Q: Cytarabine syndrome includes:
 * Fever, myalgia, bone pain, rash and conjunctivitis
 - Haemorrhagic cystitis
 - SIADH
 - Pancreatitis
 - Ototoxicity
-E: High-dose cytarabine also causes conjunctivitis (prevented by steroid eye drops) and cerebellar toxicity.
-W: Haemorrhagic cystitis is due to cyclophosphamide/ifosfamide.
+E: Cytarabine syndrome causes fever, myalgia, bone pain, rash and conjunctivitis; high-dose cytarabine also causes keratoconjunctivitis (prevented by steroid eye drops) and cerebellar toxicity.
+W: Haemorrhagic cystitis comes from cyclophosphamide and ifosfamide.
 W: SIADH is linked to vincristine and cyclophosphamide.
 W: Pancreatitis is an asparaginase toxicity.
-W: Ototoxicity is a platinum toxicity.
+W: Ototoxicity comes from cisplatin and carboplatin.
 Q: Which drug reduces anthracycline cardiotoxicity without impairing efficacy in children?
 * Dexrazoxane
 - Digoxin
 - Furosemide
 - Ondansetron
 - Amlodipine
-E: Dexrazoxane chelates iron and inhibits topoisomerase IIβ in cardiomyocytes.
-W: Digoxin does not prevent cardiotoxicity.
-W: Furosemide is not cardioprotective.
-W: Ondansetron is an antiemetic.
-W: Amlodipine is not cardioprotective here.
+E: Dexrazoxane reduces anthracycline cardiotoxicity in children without impairing antitumour efficacy.
+W: Digoxin treats heart failure symptoms and some arrhythmias but does not prevent cardiotoxicity.
+W: Furosemide treats fluid overload and is not cardioprotective.
+W: Ondansetron is an antiemetic and can prolong the QT interval.
+W: Amlodipine treats hypertension and does not protect against anthracyclines.
 
 @T aml-tx | Acute myeloid leukemia | Treatment, MRD and HSCT indications in newly diagnosed AML | easy | Lanzkowsky ch. 19
 R: OS ~65%; up to 85% achieve CR; relapse 20–40%. COG backbone: ADE induction (cytarabine 100 mg/m² q12h ×10 d, daunorubicin 50 mg/m² days 1,3,5 with dexrazoxane, etoposide) + gemtuzumab ozogamicin (anti-CD33–calicheamicin) day 6; 5 courses or 3 + HSCT; etoposide recently omitted; gilteritinib for FLT3+. G-CSF after each course. MRD by flow/PCR: end-induction MRD >0.02% (or >0.1% after induction 1) is adverse; ~a quarter of MRD-negative patients still relapse. HSCT in CR1: not for favourable cytogenetics; considered for FLT3-ITD, high-risk translocations, and MRD >0.1% after induction 1 (unless NPM1, CEBPA, CBF). Post-transplant 5-y OS: 47% in CR, 28% in relapse, 17% in induction failure.
@@ -907,66 +907,66 @@ Q: Which antibody–drug conjugate added to frontline AML induction improved EFS
 - Brentuximab vedotin (anti-CD30)
 - Blinatumomab
 - Rituximab
-E: Gemtuzumab links an anti-CD33 antibody to calicheamicin; CD33 is expressed in ~90% of AML.
-W: Inotuzumab targets CD22 in ALL.
-W: Brentuximab targets CD30 in HL/ALCL.
-W: Blinatumomab targets CD19 in B-ALL.
-W: Rituximab targets CD20.
+E: In AAML0531, adding gemtuzumab ozogamicin (an anti-CD33 antibody linked to calicheamicin) to frontline induction improved EFS; CD33 is expressed in about 90% of AML.
+W: Inotuzumab ozogamicin targets CD22 and is used in relapsed B-ALL.
+W: Brentuximab vedotin targets CD30 in Hodgkin lymphoma and ALCL.
+W: Blinatumomab is a CD19×CD3 bispecific used in B-ALL.
+W: Rituximab targets CD20 in mature B-cell lymphoma.
 Q: Which group does NOT benefit from HSCT in first remission?
 * Favourable cytogenetics such as t(8;21) with good MRD response
 - FLT3-ITD high allelic ratio
 - Monosomy 7
 - MRD >0.1% after induction 1 with neutral cytogenetics
 - KMT2A-AFDN t(6;11)
-E: Favourable-risk patients are not transplanted in CR1.
-W: High-AR FLT3-ITD benefits from HSCT.
-W: Monosomy 7 benefits from HSCT.
-W: MRD-positive patients benefit from HSCT.
-W: t(6;11) is high risk and an HSCT indication.
+E: Favourable-risk AML, such as t(8;21) with a good MRD response, is not transplanted in first remission, because chemotherapy alone cures most patients and HSCT adds late effects.
+W: FLT3-ITD with a high allelic ratio carries high relapse risk and benefits from HSCT.
+W: Monosomy 7 is adverse and an HSCT indication.
+W: Persistent MRD after induction marks high relapse risk and directs HSCT.
+W: t(6;11) KMT2A–AFDN is very high risk and an HSCT indication.
 Q: After AML HSCT, 5-year OS for patients transplanted in CR is approximately:
 * 47%
 - 17%
 - 28%
 - 75%
 - 90%
-E: 47% in CR, 28% in relapse, 17% in primary induction failure.
-W: 17% underestimates.
-W: 28% underestimates.
-W: 75% overestimates.
-W: 90% overestimates.
+E: After HSCT for AML, 5-year OS is about 47% for patients transplanted in remission, 28% in relapse and 17% after primary induction failure.
+W: 17% is the figure for primary induction failure.
+W: 28% is the figure for patients transplanted in relapse.
+W: 75% overestimates post-transplant survival in AML.
+W: 90% overestimates; it fits APL with modern therapy, not AML transplant.
 Q: Which FLT3 inhibitor is incorporated into COG AAML1831 for FLT3-positive patients?
 * Gilteritinib
 - Imatinib
 - Ruxolitinib
 - Crizotinib
 - Larotrectinib
-E: Gilteritinib is a selective second-generation FLT3 inhibitor; sorafenib and midostaurin are first-generation multikinase agents.
-W: Imatinib targets BCR–ABL1/KIT.
-W: Ruxolitinib targets JAK.
-W: Crizotinib targets ALK.
-W: Larotrectinib targets TRK.
+E: COG AAML1831 adds gilteritinib, a selective second-generation FLT3 inhibitor, for FLT3-positive AML; sorafenib and midostaurin are older multikinase agents.
+W: Imatinib targets BCR–ABL1 and KIT, used in CML and Ph-positive ALL.
+W: Ruxolitinib targets JAK1/2, used in MPNs, GVHD and some Ph-like ALL.
+W: Crizotinib targets ALK and ROS1, used in ALK-positive ALCL and inflammatory myofibroblastic tumour.
+W: Larotrectinib targets TRK fusions, as in infantile fibrosarcoma.
 Q: Approximately what is the overall survival for childhood AML?
 * 60–70%
 - 20%
 - 40%
 - 85–90%
 - >95%
-E: OS is ~65%; APL (>95%) and DS-ML (~80%) do much better.
-W: 20% underestimates.
-W: 40% underestimates.
-W: 85–90% overestimates (except APL/ML-DS).
-W: >95% overestimates.
+E: Overall survival for childhood AML is about 60–70%; APL (above 95%) and Down syndrome myeloid leukaemia (about 80% or more) do much better.
+W: 20% fits relapsed or refractory AML, not newly diagnosed AML.
+W: 40% underestimates current survival.
+W: 85–90% fits childhood ALL or ML-DS, not AML overall.
+W: Above 95% fits APL, not AML as a whole.
 Q: Which liposomal agent delivers cytarabine and daunorubicin in a fixed 5:1 molar ratio?
 * CPX-351
 - Liposomal vincristine
 - Pegylated doxorubicin
 - Liposomal irinotecan
 - Mylotarg
-E: CPX-351 persists in marrow and may reduce cardiotoxicity; it is being studied in AAML1831.
-W: Liposomal vincristine is not a cytarabine combination.
-W: Pegylated doxorubicin contains only doxorubicin.
-W: Liposomal irinotecan contains only irinotecan.
-W: Mylotarg is gemtuzumab ozogamicin.
+E: CPX-351 is a liposome carrying cytarabine and daunorubicin in a fixed 5:1 molar ratio; it persists in the marrow and may cause less cardiotoxicity.
+W: Liposomal vincristine contains only vincristine and is used in ALL.
+W: Pegylated liposomal doxorubicin contains only doxorubicin.
+W: Liposomal irinotecan contains only irinotecan and is used in solid tumours.
+W: Mylotarg is gemtuzumab ozogamicin, an anti-CD33 conjugate, not a liposome.
 
 
 Q: Standard AML induction is based on:
@@ -975,99 +975,99 @@ Q: Standard AML induction is based on:
 - ATRA alone
 - Imatinib alone
 - Rituximab and CHOP
-E: Two induction courses followed by intensification with high-dose cytarabine; maintenance is not used.
-W: VCR/pred/asparaginase is ALL induction.
-W: ATRA alone is APL treatment.
-W: Imatinib is for Ph+ disease.
-W: R-CHOP is for B-cell lymphoma.
+E: AML induction combines cytarabine with an anthracycline, often with etoposide (ADE or 7+3-based regimens); two inductions are followed by high-dose cytarabine intensification, without maintenance.
+W: Vincristine, prednisone and asparaginase is ALL induction.
+W: ATRA is the backbone of APL treatment, combined with arsenic.
+W: Imatinib is for Ph-positive disease such as CML and Ph-positive ALL.
+W: R-CHOP is for mature B-cell lymphoma.
 Q: Gemtuzumab ozogamicin targets:
 * CD33
 - CD19
 - CD22
 - CD123
 - CD20
-E: AAML0531 showed GO improved EFS, particularly in KMT2A-r and high CD33 expression.
-W: CD19 is targeted by blinatumomab/CAR-T.
-W: CD22 is targeted by inotuzumab.
+E: Gemtuzumab ozogamicin targets CD33; in AAML0531 it improved EFS, especially in KMT2A-rearranged AML and with high CD33 expression.
+W: CD19 is targeted by blinatumomab and tisagenlecleucel in B-ALL.
+W: CD22 is targeted by inotuzumab in B-ALL.
 W: CD123 is an investigational AML target, not gemtuzumab's.
-W: CD20 is targeted by rituximab.
+W: CD20 is targeted by rituximab in B-cell lymphoma.
 Q: Maintenance therapy in non-APL paediatric AML is:
 * Not beneficial and generally omitted
 - Standard for 2 years
 - Given as daily 6-MP for all
 - Mandatory after HSCT
 - Used only for CBF AML
-E: AML therapy is intensive and short (~6 months), unlike ALL.
-W: 2-year maintenance is an ALL concept.
-W: Daily 6-MP is ALL maintenance.
-W: Maintenance is not mandatory after HSCT (trials only).
-W: CBF AML does not receive maintenance.
+E: Maintenance gives no benefit in non-APL paediatric AML and is omitted; AML therapy is short and intensive, lasting about 6 months.
+W: Two to three years of maintenance is the ALL approach.
+W: Daily 6-MP with weekly methotrexate is ALL maintenance.
+W: Post-transplant maintenance, such as with FLT3 inhibitors, is used in trials, not routinely.
+W: Core-binding factor AML does not receive maintenance either.
 Q: MRD in AML by flow cytometry is measured mainly at:
 * End of induction 1 and 2, defining response-based risk
 - Day 8 peripheral blood only
 - Diagnosis only
 - After maintenance
 - After 2 years
-E: MRD ≥0.1% after induction 1 predicts relapse and directs HSCT.
-W: Day 8 blood MRD is an ALL concept.
-W: MRD is measured after treatment, not only at diagnosis.
+E: AML MRD by flow cytometry is measured at the end of induction 1 and 2; MRD of 0.1% or more after induction 1 predicts relapse and directs therapy, including HSCT.
+W: Day 8 peripheral blood MRD is an ALL measure.
+W: MRD is measured after treatment; a diagnostic sample only sets the leukaemia-associated phenotype.
 W: AML has no maintenance phase.
-W: Two years is too late to guide therapy.
+W: Measuring at 2 years is too late to guide therapy.
 Q: Allogeneic HSCT in CR1 for paediatric AML is generally recommended for:
 * High-risk cytogenetics/molecular lesions or persistent MRD
 - All CBF AML
 - APL in CR1
 - DS-ML
 - NPM1-mutated AML
-E: Low-risk AML is spared HSCT given late effects.
-W: CBF AML with good MRD does not need HSCT.
-W: APL is cured with ATRA/ATO.
-W: ML-DS is cured with reduced chemotherapy.
-W: NPM1-mutated AML is favourable.
+E: HSCT in first remission is recommended for AML with high-risk cytogenetic or molecular lesions or persistent MRD; low-risk AML is spared HSCT because of its late effects.
+W: Core-binding factor AML with a good MRD response does well with chemotherapy alone.
+W: APL is cured with ATRA and arsenic without transplant.
+W: Down syndrome myeloid leukaemia is cured with reduced-intensity chemotherapy.
+W: NPM1-mutated AML is favourable and not transplanted in first remission.
 Q: Expected complete remission rate after two inductions in paediatric AML is:
 * About 85–90%
 - About 30%
 - About 50%
 - 100%
 - About 60%
-E: Induction death (~2–3%) and resistant disease account for failures.
-W: 30% is far too low.
-W: 50% is too low.
-W: Induction failure and deaths still occur.
-W: 60% underestimates.
+E: About 85–90% of children with AML reach complete remission after two inductions; failures come from induction death (about 2–3%) and resistant disease.
+W: 30% is far below expected remission rates.
+W: 50% is too low for current therapy.
+W: Remission is not universal; induction deaths and resistant disease still occur.
+W: 60% is closer to overall survival than to the remission rate.
 Q: Which FLT3 inhibitor is approved for adults and studied in children (AAML1831/HOVON)?
 * Gilteritinib
 - Imatinib
 - Ruxolitinib
 - Crizotinib
 - Ibrutinib
-E: Gilteritinib (and sorafenib, midostaurin) target FLT3-ITD.
-W: Imatinib targets BCR–ABL1/KIT.
-W: Ruxolitinib targets JAK.
-W: Crizotinib targets ALK/ROS1.
-W: Ibrutinib targets BTK.
+E: Gilteritinib is approved for adults with FLT3-mutated AML and is being studied in children (AAML1831 and HOVON); sorafenib and midostaurin also target FLT3-ITD.
+W: Imatinib targets BCR–ABL1 and KIT.
+W: Ruxolitinib targets JAK1/2.
+W: Crizotinib targets ALK and ROS1.
+W: Ibrutinib targets BTK in B-cell malignancies and chronic GVHD.
 Q: Intrathecal therapy in AML is:
 * Given to all patients (cytarabine), more for CNS-positive disease
 - Never used
 - Only after relapse
 - Only with cranial RT
 - Given only in APL
-E: CNS relapse is low with IT cytarabine and HD-cytarabine.
-W: IT cytarabine is used in AML.
-W: It is part of frontline therapy.
-W: Cranial RT is not required.
-W: It is given in non-APL AML.
+E: All AML patients get intrathecal cytarabine, with more doses for CNS-positive disease; with high-dose systemic cytarabine this keeps CNS relapse low.
+W: Intrathecal cytarabine is part of standard AML therapy.
+W: It is part of frontline therapy, not only after relapse.
+W: Cranial radiation is not required in AML.
+W: It is given in non-APL AML; in APL, CNS prophylaxis is reserved for high-WBC disease.
 Q: CPX-351 is studied in paediatric AML because it:
 * May reduce cardiotoxicity while maintaining efficacy
 - Removes need for cytarabine
 - Is oral
 - Targets FLT3
 - Prevents infections
-E: AAML1831 compared CPX-351 with standard daunorubicin-containing induction.
-W: CPX-351 contains cytarabine.
-W: It is intravenous.
-W: It does not target FLT3.
-W: It does not prevent infections.
+E: CPX-351 is studied in paediatric AML because it may reduce cardiotoxicity while keeping efficacy; AAML1831 compared it with daunorubicin-based induction.
+W: CPX-351 contains cytarabine, so it doesn't remove it.
+W: It is given intravenously, not orally.
+W: It is a cytotoxic liposome, not a FLT3 inhibitor.
+W: It does not prevent infections; it causes prolonged neutropenia like other inductions.
 
 @T aml-relapse | Acute myeloid leukemia | Relapsed and refractory AML and novel targets | easy | Lanzkowsky ch. 19
 R: About 30–50% relapse. Achieving CR2 is the most important prognostic factor; relapse <1 year from diagnosis has 13% 5-y survival vs 36% if later. Reinduction: FLAG-Ida (fludarabine, cytarabine, G-CSF, idarubicin); pneumonia is the commonest toxicity. Post-transplant relapse: ~85% do not survive; options include withdrawal of immunosuppression, DLI, chemo, TKI, second HSCT (only in MRD-negative CR2). Novel targets: menin inhibitors and DOT1L inhibitors (pinometostat) for KMT2A-r; CD123 (flotetuzumab, CD123×CD3); mesothelin (anetumab ravtansine) expressed in 25–35%; MDM2 inhibitors; MEK inhibitor trametinib for RAS-mutant; venetoclax (BCL-2); hypomethylating agents.
@@ -1087,66 +1087,66 @@ Q: What is the most important prognostic factor for overall survival in relapsed
 - Sex
 - FAB subtype
 - CNS involvement at diagnosis
-E: Achieving CR2 is the key determinant; duration of CR1 also matters.
-W: WBC at relapse is less important than CR2.
-W: Sex is not prognostic.
-W: FAB subtype is less important.
-W: CNS involvement at diagnosis is not the key factor.
+E: Reaching a second complete remission is the strongest predictor of survival in relapsed AML; the length of first remission also matters.
+W: WBC at relapse matters less than whether a second remission is reached.
+W: Sex is not prognostic in relapsed AML.
+W: FAB subtype matters less than genetics and response to reinduction.
+W: CNS involvement at diagnosis does not change outcome in AML.
 Q: Five-year survival for AML relapsing within 12 months of diagnosis is about:
 * 13%
 - 36%
 - 50%
 - 65%
 - 3%
-E: 13% for early relapse (<1 year) versus 36% for later relapse.
-W: 36% fits relapse after longer CR1.
-W: 50% overestimates.
-W: 65% overestimates.
-W: 3% underestimates.
+E: AML relapsing within 12 months of diagnosis has about 13% 5-year survival, compared with about 36% after a later relapse.
+W: 36% is the figure for relapse after a longer first remission.
+W: 50% overestimates survival after early relapse.
+W: 65% is close to survival for newly diagnosed AML, not relapsed AML.
+W: 3% underestimates; some early relapses are still salvaged with HSCT.
 Q: Menin inhibitors are being developed for which AML subgroup?
 * KMT2A-rearranged (and NPM1-mutated) AML
 - APL
 - Down syndrome myeloid leukaemia
 - Core-binding factor AML
 - FLT3-ITD AML only
-E: KMT2A fusion proteins depend on interaction with menin; DOT1L inhibitors also target this group.
-W: APL is treated with ATRA/ATO.
-W: DS-ML is chemosensitive.
-W: CBF AML is not menin-dependent.
-W: FLT3-ITD alone is targeted by FLT3 inhibitors.
+E: Menin inhibitors target KMT2A-rearranged and NPM1-mutated AML, whose leukaemogenic programme depends on the menin–KMT2A interaction; DOT1L inhibitors also target this group.
+W: APL is treated with ATRA and arsenic trioxide.
+W: Down syndrome myeloid leukaemia is chemosensitive and cured with reduced chemotherapy.
+W: Core-binding factor AML does not depend on menin.
+W: FLT3-ITD is targeted by FLT3 inhibitors such as gilteritinib.
 Q: A second HSCT for post-transplant AML relapse should only be performed when:
 * The patient is in MRD-negative second remission
 - Any time after relapse
 - Blasts are below 20%
 - Graft-versus-host disease is active
 - The original donor is unavailable
-E: Second HSCT is reserved for patients with no detectable residual disease.
-W: Transplanting active disease gives poor results.
-W: <20% blasts is still active disease.
-W: Active GVHD is a contraindication.
-W: Donor availability is not the criterion.
+E: A second HSCT after post-transplant AML relapse is reserved for patients in MRD-negative second remission, because transplanting with residual disease gives poor results.
+W: Transplanting at any time after relapse, with active disease, gives poor results.
+W: Blasts below 20% are still active disease.
+W: Active GVHD is a contraindication to a second transplant.
+W: The choice of donor is a separate question; disease status is what decides eligibility.
 Q: Which standard salvage regimen combines a purine analogue with high-dose cytarabine and an anthracycline?
 * FLAG-Ida
 - ADE
 - MEC
 - CEV
 - VAC
-E: FLAG-Ida: fludarabine, cytarabine, G-CSF and idarubicin.
-W: ADE is frontline induction.
-W: MEC is an adult salvage regimen without a purine analogue (mitoxantrone, etoposide, cytarabine).
-W: CEV is not an AML salvage regimen.
-W: VAC is a sarcoma regimen.
+E: FLAG-Ida combines fludarabine (a purine analogue) with high-dose cytarabine, G-CSF and idarubicin, and is the standard salvage regimen for relapsed AML.
+W: ADE (cytarabine, daunorubicin, etoposide) is frontline AML induction.
+W: MEC (mitoxantrone, etoposide, cytarabine) is an adult salvage regimen without a purine analogue.
+W: CEV (carboplatin, etoposide, vincristine) is a retinoblastoma regimen.
+W: VAC (vincristine, actinomycin D, cyclophosphamide) is a sarcoma regimen.
 Q: Mesothelin, a new AML target, is expressed in what proportion of paediatric AML?
 * 25–35%
 - 1%
 - 90%
 - 50–60%
 - 5%
-E: TARGET found mesothelin in 25–35%; anetumab ravtansine is being studied.
-W: 1% underestimates.
-W: 90% overestimates.
-W: 50–60% overestimates.
-W: 5% underestimates.
+E: TARGET found mesothelin in about 25–35% of paediatric AML, making it a new target for agents such as anetumab ravtansine.
+W: 1% underestimates mesothelin expression in paediatric AML.
+W: 90% is closer to CD33 expression, not mesothelin.
+W: 50–60% overestimates mesothelin expression.
+W: 5% underestimates mesothelin expression.
 
 
 Q: Which drug was FDA-approved in 2024 for relapsed/refractory KMT2A-rearranged acute leukaemia in patients aged ≥1 year (an update beyond Lanzkowsky)?
@@ -1155,22 +1155,22 @@ Q: Which drug was FDA-approved in 2024 for relapsed/refractory KMT2A-rearranged 
 - Midostaurin
 - Enasidenib
 - Imatinib
-E: Menin inhibitors disrupt the menin–KMT2A interaction. Lanzkowsky discusses DOT1L inhibition for KMT2A-r leukaemia instead.
-W: Gilteritinib targets FLT3.
-W: Midostaurin targets FLT3 (adults).
-W: Enasidenib targets IDH2.
-W: Imatinib targets BCR–ABL1.
+E: Revumenib, a menin inhibitor, was approved by the FDA in 2024 for relapsed or refractory KMT2A-rearranged acute leukaemia in patients aged 1 year or older. Lanzkowsky discusses DOT1L inhibition for KMT2A-rearranged leukaemia instead, so this is a newer update.
+W: Gilteritinib targets FLT3 and is approved for relapsed FLT3-mutated AML in adults.
+W: Midostaurin targets FLT3 and is used with frontline chemotherapy in adult FLT3-mutated AML.
+W: Enasidenib targets IDH2-mutated AML, rare in children.
+W: Imatinib targets BCR–ABL1 and KIT.
 Q: How often is MDM2 overexpressed in AML, and what does it inactivate?
 * In up to 50%; it inactivates TP53
 - In 5%; it inactivates RB1
 - In 90%; it activates FLT3
 - Never; MDM2 is a tumour suppressor
 - In 100%; it activates MYC
-E: MDM2 inhibitors aim to restore p53 function in TP53-wild-type AML.
-W: MDM2 inactivates TP53, not RB1.
-W: MDM2 does not activate FLT3.
+E: MDM2 is overexpressed in up to half of AML and inactivates TP53; MDM2 inhibitors aim to restore p53 function in TP53-wild-type disease.
+W: MDM2 inactivates TP53, not RB1, which is controlled by CDK4/6 and cyclin D.
+W: MDM2 does not activate FLT3; FLT3 is activated by ITD or TKD mutations.
 W: MDM2 is an oncogene, not a tumour suppressor.
-W: MDM2 does not activate MYC.
+W: MDM2 does not activate MYC, and it is not overexpressed in every case.
 
 
 Q: Relapsed AML salvage commonly uses which regimen?
@@ -1179,77 +1179,77 @@ Q: Relapsed AML salvage commonly uses which regimen?
 - ATRA alone
 - Rituximab
 - Imatinib monotherapy
-E: Liposomal daunorubicin with FLAG improved early response (Relapsed AML 2001/01).
-W: VCR/prednisone is ALL therapy.
-W: ATRA alone is for APL.
-W: Rituximab targets CD20.
-W: Imatinib monotherapy is not for AML.
+E: Relapsed AML is usually salvaged with FLAG or FLAG-Ida (fludarabine, high-dose cytarabine, G-CSF, with or without idarubicin) and then HSCT; adding liposomal daunorubicin to FLAG improved early response (Relapsed AML 2001/01).
+W: Vincristine and prednisone are ALL drugs.
+W: ATRA treats APL, combined with arsenic.
+W: Rituximab targets CD20 on B cells and has no role in AML.
+W: Imatinib is for BCR–ABL1-positive disease, not AML.
 Q: Venetoclax in paediatric relapsed AML is used:
 * With azacitidine or cytarabine-based chemotherapy, with promising responses
 - As frontline monotherapy for all
 - Only in APL
 - Only after HSCT
 - Never in children
-E: BCL-2 inhibition with HMAs/chemo produces responses as bridge to HSCT.
-W: It is not frontline monotherapy.
-W: It is not limited to APL.
-W: It is used before HSCT, not only after.
-W: It is used in children.
+E: In paediatric relapsed AML, venetoclax (a BCL-2 inhibitor) is combined with azacitidine or cytarabine-based chemotherapy and gives promising responses as a bridge to HSCT.
+W: It is not frontline monotherapy; alone it has limited activity.
+W: It is not an APL drug.
+W: It is used before HSCT to reach remission, not only after.
+W: It is used in children, in trials and as salvage.
 Q: Which agent targets IDH1-mutated AML?
 * Ivosidenib
 - Enasidenib (IDH2)
 - Gilteritinib
 - Revumenib
 - Gemtuzumab
-E: IDH mutations are rare in children.
+E: Ivosidenib targets IDH1-mutated AML; IDH mutations are rare in children.
 W: Enasidenib targets IDH2, not IDH1.
 W: Gilteritinib targets FLT3.
-W: Revumenib targets menin.
-W: Gemtuzumab targets CD33.
+W: Revumenib targets menin in KMT2A-rearranged and NPM1-mutated leukaemia.
+W: Gemtuzumab ozogamicin targets CD33.
 Q: Approximate overall survival after first relapse of paediatric AML is:
 * About 35–40%
 - About 90%
 - About 5%
 - About 70%
 - 0%
-E: Early relapse (<1 year) and failure of reinduction predict poor outcome.
-W: 90% overestimates.
-W: 5% underestimates.
-W: 70% overestimates.
-W: Some patients are salvaged.
+E: Overall survival after first relapse of paediatric AML is about 35–40%; early relapse and failure of reinduction predict a poor outcome.
+W: 90% overestimates; it fits APL or low-risk ALL, not relapsed AML.
+W: 5% underestimates; many patients are salvaged with reinduction and HSCT.
+W: 70% is above survival for newly diagnosed AML.
+W: Some patients are salvaged, so survival is not zero.
 Q: Revumenib's class toxicity requiring monitoring is:
 * Differentiation syndrome and QTc prolongation
 - Haemorrhagic cystitis
 - Ototoxicity
 - Pulmonary fibrosis
 - Peripheral neuropathy
-E: Menin inhibitors induce differentiation of KMT2A-r and NPM1-mutated blasts.
-W: Haemorrhagic cystitis is an oxazaphosphorine toxicity.
-W: Ototoxicity is a platinum toxicity.
-W: Pulmonary fibrosis is a bleomycin/busulfan toxicity.
-W: Neuropathy is a vinca toxicity.
+E: Menin inhibitors such as revumenib can cause differentiation syndrome and QTc prolongation, so both are monitored.
+W: Haemorrhagic cystitis comes from cyclophosphamide and ifosfamide, or BK virus after transplant.
+W: Ototoxicity comes from cisplatin and carboplatin.
+W: Pulmonary fibrosis comes from bleomycin, busulfan and carmustine.
+W: Peripheral neuropathy comes from vincristine and other vinca alkaloids.
 Q: Which immunotherapy target is being explored with CAR-T in AML?
 * CD123, CD33, FLT3 and mesothelin
 - CD19
 - CD20
 - GD2
 - BCMA
-E: Antigen overlap with normal haematopoietic stem cells limits myeloid CAR-T.
-W: CD19 is a B-cell target.
-W: CD20 is a B-cell target.
-W: GD2 is a neuroblastoma target.
-W: BCMA is a myeloma target.
+E: CAR-T targets explored in AML include CD123, CD33, FLT3 and mesothelin; their overlap with normal blood stem cells limits myeloid CAR-T.
+W: CD19 is the B-cell target of CAR-T in B-ALL.
+W: CD20 is a B-cell target used in lymphoma.
+W: GD2 is the neuroblastoma target of dinutuximab.
+W: BCMA is the plasma cell target in multiple myeloma.
 Q: Donor lymphocyte infusion after HSCT in AML relapse relies on:
 * Graft-versus-leukaemia effect
 - Direct cytotoxic chemotherapy
 - Hormonal suppression
 - Antiangiogenic effect
 - Stem cell rescue
-E: DLI is more effective for molecular/early relapse.
-W: DLI is cellular immunotherapy, not chemotherapy.
-W: Hormones are irrelevant.
-W: It is not antiangiogenic.
-W: It is not stem cell rescue.
+E: Donor lymphocyte infusion after HSCT works through the graft-versus-leukaemia effect and is most effective for molecular or early relapse.
+W: DLI is cellular immunotherapy, not cytotoxic chemotherapy.
+W: Hormonal suppression is used in breast and prostate cancer, not AML.
+W: DLI does not act by blocking angiogenesis.
+W: Stem cell rescue restores marrow after high-dose therapy; DLI gives mature donor lymphocytes, not stem cells.
 
 @T aml-apl | Acute myeloid leukemia | Acute promyelocytic leukemia (APL) | easy | Lanzkowsky ch. 19
 R: APL is 5–10% of paediatric AML; t(15;17) PML-RARA arrests differentiation at the promyelocyte stage. <5% have variant RARA partners (e.g., ZBTB16 t(11;17) — ATRA-resistant). Standard risk WBC <10,000/μL; high risk >10,000. Start ATRA immediately on suspicion — haemorrhage is the main early danger. ATRA + arsenic trioxide (ATO binds PML, degrading the fusion): 2-y EFS 97% vs 86% for ATRA–chemo; high-risk patients add idarubicin. DIC: keep platelets ≥50,000 and fibrinogen ≥100 mg/dL; antifibrinolytics only for life-threatening haemorrhage. Differentiation syndrome: fever, weight gain, oedema, dyspnoea with infiltrates, effusions, hypotension, renal failure; treat with dexamethasone 10 mg/m² q12h; stop ATRA/ATO only if critically ill.
@@ -1268,77 +1268,77 @@ Q: In APL, which WBC count at diagnosis defines high-risk disease?
 - >100,000/μL
 - >4,000/μL
 - >25,000/μL
-E: WBC >10,000/μL defines high risk; these patients receive idarubicin in addition to ATRA/ATO.
-W: 50,000 is too high a threshold.
-W: 100,000 is too high.
-W: 4,000 is too low.
-W: 25,000 is not the cut-off.
+E: In APL, a WBC above 10,000/μL at diagnosis defines high-risk disease, and these patients receive idarubicin (or gemtuzumab) with ATRA and arsenic.
+W: 50,000/μL is above the APL cutoff; in ALL it is the NCI high-risk threshold.
+W: 100,000/μL is the threshold for hyperleukocytosis, not APL risk.
+W: 4,000/μL is too low; APL often presents with leucopenia.
+W: 25,000/μL is not a recognised APL cutoff.
 Q: Arsenic trioxide exerts its effect in APL by:
 * Binding the PML moiety and causing degradation of PML-RARA
 - Inhibiting topoisomerase II
 - Binding RARA and acting as a retinoid
 - Blocking FLT3
 - Chelating iron
-E: ATO targets PML for degradation, inducing partial differentiation and apoptosis; it is synergistic with ATRA.
-W: Topo II inhibition is not ATO's mechanism.
-W: ATRA, not arsenic, binds RARA.
-W: FLT3 inhibitors do not act on PML–RARA.
-W: Iron chelation is dexrazoxane/deferoxamine.
+E: Arsenic trioxide binds the PML part of PML–RARA and triggers its degradation, causing partial differentiation and apoptosis; it works synergistically with ATRA.
+W: Topoisomerase II inhibition is how etoposide and anthracyclines work.
+W: ATRA, not arsenic, binds the RARA part and acts as a retinoid.
+W: FLT3 inhibitors such as gilteritinib block FLT3 signalling and do not act on PML–RARA.
+W: Iron chelation is how dexrazoxane and deferoxamine work.
 Q: Which RARA fusion confers ATRA unresponsiveness?
 * ZBTB16-RARA t(11;17)
 - PML-RARA t(15;17)
 - NPM1-RARA t(5;17)
 - CBFB-MYH11
 - RUNX1-RUNX1T1
-E: t(11;17)(q23;q12) ZBTB16-RARA is ATRA-unresponsive.
-W: PML–RARA is ATRA-sensitive.
-W: NPM1–RARA is ATRA-responsive.
-W: CBFB–MYH11 is not a RARA fusion.
-W: RUNX1–RUNX1T1 is not a RARA fusion.
+E: t(11;17)(q23;q21) ZBTB16–RARA APL does not respond to ATRA, and arsenic is also less effective, so it is treated with chemotherapy.
+W: PML–RARA t(15;17) is the classic ATRA- and arsenic-sensitive APL.
+W: NPM1–RARA t(5;17) is a rare variant that does respond to ATRA.
+W: CBFB–MYH11 is the inv(16) core-binding factor fusion, not a RARA fusion.
+W: RUNX1–RUNX1T1 is the t(8;21) core-binding factor fusion, not a RARA fusion.
 Q: For APL with DIC, transfusion targets are:
 * Platelets ≥50,000/μL and fibrinogen ≥100 mg/dL
 - Platelets ≥10,000/μL and fibrinogen ≥50 mg/dL
 - Platelets ≥100,000/μL only
 - Fibrinogen ≥300 mg/dL
 - No transfusion; heparin only
-E: Higher platelet and fibrinogen thresholds reduce haemorrhagic deaths.
-W: Platelets 10,000 and fibrinogen 50 are too low for APL with DIC.
-W: Platelets alone ignore fibrinogen.
-W: 300 mg/dL fibrinogen is unnecessarily high.
-W: Heparin is not standard; replacement is.
+E: In APL with DIC, platelets are kept at 50,000/μL or more and fibrinogen at 100 mg/dL or more (some use 150), to prevent fatal haemorrhage.
+W: Platelets of 10,000/μL and fibrinogen of 50 mg/dL are routine prophylactic thresholds that are too low for APL coagulopathy.
+W: A platelet target alone ignores the low fibrinogen of APL hyperfibrinolysis.
+W: A fibrinogen target of 300 mg/dL is unnecessarily high.
+W: Heparin is not standard; blood product replacement and early ATRA are.
 Q: A child on ATRA for APL develops fever, weight gain, dyspnoea and pulmonary infiltrates. First-line treatment is:
 * Dexamethasone 10 mg/m² every 12 hours
 - Immediate permanent discontinuation of ATRA
 - Furosemide alone
 - Broad-spectrum antifungals
 - Leukapheresis
-E: Differentiation syndrome is treated with dexamethasone; ATRA/ATO are interrupted only for critically ill patients.
-W: Temporary interruption may be needed, but permanent discontinuation is not first line.
-W: Diuretics help fluid but do not treat the syndrome.
-W: Antifungals do not treat differentiation syndrome.
-W: Leukapheresis is avoided in APL.
+E: Fever, weight gain, breathlessness and lung infiltrates on ATRA mean differentiation syndrome, treated first with dexamethasone 10 mg/m² every 12 hours; ATRA or arsenic is paused only in critically ill patients.
+W: Permanent discontinuation is not first line; a temporary pause may be needed in severe cases.
+W: Furosemide helps fluid overload but does not treat the syndrome itself.
+W: Antifungals treat invasive fungal infection, not differentiation syndrome.
+W: Leukapheresis is avoided in APL because it can worsen the coagulopathy.
 Q: In the European ATRA–arsenic versus ATRA–chemotherapy trial, 2-year EFS with ATRA–arsenic was:
 * 97%
 - 86%
 - 70%
 - 50%
 - 100%
-E: 97% versus 86% with ATRA–chemotherapy, with better OS.
-W: 86% was the ATRA–chemotherapy arm.
-W: 70% underestimates.
-W: 50% underestimates.
-W: 100% overestimates.
+E: In the European APL0406 trial, ATRA with arsenic gave 97% 2-year EFS, against 86% with ATRA and chemotherapy, with better overall survival.
+W: 86% was the ATRA plus chemotherapy arm.
+W: 70% underestimates outcomes with either arm.
+W: 50% fits APL before ATRA, not modern therapy.
+W: 100% overestimates; early deaths and relapses still occur.
 Q: When should ATRA be started in suspected APL?
 * Immediately, before genetic confirmation
 - Only after PML-RARA is confirmed by PCR
 - After correction of coagulopathy
 - After the first course of chemotherapy
 - Only if WBC >10,000
-E: Early ATRA reduces fatal haemorrhage; start on morphologic suspicion.
-W: Waiting for PCR delays therapy and increases deaths.
-W: ATRA itself helps correct the coagulopathy.
-W: ATRA is given before chemotherapy.
-W: ATRA is given regardless of WBC.
+E: ATRA should be started immediately when APL is suspected on the smear, before genetic confirmation, because it quickly reduces fatal haemorrhage.
+W: Waiting for PCR confirmation delays treatment and increases early deaths.
+W: ATRA itself helps correct the coagulopathy, so it is not delayed for it.
+W: ATRA is given before or with chemotherapy, not after.
+W: ATRA is given at any WBC; the WBC only changes the risk group.
 
 
 Q: APL accounts for approximately what proportion of paediatric AML?
@@ -1347,88 +1347,88 @@ Q: APL accounts for approximately what proportion of paediatric AML?
 - About 1%
 - About 25%
 - About 75%
-E: APL incidence is higher in some ethnic groups.
-W: 50% overestimates.
-W: 1% underestimates.
-W: 25% overestimates.
-W: 75% overestimates.
+E: APL is about 5–10% of paediatric AML, more in Hispanic and Southern European children.
+W: 50% far overestimates; most paediatric AML is not APL.
+W: 1% underestimates the APL share.
+W: 25% overestimates; it is closer to the share of core-binding factor AML.
+W: 75% is closer to the share of ALL among childhood leukaemias.
 Q: Main early cause of death in APL is:
 * Haemorrhage from coagulopathy (DIC and hyperfibrinolysis)
 - Infection
 - TLS
 - Cardiac failure
 - CNS relapse
-E: Early ATRA, platelet and fibrinogen support prevent haemorrhagic deaths.
-W: Infection is a later risk.
-W: TLS is uncommon in APL.
-W: Cardiac failure is not the main early risk.
-W: CNS relapse is rare and late.
+E: The main early cause of death in APL is haemorrhage from DIC and hyperfibrinolysis; early ATRA with platelet and fibrinogen support prevents it.
+W: Infection becomes a risk later, during chemotherapy-induced neutropenia.
+W: Tumour lysis is uncommon in APL.
+W: Cardiac failure is not an early risk; anthracycline cardiotoxicity comes later.
+W: CNS relapse is rare and late, mainly in high-WBC APL.
 Q: Standard-risk APL (WBC <10 × 10⁹/L) is now treated with:
 * ATRA plus arsenic trioxide without chemotherapy
 - 7+3 alone
 - HSCT in CR1
 - ATRA alone with maintenance
 - Rituximab
-E: AAML1331 confirmed excellent outcomes with ATRA–ATO in SR APL.
-W: 7+3 alone is non-APL AML induction.
-W: HSCT is not indicated in CR1.
-W: ATRA alone is insufficient.
-W: Rituximab is irrelevant.
+E: Standard-risk APL (WBC below 10 × 10⁹/L) is now treated with ATRA and arsenic trioxide without chemotherapy; AAML1331 confirmed excellent outcomes in children.
+W: 7+3 is non-APL AML induction.
+W: HSCT is not indicated in first remission of APL.
+W: ATRA alone leads to relapse; it must be combined with arsenic or chemotherapy.
+W: Rituximab targets CD20 B cells and has no role in APL.
 Q: High-risk APL treatment adds:
 * Limited anthracycline (idarubicin) or gemtuzumab during induction
 - HSCT in CR1
 - Cranial RT
 - Imatinib
 - No ATRA
-E: Cytoreduction helps prevent differentiation syndrome in high WBC.
-W: HSCT is not indicated in CR1.
-W: Cranial RT is not standard.
-W: Imatinib is irrelevant.
-W: ATRA remains essential.
+E: High-risk APL adds a limited anthracycline (idarubicin) or gemtuzumab during induction to ATRA and arsenic; this cytoreduction helps prevent differentiation syndrome.
+W: HSCT is not indicated in first remission of APL.
+W: Cranial radiation is not standard; CNS prophylaxis is intrathecal in high-risk APL on some protocols.
+W: Imatinib targets BCR–ABL1 and has no role in APL.
+W: ATRA remains essential in high-risk APL.
 Q: Arsenic trioxide toxicity requires monitoring of:
 * QTc interval and electrolytes (K, Mg)
 - Hearing
 - Lung function
 - Visual fields
 - Bone density
-E: Keep K >4 and Mg >1.8 mg/dL; avoid QT-prolonging drugs.
-W: Hearing loss is not an arsenic toxicity.
-W: Lung function is not the main monitoring parameter.
-W: Visual fields are not monitored.
-W: Bone density is not monitored.
+E: Arsenic trioxide prolongs the QTc, so the QTc and electrolytes are monitored, keeping potassium above 4 mmol/L and magnesium above 1.8 mg/dL and avoiding other QT-prolonging drugs.
+W: Hearing loss comes from platinum drugs, not arsenic.
+W: Lung function is not routinely monitored; breathlessness raises concern for differentiation syndrome.
+W: Visual fields are not monitored; ATRA pseudotumour cerebri is checked through symptoms and fundoscopy.
+W: Bone density is a steroid issue, not an arsenic one.
 Q: ATRA-related pseudotumour cerebri is:
 * More common in children, with headache and papilloedema
 - Never seen in children
 - A sign of CNS relapse
 - Treated by doubling ATRA dose
 - An arsenic toxicity only
-E: Paediatric ATRA dosing is reduced (25 mg/m²/day) to limit headache/pseudotumour.
-W: It is commoner in children.
-W: It is a drug effect, not CNS relapse.
-W: The dose is reduced, not doubled.
-W: It is an ATRA toxicity.
+E: ATRA causes pseudotumour cerebri more often in children, with headache and papilloedema, so the paediatric dose is reduced to 25 mg/m²/day.
+W: It is commoner in children, not absent.
+W: It is a drug effect, not a sign of CNS relapse.
+W: The ATRA dose is reduced or paused, not doubled.
+W: It is an ATRA toxicity, not an arsenic one.
 Q: Molecular monitoring in APL targets:
 * PML–RARA by RT-PCR, with molecular remission at end of consolidation
 - FLT3-ITD
 - BCR–ABL1
 - KMT2A
 - CD33
-E: Persistent or re-emerging PML–RARA indicates molecular relapse requiring treatment.
-W: FLT3-ITD is not the APL MRD target.
-W: BCR–ABL1 is for Ph+ disease.
-W: KMT2A is for KMT2A-r leukaemia.
-W: CD33 is a surface antigen, not a molecular MRD target.
+E: APL is monitored by PML–RARA RT-PCR, with molecular remission expected by the end of consolidation; persistent or re-emerging PML–RARA means molecular relapse and needs treatment.
+W: FLT3-ITD is common in high-WBC APL but is not the APL MRD target.
+W: BCR–ABL1 is monitored in CML and Ph-positive ALL.
+W: KMT2A fusions are monitored in KMT2A-rearranged leukaemia.
+W: CD33 is a surface antigen used for flow and gemtuzumab, not a molecular MRD target.
 Q: Avoid which procedure early in APL because of bleeding risk?
 * Lumbar puncture (until coagulopathy resolved) and central line placement without support
 - Peripheral blood smear
 - Echocardiogram
 - Chest X-ray
 - Oral ATRA
-E: Diagnostic LP is not routine in APL; CNS relapse is rare.
-W: A smear is safe and essential.
-W: Echo is safe.
-W: Chest X-ray is safe.
-W: Oral ATRA is the treatment.
+E: Early in APL, lumbar puncture should be avoided until the coagulopathy resolves, and central lines placed only with blood product support; diagnostic LP is not routine because CNS involvement is rare.
+W: A peripheral blood smear is safe and is the key first test.
+W: An echocardiogram is safe and needed before anthracycline.
+W: A chest X-ray is safe and helps assess differentiation syndrome.
+W: Oral ATRA is the treatment and should start at once.
 
 @T aml-ds | Acute myeloid leukemia | Myeloid leukaemia of Down syndrome and transient abnormal myelopoiesis | easy | Lanzkowsky ch. 19
 R: TAM/TMD affects 4–10% of DS (and mosaic) neonates: circulating megakaryoblasts identical to AMKL, hepatosplenomegaly; remits spontaneously in 4–10 weeks in most; severe cases (organ infiltration, hydrops, liver fibrosis) get low-dose cytarabine or exchange. ~20% of TAM survivors develop AMKL (DS-ML) by age 4; overall 1–2% of DS children develop DS-ML. GATA1 mutation (GATA1s) increases cytarabine sensitivity. DS-ML: low WBC, no CNS disease; CR ~90%, EFS 70–80%; AAML0431 reduced-intensity therapy 5-y EFS ~91%; day-28 MRD matters (DFS 93% vs 76%). Age >4 y: lacks GATA1, EFS ~33%, treat as non-DS AML. HSCT usually not needed.
@@ -1445,42 +1445,42 @@ Q: What proportion of Down syndrome newborns develop transient abnormal myelopoi
 - 20–30%
 - 50%
 - 80%
-E: TAM occurs in 4–10% of DS and mosaic infants and usually remits in 4–10 weeks.
-W: <1% underestimates.
-W: 20–30% is the progression rate to ML-DS.
-W: 50% overestimates.
-W: 80% overestimates.
+E: Transient abnormal myelopoiesis occurs in about 4–10% of newborns with Down syndrome or mosaic trisomy 21 and usually remits within 4–10 weeks.
+W: Under 1% underestimates how often TAM occurs.
+W: 20–30% is the share of TAM survivors who later develop ML-DS.
+W: 50% overestimates; silent GATA1-mutated clones are more common, but clinical TAM is not.
+W: 80% far overestimates TAM.
 Q: What proportion of TAM survivors later develop acute megakaryoblastic leukaemia?
 * About 20%
 - About 2%
 - About 50%
 - About 80%
 - None
-E: ~20% develop DS-ML, usually before age 4.
-W: 2% underestimates.
-W: 50% overestimates.
-W: 80% overestimates.
-W: A proportion do progress.
+E: About 20% of TAM survivors later develop myeloid leukaemia of Down syndrome (megakaryoblastic), usually before age 4.
+W: 2% underestimates progression after TAM.
+W: 50% overestimates progression.
+W: 80% far overestimates progression; most TAM resolves for good.
+W: Some children do progress, so follow-up is needed.
 Q: The excellent outcome of myeloid leukaemia of Down syndrome is partly explained by:
 * GATA1 mutation increasing blast sensitivity to cytarabine
 - Lack of anthracycline metabolism
 - Universal FLT3 mutation
 - Low CD33 expression
 - Increased drug efflux
-E: GATA1s mutations increase cytarabine sensitivity.
-W: Anthracycline metabolism is not the explanation.
-W: FLT3 mutations are not universal.
-W: CD33 expression is not the explanation.
-W: Increased efflux would cause resistance.
+E: Myeloid leukaemia of Down syndrome does well partly because GATA1 mutations (and extra chromosome 21 genes such as CBS) make blasts more sensitive to cytarabine.
+W: Anthracycline metabolism does not explain the outcome; these children are at higher risk of anthracycline toxicity.
+W: FLT3 mutations are not universal in ML-DS.
+W: CD33 expression does not explain the sensitivity.
+W: Increased drug efflux would cause resistance, not sensitivity.
 Q: A 6-year-old with Down syndrome develops AML without a GATA1 mutation. Management should be:
 * Treatment as non-DS AML; prognosis is much worse (EFS ~33%)
 - Reduced-intensity DS-ML protocol
 - Observation for spontaneous remission
 - Low-dose cytarabine only
 - ATRA
-E: DS-ML after age 4 often lacks GATA1 and behaves like sporadic AML.
-W: The DS-ML protocol is for GATA1-mutated disease under 4.
-W: Observation is inappropriate.
+E: A child with Down syndrome over age 4 whose AML lacks a GATA1 mutation is treated as non-Down AML, and the prognosis is much worse (EFS about 33%).
+W: The reduced-intensity ML-DS protocol is for GATA1-mutated disease under age 4.
+W: Observation is only for asymptomatic neonatal TAM.
 W: Low-dose cytarabine is for symptomatic TAM.
 W: ATRA is for APL.
 Q: In AAML0431 for DS-ML, which factor significantly influenced disease-free survival?
@@ -1489,8 +1489,8 @@ Q: In AAML0431 for DS-ML, which factor significantly influenced disease-free sur
 - CNS status
 - Sex
 - FLT3 status
-E: 5-y DFS 93% for MRD-negative vs 76% for MRD-positive at day 28.
-W: WBC was not significant.
+E: In AAML0431, day-28 MRD above 0.01% was the significant factor for DFS: 5-year DFS was 93% when MRD-negative and 76% when MRD-positive.
+W: WBC at diagnosis did not significantly affect DFS.
 W: CNS status was not significant.
 W: Sex was not significant.
 W: FLT3 status was not the key factor.
@@ -1502,98 +1502,98 @@ Q: Transient abnormal myelopoiesis (TAM) is defined by:
 - Myelofibrosis without blasts
 - Eosinophilia only
 - APL in infants
-E: TAM occurs in ~10% of DS newborns; most resolve within 3 months.
+E: TAM is defined by circulating megakaryoblasts with a GATA1 mutation in a neonate with trisomy 21 or mosaicism; most cases resolve within 3 months.
 W: Lymphoblasts with ETV6–RUNX1 describe B-ALL.
-W: Myelofibrosis without blasts is not TAM.
+W: Myelofibrosis without blasts is not TAM, though TAM can cause liver fibrosis.
 W: Eosinophilia alone is not TAM.
-W: APL is a separate entity.
+W: APL is a separate entity and is rare in infants.
 Q: Which TAM features predict early death?
 * Hepatic fibrosis, hydrops, very high WBC and liver dysfunction
 - Isolated thrombocytosis
 - Low blast count
 - Normal liver function
 - Absence of symptoms
-E: Life-threatening TAM is treated with low-dose cytarabine.
+E: TAM with liver fibrosis or dysfunction, hydrops or a very high WBC predicts early death, and such life-threatening TAM is treated with low-dose cytarabine.
 W: Thrombocytosis is not a poor prognostic sign.
-W: Low blast counts are favourable.
-W: Normal liver function is favourable.
-W: Asymptomatic TAM usually resolves.
+W: A low blast count is a favourable feature.
+W: Normal liver function is a favourable feature.
+W: Asymptomatic TAM usually resolves on its own.
 Q: TAM treatment with low-dose cytarabine is indicated for:
 * Symptomatic disease (hyperviscosity, liver dysfunction, hydrops)
 - All asymptomatic infants
 - Prevention of later ML-DS
 - Never
 - Only after age 1
-E: Low-dose cytarabine does not reliably prevent later ML-DS.
-W: Asymptomatic TAM is observed.
-W: Cytarabine does not reliably prevent ML-DS.
+E: Low-dose cytarabine is used for symptomatic TAM, such as hyperviscosity, liver dysfunction or hydrops; it does not reliably prevent later ML-DS.
+W: Asymptomatic TAM is observed, not treated.
+W: Cytarabine has not been shown to reliably prevent later ML-DS.
 W: Symptomatic TAM is treated.
-W: Treatment is in the neonatal period.
+W: Treatment is given in the neonatal period, when TAM occurs.
 Q: ML-DS typically occurs at:
 * Under 4 years of age
 - Adolescence
 - Birth only
 - After age 10
 - Any age equally
-E: DS children over 4 with AML are treated as non-DS AML.
-W: Adolescent DS AML is treated as non-DS AML.
-W: ML-DS appears after TAM, not at birth.
-W: After age 10 it is not ML-DS.
-W: Age matters.
+E: Myeloid leukaemia of Down syndrome typically occurs before age 4; children with Down syndrome who develop AML after 4 are treated as non-Down AML.
+W: AML in adolescents with Down syndrome is treated as non-Down AML.
+W: ML-DS appears after TAM in early childhood, not at birth; TAM is the neonatal condition.
+W: After age 10 the disease is not ML-DS.
+W: Age matters, because ML-DS is defined largely by onset before 4.
 Q: ML-DS blasts are especially sensitive to:
 * Cytarabine (and anthracyclines)
 - Asparaginase
 - Steroids
 - ATRA
 - Imatinib
-E: Chromosome 21 genes (CBS) and GATA1s enhance cytarabine sensitivity.
-W: Asparaginase is an ALL drug.
-W: Steroids are not key in ML-DS.
+E: ML-DS blasts are especially sensitive to cytarabine (and anthracyclines), helped by GATA1s and extra copies of chromosome 21 genes such as CBS.
+W: Asparaginase is an ALL drug, not central to ML-DS.
+W: Steroids are central to ALL therapy, not ML-DS.
 W: ATRA is for APL.
-W: Imatinib is irrelevant.
+W: Imatinib targets BCR–ABL1 and KIT and has no role in ML-DS.
 Q: Reduced-intensity therapy in ML-DS is justified because:
 * EFS is ~80–90% and TRM is high with intensive therapy
 - Relapse never occurs
 - HSCT is always needed
 - Disease regresses spontaneously
 - Blasts are resistant
-E: AAML0431 omitted HD-cytarabine intensification with good results.
-W: Relapse can occur.
-W: HSCT is not needed.
-W: ML-DS does not regress spontaneously (TAM does).
-W: Blasts are sensitive.
+E: Reduced-intensity therapy is used in ML-DS because EFS is about 80–90% while treatment-related mortality is high with intensive therapy; AAML0431 dropped high-dose cytarabine intensification with good results.
+W: Relapse can occur and has a poor outlook.
+W: HSCT is not needed in first remission.
+W: ML-DS does not regress on its own; TAM does.
+W: The blasts are sensitive to chemotherapy, not resistant.
 Q: Relapsed ML-DS has:
 * Very poor prognosis
 - Excellent prognosis
 - Spontaneous remission
 - Same prognosis as first diagnosis
 - Better outcome than non-DS relapse
-E: Salvage is rarely successful.
-W: Relapsed ML-DS is rarely cured.
-W: Spontaneous remission does not occur.
-W: Prognosis is worse than at diagnosis.
-W: It is not better than non-DS relapse.
+E: Relapsed ML-DS has a very poor prognosis, and salvage rarely succeeds.
+W: It is rarely cured after relapse.
+W: It does not remit spontaneously; only TAM does.
+W: Prognosis is much worse than at first diagnosis.
+W: It does not do better than relapsed non-Down AML.
 Q: Which secondary mutations drive progression from TAM to ML-DS?
 * Cohesin, CTCF, epigenetic regulators and JAK/Ras pathway mutations
 - ETV6–RUNX1
 - BCR–ABL1
 - PML–RARA
 - NPM1
-E: GATA1s plus additional hits lead to ML-DS.
-W: ETV6–RUNX1 is a B-ALL lesion.
-W: BCR–ABL1 is Ph+ disease.
-W: PML–RARA is APL.
-W: NPM1 is de novo AML.
+E: Progression from TAM to ML-DS needs extra mutations on top of GATA1s, in cohesin genes, CTCF, epigenetic regulators and JAK/RAS pathway genes.
+W: ETV6–RUNX1 is a B-ALL fusion.
+W: BCR–ABL1 defines CML and Ph-positive ALL.
+W: PML–RARA defines APL.
+W: NPM1 mutation is a de novo AML lesion, not seen in ML-DS.
 Q: Monitoring after TAM resolution should include:
 * Regular blood counts through age 4 for ML-DS
 - No follow-up
 - Annual bone marrow
 - Monthly CT
 - Cranial MRI
-E: ~20–30% develop ML-DS; MRD-negative TAM may lower risk.
-W: Follow-up is needed.
-W: Routine marrows are not required.
-W: CT is unnecessary radiation.
+E: After TAM resolves, regular blood counts are checked through age 4, because about 20–30% develop ML-DS; MRD-negative TAM may carry lower risk.
+W: Follow-up is needed because of the progression risk.
+W: Routine bone marrows are not needed when counts are normal.
+W: Monthly CT gives needless radiation and does not detect leukaemia.
 W: Cranial MRI is not indicated.
 Q: MRD after first induction in ML-DS (AAML0431) predicted:
 * Inferior DFS when detectable
@@ -1601,11 +1601,11 @@ Q: MRD after first induction in ML-DS (AAML0431) predicted:
 - Better outcome
 - CNS relapse only
 - APL transformation
-E: MRD positivity identifies DS patients at risk.
+E: In AAML0431, detectable MRD after first induction predicted inferior DFS in ML-DS.
 W: MRD was prognostic.
-W: Detectable MRD predicted worse outcome.
+W: Detectable MRD predicted a worse outcome, not a better one.
 W: It did not predict CNS relapse specifically.
-W: APL transformation does not occur.
+W: ML-DS does not transform to APL.
 
 @T aml-infant | Acute myeloid leukemia | Infant AML | easy | Lanzkowsky ch. 19
 R: AML <2 y has distinct biology: KMT2A rearrangements in ~50%, monocytic (M4/M5) and megakaryoblastic (M7) phenotypes, hyperleukocytosis, CNS and skin involvement (leukaemia cutis). Organ immaturity increases toxicity, especially anthracycline cardiotoxicity; dose by body weight rather than BSA.
@@ -1620,22 +1620,22 @@ Q: How should chemotherapy doses be calculated for infants with AML?
 - By adult fixed doses
 - By height only
 - By BSA only for anthracyclines
-E: Infant pharmacokinetics and organ immaturity increase toxicity, particularly cardiotoxicity.
-W: Increasing BSA dosing increases toxicity.
-W: Adult doses are dangerous.
-W: Height alone is not used.
-W: Weight-based dosing applies to all drugs in infants.
+E: Infants with AML are dosed by body weight rather than body surface area, because immature organs and different pharmacokinetics raise toxicity, especially cardiotoxicity.
+W: Increasing BSA-based doses would raise toxicity further.
+W: Adult fixed doses would be dangerous in infants.
+W: Height alone is not used for dosing.
+W: Weight-based dosing applies to all drugs in infants, not only anthracyclines.
 Q: KMT2A rearrangements occur in approximately what proportion of AML in children under 2 years?
 * About 50%
 - About 5%
 - About 15%
 - About 80%
 - 100%
-E: About half of infant AML has KMT2A rearrangement, some with partners unique to this age group.
-W: 5% underestimates.
-W: 15% underestimates.
-W: 80% overestimates.
-W: Not all infant AML is KMT2A-rearranged.
+E: About half of AML in children under 2 years carries a KMT2A rearrangement, some with partners seen only at this age.
+W: 5% underestimates; that is closer to the KMT2A rate in AML of older children with specific partners.
+W: 15% underestimates; it is closer to the KMT2A share across all paediatric AML.
+W: 80% overestimates for AML; it is closer to the KMT2A rate in infant ALL.
+W: Not all infant AML is KMT2A-rearranged; megakaryoblastic infant AML has other fusions.
 
 Q: Infant AML is most commonly of which morphology?
 * Monocytic/monoblastic (M4/M5) or megakaryoblastic (M7)
@@ -1643,140 +1643,140 @@ Q: Infant AML is most commonly of which morphology?
 - M2 with t(8;21)
 - M0
 - M6
-E: CBF and APL are rare in infants.
-W: APL is rare in infants.
-W: t(8;21) occurs in older children.
-W: M0 is uncommon.
-W: M6 is rare.
+E: Infant AML is most often monocytic or monoblastic (M4/M5) or megakaryoblastic (M7); core-binding factor AML and APL are rare in infants.
+W: APL is rare in infants and commoner in older children and adolescents.
+W: t(8;21) M2 occurs mostly in older children.
+W: M0 is uncommon at any age.
+W: M6 is rare in children.
 Q: Infant AML with t(1;22) RBM15–MKL1 is:
 * Non-DS megakaryoblastic AML in infants, with intermediate prognosis
 - APL variant
 - T-ALL
 - DS-ML
 - CBF AML
-E: It presents with hepatosplenomegaly and marrow fibrosis.
-W: It is not an APL variant.
+E: t(1;22) RBM15–MKL1 is megakaryoblastic AML in infants without Down syndrome; it presents with hepatosplenomegaly and marrow fibrosis and has an intermediate prognosis.
+W: It is not an APL variant; APL variants involve RARA.
 W: It is myeloid, not T-ALL.
-W: DS-ML has GATA1 mutations.
-W: It is not a CBF leukaemia.
+W: Down syndrome myeloid leukaemia carries GATA1 mutations, not this fusion.
+W: It is not a core-binding factor leukaemia; those are t(8;21) and inv(16).
 Q: Congenital AML with t(8;16) KAT6A–CREBBP can:
 * Undergo spontaneous remission, though relapse may follow
 - Always progress rapidly
 - Only occur in adolescents
 - Be cured with ATRA
 - Indicate APL
-E: Observation may be considered in selected neonates.
-W: Some cases regress spontaneously.
-W: It is a neonatal entity.
-W: ATRA is for APL.
-W: It is not APL.
+E: Congenital AML with t(8;16) KAT6A–CREBBP can remit spontaneously, though relapse may follow, so observation may be considered in selected neonates.
+W: It does not always progress; some cases regress on their own.
+W: It is a neonatal entity, not an adolescent one.
+W: ATRA treats APL, not t(8;16) AML.
+W: It is monocytic AML, often with erythrophagocytosis, not APL.
 Q: Neonatal leukaemia differs from TAM in that:
 * It occurs in non-DS infants and usually persists
 - It always resolves
 - It always has GATA1 mutation
 - It occurs only with trisomy 21
 - It has no blasts
-E: Mosaic trisomy 21 should be excluded in neonatal "AML".
-W: Neonatal leukaemia does not always resolve.
-W: GATA1 mutation is TAM/ML-DS.
-W: It occurs in non-DS infants.
-W: Blasts are present.
+E: Neonatal leukaemia occurs in infants without Down syndrome and usually persists, while TAM occurs with trisomy 21 and usually resolves; mosaic trisomy 21 must be excluded in neonatal AML.
+W: Neonatal leukaemia does not reliably resolve, apart from some t(8;16) cases.
+W: GATA1 mutation defines TAM and ML-DS, not neonatal leukaemia.
+W: Neonatal leukaemia occurs without trisomy 21.
+W: Neonatal leukaemia has blasts in the blood and marrow.
 Q: Infant AML compared with older children has:
 * Similar overall outcomes with intensive therapy but higher toxicity
 - Uniformly fatal outcome
 - No need for chemotherapy
 - Better outcome in all subtypes
 - Only APL subtype
-E: Outcome depends more on genetics than age itself.
+E: With intensive therapy, infants with AML have outcomes similar to older children, but more toxicity; genetics matter more than age.
 W: Infant AML is not uniformly fatal.
-W: Chemotherapy is needed.
-W: Outcomes are not better in all subtypes.
-W: Infant AML includes many subtypes.
+W: Chemotherapy is needed, apart from rare spontaneously remitting neonatal cases.
+W: Outcomes are not better in every subtype; some infant fusions do very poorly.
+W: Infant AML includes many subtypes, and APL is rare in infants.
 Q: Which infant AML fusion has very poor outcome?
 * CBFA2T3–GLIS2
 - KMT2A–MLLT11
 - RUNX1–RUNX1T1
 - CBFB–MYH11
 - NPM1
-E: Many centres recommend HSCT in CR1.
-W: KMT2A–MLLT11 is favourable.
-W: RUNX1–RUNX1T1 is favourable.
-W: CBFB–MYH11 is favourable.
-W: NPM1 is favourable.
+E: CBFA2T3–GLIS2 has a very poor outcome in infant AML, and many centres recommend HSCT in first remission.
+W: KMT2A–MLLT11 t(1;11) is the favourable KMT2A fusion.
+W: RUNX1–RUNX1T1 t(8;21) is favourable core-binding factor AML.
+W: CBFB–MYH11 inv(16) is favourable core-binding factor AML.
+W: NPM1 mutation is favourable and is uncommon in infants.
 Q: NUP98–KDM5A in infant AML is associated with:
 * Megakaryoblastic AML and poor prognosis
 - APL
 - Excellent prognosis
 - DS-ML
 - T-ALL
-E: Another cryptic high-risk lesion in young children.
-W: It is not APL.
-W: Prognosis is poor.
-W: It is not DS-ML.
-W: It is myeloid.
+E: NUP98–KDM5A, a cryptic fusion of young children, is linked to megakaryoblastic AML and a poor prognosis.
+W: It is not APL, which is defined by PML–RARA.
+W: Its prognosis is poor, not excellent.
+W: Down syndrome myeloid leukaemia carries GATA1 mutations, not this fusion.
+W: It is a myeloid lesion, not T-ALL.
 Q: Dosing of anthracyclines in infants under 1 year is:
 * Weight-based (mg/kg) to reduce toxicity
 - Double the BSA dose
 - Same BSA dose without adjustment
 - Avoided entirely
 - Given orally
-E: Infant dosing rules convert m² doses to mg/kg (divide by ~30).
-W: Doubling the dose is dangerous.
-W: Unadjusted BSA dosing increases toxicity.
-W: Anthracyclines are not avoided.
-W: They are given IV.
+E: Anthracyclines in infants under 1 year are dosed by weight (mg/kg), converting m² doses by dividing by about 30, to reduce toxicity.
+W: Doubling the dose would be dangerous.
+W: Unadjusted BSA dosing increases toxicity in infants.
+W: Anthracyclines are not avoided; they are dose-adjusted.
+W: They are given intravenously, not orally.
 Q: Leukaemia cutis in infants is most common with:
 * Monocytic AML with KMT2A rearrangement
 - APL
 - CBF AML
 - DS-ML
 - T-ALL
-E: Skin nodules may be the presenting sign.
+E: Leukaemia cutis in infants is most common with monocytic AML carrying a KMT2A rearrangement, and skin nodules may be the presenting sign.
 W: APL causes DIC, not leukaemia cutis.
-W: CBF AML is linked to chloroma, less to infant skin disease.
-W: DS-ML does not typically cause leukaemia cutis.
-W: T-ALL is not typical in infants.
+W: Core-binding factor AML is linked to orbital and paraspinal chloromas, less to infant skin disease.
+W: Down syndrome myeloid leukaemia does not typically cause leukaemia cutis.
+W: T-ALL is uncommon in infants and presents with a mediastinal mass.
 Q: KMT2A–MLLT3 t(9;11) in infant AML has:
 * Intermediate prognosis
 - Very poor prognosis in all studies
 - Excellent prognosis (>90%)
 - APL-like features
 - DS association
-E: Outcome varies with breakpoint and additional lesions.
-W: Its outcome is not uniformly very poor.
-W: It is not >90%.
-W: It is not APL-like.
-W: It is not DS-associated.
+E: KMT2A–MLLT3 t(9;11), the commonest KMT2A fusion in AML, has an intermediate prognosis that varies with breakpoint and extra lesions.
+W: It is not uniformly very poor; that fits t(6;11) or t(10;11).
+W: It is not above 90%; that fits t(1;11).
+W: It is monocytic AML, not APL-like.
+W: It is not linked to Down syndrome.
 Q: Which supportive concern is higher in infant AML?
 * Treatment-related mortality from infection and cardiotoxicity
 - TLS never occurs
 - Lower infection risk
 - No cardiac risk
 - No need for antifungal prophylaxis
-E: Infants need careful supportive care and dose adjustment.
-W: TLS can occur.
-W: Infection risk is higher.
-W: Cardiac risk exists.
-W: Antifungal prophylaxis is needed.
+E: Infants with AML have higher treatment-related mortality from infection and cardiotoxicity, so they need careful supportive care and dose adjustment.
+W: Tumour lysis can occur in infants, especially with high WBC.
+W: Infection risk is higher in infants, not lower.
+W: Infants have higher, not absent, cardiac risk.
+W: Antifungal prophylaxis is still needed.
 Q: Isolated myeloid sarcoma in infancy should be:
 * Treated as AML with systemic chemotherapy
 - Excised only
 - Irradiated only
 - Observed
 - Treated as lymphoma
-E: Systemic relapse is expected without systemic chemotherapy.
-W: Excision alone allows systemic relapse.
-W: RT alone allows systemic relapse.
-W: Observation is inappropriate.
-W: It is AML, not lymphoma.
+E: An isolated myeloid sarcoma in infancy is treated as AML with systemic chemotherapy, because marrow relapse follows otherwise.
+W: Excision alone leaves systemic disease untreated.
+W: Radiotherapy alone leaves systemic disease untreated and harms the growing infant.
+W: Observation allows progression to marrow AML.
+W: It is AML, though it can be mistaken for lymphoma on biopsy without myeloid markers.
 Q: In infants with KMT2A-r AML, menin inhibitors:
 * Are being studied in combination therapy
 - Are contraindicated
 - Replace HSCT in all
 - Target FLT3
 - Are used only in DS
-E: Revumenib/ziftomenib trials include children.
-W: They are not contraindicated.
-W: They do not replace HSCT.
+E: Menin inhibitors such as revumenib and ziftomenib are being studied in combination therapy for KMT2A-rearranged AML, including in infants and children.
+W: They are not contraindicated in infants; trials include young children.
+W: They do not replace HSCT; they are used to reach and deepen remission.
 W: They target menin, not FLT3.
-W: They are not specific to DS.
+W: They target KMT2A-rearranged and NPM1-mutated leukaemia, not Down syndrome leukaemia.

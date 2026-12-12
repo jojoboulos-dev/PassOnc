@@ -1,0 +1,104 @@
+@W 786a6b16d1
+E: In APL, a WBC above 10,000/μL at diagnosis defines high-risk disease, and these patients receive idarubicin (or gemtuzumab) with ATRA and arsenic.
+- 50,000/μL is above the APL cutoff; in ALL it is the NCI high-risk threshold.
+- 100,000/μL is the threshold for hyperleukocytosis, not APL risk.
+- 4,000/μL is too low; APL often presents with leucopenia.
+- 25,000/μL is not a recognised APL cutoff.
+
+@W e366884be8
+E: Arsenic trioxide binds the PML part of PML–RARA and triggers its degradation, causing partial differentiation and apoptosis; it works synergistically with ATRA.
+- Topoisomerase II inhibition is how etoposide and anthracyclines work.
+- ATRA, not arsenic, binds the RARA part and acts as a retinoid.
+- FLT3 inhibitors such as gilteritinib block FLT3 signalling and do not act on PML–RARA.
+- Iron chelation is how dexrazoxane and deferoxamine work.
+
+@W aed2a32359
+E: t(11;17)(q23;q21) ZBTB16–RARA APL does not respond to ATRA, and arsenic is also less effective, so it is treated with chemotherapy.
+- PML–RARA t(15;17) is the classic ATRA- and arsenic-sensitive APL.
+- NPM1–RARA t(5;17) is a rare variant that does respond to ATRA.
+- CBFB–MYH11 is the inv(16) core-binding factor fusion, not a RARA fusion.
+- RUNX1–RUNX1T1 is the t(8;21) core-binding factor fusion, not a RARA fusion.
+
+@W 144c878bcc
+E: In APL with DIC, platelets are kept at 50,000/μL or more and fibrinogen at 100 mg/dL or more (some use 150), to prevent fatal haemorrhage.
+- Platelets of 10,000/μL and fibrinogen of 50 mg/dL are routine prophylactic thresholds that are too low for APL coagulopathy.
+- A platelet target alone ignores the low fibrinogen of APL hyperfibrinolysis.
+- A fibrinogen target of 300 mg/dL is unnecessarily high.
+- Heparin is not standard; blood product replacement and early ATRA are.
+
+@W 97b85c929f
+E: Fever, weight gain, breathlessness and lung infiltrates on ATRA mean differentiation syndrome, treated first with dexamethasone 10 mg/m² every 12 hours; ATRA or arsenic is paused only in critically ill patients.
+- Permanent discontinuation is not first line; a temporary pause may be needed in severe cases.
+- Furosemide helps fluid overload but does not treat the syndrome itself.
+- Antifungals treat invasive fungal infection, not differentiation syndrome.
+- Leukapheresis is avoided in APL because it can worsen the coagulopathy.
+
+@W 9e23fe65a0
+E: In the European APL0406 trial, ATRA with arsenic gave 97% 2-year EFS, against 86% with ATRA and chemotherapy, with better overall survival.
+- 86% was the ATRA plus chemotherapy arm.
+- 70% underestimates outcomes with either arm.
+- 50% fits APL before ATRA, not modern therapy.
+- 100% overestimates; early deaths and relapses still occur.
+
+@W 1a1d865862
+E: ATRA should be started immediately when APL is suspected on the smear, before genetic confirmation, because it quickly reduces fatal haemorrhage.
+- Waiting for PCR confirmation delays treatment and increases early deaths.
+- ATRA itself helps correct the coagulopathy, so it is not delayed for it.
+- ATRA is given before or with chemotherapy, not after.
+- ATRA is given at any WBC; the WBC only changes the risk group.
+
+@W 1096664821
+E: APL is about 5–10% of paediatric AML, more in Hispanic and Southern European children.
+- 50% far overestimates; most paediatric AML is not APL.
+- 1% underestimates the APL share.
+- 25% overestimates; it is closer to the share of core-binding factor AML.
+- 75% is closer to the share of ALL among childhood leukaemias.
+
+@W 9717c60a96
+E: The main early cause of death in APL is haemorrhage from DIC and hyperfibrinolysis; early ATRA with platelet and fibrinogen support prevents it.
+- Infection becomes a risk later, during chemotherapy-induced neutropenia.
+- Tumour lysis is uncommon in APL.
+- Cardiac failure is not an early risk; anthracycline cardiotoxicity comes later.
+- CNS relapse is rare and late, mainly in high-WBC APL.
+
+@W d269a5a92b
+E: Standard-risk APL (WBC below 10 × 10⁹/L) is now treated with ATRA and arsenic trioxide without chemotherapy; AAML1331 confirmed excellent outcomes in children.
+- 7+3 is non-APL AML induction.
+- HSCT is not indicated in first remission of APL.
+- ATRA alone leads to relapse; it must be combined with arsenic or chemotherapy.
+- Rituximab targets CD20 B cells and has no role in APL.
+
+@W 5f6d062f1a
+E: High-risk APL adds a limited anthracycline (idarubicin) or gemtuzumab during induction to ATRA and arsenic; this cytoreduction helps prevent differentiation syndrome.
+- HSCT is not indicated in first remission of APL.
+- Cranial radiation is not standard; CNS prophylaxis is intrathecal in high-risk APL on some protocols.
+- Imatinib targets BCR–ABL1 and has no role in APL.
+- ATRA remains essential in high-risk APL.
+
+@W dea1838ab9
+E: Arsenic trioxide prolongs the QTc, so the QTc and electrolytes are monitored, keeping potassium above 4 mmol/L and magnesium above 1.8 mg/dL and avoiding other QT-prolonging drugs.
+- Hearing loss comes from platinum drugs, not arsenic.
+- Lung function is not routinely monitored; breathlessness raises concern for differentiation syndrome.
+- Visual fields are not monitored; ATRA pseudotumour cerebri is checked through symptoms and fundoscopy.
+- Bone density is a steroid issue, not an arsenic one.
+
+@W 7c7186d1cc
+E: ATRA causes pseudotumour cerebri more often in children, with headache and papilloedema, so the paediatric dose is reduced to 25 mg/m²/day.
+- It is commoner in children, not absent.
+- It is a drug effect, not a sign of CNS relapse.
+- The ATRA dose is reduced or paused, not doubled.
+- It is an ATRA toxicity, not an arsenic one.
+
+@W 476a48ea4d
+E: APL is monitored by PML–RARA RT-PCR, with molecular remission expected by the end of consolidation; persistent or re-emerging PML–RARA means molecular relapse and needs treatment.
+- FLT3-ITD is common in high-WBC APL but is not the APL MRD target.
+- BCR–ABL1 is monitored in CML and Ph-positive ALL.
+- KMT2A fusions are monitored in KMT2A-rearranged leukaemia.
+- CD33 is a surface antigen used for flow and gemtuzumab, not a molecular MRD target.
+
+@W e05b0b17e1
+E: Early in APL, lumbar puncture should be avoided until the coagulopathy resolves, and central lines placed only with blood product support; diagnostic LP is not routine because CNS involvement is rare.
+- A peripheral blood smear is safe and is the key first test.
+- An echocardiogram is safe and needed before anthracycline.
+- A chest X-ray is safe and helps assess differentiation syndrome.
+- Oral ATRA is the treatment and should start at once.

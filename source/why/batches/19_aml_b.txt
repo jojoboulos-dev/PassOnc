@@ -1,0 +1,104 @@
+@W 059c473f1d
+E: t(8;21), inv(16)/t(16;16) and t(15;17) define AML whatever the blast percentage, so AML can be diagnosed with fewer than 20% marrow blasts.
+- Monosomy 7 is an adverse lesion common in MDS, GATA2 deficiency and JMML, but on its own it doesn't define AML below 20% blasts.
+- FLT3-ITD is an adverse mutation that affects risk and treatment, not a lesion that defines AML at low blast counts.
+- Trisomy 8 is common in MDS and AML but does not define AML.
+- del(5q) is mostly an adult MDS lesion and does not define AML at low blast counts.
+
+@W 11f37ce101
+E: Monocytic AML (FAB M4/M5) infiltrates gums and skin (leukaemia cutis) and is more often linked to CNS disease and hyperleukocytosis.
+- APL (M3) presents with DIC and bleeding, not gum hypertrophy.
+- Megakaryoblastic AML (M7) presents with marrow fibrosis and dry taps, often in young children with or without Down syndrome.
+- Erythroleukaemia (M6) is defined by erythroid precursors and is rare in children.
+- M0 is minimally differentiated, MPO-negative AML without a typical tissue infiltration pattern.
+
+@W 22727dd1f5
+E: In AML, CNS involvement at diagnosis does not change the risk group or overall survival, though isolated CNS relapse is more frequent; it is treated with intensified intrathecal therapy.
+- CNS disease does not place AML in the very high-risk group; genetics and MRD do.
+- Cranial irradiation is not required; intensified intrathecal therapy is used instead.
+- HSCT in first remission is not indicated for CNS disease alone.
+- Cytogenetics, molecular lesions and MRD response are the strongest prognostic factors.
+
+@W c6bf7e4660
+E: An isolated myeloid sarcoma (chloroma) is treated with a full systemic AML protocol, because marrow disease almost always follows if it is treated locally.
+- Local radiotherapy alone leaves the systemic disease untreated; it is kept for residual or compressive lesions.
+- Surgical excision alone also leaves systemic disease untreated.
+- Observation would allow progression to marrow AML.
+- Myeloid sarcoma is AML and is treated as AML, not with ALL therapy.
+
+@W 2812e70e05
+E: Extramedullary disease in AML is linked with t(8;21), inv(16) and KMT2A rearrangements, and with monocytic subtypes.
+- t(15;17) APL presents with DIC; extramedullary disease is rare except CNS relapse in high-WBC APL.
+- t(1;22) is non-Down syndrome megakaryoblastic AML in infants, presenting with marrow fibrosis.
+- Monosomy 5 is an adverse lesion of therapy-related disease, not linked to extramedullary disease.
+- Constitutional trisomy 21 relates to TAM and ML-DS, not to chloromas.
+
+@W 40b2b8f66f
+E: Lanzkowsky lists hypofibrinogenaemia with low factors V, IX and X at AML diagnosis, part of the consumptive coagulopathy seen especially in APL and monocytic AML.
+- An isolated factor VIII deficiency suggests haemophilia A.
+- Factor XIII deficiency causes umbilical stump and intracranial bleeding with a normal PT and APTT; it is not typical of AML.
+- Protein C is consumed and falls in DIC; it is not raised.
+- An isolated von Willebrand factor deficiency suggests von Willebrand disease.
+
+@W f12d3e0fab
+E: Myeloid sarcoma usually occurs with marrow disease, but it can come first, before the marrow is involved, and is then treated as AML.
+- It does not always follow marrow relapse; it can precede marrow disease.
+- It is not limited to APL; it is linked to t(8;21), inv(16), KMT2A and monocytic AML.
+- It is not limited to Down syndrome.
+- It is not limited to infants, though skin involvement is common in neonatal AML.
+
+@W 98abf0c493
+E: Compared with ALL, AML more often shows gum and skin infiltration (monocytic subtypes), myeloid sarcoma and DIC (especially APL); lymphadenopathy and organomegaly are less prominent.
+- A mediastinal mass is typical of T-ALL and lymphoblastic lymphoma.
+- Testicular infiltration is typical of ALL, at diagnosis or relapse.
+- Prominent lymphadenopathy is more typical of ALL.
+- Bone pain is more typical of ALL, in about a quarter of patients.
+
+@W c97a1aa9d0
+E: t(8;21) RUNX1–RUNX1T1 AML (FAB M2) is classically linked to orbital and paraspinal myeloid sarcomas.
+- inv(16) CBFB–MYH11 (M4Eo) is linked to abnormal eosinophils and CNS disease rather than orbital chloroma.
+- t(15;17) is APL, which presents with DIC.
+- Monosomy 7 is adverse and is not linked to orbital chloroma.
+- KMT2A–MLLT3 t(9;11) is linked to monocytic AML with skin and gum infiltration.
+
+@W e6a985c1ec
+E: t(8;21) AML (M2) shows blasts with long Auer rods and salmon-coloured granules plus dysplastic maturing granulocytes; blasts often co-express CD19 and CD56.
+- Faggot cells, with bundles of Auer rods, are typical of APL.
+- Abnormal eosinophils with large basophilic granules characterise inv(16) M4Eo.
+- Cytoplasmic blebs suggest megakaryoblasts (M7).
+- Hairy cytoplasmic projections describe hairy cell leukaemia, an adult B-cell disorder.
+
+@W 19213726a0
+E: CNS involvement at AML diagnosis is commoner with monocytic subtypes (M4/M5), inv(16), KMT2A rearrangements, hyperleukocytosis and young age.
+- t(8;21) is linked to orbital and paraspinal chloromas rather than to CNS disease.
+- APL rarely involves the CNS at diagnosis; CNS relapse is seen mainly with high-WBC APL.
+- Megakaryoblastic leukaemia of Down syndrome is not linked to CNS involvement.
+- M0 is not linked to CNS involvement.
+
+@W a91f881e5f
+E: Monoblasts are large and adhesive, so acute monoblastic leukaemia with hyperleukocytosis causes pulmonary and CNS leukostasis and early haemorrhage, at lower counts than ALL.
+- Hypercalcaemia is not typical of monoblastic AML; in childhood leukaemia it is linked to TCF3–HLF ALL.
+- SVC syndrome comes from a mediastinal mass, as in T-ALL and lymphoma.
+- Spinal cord compression comes from epidural masses such as neuroblastoma or lymphoma, not from leukostasis.
+- Testicular torsion has no link to leukaemia.
+
+@W 029e2f8618
+E: Hyperleukocytosis is a WBC above 100 × 10⁹/L; at the same count, symptomatic leukostasis is more frequent in AML than in ALL.
+- 20 × 10⁹/L is far below the threshold.
+- 30 × 10⁹/L is far below the threshold.
+- 500 × 10⁹/L is above the definition, though such counts carry very high leukostasis risk.
+- 1,000 × 10⁹/L is far above the definition.
+
+@W 338eddf08c
+E: APL is diagnosed urgently from the blood smear and PML–RARA by FISH or RT-PCR (or PML immunostaining); ATRA is started on suspicion, before genetic confirmation.
+- A trephine biopsy is slower and not needed to make the diagnosis.
+- CSF cytology is not diagnostic, and a lumbar puncture risks bleeding during the coagulopathy.
+- Waiting about 2 weeks for a karyotype delays ATRA and risks fatal bleeding.
+- Raised serum lysozyme points to monocytic leukaemia, not APL.
+
+@W f4f5320d68
+E: Neonatal AML, often monocytic with KMT2A rearrangement, typically shows blueberry muffin skin lesions (leukaemia cutis); some cases regress spontaneously, especially with t(8;16).
+- A mediastinal mass suggests T-ALL or lymphoma.
+- Isolated bone lesions are not typical of neonatal AML.
+- Retinal detachment suggests retinoblastoma or trauma, not neonatal AML.
+- Intestinal obstruction is not a feature; neonatal abdominal masses suggest neuroblastoma.

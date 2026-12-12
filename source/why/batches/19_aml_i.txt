@@ -1,0 +1,104 @@
+@W 4fb6013676
+E: Infants with AML are dosed by body weight rather than body surface area, because immature organs and different pharmacokinetics raise toxicity, especially cardiotoxicity.
+- Increasing BSA-based doses would raise toxicity further.
+- Adult fixed doses would be dangerous in infants.
+- Height alone is not used for dosing.
+- Weight-based dosing applies to all drugs in infants, not only anthracyclines.
+
+@W 3ca70179d1
+E: About half of AML in children under 2 years carries a KMT2A rearrangement, some with partners seen only at this age.
+- 5% underestimates; that is closer to the KMT2A rate in AML of older children with specific partners.
+- 15% underestimates; it is closer to the KMT2A share across all paediatric AML.
+- 80% overestimates for AML; it is closer to the KMT2A rate in infant ALL.
+- Not all infant AML is KMT2A-rearranged; megakaryoblastic infant AML has other fusions.
+
+@W 42c767ba84
+E: Infant AML is most often monocytic or monoblastic (M4/M5) or megakaryoblastic (M7); core-binding factor AML and APL are rare in infants.
+- APL is rare in infants and commoner in older children and adolescents.
+- t(8;21) M2 occurs mostly in older children.
+- M0 is uncommon at any age.
+- M6 is rare in children.
+
+@W 6acdd9c1d4
+E: t(1;22) RBM15–MKL1 is megakaryoblastic AML in infants without Down syndrome; it presents with hepatosplenomegaly and marrow fibrosis and has an intermediate prognosis.
+- It is not an APL variant; APL variants involve RARA.
+- It is myeloid, not T-ALL.
+- Down syndrome myeloid leukaemia carries GATA1 mutations, not this fusion.
+- It is not a core-binding factor leukaemia; those are t(8;21) and inv(16).
+
+@W 9980b4144b
+E: Congenital AML with t(8;16) KAT6A–CREBBP can remit spontaneously, though relapse may follow, so observation may be considered in selected neonates.
+- It does not always progress; some cases regress on their own.
+- It is a neonatal entity, not an adolescent one.
+- ATRA treats APL, not t(8;16) AML.
+- It is monocytic AML, often with erythrophagocytosis, not APL.
+
+@W 8771df7802
+E: Neonatal leukaemia occurs in infants without Down syndrome and usually persists, while TAM occurs with trisomy 21 and usually resolves; mosaic trisomy 21 must be excluded in neonatal AML.
+- Neonatal leukaemia does not reliably resolve, apart from some t(8;16) cases.
+- GATA1 mutation defines TAM and ML-DS, not neonatal leukaemia.
+- Neonatal leukaemia occurs without trisomy 21.
+- Neonatal leukaemia has blasts in the blood and marrow.
+
+@W 3165ddaaa8
+E: With intensive therapy, infants with AML have outcomes similar to older children, but more toxicity; genetics matter more than age.
+- Infant AML is not uniformly fatal.
+- Chemotherapy is needed, apart from rare spontaneously remitting neonatal cases.
+- Outcomes are not better in every subtype; some infant fusions do very poorly.
+- Infant AML includes many subtypes, and APL is rare in infants.
+
+@W 54f3c5ac6b
+E: CBFA2T3–GLIS2 has a very poor outcome in infant AML, and many centres recommend HSCT in first remission.
+- KMT2A–MLLT11 t(1;11) is the favourable KMT2A fusion.
+- RUNX1–RUNX1T1 t(8;21) is favourable core-binding factor AML.
+- CBFB–MYH11 inv(16) is favourable core-binding factor AML.
+- NPM1 mutation is favourable and is uncommon in infants.
+
+@W 599a3da220
+E: NUP98–KDM5A, a cryptic fusion of young children, is linked to megakaryoblastic AML and a poor prognosis.
+- It is not APL, which is defined by PML–RARA.
+- Its prognosis is poor, not excellent.
+- Down syndrome myeloid leukaemia carries GATA1 mutations, not this fusion.
+- It is a myeloid lesion, not T-ALL.
+
+@W 4bc3d45b6f
+E: Anthracyclines in infants under 1 year are dosed by weight (mg/kg), converting m² doses by dividing by about 30, to reduce toxicity.
+- Doubling the dose would be dangerous.
+- Unadjusted BSA dosing increases toxicity in infants.
+- Anthracyclines are not avoided; they are dose-adjusted.
+- They are given intravenously, not orally.
+
+@W 8fd0517e8f
+E: Leukaemia cutis in infants is most common with monocytic AML carrying a KMT2A rearrangement, and skin nodules may be the presenting sign.
+- APL causes DIC, not leukaemia cutis.
+- Core-binding factor AML is linked to orbital and paraspinal chloromas, less to infant skin disease.
+- Down syndrome myeloid leukaemia does not typically cause leukaemia cutis.
+- T-ALL is uncommon in infants and presents with a mediastinal mass.
+
+@W b0894bbc4f
+E: KMT2A–MLLT3 t(9;11), the commonest KMT2A fusion in AML, has an intermediate prognosis that varies with breakpoint and extra lesions.
+- It is not uniformly very poor; that fits t(6;11) or t(10;11).
+- It is not above 90%; that fits t(1;11).
+- It is monocytic AML, not APL-like.
+- It is not linked to Down syndrome.
+
+@W dd46718404
+E: Infants with AML have higher treatment-related mortality from infection and cardiotoxicity, so they need careful supportive care and dose adjustment.
+- Tumour lysis can occur in infants, especially with high WBC.
+- Infection risk is higher in infants, not lower.
+- Infants have higher, not absent, cardiac risk.
+- Antifungal prophylaxis is still needed.
+
+@W 499c099ec4
+E: An isolated myeloid sarcoma in infancy is treated as AML with systemic chemotherapy, because marrow relapse follows otherwise.
+- Excision alone leaves systemic disease untreated.
+- Radiotherapy alone leaves systemic disease untreated and harms the growing infant.
+- Observation allows progression to marrow AML.
+- It is AML, though it can be mistaken for lymphoma on biopsy without myeloid markers.
+
+@W cc239cbcc0
+E: Menin inhibitors such as revumenib and ziftomenib are being studied in combination therapy for KMT2A-rearranged AML, including in infants and children.
+- They are not contraindicated in infants; trials include young children.
+- They do not replace HSCT; they are used to reach and deepen remission.
+- They target menin, not FLT3.
+- They target KMT2A-rearranged and NPM1-mutated leukaemia, not Down syndrome leukaemia.

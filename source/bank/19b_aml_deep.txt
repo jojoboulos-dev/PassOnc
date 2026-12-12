@@ -9,65 +9,65 @@ Q: Which organism causes bacteraemia in over 40% of children receiving AML thera
 - Listeria monocytogenes
 - Salmonella species
 - Haemophilus influenzae
-E: Mucositis after cytarabine predisposes to viridans streptococcal sepsis and ARDS.
-W: Pseudomonas is less frequent.
-W: Listeria is uncommon.
-W: Salmonella is uncommon.
-W: Haemophilus is uncommon.
+E: Viridans group streptococci cause bacteraemia in over 40% of children on AML therapy, especially after high-dose cytarabine, because mucositis lets them invade; they can cause septic shock and ARDS.
+W: Pseudomonas aeruginosa is an important neutropenic pathogen but less frequent than viridans streptococci in AML.
+W: Listeria monocytogenes causes infection in pregnancy, neonates and T-cell immunosuppression, not typically in AML.
+W: Salmonella causes gastroenteritis and, in sickle cell disease, osteomyelitis; it is uncommon in AML.
+W: Haemophilus influenzae is a risk after splenectomy or without vaccination, not a typical AML pathogen.
 Q: Which cytogenetic abnormality is associated with myeloid sarcoma, especially orbital?
 * t(8;21) RUNX1–RUNX1T1
 - t(15;17) PML–RARA
 - Monosomy 7
 - t(1;22) RBM15–MKL1
 - Trisomy 8 alone
-E: t(8;21) AML often presents with chloromas and KIT mutations.
-W: t(15;17) is APL.
-W: Monosomy 7 is not linked to chloroma.
-W: t(1;22) is infant M7.
-W: Trisomy 8 is not the classic association.
+E: t(8;21) RUNX1–RUNX1T1 AML is linked to myeloid sarcoma, especially in the orbit, and often carries KIT mutations.
+W: t(15;17) PML–RARA is APL, which presents with DIC.
+W: Monosomy 7 is adverse but not linked to chloroma.
+W: t(1;22) RBM15–MKL1 is infant megakaryoblastic AML without Down syndrome.
+W: Trisomy 8 is a common secondary change, not the classic chloroma association.
 Q: Why is CNS disease not used to stratify AML risk?
 * It does not affect overall survival, though it raises isolated CNS relapse risk
 - It never occurs in AML
 - It always requires cranial irradiation
 - It is always fatal
 - It only occurs in APL
-E: All AML patients receive IT cytarabine; CNS-positive patients receive more.
-W: CNS involvement does occur in AML.
-W: It does not always need cranial RT.
-W: It is not always fatal.
-W: It is not limited to APL.
+E: CNS disease is not used to stratify AML risk because it does not change overall survival, though it raises the risk of isolated CNS relapse; all patients get intrathecal cytarabine and CNS-positive patients get more.
+W: CNS involvement does occur in AML, more with monocytic subtypes and high WBC.
+W: It does not need cranial irradiation; intrathecal therapy is used.
+W: It is not always fatal; outcomes are similar to CNS-negative AML.
+W: It is not limited to APL; APL rarely involves the CNS at diagnosis.
 Q: Which therapy-related AML follows epipodophyllotoxin exposure?
 * Short-latency AML with 11q23/KMT2A rearrangement and no MDS phase
 - Long-latency AML with monosomy 7 preceded by MDS
 - APL only
 - Acute megakaryoblastic leukaemia with GATA1
 - CML
-E: Topoisomerase II inhibitors cause balanced translocations within 1–3 years.
-W: Long latency with monosomy 7 is alkylator-related.
-W: APL can occur but is not the typical form.
-W: GATA1 megakaryoblastic leukaemia is ML-DS.
-W: CML is not a therapy-related AML.
+E: AML after epipodophyllotoxins appears within 1–3 years, without an MDS phase, with a balanced translocation, usually 11q23/KMT2A.
+W: Long latency with monosomy 7 after an MDS phase is alkylator-related t-AML.
+W: APL can follow topoisomerase II inhibitors, but it is not the typical form.
+W: Megakaryoblastic leukaemia with GATA1 mutation is myeloid leukaemia of Down syndrome.
+W: CML is a myeloproliferative neoplasm with BCR–ABL1, not therapy-related AML.
 Q: Which mutations common in adult AML are rare in children?
 * DNMT3A and TP53
 - FLT3 and NRAS
 - KIT and WT1
 - KMT2A and NUP98
 - CEBPA and NPM1
-E: TARGET showed pediatric AML is fusion-driven with few adult-type mutations.
-W: FLT3 and NRAS occur in children.
-W: KIT and WT1 occur in children.
-W: KMT2A and NUP98 lesions are commoner in children.
-W: CEBPA and NPM1 occur in children.
+E: DNMT3A and TP53 mutations, common in adult AML, are rare in children; TARGET showed that paediatric AML is driven mostly by fusions.
+W: FLT3 and NRAS mutations are common in paediatric AML.
+W: KIT mutations (in core-binding factor AML) and WT1 mutations occur in children.
+W: KMT2A and NUP98 rearrangements are commoner in children than adults.
+W: CEBPA and NPM1 mutations occur in children, though less often than in adults.
 Q: Which fusion causes poor-prognosis non-Down infant acute megakaryoblastic leukaemia?
 * CBFA2T3–GLIS2
 - RBM15–MKL1
 - RUNX1–RUNX1T1
 - CBFB–MYH11
 - PML–RARA
-E: t(1;22) RBM15–MKL1 is the better-prognosis infant AMKL fusion.
-W: RBM15–MKL1 has intermediate prognosis.
-W: RUNX1–RUNX1T1 is favourable.
-W: CBFB–MYH11 is favourable.
+E: CBFA2T3–GLIS2 causes infant megakaryoblastic AML without Down syndrome with a very poor prognosis.
+W: RBM15–MKL1 t(1;22) is the other infant megakaryoblastic fusion, with an intermediate, better prognosis.
+W: RUNX1–RUNX1T1 t(8;21) is favourable core-binding factor AML of older children.
+W: CBFB–MYH11 inv(16) is favourable core-binding factor AML.
 W: PML–RARA is APL.
 Q: Which KMT2A partner translocation has excellent prognosis in pediatric AML?
 * t(1;11)
@@ -75,66 +75,66 @@ Q: Which KMT2A partner translocation has excellent prognosis in pediatric AML?
 - t(10;11)
 - t(4;11)
 - t(9;11) with high risk features
-E: EFS exceeds 90% for t(1;11), versus about 10% for t(6;11).
-W: t(6;11) is adverse.
-W: t(10;11) is adverse.
-W: t(4;11) is adverse in AML.
-W: t(9;11) with high-risk features is not excellent.
+E: Among KMT2A fusions in paediatric AML, t(1;11) has an excellent prognosis, with EFS above 90%, compared with about 10% for t(6;11).
+W: t(6;11) KMT2A–AFDN is very adverse.
+W: t(10;11) KMT2A–MLLT10 is adverse.
+W: t(4;11) KMT2A–AFF1 is adverse in AML and is the infant ALL lesion.
+W: t(9;11) is intermediate overall and worse with high-risk features.
 Q: What is the main cause of death during the first 2 weeks of AML?
 * Leukostasis and haemorrhage
 - Late cardiotoxicity
 - Secondary malignancy
 - Graft-versus-host disease
 - Osteonecrosis
-E: Later deaths are mostly infectious.
-W: Cardiotoxicity is late.
-W: Secondary malignancy is late.
-W: GVHD occurs only after HSCT.
-W: Osteonecrosis is not a cause of early death.
+E: In the first 2 weeks of AML, leukostasis and haemorrhage are the main causes of death; later deaths are mostly from infection.
+W: Cardiotoxicity from anthracyclines develops later.
+W: Secondary malignancy is a late effect years after therapy.
+W: GVHD occurs only after allogeneic HSCT.
+W: Osteonecrosis is a steroid toxicity of ALL therapy and does not cause early death.
 Q: Which is a limitation of leukapheresis in hyperleukocytosis?
 * It does not correct metabolic abnormalities or anaemia
 - It increases WBC
 - It is contraindicated in AML
 - It causes TLS
 - It is required in all AML
-E: Leukapheresis lowers blast count quickly but chemotherapy and metabolic care remain essential.
-W: Leukapheresis lowers WBC.
-W: It is not contraindicated in AML.
-W: It does not cause TLS.
-W: It is not required in all AML.
+E: Leukapheresis lowers the blast count quickly but does not correct metabolic abnormalities or anaemia, so chemotherapy and metabolic care are still essential.
+W: Leukapheresis lowers the WBC; it does not raise it.
+W: It is not contraindicated in AML, though it is avoided in APL.
+W: It does not cause tumour lysis; chemotherapy does.
+W: It is not needed in all AML; it is considered for symptomatic leukostasis or very high counts.
 Q: Which lesion commonly co-occurs with NUP98–NSD1 and confers very poor outcome?
 * FLT3-ITD
 - NPM1 mutation
 - CEBPA biallelic mutation
 - t(8;21)
 - GATA1 mutation
-E: NUP98–NSD1 with FLT3-ITD high allelic ratio has very low EFS.
-W: NPM1 is favourable.
-W: CEBPA biallelic is favourable.
-W: t(8;21) is favourable.
-W: GATA1 is linked to DS-ML.
+E: FLT3-ITD commonly co-occurs with NUP98–NSD1, and the combination, especially with a high allelic ratio, has a very low EFS.
+W: NPM1 mutation is favourable and does not define this high-risk pairing.
+W: Biallelic or bZIP CEBPA mutation is favourable.
+W: t(8;21) is favourable core-binding factor AML.
+W: GATA1 mutation is linked to TAM and myeloid leukaemia of Down syndrome.
 Q: Which fusion defines the ATRA-resistant APL variant?
 * ZBTB16 (PLZF)–RARA t(11;17)
 - PML–RARA t(15;17)
 - NPM1–RARA t(5;17)
 - CBFB–MYH11
 - RUNX1–RUNX1T1
-E: Variant RARA partners occur in under 5% of APL.
-W: PML–RARA is ATRA-sensitive.
-W: NPM1–RARA responds to ATRA.
-W: CBFB–MYH11 is not a RARA fusion.
-W: RUNX1–RUNX1T1 is not a RARA fusion.
+E: ZBTB16 (PLZF)–RARA t(11;17) defines the ATRA-resistant APL variant; variant RARA partners make up under 5% of APL.
+W: PML–RARA t(15;17) is the classic ATRA-sensitive APL.
+W: NPM1–RARA t(5;17) is a variant that does respond to ATRA.
+W: CBFB–MYH11 is the inv(16) core-binding factor fusion, not a RARA fusion.
+W: RUNX1–RUNX1T1 is the t(8;21) core-binding factor fusion, not a RARA fusion.
 Q: Which immunophenotype is typical of APL blasts?
 * CD33+, CD13+, HLA-DR negative, CD34 negative
 - CD19+, CD10+
 - CD3+, CD7+
 - CD41+, CD61+
 - HLA-DR strongly positive, CD34+
-E: HLA-DR negativity is a classic APL clue.
-W: CD19/CD10 are B-ALL markers.
-W: CD3/CD7 are T markers.
-W: CD41/CD61 are megakaryocytic.
-W: APL is typically HLA-DR- and CD34-negative.
+E: APL blasts are typically CD33 and CD13 positive but HLA-DR and CD34 negative; HLA-DR negativity is a classic clue.
+W: CD19 and CD10 are B-ALL markers.
+W: CD3 and CD7 are T-cell markers.
+W: CD41 and CD61 are megakaryocytic markers (M7).
+W: APL is typically HLA-DR and CD34 negative; the microgranular variant can express CD34 and CD2.
 
 Q: Which AML subtype has the highest risk of DIC at presentation besides APL?
 * Monocytic AML (M4/M5)
@@ -142,30 +142,30 @@ Q: Which AML subtype has the highest risk of DIC at presentation besides APL?
 - M2 with t(8;21)
 - M7 in DS
 - MDS
-E: Procoagulant release from monocytic blasts causes DIC.
+E: Besides APL, monocytic AML (M4/M5) carries the highest risk of DIC at presentation, from procoagulant release by monocytic blasts.
 W: M0 is not linked to DIC.
-W: M2 with t(8;21) is not the classic DIC subtype.
-W: DS-ML is not typically DIC.
-W: MDS is not acute DIC.
+W: t(8;21) M2 is linked to chloromas, not classically to DIC.
+W: Down syndrome megakaryoblastic leukaemia does not typically present with DIC.
+W: MDS presents with cytopenias, not acute DIC.
 Q: Chloromas appear green because of:
 * Myeloperoxidase content
 - Bilirubin
 - Haemosiderin
 - Melanin
 - Copper
-E: MPO gives the greenish colour on cut section.
-W: Bilirubin is not responsible.
-W: Haemosiderin is brown.
-W: Melanin is black/brown.
-W: Copper is not responsible.
+E: Chloromas look green on cut section because of their myeloperoxidase content, which gives the tumour its name.
+W: Bilirubin causes jaundice and is not responsible.
+W: Haemosiderin is brown and marks old haemorrhage.
+W: Melanin is brown or black and marks melanocytic lesions.
+W: Copper is not responsible; it gives the Kayser–Fleischer ring in Wilson disease.
 Q: Which AML prognostic factor is the strongest in modern protocols?
 * Combination of genetics and MRD response
 - Sex
 - Age alone
 - Initial haemoglobin
 - Weight
-E: Risk stratification integrates cytogenetics, molecular markers and MRD.
-W: Sex is not a strong factor.
-W: Age alone is less important.
-W: Haemoglobin is not prognostic.
-W: Weight is not prognostic.
+E: In modern AML protocols, the strongest prognostic factor is genetics combined with MRD response, which together set the risk group.
+W: Sex is not a strong prognostic factor in AML.
+W: Age alone matters less than genetics and MRD.
+W: Initial haemoglobin is not prognostic.
+W: Weight is not prognostic, though obesity can raise treatment-related toxicity.

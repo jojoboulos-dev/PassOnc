@@ -1,0 +1,104 @@
+@W 39f5c80ad4
+E: Megakaryoblasts (FAB M7) express the platelet glycoproteins CD41, CD42 and CD61; they are MPO-negative, and electron microscopy shows platelet peroxidase.
+- CD14 and CD64 mark monocytic blasts (M4/M5).
+- Glycophorin A marks erythroid cells (M6).
+- Strong MPO marks granulocytic blasts; megakaryoblasts are MPO-negative.
+- CD19 and CD10 mark B-lineage blasts, as in B-ALL.
+
+@W 4a58df1378
+E: t(1;22) RBM15–MKL1 is the classic lesion of megakaryoblastic AML in infants without Down syndrome, often with marrow fibrosis and hepatosplenomegaly.
+- t(8;21) RUNX1–RUNX1T1 is core-binding factor AML (M2) of older children, with a good prognosis.
+- t(15;17) PML–RARA is APL.
+- inv(16) CBFB–MYH11 is core-binding factor AML with abnormal eosinophils (M4Eo).
+- t(6;9) DEK–NUP214 is an adverse AML lesion with basophilia, seen in older children.
+
+@W 8f97d64d51
+E: DNMT3A and TP53 mutations, common in adult AML, are nearly absent in childhood AML, which instead has more fusions and focal deletions (TARGET data).
+- FLT3 mutations (ITD and TKD) and KIT mutations are frequent in children; KIT is common in core-binding factor AML.
+- NRAS and KRAS mutations are among the commonest in paediatric AML.
+- WT1 and GATA2 mutations occur in children; WT1 often comes with FLT3-ITD.
+- CBL mutations and MYC-ITD are lesions found more in paediatric than adult AML.
+
+@W 8ac31a3d69
+E: M4Eo, with abnormal eosinophils carrying large basophilic granules, carries inv(16) or t(16;16) CBFB–MYH11, a favourable core-binding factor AML.
+- t(8;21) is the other core-binding factor AML, usually M2 with orbital chloromas.
+- t(9;11) KMT2A–MLLT3 is monocytic AML (M5) of infants and young children.
+- t(15;17) is APL (M3).
+- Monosomy 7 is an adverse lesion of MDS and therapy-related AML, not M4Eo.
+
+@W 823ab910f1
+E: Myeloblasts are larger than lymphoblasts, with more cytoplasm, fine granules, Auer rods and 2–5 prominent nucleoli.
+- A scant cytoplasm with a high N:C ratio is typical of lymphoblasts.
+- Myeloblasts often contain granules; agranular cytoplasm favours lymphoblasts.
+- Chromatin pattern alone does not separate the two lineages.
+- Myeloblasts are larger; small 10 μm blasts favour lymphoblasts.
+
+@W 0c64ac2f36
+E: FAB M0 is AML with minimal differentiation: MPO-negative by cytochemistry, so flow cytometry is needed to show myeloid markers (CD13, CD33, CD117) without lymphoid markers.
+- Strong MPO positivity excludes M0 and fits M1–M3.
+- Monocytic differentiation defines M4 and M5.
+- Erythroid predominance defines M6.
+- Megakaryoblasts define M7.
+
+@W 63a6fd9688
+E: Non-specific esterase (α-naphthyl butyrate), inhibited by sodium fluoride, identifies monocytic blasts in M4 and M5.
+- Myeloperoxidase marks the granulocytic lineage.
+- Block PAS positivity suggests lymphoblasts or erythroid precursors (M6).
+- Sudan black B, like MPO, marks the granulocytic lineage.
+- Tartrate-resistant acid phosphatase is positive in hairy cell leukaemia.
+
+@W cd47817547
+E: Without a defining genetic lesion, AML needs at least 20% blasts in marrow or blood; WHO-HAEM5 removed the threshold for most genetically defined AML, and ICC uses at least 10% for many.
+- 5% blasts is the upper limit of a remission (M1) marrow.
+- 10% is the ICC threshold for AML with recurrent genetic lesions, not for AML without one.
+- 30% was the old FAB threshold.
+- 50% blasts is not a diagnostic threshold.
+
+@W 6a2ae0c33d
+E: FAB M6 is acute erythroid leukaemia; pure erythroid leukaemia is very rare in children.
+- Acute megakaryoblastic leukaemia is M7.
+- Acute monocytic leukaemia is M5.
+- APL is M3.
+- AML with maturation is M2.
+
+@W fe284b9ca4
+E: APL is FAB M3, either hypergranular or the microgranular variant (M3v) with bilobed nuclei and a high WBC.
+- M1 is AML without maturation.
+- M2 is AML with maturation, often t(8;21).
+- M4 is myelomonocytic, with M4Eo carrying inv(16).
+- M5 is monocytic, common in infants with KMT2A rearrangement.
+
+@W 983802ab6b
+E: Megakaryoblastic leukaemia expresses CD41, CD42b and CD61; marrow fibrosis often gives a dry tap, so a trephine biopsy is needed.
+- CD3 and CD7 are T-cell markers, as in T-ALL.
+- CD19 and CD10 are B-cell markers, as in B-ALL.
+- Glycophorin A marks erythroid cells (M6).
+- CD14 and CD64 mark monocytic cells (M4/M5).
+
+@W 4da0ce5401
+E: Childhood MDS, mostly refractory cytopenia of childhood, is often hypocellular, commonly shows monosomy 7, and frequently has a germline cause such as GATA2, SAMD9/SAMD9L or an inherited marrow failure syndrome.
+- Childhood MDS is often hypocellular, which makes it hard to tell from aplastic anaemia.
+- Ring sideroblasts are a feature of adult MDS and are uncommon in children.
+- del(5q) is an adult MDS lesion; monosomy 7 is the commonest abnormality in children.
+- Childhood MDS can progress to AML, which is why HSCT is often used.
+
+@W 4ba659d717
+E: T/myeloid MPAL expresses both MPO (myeloid-defining) and cytoplasmic CD3 (T-defining).
+- APL is MPO-positive but does not express cytoplasmic CD3.
+- ETP-ALL expresses stem and myeloid markers such as CD13, CD33 and CD117, but without MPO it remains T-ALL, not MPAL.
+- Megakaryoblastic AML expresses CD41 and CD61, not cytoplasmic CD3.
+- CD13 is a myeloid-associated marker that does not define myeloid lineage, so CD13-positive B-ALL is not MPAL.
+
+@W 4b926ed730
+E: Faggot cells, with bundles of Auer rods, are the hallmark of hypergranular APL.
+- Megakaryoblasts (M7) lack Auer rods.
+- M5a is monoblastic and does not show bundles of Auer rods.
+- M0 is minimally differentiated and lacks Auer rods.
+- M2 can show single Auer rods, especially with t(8;21), but not bundles.
+
+@W cf54d28d6b
+E: M5a is monoblastic (80% or more monoblasts among monocytic cells), while M5b has more promonocytes and monocytes; M5 is the commonest AML subtype in infants.
+- Erythroid versus megakaryocytic separates M6 from M7.
+- Auer rods do not separate M5a from M5b and are rare in monocytic leukaemia.
+- Eosinophilia defines M4Eo with inv(16).
+- CD34 expression does not define the M5 subtypes.

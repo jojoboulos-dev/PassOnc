@@ -1,0 +1,104 @@
+@W 74e189137c
+E: NPM1 mutation is favourable risk, as are bZIP CEBPA mutations, core-binding factor fusions and PML–RARA.
+- FLT3-ITD with a high allelic ratio is adverse and may lead to HSCT and a FLT3 inhibitor.
+- Monosomy 7 is adverse and supports HSCT in first remission.
+- CBFA2T3–GLIS2 is a cryptic fusion of infant non-Down megakaryoblastic AML with a very poor outcome.
+- NUP98 fusions such as NUP98–NSD1 are adverse and often come with FLT3-ITD.
+
+@W 4858ca6702
+E: FLT3-ITD, in about 15–30% of paediatric AML, drives ligand-independent kinase signalling and is linked to a high WBC, normal karyotype and poorer outcome, especially with a high allelic ratio.
+- FLT3-ITD goes with a high WBC and worse outcome, not a low WBC and good outcome.
+- It is common in APL with a high WBC, but it is not exclusive to APL.
+- It is not linked to Down syndrome, whose myeloid leukaemia carries GATA1 mutations.
+- Orbital chloroma is linked to t(8;21), not FLT3-ITD.
+
+@W e0b6426e1e
+E: KMT2A-rearranged AML varies widely by partner: in AAML0531, t(1;11) KMT2A–MLLT11 had EFS above 90%, while t(6;11) had about 10%.
+- t(6;11) KMT2A–AFDN has a very poor outcome.
+- t(10;11) KMT2A–MLLT10 is adverse.
+- t(4;11) KMT2A–AFF1 is adverse in AML and is better known as the infant ALL lesion.
+- t(11;19) fusions have an intermediate outcome.
+
+@W 53682deab4
+E: t(8;21) RUNX1–RUNX1T1 is a core-binding factor leukaemia; with inv(16) CBFB–MYH11 it disrupts the core-binding factor complex and has high long-term remission rates.
+- t(9;11) KMT2A–MLLT3 is a KMT2A rearrangement of monocytic AML, not CBF.
+- t(6;9) DEK–NUP214 is an adverse lesion with basophilia, not CBF.
+- inv(3) MECOM is adverse, linked to high platelets and dysplastic megakaryocytes, not CBF.
+- t(1;22) RBM15–MKL1 is infant non-Down megakaryoblastic AML.
+
+@W 23f7092582
+E: Monosomy 7 is unfavourable in paediatric AML, as are del(5q) and complex karyotypes.
+- t(8;21) is a favourable core-binding factor lesion.
+- inv(16) is a favourable core-binding factor lesion.
+- t(15;17) is APL, which has an excellent outcome with ATRA and arsenic.
+- t(1;11) is the favourable KMT2A fusion.
+
+@W a6c0a1338f
+E: inv(16) or t(16;16) creates CBFB–MYH11, a favourable core-binding factor AML; KIT mutations may modify the risk.
+- RUNX1–RUNX1T1 comes from t(8;21).
+- PML–RARA comes from t(15;17).
+- KMT2A–MLLT3 comes from t(9;11).
+- NUP98–NSD1 comes from the cryptic t(5;11).
+
+@W 150ed18267
+E: NPM1 mutation without FLT3-ITD is favourable risk, as are bZIP CEBPA mutations.
+- It is favourable, not adverse; FLT3-ITD with a high allelic ratio is the adverse partner lesion.
+- APL is defined by PML–RARA, not by NPM1.
+- NPM1 AML usually has a normal karyotype, not a complex one.
+- HSCT is not indicated in first remission for favourable-risk AML.
+
+@W b1761bf41a
+E: NUP98–NSD1, from the cryptic t(5;11), is common in paediatric AML, often comes with FLT3-ITD and WT1 mutations, and carries a poor prognosis.
+- ETV6–RUNX1 is a favourable B-ALL fusion.
+- BCR–ABL1 defines CML and Ph-positive ALL and is rare in AML.
+- CBFB–MYH11 from inv(16) is favourable and visible on a karyotype.
+- RBM15–MKL1 is infant non-Down megakaryoblastic AML, not Down syndrome disease.
+
+@W ed9d7662c2
+E: CBFA2T3–GLIS2, a cryptic inv(16)(p13.3q24.3), occurs in infant megakaryoblastic AML without Down syndrome and has a very poor prognosis; it often shows the RAM phenotype (bright CD56, dim CD45).
+- It is not linked to APL, which is PML–RARA.
+- Myeloid leukaemia of Down syndrome carries GATA1 mutations and has a good outcome.
+- It is a paediatric lesion, mostly in infants.
+- It is a myeloid lesion, not T-lineage.
+
+@W fa261b3774
+E: Monosomy 7 is adverse risk in paediatric AML, as are −5/del(5q) and complex karyotypes, and HSCT in first remission is recommended.
+- It is adverse, not favourable.
+- It is not neutral; it raises relapse risk.
+- It occurs in non-Down AML and in MDS, GATA2 deficiency and SAMD9/SAMD9L syndromes.
+- APL is defined by PML–RARA.
+
+@W 4aa62ea819
+E: A high FLT3-ITD allelic ratio (above about 0.4) predicts a high relapse risk, so these patients get a FLT3 inhibitor and often HSCT, especially without NPM1.
+- A low allelic ratio is less adverse.
+- The ratio is prognostic and guides treatment.
+- APL is diagnosed by PML–RARA, not by the FLT3 ratio.
+- Myeloid leukaemia of Down syndrome is defined by trisomy 21 with GATA1 mutation.
+
+@W eb2350af0f
+E: KMT2A–MLLT10 t(10;11) and KMT2A–AFDN t(6;11) carry a poor outcome; t(4;11) is also adverse, while t(1;11) KMT2A–MLLT11 is favourable.
+- KMT2A–MLLT11 t(1;11) is the favourable KMT2A fusion.
+- KMT2A–MLLT3 t(9;11), the commonest, is intermediate.
+- KMT2A–ELL t(11;19) is not reliably favourable; it is intermediate.
+- Some KMT2A fusions are clearly adverse.
+
+@W 48cb78611b
+E: KIT mutations, especially in exon 17, are linked to higher relapse risk in t(8;21) AML in some studies and can be targeted with dasatinib.
+- They are not always favourable; they can blunt the good prognosis of core-binding factor AML.
+- APL is defined by PML–RARA.
+- They are linked to core-binding factor AML, not megakaryoblastic AML.
+- They are somatic in AML; germline KIT mutations cause familial GIST and mastocytosis.
+
+@W fcb27c3912
+E: WT1 mutations in paediatric AML co-occur with FLT3-ITD and NUP98–NSD1 and carry a poorer outcome.
+- They are adverse, not linked to an excellent outcome.
+- They are not limited to APL.
+- They are not linked to Down syndrome myeloid leukaemia, which carries GATA1 mutations.
+- A somatic WT1 mutation in leukaemic cells does not cause Wilms tumour; germline WT1 lesions do, as in Denys–Drash or WAGR.
+
+@W 0a3e7d01c6
+E: Cryptic fusions such as NUP98 rearrangements and CBFA2T3–GLIS2 are missed by G-banding and need RNA sequencing or targeted RT-PCR or FISH.
+- A conventional karyotype misses cryptic fusions, which is why they are called cryptic.
+- Flow cytometry shows the immunophenotype, such as the RAM pattern, but cannot detect fusions.
+- Cytochemistry shows lineage, such as MPO or NSE, but not fusions.
+- Trephine histology shows cellularity and fibrosis, not fusions.

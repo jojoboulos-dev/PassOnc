@@ -1,0 +1,48 @@
+@W 0877d2fdd8
+E: Myeloid leukaemia of Down syndrome typically occurs before age 4; children with Down syndrome who develop AML after 4 are treated as non-Down AML.
+- AML in adolescents with Down syndrome is treated as non-Down AML.
+- ML-DS appears after TAM in early childhood, not at birth; TAM is the neonatal condition.
+- After age 10 the disease is not ML-DS.
+- Age matters, because ML-DS is defined largely by onset before 4.
+
+@W c0972e3528
+E: ML-DS blasts are especially sensitive to cytarabine (and anthracyclines), helped by GATA1s and extra copies of chromosome 21 genes such as CBS.
+- Asparaginase is an ALL drug, not central to ML-DS.
+- Steroids are central to ALL therapy, not ML-DS.
+- ATRA is for APL.
+- Imatinib targets BCR–ABL1 and KIT and has no role in ML-DS.
+
+@W 6fcb4467e1
+E: Reduced-intensity therapy is used in ML-DS because EFS is about 80–90% while treatment-related mortality is high with intensive therapy; AAML0431 dropped high-dose cytarabine intensification with good results.
+- Relapse can occur and has a poor outlook.
+- HSCT is not needed in first remission.
+- ML-DS does not regress on its own; TAM does.
+- The blasts are sensitive to chemotherapy, not resistant.
+
+@W b22919d133
+E: Relapsed ML-DS has a very poor prognosis, and salvage rarely succeeds.
+- It is rarely cured after relapse.
+- It does not remit spontaneously; only TAM does.
+- Prognosis is much worse than at first diagnosis.
+- It does not do better than relapsed non-Down AML.
+
+@W 2b0b1fb8d0
+E: Progression from TAM to ML-DS needs extra mutations on top of GATA1s, in cohesin genes, CTCF, epigenetic regulators and JAK/RAS pathway genes.
+- ETV6–RUNX1 is a B-ALL fusion.
+- BCR–ABL1 defines CML and Ph-positive ALL.
+- PML–RARA defines APL.
+- NPM1 mutation is a de novo AML lesion, not seen in ML-DS.
+
+@W 49893991ef
+E: After TAM resolves, regular blood counts are checked through age 4, because about 20–30% develop ML-DS; MRD-negative TAM may carry lower risk.
+- Follow-up is needed because of the progression risk.
+- Routine bone marrows are not needed when counts are normal.
+- Monthly CT gives needless radiation and does not detect leukaemia.
+- Cranial MRI is not indicated.
+
+@W 01af830147
+E: In AAML0431, detectable MRD after first induction predicted inferior DFS in ML-DS.
+- MRD was prognostic.
+- Detectable MRD predicted a worse outcome, not a better one.
+- It did not predict CNS relapse specifically.
+- ML-DS does not transform to APL.

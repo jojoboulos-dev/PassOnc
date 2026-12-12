@@ -1,0 +1,104 @@
+@W cac25f413c
+E: In the first 2 weeks after AML diagnosis, deaths come mostly from the disease itself, through leukostasis and haemorrhage; later deaths are mostly from bacterial infection.
+- Bacterial sepsis is the main cause of death later, during neutropenia after intensive courses.
+- Invasive fungal pneumonia comes later, after prolonged neutropenia.
+- Anthracycline cardiotoxicity is dose-related and appears later, not in the first 2 weeks.
+- Tumour lysis is less common in AML than in ALL or Burkitt and is rarely the cause of early death.
+
+@W 508b4cf0b1
+E: Viridans streptococcal bacteraemia is closely linked to high-dose cytarabine and mucositis in AML, with a cumulative incidence above 40%.
+- Pseudomonas aeruginosa is an important Gram-negative cause of neutropenic sepsis, but it is not the organism tied to cytarabine mucositis.
+- Staphylococcus aureus is linked mainly to central line and skin infections.
+- Klebsiella pneumoniae is a gut-derived Gram-negative pathogen, often multidrug-resistant, without this specific link.
+- Enterococcus faecium is linked to prolonged broad-spectrum antibiotics and vancomycin resistance.
+
+@W b4c3d53aea
+E: Leukapheresis lowers circulating blasts within about 24 hours, but it does not fix metabolic problems or anaemia; small infants may need partial exchange transfusion instead.
+- Hyperkalaemia and hyperuricaemia need hydration, rasburicase and electrolyte management, not leukapheresis.
+- It is not mandatory at a WBC of 50,000; it is considered at much higher counts or with leukostasis.
+- It is a bridge to chemotherapy, which must still start promptly.
+- It is technically difficult in infants under 10 kg, who may get exchange transfusion instead.
+
+@W 2667d047c1
+E: Dexrazoxane chelates free and anthracycline-bound iron, reducing iron-dependent free radical injury, and also blocks topoisomerase IIβ in cardiomyocytes; it is given at a 10:1 ratio 30 minutes before the anthracycline.
+- β-blockers such as carvedilol are used to treat established cardiomyopathy, but dexrazoxane is not one.
+- ACE inhibitors such as enalapril are used for late cardiomyopathy, but dexrazoxane is not one.
+- It does not speed anthracycline excretion.
+- It does not act on cardiac sodium channels.
+
+@W 6f5b42726a
+E: Female sex is a risk factor for anthracycline cardiotoxicity, along with younger age at exposure, higher cumulative dose, chest radiation and longer time since treatment.
+- Male sex carries lower risk than female sex.
+- Younger children are at higher risk, not older ones.
+- Risk rises with higher cumulative dose, not lower.
+- Dexrazoxane is protective, not a risk factor.
+
+@W c5df20e7f2
+E: About 20% of children treated for AML develop invasive fungal infection, while bacterial infection occurs in up to 70% per course.
+- 2% far underestimates fungal risk in AML.
+- 50% overestimates fungal infection.
+- 70% is the bacterial infection rate per course, not the fungal rate.
+- 5% underestimates fungal risk in AML.
+
+@W d2a777fa7b
+E: PJP prophylaxis should start at diagnosis with co-trimoxazole, or pentamidine if co-trimoxazole can't be used.
+- Prophylaxis is needed during AML chemotherapy, not only after HSCT.
+- Lymphocyte thresholds like CD4 below 200 guide PJP prophylaxis in HIV, not in AML.
+- PJP prophylaxis should be given during AML therapy.
+- AML has no maintenance phase, unlike ALL.
+
+@W bd72ee67ba
+E: ACCL0934 showed that levofloxacin prophylaxis during neutropenia reduced bacteraemia in AML and relapsed ALL.
+- Oral penicillin V is used in sickle cell disease and after splenectomy, not as AML prophylaxis.
+- Daily vancomycin promotes resistance and is not standard prophylaxis.
+- Co-trimoxazole is PJP prophylaxis, not antibacterial prophylaxis against bacteraemia.
+- Prophylaxis does reduce bacteraemia in AML.
+
+@W 4a552f5aba
+E: Antifungal prophylaxis in AML should be mould-active, with posaconazole, voriconazole or an echinocandin; ACCL0933 showed caspofungin reduced invasive fungal disease compared with fluconazole.
+- Fluconazole covers Candida but not moulds such as Aspergillus.
+- Nystatin mouthwash is not absorbed and gives no systemic protection.
+- Daily liposomal amphotericin is not standard prophylaxis and adds nephrotoxicity.
+- Prophylaxis is recommended because invasive fungal infection occurs in about 20%.
+
+@W 0c5b01e696
+E: Some centres keep children with AML in hospital until count recovery because sepsis-related death during neutropenia is a major risk.
+- AML chemotherapy is intravenous, so oral drugs are not the reason.
+- Radiation protection has no role in AML chemotherapy.
+- Daily lumbar punctures are not done in AML.
+- Nutrition matters, but infection risk is the main reason.
+
+@W b1738cefe4
+E: AML uses high cumulative anthracycline doses (about 400–450 mg/m² daunorubicin equivalents), so an echocardiogram (ejection or shortening fraction) is done before each anthracycline course.
+- One ECG at diagnosis doesn't detect developing cardiomyopathy.
+- Yearly troponin is not a standard monitoring tool.
+- A chest X-ray is not cardiac function monitoring.
+- Holter monitoring is for arrhythmia and is not routine.
+
+@W 0a6e939cef
+E: Viridans streptococcal sepsis in AML can cause septic shock and ARDS; mucositis from high-dose cytarabine lets the organism invade, so vancomycin is added when it is suspected.
+- Viridans streptococci cause bacteraemia from the mouth and gut, not isolated urinary infection.
+- Meningitis is not the typical complication.
+- Osteomyelitis is not typical.
+- Endocarditis can occur but is not universal; shock and ARDS are the feared complications.
+
+@W a45156a132
+E: In hyperleukocytosis, red cell transfusion should be avoided before cytoreduction, because it raises blood viscosity; haemoglobin is kept low (under about 8–10 g/dL) until the WBC falls.
+- Platelet transfusion is needed, because it lowers the risk of haemorrhage without much effect on viscosity.
+- Hydration is essential to lower viscosity and prevent tumour lysis.
+- Allopurinol is part of tumour lysis prophylaxis.
+- Rasburicase is part of tumour lysis management, once G6PD deficiency is excluded.
+
+@W 03f012cb07
+E: Cytarabine syndrome causes fever, myalgia, bone pain, rash and conjunctivitis; high-dose cytarabine also causes keratoconjunctivitis (prevented by steroid eye drops) and cerebellar toxicity.
+- Haemorrhagic cystitis comes from cyclophosphamide and ifosfamide.
+- SIADH is linked to vincristine and cyclophosphamide.
+- Pancreatitis is an asparaginase toxicity.
+- Ototoxicity comes from cisplatin and carboplatin.
+
+@W 4e792d24b3
+E: Dexrazoxane reduces anthracycline cardiotoxicity in children without impairing antitumour efficacy.
+- Digoxin treats heart failure symptoms and some arrhythmias but does not prevent cardiotoxicity.
+- Furosemide treats fluid overload and is not cardioprotective.
+- Ondansetron is an antiemetic and can prolong the QT interval.
+- Amlodipine treats hypertension and does not protect against anthracyclines.
