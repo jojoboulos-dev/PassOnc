@@ -1,0 +1,104 @@
+@W 1193c8229a
+E: In INRGSS, a locoregional tumour with one or more image-defined risk factors is stage L2; L1 has none and is confined to one body compartment.
+- L1 tumours have no image-defined risk factors.
+- Stage M means distant metastases.
+- Stage MS is metastatic disease limited to skin, liver and marrow in children under 18 months.
+- 2B is a surgical stage of the older INSS, not INRGSS.
+
+@W 31640fa1d9
+E: INRGSS stage MS is metastatic disease limited to skin, liver and/or marrow (under 10% tumour cells) in children under 18 months; the older INSS 4S used under 12 months.
+- 6 months is too young a limit.
+- 12 months was the INSS 4S limit, later extended.
+- 24 months is beyond the 18-month cutoff.
+- 5 years is far beyond the age limit.
+
+@W c864107d1a
+E: MRI is preferred for paraspinal neuroblastoma because it shows intraforaminal and intraspinal extension and cord compression best, without radiation.
+- CT shows calcification and bone well but is weaker for intraspinal extension.
+- Ultrasound cannot see inside the spinal canal beyond infancy.
+- A plain radiograph shows only bone changes or calcification.
+- A bone scan looks for bone metastases, not spinal canal extension.
+
+@W 3af8ad213f
+E: About 90% of neuroblastomas take up MIBG; FDG-PET is used for the roughly 10% that are non-avid.
+- 30% underestimates MIBG avidity.
+- 50% underestimates MIBG avidity.
+- 70% underestimates MIBG avidity.
+- About 10% are MIBG-negative, so not 100%.
+
+@W 633f472fbe
+E: A dumbbell tumour with intraspinal extension is an image-defined risk factor, as is encasement of major vessels or the airway; any IDRF makes the tumour L2.
+- A tumour confined to the adrenal without vital structure involvement is L1.
+- Calcification is common and is not an IDRF.
+- Size alone is not an IDRF.
+- An ipsilateral non-adherent node does not count as an IDRF.
+
+@W 936076fac1
+E: Marrow involvement is assessed with bilateral iliac crest aspirates and trephine biopsies; one positive site is enough to document involvement.
+- A single aspirate can miss patchy disease.
+- MIBG shows marrow uptake but does not replace sampling.
+- A blood film is too insensitive.
+- Urinary HVA and VMA reflect total tumour, not marrow status.
+
+@W 684201a291
+E: Raised urinary HVA and VMA support the diagnosis; with tumour cells in marrow they can establish it, but they are no longer used in response criteria.
+- 5-HIAA is the serotonin metabolite raised in carcinoid tumours.
+- Metanephrines are the main markers of phaeochromocytoma and paraganglioma.
+- Cortisol excess points to adrenocortical tumours.
+- β-hCG is a germ cell tumour marker.
+
+@W fde2f619b4
+E: In the revised INRC, primary tumour progression is an increase of at least 20% in longest dimension together with at least 5 mm absolute increase; catecholamines are no longer used for response.
+- A 1 mm change is within measurement error.
+- Volume change is not the INRC criterion; the longest dimension is.
+- Urinary catecholamines are not used to define progression.
+- A decrease in size indicates response, not progression.
+
+@W 65149c7f1e
+E: FDG-PET is used for the roughly 10% of neuroblastomas that do not take up MIBG, for staging and response.
+- MIBG remains the first-line functional scan for avid tumours.
+- FDG-PET is used in neuroblastoma for non-avid tumours.
+- It is not limited to CNS relapse.
+- It is not restricted by age.
+
+@W 4ee3697832
+E: MIBG is taken up through the norepinephrine transporter on neuroblastoma cells.
+- Somatostatin receptor imaging uses DOTATATE PET or octreotide scans.
+- Glucose metabolism is imaged with FDG-PET.
+- Bone turnover is imaged with a technetium bone scan.
+- GD2 is the target of dinutuximab immunotherapy, not of MIBG imaging.
+
+@W eb4f23d6a9
+E: Curie scoring divides the skeleton into 9 segments plus 1 soft tissue segment, each scored 0–3; a Curie score above 2 after induction predicts a poor outcome.
+- 2 segments is far too few.
+- 20 segments is not the Curie system.
+- 5 segments is not the Curie system.
+- Bone segments are scored as well as soft tissue.
+
+@W c6c5ed78e6
+E: INRG stage L1 is a localised tumour confined to one body compartment, without image-defined risk factors.
+- Distant metastases make stage M.
+- A tumour with any IDRF is L2.
+- The MS pattern is metastatic disease in children under 18 months.
+- Contralateral node involvement is not part of the L1 definition.
+
+@W d01b09ab55
+E: INRG stage M is distant metastatic disease, such as bone, marrow or distant nodes, other than the MS pattern.
+- A localised tumour with IDRFs is L2.
+- Ipsilateral node involvement is locoregional.
+- Skin metastases in children under 18 months, with liver or limited marrow only, are MS.
+- Stage M requires metastases.
+
+@W 5ca86fabe1
+E: INRG stage MS applies to children under 18 months; the older INSS 4S applied under 12 months.
+- 12 months was the INSS 4S cutoff.
+- 5 years is far beyond the cutoff.
+- 6 months is too young.
+- Age defines MS, so it is not "any age".
+
+@W ed9271fd58
+E: Stage MS allows marrow involvement under 10% tumour cells, with MIBG-negative marrow; heavier marrow disease makes it stage M.
+- Extensive marrow involvement makes it stage M.
+- More than 25% is far beyond the MS limit.
+- Limited marrow disease under 10% is allowed.
+- Bilaterality is not the criterion; the percentage is.

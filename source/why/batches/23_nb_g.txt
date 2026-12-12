@@ -1,0 +1,104 @@
+@W 106bd0442a
+E: Post-consolidation immunotherapy for high-risk neuroblastoma targets GD2, a disialoganglioside on neuroblastoma cells; dinutuximab with GM-CSF, IL-2 and isotretinoin improved EFS in ANBL0032.
+- CD20 is a B-cell antigen targeted by rituximab in B-NHL.
+- CD30 is targeted by brentuximab in Hodgkin lymphoma and ALCL.
+- HER2 is targeted in breast cancer and is not a neuroblastoma target.
+- EGFR is targeted in some adult carcinomas, not neuroblastoma.
+
+@W 5836a34ded
+E: Severe neuropathic pain is the signature acute toxicity of dinutuximab, because GD2 is also expressed on peripheral nerve fibres; fever, allergic reactions and capillary leak also occur.
+- Haemorrhagic cystitis is caused by cyclophosphamide and ifosfamide metabolites (acrolein).
+- Cardiomyopathy is an anthracycline toxicity.
+- Ototoxicity is a cisplatin toxicity.
+- Pancreatitis is an asparaginase toxicity.
+
+@W fc29a97caa
+E: ANBL0532 showed that tandem myeloablative consolidation (thiotepa–cyclophosphamide, then carboplatin–etoposide–melphalan), each with autologous stem cell rescue, improved EFS over a single transplant.
+- A single TBI-based transplant was an older approach, not the ANBL0532 arm.
+- Allogeneic HSCT has no proven benefit in neuroblastoma.
+- Purging the autologous graft did not improve outcome in an earlier COG trial.
+- Non-transplant maintenance chemotherapy was inferior to myeloablative consolidation.
+
+@W 4af147db55
+E: In SIOPEN HR-NBL1, busulfan–melphalan conditioning gave better EFS than carboplatin–etoposide–melphalan (CEM), with sinusoidal obstruction syndrome as the main concern.
+- TBI with cyclophosphamide is leukaemia conditioning and is not used in neuroblastoma.
+- Thiotepa alone was not compared; thiotepa is in the COG tandem regimen.
+- BEAM is lymphoma conditioning.
+- Treosulfan was not part of this comparison.
+
+@W 0ffffcde1f
+E: In CCG-3891, isotretinoin (13-cis-retinoic acid), a differentiating agent, improved EFS when given after consolidation, at 160 mg/m²/day in two doses for 14 days of each 28-day cycle for 6 cycles.
+- ATRA is used in acute promyelocytic leukaemia.
+- Arsenic trioxide is used in acute promyelocytic leukaemia.
+- Vorinostat is an HDAC inhibitor tested in relapsed tumours, not standard maintenance.
+- Interferon-α is used in some MPNs and melanoma, not neuroblastoma.
+
+@W 12de75a724
+E: COG gives 21.6 Gy to the primary tumour bed in high-risk neuroblastoma whatever the extent of resection; a boost to 36 Gy for gross residual disease in ANBL0532 did not reduce local failure.
+- 36 Gy for gross residual was tested and did not help, so it is not standard.
+- TBI is not used in neuroblastoma consolidation.
+- 45 Gy is far above any neuroblastoma dose.
+- Radiotherapy to the primary site is standard in high-risk disease.
+
+@W 1163792a7f
+E: Interleukin-2 was dropped from North American post-consolidation therapy because European data showed it added toxicity without benefit to anti-GD2 antibody; dinutuximab, GM-CSF and isotretinoin remain.
+- GM-CSF remains with dinutuximab.
+- Dinutuximab remains standard.
+- Isotretinoin remains standard.
+- Radiotherapy to the primary remains standard in consolidation.
+
+@W 7b91777ced
+E: Long-term survival in high-risk neuroblastoma is just over 50%, even with intensive multimodal therapy.
+- 10% underestimates; that is closer to survival after relapse.
+- 30% underestimates; that was survival before myeloablative therapy and immunotherapy.
+- 80% overestimates; it is closer to intermediate-risk outcomes.
+- 95% overestimates; it is closer to low-risk outcomes.
+
+@W fc3d1f52c3
+E: COG collects peripheral blood stem cells early, after about two cycles of cyclophosphamide–topotecan, whatever the marrow status; European trials wait for marrow clearance.
+- Waiting for marrow clearance is the European approach, not COG's.
+- Collecting before any chemotherapy risks tumour contamination and poor yields.
+- After consolidation is too late, because the cells are needed for consolidation.
+- Peripheral blood stem cells are collected, not a marrow harvest.
+
+@W 95e2410cbd
+E: Lanzkowsky puts long-term survival in high-risk neuroblastoma at just over 50% after induction, surgery, tandem transplant, radiotherapy and anti-GD2 immunotherapy; relapse remains the main problem.
+- 90% overestimates; that fits low- or intermediate-risk disease.
+- 10% underestimates; that fits survival after relapse.
+- 75% overestimates.
+- 30% underestimates; that reflects older eras.
+
+@W cd771b3493
+E: COG high-risk induction alternates cyclophosphamide–topotecan, cisplatin–etoposide and cyclophosphamide–doxorubicin–vincristine; surgery follows cycle 5, then tandem transplant, radiotherapy and immunotherapy.
+- Vincristine–dactinomycin (EE-4A) is low-risk Wilms tumour therapy.
+- MAP is osteosarcoma therapy.
+- ABVD is Hodgkin lymphoma therapy.
+- Ifosfamide alone is not a neuroblastoma induction.
+
+@W 7c2ec97bf9
+E: Adding anti-GD2 antibody to induction chemotherapy, as in St Jude NB2012, aims to improve early response and EFS; early results gave high response rates.
+- The antibody is added to chemotherapy, not used instead of it.
+- It adds toxicity such as pain and capillary leak; it does not reduce toxicity.
+- Surgery of the primary is still required.
+- OMAS is a paraneoplastic syndrome of favourable tumours, not a target of this approach.
+
+@W 1a736586dd
+E: ¹³¹I-MIBG therapy was tested in induction in ANBL1531 and is used for relapsed or refractory disease; high activities need stem cell support.
+- It is not used in low-risk disease.
+- It is not used for MS infants, who usually need little therapy.
+- It does not replace surgery.
+- It is used in MIBG-avid high-risk disease, so it is not contraindicated.
+
+@W 7c7fb2003e
+E: Eflornithine (DFMO), an ornithine decarboxylase inhibitor, was approved by the FDA in 2023 as maintenance after anti-GD2 immunotherapy because it lowered relapse risk compared with external controls.
+- DFMO does not treat OMAS.
+- It follows isotretinoin and immunotherapy rather than replacing them.
+- It does not treat VIP diarrhoea.
+- It does not prevent cord compression.
+
+@W f2362c4734
+E: Dinutuximab pain, capillary leak and hypotension are managed with pre-infusion opioids (often a morphine or hydromorphone infusion), antihistamines, paracetamol and fluid support; steroids are avoided because they blunt the immunotherapy.
+- Routine steroid prophylaxis is avoided because it reduces antibody effect.
+- Rituximab has no role in managing these reactions.
+- Diuretics alone do not manage capillary leak and can worsen hypotension.
+- Radiotherapy has no role in infusion reactions.

@@ -1,0 +1,104 @@
+@W 50bc0f9d07
+E: MYCN amplification is found in about 20% of primary neuroblastomas and is strongly linked to advanced stage and treatment failure.
+- 5% underestimates; that is closer to its rate in localised tumours.
+- 50% overestimates; that is closer to its rate in stage M disease in older children.
+- 70% overestimates.
+- 90% overestimates.
+
+@W a4d1ea9b8b
+E: DNA ploidy matters mainly in infants: hyperdiploid tumours respond well, while diploid tumours do worse.
+- In adolescents ploidy has little prognostic value.
+- Its effect depends on age.
+- In MYCN-amplified tumours, MYCN outweighs ploidy.
+- Older children with L1 tumours do well after surgery regardless of ploidy.
+
+@W 7963c264ca
+E: The typical segmental chromosomal aberrations in neuroblastoma are loss of 1p or 11q and gain of 17q, and they raise the risk of recurrence.
+- Gain of 1p and loss of 17q is the reverse of the real pattern.
+- Whole chromosome gains are numerical changes and are favourable.
+- Trisomy 12 is linked to CLL, not neuroblastoma.
+- 13q loss is the retinoblastoma (RB1) locus, not a key neuroblastoma marker.
+
+@W 3192e59613
+E: MYCN amplification makes L2, M or MS neuroblastoma high risk at any age, so this 6-month-old is high risk.
+- MYCN amplification excludes low risk except in some completely resected L1 tumours.
+- MYCN amplification excludes intermediate risk.
+- Observation is for small, favourable tumours in young infants.
+- Very low risk is for tumours such as L1 or favourable MS without MYCN amplification.
+
+@W 9dc60249b8
+E: MYCN amplification means more than four times as many MYCN signals as chromosome 2 reference signals.
+- Two copies are normal.
+- Some MYCN signal is present in every cell.
+- Loss of MYCN is not amplification.
+- A point mutation changes the sequence, not the copy number.
+
+@W bf492a6086
+E: 11q loss marks non-MYCN-amplified neuroblastoma with a poor prognosis, often in older children, and is used for risk grouping.
+- 11q loss is adverse.
+- It is usually mutually exclusive with MYCN amplification.
+- It is not typical of infant MS disease.
+- Ganglioneuroma lacks such aberrations.
+
+@W 1e25b1cbf5
+E: Somatic ALK mutations occur in about 8–10% of sporadic neuroblastomas, with F1174L and R1275Q hotspots; lorlatinib is being tested against them.
+- 50% overestimates.
+- 1% underestimates.
+- 80% overestimates.
+- ALK mutations do occur in sporadic disease.
+
+@W c67877254b
+E: High-risk neuroblastoma keeps its telomeres through TERT rearrangement, MYCN amplification (which drives TERT) or ATRX loss with alternative lengthening of telomeres; tumours without telomere maintenance tend to regress.
+- BCR–ABL1 is a leukaemia fusion.
+- TP53 mutation is uncommon at diagnosis and becomes commoner at relapse.
+- WT1 loss is a Wilms tumour change.
+- ETV6 fusions occur in leukaemia and infantile fibrosarcoma.
+
+@W d1e42bf610
+E: ATRX alterations occur mainly in older children and adolescents with slowly progressive but chronic neuroblastoma that uses alternative lengthening of telomeres.
+- Infants with MS disease do not have ATRX alterations.
+- ATRX alterations and MYCN amplification are mutually exclusive.
+- Familial neuroblastoma is linked to ALK and PHOX2B.
+- Ganglioneuroma is benign.
+
+@W e5a38842c7
+E: 1p36 deletion is common in MYCN-amplified tumours and carries a poor prognosis.
+- 1p deletion is linked to unfavourable histology.
+- It is not linked to infant age.
+- It goes with diploid rather than hyperdiploid tumours.
+- Thoracic primaries more often have favourable biology.
+
+@W 05ccfeace6
+E: Whole chromosome gains or losses alone, without segmental aberrations, indicate favourable biology and a good prognosis.
+- Numerical changes alone are favourable.
+- They do not indicate MYCN amplification.
+- They do not imply a need for HSCT.
+- 11q loss is a segmental aberration.
+
+@W 59deacbcf4
+E: High TrkA expression goes with favourable neuroblastoma and spontaneous regression, while TrkB with BDNF goes with aggressive tumours.
+- TrkA is a favourable marker.
+- TrkA expression is low in MYCN-amplified tumours.
+- ALK mutation is a separate oncogenic pathway.
+- Bone metastases indicate high-risk disease.
+
+@W be34822874
+E: Hyperdiploid tumours in infants respond well to chemotherapy, while diploid infant tumours respond poorly to cyclophosphamide and doxorubicin.
+- Resistance is a feature of diploid infant tumours.
+- Ploidy is independent of MYCN status.
+- Ploidy does not set the stage.
+- Hyperdiploid infant tumours do not need HSCT.
+
+@W 94e632291d
+E: High serum ferritin, LDH and neuron-specific enolase are adverse in neuroblastoma; ferritin above 120 ng/mL and LDH above 1,500 U/L were used historically.
+- High ferritin, not low, is adverse.
+- High LDH, not low, is adverse.
+- Raised NSE is adverse.
+- AFP is a marker of hepatoblastoma and yolk sac tumour, not neuroblastoma.
+
+@W 0d4259e084
+E: Segmental chromosomal aberration testing is used to stratify non-MYCN-amplified intermediate-risk tumours and stage MS, raising the risk group when SCAs are present.
+- SCA testing does not replace MIBG imaging.
+- Neuroblastoma is diagnosed by histology or by marrow tumour cells with raised catecholamines.
+- Radiotherapy dose is not set by SCA status.
+- MRD is measured by other methods such as RT-qPCR.

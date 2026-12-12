@@ -1,0 +1,104 @@
+@W 50c1097798
+E: In INPC, Schwannian stroma-rich tumours, ganglioneuroblastoma intermixed and ganglioneuroma, are always favourable histology.
+- Undifferentiated neuroblastoma is unfavourable at any age.
+- A high mitosis–karyorrhexis index is unfavourable at any age.
+- Poorly differentiated neuroblastoma is favourable only under 18 months with low or intermediate MKI; at 6 years it is unfavourable.
+- In nodular ganglioneuroblastoma, an undifferentiated nodule makes the tumour unfavourable.
+
+@W 647648a111
+E: A high mitosis–karyorrhexis index (over 4%, or more than 200 per 5,000 cells) makes neuroblastoma unfavourable histology at any age, including infants.
+- High MKI is unfavourable even under 18 months.
+- Differentiation does not offset a high MKI.
+- Ganglioneuroma has no neuroblastic component, so MKI does not apply.
+- It can be classified by age, differentiation and MKI.
+
+@W 7f9e2d02eb
+E: Homer Wright rosettes, neuroblasts arranged around central neuropil, are typical of neuroblastoma and also seen in medulloblastoma.
+- Flexner–Wintersteiner rosettes, around a true lumen, are typical of retinoblastoma.
+- Schiller–Duval bodies, glomeruloid structures, are typical of yolk sac tumour.
+- Call–Exner bodies are typical of ovarian granulosa cell tumour.
+- Verocay bodies, palisaded nuclei, are typical of schwannoma.
+
+@W 791898c7f6
+E: INPC and current risk schemes (INRG) use 18 months as the age cutoff; age acts continuously, but 18 months is the practical threshold.
+- 6 months is not an INPC cutoff, although very young infants with small adrenal masses may be observed.
+- 12 months was the older INSS and COG cutoff, later moved to 18 months.
+- 3 years is not an INPC cutoff.
+- 10 years is not an INPC cutoff, though older children do worse.
+
+@W 1864c3b055
+E: Ganglioneuroma is a benign, fully mature tumour of ganglion cells in Schwannian stroma; it is removed surgically when symptomatic and needs no chemotherapy.
+- It is benign, not a malignant small round blue cell tumour.
+- It is a neural crest tumour, not a variant of the kidney's Wilms tumour.
+- It is the most mature end of the neuroblastic spectrum, not a high-risk variant.
+- It is not a germ cell tumour.
+
+@W 403b752545
+E: Nodular ganglioneuroblastoma is a composite tumour: stroma-rich tissue with grossly visible neuroblastic nodules, and its prognosis depends on the histology of the nodules.
+- It is favourable only when its nodules are favourable.
+- Its nodules are malignant neuroblastoma.
+- Its background is stroma-rich, not stroma-poor.
+- Ganglioneuroma has no neuroblastic nodules.
+
+@W db2c853843
+E: INPC classifies neuroblastoma by age, grade of differentiation and mitosis–karyorrhexis index; for example, poorly differentiated tumours are favourable only under 18 months with low or intermediate MKI.
+- Tumour size is not part of INPC.
+- Primary site is not part of INPC.
+- LDH is a separate prognostic marker, not part of INPC.
+- MYCN status is a separate biological factor used in risk grouping, not part of INPC.
+
+@W 595a213760
+E: Neuroblastoma is supported by PHOX2B (the most specific), synaptophysin, chromogranin, NSE and NB84 in small round blue cells with neuropil.
+- CD99 and FLI1 support Ewing sarcoma.
+- Desmin and myogenin support rhabdomyosarcoma.
+- WT1 supports Wilms tumour and desmoplastic small round cell tumour.
+- CD45 (leucocyte common antigen) supports lymphoma or leukaemia.
+
+@W a2effdf219
+E: Neuropil is the fibrillary eosinophilic tangle of neuritic processes made by neuroblasts; Homer Wright rosettes form around it.
+- Collagen belongs to stroma and fibrosis.
+- Calcification is common in neuroblastoma but is a separate finding.
+- Mucin is not a feature of neuroblastoma.
+- Keratin is an epithelial protein.
+
+@W b6924bb2f0
+E: The mitosis–karyorrhexis index is the number of mitotic and karyorrhectic cells per 5,000 neuroblastic cells: low under 100 (2%), intermediate 100–200 (2–4%) and high over 200 (over 4%).
+- Necrosis is not part of the MKI.
+- Schwannian stroma is used to separate neuroblastoma from ganglioneuroblastoma and ganglioneuroma.
+- Ki-67 is a proliferation stain, not the INPC measure.
+- Calcification is not counted in MKI.
+
+@W c4aaf75609
+E: Undifferentiated neuroblastoma is unfavourable at any age, as is a high mitosis–karyorrhexis index.
+- Intermixed ganglioneuroblastoma is always favourable.
+- Ganglioneuroma is benign.
+- Differentiating neuroblastoma under 5 years with low MKI is favourable.
+- Poorly differentiated neuroblastoma under 18 months with low or intermediate MKI is favourable.
+
+@W 1196f3b1a1
+E: Differentiating neuroblastoma with low MKI is favourable up to 5 years; above 5 years all neuroblastoma is unfavourable histology.
+- 1 year is too young a cutoff.
+- 18 months is the cutoff for poorly differentiated tumours and for intermediate MKI.
+- 10 years is too old; above 5 years all neuroblastoma is unfavourable.
+- 2 years is too young a cutoff.
+
+@W 45c52589c0
+E: Schwannian stroma comes from non-malignant reactive Schwann cells recruited by the tumour, and stroma-rich tumours (ganglioneuroblastoma, ganglioneuroma) are generally favourable.
+- The Schwann cells are reactive, not malignant.
+- Stroma-rich tumours have favourable biology, rarely MYCN amplification.
+- Schwannian stroma is a feature of favourable tumours.
+- Ewing sarcoma has no Schwannian stroma.
+
+@W 8a5a7f7db1
+E: Marrow involvement in neuroblastoma is assessed with bilateral aspirates and trephine biopsies with immunohistochemistry, because disease is patchy; MRD by immunocytology or RT-qPCR remains a research tool.
+- A single aspirate can miss patchy marrow disease.
+- Circulating tumour cells are rarely seen on a blood film.
+- Urine VMA and HVA support the diagnosis but do not show marrow status.
+- CSF cytology is not part of neuroblastoma staging.
+
+@W eed1aea58e
+E: Ewing sarcoma, rhabdomyosarcoma, lymphoma and the blastema of Wilms tumour can all mimic neuroblastoma as small round blue cell tumours; immunohistochemistry and molecular tests separate them.
+- Hepatoblastoma can mimic neuroblastoma, but it is not the only mimic.
+- Ganglioneuroma is mature and is not a small round blue cell tumour.
+- Osteosarcoma is identified by the osteoid it makes.
+- Teratoma contains mature or immature tissues from several germ layers.

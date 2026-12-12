@@ -42,6 +42,8 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | 22_cns.txt | 38 | done |
 | 22b_cns_deep.txt | 35 | done |
 | 22c_cns_principles.txt | 11 | done |
+| 23_nb.txt | 120 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
+- 23_nb, nb-hr: "Adding dinutuximab to induction (ANBL1531 / St Jude)" named the wrong trial; ANBL1531 tested MIBG therapy and ALK inhibitors, while St Jude NB2012 added anti-GD2 antibody to induction. Stem now names St Jude NB2012 only. This question's saved progress resets.
