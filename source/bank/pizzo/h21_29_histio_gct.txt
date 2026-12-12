@@ -13,66 +13,66 @@ Q: In 1994, clonality of LCH was first supported by:
 - Complex karyotypes
 - Clonal TCR rearrangement
 - High mitotic rate
-E: BRAF V600E was discovered later, in 2010.
-W: BRAF was found in 2010.
-W: Karyotypes are usually normal.
-W: TCR rearrangement is T-cell.
-W: Mitotic rate is not clonality.
+E: In 1994, non-random X-chromosome inactivation in LCH lesions from girls first showed the cells were clonal; BRAF V600E was found later, in 2010.
+W: BRAF V600E sequencing came in 2010, sixteen years after clonality was shown by X-inactivation studies in 1994.
+W: LCH cells do not have complex karyotypes; they are genetically simple, driven mostly by single MAPK pathway mutations.
+W: Clonal TCR rearrangement is a T-cell marker; LCH cells are myeloid dendritic cells and were shown clonal by X-inactivation.
+W: LCH lesions do not have a high mitotic rate, and a mitotic rate cannot prove clonality; X-inactivation patterns did.
 Q: In LCH-III high-risk patients, adding methotrexate to vinblastine/prednisone/mercaptopurine:
 * Did not improve response, survival or relapse rates
 - Improved 5-year survival to >95%
 - Reduced relapses to <5%
 - Increased diabetes insipidus
 - Eliminated neurodegeneration
-E: 5-y OS 87% vs 82% and relapse 25% vs 29% — no significant difference; PFS remained <50%.
-W: Survival did not improve.
-W: Relapses were not reduced.
-W: DI did not increase.
-W: Neurodegeneration was not eliminated.
+E: In LCH-III high-risk patients, adding methotrexate to vinblastine/prednisone (with mercaptopurine continuation) did not help: 5-year OS 87% vs 82%, relapse 25% vs 29%, and PFS stayed under 50%.
+W: 5-year survival was 87% vs 82%, not over 95%, and the difference was not significant.
+W: Relapse stayed around 25–29% in both arms, far from under 5%.
+W: The added methotrexate did not change diabetes insipidus rates; DI relates to disease reactivation and craniofacial lesions.
+W: Methotrexate did not prevent neurodegeneration, a late complication tied to BRAF-mutant precursors in the CNS.
 Q: The lung was removed from the "high-risk organ" category in LCH because:
 * Pulmonary involvement with low-risk organs had survival similar to low-risk disease (91% vs 94%)
 - Lung LCH is always fatal
 - Lung disease only occurs in adults
 - HRCT cannot detect it
 - It responds to steroids only
-E: Risk organs now are liver, spleen and bone marrow.
-W: Lung LCH is not always fatal.
-W: It occurs in children.
-W: HRCT detects it.
-W: Steroid response is not the reason.
+E: The lung was dropped as a risk organ because lung involvement with only low-risk organs had survival like low-risk disease (91% vs 94%); risk organs are now liver, spleen and bone marrow.
+W: Lung LCH is not always fatal; survival with lung involvement and low-risk organs was about 91%.
+W: Lung LCH occurs in children too, although isolated pulmonary LCH in smokers is mostly an adult disease.
+W: HRCT detects lung LCH well, showing nodules and cysts; detection was not the reason for the change.
+W: Lung LCH is treated with the same systemic regimens (vinblastine/prednisone); response to steroids alone was not the reason.
 Q: Among neonates with LCH in the Histiocyte Society database, approximately what proportion had multisystem disease?
 * About 60%
 - About 5%
 - About 20%
 - About 90%
 - 100%
-E: 72% of these had risk-organ involvement; apparently skin-limited disease needs full staging.
-W: 5% underestimates.
-W: 20% underestimates.
-W: 90% overestimates.
-W: Not all.
+E: About 60% of neonates with LCH in the Histiocyte Society database had multisystem disease, and 72% of those had risk-organ involvement, so apparently skin-limited disease needs full staging.
+W: About 5% is far too low; most neonates with LCH (about 60%) had multisystem disease.
+W: About 20% underestimates multisystem disease in neonates, which was about 60%.
+W: About 90% is too high; about 40% of neonates had single-system disease, mostly skin.
+W: Not all neonates had multisystem disease; about 40% had single-system (often skin-only) LCH.
 Q: Which MRI finding is characteristic of LCH-associated neurodegeneration?
 * T2 hyperintensity of the dentate nucleus and cerebellar white matter, with cerebellar atrophy
 - Ring-enhancing frontal lesions
 - Pituitary apoplexy
 - Diffuse cortical ribboning
 - Hydrocephalus only
-E: T1 hyperintense basal ganglia lesions also occur.
-W: Ring-enhancing lesions suggest abscess.
-W: Apoplexy is haemorrhage.
-W: Cortical ribboning is CJD/ischaemia.
-W: Hydrocephalus alone is not it.
+E: LCH neurodegeneration shows T2 hyperintensity of the dentate nucleus and cerebellar white matter with cerebellar atrophy, and T1 hyperintense basal ganglia lesions.
+W: Ring-enhancing frontal lesions suggest abscess, toxoplasmosis or tumour, not LCH neurodegeneration.
+W: Pituitary apoplexy is haemorrhage into a pituitary adenoma. LCH affects the pituitary stalk (thickening, loss of the posterior bright spot, diabetes insipidus), not apoplexy.
+W: Diffuse cortical ribboning is a sign of prion disease or hypoxic injury, not LCH neurodegeneration.
+W: Hydrocephalus alone is not the pattern; LCH neurodegeneration targets the dentate nucleus, cerebellar white matter and basal ganglia.
 Q: Which therapy is described for persistent skin-limited LCH?
 * Oral hydroxyurea, methotrexate or thalidomide
 - Cladribine and cytarabine
 - HSCT
 - Whole-body radiotherapy
 - Etoposide and dexamethasone
-E: Skin-limited LCH may regress spontaneously and needs only mild therapy if persistent.
-W: Cladribine/cytarabine is for refractory risk-organ disease.
-W: HSCT is not needed.
-W: Whole-body RT is not used.
-W: Etoposide/dex is HLH.
+E: Skin-limited LCH may regress on its own; if it persists, mild oral therapy such as hydroxyurea, methotrexate or thalidomide is used.
+W: Cladribine and cytarabine are intensive salvage for refractory risk-organ LCH, far too much for skin-limited disease.
+W: HSCT is reserved for refractory high-risk multisystem LCH, not skin-limited disease.
+W: Whole-body radiotherapy is not used in LCH; low-dose local radiotherapy is kept for rare bone lesions threatening vital structures.
+W: Etoposide and dexamethasone are the HLH-94 backbone, not the treatment for skin-limited LCH.
 
 @T h-gct | Extracranial germ cell tumors | Advanced germ cell tumour biology (Pizzo) | hard | Pizzo ch. 29
 R: PGCs appear in the yolk sac by week 4 and migrate via hindgut mesentery to the gonadal ridge by week 5, guided by KIT–KITLG (stem cell factor gradient). KITLG is a strong TGCT GWAS locus; ~40 susceptibility loci; familial TGCT 1.5–2% of adult cases, polygenic. Gonadal dysgenesis 46,XY and 45,X/46,XY: 10–50% GCT risk. Adolescent/adult GCT: 12p overrepresentation universal; i(12p) pathognomonic, cytogenetically visible in 80%; 12p11–p12.1 amplicon (KRAS, CCND2, NANOG, DPPA3); losses of 4, 5, 11, 13, 18, Y; gains 7, 8, 12, X; somatic KIT, KRAS, NRAS mutations. Ovarian immature teratomas: meiotic or mitotic origins; karyotypically abnormal ones recur, normal ones stay disease-free. Malignant ovarian GCT ~75% i(12p). Mediastinal GCT in adolescents: i(12p) and associated haematologic malignancies (e.g., megakaryoblastic). Infant and adolescent GCTs differ in expression and imprinting, though CCLG found 12p gain in >1/3 of children <5.
@@ -88,63 +88,63 @@ Q: Migration of primordial germ cells to the gonadal ridge is guided by:
 - SHH and PTCH1
 - NOTCH and DLL1
 - FGF and FGFR
-E: KITLG is also a major TGCT susceptibility locus.
-W: WNT is not the guide.
-W: SHH is not the guide.
-W: NOTCH is not the guide.
-W: FGF is not the guide.
+E: Primordial germ cells migrate to the gonadal ridge guided by KIT and its ligand KITLG (stem cell factor); KITLG is also a major testicular GCT susceptibility locus.
+W: WNT and FZD signalling shapes gonadal sex determination (WNT4 in ovaries) and many tumours, but it does not guide germ cell migration.
+W: SHH and PTCH1 drive Hedgehog signalling, mutated in Gorlin syndrome and SHH medulloblastoma, not germ cell migration.
+W: NOTCH and DLL1 control cell-fate decisions such as T-cell development and somitogenesis, not germ cell migration.
+W: FGF and FGFR govern limb and skeletal growth (FGFR3 in achondroplasia), not migration of primordial germ cells.
 Q: What is the risk of gonadal GCT in individuals with 45,X/46,XY or 46,XY gonadal dysgenesis?
 * 10–50%
 - <1%
 - 5%
 - 80%
 - 100%
-E: Prophylactic gonadectomy is generally recommended.
-W: <1% underestimates.
-W: 5% underestimates.
-W: 80% overestimates.
-W: Not all.
+E: 45,X/46,XY and 46,XY gonadal dysgenesis carry a 10–50% risk of gonadal GCT (gonadoblastoma, dysgerminoma), so prophylactic gonadectomy is generally advised.
+W: Under 1% is far too low for dysgenetic gonads with Y material, where the risk is 10–50%.
+W: 5% underestimates; the risk is 10–50%. Lower risks apply to androgen insensitivity before puberty.
+W: 80% is too high; the range is 10–50%.
+W: Not every dysgenetic gonad develops a tumour; the risk is 10–50%.
 Q: Which genes lie within the recurrent 12p11–p12.1 amplicon of adolescent/adult GCTs?
 * KRAS, CCND2, NANOG and DPPA3
 - MYCN and ALK
 - MDM2 and CDK4
 - TP53 and RB1
 - KIT and PDGFRA only
-E: Their exact contribution remains unclear.
-W: MYCN/ALK are NB.
-W: MDM2/CDK4 are liposarcoma.
-W: TP53/RB1 are suppressors.
-W: KIT/PDGFRA are on 4q.
+E: The 12p11–p12.1 amplicon of adolescent and adult GCTs contains KRAS, CCND2, NANOG and DPPA3, though their exact roles are unclear.
+W: MYCN and ALK are on 2p and are the key amplified/mutated genes in neuroblastoma, not the 12p GCT amplicon.
+W: MDM2 and CDK4 are on 12q (12q13–15), amplified in well-differentiated and dedifferentiated liposarcoma, not 12p.
+W: TP53 and RB1 are tumour suppressors lost by mutation or deletion; they are not amplified, and germ cell tumours usually keep TP53 wild type.
+W: KIT is mutated in seminoma, and KIT and PDGFRA are mutated in GIST, but neither lies in the 12p amplicon.
 Q: Ovarian immature teratomas with abnormal karyotypes, compared with karyotypically normal ones, tend to:
 * Recur multiple times
 - Remain disease free
 - Always become choriocarcinoma
 - Respond to radiotherapy only
 - Secrete β-hCG
-E: Karyotypically normal immature teratomas have remained disease free.
-W: They do not remain disease-free.
-W: Not always choriocarcinoma.
-W: RT is not used.
-W: They do not secrete hCG typically.
+E: Ovarian immature teratomas with abnormal karyotypes tend to recur many times, while karyotypically normal ones have stayed disease-free.
+W: Remaining disease-free is what happened to karyotypically normal immature teratomas, not the abnormal ones.
+W: Immature teratomas do not routinely turn into choriocarcinoma; their recurrences are usually teratoma or yolk sac elements.
+W: Immature teratomas are treated with surgery and, when needed, platinum chemotherapy, not radiotherapy alone.
+W: β-hCG secretion points to choriocarcinoma or syncytiotrophoblast elements, not to karyotypically abnormal immature teratoma.
 Q: Familial testicular GCT is best explained by:
 * Polygenic inheritance of common GWAS variants
 - A single high-penetrance gene
 - Germline TP53 mutations
 - Mitochondrial inheritance
 - Germline KIT mutations
-E: Large studies found no single high-penetrance gene.
-W: No single high-penetrance gene.
-W: TP53 is not the explanation.
-W: Not mitochondrial.
-W: KIT germline is not the explanation.
+E: Familial testicular GCT is best explained by many common variants (KITLG, SPRY4, BAK1 and others) acting together; large studies found no single high-penetrance gene.
+W: No single high-penetrance gene has been found despite large linkage studies; risk is polygenic.
+W: Germline TP53 mutations cause Li-Fraumeni syndrome (sarcomas, adrenocortical carcinoma, brain tumours), not familial testicular GCT.
+W: Mitochondrial inheritance passes through the mother and causes metabolic disease, not familial testicular GCT.
+W: Germline KIT mutations cause familial GIST and mastocytosis; KIT is somatically mutated in seminoma, not inherited in familial TGCT.
 Q: Mediastinal germ cell tumours in adolescents are associated with:
 * Haematologic malignancies arising from the same clone
 - Neuroblastoma
 - Retinoblastoma
 - Wilms tumour
 - Hepatoblastoma
-E: Malignant mediastinal GCTs carry i(12p) and can be associated with leukaemias (e.g., megakaryoblastic).
-W: NB is not linked.
-W: RB is not linked.
-W: Wilms is not linked.
-W: Hepatoblastoma is not linked.
+E: Malignant mediastinal GCTs in adolescent boys (often with Klinefelter syndrome) carry i(12p) and can be followed by a haematological malignancy, such as megakaryoblastic leukaemia, from the same clone.
+W: Neuroblastoma arises in the posterior mediastinum or adrenal and is not clonally linked to mediastinal GCT.
+W: Retinoblastoma is linked to RB1 mutation, pinealoblastoma (trilateral RB) and later osteosarcoma, not mediastinal GCT.
+W: Wilms tumour is linked to WT1, WAGR and Beckwith-Wiedemann syndrome, not mediastinal GCT.
+W: Hepatoblastoma is linked to Beckwith-Wiedemann, FAP and prematurity, not mediastinal GCT.

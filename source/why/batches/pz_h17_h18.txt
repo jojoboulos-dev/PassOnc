@@ -1,0 +1,118 @@
+@W 00242092ac
+E: CBFA2T3-GLIS2 (from cryptic inv(16)(p13.3q24.3)) is found in infant non-Down megakaryoblastic AML; TARGET found few other lesions, suggesting it can transform alone, and the prognosis is very poor.
+- RUNX1-RUNX1T1 is t(8;21), a core-binding-factor AML of older children with Auer rods and a favourable outcome, not infant megakaryoblastic AML.
+- PML-RARA is t(15;17) acute promyelocytic leukaemia, with coagulopathy and response to ATRA and arsenic, not infant megakaryoblastic AML.
+- DEK-NUP214 is t(6;9) AML of teenagers (median about 13 years), with basophilia and frequent FLT3-ITD, not infant megakaryoblastic AML.
+- BCR-ABL1 is t(9;22), the CML fusion, rare in AML; it is not the cryptic fusion of infant megakaryoblastic AML.
+
+@W cd2eb7eaf7
+E: Paediatric t(6;9) DEK-NUP214 AML has a median age of about 13 years, marrow basophilia and FLT3-ITD in about 70%, and a poor outcome.
+- Infancy with megakaryoblastic morphology describes CBFA2T3-GLIS2 or RBM15-MKL1 AML, not t(6;9), which affects teenagers.
+- t(6;9) carries a poor prognosis, not an excellent one; favourable AML subtypes include t(8;21), inv(16), t(15;17), NPM1 and biallelic CEBPA.
+- t(6;9) does not co-occur with t(15;17); t(15;17) defines APL. The usual partner lesion in t(6;9) is FLT3-ITD.
+- t(6;9) has no Down syndrome link. Down syndrome myeloid leukaemia is megakaryoblastic AML with GATA1 mutation in young children.
+
+@W b8e0472ccd
+E: NPM1 mutations remove the nucleolar localisation signal, so immunohistochemistry shows nucleophosmin aberrantly in the cytoplasm.
+- Loss of nuclear β-catenin is not an AML marker; nuclear β-catenin is used for Wnt-activated tumours such as desmoid tumour and Wnt medulloblastoma.
+- CD3 positivity marks T cells and T-ALL, not NPM1-mutated AML.
+- NPM1-mutated AML is usually MPO-positive; absent MPO does not identify it.
+- Nuclear PAX5 is a B-cell marker, seen in B-ALL and t(8;21) AML, not the way to identify NPM1 mutation.
+
+@W bb2b8a8d0a
+E: Paediatric CEBPA-mutated AML is usually biallelic, with an N-terminal and a bZIP mutation on different alleles; biallelic or bZIP cases are favourable, and germline cases often show Auer rods and CD7.
+- Monoallelic CEBPA mutation without bZIP involvement lacks the favourable effect, but the usual paediatric pattern is biallelic and favourable, not adverse.
+- CEBPA mutations are not tied to t(8;21); they usually occur in normal-karyotype AML. t(8;21) is RUNX1-RUNX1T1.
+- CEBPA-mutated AML is rare in infants and is seen mainly in older children and adolescents; infant AML is enriched for KMT2A and megakaryoblastic fusions.
+- Monosomy 7 is linked to GATA2 and SAMD9/SAMD9L predisposition and a poor outlook, not to CEBPA mutation.
+
+@W e36c6494b8
+E: MonoMAC syndrome comes from germline GATA2 mutations: monocytopenia, B and NK lymphopenia, pulmonary alveolar proteinosis and mycobacterial infections before MDS/AML.
+- Germline RUNX1 mutations cause familial platelet disorder with predisposition to AML (FPD/AML), not MonoMAC.
+- Germline CEBPA mutations cause familial AML, usually with a favourable course, not the MonoMAC immunodeficiency.
+- Germline SAMD9L mutations cause familial MDS with monosomy 7 (ataxia-pancytopenia syndrome), not MonoMAC.
+- Germline DDX41 mutations predispose to late-onset adult MDS/AML, not to MonoMAC in young people.
+
+@W fc90fa5010
+E: Germline SAMD9 and SAMD9L variants cause familial MDS with monosomy 7; some patients lose the mutant chromosome and revert spontaneously.
+- NPM1 mutations are somatic, in favourable normal-karyotype AML, not germline monosomy 7 predisposition.
+- FLT3 mutations (ITD and TKD) are somatic AML lesions that raise relapse risk, not a familial monosomy 7 cause.
+- WT1 mutations are somatic in AML (often with FLT3-ITD) and germline in Wilms tumour syndromes (WAGR, Denys-Drash), not in familial monosomy 7.
+- KIT mutations are somatic lesions in core-binding-factor AML and mastocytosis, not a familial monosomy 7 cause.
+
+@W edf4d76188
+E: In acquired uniparental disomy, recombination copies the mutant chromosome arm, so the cell carries two copies of a mutant allele such as FLT3-ITD or CEBPA, raising its dose.
+- Copy-neutral LOH can make a TP53 mutation homozygous, but it does not always remove both TP53 alleles; it duplicates whatever allele is on that arm.
+- Gene fusions come from translocations or inversions, not from uniparental disomy, which keeps copy number unchanged.
+- Trisomy adds a whole chromosome; uniparental disomy keeps two copies (copy-neutral) and only changes which parent they came from.
+- Chromothripsis is the shattering and random rejoining of a chromosome (as in iAMP21), not copy-neutral LOH.
+
+@W c67cafa02a
+E: In WHO 2017, pure erythroid leukaemia needs at least 80% erythroid marrow cells with at least 30% proerythroblasts; the old M6a is now classed as MDS.
+- At least 50% erythroid cells with at least 20% myeloblasts was the old M6a erythroleukaemia, now reclassified by WHO 2017.
+- An unspecified erythroid excess is not enough; the threshold is at least 80% erythroid cells with at least 30% proerythroblasts.
+- Erythroid blasts in pure erythroid leukaemia are usually glycophorin-positive (also E-cadherin and CD71); glycophorin negativity is not a criterion.
+- t(1;22) RBM15-MKL1 defines infant megakaryoblastic AML, not pure erythroid leukaemia.
+
+@W 5ccf7cc59e
+E: Pizzo puts KMT2A (11q23) rearrangement at about 18% of paediatric AML, mostly under 2 years.
+- 2% is far too low for KMT2A in paediatric AML (about 18%); it is nearer the frequency of rare fusions such as t(6;9).
+- 50% overstates KMT2A in paediatric AML overall (about 18%), although it is present in about half of infant AML.
+- 75% is not right for paediatric AML (about 18%); it is close to the KMT2A rate in infant ALL.
+- 35% is too high for paediatric AML overall; the figure is about 18%.
+
+@W d0a286d940
+E: NUP98-NSD1 joins NUP98 to the histone methyltransferase NSD1; it is paediatric-enriched, often has FLT3-ITD and is poor-risk, as is NUP98-KDM5A.
+- NUP214-DEK (DEK-NUP214, t(6;9)) involves NUP214, not NUP98, and its partner DEK is a chromatin protein, not a histone methyltransferase.
+- RUNX1-MECOM is a t(3;21) fusion seen in therapy-related or blast-phase disease, not a NUP98 fusion.
+- KAT6A-CREBBP (t(8;16)) joins two histone acetyltransferases; it is seen in infant AML with erythrophagocytosis, not a NUP98 fusion.
+- FUS-ERG (t(16;21)) is a poor-risk paediatric AML fusion, but it does not involve NUP98.
+
+@W a2205802fe
+E: 9p24.1 amplification in classical HL raises JAK2 and PD-L1/PD-L2, explaining the ineffective immune infiltrate and the strong response to PD-1 inhibitors.
+- 2p16 gains (REL) are found in classical HL, but they drive NF-κB signalling, not JAK2 and PD-L1/PD-L2.
+- 8q24 is the MYC locus, translocated in Burkitt lymphoma, not the PD-L1/PD-L2 locus.
+- 18q21 is the BCL2 and MALT1 region, involved in follicular and MALT lymphoma, not in PD-L1 amplification.
+- 11q23 is the KMT2A locus in acute leukaemia, and an 11q gain/loss defines a Burkitt-like lymphoma, not PD-L1 overexpression.
+
+@W 710d6e36f7
+E: Deauville 3 is uptake above mediastinal blood pool but not above liver; 1 is none, 2 at or below mediastinum, 4 moderately above liver, 5 markedly above liver or new lesions.
+- Deauville 1 is no uptake at all.
+- Deauville 2 is uptake at or below the mediastinal blood pool, not above it.
+- Deauville 4 is uptake moderately above liver, not at or below liver.
+- Deauville 5 is uptake markedly above liver or new lesions.
+
+@W 3ff0ae4c5f
+E: TARC (CCL17) is made by Hodgkin Reed-Sternberg cells, tracks disease bulk and falls with response, but it has not replaced FDG-PET.
+- IL-6 is raised in HL with B symptoms and anaemia, but it is not the chemokine used to track bulk and response.
+- CXCL13 is a B-cell chemokine linked to follicular structures and CNS lymphoma, not the HL response marker.
+- Soluble IL-2 receptor can be raised in HL, but it is best known as an HLH marker; TARC is the HL-specific chemokine.
+- CCL2 (MCP-1) attracts monocytes and is not the marker that tracks HL bulk and response.
+
+@W 3b4c15177b
+E: In NLPHL, the LP cells keep the B-cell programme (CD20, CD79a, PAX5, Oct-2, BOB.1) and show ongoing intraclonal IgV diversification.
+- Crippling IgV mutations that stop functional immunoglobulin are a feature of classical HL Reed-Sternberg cells, not NLPHL.
+- LP cells are B-cell derived (germinal centre B cells), not T-cell derived.
+- LP cells are CD20-positive; lack of CD20 (with CD15 and CD30 positivity) is the classical HL pattern.
+- LP cells are usually EBV-negative; EBV is found in a share of classical HL, notably mixed cellularity.
+
+@W 2ae93eb839
+E: Grey-zone lymphoma has features between classical HL and DLBCL (usually primary mediastinal B-cell lymphoma) and often needs review by several pathologists.
+- ALCL is a CD30-positive T-cell lymphoma, usually ALK-positive in children; it can mimic HL but is not the HL/DLBCL overlap entity.
+- Burkitt lymphoma is a MYC-driven germinal-centre B-cell lymphoma with a starry-sky pattern, not an HL/DLBCL overlap.
+- T-lymphoblastic lymphoma is a precursor T-cell neoplasm, typically with a mediastinal mass, not an HL/DLBCL overlap.
+- Paediatric-type follicular lymphoma is a localised, BCL2-negative indolent lymphoma, not the grey-zone overlap.
+
+@W b7005a33fd
+E: Burkitt mapped endemic Burkitt lymphoma to a belt with rainfall over 20 inches a year and coolest-month temperatures over 60°F, matching malaria-endemic areas.
+- High altitude and cold climate were the opposite of the lymphoma belt; cooler highland areas had less Burkitt lymphoma.
+- Desert climates lacked the rainfall needed; the belt required over 20 inches of rain a year.
+- Industrial pollution played no part; the pattern pointed to malaria (and EBV) in warm, wet areas.
+- HIV-associated Burkitt lymphoma is a separate form; the endemic belt Burkitt described tracked malaria, not HIV.
+
+@W 6a8cf0e155
+E: In COG ALCL studies, bone marrow involvement and small-cell or lymphohistiocytic histology were confirmed as poor prognostic features.
+- Visceral, skin and mediastinal involvement were the European high-risk criteria, and COG data did not confirm them.
+- ALK negativity alone was not the factor confirmed in COG paediatric ALCL, where almost all cases are ALK-positive.
+- Age under 5 was not confirmed as a poor prognostic feature in COG ALCL studies.
+- Female sex has no confirmed prognostic effect in paediatric ALCL.

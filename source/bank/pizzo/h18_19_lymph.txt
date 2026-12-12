@@ -13,55 +13,55 @@ Q: Amplification of which locus in classical HL drives JAK2 and PD-L1/PD-L2 over
 - 8q24
 - 18q21
 - 11q23
-E: This explains the ineffective immune infiltrate and the high efficacy of PD-1 inhibitors.
-W: 2p16 carries REL.
-W: 8q24 carries MYC.
-W: 18q21 carries BCL2.
-W: 11q23 carries KMT2A.
+E: 9p24.1 amplification in classical HL raises JAK2 and PD-L1/PD-L2, explaining the ineffective immune infiltrate and the strong response to PD-1 inhibitors.
+W: 2p16 gains (REL) are found in classical HL, but they drive NF-κB signalling, not JAK2 and PD-L1/PD-L2.
+W: 8q24 is the MYC locus, translocated in Burkitt lymphoma, not the PD-L1/PD-L2 locus.
+W: 18q21 is the BCL2 and MALT1 region, involved in follicular and MALT lymphoma, not in PD-L1 amplification.
+W: 11q23 is the KMT2A locus in acute leukaemia, and an 11q gain/loss defines a Burkitt-like lymphoma, not PD-L1 overexpression.
 Q: On the Deauville scale, uptake greater than mediastinal blood pool but less than or equal to liver scores:
 * 3
 - 1
 - 2
 - 4
 - 5
-E: 1 none; 2 ≤ mediastinum; 3 > mediastinum ≤ liver; 4 moderately > liver; 5 markedly > liver or new lesions.
-W: 1 is no uptake.
-W: 2 is ≤ mediastinum.
-W: 4 is moderately > liver.
-W: 5 is markedly > liver.
+E: Deauville 3 is uptake above mediastinal blood pool but not above liver; 1 is none, 2 at or below mediastinum, 4 moderately above liver, 5 markedly above liver or new lesions.
+W: Deauville 1 is no uptake at all.
+W: Deauville 2 is uptake at or below the mediastinal blood pool, not above it.
+W: Deauville 4 is uptake moderately above liver, not at or below liver.
+W: Deauville 5 is uptake markedly above liver or new lesions.
 Q: Which serum chemokine correlates with HL disease bulk and declines with response?
 * TARC (CCL17)
 - IL-6
 - CXCL13
 - Soluble IL-2 receptor only
 - CCL2
-E: TARC is produced by HRS cells; it has not yet replaced FDG-PET.
-W: IL-6 is non-specific.
-W: CXCL13 is not the marker.
-W: sIL-2R alone is not the cited marker.
-W: CCL2 is not the marker.
+E: TARC (CCL17) is made by Hodgkin Reed-Sternberg cells, tracks disease bulk and falls with response, but it has not replaced FDG-PET.
+W: IL-6 is raised in HL with B symptoms and anaemia, but it is not the chemokine used to track bulk and response.
+W: CXCL13 is a B-cell chemokine linked to follicular structures and CNS lymphoma, not the HL response marker.
+W: Soluble IL-2 receptor can be raised in HL, but it is best known as an HLH marker; TARC is the HL-specific chemokine.
+W: CCL2 (MCP-1) attracts monocytes and is not the marker that tracks HL bulk and response.
 Q: Unlike cHL, the neoplastic cells of NLPHL:
 * Retain the B-cell programme with intraclonal IgV diversification
 - Have crippling IgV mutations
 - Are T-cell derived
 - Lack CD20
 - Are always EBV-positive
-E: LP cells express CD20, CD79a, PAX5, Oct-2 and BOB.1.
-W: Crippling mutations are cHL.
-W: They are B-cell.
-W: They express CD20.
-W: They are usually EBV-negative.
+E: In NLPHL, the LP cells keep the B-cell programme (CD20, CD79a, PAX5, Oct-2, BOB.1) and show ongoing intraclonal IgV diversification.
+W: Crippling IgV mutations that stop functional immunoglobulin are a feature of classical HL Reed-Sternberg cells, not NLPHL.
+W: LP cells are B-cell derived (germinal centre B cells), not T-cell derived.
+W: LP cells are CD20-positive; lack of CD20 (with CD15 and CD30 positivity) is the classical HL pattern.
+W: LP cells are usually EBV-negative; EBV is found in a share of classical HL, notably mixed cellularity.
 Q: Which entity overlaps morphologically and immunophenotypically between classical HL and DLBCL?
 * Grey-zone lymphoma
 - ALCL
 - Burkitt lymphoma
 - T-lymphoblastic lymphoma
 - Paediatric follicular lymphoma
-E: Grey-zone lymphomas often require multiple pathologist review.
-W: ALCL is T-cell.
-W: Burkitt is distinct.
-W: T-LBL is distinct.
-W: PTFL is distinct.
+E: Grey-zone lymphoma has features between classical HL and DLBCL (usually primary mediastinal B-cell lymphoma) and often needs review by several pathologists.
+W: ALCL is a CD30-positive T-cell lymphoma, usually ALK-positive in children; it can mimic HL but is not the HL/DLBCL overlap entity.
+W: Burkitt lymphoma is a MYC-driven germinal-centre B-cell lymphoma with a starry-sky pattern, not an HL/DLBCL overlap.
+W: T-lymphoblastic lymphoma is a precursor T-cell neoplasm, typically with a mediastinal mass, not an HL/DLBCL overlap.
+W: Paediatric-type follicular lymphoma is a localised, BCL2-negative indolent lymphoma, not the grey-zone overlap.
 
 @T h-nhl | Non-Hodgkin lymphoma | Advanced paediatric NHL biology and EBV latency (Pizzo) | hard | Pizzo ch. 19
 R: Immunodeficiency raises NHL incidence >100-fold. Burkitt ~40% of paediatric NHL. Burkitt (Denis Burkitt) mapped endemic BL to rainfall >20 inches and coolest-month temperature >60°F — malaria belt; Epstein isolated the virus (first human tumour virus). EBV latency: type IV (healthy memory B cells, EBERs only); type III (all 9 latent proteins — LCLs, PTLD); type II (EBNA-1, LMP-1, LMP-2A/B, EBERs — HL RS cells, NPC, T/NK lymphoma); type I (EBNA-1 + EBERs — Burkitt). EBNA-2 and LMP-1 essential for immortalisation. EBV+ BL only 10–20% in Western BL; EBV+ BL shows AICDA/somatic hypermutation and DNA-repair signatures, EBV− BL more driver mutations (TCF3/ID3, CCND3) — EBV status predicts signature better than geography. COG ALCL: only marrow involvement and histologic variants (small cell/lymphohistiocytic) were prognostic (European visceral/skin/mediastinal criteria not confirmed). Rasburicase avoids need for urinary alkalinisation. t(14;18) excludes paediatric-type FL.
@@ -100,11 +100,11 @@ Q: Denis Burkitt linked endemic Burkitt lymphoma to regions with:
 - Desert climates
 - Industrial pollution
 - High HIV prevalence only
-E: Rainfall >20 inches and coolest-month temperature >60°F defined the lymphoma belt.
-W: High altitude was protective.
-W: Deserts were spared.
-W: Pollution is not the link.
-W: HIV is not the original link.
+E: Burkitt mapped endemic Burkitt lymphoma to a belt with rainfall over 20 inches a year and coolest-month temperatures over 60°F, matching malaria-endemic areas.
+W: High altitude and cold climate were the opposite of the lymphoma belt; cooler highland areas had less Burkitt lymphoma.
+W: Desert climates lacked the rainfall needed; the belt required over 20 inches of rain a year.
+W: Industrial pollution played no part; the pattern pointed to malaria (and EBV) in warm, wet areas.
+W: HIV-associated Burkitt lymphoma is a separate form; the endemic belt Burkitt described tracked malaria, not HIV.
 Q: Genomic studies show EBV-positive Burkitt lymphoma has a mutational signature dominated by:
 * AICDA activity/aberrant somatic hypermutation and DNA-repair defects
 - More TCF3/ID3 driver mutations
@@ -122,11 +122,11 @@ Q: In COG ALCL studies, which factors were confirmed as poor prognostic features
 - ALK negativity only
 - Age under 5
 - Female sex
-E: The European high-risk criteria were not confirmed in COG data.
-W: These were not confirmed as poor.
-W: ALK negativity alone is not it.
-W: Age is not it.
-W: Sex is not it.
+E: In COG ALCL studies, bone marrow involvement and small-cell or lymphohistiocytic histology were confirmed as poor prognostic features.
+W: Visceral, skin and mediastinal involvement were the European high-risk criteria, and COG data did not confirm them.
+W: ALK negativity alone was not the factor confirmed in COG paediatric ALCL, where almost all cases are ALK-positive.
+W: Age under 5 was not confirmed as a poor prognostic feature in COG ALCL studies.
+W: Female sex has no confirmed prognostic effect in paediatric ALCL.
 Q: Which two EBV latent proteins are considered essential for B-cell immortalisation?
 * EBNA-2 and LMP-1
 - EBNA-1 and LMP-2B

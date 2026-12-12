@@ -13,121 +13,121 @@ Q: Pizzo cites what proportion of newborns carrying preleukaemic translocations 
 - 1 in 100,000
 - 1 in a million
 - None
-E: Preleukaemic clones are far more frequent than leukaemia, indicating that additional hits are needed.
-W: 1 in 10 overestimates.
-W: 1 in 100,000 underestimates.
-W: 1 in a million underestimates.
-W: They do exist.
+E: Preleukaemic clones (t(12;21), t(4;11), hyperdiploidy, clonal V(D)J) are found in about 1 in 100 to 1 in 1000 newborns, far more often than leukaemia, so further hits are needed.
+W: 1 in 10 is far too high; carriers are about 1 in 100 to 1 in 1000. Of carriers, only about 1% ever develop ALL.
+W: 1 in 100,000 is too low for preleukaemic clones. It is closer to the order of the yearly incidence of childhood ALL itself (about 3–4 per 100,000).
+W: 1 in a million is far too low; Guthrie-card and cord-blood studies find these clones in about 1 in 100 to 1 in 1000 newborns.
+W: Preleukaemic clones are real: t(12;21) and other lesions are found on Guthrie cards and cord blood at 10⁻² to 10⁻⁴ cell frequency.
 Q: A constitutional Robertsonian translocation between chromosomes 15 and 21 strongly predisposes to:
 * B-ALL with iAMP21
 - T-ALL with NOTCH1 mutation
 - Infant KMT2A-rearranged ALL
 - Down syndrome myeloid leukaemia
 - Ph+ ALL
-E: rob(15;21)c carriers have a very high risk of iAMP21 B-ALL.
-W: T-ALL is not linked.
-W: Infant KMT2A is not linked.
-W: ML-DS needs trisomy 21.
-W: Ph+ ALL is not linked.
+E: Carriers of the constitutional rob(15;21)c have a very high (about 2,700-fold) risk of iAMP21 B-ALL, which arises from chromothripsis of the abnormal chromosome.
+W: T-ALL with NOTCH1 mutation is not linked to rob(15;21). NOTCH1 activating mutations are found in about 60% of sporadic T-ALL.
+W: Infant KMT2A-rearranged ALL is not linked to rob(15;21). It arises in utero, often after topoisomerase II-type exposures, and carries a poor prognosis.
+W: Down syndrome myeloid leukaemia needs constitutional trisomy 21 plus GATA1 mutation, not a 15;21 Robertsonian translocation.
+W: Ph+ ALL is not linked to rob(15;21). It is t(9;22) BCR-ABL1, may arise in a more primitive cell, and IKZF1 deletion worsens its outcome.
 Q: In low-hypodiploid ALL, TP53 mutations are found in what proportion of cases?
 * About 91%
 - About 10%
 - About 30%
 - About 50%
 - 100% germline
-E: Nearly half of these are germline, so germline testing and family counselling are needed.
-W: 10% underestimates.
-W: 30% underestimates.
-W: 50% underestimates.
-W: About half are germline, not all.
+E: Pizzo reports TP53 mutations in about 91% of low-hypodiploid (32–39 chromosome) ALL, and about half are germline (Li-Fraumeni), so germline testing and family counselling are needed.
+W: About 10% is far too low for low-hypodiploid ALL, where TP53 mutation is almost universal (about 91%).
+W: About 30% is too low; TP53 is mutated in about 91% of low-hypodiploid cases.
+W: About 50% is roughly the share of these TP53 mutations that are germline, not the share of cases that carry a mutation (about 91%).
+W: Only about half of the TP53 mutations are germline; the rest are somatic. All patients still need germline testing.
 Q: B-ALL with t(5;14)(q31;q32) IL3-IGH typically presents with:
 * Prominent reactive hypereosinophilia and a low marrow blast percentage
 - Hypercalcaemia and DIC
 - Massive splenomegaly in infants
 - Mediastinal mass
 - Hyperdiploidy
-E: The IGH enhancer drives IL-3; detecting the translocation suffices for diagnosis despite few blasts.
-W: Hypercalcaemia/DIC is not typical.
-W: Infant splenomegaly is not typical.
-W: Mediastinal mass is T-ALL.
-W: Hyperdiploidy is a different subtype.
+E: In t(5;14) the IGH enhancer drives IL3, causing reactive hypereosinophilia with few marrow blasts; finding the translocation is enough for an ALL diagnosis despite the low blast count.
+W: Hypercalcaemia and DIC are not the t(5;14) picture. Hypercalcaemia with DIC is the classic presentation of TCF3-HLF t(17;19) ALL, which has a dismal prognosis.
+W: Massive splenomegaly in infants is not the t(5;14) picture. Infant ALL with high counts and organomegaly is typically KMT2A-rearranged.
+W: A mediastinal mass is a T-ALL feature (thymic origin), not a feature of B-ALL with IL3-IGH.
+W: Hyperdiploidy (51–67 chromosomes) is a separate favourable B-ALL subtype with high blast counts, not the eosinophilia-led t(5;14) presentation.
 Q: Which B-ALL subtype is defined by HDAC9 activation, low CD10/high CD38, older age and an unfavourable prognosis?
 * MEF2D-rearranged
 - DUX4-rearranged
 - ZNF384-rearranged
 - ETV6-RUNX1
 - High hyperdiploid
-E: MEF2D fusions increase transcriptional activity; DUX4 is favourable; ZNF384 is partner-dependent.
-W: DUX4 is favourable.
-W: ZNF384 is intermediate.
-W: ETV6-RUNX1 is favourable.
-W: Hyperdiploid is favourable.
+E: MEF2D fusions activate HDAC9, give CD10-low/CD38-high blasts in older children and adolescents, and carry an unfavourable prognosis.
+W: DUX4-rearranged ALL is favourable, not unfavourable. It deregulates ERG (deletion or dominant-negative isoform) and often shows CD2 expression.
+W: ZNF384-rearranged ALL has a stem-cell profile with CD10-low blasts and aberrant CD13/CD33, and its prognosis depends on the partner gene, not HDAC9.
+W: ETV6-RUNX1 (t(12;21)) is a favourable CD10-positive subtype of children aged 1–10, not the older CD10-low HDAC9 group.
+W: High hyperdiploidy is a favourable subtype of young children with CD10-positive blasts, not linked to HDAC9.
 Q: DUX4-rearranged B-ALL is characterised by deregulation of which gene?
 * ERG (deletion or dominant-negative isoform)
 - PAX5
 - IKZF1 only
 - CRLF2
 - MYC
-E: DUX4 overexpression causes loss of ERG function; prognosis is favourable.
-W: PAX5 is not the target.
-W: IKZF1 deletions co-occur but are not the defining target.
-W: CRLF2 is Ph-like.
-W: MYC is Burkitt.
+E: DUX4 rearrangement causes loss of ERG function, through ERG deletion or a dominant-negative ERG isoform; prognosis is favourable, even with co-existing IKZF1 deletion.
+W: PAX5 is not the DUX4 target. PAX5 alterations define their own subtypes (PAX5alt and PAX5 P80R), and germline PAX5 variants predispose to B-ALL.
+W: IKZF1 deletions can co-occur in DUX4 ALL, but they are not the defining lesion, and ERG deletion cancels their adverse effect there.
+W: CRLF2 overexpression defines about half of Ph-like ALL and about half of Down syndrome ALL, not DUX4 ALL.
+W: MYC deregulation is the hallmark of Burkitt lymphoma/leukaemia (t(8;14)), not DUX4-rearranged ALL.
 Q: In the X-SCID gene therapy trial, T-ALL developed because the retroviral vector integrated near:
 * LMO2
 - TAL1
 - NOTCH1
 - MYC
 - TLX1
-E: Insertional activation of LMO2 caused T-ALL in 2 of 10 patients.
-W: TAL1 is not the integration site.
-W: NOTCH1 is not.
-W: MYC is not.
-W: TLX1 is not.
+E: In the X-SCID gene therapy trial, retroviral insertion activated LMO2 and caused T-ALL in 2 of 10 patients.
+W: TAL1 was not the integration site in the X-SCID trial. TAL1 is activated in sporadic T-ALL by SIL-TAL1 deletion or t(1;14).
+W: NOTCH1 was not the integration site. NOTCH1 is mutated in about 60% of sporadic T-ALL.
+W: MYC was not the integration site in the X-SCID trial. MYC is the driver of Burkitt lymphoma and a NOTCH1 target in T-ALL.
+W: TLX1 was not the integration site. TLX1 (HOX11) is activated by t(10;14) in cortical T-ALL, which has a good outlook.
 Q: Deletion of which locus occurs in over 70% of T-ALL?
 * CDKN2A (9p21)
 - IKZF1
 - PAX5
 - RB1
 - ETV6
-E: CDKN2A deletion is the commonest T-ALL lesion; NOTCH1 activation occurs in ~60%.
-W: IKZF1 is B-ALL.
-W: PAX5 is B-ALL.
-W: RB1 is retinoblastoma.
-W: ETV6 is B-ALL.
+E: CDKN2A (9p21) deletion is found in over 70% of T-ALL, the commonest lesion; NOTCH1 activation occurs in about 60%.
+W: IKZF1 deletion is a B-ALL lesion (Ph+ and Ph-like ALL) linked to poor outcome, not a lesion in over 70% of T-ALL.
+W: PAX5 alterations are B-lineage lesions (about a third of B-ALL), not the common T-ALL deletion.
+W: RB1 loss is the defining lesion of retinoblastoma, not a lesion found in most T-ALL.
+W: ETV6 is involved in ETV6-RUNX1 B-ALL and in germline thrombocytopenia with B-ALL risk, not in over 70% of T-ALL.
 Q: Which hypodiploid ALL subgroup has a relatively good prognosis, often with dicentric 9p or 12p?
 * 45 chromosomes
 - Near haploid (24–31)
 - Low hypodiploid (32–39)
 - High hypodiploid (40–43)
 - 44 chromosomes with TP53 mutation
-E: Pizzo notes EFS falls with lower modal number; 45-chromosome cases do relatively well.
-W: Near haploid is poor.
-W: Low hypodiploid is poor.
-W: High hypodiploid is intermediate-poor.
-W: TP53-mutant 44 is not favourable.
+E: Hypodiploid ALL does worse as the chromosome number falls; 45-chromosome cases, often with dicentric 9p or 12p, do relatively well.
+W: Near-haploid ALL (24–31 chromosomes) has a poor outcome (EFS about 45%) and RAS/receptor tyrosine kinase lesions, not a good prognosis.
+W: Low-hypodiploid ALL (32–39 chromosomes) has a poor outcome and TP53 mutations in about 91%, half germline.
+W: 40–43 chromosomes gives an EFS of only about 57–58% in Pizzo, so it is not the relatively good group.
+W: 44 chromosomes gives an EFS of about 74%, below the 45-chromosome group, and TP53 mutation would make it worse, not better.
 Q: Relapses of ETV6-RUNX1 ALL are characteristically:
 * Late, chemosensitive and often salvageable, possibly from a second hit in the preleukaemic clone
 - Early and chemoresistant
 - Always CNS-isolated
 - Associated with TP53 mutations
 - Never seen
-E: About 10% of relapses come from this favourable group.
-W: They are late, not early.
-W: Not always CNS.
-W: Not TP53-linked.
-W: They do occur.
+E: ETV6-RUNX1 relapses are characteristically late and chemosensitive, possibly from a second hit in the persisting preleukaemic clone; about 10% of all relapses come from this favourable group.
+W: Early, chemoresistant relapse is typical of high-risk groups such as KMT2A or hypodiploid ALL, not ETV6-RUNX1, whose relapses come late and respond.
+W: ETV6-RUNX1 relapses are not always CNS-isolated; they are usually marrow relapses, late and salvageable.
+W: TP53 mutations go with low-hypodiploid ALL and with relapse clones generally, not specifically with ETV6-RUNX1 relapses.
+W: ETV6-RUNX1 relapses do occur; because the subtype is so common, it supplies about 10% of all relapses.
 Q: Comparing diagnostic and relapse ALL clones, Pizzo notes that relapse clones often:
 * Arise from a shared ancestral clone and may be detectable at low level at diagnosis
 - Are identical to the dominant diagnostic clone in all cases
 - Are unrelated new leukaemias
 - Always lose all diagnostic lesions
 - Are always myeloid
-E: Clonal evolution is common; late relapses show more divergent expression profiles.
-W: Not identical in all.
-W: Not unrelated.
-W: They retain lesions.
-W: They are not myeloid.
+E: Relapse clones often come from a shared ancestral clone that may already be present at low level at diagnosis, then gain relapse lesions such as NT5C2, CREBBP or TP53.
+W: Relapse clones are not identical to the dominant diagnostic clone in all cases; most show clonal evolution with new and lost lesions.
+W: Relapses are not unrelated new leukaemias; they share founding lesions (such as the same IG/TCR rearrangement) with the diagnostic clone.
+W: Relapse clones usually keep the founding lesions of the diagnostic clone while gaining new ones.
+W: Lineage switch to AML can happen (notably in KMT2A ALL), but relapse is usually lymphoid, not always myeloid.
 
 @T h-all-tox | Acute lymphoblastic leukemia | Asparaginase, methotrexate and ALL pharmacology (Pizzo) | hard | Pizzo ch. 16
 R: Asparagine depletion triggers apoptosis because lymphoblasts lack asparagine synthesis. PEG-asparaginase gives sustained activity, is less immunogenic and can be given IV. Hypersensitivity: IgE anaphylaxis or "silent inactivation" (IgG neutralising antibodies) — increases relapse risk, also raising asparagine and protein synthesis that clears dexamethasone. Serum asparaginase activity (SAA) trough ≥0.1 IU/mL indicates adequate depletion; switch to Erwinia asparaginase if inactivated. Toxicities more common >10 y: thrombosis (continue with LMWH), pancreatitis (~7%, 40–60% recurrence on rechallenge), hepatotoxicity. IT MTX neurotoxicity: acute (12–24 h, chemical arachnoiditis), subacute (7–14 days: stroke-like encephalopathy, hemiparesis, seizures — most tolerate rechallenge), chronic leukoencephalopathy with calcifications. Germline polymorphisms associate with MRD, CNS relapse, neuropathy (CEP72), osteonecrosis.
@@ -144,63 +144,63 @@ Q: "Silent inactivation" of asparaginase refers to:
 - Drug precipitation in the line
 - Hepatic metabolism by CYP3A4
 - Renal clearance in nephrotic patients
-E: Silent inactivation lowers drug exposure and increases relapse risk; detect by serum asparaginase activity.
-W: IgE causes clinical allergy.
-W: Precipitation is not the mechanism.
-W: CYP3A4 does not clear asparaginase.
-W: Renal clearance is not the mechanism.
+E: Silent inactivation is clearance of asparaginase by neutralising (mostly IgG) antibodies with no clinical allergy; it lowers drug exposure, raises relapse risk, and is found by measuring serum asparaginase activity.
+W: IgE-mediated anaphylaxis is clinical hypersensitivity, which is obvious at the bedside; silent inactivation by definition has no clinical reaction.
+W: Drug precipitation in the line is not how asparaginase activity is lost; the loss is antibody-mediated clearance.
+W: Asparaginase is a protein and is not cleared by CYP3A4. CYP3A4 matters for vincristine, dexamethasone and azole interactions.
+W: Renal clearance in nephrotic patients does not explain silent inactivation; the drug is cleared by neutralising antibodies and the reticuloendothelial system.
 Q: Which serum asparaginase activity trough is typically considered adequate?
 * ≥0.1 IU/mL
 - ≥0.01 IU/mL
 - ≥1 IU/mL
 - ≥10 IU/mL
 - Undetectable
-E: SAA monitoring identifies neutralising antibodies and guides switching to Erwinia asparaginase.
-W: 0.01 is too low.
-W: 1 is higher than needed.
-W: 10 is unrealistic.
-W: Undetectable is inactivation.
+E: A serum asparaginase activity trough of 0.1 IU/mL or more is taken as adequate; lower levels point to neutralising antibodies and a switch to Erwinia asparaginase.
+W: 0.01 IU/mL is ten times below the accepted threshold of 0.1 IU/mL and suggests inactivation.
+W: 1 IU/mL is above what is needed; 0.1 IU/mL already gives full asparagine depletion.
+W: 10 IU/mL is not a realistic trough target; the adequate threshold is 0.1 IU/mL.
+W: Undetectable activity means silent inactivation, the very situation that monitoring is meant to find.
 Q: Beyond reduced asparagine depletion, silent inactivation may promote relapse because rising asparagine:
 * Increases synthesis of proteins that clear other drugs such as dexamethasone
 - Directly stimulates blast proliferation via MYC
 - Blocks methotrexate uptake
 - Inhibits vincristine binding
 - Causes CNS relapse by breaking the blood–brain barrier
-E: Pizzo describes enhanced clearance of other chemotherapeutics, particularly dexamethasone.
-W: MYC is not the mechanism.
-W: MTX uptake is not affected.
-W: Vincristine binding is not affected.
-W: BBB disruption is not the mechanism.
+E: As asparagine returns, cells make more of the proteins that clear other drugs, so Pizzo describes faster clearance of other chemotherapy, especially dexamethasone.
+W: Pizzo does not describe asparagine driving blast growth through MYC; the extra relapse risk comes from faster clearance of dexamethasone.
+W: Asparagine does not block methotrexate uptake. Methotrexate enters cells by the reduced folate carrier.
+W: Asparagine does not inhibit vincristine binding; vincristine binds tubulin, and its levels are affected by CYP3A4, not asparagine.
+W: Rising asparagine does not break the blood–brain barrier; the extra risk is through faster dexamethasone clearance.
 Q: After asparaginase-associated pancreatitis, the recurrence rate on rechallenge is approximately:
 * 40–60%
 - <5%
 - 10%
 - 90%
 - 100%
-E: Pancreatitis affects ~7%; rechallenge decisions are individualised.
-W: <5% underestimates.
-W: 10% underestimates.
-W: 90% overestimates.
-W: Not all recur.
+E: After asparaginase-associated pancreatitis, about 40–60% recur on rechallenge; pancreatitis affects about 7% of patients, and rechallenge decisions are made case by case.
+W: Under 5% is far too low; about 40–60% recur, which is why many groups stop asparaginase after severe pancreatitis.
+W: 10% is too low for recurrence on rechallenge (40–60%); it is closer to the overall incidence of pancreatitis (about 7%).
+W: 90% is too high; about half of rechallenged patients do not have a recurrence.
+W: Not every patient relapses with pancreatitis; recurrence is about 40–60%.
 Q: Subacute methotrexate neurotoxicity with stroke-like symptoms typically occurs:
 * 7–14 days after exposure
 - Within 1 hour
 - 12–24 hours after IT injection
 - Years later
 - Only after cranial RT
-E: Symptoms usually improve over days, and most patients tolerate rechallenge.
-W: Within 1 hour is acute.
-W: 12–24 h is chemical arachnoiditis.
-W: Years later is leukoencephalopathy.
-W: RT is not required.
+E: Subacute methotrexate neurotoxicity, with stroke-like symptoms and diffusion-restricted white matter on MRI, comes 7–14 days after exposure, usually resolves, and most patients tolerate rechallenge.
+W: Within 1 hour is too early. Acute toxicity at that point is a reaction, not the subacute stroke-like syndrome that comes days later.
+W: 12–24 hours after intrathecal injection is the timing of chemical arachnoiditis (headache, fever, meningism), not the stroke-like syndrome.
+W: Years later is the timing of chronic leukoencephalopathy and neurocognitive late effects, not subacute toxicity.
+W: Cranial radiation is not required; subacute stroke-like toxicity follows intrathecal or high-dose methotrexate alone.
 Q: Asparaginase-associated thrombosis is managed in Pizzo by:
 * Resuming asparaginase with close monitoring under low-molecular-weight heparin
 - Permanently discontinuing all asparaginase
 - Thrombolysis in all cases
 - Switching to imatinib
 - Platelet transfusion
-E: Thrombosis does not necessarily preclude further asparaginase.
-W: Permanent stop is not required.
-W: Thrombolysis is not routine.
-W: Imatinib is irrelevant.
-W: Platelets are irrelevant.
+E: Pizzo advises resuming asparaginase with close monitoring under low-molecular-weight heparin, as thrombosis does not by itself rule out further asparaginase.
+W: Permanent discontinuation is not needed; stopping asparaginase raises relapse risk, so most patients resume it on anticoagulation.
+W: Thrombolysis is not routine; it is kept for limb- or life-threatening clots. Standard treatment is low-molecular-weight heparin.
+W: Imatinib is a BCR-ABL1 inhibitor for Ph+ ALL and has no role in managing asparaginase-associated thrombosis.
+W: Platelet transfusion does not treat thrombosis and may worsen it; anticoagulation with low-molecular-weight heparin is the treatment.
