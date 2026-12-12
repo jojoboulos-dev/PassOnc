@@ -1,0 +1,104 @@
+@W 3bc3a18e85
+E: In COG staging, any preoperative biopsy makes a Wilms tumour stage III, which adds flank radiotherapy and doxorubicin; so COG does primary nephrectomy with lymph node sampling instead.
+- Biopsy is usually diagnostic; the problems are upstaging and the risk of tumour seeding.
+- Biopsy does not cause hypercalcaemia; in a renal mass that points to rhabdoid tumour or mesoblastic nephroma.
+- COG avoids routine biopsy, and SIOP gives preoperative chemotherapy based on imaging alone.
+- Bilateral disease is present at diagnosis and cannot be caused by a biopsy.
+
+@W 96476cf4d1
+E: Tumour spill or rupture makes Wilms tumour stage III, as do positive abdominal nodes, positive margins, preoperative biopsy and peritoneal implants.
+- Renal sinus vessel invasion with complete resection is stage II.
+- Perirenal fat invasion with negative margins is stage II.
+- Lung metastases make it stage IV.
+- Bilateral tumours are stage V, with each side staged separately.
+
+@W 3effe3896d
+E: Very low-risk Wilms tumour (under 2 years, under 550 g, stage I favourable histology with nodes sampled) can be treated with nephrectomy alone, because overall survival stays near 100% with salvage at relapse.
+- Stage II favourable-histology tumours need vincristine–actinomycin D (EE-4A).
+- Stage III tumours need DD-4A plus flank radiotherapy whatever the age.
+- Focal anaplasia is not eligible for observation and gets DD-4A.
+- Bilateral tumours need preoperative chemotherapy and nephron-sparing surgery.
+
+@W bd040ece3e
+E: Regimen EE-4A is vincristine and actinomycin D for 18 weeks; it is used for stage I–II favourable-histology Wilms tumour.
+- Adding doxorubicin to vincristine and actinomycin D makes regimen DD-4A, used for stage III–IV.
+- Cyclophosphamide and etoposide are added to DD-4A in regimen M for slow responders or LOH 1p/16q.
+- Carboplatin and etoposide are part of the anaplastic (UH) and relapse regimens.
+- Ifosfamide is used at relapse (ICE), not in frontline Wilms regimens.
+
+@W 79f2fc039b
+E: Combined loss of heterozygosity of 1p and 16q led to therapy augmentation in favourable-histology Wilms tumour in AREN0532/0533, which improved outcomes; 1q gain is also adverse.
+- MYCN amplification is the key risk marker in neuroblastoma.
+- EWSR1 fusions define Ewing sarcoma and related sarcomas.
+- BRAF V600E is found in metanephric adenoma and is not used in Wilms risk grouping.
+- SMARCB1 loss defines rhabdoid tumour of the kidney.
+
+@W 0beb477248
+E: Stage III favourable-histology Wilms tumour gets 10.8 Gy flank radiotherapy; whole-abdomen radiotherapy is used for diffuse spill or peritoneal seeding.
+- 54 Gy is a dose for sarcomas and brain tumours, far above Wilms doses.
+- 30 Gy is above any Wilms flank dose; even diffuse anaplasia gets about 19.8 Gy.
+- 2 Gy is too low to control residual disease.
+- 21.6 Gy is the primary-site dose in high-risk neuroblastoma, and whole-body radiotherapy is not used in Wilms.
+
+@W 0d8e0349e6
+E: Anaplasia in Wilms tumour mainly marks resistance to chemotherapy; diffuse anaplasia is linked to TP53 mutation and needs intensified regimens.
+- Spontaneous regression is a feature of infant neuroblastoma, not anaplastic Wilms.
+- Anaplasia is unfavourable histology and carries a worse outcome.
+- Rhabdoid tumour is a separate SMARCB1-deficient entity, not a form of anaplasia.
+- Bilateral disease is linked to germline predisposition and nephrogenic rests, not anaplasia.
+
+@W 65e868212d
+E: Bilateral Wilms tumour is treated with preoperative three-drug chemotherapy then bilateral nephron-sparing surgery; AREN0534 reached about 82% 4-year EFS while preserving renal tissue.
+- Bilateral nephrectomy leaves the child on dialysis and is avoided.
+- Radiotherapy alone cannot control bilateral Wilms tumour.
+- Observation is inappropriate for a malignant tumour.
+- Immediate nephrectomy of one side sacrifices kidney tissue that chemotherapy could have saved.
+
+@W 8e5d8bf6ac
+E: Denys–Drash syndrome combines infantile nephrotic syndrome from diffuse mesangial sclerosis, disorders of sex development and a very high Wilms risk; it is caused by WT1 missense mutations.
+- WAGR is an 11p13 deletion with aniridia, genitourinary anomalies and learning disability, not infantile nephrotic syndrome.
+- Beckwith–Wiedemann is an 11p15 overgrowth syndrome with macroglossia and hemihypertrophy.
+- Perlman syndrome is a DIS3L2 overgrowth syndrome with high Wilms risk but no nephrotic syndrome.
+- Frasier syndrome is a WT1 splice-site disorder with later-onset FSGS and gonadoblastoma, and its Wilms risk is low.
+
+@W 43af74f6b1
+E: IC1 gain of methylation carries the highest Wilms risk in Beckwith–Wiedemann (about a quarter of children), followed by paternal UPD of 11p15.
+- IC2 loss of methylation, the commonest subtype, has very low Wilms risk.
+- CDKN1C mutations carry low Wilms risk and are more linked to neuroblastoma.
+- Normal methylation (no molecular diagnosis) carries a lower risk than IC1 gain.
+- BWS comes from paternal, not maternal, UPD of 11p15.
+
+@W 8a5ecbb67c
+E: Children with Beckwith–Wiedemann get abdominal ultrasound every 3 months until about 7–8 years, plus AFP every 3 months until about 4 years for hepatoblastoma.
+- Yearly scans are too far apart to catch a Wilms tumour while it is small.
+- A single scan at birth misses tumours that appear later in childhood.
+- Monthly lifelong scanning is unnecessary because risk falls after early childhood.
+- Waiting for haematuria means finding tumours late.
+
+@W e0b98d09f7
+E: Some children with Wilms tumour have acquired von Willebrand disease, so coagulation is checked before nephrectomy.
+- Haemophilia A is an inherited factor VIII deficiency.
+- Factor XIII deficiency is an inherited bleeding disorder not linked to Wilms.
+- Glanzmann thrombasthenia is an inherited platelet integrin defect.
+- Vitamin K deficiency occurs in newborns and malabsorption, not as a Wilms association.
+
+@W b6db5c4ad0
+E: Clear cell sarcoma of the kidney typically metastasises to bone; it carries BCOR internal tandem duplications.
+- Mesoblastic nephroma is an infant tumour that rarely metastasises.
+- Wilms tumour metastasises mainly to lungs and liver.
+- Angiomyolipoma is benign and linked to tuberous sclerosis.
+- Metanephric adenoma is benign.
+
+@W de2ce88e34
+E: Renal medullary carcinoma occurs in young people with sickle cell trait; it is aggressive and SMARCB1-deficient.
+- Clear cell sarcoma metastasises to bone and has no link to sickle trait.
+- Translocation renal cell carcinoma carries TFE3 or TFEB fusions and is linked to prior chemotherapy.
+- Mesoblastic nephroma is the commonest renal tumour in the first months of life.
+- Wilms tumour is linked to WT1 and 11p15 syndromes, not sickle trait.
+
+@W 70475e3cc0
+E: Cellular mesoblastic nephroma and infantile fibrosarcoma share the ETV6–NTRK3 fusion, so NTRK inhibitors such as larotrectinib are active.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+- SS18–SSX defines synovial sarcoma.
+- NPM1–ALK defines anaplastic large cell lymphoma.

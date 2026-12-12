@@ -1,0 +1,104 @@
+@W 5e3e32bd05
+E: A localised neuroblastoma with one or more image-defined risk factors is INRG stage L2; with none it is L1.
+- L1 is a localised tumour without IDRFs.
+- M means distant metastases.
+- MS is metastatic disease limited to skin, liver and marrow in children under 18 months.
+- 4S is a stage of the older INSS, not INRG.
+
+@W 0bb5706bbb
+E: Encasement of a major vessel such as the superior mesenteric artery is an image-defined risk factor, because it makes upfront resection dangerous.
+- Size alone is not an IDRF.
+- Raised urinary VMA is a biochemical marker, not an imaging finding.
+- Ploidy is a biological factor used in risk grouping.
+- Age is used in risk grouping, not as an IDRF.
+
+@W c08ad18e84
+E: INRG stage MS is metastatic disease limited to skin, liver and marrow (under 10% tumour cells) in a child under 18 months; it often regresses spontaneously.
+- Liver metastases in an older child, or with bone disease, are stage M.
+- Bone metastases exclude MS and make it stage M.
+- Bilateral adrenal tumours are a feature of familial disease, not the MS definition.
+- Age over 18 months excludes MS.
+
+@W d33fb61fed
+E: Dinutuximab targets the GD2 disialoganglioside on neuroblastoma cells; with GM-CSF and isotretinoin it improved EFS in high-risk disease.
+- CD20 is the target of rituximab.
+- CD30 is the target of brentuximab vedotin.
+- GD3 is a related ganglioside but is not dinutuximab's target.
+- PD-1 is the target of checkpoint inhibitors such as nivolumab.
+
+@W 08fb7f6aab
+E: Anti-GD2 antibodies cause severe neuropathic pain because GD2 is expressed on peripheral nerve fibres, so opioid infusions are given during treatment.
+- Hyperglycaemia is linked to steroids and asparaginase, not anti-GD2 therapy.
+- Alopecia comes from cytotoxic chemotherapy.
+- Hepatic sinusoidal obstruction follows busulfan–melphalan conditioning, not anti-GD2 therapy.
+- Tumour lysis is not a feature of post-consolidation immunotherapy.
+
+@W 2648c030ba
+E: In ANBL0532, tandem autologous transplant (thiotepa–cyclophosphamide, then CEM) improved 3-year EFS to about 62% from 48% with a single CEM transplant.
+- A single CEM transplant was the inferior arm.
+- Myeloablative consolidation is beneficial and standard.
+- Allogeneic HSCT has no proven role in neuroblastoma.
+- TBI-based conditioning is not used.
+
+@W 04890e0831
+E: Eflornithine (DFMO), an ornithine decarboxylase inhibitor that blocks polyamine synthesis downstream of MYCN, is used as maintenance after immunotherapy and was approved in 2023.
+- Isotretinoin is a differentiating retinoid given during post-consolidation.
+- Lorlatinib is an ALK inhibitor for ALK-aberrant tumours.
+- Temozolomide is an alkylator used with irinotecan at relapse.
+- Imatinib inhibits BCR–ABL1, KIT and PDGFR and has no role here.
+
+@W d45ee10449
+E: OMAS usually occurs in children with low-stage, biologically favourable neuroblastoma; it is immune-mediated and often leaves lasting neurocognitive problems.
+- OMAS tumours are rarely MYCN-amplified or metastatic.
+- ATRX loss is a feature of adolescent neuroblastoma.
+- Marrow failure is unrelated to OMAS.
+- OMAS is a presenting paraneoplastic syndrome, not a treatment complication.
+
+@W 8ec3d7ac12
+E: VIP secretion (Kerner–Morrison syndrome) causes watery diarrhoea with hypokalaemia in neuroblastoma and resolves after tumour resection.
+- Carcinoid syndrome comes from serotonin, with flushing and diarrhoea.
+- Zollinger–Ellison syndrome comes from gastrin, with peptic ulcers.
+- Cushing syndrome comes from cortisol excess.
+- SIADH causes hyponatraemia, not watery diarrhoea.
+
+@W 1fc73ddf62
+E: Symptomatic cord compression from neuroblastoma is first treated with immediate chemotherapy and dexamethasone; laminectomy is kept for rapid deterioration and causes later spinal deformity.
+- Laminectomy is not first line because of kyphoscoliosis.
+- Radiotherapy is not first line in young children.
+- Observation risks permanent deficits.
+- Resecting the primary does not decompress the cord and delays treatment.
+
+@W 38bdbfa49b
+E: A small asymptomatic adrenal mass in a 3-month-old is observed with serial ultrasound and urine catecholamines, because most perinatal neuroblastomas regress.
+- Adrenalectomy is unnecessary for most such masses.
+- High-risk chemotherapy would be gross overtreatment.
+- MIBG therapy is for relapsed high-risk disease.
+- Radiotherapy has no role.
+
+@W 0acb487939
+E: Lorlatinib, a third-generation ALK inhibitor, is being added to front-line therapy for ALK-aberrant high-risk neuroblastoma because it overcomes the F1174L mutation that limits crizotinib.
+- Imatinib targets BCR–ABL1, KIT and PDGFR.
+- Vemurafenib targets BRAF V600E.
+- Ruxolitinib targets JAK1/2.
+- Gefitinib targets EGFR.
+
+@W a8078647cf
+E: PHOX2B is the most specific immunohistochemical marker of neuroblastoma; synaptophysin, chromogranin and NSE are also positive.
+- CD99 supports Ewing sarcoma.
+- Desmin supports rhabdomyosarcoma.
+- WT1 supports Wilms tumour and desmoplastic small round cell tumour.
+- CD45 supports lymphoma or leukaemia.
+
+@W 9b4e66b78c
+E: The primary site in high-risk neuroblastoma receives about 21.6 Gy; in ANBL0532 a boost for gross residual disease did not improve local control.
+- 54 Gy is a dose for sarcomas and brain tumours, far above neuroblastoma doses.
+- 4.5 Gy is too low; it is closer to emergency palliative doses.
+- 70 Gy is a dose for adult head and neck cancers.
+- Radiotherapy to the primary is standard in high-risk disease.
+
+@W 47d87a1ebc
+E: Relapsed high-risk neuroblastoma is often treated with irinotecan–temozolomide plus dinutuximab; ANBL1221 showed high response rates with this chemoimmunotherapy.
+- Vincristine–dactinomycin is low-risk Wilms tumour therapy.
+- MAP is osteosarcoma therapy.
+- ABVD is Hodgkin lymphoma therapy.
+- Imatinib has no role in neuroblastoma.

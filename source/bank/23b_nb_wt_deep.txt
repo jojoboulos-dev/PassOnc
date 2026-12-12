@@ -8,131 +8,131 @@ Q: Which INRG stage describes a localised tumour with one or more image-defined 
 - M
 - MS
 - 4S
-E: L1 has no IDRFs; L2 has at least one.
-W: L1 has no IDRFs.
-W: M is metastatic.
-W: MS is the infant metastatic pattern.
-W: 4S is an INSS stage.
+E: A localised neuroblastoma with one or more image-defined risk factors is INRG stage L2; with none it is L1.
+W: L1 is a localised tumour without IDRFs.
+W: M means distant metastases.
+W: MS is metastatic disease limited to skin, liver and marrow in children under 18 months.
+W: 4S is a stage of the older INSS, not INRG.
 Q: Which is an image-defined risk factor in neuroblastoma?
 * Encasement of the superior mesenteric artery
 - Tumour diameter of 3 cm
 - Raised urinary VMA
 - Hyperdiploid tumour
 - Age under 18 months
-E: IDRFs reflect surgical risk at diagnosis.
+E: Encasement of a major vessel such as the superior mesenteric artery is an image-defined risk factor, because it makes upfront resection dangerous.
 W: Size alone is not an IDRF.
-W: VMA is a biochemical marker.
-W: Ploidy is biological.
-W: Age is not an IDRF.
+W: Raised urinary VMA is a biochemical marker, not an imaging finding.
+W: Ploidy is a biological factor used in risk grouping.
+W: Age is used in risk grouping, not as an IDRF.
 Q: What defines INRG stage MS?
 * Age under 18 months with metastases limited to skin, liver and marrow (<10%)
 - Any child with liver metastases
 - Bone metastases in an infant
 - Bilateral adrenal tumours
 - Age over 5 with skin nodules
-E: MS (old 4S under 12 months) often regresses spontaneously.
-W: Liver metastases alone do not define MS.
-W: Bone metastases exclude MS.
-W: Bilateral adrenal tumours are not the definition.
-W: Age over 5 excludes MS.
+E: INRG stage MS is metastatic disease limited to skin, liver and marrow (under 10% tumour cells) in a child under 18 months; it often regresses spontaneously.
+W: Liver metastases in an older child, or with bone disease, are stage M.
+W: Bone metastases exclude MS and make it stage M.
+W: Bilateral adrenal tumours are a feature of familial disease, not the MS definition.
+W: Age over 18 months excludes MS.
 Q: Which antigen is targeted by dinutuximab?
 * GD2 disialoganglioside
 - CD20
 - CD30
 - GD3 only
 - PD-1
-E: Anti-GD2 antibody with GM-CSF and isotretinoin improved EFS in high-risk neuroblastoma.
-W: CD20 is rituximab's target.
-W: CD30 is brentuximab's target.
-W: GD3 is not dinutuximab's target.
-W: PD-1 is a checkpoint target.
+E: Dinutuximab targets the GD2 disialoganglioside on neuroblastoma cells; with GM-CSF and isotretinoin it improved EFS in high-risk disease.
+W: CD20 is the target of rituximab.
+W: CD30 is the target of brentuximab vedotin.
+W: GD3 is a related ganglioside but is not dinutuximab's target.
+W: PD-1 is the target of checkpoint inhibitors such as nivolumab.
 Q: Which side effect of anti-GD2 therapy requires opioid infusions?
 * Neuropathic pain
 - Hyperglycaemia
 - Alopecia
 - Hepatic SOS
 - Tumour lysis
-E: GD2 is expressed on peripheral nerve fibres.
-W: Hyperglycaemia is not the key toxicity.
-W: Alopecia is not typical.
-W: SOS is not typical.
-W: TLS is not typical.
+E: Anti-GD2 antibodies cause severe neuropathic pain because GD2 is expressed on peripheral nerve fibres, so opioid infusions are given during treatment.
+W: Hyperglycaemia is linked to steroids and asparaginase, not anti-GD2 therapy.
+W: Alopecia comes from cytotoxic chemotherapy.
+W: Hepatic sinusoidal obstruction follows busulfan–melphalan conditioning, not anti-GD2 therapy.
+W: Tumour lysis is not a feature of post-consolidation immunotherapy.
 Q: Which consolidation approach was superior in COG ANBL0532?
 * Tandem autologous transplant (thiotepa/cyclophosphamide then CEM)
 - Single CEM transplant
 - No transplant
 - Allogeneic HSCT
 - Total body irradiation-based transplant
-E: Tandem transplant improved 3-year EFS (about 62% vs 48%).
-W: Single CEM transplant was inferior.
-W: Transplant was beneficial.
-W: Allogeneic HSCT is not used.
-W: TBI is not used.
+E: In ANBL0532, tandem autologous transplant (thiotepa–cyclophosphamide, then CEM) improved 3-year EFS to about 62% from 48% with a single CEM transplant.
+W: A single CEM transplant was the inferior arm.
+W: Myeloablative consolidation is beneficial and standard.
+W: Allogeneic HSCT has no proven role in neuroblastoma.
+W: TBI-based conditioning is not used.
 Q: Which agent, an ornithine decarboxylase inhibitor, is used as maintenance after immunotherapy in high-risk neuroblastoma?
 * Eflornithine (DFMO)
 - Isotretinoin
 - Lorlatinib
 - Temozolomide
 - Imatinib
-E: DFMO targets polyamine synthesis downstream of MYCN; approved in 2023.
-W: Isotretinoin is a retinoid.
-W: Lorlatinib is an ALK inhibitor.
-W: Temozolomide is an alkylator.
-W: Imatinib is a TKI.
+E: Eflornithine (DFMO), an ornithine decarboxylase inhibitor that blocks polyamine synthesis downstream of MYCN, is used as maintenance after immunotherapy and was approved in 2023.
+W: Isotretinoin is a differentiating retinoid given during post-consolidation.
+W: Lorlatinib is an ALK inhibitor for ALK-aberrant tumours.
+W: Temozolomide is an alkylator used with irinotecan at relapse.
+W: Imatinib inhibits BCR–ABL1, KIT and PDGFR and has no role here.
 Q: Which neuroblastoma patients typically develop opsoclonus–myoclonus–ataxia?
 * Children with low-stage, biologically favourable tumours
 - Infants with MYCN-amplified metastatic disease
 - Adolescents with ATRX loss
 - Patients with bone marrow failure
 - Children after high-dose chemotherapy
-E: OMA is immune-mediated and often leaves long-term neurocognitive sequelae.
-W: OMAS tumours are rarely MYCN-amplified.
-W: ATRX loss is an AYA feature.
-W: Marrow failure is unrelated.
-W: OMAS is paraneoplastic at presentation.
+E: OMAS usually occurs in children with low-stage, biologically favourable neuroblastoma; it is immune-mediated and often leaves lasting neurocognitive problems.
+W: OMAS tumours are rarely MYCN-amplified or metastatic.
+W: ATRX loss is a feature of adolescent neuroblastoma.
+W: Marrow failure is unrelated to OMAS.
+W: OMAS is a presenting paraneoplastic syndrome, not a treatment complication.
 Q: Which syndrome of watery diarrhoea and hypokalaemia can complicate neuroblastoma?
 * VIP secretion (Kerner–Morrison)
 - Carcinoid syndrome
 - Zollinger–Ellison syndrome
 - Cushing syndrome
 - SIADH
-E: Diarrhoea resolves after tumour resection.
-W: Carcinoid syndrome is serotonin-mediated.
-W: Zollinger–Ellison is gastrin-mediated.
-W: Cushing syndrome is cortisol-mediated.
-W: SIADH causes hyponatraemia.
+E: VIP secretion (Kerner–Morrison syndrome) causes watery diarrhoea with hypokalaemia in neuroblastoma and resolves after tumour resection.
+W: Carcinoid syndrome comes from serotonin, with flushing and diarrhoea.
+W: Zollinger–Ellison syndrome comes from gastrin, with peptic ulcers.
+W: Cushing syndrome comes from cortisol excess.
+W: SIADH causes hyponatraemia, not watery diarrhoea.
 Q: What is the preferred first treatment for symptomatic cord compression from neuroblastoma in most children?
 * Immediate chemotherapy with dexamethasone
 - Laminectomy in all cases
 - High-dose radiotherapy in all cases
 - Observation
 - Surgical resection of the abdominal primary first
-E: Laminectomy is reserved for rapid deterioration and causes later spinal deformity.
-W: Laminectomy is not first line.
-W: RT is not first line.
-W: Observation risks deficits.
-W: Resecting the abdominal primary first delays decompression.
+E: Symptomatic cord compression from neuroblastoma is first treated with immediate chemotherapy and dexamethasone; laminectomy is kept for rapid deterioration and causes later spinal deformity.
+W: Laminectomy is not first line because of kyphoscoliosis.
+W: Radiotherapy is not first line in young children.
+W: Observation risks permanent deficits.
+W: Resecting the primary does not decompress the cord and delays treatment.
 Q: How should an asymptomatic small adrenal mass in a 3-month-old be managed?
 * Observation with serial ultrasound and catecholamines
 - Immediate adrenalectomy
 - High-risk chemotherapy
 - MIBG therapy
 - Radiotherapy
-E: Most perinatal adrenal neuroblastomas regress.
-W: Surgery is unnecessary for most.
-W: Chemotherapy is unnecessary.
-W: MIBG therapy is unnecessary.
-W: RT is unnecessary.
+E: A small asymptomatic adrenal mass in a 3-month-old is observed with serial ultrasound and urine catecholamines, because most perinatal neuroblastomas regress.
+W: Adrenalectomy is unnecessary for most such masses.
+W: High-risk chemotherapy would be gross overtreatment.
+W: MIBG therapy is for relapsed high-risk disease.
+W: Radiotherapy has no role.
 Q: Which ALK inhibitor is being added to frontline high-risk therapy for ALK-aberrant neuroblastoma?
 * Lorlatinib
 - Imatinib
 - Vemurafenib
 - Ruxolitinib
 - Gefitinib
-E: Lorlatinib overcomes the F1174L resistance mutation that limits crizotinib.
-W: Imatinib targets BCR–ABL1/KIT/PDGFR.
+E: Lorlatinib, a third-generation ALK inhibitor, is being added to front-line therapy for ALK-aberrant high-risk neuroblastoma because it overcomes the F1174L mutation that limits crizotinib.
+W: Imatinib targets BCR–ABL1, KIT and PDGFR.
 W: Vemurafenib targets BRAF V600E.
-W: Ruxolitinib targets JAK.
+W: Ruxolitinib targets JAK1/2.
 W: Gefitinib targets EGFR.
 Q: What is the most specific immunohistochemical marker of neuroblastoma?
 * PHOX2B
@@ -140,22 +140,22 @@ Q: What is the most specific immunohistochemical marker of neuroblastoma?
 - Desmin
 - WT1
 - CD45
-E: Synaptophysin, chromogranin and NSE are also positive.
-W: CD99 supports Ewing.
-W: Desmin supports RMS.
-W: WT1 supports Wilms/DSRCT.
-W: CD45 supports lymphoma.
+E: PHOX2B is the most specific immunohistochemical marker of neuroblastoma; synaptophysin, chromogranin and NSE are also positive.
+W: CD99 supports Ewing sarcoma.
+W: Desmin supports rhabdomyosarcoma.
+W: WT1 supports Wilms tumour and desmoplastic small round cell tumour.
+W: CD45 supports lymphoma or leukaemia.
 Q: Which radiotherapy dose is given to the primary site in high-risk neuroblastoma?
 * About 21.6 Gy
 - 54 Gy
 - 4.5 Gy
 - 70 Gy
 - No radiotherapy
-E: Residual disease may receive a boost.
-W: 54 Gy is far too high.
-W: 4.5 Gy is too low.
-W: 70 Gy is far too high.
-W: RT is standard.
+E: The primary site in high-risk neuroblastoma receives about 21.6 Gy; in ANBL0532 a boost for gross residual disease did not improve local control.
+W: 54 Gy is a dose for sarcomas and brain tumours, far above neuroblastoma doses.
+W: 4.5 Gy is too low; it is closer to emergency palliative doses.
+W: 70 Gy is a dose for adult head and neck cancers.
+W: Radiotherapy to the primary is standard in high-risk disease.
 
 
 Q: Relapsed high-risk NB is commonly treated with:
@@ -164,11 +164,11 @@ Q: Relapsed high-risk NB is commonly treated with:
 - MAP
 - ABVD
 - Imatinib
-E: ANBL1221 showed high response rates.
-W: VA is Wilms therapy.
+E: Relapsed high-risk neuroblastoma is often treated with irinotecan–temozolomide plus dinutuximab; ANBL1221 showed high response rates with this chemoimmunotherapy.
+W: Vincristine–dactinomycin is low-risk Wilms tumour therapy.
 W: MAP is osteosarcoma therapy.
-W: ABVD is Hodgkin therapy.
-W: Imatinib has no role.
+W: ABVD is Hodgkin lymphoma therapy.
+W: Imatinib has no role in neuroblastoma.
 
 @T wt-deep | Renal tumors | Wilms tumour high-yield: staging pitfalls, regimens, bilateral disease and syndromes | easy | Lanzkowsky ch. 24
 R: In the COG approach the kidney is removed first, with lymph node sampling, and any spill, biopsy or positive margin makes the tumour stage III. Very low-risk Wilms (under 2 years, under 550 g, stage I, nodes sampled) can be cured by nephrectomy alone; EE4A (vincristine, actinomycin) treats stage I/II favourable histology and DD4A adds doxorubicin for stage III/IV, with flank RT 10.8 Gy for stage III and whole-lung RT for slow-responding lung metastases. Combined LOH 1p/16q and 1q gain are adverse; diffuse anaplasia signals chemoresistance. Bilateral tumours get preoperative chemotherapy and nephron-sparing surgery.
@@ -180,142 +180,142 @@ Q: Why should a renal mass suspected to be Wilms not be biopsied before nephrect
 - Biopsy causes hypercalcaemia
 - Biopsy is required in all cases
 - Biopsy causes bilateral disease
-E: Primary nephrectomy with node sampling is the COG standard.
-W: Biopsy is usually diagnostic; the problem is upstaging and seeding.
-W: Biopsy does not cause hypercalcaemia.
-W: COG avoids routine biopsy; SIOP treats on imaging.
-W: Biopsy cannot cause bilateral disease.
+E: In COG staging, any preoperative biopsy makes a Wilms tumour stage III, which adds flank radiotherapy and doxorubicin; so COG does primary nephrectomy with lymph node sampling instead.
+W: Biopsy is usually diagnostic; the problems are upstaging and the risk of tumour seeding.
+W: Biopsy does not cause hypercalcaemia; in a renal mass that points to rhabdoid tumour or mesoblastic nephroma.
+W: COG avoids routine biopsy, and SIOP gives preoperative chemotherapy based on imaging alone.
+W: Bilateral disease is present at diagnosis and cannot be caused by a biopsy.
 Q: Which finding makes a Wilms tumour stage III?
 * Tumour spill or rupture
 - Renal sinus vessel invasion with complete resection
 - Perirenal fat invasion with negative margins
 - Lung metastases
 - Bilateral tumours
-E: Positive nodes, positive margins, biopsy and peritoneal implants also define stage III.
-W: Sinus vessel invasion with complete resection is stage II.
+E: Tumour spill or rupture makes Wilms tumour stage III, as do positive abdominal nodes, positive margins, preoperative biopsy and peritoneal implants.
+W: Renal sinus vessel invasion with complete resection is stage II.
 W: Perirenal fat invasion with negative margins is stage II.
-W: Lung metastases are stage IV.
-W: Bilateral tumours are stage V.
+W: Lung metastases make it stage IV.
+W: Bilateral tumours are stage V, with each side staged separately.
 Q: Which group can be treated with nephrectomy alone?
 * Age under 2 years, tumour under 550 g, stage I FH with nodes sampled
 - All stage II tumours
 - Stage III FH under 2 years
 - Focal anaplasia stage I in all ages
 - Bilateral tumours
-E: Very low-risk Wilms has near-100% OS even with salvage at relapse.
-W: Stage II tumours need VA chemotherapy.
-W: Stage III needs DD-4A and RT.
-W: Focal anaplasia is not eligible for observation.
-W: Bilateral tumours need preoperative chemotherapy.
+E: Very low-risk Wilms tumour (under 2 years, under 550 g, stage I favourable histology with nodes sampled) can be treated with nephrectomy alone, because overall survival stays near 100% with salvage at relapse.
+W: Stage II favourable-histology tumours need vincristine–actinomycin D (EE-4A).
+W: Stage III tumours need DD-4A plus flank radiotherapy whatever the age.
+W: Focal anaplasia is not eligible for observation and gets DD-4A.
+W: Bilateral tumours need preoperative chemotherapy and nephron-sparing surgery.
 Q: What does regimen EE4A contain?
 * Vincristine and actinomycin-D
 - Vincristine, actinomycin-D and doxorubicin
 - Cyclophosphamide and etoposide
 - Carboplatin and etoposide
 - Ifosfamide and doxorubicin
-E: DD4A adds doxorubicin.
-W: Adding doxorubicin makes DD-4A.
-W: Cyclophosphamide/etoposide are added in regimen M.
-W: Carboplatin/etoposide are used in UH regimens and relapse.
-W: Ifosfamide/doxorubicin is not a Wilms frontline regimen.
+E: Regimen EE-4A is vincristine and actinomycin D for 18 weeks; it is used for stage I–II favourable-histology Wilms tumour.
+W: Adding doxorubicin to vincristine and actinomycin D makes regimen DD-4A, used for stage III–IV.
+W: Cyclophosphamide and etoposide are added to DD-4A in regimen M for slow responders or LOH 1p/16q.
+W: Carboplatin and etoposide are part of the anaplastic (UH) and relapse regimens.
+W: Ifosfamide is used at relapse (ICE), not in frontline Wilms regimens.
 Q: Which molecular finding led to therapy augmentation in FH Wilms in AREN0532/0533?
 * Combined loss of heterozygosity of 1p and 16q
 - MYCN amplification
 - EWSR1 fusion
 - BRAF V600E
 - SMARCB1 loss
-E: 1q gain is also adverse and is being added to risk stratification.
-W: MYCN amplification is a neuroblastoma marker.
-W: EWSR1 fusions define Ewing and related sarcomas.
-W: BRAF V600E occurs in metanephric adenoma, not used for FH Wilms therapy.
-W: SMARCB1 loss defines rhabdoid tumour.
+E: Combined loss of heterozygosity of 1p and 16q led to therapy augmentation in favourable-histology Wilms tumour in AREN0532/0533, which improved outcomes; 1q gain is also adverse.
+W: MYCN amplification is the key risk marker in neuroblastoma.
+W: EWSR1 fusions define Ewing sarcoma and related sarcomas.
+W: BRAF V600E is found in metanephric adenoma and is not used in Wilms risk grouping.
+W: SMARCB1 loss defines rhabdoid tumour of the kidney.
 Q: What flank radiotherapy dose is used for stage III favourable-histology Wilms?
 * 10.8 Gy
 - 54 Gy
 - 30 Gy
 - 2 Gy
 - 21.6 Gy to the whole body
-E: Whole-abdomen RT is used for diffuse spill or peritoneal seeding.
-W: 54 Gy is far too high for Wilms.
-W: 30 Gy is too high.
-W: 2 Gy is far too low.
-W: Whole-body RT is not used.
+E: Stage III favourable-histology Wilms tumour gets 10.8 Gy flank radiotherapy; whole-abdomen radiotherapy is used for diffuse spill or peritoneal seeding.
+W: 54 Gy is a dose for sarcomas and brain tumours, far above Wilms doses.
+W: 30 Gy is above any Wilms flank dose; even diffuse anaplasia gets about 19.8 Gy.
+W: 2 Gy is too low to control residual disease.
+W: 21.6 Gy is the primary-site dose in high-risk neuroblastoma, and whole-body radiotherapy is not used in Wilms.
 Q: What does anaplasia in Wilms tumour primarily indicate?
 * Resistance to chemotherapy
 - Spontaneous regression
 - Favourable outcome
 - Rhabdoid transformation
 - Bilateral disease
-E: Diffuse anaplasia is associated with TP53 mutation and needs intensified therapy.
-W: Anaplastic tumours do not regress spontaneously.
-W: Anaplasia is unfavourable.
-W: Rhabdoid tumour is a separate entity.
-W: Anaplasia is not linked to bilaterality.
+E: Anaplasia in Wilms tumour mainly marks resistance to chemotherapy; diffuse anaplasia is linked to TP53 mutation and needs intensified regimens.
+W: Spontaneous regression is a feature of infant neuroblastoma, not anaplastic Wilms.
+W: Anaplasia is unfavourable histology and carries a worse outcome.
+W: Rhabdoid tumour is a separate SMARCB1-deficient entity, not a form of anaplasia.
+W: Bilateral disease is linked to germline predisposition and nephrogenic rests, not anaplasia.
 Q: How is bilateral Wilms tumour managed?
 * Preoperative 3-drug chemotherapy then bilateral nephron-sparing surgery
 - Bilateral nephrectomy and dialysis
 - Radiotherapy alone
 - Observation
 - Unilateral nephrectomy of the larger side immediately
-E: AREN0534 achieved about 82% 4-year EFS while preserving renal tissue.
-W: Bilateral nephrectomy causes renal failure and is avoided.
-W: RT alone is inadequate.
-W: Observation is inappropriate.
-W: Immediate nephrectomy sacrifices renal tissue unnecessarily.
+E: Bilateral Wilms tumour is treated with preoperative three-drug chemotherapy then bilateral nephron-sparing surgery; AREN0534 reached about 82% 4-year EFS while preserving renal tissue.
+W: Bilateral nephrectomy leaves the child on dialysis and is avoided.
+W: Radiotherapy alone cannot control bilateral Wilms tumour.
+W: Observation is inappropriate for a malignant tumour.
+W: Immediate nephrectomy of one side sacrifices kidney tissue that chemotherapy could have saved.
 Q: Which syndrome combines nephrotic syndrome in infancy, disorders of sex development and very high Wilms risk?
 * Denys–Drash syndrome
 - WAGR syndrome
 - Beckwith–Wiedemann syndrome
 - Perlman syndrome
 - Frasier syndrome
-E: WT1 missense mutations cause diffuse mesangial sclerosis.
-W: WAGR has aniridia, not infantile nephrotic syndrome.
-W: BWS is an overgrowth syndrome.
-W: Perlman is an overgrowth syndrome.
-W: Frasier has later FSGS and low Wilms risk.
+E: Denys–Drash syndrome combines infantile nephrotic syndrome from diffuse mesangial sclerosis, disorders of sex development and a very high Wilms risk; it is caused by WT1 missense mutations.
+W: WAGR is an 11p13 deletion with aniridia, genitourinary anomalies and learning disability, not infantile nephrotic syndrome.
+W: Beckwith–Wiedemann is an 11p15 overgrowth syndrome with macroglossia and hemihypertrophy.
+W: Perlman syndrome is a DIS3L2 overgrowth syndrome with high Wilms risk but no nephrotic syndrome.
+W: Frasier syndrome is a WT1 splice-site disorder with later-onset FSGS and gonadoblastoma, and its Wilms risk is low.
 Q: Which Beckwith–Wiedemann molecular subtype has the highest Wilms risk?
 * IC1 gain of methylation (or paternal UPD 11p15)
 - IC2 loss of methylation
 - CDKN1C mutation only
 - Normal methylation
 - Maternal UPD
-E: IC2 loss of methylation carries the lowest Wilms risk.
-W: IC2 loss of methylation has the lowest Wilms risk.
-W: CDKN1C mutations carry low Wilms risk.
-W: Normal methylation carries lower risk.
-W: Maternal UPD is not the high-risk BWS subtype.
+E: IC1 gain of methylation carries the highest Wilms risk in Beckwith–Wiedemann (about a quarter of children), followed by paternal UPD of 11p15.
+W: IC2 loss of methylation, the commonest subtype, has very low Wilms risk.
+W: CDKN1C mutations carry low Wilms risk and are more linked to neuroblastoma.
+W: Normal methylation (no molecular diagnosis) carries a lower risk than IC1 gain.
+W: BWS comes from paternal, not maternal, UPD of 11p15.
 Q: How often should children with Beckwith–Wiedemann be screened with abdominal ultrasound?
 * Every 3 months until about 8 years
 - Yearly until 18
 - Once at birth
 - Every month for life
 - Only if haematuria develops
-E: AFP every 3 months until 4 years also screens for hepatoblastoma.
-W: Yearly scans are too infrequent to catch tumours early.
-W: One scan at birth is insufficient.
-W: Monthly lifelong scanning is unnecessary.
-W: Waiting for haematuria misses early tumours.
+E: Children with Beckwith–Wiedemann get abdominal ultrasound every 3 months until about 7–8 years, plus AFP every 3 months until about 4 years for hepatoblastoma.
+W: Yearly scans are too far apart to catch a Wilms tumour while it is small.
+W: A single scan at birth misses tumours that appear later in childhood.
+W: Monthly lifelong scanning is unnecessary because risk falls after early childhood.
+W: Waiting for haematuria means finding tumours late.
 Q: Which acquired bleeding disorder occurs in some children with Wilms tumour?
 * Acquired von Willebrand disease
 - Haemophilia A
 - Factor XIII deficiency
 - Glanzmann thrombasthenia
 - Vitamin K deficiency
-E: Check coagulation before nephrectomy.
-W: Haemophilia A is inherited.
-W: FXIII deficiency is not associated.
-W: Glanzmann is inherited.
-W: Vitamin K deficiency is not the typical association.
+E: Some children with Wilms tumour have acquired von Willebrand disease, so coagulation is checked before nephrectomy.
+W: Haemophilia A is an inherited factor VIII deficiency.
+W: Factor XIII deficiency is an inherited bleeding disorder not linked to Wilms.
+W: Glanzmann thrombasthenia is an inherited platelet integrin defect.
+W: Vitamin K deficiency occurs in newborns and malabsorption, not as a Wilms association.
 Q: Which renal tumour typically metastasises to bone?
 * Clear cell sarcoma of the kidney
 - Mesoblastic nephroma
 - Wilms tumour
 - Angiomyolipoma
 - Metanephric adenoma
-E: CCSK harbours BCOR internal tandem duplications.
-W: Mesoblastic nephroma rarely metastasises.
-W: Wilms tumour metastasises mainly to lungs.
-W: Angiomyolipoma is benign.
+E: Clear cell sarcoma of the kidney typically metastasises to bone; it carries BCOR internal tandem duplications.
+W: Mesoblastic nephroma is an infant tumour that rarely metastasises.
+W: Wilms tumour metastasises mainly to lungs and liver.
+W: Angiomyolipoma is benign and linked to tuberous sclerosis.
 W: Metanephric adenoma is benign.
 Q: Which renal tumour is associated with sickle cell trait?
 * Renal medullary carcinoma
@@ -323,19 +323,19 @@ Q: Which renal tumour is associated with sickle cell trait?
 - Translocation RCC
 - Mesoblastic nephroma
 - Wilms tumour
-E: It is aggressive and SMARCB1-deficient.
-W: CCSK is not linked to sickle trait.
-W: Translocation RCC is not linked to sickle trait.
-W: CMN occurs in infants.
-W: Wilms tumour is not linked to sickle trait.
+E: Renal medullary carcinoma occurs in young people with sickle cell trait; it is aggressive and SMARCB1-deficient.
+W: Clear cell sarcoma metastasises to bone and has no link to sickle trait.
+W: Translocation renal cell carcinoma carries TFE3 or TFEB fusions and is linked to prior chemotherapy.
+W: Mesoblastic nephroma is the commonest renal tumour in the first months of life.
+W: Wilms tumour is linked to WT1 and 11p15 syndromes, not sickle trait.
 Q: Which fusion is shared by cellular mesoblastic nephroma and infantile fibrosarcoma?
 * ETV6–NTRK3
 - EWSR1–FLI1
 - PAX3–FOXO1
 - SS18–SSX
 - ALK–NPM1
-E: NTRK inhibitors such as larotrectinib are active.
-W: EWSR1–FLI1 is Ewing sarcoma.
-W: PAX3–FOXO1 is alveolar RMS.
-W: SS18–SSX is synovial sarcoma.
-W: NPM1–ALK is ALCL.
+E: Cellular mesoblastic nephroma and infantile fibrosarcoma share the ETV6–NTRK3 fusion, so NTRK inhibitors such as larotrectinib are active.
+W: EWSR1–FLI1 defines Ewing sarcoma.
+W: PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+W: SS18–SSX defines synovial sarcoma.
+W: NPM1–ALK defines anaplastic large cell lymphoma.
