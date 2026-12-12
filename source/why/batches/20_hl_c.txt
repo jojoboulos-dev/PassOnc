@@ -1,0 +1,104 @@
+@W 5f78973491
+E: Pruritus can be severe in Hodgkin lymphoma but is not a B symptom; B symptoms are unexplained fever above 38°C, drenching night sweats and weight loss over 10% in 6 months.
+- Drenching night sweats are a B symptom.
+- Unexplained fever above 38°C is a B symptom.
+- Weight loss over 10% in 6 months is a B symptom.
+- Pruritus is the one listed symptom that does not count.
+
+@W 04401333e5
+E: Bulky mediastinal disease is a mass wider than one-third of the internal thoracic diameter on an upright PA chest radiograph (mediastinal mass ratio of 0.33 or more).
+- 5 cm on CT is used for some adult definitions, but it is not the classic paediatric definition.
+- One-half of the thoracic diameter is far above the threshold.
+- PET measures metabolic activity, not mass width for bulk.
+- Not every mediastinal mass is bulky; the ratio decides.
+
+@W 1705125cb4
+E: Nodes on both sides of the diaphragm with splenic involvement is Ann Arbor stage IIIS; S marks the spleen.
+- Stage II is nodes on one side of the diaphragm only.
+- Stage IV is disseminated extralymphatic disease, such as lung, liver or marrow.
+- IIE is limited contiguous extranodal extension on one side of the diaphragm.
+- The spleen counts as lymphatic tissue, so splenic disease alone does not make stage IV.
+
+@W 9e8d8df921
+E: On FDG-PET, patchy multifocal marrow uptake suggests Hodgkin marrow involvement and can replace a marrow biopsy.
+- Diffuse homogeneous marrow uptake is usually reactive, from cytokines or anaemia.
+- No marrow uptake is normal.
+- Splenic uptake shows splenic disease, not marrow disease.
+- Thymic uptake after chemotherapy is often thymic rebound, not marrow disease.
+
+@W 14c744bb30
+E: About 75% of adolescents with Hodgkin lymphoma have a mediastinal mass, compared with about 35% of children under 10, who more often have mixed cellularity or NLPHL with peripheral nodes.
+- 10% underestimates; that fits NLPHL, which rarely involves the mediastinum.
+- 35% is the figure for children under 10.
+- 50% underestimates for adolescents.
+- 95% overestimates.
+
+@W 218beea71e
+E: Fine-needle aspiration is avoided because it rarely gives enough tissue to show node architecture and the scarce RS cells; an excisional or core biopsy is needed.
+- Tumour seeding along the needle is not the concern.
+- Pain is not the reason; the problem is diagnostic yield.
+- EBV can be assessed on cells; architecture is what an aspirate cannot show.
+- FNA does not trigger tumour lysis, which is rare in HL anyway.
+
+@W 67b4bb4d66
+E: Paediatric Hodgkin lymphoma most often presents with painless, rubbery cervical or supraclavicular lymphadenopathy.
+- An abdominal mass suggests Burkitt lymphoma, neuroblastoma or Wilms tumour.
+- Bone pain suggests leukaemia or a bone tumour.
+- A testicular mass suggests a germ cell tumour or leukaemic infiltration.
+- Leukocoria suggests retinoblastoma.
+
+@W 1e8cf7b2c2
+E: Pruritus in Hodgkin lymphoma can be severe, but it is not a B symptom; alcohol-induced node pain is another classic but rare symptom.
+- Pruritus is not a B symptom.
+- It does not indicate marrow disease.
+- It does occur in adolescents.
+- It does not exclude HL; it can be a clue to it.
+
+@W a9213ed7bc
+E: Pel–Ebstein fever is a cyclical fever, with days or weeks of fever alternating with afebrile periods; it is rare but classic in Hodgkin lymphoma.
+- Continuous high fever is not the Pel–Ebstein pattern.
+- Fever only at night is not Pel–Ebstein; night sweats are a separate B symptom.
+- Fever with rash suggests infection or systemic JIA, not Pel–Ebstein.
+- Hypothermia has nothing to do with it.
+
+@W 50bb80856f
+E: Ann Arbor stage II is two or more nodal regions on the same side of the diaphragm; E marks contiguous extranodal extension.
+- A single nodal region is stage I.
+- Nodes on both sides of the diaphragm is stage III.
+- Disseminated extralymphatic disease is stage IV.
+- Isolated splenic involvement is not stage II.
+
+@W 3da9244736
+E: Advanced Hodgkin lymphoma often shows a high ESR, anaemia of inflammation, lymphopenia, eosinophilia and low albumin; the ESR is part of risk assessment.
+- Polycythaemia is not typical; it suggests renal tumours or an MPN.
+- Isolated thrombocytopenia is not typical; platelets are often raised.
+- The ESR is raised, not low.
+- A high AFP points to hepatoblastoma or yolk sac tumour.
+
+@W 31cfb16511
+E: Interim PET after 2 cycles is used to decide whether radiotherapy can be omitted; a Deauville score of 1–3 counts as adequate response in most protocols.
+- PET does not diagnose Hodgkin lymphoma; biopsy does.
+- PET does not measure bone density; DEXA does.
+- PET does not predict fertility.
+- PET does not assess cardiotoxicity; echocardiography does.
+
+@W e4ff080a7c
+E: A Deauville score of 4 means uptake moderately higher than the liver; scores 4–5 mean inadequate response.
+- No uptake is Deauville 1.
+- Uptake at or below the mediastinum is Deauville 2.
+- Uptake above the mediastinum but not above the liver is Deauville 3.
+- Uptake markedly above the liver, or new lesions, is Deauville 5.
+
+@W e00a87e3b7
+E: Hodgkin lymphoma can come with autoimmune haemolytic anaemia, ITP and minimal change nephrotic syndrome; these paraneoplastic problems often resolve with therapy.
+- Type 1 diabetes is not linked to HL.
+- Coeliac disease is linked to enteropathy-associated T-cell lymphoma, not HL.
+- Psoriasis is not linked to HL.
+- Myasthenia gravis is linked to thymoma.
+
+@W cbf0fb11c7
+E: COG Hodgkin trials set low, intermediate and high risk using stage, B symptoms, bulk and extranodal extension, then adjust by early response.
+- Histology alone does not set risk in classical HL.
+- Age alone is not used.
+- Sex is not used.
+- EBV status is not used for risk grouping.

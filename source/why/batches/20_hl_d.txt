@@ -1,0 +1,104 @@
+@W fde455e8a2
+E: Brentuximab vedotin is an anti-CD30 antibody joined to monomethyl auristatin E, a microtubule inhibitor; CD30 is on virtually all RS cells and on ALCL.
+- CD20 is targeted by rituximab, used in NLPHL and B-cell NHL.
+- CD15 is a diagnostic marker of RS cells, not a drug target.
+- CD19 is targeted by blinatumomab and CAR-T cells in B-ALL.
+- PD-1 is targeted by nivolumab and pembrolizumab.
+
+@W 8bb7f770e8
+E: NLPHL stage IA with a single, completely resected, non-bulky peripheral node can be observed after surgery alone; this is the only setting where resection treats HL.
+- Classical HL stage IA still needs chemotherapy.
+- Nodular sclerosis HL needs therapy even with a negative PET after biopsy.
+- Stage IIA mixed cellularity HL needs chemotherapy.
+- Some NLPHL can be observed, so not every patient needs chemotherapy.
+
+@W 87f731a266
+E: Contemporary paediatric Hodgkin therapy uses low-dose involved-site radiotherapy of about 15–25 Gy, often omitted for rapid complete responders.
+- 35–44 Gy was historical or adult dosing, with far more late effects.
+- 50–60 Gy is used for some solid tumours, not HL.
+- 6–8 Gy is too low; it is closer to palliative or total body irradiation doses.
+- 70 Gy is far too high.
+
+@W 132955cb21
+E: Primary hypothyroidism is the commonest thyroid problem after neck irradiation for HL; nodules and thyroid cancer rise after about 10 years.
+- Thyroid cancer is a recognised risk but less common than hypothyroidism.
+- Graves disease can follow radiation but is uncommon.
+- Nodules are common but less frequent than hypothyroidism.
+- Central hypothyroidism follows cranial irradiation to the hypothalamus or pituitary, not neck RT.
+
+@W 5dea8edbdf
+E: Bleomycin pulmonary fibrosis is seen mostly above a cumulative dose of about 200–400 U/m², and the risk rises with chest radiation and high oxygen exposure.
+- 10 U/m² is a single dose, far below the risk range.
+- 50 U/m² is below the usual risk range.
+- 1000 U/m² is far above any dose used.
+- 5000 U/m² is far above any dose used.
+
+@W 7f7c592b43
+E: Women treated with chest radiotherapy for HL should start breast cancer screening with MRI and mammography at age 25 or 8–10 years after RT, whichever is later.
+- Age 50 is the general population age for screening in many countries, too late for these survivors.
+- Age 40 is too late given the early radiation-related risk.
+- Screening right after therapy is too early, because the risk rises later.
+- Screening is recommended, not only investigation of symptoms.
+
+@W 8845e14e82
+E: Male fertility is usually preserved when cumulative cyclophosphamide stays below about 4 g/m² without testicular radiation; above about 9 g/m² infertility is likely.
+- 9 g/m² is the level above which infertility is likely.
+- 15 g/m² would very likely cause infertility.
+- 20 g/m² would very likely cause infertility.
+- There is a dose threshold, so not every dose is safe.
+
+@W 700d10e241
+E: Relapsed or refractory HL is usually treated with reinduction then high-dose chemotherapy and autologous HSCT; brentuximab and PD-1 inhibitors increasingly bridge or consolidate.
+- Observation is inappropriate for relapsed HL.
+- Radiotherapy alone is inadequate for relapsed disease.
+- Allogeneic HSCT is kept for failure after autologous HSCT.
+- Rituximab is used in NLPHL, not classical HL.
+
+@W 7d90e5a7c6
+E: Lanzkowsky lists AFM13 (a CD30/CD16A bispecific that engages NK cells) and anti-CD30 CAR-T cells as early-trial therapies for relapsed HL; brentuximab and checkpoint inhibitors are already established.
+- Rituximab monotherapy is not active in classical HL, whose RS cells are usually CD20-negative.
+- Imatinib targets BCR–ABL1 and KIT and has no role in HL.
+- Blinatumomab targets CD19 in B-ALL.
+- Daratumumab targets CD38 in myeloma and is being tried in T-ALL.
+
+@W 9a895815bc
+E: In AHOD1331, adding brentuximab to chemotherapy (Bv-AVEPC against ABVE-PC) improved 3-year EFS in high-risk paediatric HL, about 92% against 83%, with less radiotherapy.
+- Outcome improved; it did not worsen.
+- Neuropathy was not increased without benefit; EFS improved.
+- The trial was completed and changed practice.
+- Chemotherapy was kept; brentuximab replaced bleomycin.
+
+@W 49a2ad713d
+E: S1826 compared nivolumab-AVD with brentuximab-AVD in advanced HL of adolescents and adults and showed better PFS with nivolumab-AVD.
+- ABVD alone was the older standard, not the S1826 comparator.
+- BEACOPP is an intensive German regimen, not the comparator.
+- Radiotherapy alone is not a treatment for advanced HL.
+- HSCT is for relapse, not first-line comparison.
+
+@W 59125b3d08
+E: EuroNet-PHL-C1 showed that radiotherapy can be omitted in adequate PET responders after OEPA; inadequate responders still receive involved-field radiotherapy.
+- Not all patients can skip radiotherapy; inadequate responders need it.
+- Some patients can safely skip it.
+- The rule applies across stages, not only stage IV.
+- It depends on PET response, not on B symptoms.
+
+@W fd28438d13
+E: Long-term cardiotoxicity after HL therapy comes from anthracyclines and mediastinal radiation, so survivors need echocardiographic surveillance.
+- Vincristine causes neuropathy, not long-term cardiotoxicity.
+- Prednisone is not cardiotoxic long term.
+- Dacarbazine causes nausea and myelosuppression, not cardiotoxicity.
+- Etoposide is linked to secondary AML, not cardiotoxicity.
+
+@W 0ca108f549
+E: Completely resected stage IA NLPHL may be observed; low-dose chemotherapy (AV-PC or CVP) or rituximab is used for residual disease.
+- Intensive BEACOPP is far more therapy than this disease needs.
+- HSCT is not indicated.
+- Whole-body radiotherapy is far too much and is not used.
+- Eight cycles of ABVD is excessive for resected NLPHL.
+
+@W 06313ad0a9
+E: Gonadal toxicity in female HL survivors comes mainly from alkylating agents (cyclophosphamide, procarbazine) and pelvic radiation; dacarbazine replaced procarbazine in some regimens to reduce it.
+- Vincristine is not gonadotoxic.
+- Bleomycin causes lung toxicity, not gonadal toxicity.
+- Doxorubicin is cardiotoxic but only minimally gonadotoxic.
+- Steroids cause osteonecrosis and other toxicities, not gonadal failure.

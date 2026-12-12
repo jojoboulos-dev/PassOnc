@@ -1,0 +1,97 @@
+@W ae45a85389
+E: About 80% of Burkitt lymphoma carries t(8;14) MYC–IGH; the variants t(2;8) and t(8;22) place MYC next to the kappa or lambda light-chain loci.
+- t(14;18) BCL2–IGH is the hallmark of follicular lymphoma.
+- t(2;5) NPM1–ALK is the hallmark of ALCL.
+- t(11;14) CCND1–IGH is the hallmark of mantle cell lymphoma.
+- t(9;22) BCR–ABL1 defines CML and Ph-positive ALL.
+
+@W fe5525edbd
+E: Over 90% of paediatric ALCL is ALK-positive, most often with t(2;5) NPM1–ALK; ALK-negative ALCL is mainly an adult disease.
+- 10% underestimates; ALK negativity, not positivity, is rare in children.
+- 30% underestimates.
+- 50% underestimates; that is closer to ALK positivity in adult ALCL.
+- ALK positivity is the rule in paediatric ALCL.
+
+@W 7cf15a22e5
+E: Endemic Burkitt lymphoma is almost always EBV-positive and typically presents with jaw or facial masses; sporadic Burkitt is about 10–30% EBV-positive and mostly abdominal.
+- Endemic Burkitt has a MYC translocation, like all Burkitt lymphoma.
+- It is CD20-positive, as a mature B-cell lymphoma.
+- It occurs mainly in children in equatorial Africa and New Guinea.
+- Abdominal masses are typical of sporadic Burkitt lymphoma.
+
+@W 555d5edbc2
+E: Paediatric-type follicular lymphoma lacks BCL2 rearrangement (often carrying MAP2K1 mutations), is usually localised stage I–II disease in head and neck nodes, and has an excellent prognosis.
+- It lacks t(14;18), which defines adult follicular lymphoma.
+- Marrow involvement is rare.
+- Transformation is rare, unlike adult follicular lymphoma.
+- Its prognosis is excellent, often after excision alone.
+
+@W 399e108082
+E: Most paediatric lymphoblastic lymphomas are T-cell, typically with an anterior mediastinal mass and pleural effusion.
+- B-lymphoblastic lymphoma is a minority, often presenting in skin, bone or nodes.
+- NK-cell lymphoblastic lymphoma is very rare.
+- Myeloid tumours are myeloid sarcoma, not lymphoblastic lymphoma.
+- Mixed lineage is not typical; that would suggest MPAL.
+
+@W 5dcf0e1772
+E: Wiskott–Aldrich syndrome carries a high NHL risk, as do ataxia telangiectasia, SCID, CVID, X-linked lymphoproliferative disease and Bloom syndrome.
+- Chronic granulomatous disease predisposes to catalase-positive bacterial and fungal infections, not lymphoma.
+- DiGeorge syndrome carries some risk but is not the classic high-risk lymphoma syndrome.
+- Complement deficiencies predispose to Neisseria infection and lupus-like disease.
+- Hyper-IgE syndrome carries some lymphoma risk, but it is best known for eczema, abscesses and pneumatoceles.
+
+@W d389ef12e2
+E: Non-Hodgkin lymphoma is about 7% of childhood cancers, the fourth commonest after leukaemia, CNS tumours and neuroblastoma or HL depending on age.
+- About 25% is closer to the ALL share.
+- 1% underestimates the NHL share.
+- 40% overestimates; no single cancer makes up that much.
+- 15% overestimates; that is closer to the HL share in adolescents.
+
+@W 39ceda8d4b
+E: The four main paediatric NHL groups are Burkitt lymphoma, DLBCL/PMBCL, lymphoblastic lymphoma and ALCL; indolent adult types are rare in children.
+- Follicular, mantle cell, marginal zone lymphoma and CLL are adult indolent lymphomas.
+- Classical HL and NLPHL subtypes are Hodgkin lymphomas, not NHL.
+- MALT lymphoma, follicular lymphoma, CLL and mantle cell lymphoma are adult types.
+- Myeloma, plasmacytoma, MGUS and amyloidosis are plasma cell disorders.
+
+@W 78af654f87
+E: Mature B-NHL in children is dominated by Burkitt lymphoma, with MYC rearrangement, Ki-67 near 100% and a starry-sky appearance.
+- t(14;18) defines follicular lymphoma, which is rare in children.
+- CD5 positivity marks mantle cell lymphoma and CLL.
+- TdT marks lymphoblastic (precursor) lymphoma, not mature B-NHL.
+- ALK fusion defines ALCL, a T-cell lymphoma.
+
+@W 29271eb838
+E: NPM1–ALK comes from t(2;5)(p23;q35), found in about 80% of ALK-positive ALCL; other ALK partners make up the rest.
+- t(8;14) is MYC–IGH in Burkitt lymphoma.
+- t(14;18) is BCL2–IGH in follicular lymphoma.
+- t(11;14) is CCND1–IGH in mantle cell lymphoma.
+- t(9;22) is BCR–ABL1 in CML and Ph-positive ALL.
+
+@W 2193d1ce56
+E: ALCL cells are strongly CD30-positive and ALK-positive, often lose T-cell markers (null phenotype), and include "hallmark cells" with horseshoe-shaped nuclei.
+- CD20 is a B-cell marker; ALCL is T-lineage.
+- TdT marks precursor neoplasms such as lymphoblastic lymphoma.
+- CD10 marks B precursors, Burkitt and germinal centre DLBCL.
+- CD15 and CD30 with weak PAX5 suggest classical Hodgkin lymphoma.
+
+@W cddfc6e036
+E: Primary mediastinal B-cell lymphoma arises from thymic B cells and shares 9p24 (PD-L1/PD-L2) amplification with classical HL; it is common in adolescent girls.
+- It is a mature B-cell lymphoma, not a marrow precursor neoplasm.
+- t(14;18) is a germinal centre lesion of follicular lymphoma, not PMBCL.
+- It is B-lineage, unlike the T-lymphoblastic lymphoma that also causes mediastinal masses.
+- Mantle zone origin describes mantle cell lymphoma.
+
+@W f17356a754
+E: Paediatric DLBCL is mostly germinal centre type and does well on Burkitt-type (LMB/FAB) therapy.
+- Activated B-cell type is commoner in adults.
+- t(14;18) is uncommon in children's DLBCL.
+- It is aggressive, not indolent.
+- HSCT is not needed in first remission.
+
+@W a463fc52c3
+E: Large B-cell lymphoma with IRF4 rearrangement occurs in Waldeyer ring and head and neck nodes of children and young adults, and has a good prognosis.
+- It is a nodal or Waldeyer ring tumour, not marrow-only.
+- It is not mediastinal; that is PMBCL.
+- It is not cutaneous.
+- It is not a CNS lymphoma.

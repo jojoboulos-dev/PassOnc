@@ -1,0 +1,104 @@
+@W 90023bc409
+E: Nodular sclerosis is the dominant HL subtype in adolescents, about three-quarters of cases at 15–19 years, typically with a mediastinal mass.
+- Mixed cellularity is commoner in young children, especially boys, and in low-income countries, and is often EBV-positive.
+- Lymphocyte-depleted HL is rare in children and is linked to HIV and older age.
+- Lymphocyte-rich classical HL is uncommon and usually localised.
+- NLPHL makes up about 5–10% of paediatric HL and is a separate B-cell entity.
+
+@W 4357a73294
+E: Mixed cellularity is the subtype most often EBV-positive, especially in young boys and in low-income countries.
+- Nodular sclerosis in adolescents is usually EBV-negative.
+- NLPHL is essentially EBV-negative.
+- Lymphocyte-rich HL is less often EBV-positive than mixed cellularity.
+- EBV positivity varies widely by subtype, age and setting.
+
+@W 6c97eed725
+E: NLPHL "popcorn" (LP) cells keep a B-cell programme: CD20+, CD45+, with CD15 and CD30 negative.
+- CD30+ CD15+ with weak or absent CD20 describes classical Reed–Sternberg cells.
+- CD3 and CD4 are T-cell markers; in NLPHL they mark the T cells that rosette around LP cells.
+- CD1a and CD207 (langerin) mark Langerhans cell histiocytosis.
+- CD30 with ALK defines ALK-positive ALCL.
+
+@W 87eaf246ac
+E: In COPDAC, dacarbazine replaced the highly gonadotoxic procarbazine of COPP to protect boys' fertility; in the same way, OEPA uses etoposide in place of OPPA's procarbazine.
+- Doxorubicin is in OEPA and was never a procarbazine substitute.
+- Etoposide replaced procarbazine in OEPA (from OPPA), not in COPDAC.
+- Bleomycin is in ABVD and ABVE-PC, not OEPA or COPDAC.
+- Cyclophosphamide was already in COPP and stays in COPDAC.
+
+@W 6dc4bbb08f
+E: Nodular sclerosis HL shows birefringent collagen bands dividing the node into nodules, with lacunar Reed–Sternberg variants.
+- A starry-sky pattern of tingible-body macrophages is typical of Burkitt lymphoma.
+- Emperipolesis (intact lymphocytes inside histiocytes) is the hallmark of Rosai–Dorfman disease.
+- Popcorn cells in B-cell nodules define NLPHL.
+- Diffuse reticulin fibrosis around scattered tumour cells fits lymphocyte-depleted HL.
+
+@W 15cf925f7c
+E: Pruritus is common in HL but is not a B symptom; the B symptoms are unexplained fever above 38°C, drenching night sweats and weight loss over 10% in 6 months.
+- Unexplained fever above 38°C is a B symptom.
+- Drenching night sweats are a B symptom.
+- Loss of over 10% of body weight in 6 months is a B symptom.
+- Pruritus is not a B symptom, so this option is wrong.
+
+@W eff04240ea
+E: On an upright PA chest film, a mediastinal mass is bulky when its width is more than one-third of the thoracic diameter.
+- Mild widening does not reach the bulk threshold.
+- The cardiac shadow is not the reference; the thoracic diameter is.
+- 2 cm describes small nodes, far below bulk; bulky peripheral disease is often defined as 6 cm or more.
+- Tracheal deviation shows a mass effect but does not define bulk.
+
+@W c87238f83d
+E: FDG-PET/CT has replaced routine marrow biopsy in HL staging: focal or patchy marrow uptake means involvement, while diffuse uptake is usually reactive.
+- A bone scan detects bone turnover and is not used to stage HL.
+- A skeletal survey is used for LCH or myeloma, not HL.
+- Pelvic MRI can show marrow disease but is not the staging standard.
+- Gallium scanning was used before PET and is now obsolete.
+
+@W 321b4430cf
+E: Breast cancer is the most important second cancer after chest radiotherapy for HL in girls; risk is highest when irradiated during breast development, and screening starts at age 25 or 8 years after radiotherapy, whichever is later.
+- Osteosarcoma can occur in the radiation field but is much rarer.
+- Secondary AML follows alkylators and etoposide, not chest radiotherapy.
+- Melanoma is not specifically linked to chest radiotherapy.
+- Renal cell carcinoma is linked to neuroblastoma survivors and some syndromes, not HL radiotherapy.
+
+@W 747f275659
+E: Brentuximab vedotin is an anti-CD30 antibody conjugated to monomethyl auristatin E, used in HL and ALCL.
+- Rituximab targets CD20, used in NLPHL and B-NHL.
+- Nivolumab blocks PD-1 and is active in classical HL through a different mechanism.
+- Blinatumomab is a CD19–CD3 bispecific used in B-ALL.
+- Alemtuzumab targets CD52 and is used in conditioning and T-cell disorders.
+
+@W 43b5c9d029
+E: Reed–Sternberg cells amplify 9p24.1, overexpressing PD-L1 and PD-L2, so PD-1 blockade with nivolumab or pembrolizumab works very well in relapsed classical HL.
+- RS cells often lose MHC class I, but that is not what makes PD-1 blockade work so well.
+- Classical HL is derived from germinal centre B cells, not T cells.
+- RS cells usually lack CD19 and other B-cell programme markers.
+- Tumour mutational burden is not uniformly high; the 9p24.1 gain is the key.
+
+@W 9231b4962e
+E: Surgery in HL is mostly for diagnostic biopsy; complete excision followed by observation is an option only for localised stage IA NLPHL.
+- Debulking does not improve survival, as chemotherapy and radiotherapy are curative.
+- Staging laparotomy with splenectomy was abandoned once imaging improved.
+- Mediastinal masses are biopsied, not resected.
+- Systematic lymph node dissection is never part of HL treatment.
+
+@W 0a63231c6a
+E: Left supraclavicular (Virchow) node involvement suggests abdominal para-aortic disease, because the thoracic duct drains into the left venous angle.
+- Right supraclavicular nodes drain the mediastinum and lungs.
+- Posterior cervical nodes are common in HL but do not point to abdominal disease.
+- Occipital nodes drain the scalp.
+- Pre-auricular nodes drain the face and eye.
+
+@W a3f762e562
+E: Relapsed HL is treated with reinduction (for example ICE, gemcitabine–vinorelbine or brentuximab-based) and then autologous HSCT for chemosensitive disease; allogeneic HSCT is kept for relapse after an autograft.
+- Observation is not appropriate for relapsed classical HL.
+- Radiotherapy alone to all sites cannot cure systemic relapse.
+- Allogeneic HSCT is not first salvage and needs prior disease control.
+- Rituximab has no role in classical HL, whose RS cells are CD20-negative.
+
+@W 9ef3f2b0ba
+E: In KEYNOTE-051, pembrolizumab gave high response rates in relapsed or refractory classical HL in children and young adults, and it is used as a bridge to transplant.
+- It is clearly active in relapsed classical HL.
+- Its toxicities are immune-mediated (thyroiditis, pneumonitis, colitis), not neuropathy.
+- It is used in classical HL; NLPHL lacks the 9p24.1 pattern.
+- It is used in children with relapsed classical HL.

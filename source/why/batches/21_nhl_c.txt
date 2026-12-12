@@ -1,0 +1,104 @@
+@W 66f0a20cc4
+E: Lymphoblastic lymphoma is treated like ALL with BFM-type therapy (induction, consolidation, re-intensification and maintenance to about 2 years), giving event-free survival of about 80–90%.
+- Short intensive Burkitt-type (LMB/FAB) courses suit mature B-NHL, whose cells divide fast enough to be cleared without maintenance.
+- CHOP is an adult DLBCL regimen and gave poor results in paediatric LBL.
+- Radiotherapy alone does not control a systemic disease that behaves like ALL.
+- Rituximab targets CD20, which T-lymphoblastic lymphoma lacks.
+
+@W becca8c41b
+E: The Inter-B-NHL ritux 2010 trial showed that adding rituximab to LMB chemotherapy improved event-free survival in high-risk mature B-NHL (stage III with high LDH, stage IV, B-AL).
+- Brentuximab vedotin targets CD30 and is used in ALCL and Hodgkin lymphoma.
+- Crizotinib inhibits ALK and is used in ALK-positive ALCL.
+- Imatinib inhibits BCR–ABL1 in CML and Ph-positive ALL.
+- Nelarabine is a purine analogue used in T-ALL and T-lymphoblastic lymphoma.
+
+@W ee3d0c24a0
+E: ALK-positive ALCL is CD30-positive and driven by ALK fusions, so brentuximab vedotin and ALK inhibitors such as crizotinib are being added to front-line therapy (for example ANHL12P1).
+- Rituximab and ibrutinib target CD20 and BTK in B-cell lymphomas; ALCL is T-lineage.
+- Imatinib and dasatinib inhibit ABL kinases in Ph-positive leukaemias.
+- Bevacizumab blocks VEGF and has no role in ALCL.
+- Venetoclax inhibits BCL-2 and is used in AML and CLL.
+
+@W 0620055f4c
+E: Burkitt lymphoma has a very high growth fraction, so it is treated with short, dose-intensive pulses (about 2 to 6 months) without maintenance, while LBL needs about 2 years of ALL-type therapy.
+- Two to three years of maintenance is the LBL and ALL approach.
+- Cranial irradiation is not needed; IT therapy and high-dose methotrexate cover the CNS.
+- High-dose methotrexate is a core drug in Burkitt therapy.
+- Radiotherapy has no primary role; chemotherapy is curative.
+
+@W c0ed634c70
+E: In PMBCL, PET-positive residual mediastinal disease after chemotherapy (for example after DA-EPOCH-R) remains a reason to consider mediastinal radiotherapy, ideally after biopsy confirms it.
+- Observation is reasonable for PET-negative residual masses, not PET-positive ones.
+- Allogeneic HSCT is not first-line treatment for PMBCL.
+- Whole-brain radiotherapy treats CNS disease, which is rare in PMBCL.
+- Splenectomy has no role in mediastinal lymphoma.
+
+@W 6be6b56d53
+E: Lymphoblastic lymphoma is very radiosensitive, so low-dose emergency radiotherapy usually relieves SVC syndrome within about 48 hours, although steroids and chemotherapy are usually preferred.
+- Two weeks is far slower than the usual response.
+- One month is far slower than the usual response.
+- Radiotherapy works well because LBL is so radiosensitive.
+- Relief within 6 hours cannot be counted on.
+
+@W be560d6271
+E: Weekly single-agent vinblastine gives high response rates and durable remissions in relapsed ALCL; crizotinib and brentuximab vedotin are also used.
+- Rituximab targets CD20, which ALCL lacks.
+- Asparaginase is a key drug in ALL and LBL, not ALCL salvage.
+- Imatinib targets ABL kinases, not ALK.
+- Cytarabine is part of combination regimens but is not the single-agent standard for ALCL.
+
+@W 91e28eadab
+E: To reduce neurocognitive late effects, the BFM group lowered cranial radiotherapy to 12 Gy for lymphoblastic lymphoma and stopped it for most other NHL; many current protocols use none.
+- 24 Gy is the old dose that was abandoned because of late effects.
+- Craniospinal irradiation is not used for CNS prophylaxis in NHL.
+- 18 Gy was the earlier dose that BFM reduced.
+- 30 Gy is a therapeutic dose for established CNS disease, never prophylaxis.
+
+@W 87fcab6ab0
+E: Mature B-NHL is treated with short, intensive LMB/FAB-type chemotherapy (cyclophosphamide, high-dose methotrexate, cytarabine, vincristine, doxorubicin), with rituximab for high-risk disease, over weeks to months.
+- Two years of ALL-type therapy is used for lymphoblastic lymphoma.
+- ABVD is a Hodgkin lymphoma regimen.
+- Radiotherapy alone cannot control this fast-growing systemic disease.
+- Observation is only for completely resected indolent lesions, never mature B-NHL.
+
+@W 7691e40a3b
+E: ALCL99 used short-pulse chemotherapy over about 4 months (dexamethasone, high-dose methotrexate, ifosfamide or cyclophosphamide, etoposide, cytarabine, doxorubicin); ANHL12P1 tested adding brentuximab or crizotinib.
+- ABVD is a Hodgkin lymphoma regimen.
+- Two years of ALL-type therapy is the lymphoblastic lymphoma approach.
+- Radiotherapy alone does not control systemic ALCL.
+- HSCT is reserved for relapsed or refractory disease, not first remission.
+
+@W 31c253c19f
+E: Weekly vinblastine for relapsed ALCL gives high response rates and durable second remissions in many patients, with mild toxicity.
+- Vinblastine is highly active in ALCL.
+- Its main toxicities are cytopenias and neuropathy, not cardiotoxicity; that is anthracyclines.
+- Many remissions are durable, sometimes avoiding transplant.
+- It is used in ALK-positive disease, which is most paediatric ALCL.
+
+@W 239a755991
+E: Only about 20–30% of children with relapsed or refractory mature B-NHL are salvaged, usually with R-ICE then HSCT, or newer options such as CAR-T cells.
+- 90% overestimates; that is close to first-line cure rates.
+- 60% overestimates salvage.
+- Some patients are salvaged, so 0% is too low.
+- 80% overestimates; it is closer to first-line survival.
+
+@W 9ee416308b
+E: CNS prophylaxis in mature B-NHL uses intrathecal therapy and high-dose methotrexate; cranial radiotherapy has been dropped.
+- Cranial radiotherapy is no longer used because chemotherapy prevents CNS relapse without its late effects.
+- CNS prophylaxis is essential, because mature B-NHL can relapse in the CNS.
+- Oral steroids do not reach adequate CSF levels for prophylaxis.
+- Intrathecal rituximab is investigational and is not standard prophylaxis.
+
+@W a17b273854
+E: Burkitt lymphoma carries a very high tumour lysis risk, prevented with hyperhydration, rasburicase and a low-intensity COP prephase; dialysis may be needed.
+- Potassium supplements worsen the hyperkalaemia that TLS causes.
+- Calcium infusions can precipitate with phosphate, so they are used only for symptomatic hypocalcaemia.
+- Fluid restriction worsens TLS; hyperhydration is the basis of prevention.
+- High-dose steroids alone can trigger massive lysis; the prephase uses low doses with close monitoring.
+
+@W 982389c8aa
+E: Rituximab is part of DA-EPOCH-R, now widely used for PMBCL in children and adolescents, and often allows mediastinal radiotherapy to be avoided.
+- Rituximab is not contraindicated; PMBCL is CD20-positive.
+- It adds to chemotherapy and does not replace it.
+- It is used front-line, not only at relapse.
+- ALCL is CD20-negative, so rituximab has no role there.

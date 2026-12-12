@@ -1,0 +1,104 @@
+@W 98158f120e
+E: In Murphy (St Jude) staging every primary intrathoracic tumour (mediastinal, pleural, thymic) is at least stage III, as are extensive unresectable abdominal disease and paraspinal or epidural tumours.
+- Stage I is a single extranodal tumour or nodal area outside the mediastinum and abdomen.
+- Stage II covers regional disease on one side of the diaphragm or a resected GI primary, never a mediastinal primary.
+- Stage IV needs CNS or bone marrow involvement, which a mediastinal mass alone does not give.
+- The "E" suffix belongs to Ann Arbor staging of extranodal extension, not to Murphy staging.
+
+@W c9f7b51db9
+E: Marrow involvement under 25% blasts, or any CNS involvement, makes NHL Murphy stage IV; 25% or more marrow blasts is called leukaemia (for example Burkitt leukaemia).
+- Stage III is extensive disease on both sides of the diaphragm, intrathoracic or abdominal, without marrow or CNS involvement.
+- Stage II is regional disease on one side of the diaphragm.
+- Stage I is a single tumour or nodal area.
+- Leukaemia needs 25% or more marrow blasts; 15% is lymphoma with marrow involvement.
+
+@W 30dba46373
+E: A primary GI tract tumour, usually ileocaecal, with or without mesenteric nodes, that is grossly completely resected is Murphy stage II.
+- Stage I excludes mediastinal and abdominal primaries, even when small.
+- Stage III is extensive abdominal disease that cannot be resected.
+- Stage IV needs CNS or marrow involvement, which this child does not have.
+- "IIIE" is an Ann Arbor-style label and is not used in Murphy staging.
+
+@W af7cc8f4f2
+E: In FAB/LMB-96, group C is CNS involvement or Burkitt leukaemia (marrow blasts 25% or more); group A is resected stage I and resected abdominal stage II, and group B is everything else.
+- Completely resected stage I disease is group A, treated with two short COPAD courses.
+- Resected abdominal stage II is also group A.
+- Unresected stage II without marrow disease is group B.
+- Stage III without CNS disease is group B, unless marrow blasts reach 25%.
+
+@W bbf289843b
+E: With a large anterior mediastinal mass and orthopnoea, general anaesthesia or deep sedation can cause fatal airway or cardiovascular collapse, so diagnose from the least invasive source (pleural fluid, marrow, peripheral node, blood) under local anaesthesia.
+- Mediastinoscopy under general anaesthesia is exactly the high-risk step to avoid while the airway is compressed.
+- Thoracotomy adds the same anaesthetic risk plus a major operation.
+- Empirical radiotherapy before any sampling can destroy the diagnostic tissue; short steroid pre-treatment is a last resort when sampling is unsafe.
+- Deep sedation without airway and cardiac assessment risks the same collapse as general anaesthesia.
+
+@W c5e5d2e68e
+E: Before any procedure or sedation, a large mediastinal mass needs airway and cardiovascular risk assessment (chest CT for tracheal compression, echocardiography for pericardial effusion and outflow obstruction), then the least invasive diagnostic route.
+- Marrow biopsy under general anaesthesia before airway assessment risks collapse at induction.
+- Immediate mediastinoscopy carries the highest anaesthetic risk.
+- Echocardiography is part of the work-up but misses tracheal compression, which needs CT.
+- Lumbar puncture needs flexed positioning that a compressed airway may not tolerate, so imaging comes first.
+
+@W f7f5655a2d
+E: ALCL often spreads non-contiguously to nodes and extranodal sites (skin, bone, soft tissue, lung) and can rarely present in a leukaemic phase or with CNS disease.
+- Follicular lymphoma, rare in children, is indolent and usually localised in the paediatric type.
+- NLPHL is usually localised peripheral nodal disease with an indolent course.
+- MALT lymphoma stays at its mucosal site, typically stomach, and is rare in children.
+- Nodal marginal zone lymphoma is an indolent, localised disease in children.
+
+@W 8063f4d1f8
+E: Murphy stage I is a single extranodal tumour or single nodal area, excluding the mediastinum and abdomen.
+- Any primary mediastinal mass is stage III.
+- Extensive abdominal disease is stage III.
+- CNS involvement is stage IV.
+- Marrow blasts of 25% or more is leukaemia, not a lymphoma stage.
+
+@W c34d677c8d
+E: Murphy stage IV is any of the above with CNS involvement or marrow involvement under 25% blasts; 25% or more is leukaemia.
+- A mediastinal mass alone is stage III.
+- Abdominal disease alone is stage II if resected, stage III if extensive.
+- A single nodal area is stage I.
+- Two or more nodal areas on one side of the diaphragm are stage II.
+
+@W 805d64a13d
+E: Burkitt lymphoma has a doubling time of about 24 to 48 hours, so abdominal disease grows fast, with very high LDH, ascites and a high risk of tumour lysis syndrome.
+- Slow growth over years fits indolent lymphomas, not Burkitt lymphoma.
+- LDH is usually very high and reflects tumour burden.
+- Tumour lysis risk is among the highest of any childhood cancer and needs rasburicase and hydration.
+- A mediastinal mass is typical of T-lymphoblastic lymphoma, not sporadic Burkitt lymphoma.
+
+@W f36a149742
+E: Sporadic Burkitt lymphoma usually presents in the abdomen, especially the ileocaecal region, often with intussusception, pain or ascites.
+- Jaw and orbital masses are typical of endemic (African) Burkitt lymphoma.
+- A mediastinal mass suggests T-lymphoblastic lymphoma.
+- Skin involvement is uncommon in Burkitt lymphoma but common in ALCL.
+- Testicular involvement occurs but is not the usual presentation.
+
+@W 622a5a137a
+E: ALCL often presents with fever and B symptoms, lymphadenopathy and extranodal disease in skin, lung, bone and soft tissue, and can mimic infection.
+- A mediastinal-only mass fits T-lymphoblastic lymphoma or PMBCL; ALCL can involve the mediastinum but rarely only there.
+- Leukocoria is the classic sign of retinoblastoma.
+- Isolated haematuria points to renal or bladder disease such as Wilms tumour or rhabdomyosarcoma.
+- An isolated testicular mass suggests germ cell tumour or leukaemic relapse.
+
+@W 0af4540501
+E: In ALK-positive ALCL, minimal disseminated disease detected by qualitative NPM1–ALK RT-PCR in blood or marrow at diagnosis predicts relapse, and low anti-ALK antibody titres add to the risk.
+- CD10 flow cytometry is used for B-precursor ALL and Burkitt lymphoma, not ALCL.
+- Serum ALP reflects bone or liver and is not a disease marker in ALCL.
+- CSF cytology stages CNS disease and is not minimal disseminated disease.
+- Urine VMA and HVA are catecholamine markers for neuroblastoma.
+
+@W b9e990378a
+E: Pleural or peritoneal effusions in NHL often contain tumour cells, so cytology, flow cytometry and cytogenetics on fluid tapped under local anaesthesia can give the diagnosis without general anaesthesia.
+- Effusions in NHL are usually malignant, not infective.
+- A malignant effusion supports lymphoma rather than excluding it.
+- Effusions do not need radiotherapy; chemotherapy treats them.
+- Effusion cytology can diagnose NHL; Hodgkin lymphoma rarely sheds cells into fluid.
+
+@W 3b6d2f1071
+E: The International Paediatric NHL Staging System (IPNHLSS, 2015) revised Murphy staging to cover extranodal sites such as skin and bone and to record how marrow and CNS involvement were detected (morphology, flow, molecular).
+- Ann Arbor staging is used for Hodgkin lymphoma and adult NHL.
+- Murphy staging was revised, not kept unchanged, because it did not cover newer sites and detection methods.
+- Histology names the subtype but does not stage the disease.
+- LDH is a prognostic marker, not a staging criterion.

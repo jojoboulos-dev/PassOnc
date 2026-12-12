@@ -1,0 +1,104 @@
+@W 3a9a88a60b
+E: The monozygotic twin of an adolescent or young adult with Hodgkin lymphoma has about a 99-fold increased risk, against about 7-fold for siblings, pointing to a strong inherited component.
+- 2-fold underestimates; that is closer to the effect of prior infectious mononucleosis.
+- 7-fold is the sibling risk, not the risk for a monozygotic twin.
+- 20-fold underestimates the twin risk.
+- 500-fold overestimates the twin risk.
+
+@W 374f1d9db9
+E: EBV is found in Reed–Sternberg cells mainly in mixed cellularity HL of boys under 10 in developing countries, and in immunodeficiency.
+- Nodular sclerosis HL in adolescents in high-income countries is usually EBV-negative.
+- NLPHL is EBV-negative.
+- Lymphocyte-rich classical HL in adults is not the classic EBV association.
+- Primary mediastinal B-cell lymphoma is a non-Hodgkin lymphoma of adolescents and young women, and is EBV-negative.
+
+@W c2f3ab8a6e
+E: LMP1 is the transforming EBV protein that mimics CD40 signalling and drives IκBα turnover, activating NF-κB in Reed–Sternberg cells.
+- EBNA-1 keeps the viral episome in dividing cells and is expressed in all latency types.
+- LMP2 mimics B-cell receptor signalling, helping B cells without a functional receptor survive.
+- EBNA-3C is a latency III protein, expressed in PTLD-type lymphomas, not in Hodgkin RS cells.
+- BZLF1 switches EBV into lytic replication.
+
+@W 7f03f7eed0
+E: Hodgkin lymphoma is about 13% of cancers at 15–19 years, against about 6% of all cancers under age 20.
+- 1% underestimates; that is closer to HL's share in young children.
+- 5% underestimates for adolescents; it is near HL's share across all childhood cancer.
+- 30% overestimates; no single cancer makes up that much in adolescents.
+- 50% far overestimates.
+
+@W 1420aae35c
+E: In high-income countries, Hodgkin lymphoma has a bimodal curve, peaking in adolescence and young adulthood and again after 55; HL under 5 is rare and commoner in low-income countries.
+- HL is rare in infancy, so there is no infant peak.
+- Incidence is not flat; it has two peaks.
+- There is a young-adult peak as well as one in older adults.
+- Age 5 is not a peak in high-income countries.
+
+@W 838152300c
+E: In low-income countries, childhood HL presents younger, is male-predominant and is usually EBV-positive mixed cellularity, reflecting early EBV infection.
+- Nodular sclerosis in adolescent girls is the high-income pattern.
+- HL does occur in low-income countries, often at younger ages.
+- It is usually EBV-positive.
+- It occurs in children, not only adults.
+
+@W 10178690de
+E: Delayed exposure to common infections, as with higher socioeconomic status and small families, is linked to young-adult nodular sclerosis HL, like the "late polio" hypothesis.
+- Endemic Burkitt lymphoma is linked to early EBV infection and holoendemic malaria.
+- Childhood mixed cellularity HL is linked to early, not delayed, infection.
+- Infant ALL is linked to in-utero KMT2A rearrangement; delayed infection is proposed for common B-ALL of young children.
+- NLPHL is not the subtype tied to this hypothesis.
+
+@W 33381a2bcd
+E: Prior infectious mononucleosis raises the risk of EBV-positive Hodgkin lymphoma about 3–4-fold, peaking about 2–4 years afterwards.
+- NLPHL is EBV-negative and not linked to infectious mononucleosis.
+- ALL is not linked to infectious mononucleosis.
+- Burkitt lymphoma is linked to EBV mainly in its endemic form, not after infectious mononucleosis in general.
+- Infectious mononucleosis does raise the risk of EBV-positive HL.
+
+@W 09b7b60289
+E: HIV infection and post-transplant immunosuppression are linked to Hodgkin lymphoma, which in these settings is usually EBV-positive and mixed cellularity.
+- Down syndrome raises the risk of leukaemia, not HL.
+- Fanconi anaemia raises the risk of AML and squamous cancers, not mainly HL.
+- Turner syndrome is not linked to HL; it is linked to gonadoblastoma when Y material is present.
+- Diabetes is not linked to HL.
+
+@W 9d57803a91
+E: Siblings of patients with Hodgkin lymphoma have a several-fold increased risk, higher in same-sex siblings, from HLA associations and shared environment.
+- Sibling risk is increased.
+- It is not reduced.
+- 50% far overestimates; the absolute risk stays low.
+- 100% far overestimates.
+
+@W 5a18483d11
+E: Hodgkin lymphoma in children under 10 shows male predominance; in adolescents the sex ratio is roughly equal, with more girls among nodular sclerosis cases.
+- Girls predominate only in adolescent nodular sclerosis HL.
+- Young children show male predominance, not an equal ratio.
+- HL occurs in both sexes.
+- Infants rarely develop HL.
+
+@W 266b23602f
+E: HLA class I alleles are linked to Hodgkin lymphoma, such as HLA-A*01 with EBV-positive HL (HLA-A*02 is protective), and GWAS link HLA-region variants to HL risk.
+- HLA-B27 is linked to spondyloarthritis.
+- HLA-DQ2 is linked to coeliac disease.
+- HLA associations with HL do exist.
+- HLA-DR4 is linked to rheumatoid arthritis and type 1 diabetes.
+
+@W 7307d57480
+E: Over 90% of children with Hodgkin lymphoma are cured, so the main challenge is reducing late effects.
+- 50% underestimates; that is closer to HL outcomes before modern therapy.
+- 70% underestimates current results.
+- 30% far underestimates.
+- 10% far underestimates.
+
+@W 3cd89af75d
+E: NLPHL is about 5–10% of paediatric Hodgkin lymphoma; it is commoner in boys and presents with localised peripheral nodes.
+- 50% overestimates; most paediatric HL is classical.
+- 25% overestimates.
+- 75% overestimates; that is close to the nodular sclerosis share in adolescents.
+- Under 1% underestimates.
+
+@W 9713e33746
+E: EBV status in Hodgkin lymphoma is shown in the tumour itself, by EBER in situ hybridisation or LMP1 immunostaining of Reed–Sternberg cells; plasma EBV DNA can serve as a biomarker.
+- Serum EBV IgM shows recent infection, not whether the tumour carries EBV.
+- The Monospot detects heterophile antibodies of infectious mononucleosis.
+- CSF PCR is used for CNS infection or CNS lymphoma.
+- Blood culture detects bacteraemia and has no role here.

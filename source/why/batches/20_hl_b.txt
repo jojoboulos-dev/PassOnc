@@ -1,0 +1,104 @@
+@W c2b0c648c4
+E: Reed–Sternberg cells of classical HL express CD30 (virtually all) and CD15 (about 70%), lack CD45, and usually lack B-cell antigens apart from weak PAX5.
+- CD20 and CD45 without CD30 describe the LP cells of NLPHL or a B-cell NHL.
+- CD3 and CD57 mark the T cells that rosette around LP cells in NLPHL.
+- Strong CD19 and CD79a point to a B-cell non-Hodgkin lymphoma.
+- CD34 and TdT mark precursor cells, as in lymphoblastic leukaemia.
+
+@W 16ce2b3b31
+E: CD20-positive, CD30- and CD15-negative "popcorn" (LP) cells, ringed by CD3+CD57+ T cells, are characteristic of nodular lymphocyte-predominant HL, a B-cell neoplasm.
+- Nodular sclerosis HL has lacunar cells that are CD30 and CD15 positive.
+- Mixed cellularity HL has classic CD30+CD15+ RS cells in a mixed infiltrate.
+- Lymphocyte-depleted HL has many classic RS cells with few lymphocytes.
+- ALCL cells are CD30 positive, usually ALK positive, and T-lineage.
+
+@W eb9bd8105d
+E: Nodular sclerosis is the commonest HL subtype in adolescents, about 74% at 15–19 years, typically with a mediastinal mass.
+- Mixed cellularity is commoner in young children and in low-income countries.
+- Lymphocyte-rich classical HL is uncommon and seen more in adults.
+- Lymphocyte-depleted HL is rare in children and linked to HIV.
+- NLPHL is about 5–10% of paediatric HL.
+
+@W f94b47b9dc
+E: Lacunar RS cells with broad, birefringent collagen bands dividing the node into nodules define nodular sclerosis HL.
+- Mixed cellularity HL has classic RS cells in a mixed infiltrate without collagen bands.
+- NLPHL has popcorn cells in nodules of small B cells.
+- Lymphocyte-depleted HL has many RS cells with few lymphocytes, sometimes diffuse fibrosis, but not lacunar cells in banded nodules.
+- Burkitt lymphoma is a non-Hodgkin lymphoma with a starry-sky pattern.
+
+@W 65a254c51d
+E: Left supraclavicular node involvement in HL often follows para-aortic disease, spreading upward through the thoracic duct.
+- Mediastinal disease spreads more often to the right supraclavicular nodes.
+- Splenic involvement alone does not explain left supraclavicular spread.
+- Axillary nodes drain the arm and chest wall, not this pathway.
+- Tonsillar spread goes to upper cervical nodes, not to the left supraclavicular fossa.
+
+@W a15df4294e
+E: In RS cells, IKK phosphorylates IκB, targeting it for proteasomal degradation and freeing NF-κB to enter the nucleus; this is driven by NFKBIA or TNFAIP3 mutations or by EBV LMP1, and RS cells depend on it to survive.
+- NF-κB bound to IκB stays inactive in the cytoplasm, which is the opposite of what happens in RS cells.
+- RS cells do have NF-κB, and it is constitutively active.
+- PD-L1 amplification (9p24.1) helps immune evasion; it does not degrade NF-κB.
+- EBV LMP1 activates NF-κB rather than degrading it.
+
+@W bcc978d34a
+E: In NLPHL, the CD20+ LP ("popcorn") cells, which resemble germinal centre centroblasts, are ringed by rosettes of CD3+CD57+ T cells.
+- Eosinophil abscesses are a feature of classical HL.
+- Fibrous collagen bands define nodular sclerosis HL.
+- CD15 marks RS cells and granulocytes, not the rosetting cells of NLPHL.
+- Neutrophil microabscesses are not a feature of NLPHL.
+
+@W 4ac76a932e
+E: Classical HL RS cells come from germinal centre B cells that have lost their B-cell programme; their crippling IGHV mutations would normally trigger apoptosis.
+- T cells are not the origin, although RS cells can express some T-cell markers.
+- RS cells are not macrophages.
+- RS cells are not NK cells.
+- RS cells are not dendritic cells, though they can look similar.
+
+@W 648a54375e
+E: RS cells are typically CD30+, CD15+, weakly PAX5+, CD45− and usually CD20−; weak PAX5 confirms their B-cell origin.
+- Strong CD20 with CD30 negativity describes the LP cells of NLPHL.
+- CD3 and CD4 are T-cell markers.
+- CD19 and CD10 suggest B-ALL or Burkitt lymphoma.
+- CD56 suggests NK-cell or plasma cell neoplasms.
+
+@W 24f89d09ff
+E: Tumour cells are only about 1% of a Hodgkin node; the rest is a reactive infiltrate of T cells, eosinophils, histiocytes and plasma cells.
+- 50% overestimates; that level of tumour cells fits non-Hodgkin lymphoma.
+- 90% overestimates; that fits Burkitt or lymphoblastic lymphoma.
+- 25% overestimates even for lymphocyte-depleted HL.
+- The reactive infiltrate dominates, so tumour cells are never 100%.
+
+@W 57d193c82c
+E: Mixed cellularity HL is linked to younger children, EBV positivity and abdominal and splenic involvement; it is the second commonest subtype.
+- Mediastinal masses in adolescents are typical of nodular sclerosis.
+- Popcorn cells are the LP cells of NLPHL.
+- Mixed cellularity HL has classic RS cells.
+- Few lymphocytes with many RS cells define lymphocyte-depleted HL.
+
+@W f6fc45d63a
+E: 9p24.1 amplification in RS cells raises PD-L1 and PD-L2 expression, explaining the sensitivity of HL to PD-1 blockade such as nivolumab and pembrolizumab.
+- MYC overexpression drives Burkitt lymphoma through t(8;14).
+- BCL2 overexpression drives follicular lymphoma through t(14;18).
+- CD20 loss is not the effect of 9p24.1 amplification.
+- ALK activation drives ALCL through NPM1–ALK t(2;5).
+
+@W 9325525bf3
+E: Lymphocyte-depleted HL is rare in children and is linked to HIV and advanced disease, with abundant RS cells and few lymphocytes.
+- It is rare in children; nodular sclerosis is the commonest.
+- It is a classical HL subtype, not an NLPHL variant.
+- It carries a poor prognosis.
+- It is not specific to infants, who rarely get HL.
+
+@W 809fcad744
+E: NLPHL can transform into diffuse large B-cell lymphoma, often T-cell/histiocyte-rich, so long-term follow-up is needed.
+- AML is not a transformation of NLPHL; it can be a treatment-related second cancer.
+- Burkitt lymphoma is not a typical transformation.
+- T-ALL is a precursor T-cell neoplasm, not a transformation of a B-cell lymphoma.
+- NLPHL transforms to DLBCL, not to classical HL.
+
+@W 1f49a0253f
+E: Immunophenotype separates them: classical HL (including lymphocyte-rich) has CD30+CD15+ RS cells, while NLPHL has CD20+ LP cells that are CD30 and CD15 negative.
+- Classical HL RS cells are usually CD20-negative.
+- Classical HL is CD30-positive.
+- Both come from B cells.
+- Histology alone can overlap; immunophenotype is needed to separate them.

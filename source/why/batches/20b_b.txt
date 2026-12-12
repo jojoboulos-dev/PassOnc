@@ -1,0 +1,104 @@
+@W fd1d312c4d
+E: About 80% of Burkitt lymphoma carries t(8;14) MYC–IGH; the remaining cases have t(2;8) or t(8;22), joining MYC to the kappa or lambda light-chain loci.
+- t(14;18) BCL2–IGH defines follicular lymphoma.
+- t(2;5) NPM1–ALK defines ALK-positive ALCL.
+- t(11;14) CCND1–IGH defines mantle cell lymphoma.
+- t(9;22) BCR–ABL1 defines CML and Ph-positive ALL.
+
+@W 74331075b2
+E: Burkitt lymphoma shows a "starry sky": tingible-body macrophages clearing apoptotic cells scattered among monotonous blasts, with Ki-67 near 100%.
+- Reed–Sternberg cells in a reactive background define Hodgkin lymphoma.
+- Hallmark cells with horseshoe nuclei define ALCL.
+- Follicles with BCL2-positive germinal centres define follicular lymphoma.
+- T-cell rosettes around popcorn cells define NLPHL.
+
+@W 19ece148c6
+E: In a child older than the usual infant age, ileocaecal intussusception with an abdominal mass should suggest a lead point such as sporadic Burkitt lymphoma.
+- Jaw masses are typical of endemic Burkitt lymphoma in equatorial Africa.
+- Isolated skin nodules suggest ALCL, LCH or leukaemia cutis.
+- A pituitary stalk lesion suggests LCH or germinoma.
+- Isolated testicular swelling suggests germ cell tumour or leukaemic infiltration.
+
+@W e1aafb0365
+E: In LMB/FAB, group C is mature B-NHL with CNS disease or 25% or more marrow blasts; group A is completely resected localised disease, and group B is everything else.
+- Group A is resected stage I and resected abdominal stage II.
+- Group B covers unresected disease without CNS involvement or 25% marrow blasts.
+- Stage I is a Murphy stage, not an LMB treatment group.
+- There is no group 0 in LMB/FAB.
+
+@W 6bdd96da18
+E: Inter-B-NHL ritux 2010 showed that adding rituximab to LMB chemotherapy improved event-free survival in high-risk mature B-NHL (about 94% vs 82% at 3 years) and stopped early for benefit.
+- Rituximab improved survival rather than worsening it.
+- Radiotherapy was not part of the trial and is not needed.
+- High-dose methotrexate remained in both arms.
+- Rituximab was added to chemotherapy and is not curative alone.
+
+@W 626a414606
+E: Lymphoblastic lymphoma is treated with ALL-type (BFM-based) therapy for about 2 years including maintenance, with disease-free survival of about 80–90%.
+- LMB-96 is for mature B-NHL.
+- ABVD is for Hodgkin lymphoma.
+- Surgery has no therapeutic role in this systemic disease.
+- Radiotherapy alone cannot control lymphoblastic lymphoma.
+
+@W df82490702
+E: PMBCL had event-free survival below 70% on LMB-96, so it is now treated with DA-EPOCH-R or R-CHOP-type regimens.
+- Burkitt lymphoma does very well on LMB-type therapy.
+- Paediatric-type follicular lymphoma is often cured by excision alone.
+- Germinal centre DLBCL in children does well on LMB-type therapy.
+- MALT lymphoma is indolent and rare in children.
+
+@W 5b62e8c50d
+E: Most paediatric ALCL carries t(2;5) NPM1–ALK; over 90% is ALK-positive.
+- t(8;14) MYC–IGH is Burkitt lymphoma.
+- t(11;22) EWSR1–FLI1 is Ewing sarcoma.
+- t(12;21) ETV6–RUNX1 is the commonest translocation in childhood B-ALL.
+- t(15;17) PML–RARA is acute promyelocytic leukaemia.
+
+@W 46fd3efecf
+E: Weekly single-agent vinblastine is highly active in relapsed ALCL and can give durable remissions; brentuximab vedotin and crizotinib are also effective.
+- High-dose methotrexate is part of first-line ALCL therapy but is not the single-agent salvage standard.
+- Asparaginase is an ALL and LBL drug.
+- Bleomycin is used in HL and germ cell tumours.
+- Hydroxyurea is used for cytoreduction in CML and sickle cell disease.
+
+@W fa6d193da7
+E: Crizotinib, an ALK inhibitor, is active in relapsed ALK-positive ALCL and is also used for ALK-driven neuroblastoma and inflammatory myofibroblastic tumour.
+- Imatinib targets ABL, KIT and PDGFR.
+- Ibrutinib targets BTK in B-cell malignancies.
+- Ruxolitinib targets JAK1/2 in myelofibrosis, HLH and GVHD.
+- Vemurafenib targets BRAF V600E, as in LCH and melanoma.
+
+@W 1919df384d
+E: Radiotherapy in paediatric NHL today is mainly for emergency relief of airway, SVC or cord compression and for selected consolidation; chemotherapy controls the disease, and steroids are usually tried first in emergencies.
+- Stage III disease is treated with chemotherapy, without routine radiotherapy.
+- Cranial radiotherapy is not used in Burkitt lymphoma; IT therapy and high-dose methotrexate protect the CNS.
+- Mediastinal radiotherapy is not routine in T-LBL, even with a large mass.
+- Total body irradiation belongs to transplant conditioning, never stage I lymphoma.
+
+@W f91629b465
+E: Lymphoblastic lymphoma shrinks very fast on steroids, so biopsy should follow within about 48 hours or the tissue may no longer be diagnostic.
+- Infection risk is not the reason for the time limit.
+- Steroids reduce PET avidity temporarily but do not make PET permanently impossible.
+- Biopsy is still possible after steroids; the risk is losing diagnostic tissue.
+- Tumour lysis can start within hours of steroids, so TLS timing is not the reason.
+
+@W 255e3e9d3d
+E: Paediatric-type follicular lymphoma is usually localised, lacks BCL2 rearrangement and is often cured by excision alone; paediatric nodal marginal zone lymphoma behaves similarly.
+- Burkitt lymphoma needs intensive chemotherapy even when resected.
+- T-lymphoblastic lymphoma needs ALL-type therapy.
+- PMBCL needs chemotherapy, usually DA-EPOCH-R.
+- ALK-negative ALCL needs chemotherapy and has a worse outlook than ALK-positive disease.
+
+@W 414f29a7d9
+E: Anti-TNF therapy combined with thiopurines raises the risk of hepatosplenic T-cell lymphoma, an aggressive γδ T-cell lymphoma seen mainly in young men with IBD.
+- Mesalazine alone is not linked to lymphoma.
+- Corticosteroids alone are not linked to this lymphoma.
+- Methotrexate alone is not the classic association.
+- Vedolizumab is gut-selective and is not linked to this lymphoma.
+
+@W e7e5449dce
+E: The COP prephase (low-dose cyclophosphamide, vincristine, prednisone) gently reduces tumour bulk and limits tumour lysis before intensive therapy; less than 20% response to COP is an adverse factor.
+- Stem cell mobilisation uses G-CSF with or without chemotherapy, not COP.
+- It is more than a steroid test; response to COP also carries prognostic weight.
+- COP alone does not induce remission.
+- High-dose methotrexate follows in the main courses; COP does not replace it.
