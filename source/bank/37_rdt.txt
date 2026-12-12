@@ -11,141 +11,141 @@ Q: How does a lateral flow immunochromatographic assay work?
 - It measures the rate of bacterial growth in the presence of an antibiotic
 - It separates proteins by molecular weight in an electric field
 - It detects light emitted when a substrate is cleaved by an enzyme
-E: The format needs no instrument, no training and, for most assays, about 15 minutes.
-W: That is PCR.
-W: That describes susceptibility testing.
-W: That is electrophoresis.
-W: That describes a chemiluminescent immunoassay.
+E: In a lateral flow assay, the sample wicks along a membrane past a labelled antibody; target bound to it is captured at the test line, and a control line confirms the sample flowed.
+W: Repeated heating and cooling to copy DNA is PCR.
+W: Measuring growth in the presence of an antibiotic is susceptibility testing.
+W: Separating proteins by size in an electric field is electrophoresis.
+W: Light from an enzyme cleaving a substrate is a chemiluminescent immunoassay.
 Q: Which five carbapenemase families does NG-Test CARBA 5 detect and distinguish?
 * KPC, OXA-48-like, VIM, IMP and NDM
 - KPC, AmpC, CTX-M, SHV and TEM
 - NDM, VIM, IMP, L1 and L2
 - OXA-23, OXA-24/40, OXA-58, OXA-143 and OXA-235
 - KPC, NDM, mecA, vanA and mcr-1
-E: These are the five enzyme families that account for the great majority of carbapenemase production worldwide.
-W: AmpC, CTX-M, SHV and TEM are not carbapenemases.
-W: L1 and L2 are the Stenotrophomonas enzymes and are not on the assay.
-W: These are the Acinetobacter oxacillinases, which the assay does not target.
-W: mecA, vanA and mcr-1 are not carbapenemases.
+E: NG-Test CARBA 5 detects and tells apart the five main carbapenemase families: KPC, OXA-48-like, VIM, IMP and NDM.
+W: AmpC, CTX-M, SHV and TEM are cephalosporinases and ESBLs, not carbapenemases.
+W: L1 and L2 are Stenotrophomonas enzymes and are not on the assay.
+W: OXA-23, -24/40, -58, -143 and -235 are Acinetobacter carbapenemases the assay does not target.
+W: mecA, vanA and mcr-1 cause methicillin, vancomycin and colistin resistance, not carbapenem resistance.
 Q: Why is NG-Test CARBA 5 described as a phenotypic rather than a genotypic test?
 * It uses antibodies to detect the carbapenemase protein itself, not the gene that encodes it
 - It measures the MIC of meropenem
 - It amplifies blaKPC and blaNDM by PCR
 - It sequences the resistance gene
 - It measures bacterial growth on a carbapenem-containing agar
-E: Because it detects expressed enzyme, a silent gene gives a negative result — which is clinically useful, but it also means a negative strip does not exclude a gene that is not being expressed.
+E: NG-Test CARBA 5 is phenotypic because its antibodies detect the carbapenemase protein itself, not the gene.
 W: It does not measure MICs.
-W: It uses no nucleic acid amplification.
-W: There is no sequencing step.
-W: There is no growth step.
+W: It does not amplify DNA; that would be a genotypic PCR test.
+W: It does not sequence anything.
+W: It has no growth step on selective agar.
 Q: What is the licensed purpose of NG-Test CARBA 5, and what does its label specifically say it is not for?
 * It is an aid to infection control in detecting carbapenemase producers; it is not intended to guide or monitor treatment
 - It is intended to replace susceptibility testing
 - It is intended for direct testing of blood without culture
 - It is intended only for research
 - It is intended to diagnose Acinetobacter infection
-E: In practice a positive result still shapes therapy by naming the enzyme family, but susceptibility testing remains necessary.
-W: Susceptibility testing is still required.
-W: It is performed on colonies, not on whole blood.
-W: It is FDA-cleared for clinical use.
-W: It is cleared for Enterobacterales and P. aeruginosa.
+E: NG-Test CARBA 5 is cleared as an aid to infection control in detecting carbapenemase producers; its label says it is not for guiding or monitoring treatment.
+W: Susceptibility testing is still needed.
+W: It is run on bacterial colonies, not directly on blood.
+W: It is cleared for clinical use, not only research.
+W: It is cleared for Enterobacterales and P. aeruginosa, not Acinetobacter.
 Q: A carbapenem-resistant Klebsiella isolate gives a negative NG-Test CARBA 5 result. What is the most likely explanation?
 * Resistance comes from β-lactamase hyperproduction with porin loss, or from a minor carbapenemase the assay does not target
 - The organism cannot be carbapenem-resistant
 - The strip must have been read too early
 - The isolate must be a contaminant
 - The patient must have been on a carbapenem
-E: A third or more of CRE in some series are not carbapenemase producers, and the minor enzymes SME, IMI, GES and FRI are off-panel.
-W: Non-carbapenemase resistance mechanisms are common.
-W: The result is read at 15 minutes and this does not explain a true negative.
+E: A carbapenem-resistant Klebsiella with a negative CARBA 5 result most likely owes its resistance to β-lactamase overproduction with porin loss, or to a rare carbapenemase the test does not cover.
+W: Carbapenem resistance without a carbapenemase is common.
+W: The strip is read at 15 minutes, and timing does not explain a true negative.
 W: Resistance does not make an isolate a contaminant.
-W: Prior exposure does not cause a false negative.
+W: Prior carbapenem exposure does not cause a false negative.
 Q: An NG-Test CARBA 5 strip shows a faint line in the NDM window but no control line. How is it reported?
 * Invalid — the test must be repeated
 - Positive for NDM
 - Negative
 - Positive for NDM at low level
 - Indeterminate but treat as positive
-E: The control line proves that the sample flowed and the reagents are working; without it no window can be interpreted.
+E: Without a control line the strip is invalid, whatever the test lines show, and must be repeated.
 W: A test line cannot be read without a valid control.
 W: A missing control line does not mean negative.
-W: Lateral flow results are qualitative; faintness is not a level.
-W: An invalid test gives no information at all.
+W: Lateral flow results are yes or no; a faint line does not mean a low level.
+W: An invalid test gives no information.
 Q: How does NG-Test CARBA 5 compare with the Xpert Carba-R PCR assay?
 * Agreement of about 98% with over 99% accuracy per target, available in 15 minutes rather than about an hour
 - It is substantially less accurate but much cheaper
 - It detects more enzyme families
 - It can be run directly on blood whereas PCR cannot
 - It has no published comparison
-E: The gain is speed and simplicity rather than accuracy, which is comparable for the five main families.
-W: Accuracy is comparable, not substantially worse.
-W: Carba-R covers a similar set of targets.
-W: Both are performed after culture.
-W: Several head-to-head studies exist.
+E: NG-Test CARBA 5 agrees with Xpert Carba-R PCR about 98% of the time, with over 99% accuracy per target, and gives a result in 15 minutes rather than about an hour.
+W: Its accuracy is comparable, not much worse.
+W: Carba-R covers a similar set of enzyme families.
+W: Both are run after culture, not directly on blood.
+W: Head-to-head studies have been published.
 Q: What is the prozone effect in cryptococcal antigen lateral flow testing?
 * An enormous antigen load saturates the antibodies and produces a false-negative result on undiluted sample
 - Antigen persists for weeks after successful treatment
 - Cross-reaction with Trichosporon gives a false positive
 - The strip reads positive before the control line appears
 - The assay cannot be used on cerebrospinal fluid
-E: When suspicion is high, the sample is tested in a dilution series.
-W: Antigen persistence is a separate limitation, and causes false positives rather than negatives.
-W: Cross-reaction is a cause of false positives, not the prozone effect.
-W: That describes an invalid strip.
-W: The assay is validated on serum and cerebrospinal fluid.
+E: In the prozone effect, a huge antigen load saturates the antibodies and gives a false negative on undiluted sample; diluting the sample fixes it.
+W: Antigen persisting after treatment causes positive results, not false negatives.
+W: Cross-reaction with Trichosporon gives false positives.
+W: A test line without a control line makes the strip invalid.
+W: The assay is validated on both serum and CSF.
 Q: At what optical density index is serum Aspergillus galactomannan conventionally regarded as positive?
 * 0.5 or more
 - 0.1 or more
 - 1.0 or more
 - 2.0 or more
 - Any detectable signal
-E: The threshold in bronchoalveolar lavage fluid is higher, at 1.0 or more.
-W: This is below the validated threshold.
-W: This is the lavage threshold, not the serum one.
-W: This threshold would miss many cases.
-W: A numerical threshold is used, not mere detectability.
+E: Serum Aspergillus galactomannan is conventionally positive at an optical density index of 0.5 or more.
+W: 0.1 is below the validated threshold.
+W: 1.0 is the threshold used for lavage fluid.
+W: 2.0 would miss many cases.
+W: A numeric threshold is used, not any detectable signal.
 Q: Which factor most reduces the sensitivity of serum galactomannan in a child with leukaemia?
 * Mould-active antifungal prophylaxis
 - Neutropenia
 - Concurrent bacterial infection
 - Recent red cell transfusion
 - Treatment with vancomycin
-E: Sensitivity is highest in neutropenic patients not receiving mould-active drugs, which is why the test performs less well where prophylaxis is routine.
-W: Neutropenia increases, not decreases, the test's yield.
-W: Bacterial infection does not reduce sensitivity.
-W: Transfusion does not affect the assay.
-W: Vancomycin does not interfere.
+E: Mould-active antifungal prophylaxis, such as posaconazole, most reduces the sensitivity of serum galactomannan.
+W: Neutropenia raises the yield, because the fungus invades blood vessels and releases more antigen.
+W: A bacterial infection does not lower sensitivity.
+W: Red cell transfusion does not affect the assay.
+W: Vancomycin does not interfere; older piperacillin–tazobactam batches caused false positives.
 Q: Why is pneumococcal urinary antigen not recommended for diagnosing pneumonia in young children?
 * Nasopharyngeal carriage of Streptococcus pneumoniae is common and produces false-positive results
 - Children do not excrete the antigen
 - The assay requires a catheter specimen
 - It cross-reacts with Haemophilus influenzae
 - It is only validated in meningitis
-E: In adults the test is useful because carriage is far less common.
-W: Antigen is excreted, which is part of the problem.
-W: A clean urine sample is sufficient.
+E: Pneumococcal urinary antigen is not used for pneumonia in young children because many carry S. pneumoniae in the nose, giving false positives.
+W: Children do excrete the antigen, which is part of the problem.
+W: A clean urine sample is enough.
 W: Cross-reaction with H. influenzae is not the stated limitation.
-W: It is a pneumonia test.
+W: It is a pneumonia test, not only a meningitis test.
 Q: A neutropenic child with influenza-like illness has a negative rapid influenza antigen test. What should be done?
 * Confirm with influenza PCR, because antigen sensitivity is only moderate and a negative result does not exclude infection
 - Accept the result and stop oseltamivir
 - Repeat the antigen test on the same swab
 - Treat for bacterial pneumonia instead
 - Send a blood culture and await the result
-E: Rapid antigen tests have high specificity but sensitivity of roughly 50–70%, so PCR is the standard in immunocompromised patients.
-W: Stopping treatment on a negative antigen test risks missing influenza.
-W: Repeating the same low-sensitivity test on the same sample adds nothing.
-W: Switching diagnoses without testing is not justified.
-W: Blood culture does not diagnose influenza.
+E: A negative rapid influenza antigen test in a neutropenic child should be checked by PCR, because the antigen test is only moderately sensitive.
+W: Stopping oseltamivir on a negative antigen test risks missing influenza.
+W: Repeating the same weak test on the same swab adds nothing.
+W: Switching diagnosis without testing is not justified.
+W: Blood cultures do not diagnose influenza.
 Q: Which malaria rapid diagnostic test limitation explains a negative result in a child with Plasmodium falciparum parasitaemia?
 * Deletion of the pfhrp2 and pfhrp3 genes means the parasite does not make the target antigen
 - HRP-2 antigen persists for weeks after treatment
 - The test detects only Plasmodium vivax
 - Thick films are always negative in falciparum malaria
 - The test cannot be used in children
-E: Persistence of HRP-2 for two to five weeks after cure is the opposite problem, producing positive tests in cured patients.
-W: Persistence causes false positives, not false negatives.
-W: These tests detect falciparum antigens.
+E: Some P. falciparum strains have deleted the pfhrp2 and pfhrp3 genes, so they make no HRP-2 antigen and HRP-2 rapid tests read negative.
+W: HRP-2 persisting after treatment gives false positives.
+W: These tests detect falciparum antigens, not only vivax.
 W: Thick films are the reference standard for falciparum.
 W: They are validated in children.
 Q: In two-step Clostridioides difficile testing, what does a positive glutamate dehydrogenase line with a negative toxin line mean?
@@ -154,43 +154,43 @@ Q: In two-step Clostridioides difficile testing, what does a positive glutamate 
 - C. difficile is absent
 - The patient should start vancomycin immediately
 - The sample was collected incorrectly
-E: Glutamate dehydrogenase is a sensitive marker of the organism, while the toxin line is specific but less sensitive.
-W: Toxin was not detected, so colitis is not confirmed.
-W: The organism is present.
-W: Treatment should follow a resolved result and the clinical picture.
-W: The discordance reflects test characteristics, not collection error.
+E: A positive GDH line with a negative toxin line means C. difficile is present but free toxin was not found, so a confirmatory nucleic acid test is needed.
+W: Colitis is not confirmed without toxin or a positive confirmatory test.
+W: GDH shows the organism is present.
+W: Treatment should follow the resolved result and the clinical picture.
+W: The mismatch reflects how the tests work, not sample error.
 Q: Legionella urinary antigen testing has which important limitation?
 * It reliably detects only Legionella pneumophila serogroup 1
 - It cannot be performed on urine
 - It requires a 72-hour incubation
 - It cross-reacts with all Gram-negative bacilli
 - It becomes positive only after 3 weeks of illness
-E: Other species and serogroups require culture on buffered charcoal yeast extract agar or PCR.
-W: Urine is the specimen.
-W: It is a rapid test.
+E: Legionella urinary antigen reliably detects only L. pneumophila serogroup 1, so other serogroups and species are missed.
+W: Urine is the specimen for this test.
+W: It is a rapid test, not a 72-hour culture.
 W: Cross-reactivity is not its main limitation.
-W: It becomes positive early in illness.
+W: It turns positive early in the illness.
 Q: Which immunochromatographic test is used to confirm methicillin resistance in Staphylococcus aureus from a colony?
 * A PBP2a antigen test
 - A galactomannan test
 - A glutamate dehydrogenase test
 - A cryptococcal antigen test
 - A HRP-2 test
-E: PBP2a is the altered penicillin-binding protein encoded by mecA, so detecting it confirms the resistance mechanism directly.
-W: That is for Aspergillus.
-W: That is for C. difficile.
-W: That is for Cryptococcus.
-W: That is for malaria.
+E: A PBP2a antigen test on a colony confirms methicillin resistance in S. aureus.
+W: Galactomannan detects Aspergillus.
+W: Glutamate dehydrogenase detects C. difficile.
+W: Cryptococcal antigen detects Cryptococcus.
+W: HRP-2 detects P. falciparum malaria.
 Q: What is the chief practical advantage of lateral flow testing over PCR in a resource-limited paediatric oncology unit?
 * It needs no instrument, no cold chain for a thermocycler and no specialist training, and gives an answer in about 15 minutes
 - It is more sensitive than PCR for every target
 - It can quantify the organism
 - It detects resistance genes that are not expressed
 - It replaces culture entirely
-E: The trade-off is a narrower target range and, for some assays, lower sensitivity.
-W: PCR is generally the more sensitive method.
-W: Lateral flow results are qualitative.
-W: It detects protein, so unexpressed genes are missed.
+E: Lateral flow tests need no instrument and little training, and give an answer in about 15 minutes, which suits units with limited resources.
+W: PCR is generally more sensitive.
+W: Lateral flow results are qualitative, not quantitative.
+W: Lateral flow detects protein, so genes that are not expressed are missed.
 W: Culture is still needed for susceptibility testing.
 Q: A lateral flow assay is positive for OXA-48-like carbapenemase in a Klebsiella blood isolate. What does this predict about the cephalosporin result?
 * Extended-spectrum cephalosporins may remain active, because OXA-48-like enzymes hydrolyse them poorly
@@ -198,11 +198,11 @@ Q: A lateral flow assay is positive for OXA-48-like carbapenemase in a Klebsiell
 - Cefazolin will be active
 - The organism will be susceptible to meropenem
 - Aztreonam will certainly be active
-E: In practice OXA-48 producers usually also carry an ESBL, so susceptibility testing still decides; ceftazidime-avibactam is a preferred option.
-W: OXA-48 alone spares the expanded-spectrum cephalosporins.
-W: Narrow-spectrum cephalosporins are hydrolysed.
-W: Carbapenem hydrolysis is weak but present, and resistance is expected.
-W: Co-produced ESBLs commonly inactivate aztreonam.
+E: OXA-48-like enzymes break down extended-spectrum cephalosporins poorly, so these drugs may stay active unless an ESBL is also present.
+W: OXA-48 alone spares the extended-spectrum cephalosporins.
+W: Narrow-spectrum cephalosporins such as cefazolin are broken down.
+W: Carbapenem breakdown is weak but present, so meropenem resistance is expected.
+W: ESBLs that often travel with OXA-48 commonly inactivate aztreonam.
 
 @T amr-genetics | Oncologic emergencies and supportive care | The genetics of bacterial resistance: NDM and friends | easy | Rapid diagnostics review 2026
 R: Resistance genes are named with the prefix bla for β-lactamase, then the family and a variant number, as in blaNDM-1. Enzymes are grouped by amino acid sequence into Ambler classes A, C and D, which use a serine at the active site and are therefore inhibitable by avibactam, relebactam and vaborbactam, and class B, the metallo-enzymes, which use zinc and are not. What makes these genes dangerous is their mobility: plasmids carry them between organisms by conjugation, insertion sequences supply strong promoters, transposons move them between plasmid and chromosome, and class 1 integrons collect several cassettes under one promoter so that one selection pressure drags the rest along.
@@ -421,195 +421,195 @@ Q: What sample does the BioFire BCID2 panel require?
 - Serum
 - A nasopharyngeal swab
 - Cerebrospinal fluid
-E: The panel shortens the time from a positive bottle to a named organism; it does not shorten the incubation time needed for the culture to flag.
-W: It is not validated on whole blood and does not replace culture.
-W: Serum is not a validated specimen.
-W: That is the respiratory panel's specimen.
-W: That is the meningitis/encephalitis panel's specimen.
+E: The BCID2 panel runs on a blood culture bottle that has already turned positive, so it speeds identification but does not replace culture.
+W: The panel is not validated on whole blood taken straight from the patient.
+W: Serum is not a validated specimen for BCID2.
+W: A nasopharyngeal swab is the specimen for the respiratory panel.
+W: Cerebrospinal fluid is the specimen for the meningitis/encephalitis panel.
 Q: How many targets does the BCID2 panel contain, and how are they distributed?
 * 43 targets — 26 bacteria, 7 yeasts and 10 antimicrobial resistance genes
 - 14 targets — 6 bacteria, 7 viruses and 1 yeast
 - 22 targets — bacteria, viruses and parasites
 - 33 targets with 7 resistance genes
 - 39 targets covering anaerobes and fastidious organisms
-E: Results are available in about an hour with roughly two minutes of hands-on time.
-W: That is the meningitis/encephalitis panel.
-W: That is the gastrointestinal panel.
-W: That is the pneumonia panel.
-W: That is the joint infection panel.
+E: BCID2 has 43 targets: 26 bacteria, 7 yeasts and 10 resistance genes.
+W: 14 targets with 6 bacteria, 7 viruses and 1 yeast describes the meningitis/encephalitis panel.
+W: 22 targets covering bacteria, viruses and parasites describes the gastrointestinal panel.
+W: 33 targets with 7 resistance genes describes the pneumonia panel.
+W: 39 targets including anaerobes and fastidious organisms describes the joint infection panel.
 Q: Which resistance genes does the BCID2 panel report?
 * mecA/mecC with the SCCmec right extremity junction, vanA/vanB, mcr-1, CTX-M, and IMP, KPC, NDM, OXA-48-like and VIM
 - Only mecA, vanA/B and blaKPC
 - Only the five main carbapenemases
 - rmtC, armA and aac genes
 - gyrA and parC mutations
-E: The first-generation BCID panel carried only mecA, vanA/B and blaKPC; the expansion to Gram-negative determinants is what changed management.
-W: That was the first-generation panel.
-W: Four further determinants are included.
-W: Aminoglycoside resistance genes are not on the panel.
-W: Fluoroquinolone target mutations are not on the panel.
+E: BCID2 reports mecA/mecC with the MREJ, vanA/vanB, mcr-1, CTX-M, and the carbapenemases IMP, KPC, NDM, OXA-48-like and VIM.
+W: mecA, vanA/B and KPC alone was the gene set of the first-generation BCID panel.
+W: The five carbapenemases are only part of the list; mec, van, mcr-1 and CTX-M are also reported.
+W: Aminoglycoside resistance genes such as rmtC, armA and aac are not on the panel.
+W: Fluoroquinolone target mutations in gyrA and parC are not on the panel.
 Q: A BCID2 result on a positive bottle from a child with AML reads "Klebsiella pneumoniae group detected; NDM detected". What is the immediate implication?
 * Carbapenems will not work, and therapy should move to aztreonam-avibactam or cefiderocol while susceptibility testing is awaited
 - Meropenem should be started at high dose
 - Ceftazidime-avibactam should be started
 - No change is needed until the MIC is available
 - The result should be ignored as a probable contaminant
-E: NDM is a metallo-β-lactamase, so the serine inhibitors cannot rescue a β-lactam; the panel gives this information roughly a day before susceptibility results.
-W: An NDM producer hydrolyses carbapenems.
-W: Avibactam does not inhibit metallo-enzymes.
-W: Waiting a further day in a neutropenic child risks avoidable mortality.
-W: Klebsiella in blood is not treated as a contaminant.
+E: NDM is a metallo-β-lactamase that destroys carbapenems, so therapy should move to aztreonam-avibactam or cefiderocol while susceptibilities are awaited.
+W: High-dose meropenem does not overcome an NDM enzyme, which hydrolyses carbapenems.
+W: Avibactam does not inhibit metallo-β-lactamases, so ceftazidime-avibactam alone fails against NDM.
+W: Waiting another day for the MIC in a neutropenic child risks avoidable death.
+W: Klebsiella in the blood is a true pathogen, never dismissed as a contaminant.
 Q: Why can a resistance gene reported by BCID2 not always be attributed to a particular organism?
 * When the culture is polymicrobial, the panel reports organisms and genes separately and cannot say which organism carries the gene
 - The panel does not report organisms at all
 - Resistance genes are reported only as a total count
 - The gene result is always from the first organism listed
 - Resistance genes are never reported in mixed cultures
-E: Roughly a tenth of positive cultures also contain an organism the panel does not cover, which compounds the problem.
-W: It reports both organisms and genes.
-W: Each gene is reported by name.
-W: There is no ordering rule of that kind.
-W: Genes are reported; the difficulty is assigning them.
+E: In a mixed culture the panel lists organisms and genes separately, so it cannot say which organism carries a detected gene.
+W: The panel does report organisms, alongside the genes.
+W: Each gene is reported by name, not as a total count.
+W: No rule ties a gene to the first organism listed.
+W: Genes are still reported in mixed cultures; the problem is assigning them.
 Q: What proportion of samples in the BCID2 clinical study contained an off-panel organism?
 * About 10.6%
 - Under 1%
 - About 25%
 - About 40%
 - Over 60%
-E: A negative panel on a positive bottle therefore never means "no organism"; the Gram stain and the culture still matter.
-W: Off-panel organisms are considerably more common than this.
-W: This overstates the proportion.
-W: This overstates the proportion.
-W: The panel identifies pathogens in more than nine of ten positive cultures.
+E: About 10.6% of samples in the BCID2 clinical study contained an organism not on the panel.
+W: Under 1% understates how often off-panel organisms occur.
+W: About 25% overstates the proportion.
+W: About 40% overstates the proportion.
+W: Over 60% is far too high; the panel identifies the pathogens in more than nine of ten positive cultures.
 Q: How many targets does the Meningitis/Encephalitis panel include, and of what kind?
 * 14 — six bacteria, seven viruses and Cryptococcus neoformans/gattii
 - 43 — bacteria, yeasts and resistance genes
 - 22 — bacteria, viruses and parasites
 - 23 — respiratory viruses and bacteria
 - 7 — bacteria only
-E: Overall sensitivity was 94.2% and specificity 99.8%.
-W: That is the BCID2 panel.
-W: That is the gastrointestinal panel.
-W: That is the respiratory panel.
-W: Viruses and a yeast are included.
+E: The meningitis/encephalitis panel has 14 targets: six bacteria, seven viruses and Cryptococcus neoformans/gattii.
+W: 43 targets of bacteria, yeasts and resistance genes is the BCID2 panel.
+W: 22 targets of bacteria, viruses and parasites is the gastrointestinal panel.
+W: 23 targets of respiratory viruses and bacteria is the respiratory panel.
+W: It is not bacteria only; it includes seven viruses and a yeast.
 Q: Which organisms relevant to an immunocompromised child are NOT covered by the Meningitis/Encephalitis panel?
 * Mycobacterium tuberculosis, Epstein-Barr virus, Toxoplasma, arboviruses and HIV
 - Herpes simplex virus and varicella zoster virus
 - Streptococcus pneumoniae and Neisseria meningitidis
 - Cryptococcus neoformans
 - Enterovirus and human parechovirus
-E: A negative panel therefore cannot end the investigation of encephalitis in a child on chemotherapy.
-W: Both herpesviruses are on the panel.
-W: Both bacteria are on the panel.
-W: This yeast is on the panel.
-W: Both are on the panel.
+E: The meningitis/encephalitis panel does not cover M. tuberculosis, EBV, Toxoplasma, arboviruses or HIV, which matter in an immunocompromised child.
+W: HSV and VZV are both on the panel.
+W: S. pneumoniae and N. meningitidis are both on the panel.
+W: Cryptococcus neoformans/gattii is the panel's yeast target.
+W: Enterovirus and human parechovirus are both on the panel.
 Q: A Meningitis/Encephalitis panel is positive for human herpesvirus 6 in a child with leukaemia and headache. How should this be interpreted cautiously?
 * HHV-6 integrates into the human chromosome in about 1% of people, so a positive result may reflect integrated viral DNA rather than active infection
 - A positive HHV-6 result always indicates encephalitis
 - HHV-6 is never pathogenic
 - The result must be a contaminant from the swab
 - HHV-6 is not on the panel
-E: Interpretation needs the clinical picture, the cerebrospinal fluid findings and sometimes quantitative testing of blood and cerebrospinal fluid.
-W: Positivity alone does not establish disease.
-W: HHV-6 does cause encephalitis, particularly after transplant.
-W: Cerebrospinal fluid is not collected by swab.
-W: It is one of the seven viral targets.
+E: About 1% of people carry HHV-6 integrated into their chromosomes, so a positive CSF result may reflect integrated DNA rather than active infection.
+W: A positive result alone does not prove encephalitis.
+W: HHV-6 does cause encephalitis, especially after stem cell transplant.
+W: CSF is taken by lumbar puncture, not by swab, so swab contamination does not apply.
+W: HHV-6 is one of the panel's seven viral targets.
 Q: Why are bacterial targets on the Pneumonia panel reported semi-quantitatively?
 * Bins of roughly 10⁴ to 10⁷ or more copies per millilitre help separate likely infection from upper-airway colonisation
 - To calculate an MIC
 - To estimate the duration of therapy
 - Because the assay cannot give a yes-or-no answer
 - To identify the resistance gene responsible
-E: Atypical bacteria and viruses on the same panel are reported qualitatively, because colonisation is not the issue for them.
-W: The panel gives no MICs.
-W: Duration is a clinical decision.
-W: It does give qualitative detection as well as a bin.
-W: Genes are reported separately.
+E: Bacterial targets on the pneumonia panel come in bins from about 10⁴ to 10⁷ or more copies/mL, which help separate infection from upper-airway colonisation.
+W: The panel gives no MIC values.
+W: Treatment duration is a clinical decision, not a panel output.
+W: The panel gives a detected or not-detected answer as well as the bin.
+W: Resistance genes are reported separately, not through the bins.
 Q: Which specimens are validated for the BioFire Pneumonia panel?
 * Sputum, including endotracheal aspirate, and bronchoalveolar lavage, including mini-lavage
 - Nasopharyngeal swab only
 - Pleural fluid
 - Blood
 - Nasal wash and throat swab
-E: The Respiratory 2.1 plus panel, with 23 targets, is the nasopharyngeal swab test.
-W: That is the respiratory panel's specimen.
+E: The pneumonia panel is validated on sputum, including endotracheal aspirate, and on bronchoalveolar lavage, including mini-lavage.
+W: A nasopharyngeal swab is the respiratory panel's specimen.
 W: Pleural fluid is not a validated specimen.
-W: Blood is the BCID2 specimen, after culture.
-W: These are upper-airway specimens for a different panel.
+W: Blood is tested with BCID2, after the culture turns positive.
+W: Nasal wash and throat swab are upper-airway specimens for other panels.
 Q: A neutropenic child's Pneumonia panel reports Staphylococcus aureus at 10⁷ copies/mL with mecA/mecC detected. What is the appropriate response?
 * Treat for MRSA pneumonia and confirm with culture and susceptibility testing
 - Ignore it, because mecA cannot be interpreted from respiratory samples
 - Treat with an anti-pseudomonal β-lactam alone
 - Wait for the blood culture
 - Start vancomycin and stop all other antibiotics immediately
-E: A high bacterial bin with a resistance determinant in a symptomatic child is clinically meaningful, though the gene cannot be formally assigned when several staphylococci are present.
-W: A high-level result with a determinant is actionable.
-W: β-lactams do not cover MRSA.
-W: Blood cultures are often negative in pneumonia.
-W: Narrowing to a single agent before the rest of the picture is clear is unsafe in neutropenia.
+E: S. aureus at 10⁷ copies/mL with mecA/mecC should be treated as MRSA pneumonia, then confirmed by culture and susceptibility testing.
+W: A high bin with a resistance gene is actionable, not something to ignore.
+W: An anti-pseudomonal β-lactam alone does not cover MRSA.
+W: Blood cultures are often negative in pneumonia, so waiting for them delays treatment.
+W: Stopping all other antibiotics in a neutropenic child before the full picture is clear is unsafe.
 Q: What is the main stewardship benefit of syndromic blood culture panels?
 * Earlier identification allows broad empiric therapy to be narrowed or escalated roughly a day sooner than conventional methods allow
 - They remove the need for an antimicrobial stewardship team
 - They shorten the time for a blood culture to become positive
 - They provide minimum inhibitory concentrations
 - They eliminate the need for blood cultures
-E: Published benefit depends on the result reaching someone who acts on it, which is why these panels are paired with stewardship review.
-W: The benefit in studies comes from pairing the panel with stewardship intervention.
-W: Incubation time is unchanged.
-W: No MICs are produced.
-W: The panel runs on a positive culture, so cultures remain essential.
+E: Syndromic blood culture panels let teams narrow or escalate broad empiric therapy about a day earlier than conventional identification.
+W: The benefit in studies comes from pairing the panel with a stewardship team, not replacing it.
+W: The panel does not shorten the time for the bottle to turn positive.
+W: The panel gives no MIC values.
+W: The panel runs on a positive culture, so blood cultures are still needed.
 Q: How many targets does the Gastrointestinal panel contain, and what is the chief interpretive pitfall in young children?
 * 22 targets; detection of Clostridioides difficile toxin genes may reflect colonisation, which is common under 2 years
 - 14 targets; false-positive Cryptococcus
 - 43 targets; unassignable resistance genes
 - 39 targets; fastidious anaerobes
 - 23 targets; viral shedding after vaccination
-E: Multiple simultaneous detections are also common, and deciding which organism explains the illness remains a clinical judgement.
-W: That is the meningitis/encephalitis panel.
-W: That is the blood culture panel.
-W: That is the joint infection panel.
-W: That is the respiratory panel.
+E: The gastrointestinal panel has 22 targets, and C. difficile toxin genes in a child under 2 often reflect carriage, not disease.
+W: 14 targets with false-positive Cryptococcus concerns the meningitis/encephalitis panel.
+W: 43 targets with genes that cannot be assigned concerns the blood culture panel.
+W: 39 targets with fastidious anaerobes is the joint infection panel.
+W: 23 targets with viral shedding after vaccination concerns the respiratory panel.
 Q: Which BioFire panel uses 0.2 mL of synovial fluid and covers 39 targets including fastidious anaerobes?
 * The Joint Infection panel
 - The Pneumonia panel
 - The BCID2 panel
 - The Meningitis/Encephalitis panel
 - The Gastrointestinal panel
-E: Its advantage is detection of organisms that grow poorly or not at all in conventional culture.
-W: That panel uses respiratory specimens.
-W: That panel uses a positive blood culture.
-W: That panel uses cerebrospinal fluid.
-W: That panel uses stool.
+E: The joint infection panel tests 0.2 mL of synovial fluid for 39 targets, including fastidious anaerobes.
+W: The pneumonia panel uses respiratory specimens.
+W: The BCID2 panel uses a positive blood culture.
+W: The meningitis/encephalitis panel uses cerebrospinal fluid.
+W: The gastrointestinal panel uses stool.
 Q: What is the single most important limitation shared by all the syndromic panels?
 * They test a fixed list of targets, so anything not on the list is not excluded by a negative result
 - They take longer than conventional culture
 - They cannot detect viruses
 - They require a specialist molecular laboratory
 - They give no result when the organism is resistant
-E: They also give no minimum inhibitory concentrations, so culture-based susceptibility testing is still required.
-W: They are far faster, at about an hour.
-W: Several panels are mostly viral.
+E: Every syndromic panel tests a fixed list of targets, so a negative result does not rule out anything off the list.
+W: The panels take about an hour, far faster than culture.
+W: Several panels are mostly viral, so they do detect viruses.
 W: The cartridges are closed systems designed for routine laboratories.
-W: Resistance does not prevent detection.
+W: Resistance does not stop an organism being detected.
 Q: A child on chemotherapy has a positive BCID2 result for Enterococcus faecium with vanA/vanB detected. What follows?
 * Treat as vancomycin-resistant enterococcus, which usually means linezolid or daptomycin, and confirm by susceptibility testing
 - Continue vancomycin at a higher dose
 - Switch to ampicillin
 - Treat as a contaminant
 - Add gentamicin to vancomycin
-E: Species-level identification of E. faecium was one of the additions in the second-generation panel, and it matters because ampicillin resistance is the rule in this species.
-W: Dose escalation does not overcome van-mediated resistance.
-W: E. faecium is usually ampicillin-resistant.
-W: Enterococcus in the blood of a neutropenic child is not dismissed.
-W: Synergy with an aminoglycoside does not restore vancomycin activity.
+E: E. faecium with vanA/vanB is vancomycin-resistant enterococcus, usually treated with linezolid or daptomycin and confirmed by susceptibility testing.
+W: A higher vancomycin dose does not overcome van-mediated resistance.
+W: E. faecium is usually resistant to ampicillin.
+W: Enterococcus in the blood of a neutropenic child is treated as real, not as a contaminant.
+W: Adding gentamicin does not restore vancomycin activity.
 Q: In a febrile neutropenic child whose blood culture is positive at 10 hours, how does BCID2 change the sequence of care?
 * It names the organism and key resistance determinants within about an hour of the bottle flagging, roughly 24 to 36 hours before conventional identification and susceptibility results
 - It allows antibiotics to be stopped at once
 - It replaces the Gram stain
 - It shortens the time to a positive bottle
 - It confirms clearance of the bloodstream
-E: The label itself states that results are to be interpreted together with the Gram stain.
-W: Treatment is adjusted, not stopped, on a positive result.
-W: Results are interpreted alongside the Gram stain.
-W: Incubation is unchanged.
-W: Clearance is assessed by repeat cultures.
+E: BCID2 names the organism and key resistance genes within about an hour of the bottle flagging, about 24 to 36 hours before conventional results.
+W: A positive result changes antibiotics; it never means stopping them.
+W: The panel is read together with the Gram stain, not instead of it.
+W: The time for the bottle to turn positive is unchanged.
+W: Clearance of the bloodstream is shown by repeat cultures, not by the panel.

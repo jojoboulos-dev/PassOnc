@@ -1,0 +1,125 @@
+@W 76abeca9f0
+E: The BCID2 panel runs on a blood culture bottle that has already turned positive, so it speeds identification but does not replace culture.
+- The panel is not validated on whole blood taken straight from the patient.
+- Serum is not a validated specimen for BCID2.
+- A nasopharyngeal swab is the specimen for the respiratory panel.
+- Cerebrospinal fluid is the specimen for the meningitis/encephalitis panel.
+
+@W 7e9f6c74ae
+E: BCID2 has 43 targets: 26 bacteria, 7 yeasts and 10 resistance genes.
+- 14 targets with 6 bacteria, 7 viruses and 1 yeast describes the meningitis/encephalitis panel.
+- 22 targets covering bacteria, viruses and parasites describes the gastrointestinal panel.
+- 33 targets with 7 resistance genes describes the pneumonia panel.
+- 39 targets including anaerobes and fastidious organisms describes the joint infection panel.
+
+@W 195d138382
+E: BCID2 reports mecA/mecC with the MREJ, vanA/vanB, mcr-1, CTX-M, and the carbapenemases IMP, KPC, NDM, OXA-48-like and VIM.
+- mecA, vanA/B and KPC alone was the gene set of the first-generation BCID panel.
+- The five carbapenemases are only part of the list; mec, van, mcr-1 and CTX-M are also reported.
+- Aminoglycoside resistance genes such as rmtC, armA and aac are not on the panel.
+- Fluoroquinolone target mutations in gyrA and parC are not on the panel.
+
+@W f7cb978715
+E: NDM is a metallo-β-lactamase that destroys carbapenems, so therapy should move to aztreonam-avibactam or cefiderocol while susceptibilities are awaited.
+- High-dose meropenem does not overcome an NDM enzyme, which hydrolyses carbapenems.
+- Avibactam does not inhibit metallo-β-lactamases, so ceftazidime-avibactam alone fails against NDM.
+- Waiting another day for the MIC in a neutropenic child risks avoidable death.
+- Klebsiella in the blood is a true pathogen, never dismissed as a contaminant.
+
+@W 1078cdadc1
+E: In a mixed culture the panel lists organisms and genes separately, so it cannot say which organism carries a detected gene.
+- The panel does report organisms, alongside the genes.
+- Each gene is reported by name, not as a total count.
+- No rule ties a gene to the first organism listed.
+- Genes are still reported in mixed cultures; the problem is assigning them.
+
+@W 4b8ce15b7c
+E: About 10.6% of samples in the BCID2 clinical study contained an organism not on the panel.
+- Under 1% understates how often off-panel organisms occur.
+- About 25% overstates the proportion.
+- About 40% overstates the proportion.
+- Over 60% is far too high; the panel identifies the pathogens in more than nine of ten positive cultures.
+
+@W 23a4298fa5
+E: The meningitis/encephalitis panel has 14 targets: six bacteria, seven viruses and Cryptococcus neoformans/gattii.
+- 43 targets of bacteria, yeasts and resistance genes is the BCID2 panel.
+- 22 targets of bacteria, viruses and parasites is the gastrointestinal panel.
+- 23 targets of respiratory viruses and bacteria is the respiratory panel.
+- It is not bacteria only; it includes seven viruses and a yeast.
+
+@W 2237b81607
+E: The meningitis/encephalitis panel does not cover M. tuberculosis, EBV, Toxoplasma, arboviruses or HIV, which matter in an immunocompromised child.
+- HSV and VZV are both on the panel.
+- S. pneumoniae and N. meningitidis are both on the panel.
+- Cryptococcus neoformans/gattii is the panel's yeast target.
+- Enterovirus and human parechovirus are both on the panel.
+
+@W ef4bf0b401
+E: About 1% of people carry HHV-6 integrated into their chromosomes, so a positive CSF result may reflect integrated DNA rather than active infection.
+- A positive result alone does not prove encephalitis.
+- HHV-6 does cause encephalitis, especially after stem cell transplant.
+- CSF is taken by lumbar puncture, not by swab, so swab contamination does not apply.
+- HHV-6 is one of the panel's seven viral targets.
+
+@W fef6532ece
+E: Bacterial targets on the pneumonia panel come in bins from about 10⁴ to 10⁷ or more copies/mL, which help separate infection from upper-airway colonisation.
+- The panel gives no MIC values.
+- Treatment duration is a clinical decision, not a panel output.
+- The panel gives a detected or not-detected answer as well as the bin.
+- Resistance genes are reported separately, not through the bins.
+
+@W be6f90335d
+E: The pneumonia panel is validated on sputum, including endotracheal aspirate, and on bronchoalveolar lavage, including mini-lavage.
+- A nasopharyngeal swab is the respiratory panel's specimen.
+- Pleural fluid is not a validated specimen.
+- Blood is tested with BCID2, after the culture turns positive.
+- Nasal wash and throat swab are upper-airway specimens for other panels.
+
+@W 7a571e60b4
+E: S. aureus at 10⁷ copies/mL with mecA/mecC should be treated as MRSA pneumonia, then confirmed by culture and susceptibility testing.
+- A high bin with a resistance gene is actionable, not something to ignore.
+- An anti-pseudomonal β-lactam alone does not cover MRSA.
+- Blood cultures are often negative in pneumonia, so waiting for them delays treatment.
+- Stopping all other antibiotics in a neutropenic child before the full picture is clear is unsafe.
+
+@W 2c4470d5a7
+E: Syndromic blood culture panels let teams narrow or escalate broad empiric therapy about a day earlier than conventional identification.
+- The benefit in studies comes from pairing the panel with a stewardship team, not replacing it.
+- The panel does not shorten the time for the bottle to turn positive.
+- The panel gives no MIC values.
+- The panel runs on a positive culture, so blood cultures are still needed.
+
+@W 358534e77e
+E: The gastrointestinal panel has 22 targets, and C. difficile toxin genes in a child under 2 often reflect carriage, not disease.
+- 14 targets with false-positive Cryptococcus concerns the meningitis/encephalitis panel.
+- 43 targets with genes that cannot be assigned concerns the blood culture panel.
+- 39 targets with fastidious anaerobes is the joint infection panel.
+- 23 targets with viral shedding after vaccination concerns the respiratory panel.
+
+@W 94f9182be7
+E: The joint infection panel tests 0.2 mL of synovial fluid for 39 targets, including fastidious anaerobes.
+- The pneumonia panel uses respiratory specimens.
+- The BCID2 panel uses a positive blood culture.
+- The meningitis/encephalitis panel uses cerebrospinal fluid.
+- The gastrointestinal panel uses stool.
+
+@W 57698bc8fa
+E: Every syndromic panel tests a fixed list of targets, so a negative result does not rule out anything off the list.
+- The panels take about an hour, far faster than culture.
+- Several panels are mostly viral, so they do detect viruses.
+- The cartridges are closed systems designed for routine laboratories.
+- Resistance does not stop an organism being detected.
+
+@W c9823349df
+E: E. faecium with vanA/vanB is vancomycin-resistant enterococcus, usually treated with linezolid or daptomycin and confirmed by susceptibility testing.
+- A higher vancomycin dose does not overcome van-mediated resistance.
+- E. faecium is usually resistant to ampicillin.
+- Enterococcus in the blood of a neutropenic child is treated as real, not as a contaminant.
+- Adding gentamicin does not restore vancomycin activity.
+
+@W 04180c57c5
+E: BCID2 names the organism and key resistance genes within about an hour of the bottle flagging, about 24 to 36 hours before conventional results.
+- A positive result changes antibiotics; it never means stopping them.
+- The panel is read together with the Gram stain, not instead of it.
+- The time for the bottle to turn positive is unchanged.
+- Clearance of the bloodstream is shown by repeat cultures, not by the panel.

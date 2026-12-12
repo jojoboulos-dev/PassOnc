@@ -1,0 +1,125 @@
+@W ab363ff346
+E: In a lateral flow assay, the sample wicks along a membrane past a labelled antibody; target bound to it is captured at the test line, and a control line confirms the sample flowed.
+- Repeated heating and cooling to copy DNA is PCR.
+- Measuring growth in the presence of an antibiotic is susceptibility testing.
+- Separating proteins by size in an electric field is electrophoresis.
+- Light from an enzyme cleaving a substrate is a chemiluminescent immunoassay.
+
+@W eca28e203a
+E: NG-Test CARBA 5 detects and tells apart the five main carbapenemase families: KPC, OXA-48-like, VIM, IMP and NDM.
+- AmpC, CTX-M, SHV and TEM are cephalosporinases and ESBLs, not carbapenemases.
+- L1 and L2 are Stenotrophomonas enzymes and are not on the assay.
+- OXA-23, -24/40, -58, -143 and -235 are Acinetobacter carbapenemases the assay does not target.
+- mecA, vanA and mcr-1 cause methicillin, vancomycin and colistin resistance, not carbapenem resistance.
+
+@W ec5f8d07d2
+E: NG-Test CARBA 5 is phenotypic because its antibodies detect the carbapenemase protein itself, not the gene.
+- It does not measure MICs.
+- It does not amplify DNA; that would be a genotypic PCR test.
+- It does not sequence anything.
+- It has no growth step on selective agar.
+
+@W aa11f0c611
+E: NG-Test CARBA 5 is cleared as an aid to infection control in detecting carbapenemase producers; its label says it is not for guiding or monitoring treatment.
+- Susceptibility testing is still needed.
+- It is run on bacterial colonies, not directly on blood.
+- It is cleared for clinical use, not only research.
+- It is cleared for Enterobacterales and P. aeruginosa, not Acinetobacter.
+
+@W 49e7f47e22
+E: A carbapenem-resistant Klebsiella with a negative CARBA 5 result most likely owes its resistance to β-lactamase overproduction with porin loss, or to a rare carbapenemase the test does not cover.
+- Carbapenem resistance without a carbapenemase is common.
+- The strip is read at 15 minutes, and timing does not explain a true negative.
+- Resistance does not make an isolate a contaminant.
+- Prior carbapenem exposure does not cause a false negative.
+
+@W 6076a5b8b0
+E: Without a control line the strip is invalid, whatever the test lines show, and must be repeated.
+- A test line cannot be read without a valid control.
+- A missing control line does not mean negative.
+- Lateral flow results are yes or no; a faint line does not mean a low level.
+- An invalid test gives no information.
+
+@W acdb8721c3
+E: NG-Test CARBA 5 agrees with Xpert Carba-R PCR about 98% of the time, with over 99% accuracy per target, and gives a result in 15 minutes rather than about an hour.
+- Its accuracy is comparable, not much worse.
+- Carba-R covers a similar set of enzyme families.
+- Both are run after culture, not directly on blood.
+- Head-to-head studies have been published.
+
+@W 150b2aa12e
+E: In the prozone effect, a huge antigen load saturates the antibodies and gives a false negative on undiluted sample; diluting the sample fixes it.
+- Antigen persisting after treatment causes positive results, not false negatives.
+- Cross-reaction with Trichosporon gives false positives.
+- A test line without a control line makes the strip invalid.
+- The assay is validated on both serum and CSF.
+
+@W 531f5a4f39
+E: Serum Aspergillus galactomannan is conventionally positive at an optical density index of 0.5 or more.
+- 0.1 is below the validated threshold.
+- 1.0 is the threshold used for lavage fluid.
+- 2.0 would miss many cases.
+- A numeric threshold is used, not any detectable signal.
+
+@W e5107e750d
+E: Mould-active antifungal prophylaxis, such as posaconazole, most reduces the sensitivity of serum galactomannan.
+- Neutropenia raises the yield, because the fungus invades blood vessels and releases more antigen.
+- A bacterial infection does not lower sensitivity.
+- Red cell transfusion does not affect the assay.
+- Vancomycin does not interfere; older piperacillin–tazobactam batches caused false positives.
+
+@W dc6defa13b
+E: Pneumococcal urinary antigen is not used for pneumonia in young children because many carry S. pneumoniae in the nose, giving false positives.
+- Children do excrete the antigen, which is part of the problem.
+- A clean urine sample is enough.
+- Cross-reaction with H. influenzae is not the stated limitation.
+- It is a pneumonia test, not only a meningitis test.
+
+@W 0d3b7bd4bb
+E: A negative rapid influenza antigen test in a neutropenic child should be checked by PCR, because the antigen test is only moderately sensitive.
+- Stopping oseltamivir on a negative antigen test risks missing influenza.
+- Repeating the same weak test on the same swab adds nothing.
+- Switching diagnosis without testing is not justified.
+- Blood cultures do not diagnose influenza.
+
+@W 4453d05655
+E: Some P. falciparum strains have deleted the pfhrp2 and pfhrp3 genes, so they make no HRP-2 antigen and HRP-2 rapid tests read negative.
+- HRP-2 persisting after treatment gives false positives.
+- These tests detect falciparum antigens, not only vivax.
+- Thick films are the reference standard for falciparum.
+- They are validated in children.
+
+@W 1810d6624b
+E: A positive GDH line with a negative toxin line means C. difficile is present but free toxin was not found, so a confirmatory nucleic acid test is needed.
+- Colitis is not confirmed without toxin or a positive confirmatory test.
+- GDH shows the organism is present.
+- Treatment should follow the resolved result and the clinical picture.
+- The mismatch reflects how the tests work, not sample error.
+
+@W 79fb7d927f
+E: Legionella urinary antigen reliably detects only L. pneumophila serogroup 1, so other serogroups and species are missed.
+- Urine is the specimen for this test.
+- It is a rapid test, not a 72-hour culture.
+- Cross-reactivity is not its main limitation.
+- It turns positive early in the illness.
+
+@W caecf3e5ae
+E: A PBP2a antigen test on a colony confirms methicillin resistance in S. aureus.
+- Galactomannan detects Aspergillus.
+- Glutamate dehydrogenase detects C. difficile.
+- Cryptococcal antigen detects Cryptococcus.
+- HRP-2 detects P. falciparum malaria.
+
+@W 1adbfb65de
+E: Lateral flow tests need no instrument and little training, and give an answer in about 15 minutes, which suits units with limited resources.
+- PCR is generally more sensitive.
+- Lateral flow results are qualitative, not quantitative.
+- Lateral flow detects protein, so genes that are not expressed are missed.
+- Culture is still needed for susceptibility testing.
+
+@W 967bf8e427
+E: OXA-48-like enzymes break down extended-spectrum cephalosporins poorly, so these drugs may stay active unless an ESBL is also present.
+- OXA-48 alone spares the extended-spectrum cephalosporins.
+- Narrow-spectrum cephalosporins such as cefazolin are broken down.
+- Carbapenem breakdown is weak but present, so meropenem resistance is expected.
+- ESBLs that often travel with OXA-48 commonly inactivate aztreonam.
