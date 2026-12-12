@@ -1,0 +1,90 @@
+@W 0377e4e589
+E: About 60% of patients with severe congenital neutropenia have heterozygous ELANE (neutrophil elastase) mutations; HAX1 causes the recessive Kostmann form.
+- HAX1 causes recessive Kostmann syndrome, sometimes with neurological problems.
+- SBDS causes Shwachman–Diamond syndrome.
+- CXCR4 gain-of-function causes WHIM syndrome.
+- GATA2 deficiency causes MonoMAC syndrome with monocytopenia and B and NK lymphopenia.
+
+@W 26e6c15fcd
+E: Kostmann's original families had autosomal recessive HAX1 mutations; HAX1 normally blocks apoptosis in myeloid cells.
+- Autosomal dominant ELANE mutations cause most SCN, but not Kostmann's original form.
+- X-linked WAS gain-of-function mutations cause X-linked neutropenia.
+- Autosomal dominant CXCR4 mutations cause WHIM syndrome.
+- Kostmann syndrome is not mitochondrial; Barth syndrome (TAZ) involves mitochondrial lipids.
+
+@W 7436662319
+E: SCN marrow shows maturation arrest at the promyelocyte or myelocyte stage, few mature neutrophils, and more monocytes and eosinophils.
+- Absent megakaryocytes fit TAR or amegakaryocytic thrombocytopenia.
+- Erythroid aplasia fits DBA or TEC.
+- Ring sideroblasts fit sideroblastic anaemia.
+- A fatty marrow with all lines absent fits aplastic anaemia.
+
+@W 06dee1f69b
+E: Over 95% of SCN patients respond to G-CSF, which changed survival from death before age 2 to survival into adulthood.
+- 10% greatly underestimates it.
+- 30% underestimates it.
+- 60% underestimates it.
+- Most patients respond.
+
+@W 3aa7daf256
+E: Monosomy 7 accounts for about half of the clonal changes that emerge in SCN, so periodic marrow cytogenetics are needed.
+- Trisomy 8 occurs but less often.
+- t(8;21) is a de novo AML translocation with a good prognosis.
+- 5q deletion is typical of adult MDS.
+- t(15;17) is acute promyelocytic leukaemia.
+
+@W ee0cd6f59b
+E: SCN patients often acquire truncating mutations in the cytoplasmic domain of the G-CSF receptor (CSF3R) before MDS or AML.
+- FLT3-ITD occurs in some AML but is not the SCN marker.
+- NPM1 mutations occur in de novo AML with a normal karyotype.
+- BCR-ABL1 defines CML and some ALL.
+- JAK2 V617F drives myeloproliferative neoplasms.
+
+@W 3d4576bc07
+E: SCN patients needing more than about 8 µg/kg/day of G-CSF had a 40% risk of MDS/AML at 10 years, against 11% in good responders; this is an indication for HSCT.
+- 0.5 µg/kg/day is a low dose and does not signal risk.
+- 2 µg/kg/day is below the usual starting dose.
+- The risk is linked to high dose needs, not to any dose.
+- Doses under 5 µg/kg/day show a good response and are reassuring.
+
+@W 0fbbf2bd33
+E: G-CSF in SCN aims for an ANC of about 1000–1500/µL that keeps the patient free of infection, at the lowest effective dose.
+- Over 10,000/µL is excessive and means too high a dose.
+- Over 5000/µL is more than needed.
+- About 200/µL leaves the patient at high infection risk.
+- A normal count is not required.
+
+@W cd6508de9c
+E: WHIM syndrome (warts, hypogammaglobulinaemia, infections, myelokathexis) is an autosomal dominant CXCR4 gain-of-function disorder that keeps neutrophils in the marrow.
+- MonoMAC syndrome (GATA2) causes monocytopenia, mycobacterial infection and MDS, without myelokathexis.
+- Kostmann syndrome (HAX1) causes severe neutropenia without warts.
+- Shwachman–Diamond syndrome (SBDS) causes neutropenia with pancreatic insufficiency.
+- Barth syndrome (TAZ) causes neutropenia with cardiomyopathy.
+
+@W d892e05616
+E: MIRAGE syndrome (MDS, infection, growth restriction, adrenal hypoplasia, genital anomalies, enteropathy) comes from SAMD9 mutations; both SAMD9 and SAMD9L disease can progress to monosomy 7 MDS.
+- Ataxia–pancytopenia syndrome (SAMD9L) causes ataxia and cytopenias without adrenal hypoplasia.
+- Pearson syndrome is a mitochondrial DNA deletion with sideroblastic anaemia.
+- Revesz syndrome is a TINF2 form of dyskeratosis congenita with retinopathy.
+- Dubowitz syndrome causes microcephaly, growth failure and eczema.
+
+@W 9e60c43d6e
+E: Reticular dysgenesis, from AK2 mutations, is a stem cell disorder with failed myeloid and lymphoid maturation, causing severe neutropenia, lymphopenia and deafness; HSCT can cure it.
+- Isolated red cell aplasia is DBA or TEC.
+- Low platelets with absent radii is TAR syndrome.
+- Telomere disorders include dyskeratosis congenita.
+- Mitochondrial DNA deletion causes Pearson syndrome; AK2 is a nuclear gene for a mitochondrial enzyme.
+
+@W 4abed45136
+E: About 90% of Shwachman–Diamond syndrome patients have biallelic SBDS mutations; SDS combines neutropenia and pancreatic insufficiency.
+- ELANE causes severe congenital and cyclic neutropenia.
+- RPS19 is the main DBA gene.
+- DKC1 causes X-linked dyskeratosis congenita.
+- MPL mutations cause congenital amegakaryocytic thrombocytopenia.
+
+@W d85a8063c5
+E: Acquired truncating CSF3R (G-CSF receptor) mutations signal leukaemic transformation in SCN; once MDS or AML develops, HSCT is mandatory.
+- ELANE mutations are germline and cause the SCN itself.
+- HAX1 mutations are germline and cause Kostmann syndrome.
+- G6PC3 mutations are germline and cause SCN with heart defects and prominent veins.
+- SBDS mutations are germline and cause Shwachman–Diamond syndrome.

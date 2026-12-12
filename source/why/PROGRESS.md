@@ -65,6 +65,8 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/02_systemic.txt | 36 | done |
 | heme/03_anemia_approach.txt | 26 | done (6 distractors fixed) |
 | heme/04_nutritional.txt | 109 | done (3 distractors fixed, 1 stem flagged) |
+| heme/05_nodes_spleen.txt | 25 | done |
+| heme/06_bmf.txt | 137 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.

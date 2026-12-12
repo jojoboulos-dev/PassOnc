@@ -1,0 +1,244 @@
+@W 9e384dc569
+E: Severe aplastic anaemia (Camitta) needs marrow cellularity under 25% plus at least two of: neutrophils under 500/µL, platelets under 20,000/µL, reticulocytes under 20,000/µL.
+- Cellularity under 50% with a single cytopenia is far looser than the Camitta criteria.
+- Neutrophils under 1500/µL and platelets under 100,000/µL describe mild cytopenias.
+- Haemoglobin and reticulocyte percentage alone do not define severity.
+- Splenomegaly argues against aplastic anaemia and points to another diagnosis.
+
+@W f6a0c56177
+E: Very severe aplastic anaemia is severe disease with neutrophils under 200/µL.
+- Under 1000/µL is moderate neutropenia.
+- Under 500/µL is the neutrophil threshold for severe, not very severe, disease.
+- Under 1500/µL is mild neutropenia.
+- The very severe threshold is 200/µL, not 50/µL.
+
+@W e4a6ad58f1
+E: Interferon-γ is central to acquired aplastic anaemia: activated T cells release it with TNF, raising Fas on stem cells and driving their apoptosis.
+- IL-6 drives inflammation and hepcidin but is not the central mediator.
+- Erythropoietin is a growth factor; its level is high in aplastic anaemia, not causal.
+- Thrombopoietin is raised as a response to low platelets, not a cause.
+- IL-10 is an anti-inflammatory cytokine.
+
+@W d21f230809
+E: At least 70% of acquired aplastic anaemia is idiopathic, with no cause found.
+- About 10% greatly underestimates it.
+- About 30% underestimates it.
+- About 50% underestimates it.
+- Some cases are secondary to drugs, toxins or hepatitis.
+
+@W 55109c1e68
+E: Splenomegaly and lymphadenopathy are not features of aplastic anaemia and point to another diagnosis, such as leukaemia, lymphoma, storage disease or a rheumatological disorder.
+- Typical aplastic anaemia has no enlarged organs.
+- Fanconi anaemia does not cause splenomegaly or lymphadenopathy.
+- Drug-induced aplasia does not cause enlarged organs.
+- Post-hepatitis aplastic anaemia does not cause lymphadenopathy.
+
+@W 58d0e2bfd1
+E: Post-hepatitis aplastic anaemia usually follows seronegative hepatitis, not hepatitis A, B or C.
+- Hepatitis A is not the usual preceding infection.
+- Hepatitis B is not the usual preceding infection.
+- Hepatitis C is not the usual preceding infection.
+- Hepatitis E is not the usual preceding infection.
+
+@W 1c89a5fd46
+E: Flow cytometry for GPI-anchored proteins such as CD59 detects PNH clones in a child with aplastic anaemia.
+- The Ham test is obsolete and insensitive.
+- Osmotic fragility tests for hereditary spherocytosis.
+- The DAT detects immune haemolysis.
+- Haemoglobin electrophoresis looks for haemoglobinopathies.
+
+@W 0b0540020f
+E: A marrow trephine biopsy is essential because it shows true cellularity and excludes a diluted aspirate, granulomas, fibrosis or leukaemia.
+- PNH is tested by flow cytometry of blood.
+- Telomere length is measured by flow-FISH on blood.
+- Chromosome breakage is tested with DEB or MMC on blood lymphocytes.
+- HLA typing is done on blood.
+
+@W 37caf1866c
+E: HLA typing for the child and family should be done at diagnosis, so transplant can happen quickly before long neutropenia and many transfusions worsen the outcome.
+- Waiting for IST to fail delays a possible transplant.
+- A PNH clone does not decide when to type.
+- Waiting 6 months adds transfusions and sensitisation.
+- HSCT is first-line therapy when a matched sibling exists.
+
+@W 34d4a67fc6
+E: Methotrexate causes predictable, dose-dependent, quickly reversible marrow suppression, like other antimetabolites and alkylators; chloramphenicol can cause both this and idiosyncratic aplasia.
+- Gold causes unpredictable, idiosyncratic aplasia.
+- Phenylbutazone causes idiosyncratic aplasia.
+- Quinacrine causes idiosyncratic aplasia.
+- Chlorpropamide causes idiosyncratic aplasia.
+
+@W 58113274c1
+E: Acquired aplastic anaemia occurs in about 2 per million people per year in Western countries, and more often in parts of Asia.
+- 2 per thousand would make it a common disease.
+- 20 per million overestimates it; even Asian rates are about 4–6 per million.
+- 200 per million overestimates it a hundredfold.
+- 1 per billion greatly underestimates it.
+
+@W a788493b61
+E: A normal karyotype, with expert review of morphology, helps exclude hypocellular MDS; clonal cytogenetic changes and dysplasia favour MDS.
+- HbF can be raised in both.
+- The DAT has no bearing on MDS versus aplastic anaemia.
+- Splenomegaly suggests a different diagnosis, not MDS.
+- A low reticulocyte count occurs in both.
+
+@W 4141808cb2
+E: In acquired aplastic anaemia, activated T cells release IFN-γ and TNF-α, which raise Fas on CD34+ progenitors and trigger apoptosis; this is why immunosuppression works.
+- IL-6 and IL-1 are inflammatory cytokines but not the key mediators.
+- TPO and EPO are growth factors raised in response to cytopenias.
+- IL-10 and TGF-β are mainly regulatory and not the main mediators.
+- GM-CSF and IL-3 stimulate blood cell production.
+
+@W e4871e90ad
+E: Relatives should not donate blood in aplastic anaemia, because transfusion could sensitise the child to minor antigens shared with a future sibling stem cell donor and raise the risk of rejection.
+- Blood from relatives is not more infectious.
+- ABO compatibility varies; it is not the reason.
+- Relatives do not have acquired aplastic anaemia.
+- Blood from relatives can be irradiated.
+
+@W 67bd8cfd9a
+E: Blood products are irradiated after immunosuppressive therapy to prevent transfusion-associated GVHD, by stopping donor lymphocytes from dividing in an immunosuppressed host.
+- Irradiation does not kill CMV; leukodepletion or CMV-negative products reduce that risk.
+- Irradiation does not prevent iron overload.
+- Leukodepletion, not irradiation, reduces alloimmunisation.
+- Irradiation does not lengthen platelet survival.
+
+@W b899b287f1
+E: Antifibrinolytics such as ε-aminocaproic acid are avoided with haematuria, because clots can block the urinary tract.
+- Nosebleeds are a common reason to use antifibrinolytics.
+- Gum bleeding is a common reason to use them.
+- Heavy periods are a common reason to use them.
+- Petechiae are not a contraindication.
+
+@W 9a6afc1678
+E: Empirical antifungal therapy is added after 4–7 days of fever despite broad-spectrum antibiotics.
+- At the first fever, bacteria are the main concern.
+- After 24 hours of fever is too early.
+- After 3 weeks of fever is far too late.
+- Waiting for a positive fungal culture is too late, because cultures are often negative.
+
+@W f388d2153a
+E: Patients on immunosuppressive therapy for aplastic anaemia need Pneumocystis prophylaxis with co-trimoxazole or pentamidine.
+- Penicillin V prophylaxis is for asplenia.
+- IVIG is not routine.
+- Acyclovir alone is not the key prophylaxis.
+- Isoniazid is given only for latent tuberculosis.
+
+@W 0a9dcef8e6
+E: In an adolescent with severe aplastic anaemia, periods should be suppressed with hormonal treatment, and aspirin and other platelet-inhibiting drugs avoided.
+- Aspirin inhibits platelets and worsens bleeding.
+- Daily platelet transfusions during each period are impractical and sensitising.
+- Endometrial ablation is inappropriate in a young woman.
+- Heavy bleeding with severe thrombocytopenia needs active management.
+
+@W 7eca1443a3
+E: Avoiding rectal temperatures and keeping the perianal area clean and free of fissures reduces infection in neutropenic patients; they should stay out of hospital when they can.
+- Rectal temperatures risk perianal infection.
+- Admission throughout the illness adds exposure to hospital infections.
+- Enemas risk perianal infection.
+- Weekly marrow cultures are not done.
+
+@W 423aef63f9
+E: Single-donor platelets are preferred in aplastic anaemia, because fewer donor exposures mean less sensitisation.
+- Platelets from relatives risk sensitising against a future sibling donor.
+- Unirradiated whole blood is not used.
+- Fresh frozen plasma contains no platelets.
+- Cryoprecipitate contains no platelets.
+
+@W 4bb512113b
+E: The ATG skin test is read at 10 minutes, and a wheal of 3 mm or more suggests sensitivity, which calls for desensitisation or another product.
+- It is an immediate-type test, read at 10 minutes, not at 48 hours.
+- It is not read at 1 minute.
+- It is used with horse ATG.
+- It is not read at 24 hours.
+
+@W aaa83c951c
+E: Lanzkowsky highlights that IV co-trimoxazole lowers ciclosporin levels, whereas azoles raise them; levels guide dosing.
+- Fluconazole raises ciclosporin levels.
+- Vancomycin does not lower levels, though it adds kidney toxicity.
+- Penicillin does not raise levels.
+- Ceftriaxone is not the interaction highlighted.
+
+@W 50fdf0f27f
+E: Horse ATG (Atgam) for severe aplastic anaemia is 40 mg/kg/day IV for 4 days; rabbit ATG is about 3.5–5 mg/kg/day.
+- 5 mg/kg/day is in the range of rabbit ATG, not horse ATG.
+- ATG is given IV, not orally.
+- It is given over 4 days, not as a single dose.
+- 2 mg/kg/day for 14 days is not the regimen.
+
+@W 3078983ab6
+E: Steroids are given with ATG to prevent serum sickness from the foreign animal protein, with methylprednisolone followed by a prednisone taper.
+- Steroids do not treat aplastic anaemia.
+- Steroids do not raise platelets in aplastic anaemia.
+- Steroids do not prevent ciclosporin toxicity.
+- Steroids raise, rather than prevent, the risk of Pneumocystis.
+
+@W 4b41ed23c4
+E: Serum sickness appears about 7–10 days after ATG and is treated by increasing the steroid dose.
+- Reactions within an hour are infusion reactions.
+- Day 2 is too early for immune-complex disease.
+- 6 weeks is too late.
+- 6 months is too late.
+
+@W 1d3f0e6de7
+E: Ciclosporin starts at about 10 mg/kg/day and is adjusted to trough levels of 200–400 ng/mL.
+- 50–100 ng/mL is too low to be effective.
+- 500–800 ng/mL is above target and risks kidney toxicity.
+- Over 1000 ng/mL is toxic.
+- Levels are monitored to guide the dose.
+
+@W 9978e9c775
+E: Ciclosporin is reduced when creatinine rises more than 30% above baseline, by 2 mg/kg/day each week until it normalises.
+- A fall in platelets reflects the disease, not ciclosporin dose.
+- A rise in reticulocytes is a sign of response, not a dose trigger.
+- Hirsutism is cosmetic and does not set the dose.
+- A trough of 300 ng/mL is within the target range.
+
+@W d523c323ad
+E: About 75–85% of children with SAA respond to ATG plus ciclosporin by 3–6 months, though responses can be slow or partial and relapse occurs.
+- 10–20% greatly underestimates it.
+- 30–40% underestimates it.
+- About 50% underestimates it.
+- Not every child responds.
+
+@W eb347411d6
+E: Eltrombopag, a TPO receptor agonist, is approved first-line with ATG and ciclosporin, improving overall and complete response when started on day 1.
+- Romiplostim is a TPO agonist used in ITP but not the approved first-line partner here.
+- G-CSF is not part of first-line treatment.
+- Erythropoietin does not help aplastic anaemia.
+- Danazol is used for telomere disorders such as dyskeratosis congenita.
+
+@W 1de000ac5b
+E: Fluconazole raises ciclosporin levels by blocking CYP3A4, as do erythromycin, nifedipine and metoclopramide; enzyme inducers lower them.
+- Rifampin induces CYP3A4 and lowers levels.
+- Phenytoin induces CYP3A4 and lowers levels.
+- Carbamazepine induces CYP3A4 and lowers levels.
+- Phenobarbital induces CYP3A4 and lowers levels.
+
+@W 0517843c90
+E: Patients of East or Southeast Asian ancestry receive half the usual eltrombopag dose, because they have higher drug exposure.
+- Doubling the dose would raise toxicity.
+- A dose change is needed.
+- Eltrombopag is oral only.
+- It is not avoided; the dose is halved.
+
+@W aca4781d6f
+E: A partial response to IST means freedom from transfusions with counts above SAA thresholds (ANC 500, platelets 20,000, reticulocytes 20,000/µL or more) but not normal.
+- Normal blood counts define a complete response.
+- Any rise in platelets is not enough.
+- Still needing transfusions means no response.
+- Halving transfusions is not the definition.
+
+@W 209ba58409
+E: A creatinine more than twice normal contraindicates IST, as do organ failure expected to be fatal within 7–10 days and pregnancy.
+- Young age is not a contraindication; children respond well.
+- A 1% PNH clone does not prevent IST.
+- Prior platelet transfusion does not prevent IST.
+- Very severe neutropenia is not a contraindication.
+
+@W 57d51b514b
+E: Ciclosporin causes gum hyperplasia and hirsutism, with nephrotoxicity, tremor, hypertension, high potassium and low magnesium.
+- It causes hirsutism, not hair loss.
+- It causes high potassium, not low.
+- It causes low magnesium, not high.
+- It causes hypertension, not hypotension.
