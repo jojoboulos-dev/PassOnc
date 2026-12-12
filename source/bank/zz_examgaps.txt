@@ -7,10 +7,10 @@ Q: A child is 2 months post-allogeneic HSCT with persistent pancytopenia, a hypo
 - Graft rejection; increase ciclosporin
 - Aplastic anaemia; ATG and ciclosporin
 E: Full donor chimerism excludes rejection. First remove myelotoxic drugs and treat viruses, then a CD34-selected boost (response ~70–80%) or TPO agonists can help.
-W: Full donor chimerism excludes primary graft failure.
-W: No relapse is present.
-W: Rejection would show recipient chimerism.
-W: This is not aplastic anaemia.
+W: Primary graft failure does not fit, because 100% donor chimerism shows the graft took. Primary graft failure means no neutrophil engraftment by day +28 (+42 for cord), usually with recipient or mixed chimerism, and needs a second transplant.
+W: Relapse does not fit, because there is no relapse and the marrow is hypocellular, not full of blasts. Donor lymphocyte infusion is used for relapse or falling donor chimerism to harness graft-versus-leukaemia.
+W: Graft rejection does not fit, because rejection shows loss of donor cells and return of recipient chimerism. More ciclosporin would not help a graft that is fully donor but working poorly.
+W: Aplastic anaemia is not the diagnosis here; this is cytopenia after transplant with full donor chimerism. ATG and ciclosporin are first-line immunosuppression for acquired aplastic anaemia without a matched sibling donor.
 Q: By what day does absent neutrophil engraftment define primary graft failure after a bone marrow or PBSC graft?
 * Day +28
 - Day +7
@@ -18,10 +18,10 @@ Q: By what day does absent neutrophil engraftment define primary graft failure a
 - Day +100
 - Day +60
 E: For cord blood grafts the threshold is about day +42.
-W: Day +7 is too early.
-W: Day +14 is too early.
-W: Day +100 is too late.
-W: Day +60 is too late.
+W: Day +7 is too early to call graft failure. Neutrophils usually engraft around days +10 to +21 after marrow or PBSC, so absence at day +7 is expected.
+W: Day +14 is too early. Many marrow grafts engraft between days +14 and +21, so absence then is not yet failure.
+W: Day +100 is not the engraftment cut-off. It is the traditional landmark separating acute from chronic GVHD and for reporting early transplant mortality.
+W: Day +60 is too late for BM or PBSC. Even cord blood, which engrafts slowest, uses about day +42 as the cut-off.
 Q: As neutrophils recover after AML induction, a child develops fever and new hypoechoic liver and spleen lesions. What is the most likely explanation?
 * Chronic disseminated (hepatosplenic) candidiasis unmasked by immune reconstitution
 - Relapse of leukaemia only
@@ -29,10 +29,10 @@ Q: As neutrophils recover after AML induction, a child develops fever and new hy
 - Drug fever from cytarabine
 - Hepatoblastoma
 E: Lesions often appear only once neutrophils recover. Treat with prolonged fluconazole or echinocandin and do not delay further chemotherapy. Steroids may help IRIS.
-W: Relapse is possible but hypoechoic lesions with recovery suggest fungus.
-W: VOD causes hepatomegaly and ascites.
-W: Drug fever does not cause lesions.
-W: Hepatoblastoma is unrelated.
+W: Relapse alone does not explain the picture. Relapse shows blasts in blood or marrow; new hypoechoic liver and spleen lesions appearing as neutrophils recover point to hepatosplenic candidiasis.
+W: Hepatic VOD does not fit. VOD (sinusoidal obstruction syndrome) presents with tender hepatomegaly, weight gain, ascites and raised bilirubin, not focal hypoechoic lesions.
+W: Cytarabine drug fever does not fit, because it does not cause focal organ lesions. Cytarabine syndrome causes fever, rash, myalgia and conjunctivitis within hours of the dose.
+W: Hepatoblastoma does not fit. It is a primary liver tumour of children under 3 with raised AFP, not new multiple lesions in liver and spleen after AML induction.
 
 Q: Primary graft failure is defined as:
 * No neutrophil engraftment by day +28 (+42 for cord)
@@ -41,10 +41,10 @@ Q: Primary graft failure is defined as:
 - GVHD grade IV
 - Delayed platelet recovery
 E: Secondary graft failure is loss after engraftment; both need second HSCT or boost.
-W: Loss after engraftment is secondary graft failure.
-W: Full chimerism with cytopenias is poor graft function.
-W: GVHD is not graft failure.
-W: Delayed platelets alone is not graft failure.
+W: Loss of the graft after initial engraftment is not primary failure. It is secondary graft failure, often from viral infection, drugs or immune rejection.
+W: Poor graft function is not graft failure. It means persistent cytopenias with full donor chimerism, treated with a CD34-selected boost or TPO agonists.
+W: Grade IV GVHD is not graft failure. It is the most severe acute GVHD, with severe skin, gut or liver involvement, and needs intensified immunosuppression.
+W: Delayed platelet recovery alone does not define graft failure. Platelets often recover later than neutrophils, especially after cord blood, and failure is defined by neutrophils.
 Q: Poor graft function differs from graft failure because:
 * Donor chimerism is full but cytopenias persist
 - There is no donor chimerism
@@ -52,10 +52,10 @@ Q: Poor graft function differs from graft failure because:
 - It is caused by relapse
 - It never improves
 E: CD34-selected stem cell boost or eltrombopag can help.
-W: PGF has donor chimerism.
-W: PGF is not defined before day 28.
-W: Relapse is excluded.
-W: PGF can improve.
+W: An absence of donor chimerism is not the difference. Loss of donor cells describes graft failure or rejection; in poor graft function donor chimerism is full.
+W: Poor graft function is not limited to before day +28. It is diagnosed after engraftment, when cytopenias persist despite full donor chimerism.
+W: Relapse is not the cause. Relapse must be excluded before poor graft function can be diagnosed.
+W: It is not true that it never improves. Removing myelotoxic drugs, treating viruses, a CD34-selected boost or eltrombopag often restore counts.
 Q: Chimerism analysis measures:
 * The proportion of donor vs recipient cells (STR PCR), often in lineage subsets
 - HLA antibody titres
@@ -63,10 +63,10 @@ Q: Chimerism analysis measures:
 - Stem cell dose
 - ABO group
 E: Falling donor chimerism may precede relapse or graft rejection.
-W: HLA antibodies are DSA testing.
-W: CMV is PCR.
-W: Cell dose is CD34 count.
-W: ABO is blood grouping.
+W: HLA antibody titres are not what chimerism measures. They are measured as donor-specific antibodies before transplant to predict graft failure risk.
+W: CMV viral load is not what chimerism measures. It is monitored weekly by quantitative PCR to guide pre-emptive antiviral therapy.
+W: Stem cell dose is not what chimerism measures. It is the CD34+ cell count per kilogram in the graft.
+W: ABO group is not what chimerism measures. It is checked for donor–recipient compatibility, and a switch to donor ABO type is only an indirect sign of engraftment.
 Q: Mixed chimerism after HSCT for non-malignant disease is:
 * Often sufficient to correct the disease
 - Always a sign of relapse
@@ -74,10 +74,10 @@ Q: Mixed chimerism after HSCT for non-malignant disease is:
 - Never acceptable
 - A sign of GVHD
 E: In haemoglobinopathies, ~20% donor myeloid cells can be curative.
-W: Mixed chimerism is not relapse in benign disease.
-W: It does not always need second HSCT.
-W: It can be acceptable.
-W: It is not GVHD.
+W: Mixed chimerism is not always relapse in non-malignant disease. In malignant disease falling donor chimerism can signal relapse, but in benign disease stable mixed chimerism is often enough.
+W: It does not always need a second transplant. Stable mixed chimerism that corrects the disease is simply monitored; falling chimerism may be treated with DLI or a boost.
+W: It is not unacceptable. In haemoglobinopathies about 20% donor myeloid cells can be curative because donor red cells survive longer.
+W: Mixed chimerism is not a sign of GVHD. GVHD is a clinical diagnosis of skin, gut or liver inflammation, and is more common with full donor chimerism.
 Q: IRIS (immune reconstitution inflammatory syndrome) in oncology is classically seen with:
 * Neutrophil recovery in patients with fungal infection (e.g. hepatosplenic candidiasis)
 - Neutropenia onset
@@ -85,10 +85,10 @@ Q: IRIS (immune reconstitution inflammatory syndrome) in oncology is classically
 - Platelet transfusion
 - TLS
 E: Worsening lesions with count recovery do not always mean treatment failure.
-W: IRIS occurs at recovery, not onset of neutropenia.
-W: Steroids suppress inflammation.
-W: Platelets are unrelated.
-W: TLS is unrelated.
+W: IRIS does not occur at the onset of neutropenia. It occurs as immunity recovers, when the returning cells react to a pathogen already present.
+W: Starting steroids does not cause IRIS. Steroids damp the inflammatory response and are sometimes used to treat IRIS.
+W: Platelet transfusion has nothing to do with IRIS. Its reactions are febrile and allergic transfusion reactions and refractoriness.
+W: Tumour lysis syndrome is not linked to IRIS. TLS is the release of potassium, phosphate and uric acid from rapid tumour breakdown at the start of therapy.
 Q: Hepatosplenic candidiasis is diagnosed by:
 * Bull's-eye lesions on imaging after neutrophil recovery, with persistent fever
 - Positive blood cultures in all
@@ -96,10 +96,10 @@ Q: Hepatosplenic candidiasis is diagnosed by:
 - Diarrhoea
 - Rash
 E: Treated with prolonged antifungal therapy; chemotherapy can continue.
-W: Blood cultures are often negative.
-W: Imaging is abnormal.
-W: Diarrhoea is not diagnostic.
-W: Rash is not diagnostic.
+W: Positive blood cultures are not required. Blood cultures are usually negative in hepatosplenic candidiasis, so diagnosis rests on imaging and, if needed, biopsy.
+W: Normal imaging does not fit. Ultrasound, CT or MRI shows multiple bull's-eye lesions in liver and spleen once neutrophils recover.
+W: Diarrhoea is not a diagnostic feature. In a neutropenic child it suggests typhlitis or C. difficile.
+W: Rash is not a diagnostic feature. Disseminated candidiasis can cause skin nodules, but hepatosplenic candidiasis is diagnosed by imaging after count recovery.
 Q: Donor-specific anti-HLA antibodies before HSCT:
 * Increase the risk of graft failure, especially in haplo and cord grafts
 - Have no relevance
@@ -107,10 +107,10 @@ Q: Donor-specific anti-HLA antibodies before HSCT:
 - Improve engraftment
 - Only matter for autologous grafts
 E: Desensitisation or donor change may be needed.
-W: DSA are relevant.
-W: DSA do not prevent GVHD.
-W: DSA impair engraftment.
-W: DSA matter for allogeneic grafts.
+W: It is not true that they have no relevance. DSA are a major, testable cause of graft failure in mismatched transplants.
+W: DSA do not prevent GVHD. GVHD comes from donor T cells attacking the recipient; DSA are recipient antibodies against donor HLA.
+W: DSA do not improve engraftment. They attack donor stem cells and impair engraftment.
+W: DSA do not matter for autologous grafts. Autologous cells carry the patient's own HLA, so there is no foreign HLA for antibodies to target.
 Q: Pure red cell aplasia after HSCT occurs mainly with:
 * Major ABO incompatibility (recipient anti-donor isohaemagglutinins)
 - Minor ABO incompatibility
@@ -118,10 +118,10 @@ Q: Pure red cell aplasia after HSCT occurs mainly with:
 - Autologous grafts
 - CMV infection only
 E: It usually resolves; persistent cases can be treated with rituximab or daratumumab.
-W: Minor mismatch causes passenger lymphocyte haemolysis.
-W: Matched grafts do not cause PRCA.
-W: Autologous grafts do not cause PRCA.
-W: CMV is not the main cause.
+W: Minor ABO incompatibility does not cause PRCA. It causes passenger lymphocyte haemolysis 1 to 2 weeks after transplant.
+W: Matched ABO grafts do not cause PRCA. With no ABO mismatch there are no isohaemagglutinins against donor red cell precursors.
+W: Autologous grafts do not cause PRCA. The cells are the patient's own, with no ABO mismatch.
+W: CMV is not the main cause. Post-transplant PRCA is mainly immune from major ABO mismatch; the classic viral cause of red cell aplasia is parvovirus B19.
 Q: Passenger lymphocyte syndrome after HSCT causes:
 * Haemolysis 1–2 weeks after minor ABO-incompatible transplant
 - Graft failure
@@ -129,10 +129,10 @@ Q: Passenger lymphocyte syndrome after HSCT causes:
 - SOS
 - GVHD of skin
 E: Donor B lymphocytes make antibodies against recipient red cells.
-W: It does not cause graft failure.
-W: PRCA is major mismatch.
-W: SOS is hepatic.
-W: Skin GVHD is unrelated.
+W: Passenger lymphocyte syndrome does not cause graft failure. It is haemolysis from donor B-cell antibodies against recipient red cells, while the graft engrafts normally.
+W: Pure red cell aplasia is not caused by passenger lymphocytes. PRCA follows major ABO mismatch, from recipient antibodies against donor red cell precursors.
+W: SOS is not caused by passenger lymphocytes. Sinusoidal obstruction syndrome is liver endothelial injury from conditioning, causing hepatomegaly, ascites and jaundice.
+W: Skin GVHD is not passenger lymphocyte syndrome. Skin GVHD comes from donor T cells attacking recipient skin; passenger lymphocyte syndrome is antibody-mediated haemolysis.
 Q: Idiopathic pneumonia syndrome after HSCT:
 * Is diffuse lung injury without infection, with high mortality
 - Is always viral
@@ -140,10 +140,10 @@ Q: Idiopathic pneumonia syndrome after HSCT:
 - Occurs only after autologous HSCT
 - Is benign
 E: Etanercept and steroids have been used.
-W: It is non-infectious.
-W: Antibiotics do not help.
-W: It occurs after allogeneic HSCT mostly.
-W: It has high mortality.
+W: It is not always viral; by definition it is non-infectious. Viral pneumonitis (CMV, RSV, adenovirus) must be excluded by BAL before diagnosing it.
+W: It does not respond to antibiotics, because no infection is present. Treatment is steroids, with etanercept used in trials.
+W: It is not limited to autologous transplant. It occurs mainly after allogeneic transplant, especially with TBI-based conditioning.
+W: It is not benign. Mortality is high, often over 50%.
 Q: Diffuse alveolar haemorrhage after HSCT is suggested by:
 * Progressively bloodier BAL aliquots
 - Clear BAL
@@ -151,10 +151,10 @@ Q: Diffuse alveolar haemorrhage after HSCT is suggested by:
 - Pleural effusion only
 - Bronchiolitis
 E: Treated with high-dose steroids and supportive care.
-W: Clear BAL excludes DAH.
-W: Galactomannan suggests aspergillosis.
-W: Effusion alone is not DAH.
-W: Bronchiolitis is different.
+W: A clear BAL argues against DAH. The diagnostic sign is that each sequential aliquot returns bloodier.
+W: Positive galactomannan does not point to DAH. It suggests invasive aspergillosis.
+W: A pleural effusion alone is not DAH. DAH is bleeding into the alveoli, seen as diffuse infiltrates with hypoxia and falling haemoglobin.
+W: Bronchiolitis does not fit. After HSCT, bronchiolitis obliterans is a late, fixed obstructive lung disease of chronic GVHD, not acute alveolar bleeding.
 Q: Posterior reversible encephalopathy syndrome after HSCT is often caused by:
 * Calcineurin inhibitors with hypertension
 - Busulfan seizures only
@@ -162,10 +162,10 @@ Q: Posterior reversible encephalopathy syndrome after HSCT is often caused by:
 - Adenovirus
 - Platelet transfusion
 E: Control blood pressure and change immunosuppression.
-W: Busulfan seizures are different.
-W: CMV is not the classic cause.
-W: Adenovirus is not the classic cause.
-W: Platelets are not the cause.
+W: Busulfan seizures are a different problem. Busulfan causes generalised seizures during conditioning and is given with levetiracetam or phenytoin prophylaxis; PRES is a posterior oedema syndrome on MRI.
+W: CMV is not the classic cause of PRES. After transplant, CMV causes pneumonitis, colitis, hepatitis and retinitis.
+W: Adenovirus is not the classic cause of PRES. After transplant, adenovirus causes haemorrhagic cystitis, hepatitis, pneumonitis and disseminated disease.
+W: Platelet transfusion does not cause PRES. PRES comes from hypertension and endothelial injury, classically with calcineurin inhibitors.
 
 @T exam-gaps-drugs | Oncologic emergencies and supportive care | Past-exam gaps: vincristine extravasation, oxaliplatin, trabectedin and Stenotrophomonas | easy | NCI past papers; Lanzkowsky ch. 31–32
 R: Vinca alkaloids are vesicants. After extravasation, apply warm compresses and inject hyaluronidase around the site; cold is used for anthracyclines. Intrathecal vincristine is fatal, so it should be dispensed in a minibag labelled "for IV use only". Oxaliplatin causes acute cold-induced neuropathy (pharyngolaryngeal dysaesthesia) and chronic cumulative sensory neuropathy, with little nephro- or ototoxicity. Trabectedin binds the DNA minor groove and blocks transcription; it is used in soft-tissue sarcomas, especially myxoid liposarcoma, and causes hepatotoxicity, myelosuppression and rhabdomyolysis. Stenotrophomonas maltophilia is intrinsically resistant to carbapenems, and TMP-SMX is the treatment of choice.
@@ -176,10 +176,10 @@ Q: Which local measures are recommended after vincristine extravasation?
 - Sodium thiosulfate injection
 - Immediate surgical debridement in all cases
 E: Warmth disperses the drug. Cold and dexrazoxane are used for anthracycline extravasation, and sodium thiosulfate for mechlorethamine.
-W: Cold compresses and dexrazoxane are for anthracyclines.
-W: DMSO and cold are for anthracyclines.
-W: Sodium thiosulfate is for mechlorethamine/cisplatin.
-W: Surgery is not routinely required.
+W: Cold compresses and dexrazoxane are not for vincristine. Cold localises the drug and dexrazoxane is the antidote for anthracycline extravasation; for vinca alkaloids, warmth is used to disperse the drug.
+W: Topical DMSO with cold is not for vincristine. It is an option for anthracycline extravasation.
+W: Sodium thiosulfate is not for vincristine. It is the antidote for mechlorethamine extravasation.
+W: Immediate surgical debridement is not routine for vincristine. Surgery is kept for persistent pain or ulceration after conservative care.
 Q: Which toxicity is characteristic of oxaliplatin rather than cisplatin?
 * Acute cold-triggered neuropathy (pharyngolaryngeal dysaesthesia)
 - Severe ototoxicity
@@ -187,10 +187,10 @@ Q: Which toxicity is characteristic of oxaliplatin rather than cisplatin?
 - Haemorrhagic cystitis
 - Pulmonary fibrosis
 E: Patients should avoid cold drinks and exposure. Chronic cumulative sensory neuropathy limits the dose.
-W: Severe ototoxicity is cisplatin.
-W: Major nephrotoxicity is cisplatin.
-W: Cystitis is oxazaphosphorine.
-W: Pulmonary fibrosis is bleomycin.
+W: Severe ototoxicity is not the oxaliplatin feature. It is typical of cisplatin and needs audiometry; sodium thiosulfate protects hearing in standard-risk hepatoblastoma.
+W: Major nephrotoxicity with magnesium wasting is not the oxaliplatin feature. It is the classic cisplatin toxicity, prevented by hyperhydration and magnesium.
+W: Haemorrhagic cystitis is not a platinum toxicity. It comes from acrolein after ifosfamide or cyclophosphamide and is prevented with mesna.
+W: Pulmonary fibrosis is not the oxaliplatin feature. It is the classic toxicity of bleomycin, and of busulfan and carmustine.
 Q: Which antibiotic is first choice for Stenotrophomonas maltophilia in a neutropenic child?
 * Trimethoprim–sulfamethoxazole
 - Meropenem
@@ -198,10 +198,10 @@ Q: Which antibiotic is first choice for Stenotrophomonas maltophilia in a neutro
 - Ceftriaxone
 - Gentamicin alone
 E: S. maltophilia is intrinsically carbapenem-resistant (L1 metallo-β-lactamase). Alternatives include levofloxacin, minocycline and cefiderocol. Risk factors are carbapenem exposure, central lines and mucositis.
-W: Meropenem is inactive.
-W: Vancomycin is inactive against Gram-negatives.
-W: Ceftriaxone is inactive.
-W: Gentamicin alone is inactive.
+W: Meropenem does not work. S. maltophilia makes the L1 metallo-beta-lactamase, so it is intrinsically resistant to carbapenems, and carbapenem exposure selects for it.
+W: Vancomycin does not work. It covers only Gram-positive organisms such as MRSA and coagulase-negative staphylococci.
+W: Ceftriaxone does not work. S. maltophilia's beta-lactamases make it resistant to most beta-lactams.
+W: Gentamicin alone does not work. S. maltophilia is intrinsically resistant to aminoglycosides.
 Q: What is the mechanism of trabectedin?
 * It binds the DNA minor groove, disrupting transcription and DNA repair, and affects the tumour microenvironment
 - Microtubule stabilisation
@@ -209,10 +209,10 @@ Q: What is the mechanism of trabectedin?
 - Alkylation at the O6 position of guanine
 - Proteasome inhibition
 E: It is used in liposarcoma and leiomyosarcoma (and studied in pediatric sarcomas). Dexamethasone premedication reduces hepatotoxicity, and it can cause rhabdomyolysis.
-W: Microtubule stabilisation is taxanes.
-W: Topo I inhibition is irinotecan/topotecan.
-W: O6-guanine alkylation is temozolomide.
-W: Proteasome inhibition is bortezomib.
+W: Microtubule stabilisation is not trabectedin's mechanism. It is the mechanism of taxanes such as paclitaxel and docetaxel.
+W: Topoisomerase I inhibition is not trabectedin's mechanism. It is the mechanism of irinotecan and topotecan.
+W: O6-guanine alkylation is not trabectedin's mechanism. It is how temozolomide and dacarbazine kill cells, and MGMT repairs it.
+W: Proteasome inhibition is not trabectedin's mechanism. It is the mechanism of bortezomib, used in relapsed ALL trials and myeloma.
 
 Q: Intrathecal vincristine administration is:
 * Fatal: vincristine must never be given intrathecally (label, dilute in minibags)
@@ -221,10 +221,10 @@ Q: Intrathecal vincristine administration is:
 - Safe in small doses
 - Given with methotrexate
 E: Vinca alkaloids are dispensed in minibags to prevent this error.
-W: It is never standard IT therapy.
-W: It is never used for CNS relapse IT.
-W: It is fatal at any dose IT.
-W: It is never given IT with MTX.
+W: It is never standard CNS prophylaxis. Intrathecal prophylaxis uses methotrexate, alone or with cytarabine and hydrocortisone.
+W: It is never used intrathecally for CNS relapse. CNS relapse is treated with systemic re-induction, intensified intrathecal methotrexate-based therapy and cranial radiotherapy.
+W: It is not safe at any dose. Intrathecal vincristine causes ascending paralysis and is almost always fatal.
+W: It is never given intrathecally with methotrexate. Only methotrexate, cytarabine and hydrocortisone are given intrathecally.
 Q: Ifosfamide encephalopathy is treated with:
 * Methylene blue (and stopping ifosfamide)
 - Mesna
@@ -232,10 +232,10 @@ Q: Ifosfamide encephalopathy is treated with:
 - Naloxone
 - Dexrazoxane
 E: Risk factors: low albumin, renal impairment, prior cisplatin.
-W: Mesna prevents cystitis.
-W: Leucovorin rescues MTX.
-W: Naloxone reverses opioids.
-W: Dexrazoxane protects the heart.
+W: Mesna does not treat encephalopathy. It binds acrolein in the bladder to prevent haemorrhagic cystitis.
+W: Leucovorin does not treat ifosfamide encephalopathy. It is the reduced folate that rescues normal cells after high-dose methotrexate.
+W: Naloxone does not treat ifosfamide encephalopathy. It reverses opioid toxicity.
+W: Dexrazoxane does not treat ifosfamide encephalopathy. It protects the heart from anthracyclines and treats anthracycline extravasation.
 Q: Leucovorin rescue after HD-MTX works by:
 * Bypassing DHFR to provide reduced folate to normal cells
 - Increasing MTX excretion
@@ -243,10 +243,10 @@ Q: Leucovorin rescue after HD-MTX works by:
 - Inhibiting MTX uptake into tumour
 - Alkalinising urine
 E: Glucarpidase cleaves MTX for delayed clearance with renal failure.
-W: It does not increase excretion.
-W: It does not bind MTX.
-W: It does not block tumour uptake.
-W: It does not alkalinise urine.
+W: Leucovorin does not increase methotrexate excretion. Excretion is helped by hydration and urine alkalinisation, and by glucarpidase in renal failure.
+W: Leucovorin does not bind methotrexate. Glucarpidase is the agent that cleaves plasma methotrexate.
+W: Leucovorin does not block methotrexate uptake. It supplies reduced folate downstream of DHFR, and high doses compete with methotrexate for transport.
+W: Leucovorin does not alkalinise urine. Sodium bicarbonate keeps urine pH above 7 so methotrexate stays soluble.
 Q: Drugs that delay MTX clearance include:
 * Proton pump inhibitors, NSAIDs, co-trimoxazole and penicillins
 - Ondansetron
@@ -254,10 +254,10 @@ Q: Drugs that delay MTX clearance include:
 - Fluconazole only
 - Calcium carbonate
 E: Hold interacting drugs around HD-MTX.
-W: Ondansetron does not delay MTX.
-W: Paracetamol does not significantly delay MTX.
-W: Fluconazole is not the main interaction.
-W: Calcium carbonate is not an interaction.
+W: Ondansetron does not delay methotrexate clearance. It is the standard 5-HT3 antiemetic and is safe with high-dose methotrexate.
+W: Paracetamol does not significantly delay methotrexate clearance. Its main concern is liver toxicity in overdose.
+W: Fluconazole is not the main interaction. Azoles interact mainly with vincristine and other CYP3A4 drugs, raising neurotoxicity.
+W: Calcium carbonate does not delay methotrexate clearance. It is an antacid and calcium supplement with no meaningful interaction.
 Q: Bleomycin pulmonary toxicity risk rises with:
 * High-concentration oxygen, cumulative dose, renal impairment and chest RT
 - Low oxygen
@@ -265,10 +265,10 @@ Q: Bleomycin pulmonary toxicity risk rises with:
 - Steroids
 - Hydration
 E: Avoid high FiO2 during anaesthesia in bleomycin-treated patients.
-W: Low oxygen is not a risk factor.
-W: Not only young age.
-W: Steroids treat toxicity.
-W: Hydration does not increase risk.
+W: Low oxygen is not a risk factor. High inspired oxygen is the danger, so FiO2 is kept low during anaesthesia.
+W: Young age alone is not the risk. The risk factors are cumulative dose, renal impairment, high inspired oxygen and chest radiotherapy.
+W: Steroids do not raise the risk. They are used to treat bleomycin pneumonitis.
+W: Hydration does not raise the risk. Bleomycin is cleared by the kidney, so renal impairment, not hydration, increases toxicity.
 Q: Cisplatin nephrotoxicity is reduced by:
 * Hyperhydration with saline and magnesium supplementation
 - Fluid restriction
@@ -276,10 +276,10 @@ Q: Cisplatin nephrotoxicity is reduced by:
 - Aminoglycosides
 - Loop diuretics alone
 E: It causes magnesium wasting and reduced GFR.
-W: Fluid restriction worsens toxicity.
-W: NSAIDs worsen toxicity.
-W: Aminoglycosides worsen toxicity.
-W: Diuretics alone do not protect.
+W: Fluid restriction does not protect the kidney. It concentrates cisplatin in the tubules and worsens nephrotoxicity.
+W: NSAIDs do not protect the kidney. They reduce renal blood flow and add to cisplatin nephrotoxicity.
+W: Aminoglycosides do not protect the kidney. They are nephrotoxic and ototoxic and add to cisplatin's damage.
+W: Loop diuretics alone do not protect the kidney. They can be used with hyperhydration, but without saline they risk volume depletion and more toxicity.
 Q: Carboplatin is dosed by:
 * Target AUC using GFR (Calvert/Newell formula) or by weight in infants
 - Body weight only in all
@@ -287,10 +287,10 @@ Q: Carboplatin is dosed by:
 - Height only
 - Not adjusted
 E: Myelosuppression (thrombocytopenia) is dose-limiting.
-W: Weight alone is not used beyond infancy.
-W: Fixed dosing ignores renal function.
-W: Height alone is not used.
-W: Dose is adjusted for GFR.
+W: Body weight is not used for everyone. Weight-based dosing is reserved for infants and small children; otherwise carboplatin is dosed by target AUC.
+W: A fixed dose is not used. It ignores renal function, the main determinant of carboplatin clearance and thrombocytopenia.
+W: Height alone is not used. Body surface area uses height and weight, but carboplatin is dosed by GFR-based AUC.
+W: It is not true that the dose is not adjusted. The dose is adjusted for GFR, measured by isotope or estimated.
 Q: Actinomycin D toxicity includes:
 * Hepatopathy/SOS (especially infants), mucositis and radiation recall
 - Ototoxicity
@@ -298,10 +298,10 @@ Q: Actinomycin D toxicity includes:
 - Haemorrhagic cystitis
 - Pulmonary fibrosis
 E: Dose by weight in infants.
-W: Ototoxicity is platinum.
-W: Cardiomyopathy is anthracycline.
-W: Cystitis is oxazaphosphorine.
-W: Fibrosis is bleomycin.
+W: Ototoxicity is not an actinomycin D toxicity. It is typical of cisplatin and, less so, carboplatin.
+W: Cardiomyopathy is not an actinomycin D toxicity. It is the cumulative toxicity of anthracyclines, prevented with dexrazoxane.
+W: Haemorrhagic cystitis is not an actinomycin D toxicity. It comes from ifosfamide or cyclophosphamide and is prevented with mesna.
+W: Pulmonary fibrosis is not an actinomycin D toxicity. It is classic for bleomycin, busulfan and carmustine.
 Q: Etoposide's characteristic infusion reaction is:
 * Hypotension with rapid infusion (and hypersensitivity)
 - Hypertension
@@ -309,10 +309,10 @@ Q: Etoposide's characteristic infusion reaction is:
 - Hyperglycaemia
 - Haemorrhagic cystitis
 E: Etoposide phosphate reduces infusion reactions.
-W: Hypertension is not typical.
-W: Bradycardia alone is not the reaction.
-W: Hyperglycaemia is not typical.
-W: Cystitis is not typical.
+W: Hypertension is not the etoposide reaction. Rapid infusion causes hypotension.
+W: Bradycardia alone is not the etoposide reaction. The typical reaction is hypotension, sometimes with flushing or bronchospasm.
+W: Hyperglycaemia is not the etoposide reaction. It is caused by steroids and asparaginase.
+W: Haemorrhagic cystitis is not the etoposide reaction. It comes from ifosfamide and cyclophosphamide.
 Q: Irinotecan causes early cholinergic diarrhoea treated with:
 * Atropine
 - Loperamide for early type
@@ -320,10 +320,10 @@ Q: Irinotecan causes early cholinergic diarrhoea treated with:
 - Metronidazole
 - Ondansetron
 E: Late diarrhoea is treated with high-dose loperamide; cefixime prophylaxis reduces it in children.
-W: Loperamide treats late diarrhoea.
-W: Octreotide is for refractory diarrhoea.
-W: Metronidazole is antibiotic.
-W: Ondansetron is antiemetic.
+W: Loperamide does not treat the early type. It is used at high dose for the late diarrhoea that starts days after irinotecan.
+W: Octreotide alone is not first line. It is kept for severe diarrhoea that does not settle with loperamide.
+W: Metronidazole does not treat early irinotecan diarrhoea. It treats C. difficile colitis and anaerobic infection.
+W: Ondansetron does not treat early irinotecan diarrhoea. It is a 5-HT3 antiemetic and tends to constipate.
 Q: Temozolomide requires prophylaxis against:
 * PJP when given with RT (lymphopenia)
 - Candida only
@@ -331,8 +331,8 @@ Q: Temozolomide requires prophylaxis against:
 - CMV
 - Toxoplasma only
 E: It is an oral alkylating agent; MGMT methylation predicts response.
-W: Candida is not the main concern.
-W: HSV is not the main concern.
-W: CMV is not the main concern.
-W: Toxoplasma is not the main concern.
+W: Candida is not the main concern. Fluconazole may be used for thrush, but lymphopenia from temozolomide with radiotherapy raises PJP risk.
+W: HSV is not the main concern. Acyclovir prophylaxis is used after HSCT and in some leukaemia protocols, not routinely with temozolomide.
+W: CMV is not the main concern. CMV prophylaxis and monitoring are mainly needed after allogeneic HSCT.
+W: Toxoplasma is not the main concern, although co-trimoxazole given for PJP also covers toxoplasma.
 

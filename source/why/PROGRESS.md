@@ -103,6 +103,7 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 
 | zz_coldrills.txt | 140 | done (each wrong option now names what it really matches, from the Collections table; tool source/tools/coldrill_why.py) |
 | zz_essaydrills.txt | 241 | done (each wrong option names the essay it really belongs to, looked up in the Written-mode outlines; about 220 old lines had named the wrong essay; tool source/tools/essaydrill_why.py) |
+| zz_examgaps.txt | 30 | done |
 
 ## Flagged for Joseph's review
 - zz_essaydrills, pineal region and intracranial germ cell essays: two distractors were valid key points for the stem (an NGGCT treatment point under the pineal essay, and a pineal-tumour treatment point under the germ cell essay). Both replaced with choroid plexus key points.

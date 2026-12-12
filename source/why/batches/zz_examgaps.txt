@@ -1,0 +1,179 @@
+@W 938dd66a8d
+- Primary graft failure does not fit, because 100% donor chimerism shows the graft took. Primary graft failure means no neutrophil engraftment by day +28 (+42 for cord), usually with recipient or mixed chimerism, and needs a second transplant.
+- Relapse does not fit, because there is no relapse and the marrow is hypocellular, not full of blasts. Donor lymphocyte infusion is used for relapse or falling donor chimerism to harness graft-versus-leukaemia.
+- Graft rejection does not fit, because rejection shows loss of donor cells and return of recipient chimerism. More ciclosporin would not help a graft that is fully donor but working poorly.
+- Aplastic anaemia is not the diagnosis here; this is cytopenia after transplant with full donor chimerism. ATG and ciclosporin are first-line immunosuppression for acquired aplastic anaemia without a matched sibling donor.
+
+@W 0fa54e94a5
+- Day +7 is too early to call graft failure. Neutrophils usually engraft around days +10 to +21 after marrow or PBSC, so absence at day +7 is expected.
+- Day +14 is too early. Many marrow grafts engraft between days +14 and +21, so absence then is not yet failure.
+- Day +100 is not the engraftment cut-off. It is the traditional landmark separating acute from chronic GVHD and for reporting early transplant mortality.
+- Day +60 is too late for BM or PBSC. Even cord blood, which engrafts slowest, uses about day +42 as the cut-off.
+
+@W ee2cf32b31
+- Relapse alone does not explain the picture. Relapse shows blasts in blood or marrow; new hypoechoic liver and spleen lesions appearing as neutrophils recover point to hepatosplenic candidiasis.
+- Hepatic VOD does not fit. VOD (sinusoidal obstruction syndrome) presents with tender hepatomegaly, weight gain, ascites and raised bilirubin, not focal hypoechoic lesions.
+- Cytarabine drug fever does not fit, because it does not cause focal organ lesions. Cytarabine syndrome causes fever, rash, myalgia and conjunctivitis within hours of the dose.
+- Hepatoblastoma does not fit. It is a primary liver tumour of children under 3 with raised AFP, not new multiple lesions in liver and spleen after AML induction.
+
+@W 9a4fe9570d
+- Loss of the graft after initial engraftment is not primary failure. It is secondary graft failure, often from viral infection, drugs or immune rejection.
+- Poor graft function is not graft failure. It means persistent cytopenias with full donor chimerism, treated with a CD34-selected boost or TPO agonists.
+- Grade IV GVHD is not graft failure. It is the most severe acute GVHD, with severe skin, gut or liver involvement, and needs intensified immunosuppression.
+- Delayed platelet recovery alone does not define graft failure. Platelets often recover later than neutrophils, especially after cord blood, and failure is defined by neutrophils.
+
+@W 43764aadb4
+- An absence of donor chimerism is not the difference. Loss of donor cells describes graft failure or rejection; in poor graft function donor chimerism is full.
+- Poor graft function is not limited to before day +28. It is diagnosed after engraftment, when cytopenias persist despite full donor chimerism.
+- Relapse is not the cause. Relapse must be excluded before poor graft function can be diagnosed.
+- It is not true that it never improves. Removing myelotoxic drugs, treating viruses, a CD34-selected boost or eltrombopag often restore counts.
+
+@W 8c994da4d9
+- HLA antibody titres are not what chimerism measures. They are measured as donor-specific antibodies before transplant to predict graft failure risk.
+- CMV viral load is not what chimerism measures. It is monitored weekly by quantitative PCR to guide pre-emptive antiviral therapy.
+- Stem cell dose is not what chimerism measures. It is the CD34+ cell count per kilogram in the graft.
+- ABO group is not what chimerism measures. It is checked for donor–recipient compatibility, and a switch to donor ABO type is only an indirect sign of engraftment.
+
+@W 6f9919c0ad
+- Mixed chimerism is not always relapse in non-malignant disease. In malignant disease falling donor chimerism can signal relapse, but in benign disease stable mixed chimerism is often enough.
+- It does not always need a second transplant. Stable mixed chimerism that corrects the disease is simply monitored; falling chimerism may be treated with DLI or a boost.
+- It is not unacceptable. In haemoglobinopathies about 20% donor myeloid cells can be curative because donor red cells survive longer.
+- Mixed chimerism is not a sign of GVHD. GVHD is a clinical diagnosis of skin, gut or liver inflammation, and is more common with full donor chimerism.
+
+@W 26f57e30c9
+- IRIS does not occur at the onset of neutropenia. It occurs as immunity recovers, when the returning cells react to a pathogen already present.
+- Starting steroids does not cause IRIS. Steroids damp the inflammatory response and are sometimes used to treat IRIS.
+- Platelet transfusion has nothing to do with IRIS. Its reactions are febrile and allergic transfusion reactions and refractoriness.
+- Tumour lysis syndrome is not linked to IRIS. TLS is the release of potassium, phosphate and uric acid from rapid tumour breakdown at the start of therapy.
+
+@W 1ae2d93e42
+- Positive blood cultures are not required. Blood cultures are usually negative in hepatosplenic candidiasis, so diagnosis rests on imaging and, if needed, biopsy.
+- Normal imaging does not fit. Ultrasound, CT or MRI shows multiple bull's-eye lesions in liver and spleen once neutrophils recover.
+- Diarrhoea is not a diagnostic feature. In a neutropenic child it suggests typhlitis or C. difficile.
+- Rash is not a diagnostic feature. Disseminated candidiasis can cause skin nodules, but hepatosplenic candidiasis is diagnosed by imaging after count recovery.
+
+@W 23c132ab5d
+- It is not true that they have no relevance. DSA are a major, testable cause of graft failure in mismatched transplants.
+- DSA do not prevent GVHD. GVHD comes from donor T cells attacking the recipient; DSA are recipient antibodies against donor HLA.
+- DSA do not improve engraftment. They attack donor stem cells and impair engraftment.
+- DSA do not matter for autologous grafts. Autologous cells carry the patient's own HLA, so there is no foreign HLA for antibodies to target.
+
+@W edb70560bc
+- Minor ABO incompatibility does not cause PRCA. It causes passenger lymphocyte haemolysis 1 to 2 weeks after transplant.
+- Matched ABO grafts do not cause PRCA. With no ABO mismatch there are no isohaemagglutinins against donor red cell precursors.
+- Autologous grafts do not cause PRCA. The cells are the patient's own, with no ABO mismatch.
+- CMV is not the main cause. Post-transplant PRCA is mainly immune from major ABO mismatch; the classic viral cause of red cell aplasia is parvovirus B19.
+
+@W c098095560
+- Passenger lymphocyte syndrome does not cause graft failure. It is haemolysis from donor B-cell antibodies against recipient red cells, while the graft engrafts normally.
+- Pure red cell aplasia is not caused by passenger lymphocytes. PRCA follows major ABO mismatch, from recipient antibodies against donor red cell precursors.
+- SOS is not caused by passenger lymphocytes. Sinusoidal obstruction syndrome is liver endothelial injury from conditioning, causing hepatomegaly, ascites and jaundice.
+- Skin GVHD is not passenger lymphocyte syndrome. Skin GVHD comes from donor T cells attacking recipient skin; passenger lymphocyte syndrome is antibody-mediated haemolysis.
+
+@W 12d7adc979
+- It is not always viral; by definition it is non-infectious. Viral pneumonitis (CMV, RSV, adenovirus) must be excluded by BAL before diagnosing it.
+- It does not respond to antibiotics, because no infection is present. Treatment is steroids, with etanercept used in trials.
+- It is not limited to autologous transplant. It occurs mainly after allogeneic transplant, especially with TBI-based conditioning.
+- It is not benign. Mortality is high, often over 50%.
+
+@W c9cfdf78d6
+- A clear BAL argues against DAH. The diagnostic sign is that each sequential aliquot returns bloodier.
+- Positive galactomannan does not point to DAH. It suggests invasive aspergillosis.
+- A pleural effusion alone is not DAH. DAH is bleeding into the alveoli, seen as diffuse infiltrates with hypoxia and falling haemoglobin.
+- Bronchiolitis does not fit. After HSCT, bronchiolitis obliterans is a late, fixed obstructive lung disease of chronic GVHD, not acute alveolar bleeding.
+
+@W ea0a86dd61
+- Busulfan seizures are a different problem. Busulfan causes generalised seizures during conditioning and is given with levetiracetam or phenytoin prophylaxis; PRES is a posterior oedema syndrome on MRI.
+- CMV is not the classic cause of PRES. After transplant, CMV causes pneumonitis, colitis, hepatitis and retinitis.
+- Adenovirus is not the classic cause of PRES. After transplant, adenovirus causes haemorrhagic cystitis, hepatitis, pneumonitis and disseminated disease.
+- Platelet transfusion does not cause PRES. PRES comes from hypertension and endothelial injury, classically with calcineurin inhibitors.
+
+@W 2476e293be
+- Cold compresses and dexrazoxane are not for vincristine. Cold localises the drug and dexrazoxane is the antidote for anthracycline extravasation; for vinca alkaloids, warmth is used to disperse the drug.
+- Topical DMSO with cold is not for vincristine. It is an option for anthracycline extravasation.
+- Sodium thiosulfate is not for vincristine. It is the antidote for mechlorethamine extravasation.
+- Immediate surgical debridement is not routine for vincristine. Surgery is kept for persistent pain or ulceration after conservative care.
+
+@W 493d80bb7b
+- Severe ototoxicity is not the oxaliplatin feature. It is typical of cisplatin and needs audiometry; sodium thiosulfate protects hearing in standard-risk hepatoblastoma.
+- Major nephrotoxicity with magnesium wasting is not the oxaliplatin feature. It is the classic cisplatin toxicity, prevented by hyperhydration and magnesium.
+- Haemorrhagic cystitis is not a platinum toxicity. It comes from acrolein after ifosfamide or cyclophosphamide and is prevented with mesna.
+- Pulmonary fibrosis is not the oxaliplatin feature. It is the classic toxicity of bleomycin, and of busulfan and carmustine.
+
+@W d76520a482
+- Meropenem does not work. S. maltophilia makes the L1 metallo-beta-lactamase, so it is intrinsically resistant to carbapenems, and carbapenem exposure selects for it.
+- Vancomycin does not work. It covers only Gram-positive organisms such as MRSA and coagulase-negative staphylococci.
+- Ceftriaxone does not work. S. maltophilia's beta-lactamases make it resistant to most beta-lactams.
+- Gentamicin alone does not work. S. maltophilia is intrinsically resistant to aminoglycosides.
+
+@W feb862faa3
+- Microtubule stabilisation is not trabectedin's mechanism. It is the mechanism of taxanes such as paclitaxel and docetaxel.
+- Topoisomerase I inhibition is not trabectedin's mechanism. It is the mechanism of irinotecan and topotecan.
+- O6-guanine alkylation is not trabectedin's mechanism. It is how temozolomide and dacarbazine kill cells, and MGMT repairs it.
+- Proteasome inhibition is not trabectedin's mechanism. It is the mechanism of bortezomib, used in relapsed ALL trials and myeloma.
+
+@W d06f03ac16
+- It is never standard CNS prophylaxis. Intrathecal prophylaxis uses methotrexate, alone or with cytarabine and hydrocortisone.
+- It is never used intrathecally for CNS relapse. CNS relapse is treated with systemic re-induction, intensified intrathecal methotrexate-based therapy and cranial radiotherapy.
+- It is not safe at any dose. Intrathecal vincristine causes ascending paralysis and is almost always fatal.
+- It is never given intrathecally with methotrexate. Only methotrexate, cytarabine and hydrocortisone are given intrathecally.
+
+@W 78d548c618
+- Mesna does not treat encephalopathy. It binds acrolein in the bladder to prevent haemorrhagic cystitis.
+- Leucovorin does not treat ifosfamide encephalopathy. It is the reduced folate that rescues normal cells after high-dose methotrexate.
+- Naloxone does not treat ifosfamide encephalopathy. It reverses opioid toxicity.
+- Dexrazoxane does not treat ifosfamide encephalopathy. It protects the heart from anthracyclines and treats anthracycline extravasation.
+
+@W 730c5127b4
+- Leucovorin does not increase methotrexate excretion. Excretion is helped by hydration and urine alkalinisation, and by glucarpidase in renal failure.
+- Leucovorin does not bind methotrexate. Glucarpidase is the agent that cleaves plasma methotrexate.
+- Leucovorin does not block methotrexate uptake. It supplies reduced folate downstream of DHFR, and high doses compete with methotrexate for transport.
+- Leucovorin does not alkalinise urine. Sodium bicarbonate keeps urine pH above 7 so methotrexate stays soluble.
+
+@W 0b911ffcd4
+- Ondansetron does not delay methotrexate clearance. It is the standard 5-HT3 antiemetic and is safe with high-dose methotrexate.
+- Paracetamol does not significantly delay methotrexate clearance. Its main concern is liver toxicity in overdose.
+- Fluconazole is not the main interaction. Azoles interact mainly with vincristine and other CYP3A4 drugs, raising neurotoxicity.
+- Calcium carbonate does not delay methotrexate clearance. It is an antacid and calcium supplement with no meaningful interaction.
+
+@W 18ad9849ac
+- Low oxygen is not a risk factor. High inspired oxygen is the danger, so FiO2 is kept low during anaesthesia.
+- Young age alone is not the risk. The risk factors are cumulative dose, renal impairment, high inspired oxygen and chest radiotherapy.
+- Steroids do not raise the risk. They are used to treat bleomycin pneumonitis.
+- Hydration does not raise the risk. Bleomycin is cleared by the kidney, so renal impairment, not hydration, increases toxicity.
+
+@W 4500013e19
+- Fluid restriction does not protect the kidney. It concentrates cisplatin in the tubules and worsens nephrotoxicity.
+- NSAIDs do not protect the kidney. They reduce renal blood flow and add to cisplatin nephrotoxicity.
+- Aminoglycosides do not protect the kidney. They are nephrotoxic and ototoxic and add to cisplatin's damage.
+- Loop diuretics alone do not protect the kidney. They can be used with hyperhydration, but without saline they risk volume depletion and more toxicity.
+
+@W 39512fb421
+- Body weight is not used for everyone. Weight-based dosing is reserved for infants and small children; otherwise carboplatin is dosed by target AUC.
+- A fixed dose is not used. It ignores renal function, the main determinant of carboplatin clearance and thrombocytopenia.
+- Height alone is not used. Body surface area uses height and weight, but carboplatin is dosed by GFR-based AUC.
+- It is not true that the dose is not adjusted. The dose is adjusted for GFR, measured by isotope or estimated.
+
+@W 6b3dfb2484
+- Ototoxicity is not an actinomycin D toxicity. It is typical of cisplatin and, less so, carboplatin.
+- Cardiomyopathy is not an actinomycin D toxicity. It is the cumulative toxicity of anthracyclines, prevented with dexrazoxane.
+- Haemorrhagic cystitis is not an actinomycin D toxicity. It comes from ifosfamide or cyclophosphamide and is prevented with mesna.
+- Pulmonary fibrosis is not an actinomycin D toxicity. It is classic for bleomycin, busulfan and carmustine.
+
+@W 73c7f0c1f2
+- Hypertension is not the etoposide reaction. Rapid infusion causes hypotension.
+- Bradycardia alone is not the etoposide reaction. The typical reaction is hypotension, sometimes with flushing or bronchospasm.
+- Hyperglycaemia is not the etoposide reaction. It is caused by steroids and asparaginase.
+- Haemorrhagic cystitis is not the etoposide reaction. It comes from ifosfamide and cyclophosphamide.
+
+@W 68e1c6400f
+- Loperamide does not treat the early type. It is used at high dose for the late diarrhoea that starts days after irinotecan.
+- Octreotide alone is not first line. It is kept for severe diarrhoea that does not settle with loperamide.
+- Metronidazole does not treat early irinotecan diarrhoea. It treats C. difficile colitis and anaerobic infection.
+- Ondansetron does not treat early irinotecan diarrhoea. It is a 5-HT3 antiemetic and tends to constipate.
+
+@W 4718182146
+- Candida is not the main concern. Fluconazole may be used for thrush, but lymphopenia from temozolomide with radiotherapy raises PJP risk.
+- HSV is not the main concern. Acyclovir prophylaxis is used after HSCT and in some leukaemia protocols, not routinely with temozolomide.
+- CMV is not the main concern. CMV prophylaxis and monitoring are mainly needed after allogeneic HSCT.
+- Toxoplasma is not the main concern, although co-trimoxazole given for PJP also covers toxoplasma.
