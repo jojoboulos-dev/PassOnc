@@ -34,5 +34,6 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | 17_mds_jmml.txt | 18 | done |
 | 17b_mpn.txt | 25 | done |
 | 18_all.txt | 195 | 120 rewritten (clin, immuno, cyto, phlike, prog, tx, tcell, infant); epi judged adequate; ds, pgx, relapse, immunotx left |
+| 18b_all_deep.txt | 45 | done |
 
 ## Flagged for Joseph's review

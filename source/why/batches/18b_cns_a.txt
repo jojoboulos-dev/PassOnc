@@ -1,0 +1,104 @@
+@W 70f09c6cdd
+E: CNS3 is 5 or more WBC/μL with blasts on cytospin, or clinical CNS disease such as a cranial nerve palsy or a CNS mass.
+- Fewer than 5 WBC/μL with blasts is CNS2.
+- No blasts on cytospin is CNS1, whatever the WBC.
+- A raised CSF protein alone does not set CNS status; it can follow infection, haemorrhage or a traumatic tap.
+- Red cells alone mean a traumatic tap; status then depends on the blasts and the ratio rule.
+
+@W be8cf5c91f
+E: CNS2 is fewer than 5 WBC/μL with blasts on cytospin; it is adverse and is treated with extra intrathecal therapy.
+- 5 or more WBC/μL with blasts is CNS3.
+- No blasts is CNS1.
+- CSF glucose is not part of the grading; a low glucose suggests bacterial or tuberculous meningitis.
+- A positive CSF culture means infection, not CNS leukaemia.
+
+@W e85758319d
+E: An M3 marrow has more than 25% blasts; M1 is under 5% and M2 is 5–25%.
+- Fewer than 5% blasts is an M1 marrow.
+- 5–25% blasts is an M2 marrow.
+- The lymphocyte percentage doesn't define marrow grade; regenerating marrow often has many normal lymphocytes and hematogones.
+- Detectable MRD is graded separately; an MRD-positive marrow can still be M1.
+
+@W 9796e2f9f0
+E: The facial nerve (VII) is the cranial nerve most often affected by meningeal leukaemia, and a palsy makes the patient CNS3.
+- The optic nerve can be infiltrated, a sight-threatening emergency, but less often than the facial nerve.
+- The olfactory nerve is rarely affected.
+- The hypoglossal nerve is uncommonly affected.
+- The trigeminal nerve is uncommonly affected; chin numbness (mental nerve) suggests skull base or jaw disease.
+
+@W 0860381dae
+E: Transverse metaphyseal lucent bands are typical of leukaemic bone involvement, alongside growth-arrest lines, osteolysis and periosteal new bone.
+- An onion-skin periosteal reaction with a soft tissue mass suggests Ewing sarcoma.
+- Sunburst spiculation suggests osteosarcoma.
+- A ground-glass expansile lesion suggests fibrous dysplasia.
+- A Codman triangle is a non-specific sign of an aggressive bone lesion, classically osteosarcoma.
+
+@W 4c2f8b4630
+E: Hyperphagia with excessive weight gain and behavioural change suggests hypothalamic infiltration, a rare presentation of CNS leukaemia.
+- Polyuria, polydipsia and hypernatraemia suggest diabetes insipidus from posterior pituitary disease, as in LCH or germinoma.
+- Fever, rash and lymphadenopathy suggest infection or a lymphoproliferative disorder.
+- Ptosis, miosis and anhidrosis make up Horner syndrome, as with neuroblastoma in the neck or upper chest.
+- Ataxia and nystagmus suggest cerebellar involvement, not hypothalamic disease.
+
+@W 26b61e45a3
+E: Under 5% of children with ALL have CNS involvement at diagnosis, and most are asymptomatic and found only on cytospin.
+- About 25% overestimates; that figure is closer to the share of patients with bone pain.
+- About 50% overestimates CNS involvement at diagnosis.
+- About 75% overestimates. Without CNS prophylaxis, over half eventually relapse in the CNS, but that is not involvement at diagnosis.
+- CNS involvement does occur at diagnosis, in a few percent.
+
+@W 6b952d483c
+E: About 25% of children with ALL present with bone pain, which can mimic arthritis or osteomyelitis.
+- Under 1% underestimates; bone pain is a common presenting symptom.
+- About 75% overestimates bone pain.
+- Not every patient has bone pain.
+- About 5% underestimates; it is closer to the rate of CNS involvement at diagnosis.
+
+@W a790058c45
+E: Morphological remission (an M1 marrow) is a moderately cellular marrow with normal granulocytic and erythroid precursors, adequate megakaryocytes and under 5% blasts; MRD then refines prognosis.
+- An aplastic marrow with no blasts is not remission; recovery of normal haematopoiesis must be shown.
+- Under 25% blasts includes M2 marrows, which are not remission.
+- MRD under 0.01% measures depth of response but does not replace the morphological definition.
+- 15% blasts is an M2 marrow, not remission.
+
+@W db9e07cf8c
+E: CNS1 means no blasts in the CSF on cytospin, whatever the CSF WBC.
+- Fewer than 5 WBC/μL with blasts is CNS2.
+- 5 or more WBC/μL with blasts is CNS3.
+- A traumatic tap without blasts can still be CNS1; a bloody tap with blasts needs the ratio rule.
+- A cranial nerve palsy makes the patient CNS3.
+
+@W 01f94700f4
+E: In a traumatic tap with blasts, the Steinherz/Bleyer rule calls it CNS3 when the CSF WBC/RBC ratio is at least twice the blood WBC/RBC ratio.
+- Blasts in a bloody tap may come from blood contamination, so their presence alone doesn't define CNS3.
+- CSF protein is not part of the algorithm.
+- CSF glucose is not part of the algorithm.
+- 10 or more RBC/μL defines a traumatic tap, but by itself it doesn't make the patient CNS3.
+
+@W cacad0141e
+E: Complete remission in ALL needs an M1 marrow (under 5% blasts), recovering blood counts and no extramedullary disease; MRD negativity is now the deeper goal.
+- Under 25% blasts includes M2 marrows, which are not remission.
+- A normal CSF alone is not enough; the marrow and other sites must also be clear.
+- MRD under 1% is not the definition of CR; the COG MRD threshold that matters is 0.01%.
+- A normal karyotype is not required for remission.
+
+@W dbec1ac727
+E: Leukaemic bone disease shows metaphyseal lucent bands ("leukaemic lines"), periosteal elevation and osteolytic lesions, especially in young children.
+- A sunburst periosteal reaction suggests osteosarcoma.
+- An onion-skin diaphyseal lesion suggests Ewing sarcoma.
+- Vertebra plana is classic for LCH, though leukaemia can also cause vertebral collapse.
+- A soap-bubble expansile lesion suggests giant cell tumour or aneurysmal bone cyst.
+
+@W 9b9d92791a
+E: Intrathecal chemotherapy (cytarabine) is given with the first diagnostic lumbar puncture, which lowers the risk of seeding the CSF from a traumatic tap.
+- Contrast myelography has no role at diagnosis of ALL.
+- CSF culture is not the priority; the key steps are cytospin and the intrathecal dose.
+- Nerve conduction studies are for neuropathy, such as from vincristine, not for the diagnostic LP.
+- Fundoscopy is useful to look for papilloedema or retinal infiltrates, but it is not done with the LP.
+
+@W 080d4d7dce
+E: Induction failure is an M3 marrow (over 25% blasts) or persistent extramedullary disease at the end of induction; it occurs in about 2%, carries a poor outcome, and HSCT is considered after remission.
+- MRD of 0.01% is a positive MRD level that raises risk, but it is not induction failure.
+- An M1, MRD-negative marrow is an excellent response.
+- CNS1 status is normal.
+- A hypocellular marrow needs repeat assessment; it doesn't by itself define induction failure.

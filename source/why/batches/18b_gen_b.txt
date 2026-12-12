@@ -1,0 +1,48 @@
+@W 3dd170b512
+E: About half of low-hypodiploid ALL cases carry a germline TP53 mutation, so germline TP53 testing is essential; it guides family counselling, surveillance and the choice of transplant conditioning.
+- BRCA1 predisposes to breast and ovarian cancer and is not linked to hypodiploid ALL.
+- HLA-B27 relates to spondyloarthropathies and has no role here.
+- G6PD status matters before rasburicase, not for this genetic question.
+- TPMT guides thiopurine dosing but is not the critical germline test in low-hypodiploid ALL.
+
+@W d38be26eb1
+E: Near-haploid ALL has 24–31 chromosomes and carries RAS pathway and IKZF3 changes.
+- 32–39 chromosomes is low-hypodiploid ALL, the group with TP53 mutations.
+- 40–43 chromosomes is high hypodiploid, which behaves better than near-haploid.
+- 51–67 chromosomes is high hyperdiploidy, a favourable group.
+- 47–50 chromosomes is low hyperdiploidy, without the favourable effect of high hyperdiploidy.
+
+@W 5e852541b8
+E: TCF3–HLF ALL does very poorly with chemotherapy, so it is treated with intensified or experimental approaches such as blinatumomab, venetoclax and HSCT.
+- Low-intensity therapy fits low-risk ALL, not this dismal subtype.
+- Observation is never appropriate for ALL.
+- Imatinib targets BCR–ABL1 and ABL-class Ph-like fusions, not TCF3–HLF.
+- ATRA targets PML–RARA in acute promyelocytic leukaemia.
+
+@W 418919de3c
+E: ZNF384-rearranged ALL is B-ALL that often expresses myeloid markers such as CD13 and CD33, and it can meet criteria for B/myeloid MPAL; its prognosis is intermediate.
+- ZNF384 fusions are B or B/myeloid, not T-cell.
+- Hypodiploidy is a separate genetic subtype.
+- A mature B phenotype with surface immunoglobulin suggests Burkitt, not ZNF384 ALL.
+- BCR–ABL1 defines Ph-positive ALL, a different subtype.
+
+@W f0f98fe74d
+E: MEF2D-rearranged B-ALL tends to occur in older children and adolescents and has a poor prognosis with frequent relapse.
+- Infants with excellent prognosis does not fit; infant ALL is mostly KMT2A-rearranged and does poorly.
+- It is not restricted to Down syndrome, whose ALL is often CRLF2-rearranged.
+- It is a B-ALL subtype, not T-ALL.
+- A mediastinal mass is a feature of T-ALL.
+
+@W c8a242b1d7
+E: PAX5alt and PAX5 P80R are B-ALL subtypes found by genomic sequencing; more than 20 B-ALL subtypes are now recognised in WHO-HAEM5 and ICC.
+- PAX5 is a B-cell transcription factor, so these are not T-ALL subtypes.
+- They are not AML subtypes; AML is classified by its own lesions such as NPM1 and CBF fusions.
+- They are not CML variants, which are defined by BCR–ABL1.
+- They are not lymphoma subtypes, though PAX5 is used as a B-cell marker in lymphoma.
+
+@W bff801ae70
+E: A germline TP53 mutation means Li–Fraumeni syndrome, so the family needs genetic counselling, relatives need testing, and the child needs cancer surveillance with radiation kept to a minimum.
+- A germline TP53 mutation does affect relatives, who may carry it too.
+- CMMRD comes from biallelic mismatch repair gene mutations and causes brain tumours, T-cell lymphoma and café-au-lait spots.
+- Fanconi anaemia comes from FANC gene mutations and causes marrow failure and AML.
+- Bloom syndrome comes from BLM mutations and causes short stature, photosensitive rash and lymphoma.

@@ -1,0 +1,104 @@
+@W 30625a364c
+E: Silent inactivation means neutralising antibodies with no visible reaction, so it shows only as a low serum asparaginase activity level; the patient is switched to Erwinia asparaginase.
+- A raised amylase or lipase points to asparaginase pancreatitis, a toxicity of active drug, not a sign that the drug has been inactivated.
+- A positive DAT shows antibody on red cells, as in autoimmune haemolysis; it says nothing about anti-asparaginase antibodies.
+- Active asparaginase lowers fibrinogen, so a rising fibrinogen may follow loss of activity, but it is not the test used to detect it.
+- CSF protein has no link to asparaginase activity; it rises with CNS infection, bleeding or leukaemic infiltration.
+
+@W 31109b8bd3
+E: Asparaginase lowers antithrombin, protein C, protein S and plasminogen, and cerebral venous sinus thrombosis is its classic thrombotic complication, presenting with headache, seizures or focal signs.
+- Portal vein thrombosis is linked to splenectomy, umbilical catheters and liver disease, not specifically to asparaginase.
+- Coronary thrombosis is not a typical asparaginase event in children.
+- Renal artery thrombosis is not typical; renal vein thrombosis is more often seen in neonates.
+- Mesenteric arterial embolism comes from cardiac sources such as atrial fibrillation, not from asparaginase.
+
+@W b7d8f8508e
+E: After a hypersensitivity reaction to PEG-asparaginase, Erwinia asparaginase (Erwinia chrysanthemi, or recombinant Erwinia) is used because it does not cross-react with E. coli enzymes.
+- Native E. coli asparaginase is the same E. coli enzyme, so the antibodies still neutralise it.
+- A higher PEG dose does not overcome neutralising antibodies and risks another reaction.
+- Calaspargase pegol is also pegylated E. coli enzyme and cross-reacts.
+- Asparaginase is not abandoned; missing asparaginase doses worsens outcome, so the Erwinia product is substituted.
+
+@W c38286f022
+E: Osteonecrosis risk is highest in patients aged 10 or older receiving dexamethasone, most often in the hips and knees.
+- Infants rarely develop osteonecrosis, whichever steroid is used.
+- ETV6–RUNX1 marks favourable-risk disease in young children; toddlers have low osteonecrosis risk.
+- Down syndrome raises infection and methotrexate toxicity; young children with Down syndrome are not the highest-risk group for osteonecrosis.
+- 6-MP alone does not cause osteonecrosis; its main toxicities are myelosuppression and hepatotoxicity, guided by TPMT and NUDT15.
+
+@W 5f08c83a8a
+E: Azoles that inhibit CYP3A4, especially itraconazole, voriconazole and posaconazole, slow vincristine metabolism and worsen neuropathy, constipation and ileus; echinocandins are preferred during vincristine-heavy phases.
+- Echinocandins such as caspofungin do not inhibit CYP3A4 and are the safer choice with vincristine.
+- Amphotericin B does not interact with vincristine through CYP3A4; its problems are nephrotoxicity and hypokalaemia.
+- Fluconazole does inhibit CYP3A4, more at higher doses, so it is not free of this interaction.
+- Oral nystatin is not absorbed and has no systemic interaction.
+
+@W 585b5681a5
+E: Glucarpidase cleaves methotrexate into inactive metabolites and is used when high-dose methotrexate clearance is delayed with renal failure; leucovorin rescue continues alongside it.
+- Rasburicase breaks down uric acid in tumour lysis syndrome and is contraindicated in G6PD deficiency.
+- Dexrazoxane protects against anthracycline cardiotoxicity.
+- Mesna binds acrolein to prevent haemorrhagic cystitis from cyclophosphamide and ifosfamide.
+- Amifostine protects against cisplatin nephrotoxicity and radiation xerostomia.
+
+@W 439550f547
+E: Asparaginase reduces protein synthesis, including insulin and lipoprotein lipase, so hyperglycaemia and hypertriglyceridaemia are common.
+- Hypercalcaemia in ALL comes from the disease itself, especially TCF3–HLF ALL, not from asparaginase.
+- Hyperkalaemia is a feature of tumour lysis syndrome at diagnosis.
+- Hypernatraemia suggests diabetes insipidus or dehydration, not asparaginase.
+- Hypophosphataemia is not an asparaginase effect; tumour lysis raises phosphate instead.
+
+@W 0979e6948c
+E: Asparaginase depletes serum asparagine; normal cells can make their own with asparagine synthetase, but lymphoblasts have little and starve.
+- Inhibiting dihydrofolate reductase is how methotrexate works.
+- Binding tubulin is how vincristine and the taxanes work.
+- Intercalating DNA is how anthracyclines such as daunorubicin work.
+- Inhibiting topoisomerase II is how etoposide and the anthracyclines work.
+
+@W 82d4714428
+E: Calaspargase pegol has the longest half-life, about 16 days, which allows dosing every 3 weeks.
+- Native E. coli asparaginase has a half-life of only about a day and needs frequent doses.
+- Erwinia asparaginase has the shortest half-life, about 16 hours.
+- Pegaspargase lasts about 5.5 days, shorter than calaspargase.
+- Recombinant Erwinia (Rylaze) is short-acting and is given every 48 hours or on a Monday–Wednesday–Friday schedule.
+
+@W 1f541baa87
+E: The target nadir serum asparaginase activity is at least 0.1 IU/mL; a lower level suggests silent inactivation.
+- 10 IU/mL is far above the target; peak levels after PEG are about 1 IU/mL.
+- µmol/L measures asparagine concentration, not enzyme activity.
+- Undetectable activity means the drug has been inactivated or cleared.
+- 0.01 IU/mL is below the 0.1 IU/mL threshold.
+
+@W a5d6517ac6
+E: Severe asparaginase pancreatitis means asparaginase is stopped permanently; after a mild episode rechallenge can be considered, but recurrence is common.
+- Rechallenge after severe pancreatitis risks a fatal recurrence.
+- Switching to native E. coli or Erwinia does not remove the pancreatitis risk, which is a class effect of asparaginase.
+- Higher doses would raise, not lower, the risk.
+- Octreotide has been studied for prevention but does not make continuation safe after severe pancreatitis.
+
+@W e84dfaf259
+E: Osteonecrosis in ALL is mainly linked to dexamethasone in adolescents; giving dexamethasone on alternate weeks in delayed intensification lowered its rate.
+- Methotrexate in infants is not the main association; infants rarely get osteonecrosis.
+- 6-MP in young girls is not linked to osteonecrosis; girls are at higher risk of other late effects such as anthracycline cardiotoxicity.
+- Vincristine causes neuropathy, jaw pain, constipation and SIADH, not osteonecrosis.
+- Cytarabine causes myelosuppression, fever, rash and conjunctivitis, not osteonecrosis.
+
+@W bdc8e73c14
+E: Steroid and asparaginase hyperglycaemia is usually transient and is treated with insulin as needed, after pancreatitis is excluded.
+- Chemotherapy does not need to stop for hyperglycaemia that insulin controls.
+- Metformin is not first line here; it carries a lactic acidosis risk in sick children.
+- Sulphonylureas cause hypoglycaemia and need working beta cells; they are not used.
+- A high-carbohydrate diet would make hyperglycaemia worse.
+
+@W 1558c27809
+E: Erwinia asparaginase has more glutaminase activity, so hyperammonaemia is more common with it; most cases are asymptomatic, and symptomatic ones are treated with lactulose or sodium benzoate.
+- PEG-asparaginase can cause hyperammonaemia, but less often than Erwinia.
+- Calaspargase is E. coli-derived with lower glutaminase activity than Erwinia.
+- Native E. coli asparaginase also has less glutaminase activity than Erwinia.
+- Hyperammonaemia does occur with every asparaginase product.
+
+@W 66ec33df28
+E: Steroids, especially dexamethasone, cause mood swings, aggression, anxiety and sleep disturbance, which can badly affect the child and family.
+- Ototoxicity is a cisplatin and carboplatin effect.
+- Peripheral neuropathy is a vincristine effect.
+- Hepatic veno-occlusive disease is linked to thioguanine, actinomycin D, inotuzumab and busulfan conditioning, not to steroids.
+- Haemorrhagic cystitis comes from cyclophosphamide and ifosfamide (acrolein) or BK virus after transplant.

@@ -1,0 +1,55 @@
+@W 33860c1792
+E: TP53 mutations in low-hypodiploid ALL are often germline, so Li–Fraumeni syndrome must be tested for; it changes family counselling, surveillance and transplant planning.
+- NF1 predisposes to JMML, optic pathway glioma and malignant nerve sheath tumours, not to hypodiploid ALL.
+- Down syndrome raises the risk of B-ALL (often with CRLF2 changes) and myeloid leukaemia, but it is not linked to hypodiploidy.
+- Bloom syndrome (BLM) causes chromosome breakage with leukaemia and lymphoma risk, but it is not the syndrome behind low-hypodiploid ALL.
+- Fanconi anaemia mainly predisposes to marrow failure, MDS/AML and head and neck cancers.
+
+@W 37dc69e7c4
+E: Hypodiploid ALL has a modal number below 44 or a DNA index below 0.81.
+- A DNA index above 1.16 marks high hyperdiploidy, the favourable group.
+- A DNA index of 1.0 is a normal diploid content.
+- A DNA index around 1.5 or more points to near-triploid or near-tetraploid clones, not hypodiploidy.
+- The cutoff is 0.81; limiting it to below 0.5 would miss most hypodiploid cases.
+
+@W 67f33e3294
+E: t(17;19) TCF3–HLF ALL classically presents in adolescents with hypercalcaemia and DIC, and its outcome is very poor.
+- ETV6–RUNX1 is the commonest favourable lesion in young children and has no link to hypercalcaemia.
+- TCF3–PBX1 t(1;19) is pre-B ALL with a raised CNS relapse risk, and it does well on modern therapy.
+- BCR–ABL1 t(9;22) is Ph-positive ALL, treated with a TKI added to chemotherapy.
+- KMT2A–AFF1 t(4;11) is the typical lesion of infant ALL, with high WBC and CNS disease.
+
+@W 521d8a3eb3
+E: COG "low-risk" B-ALL, defined by strict criteria with favourable genetics and rapid MRD clearance, has about 97% 5-year EFS on reduced therapy.
+- 60% would be a poor outcome, far below this group.
+- 75% is below even average-risk childhood ALL today.
+- 40% fits very high-risk groups, not low-risk ALL.
+- 85% is near overall childhood ALL survival, still below the low-risk group.
+
+@W 667abd357c
+E: Down syndrome excludes a child from the COG low-risk group, as do CNS3 or testicular disease and unfavourable genetics.
+- Age 4 is within the NCI standard-risk range of 1 to under 10 years.
+- ETV6–RUNX1 is one of the favourable lesions that qualifies for low risk.
+- A WBC of 10,000/µL is below the 50,000/µL NCI threshold and fits standard risk.
+- Double trisomy of chromosomes 4 and 10 is the other favourable lesion that qualifies.
+
+@W 34e98a1aca
+E: Masked hypodiploidy is a near-haploid or low-hypodiploid clone that has doubled its chromosomes, so it looks hyperdiploid; DNA index, SNP arrays or loss of heterozygosity reveal it.
+- Losing chromosome 21 alone is a single monosomy, not doubling of a hypodiploid clone.
+- Hyperdiploidy with trisomy 4 is true high hyperdiploidy, a favourable finding.
+- The Ph-like signature is a kinase-activated gene expression profile and is unrelated to doubling.
+- The doubling happens in the leukaemic clone, not in normal cells.
+
+@W 5f144cda2c
+E: DUX4-rearranged ALL, often with ERG deletions, has an excellent prognosis even when IKZF1 is deleted.
+- KMT2A-rearranged ALL, typical of infants, does poorly.
+- TCF3–HLF ALL has a dismal outcome.
+- Near-haploid ALL has a poor outcome.
+- iAMP21 does poorly on standard-risk therapy and needs high-risk treatment.
+
+@W 76268350c8
+E: Near-haploid ALL often carries RAS pathway (and NF1) mutations with IKZF3 changes; low-hypodiploid ALL carries TP53 mutations instead.
+- NOTCH1 mutations are typical of T-ALL.
+- BCR–ABL1 defines Ph-positive ALL.
+- MYC translocation defines Burkitt lymphoma/leukaemia.
+- FLT3-ITD is an AML lesion; KMT2A infant ALL overexpresses FLT3 but rarely has the ITD.
