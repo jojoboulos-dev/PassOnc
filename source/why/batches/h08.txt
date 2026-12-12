@@ -1,0 +1,209 @@
+@W d10c31f1b8
+E: The direct antiglobulin test (DAT) detects IgG or complement on the red cell surface and confirms immune haemolysis.
+- Osmotic fragility tests for hereditary spherocytosis.
+- Haemoglobin electrophoresis detects haemoglobinopathies.
+- A G6PD assay detects G6PD deficiency.
+- The Ham test was an old test for PNH.
+
+@W 36f1e8df0e
+E: Warm AIHA in children is usually IgG, often against Rh antigens, and acts best at 37°C.
+- IgM causes cold agglutinin disease.
+- IgA autoantibodies are rare and can give a falsely negative DAT.
+- IgE drives allergy, not red cell destruction.
+- IgD has no role in AIHA.
+
+@W ec2816cddc
+E: A low reticulocyte count in warm AIHA happens when the autoantibody also destroys reticulocytes; marrow hypoplasia is rare.
+- Folate deficiency is not universal.
+- The marrow is usually active, not aplastic.
+- Steroids do not suppress reticulocytes.
+- Iron deficiency is not universal.
+
+@W 1533b0da0b
+E: High-dose corticosteroids are first-line for warm AIHA; 70–85% respond within 4–7 days, and the dose is tapered by Hb.
+- Splenectomy is for refractory disease, later.
+- Plasmapheresis removes little IgG because most is bound or outside vessels.
+- IVIG alone is less effective than steroids.
+- Erythropoietin helps only when reticulocytes are low.
+
+@W 26bbf8b0a8
+E: Rituximab 375 mg/m² weekly for 4 weeks is second-line for steroid-refractory or dependent warm AIHA in children, with high remission rates; check immunoglobulins first.
+- Cyclophosphamide is a later option because of its toxicity.
+- Danazol is used mainly in adults.
+- Vinblastine has been used in ITP, not as standard AIHA therapy.
+- Eculizumab is not standard in warm AIHA.
+
+@W d819d384c4
+E: In severe warm AIHA, give the least incompatible washed red cells in small aliquots (about 5 mL/kg), only for cardiopulmonary compromise, with steroids.
+- Large, fast volumes of unmatched blood can cause severe haemolysis.
+- Transfusion can be lifesaving and should not be withheld.
+- Uncrossmatched O negative cells are not routine; alloantibodies must be excluded.
+- Splenectomy is not needed before transfusion.
+
+@W fe24d0b508
+E: Plasmapheresis helps little in IgG warm AIHA because most IgG is bound to red cells or outside the vessels; it works better for IgM.
+- IgG can be removed by apheresis, but little is in the plasma.
+- Plasmapheresis does not cause haemolysis.
+- It removes immunoglobulin as well as complement.
+- Age has no bearing on it.
+
+@W 3518207403
+E: Sirolimus is preferred for AIHA with ALPS or multilineage autoimmune cytopenias, with high success rates.
+- Danazol is not preferred in ALPS.
+- Ciclosporin is less targeted and less effective in ALPS.
+- Cyclophosphamide is too toxic for this use.
+- Vincristine is not used for ALPS cytopenias.
+
+@W b219255bd2
+E: Check thiopurine methyltransferase (TPMT) status before 6-mercaptopurine or azathioprine, because deficiency causes severe marrow suppression.
+- G6PD testing is needed before oxidant drugs such as rasburicase or dapsone.
+- HLA typing is needed before transplant.
+- Haemoglobin electrophoresis is not relevant here.
+- Pyruvate kinase activity is not relevant here.
+
+@W ce6a193338
+E: Splenectomy helps about 60–75% of chronic warm AIHA; it is kept for refractory disease, preferably over age 5 and after 6–12 months.
+- 5% underestimates it.
+- 20% underestimates it.
+- Not every patient responds.
+- It helps many patients.
+
+@W 94dfeae7b8
+E: Erythropoietin is considered when AIHA comes with low reticulocytes; high-dose EPO raised Hb and reticulocytes in about 70% of such refractory cases in one series.
+- It is not given to all patients at diagnosis.
+- It is not limited to cold agglutinin disease.
+- It is not limited to after splenectomy.
+- It can help reticulocytopenic AIHA.
+
+@W 796389fb40
+E: In severe warm AIHA, give the least incompatible washed red cells after excluding alloantibodies, slowly and in small volumes, with an in vivo (biological) crossmatch.
+- Waiting for the DAT to turn negative can be fatal.
+- Whole blood is not used, and rapid infusion risks reactions.
+- FFP does not absorb the autoantibody.
+- IVIG does not replace red cells.
+
+@W 6735dc46e5
+E: The DAT is falsely negative in about 3–11% of AIHA, when IgG is low or weak, or when IgA or warm IgM escape standard reagents; reference lab testing helps.
+- 30–40% overestimates it.
+- Under 0.5% underestimates it.
+- False negatives occur even with polyspecific reagents.
+- 50% overestimates it.
+
+@W 67ad66c173
+E: The DAT often stays positive long after remission, so the steroid taper continues if Hb is stable or rising.
+- The DAT does not need to be negative before tapering.
+- Rituximab is not needed just because the DAT stays positive.
+- The reticulocyte count does not decide the taper.
+- Azathioprine is not needed before tapering.
+
+@W 2acb125eaf
+E: Cold agglutinin disease is caused by IgM against the I/i system; anti-I follows Mycoplasma and anti-i follows EBV.
+- IgG with anti-P specificity is the Donath–Landsteiner antibody of PCH.
+- IgG against Rh antigens causes warm AIHA or alloimmune haemolysis.
+- IgA against glycophorin is not typical.
+- IgE has no role in haemolysis.
+
+@W 4677f8f060
+E: In cold agglutinin disease the DAT is positive for C3 only, because IgM falls off on warming and leaves complement on the cells.
+- IgG only is typical of warm AIHA.
+- IgG with C3 is seen in some warm AIHA and mixed AIHA.
+- The DAT is positive, not negative.
+- IgA-only positivity is not typical.
+
+@W 7ba752eaa7
+E: Mycoplasma pneumoniae classically causes anti-I cold agglutinins.
+- EBV (infectious mononucleosis) causes anti-i.
+- Parvovirus B19 causes transient red cell aplasia.
+- Streptococcus pyogenes causes rheumatic fever and glomerulonephritis.
+- Hepatitis A is not linked to cold agglutinins.
+
+@W 0f3839658d
+E: Plasmapheresis works in IgM cold agglutinin disease because IgM is large and mostly stays in the circulation.
+- IgM is not tightly bound; it falls off on warming.
+- It removes IgM, not only complement.
+- It does not stimulate red cell production.
+- It does not remove Mycoplasma.
+
+@W a4699919f2
+E: Keeping the patient and transfused blood warm, with a controlled in-line warmer, is essential in cold agglutinin disease; uncontrolled heating of blood is dangerous.
+- Cooling makes agglutination and haemolysis worse.
+- Steroids are usually ineffective in cold agglutinin disease.
+- Iron is not needed.
+- Splenectomy is ineffective because the liver removes C3-coated cells.
+
+@W d2df6d53e4
+E: PCH is caused by the Donath–Landsteiner antibody, a biphasic IgG with anti-P specificity that binds in the cold and fixes complement on warming.
+- IgM anti-I causes cold agglutinin disease.
+- IgG anti-Rh causes warm AIHA.
+- IgA anti-band 3 is not typical.
+- The Donath–Landsteiner antibody is IgG, not IgM.
+
+@W f3303c3367
+E: PCH typically affects young children after a viral infection, as an abrupt, short-lived illness.
+- Older adults with lymphoma get cold agglutinin disease.
+- Newborns of Rh-negative mothers get haemolytic disease of the newborn.
+- Penicillin causes drug-induced immune haemolysis.
+- Sickle cell disease is not linked to PCH.
+
+@W 11413ecf21
+E: Childhood PCH usually recovers within about 6–8 weeks with warmth and supportive care; plasmapheresis or rituximab is kept for severe or relapsing cases.
+- It is not chronic.
+- It does not lead to leukaemia.
+- Splenectomy is not needed.
+- It is rarely fatal.
+
+@W 7ff19dfa54
+E: In PCH, transfused cells look compatible but are still destroyed, because almost all donor red cells carry the P antigen the antibody targets.
+- The antibody can be detected by the Donath–Landsteiner test.
+- Donor cells have normal complement regulators.
+- Temperature is not the reason.
+- The I antigen is the target in cold agglutinin disease.
+
+@W a4ccfbffa5
+E: Blood for cold agglutinin disease is warmed with an approved in-line warmer at 37°C; overheated cells are destroyed and can be lethal.
+- Microwaves destroy red cells.
+- Water at 45°C haemolyses red cells.
+- Warming is needed to prevent agglutination.
+- Room temperature is not warm enough.
+
+@W 20ca5019d4
+E: In PCH, the biphasic IgG Donath–Landsteiner antibody fixes complement very efficiently on warming, so lysis is brisk and intravascular; sudden death has been reported.
+- IgM agglutination with liver trapping is cold agglutinin disease.
+- Missing CD59 causes PNH.
+- Oxidant drug damage causes G6PD haemolysis.
+- Warm IgG causes mainly extravascular haemolysis in the spleen.
+
+@W 8c5647de55
+E: Schistocytes, fragmented red cells from mechanical damage in small vessels, are the hallmark of microangiopathic haemolytic anaemia.
+- Spherocytes with a positive DAT suggest AIHA.
+- Target cells suggest thalassaemia, HbC or liver disease.
+- Sickle cells suggest HbS disease.
+- Bite cells suggest G6PD deficiency.
+
+@W 256e11ea5c
+E: Wilson disease can present with Coombs-negative haemolysis and acute liver failure, when copper is suddenly released from the liver and damages red cells.
+- Gaucher disease causes cytopenias from hypersplenism and marrow infiltration.
+- Galactosaemia causes neonatal liver disease and E. coli sepsis, not this pattern.
+- Glycogen storage disease type I causes hypoglycaemia and lactic acidosis.
+- Phenylketonuria causes intellectual disability if untreated, not haemolysis.
+
+@W bab7d983d1
+E: Clostridium perfringens alpha toxin (a lecithinase) destroys red cell membranes, causing massive intravascular haemolysis.
+- Staphylococcus epidermidis causes line infections, not haemolysis.
+- Mycoplasma pneumoniae causes cold agglutinin disease.
+- Listeria monocytogenes causes neonatal sepsis and meningitis.
+- Haemophilus influenzae causes meningitis and epiglottitis, not haemolysis.
+
+@W b5f867010e
+E: Prosthetic heart valves and patches fragment red cells through turbulent flow, causing MAHA from large-vessel or cardiac damage.
+- ITP causes low platelets without haemolysis.
+- Aplastic anaemia is marrow failure.
+- Iron deficiency causes microcytic anaemia.
+- Hereditary spherocytosis is a membrane defect, not mechanical damage.
+
+@W c37b080d0c
+E: March haemoglobinuria is haemolysis from repeated impact on the soles during long runs or marches, causing brief haemoglobinuria.
+- Haemolysis after cold exposure is PCH or cold agglutinin disease.
+- Haemolysis after fava beans is favism in G6PD deficiency.
+- Nocturnal haemolysis is PNH.
+- Haemolysis after transfusion is a transfusion reaction.

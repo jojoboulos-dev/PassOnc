@@ -1,0 +1,279 @@
+@W 4791339a9e
+E: HbS comes from an A-to-T substitution in codon 6 of the β-globin gene on chromosome 11, replacing glutamic acid with valine.
+- Glutamic acid to lysine at β6 is HbC.
+- HbE is glutamic acid to lysine at β26; this option has the direction reversed.
+- β-globin is on chromosome 11, and SCD is a point mutation, not a deletion.
+- HbS is a β-chain change, not an α-chain one.
+
+@W 36a2c4cc16
+E: In sickle cell trait, 35–45% of haemoglobin is HbS and 55–60% is HbA.
+- 5–10% is too low for trait.
+- 20–25% suggests trait with co-inherited α-thalassaemia.
+- 55–60% is the HbA level in trait.
+- 80–96% is typical of SCD-SS.
+
+@W befe7e486b
+E: The ESR stays low in SCD because rigid sickle cells cannot stack into rouleaux.
+- Fibrinogen is normal or raised in SCD.
+- Hydroxyurea does not explain the low ESR.
+- Anaemia tends to raise the ESR, not lower it.
+- Functional asplenia does not lower immunoglobulins.
+
+@W 341c4457df
+E: An FS newborn pattern (no HbA) fits SS or S-β0 thalassaemia.
+- Sickle trait gives FAS.
+- SC disease gives FSC.
+- S-β+ thalassaemia gives FSA.
+- HbE trait gives FAE.
+
+@W c4e5190452
+E: S-β0 thalassaemia shows marked microcytosis, HbA2 over 3.5% and no HbA; SS has a normal MCV unless α-thalassaemia is co-inherited.
+- SS without α-thalassaemia is normocytic.
+- SC disease has HbC and a mildly low MCV.
+- Sickle trait has HbA.
+- S/HPFH has a normal HbA2 and near-normal MCV.
+
+@W 27548988ab
+E: Co-inherited α-thalassaemia in SS lowers haemolysis, raises Hb and lowers stroke risk, but does not reduce pain episodes.
+- It reduces haemolysis and stroke risk.
+- It does not fully protect against vaso-occlusion.
+- It does not turn every case mild.
+- It does affect several features.
+
+@W 47e3262a64
+E: Isoelectric focusing of dried blood spots is the most common newborn screening method; HPLC, citrate agar and DNA tests are alternatives.
+- Solubility tests miss the genotype and fail in newborns with high HbF.
+- Cellulose acetate electrophoresis at alkaline pH alone is less precise.
+- A blood smear does not screen for SCD.
+- Osmotic fragility tests for hereditary spherocytosis.
+
+@W 2be5966319
+E: S/HPFH has about 15–35% HbF spread evenly in every cell, which protects them, so there is no clinical disease.
+- HbF is high, not absent.
+- HbA2 is normal; it is raised in S-β0.
+- S/HPFH is mild, without many irreversibly sickled cells.
+- The sickle test is positive in both.
+
+@W f3deba5092
+E: HbF does not join the HbS polymer, so higher HbF reduces sickling and some complications.
+- Dehydration raises HbS concentration and promotes polymerisation.
+- Acidosis lowers oxygen affinity and promotes polymerisation.
+- Low oxygen favours deoxy-HbS, which polymerises.
+- A high MCHC means more HbS per cell and promotes polymerisation.
+
+@W a080e939e7
+E: The MCV is normal in HbSS, so microcytosis suggests co-inherited α-thalassaemia trait or iron deficiency.
+- SC disease is usually not markedly microcytic.
+- HPFH does not cause microcytosis.
+- Folate deficiency causes macrocytosis.
+- Microcytosis raises, rather than excludes, the possibility of S-β+ thalassaemia.
+
+@W 5cdc58375d
+E: Dactylitis (hand-foot syndrome) is the most common vaso-occlusive event under 3, because the small bones of the hands and feet still contain active marrow.
+- Acute chest syndrome peaks at 2–5 years.
+- Priapism affects older boys.
+- Avascular necrosis of the hip affects older children and adults.
+- Leg ulcers occur mainly in adults.
+
+@W a129e63d4e
+E: Dactylitis becomes rare with age because marrow retreats from the fingers and toes to central bones.
+- Hydroxyurea timing does not explain it.
+- Splenic auto-infarction is unrelated to the hands and feet.
+- HbF falls with age, not rises.
+- Collateral circulation in the hands is not the reason.
+
+@W a5f98e6e11
+E: A single painful site with fever, high bands and ESR, and a positive blood culture for Salmonella or Staphylococcus favours osteomyelitis over infarction.
+- Multiple painful sites favour bone infarction.
+- A typical preceding pain crisis favours infarction.
+- A normal-to-low ESR does not favour infection.
+- Recovery without antibiotics favours infarction.
+
+@W 8a23532016
+E: Severe vaso-occlusive pain is treated with scheduled IV opioids rather than as needed, with NSAIDs, PCA if control is poor, and regular pain scoring.
+- As-needed dosing leaves pain undertreated.
+- Waiting 24 hours for NSAIDs to fail delays relief.
+- A single daily dose cannot control acute pain.
+- Intramuscular injections are painful and avoided.
+
+@W 56f1ed3a74
+E: In vaso-occlusive pain, fluids aim for euvolaemia; an IV saline bolus is given only for dehydration or poor intake, because overhydration contributes to acute chest syndrome.
+- Routine hyperhydration risks pulmonary oedema and acute chest syndrome.
+- Restricting fluids risks dehydration, which promotes sickling.
+- Repeated 20 mL/kg boluses risk fluid overload.
+- Hypertonic saline would dehydrate red cells and promote sickling.
+
+@W 3adb8c47b8
+E: Crizanlizumab is a humanised antibody against P-selectin, blocking cell adhesion; it is given IV every 4 weeks from age 16.
+- Blocking HbS polymerisation is the action of voxelotor.
+- BCL11A is the target of gene editing to raise HbF.
+- L-glutamine acts on NAD redox and oxidative stress.
+- Eculizumab blocks complement C5.
+
+@W c81b4a11d4
+E: SCD-SS averages 0.8 painful events a year needing medical care, though many are managed at home; about 5% of patients have a third of all events.
+- 0.1 per year underestimates it.
+- 3 per year overestimates it.
+- 6 per year overestimates it.
+- 12 per year overestimates it.
+
+@W 35a94be704
+E: A high baseline Hb, through higher viscosity, is a risk factor for frequent pain, as are low HbF, nocturnal hypoxaemia and asthma.
+- High HbF reduces pain.
+- Co-inherited α-thalassaemia does not reduce pain.
+- Low baseline Hb links to haemolytic complications such as stroke, not pain.
+- Sex is not a risk factor.
+
+@W 85a0c7ebcd
+E: VTE prophylaxis, with compression devices and LMWH if needed, is suggested for children 12 or older with VOE whose mobility is limited.
+- Not every child admitted with pain needs it.
+- Children under 2 are at low risk.
+- SCD increases, rather than protects against, thrombosis.
+- HbF level does not decide it.
+
+@W 412e93841a
+E: Lanzkowsky names acute chest syndrome as the most common cause of death and second most common cause of admission in children with SCD.
+- Overt stroke is serious but causes fewer deaths.
+- Splenic sequestration kills young children but is less common.
+- Pneumococcal meningitis is less common with penicillin and vaccines.
+- Renal failure is mainly an adult problem.
+
+@W 4c7bcbde78
+E: ACS in SCD-SS peaks at 2–5 years, at about 25 per 100 patient-years, against about 13 across childhood.
+- Under 6 months is rare, as HbF is still high.
+- 10–12 years is past the peak.
+- 15–18 years is past the peak.
+- Over 20 years is past the peak.
+
+@W 2e7314e135
+E: ACS needs a broad-spectrum IV β-lactam such as ampicillin or a cephalosporin plus an oral macrolide, to cover encapsulated bacteria and Mycoplasma and Chlamydia.
+- Oral amoxicillin alone misses atypical bacteria.
+- Vancomycin alone misses atypical bacteria.
+- Metronidazole and gentamicin cover anaerobes and Gram-negatives, not the usual causes.
+- Antibiotics are needed without waiting for a culture.
+
+@W d39022747d
+E: Simple transfusion of 10–15 mL/kg in ACS should not raise Hb above about 10 g/dL, to avoid hyperviscosity; exchange is used if the child worsens.
+- 7 g/dL is too low a ceiling.
+- 12 g/dL risks hyperviscosity.
+- 14 g/dL risks hyperviscosity.
+- A ceiling is needed.
+
+@W 5c415ae44a
+E: About half of ACS episodes develop during an admission, often for pain, when fat embolism, opioid hypoventilation and overhydration contribute.
+- 5% underestimates it.
+- 10% underestimates it.
+- 90% overestimates it.
+- Many episodes start in hospital.
+
+@W 4b36740fb9
+E: Incentive spirometry reduces atelectasis and helps prevent ACS in children admitted with chest or back pain.
+- Strict bed rest worsens atelectasis.
+- Excess opioids cause hypoventilation.
+- Repeated boluses risk pulmonary oedema.
+- Dexamethasone is not routine and can cause rebound pain.
+
+@W ba700b9948
+E: Steroids may help severe ACS or a reactive airways component, but stopping them can trigger rebound vaso-occlusive pain.
+- They do not always cause stroke, though readmissions and stroke have been reported.
+- They do not increase HbS polymerisation.
+- They do help reactive airways disease.
+- They do not cause splenic sequestration.
+
+@W 6ebb29eb1b
+E: During ACS, Hb typically falls about 1.5 g/dL below baseline, with leukocytosis; thrombocytosis often follows.
+- Hb falls, not rises.
+- Platelets may fall, and a fall predicts severity, but not usually below 20,000/µL.
+- Reticulocytes do not fall to zero; that suggests parvovirus aplastic crisis.
+- WBC rises, not falls.
+
+@W d14302d23a
+E: About half of ACS is linked to infection, mostly viruses and atypical bacteria such as Mycoplasma and Chlamydia; pneumococcus and parvovirus B19 are less frequent.
+- Anaerobes cause aspiration pneumonia and abscess.
+- Fungi are uncommon causes.
+- Tuberculosis is an uncommon cause.
+- Pseudomonas affects cystic fibrosis and ventilated patients.
+
+@W 83891a2969
+E: Sickle stroke usually affects the large arteries of the circle of Willis: the distal ICA and proximal MCA and ACA, where intimal proliferation narrows them and moyamoya may form.
+- Small lenticulostriate vessels are typical of hypertensive stroke.
+- The vertebrobasilar circulation is less often involved.
+- Venous sinus thrombosis is not the typical sickle stroke.
+- External carotid branches supply the face and scalp.
+
+@W 228bfb5c05
+E: Exchange transfusion for acute stroke aims for HbS under 15–20% with Hb about 10 g/dL, as soon as possible.
+- HbS under 50% with Hb 7 g/dL is inadequate.
+- HbS under 5% with Hb over 14 g/dL is unrealistic and causes hyperviscosity.
+- A high Hb without lowering HbS causes hyperviscosity.
+- HbS under 30% with Hb about 8 g/dL is closer to the chronic transfusion target.
+
+@W 23fe89624e
+E: Treatment for suspected stroke starts on clinical grounds without waiting for imaging; diffusion MRI should follow as soon as possible, as CT can miss early infarction.
+- Waiting for CT delays treatment.
+- tPA is not standard in children with SCD.
+- Discharging the child is unsafe.
+- CT is often normal early, so it cannot decide treatment.
+
+@W 1629259aa3
+E: Without chronic transfusion, about 70% of children have a recurrent stroke within 3 years, with worse outcomes.
+- 5% underestimates it.
+- 15% underestimates it.
+- 30% underestimates it.
+- Recurrence is common.
+
+@W d2cb5b7686
+E: Chronic transfusion for secondary stroke prevention keeps pre-transfusion HbS under 30%; after 3–4 years, low-risk patients may be allowed up to 50%.
+- Under 5% is unrealistic.
+- Under 50% from the start is not enough protection.
+- Under 70% is not enough protection.
+- A target is needed.
+
+@W 0c9a1f18b8
+E: In SWiTCH, recurrent stroke was 10% on hydroxyurea with phlebotomy versus 0% on transfusion and chelation, and the trial stopped early; hydroxyurea is used only when transfusion is not possible.
+- Hydroxyurea was not superior.
+- Stroke rates differed.
+- Hydroxyurea with phlebotomy did not remove more iron.
+- Transfusion did not cause more strokes.
+
+@W 7958453da5
+E: ACS in the past 2 weeks is a risk factor for overt stroke, as are frequent ACS, TIAs, prior meningitis, an affected sibling, hypertension and nocturnal hypoxaemia.
+- High HbF is protective.
+- Co-inherited α-thalassaemia is protective.
+- A low steady-state Hb, not a high one, is the risk factor.
+- SC disease carries lower stroke risk than SS.
+
+@W 556b56a254
+E: Revascularisation surgery such as encephaloduroarteriosynangiosis or pial synangiosis may help children with severe symptomatic moyamoya.
+- Carotid endarterectomy treats atherosclerotic stenosis in adults.
+- A VP shunt treats hydrocephalus.
+- Splenectomy treats sequestration, not cerebral vasculopathy.
+- Decompressive craniectomy treats raised pressure after large strokes and is not routine.
+
+@W adca7ba053
+E: About two-thirds of children recover grossly after an overt stroke, but neurocognitive deficits are common.
+- Recovery is common.
+- 10% underestimates it.
+- Cognitive deficits often remain.
+- HSCT is not needed for recovery.
+
+@W fb34ea789e
+E: A TCD time-averaged mean maximum velocity of 200 cm/s or more in the ICA or MCA is abnormal and high risk; under 170 is normal and 170–199 is conditional.
+- 100 cm/s is normal.
+- 140 cm/s is normal.
+- 170 cm/s is the start of the conditional range.
+- 300 cm/s would miss many high-risk children.
+
+@W 288330adb9
+E: Children with SCD-SS or S-β0 thalassaemia aged 2–16 should have yearly TCD screening, more often if earlier results were not normal.
+- Sickle trait does not need TCD screening.
+- SC disease carries lower risk and is not routinely screened.
+- Waiting for a stroke misses prevention.
+- TCD thresholds were not validated in adults.
+
+@W 6cb7c287d2
+E: In children with abnormal TCD, chronic transfusion keeping HbS under 30% reduces first-stroke risk by over 90% (STOP trial).
+- 10% underestimates it.
+- 30% underestimates it.
+- 50% underestimates it.
+- It does reduce stroke risk.

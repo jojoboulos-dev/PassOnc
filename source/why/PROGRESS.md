@@ -67,7 +67,16 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/04_nutritional.txt | 109 | done (3 distractors fixed, 1 stem flagged) |
 | heme/05_nodes_spleen.txt | 25 | done |
 | heme/06_bmf.txt | 137 | done |
+| heme/07_hemolytic.txt | 85 | done (1 answer text corrected) |
+| heme/08_extracorp.txt | 30 | done |
+| heme/09a_scd.txt | 129 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
 - 23_nb, nb-hr: "Adding dinutuximab to induction (ANBL1531 / St Jude)" named the wrong trial; ANBL1531 tested MIBG therapy and ALK inhibitors, while St Jude NB2012 added anti-GD2 antibody to induction. Stem now names St Jude NB2012 only. This question's saved progress resets.
+- heme/03_anemia_approach: 6 mismatched distractors replaced (RDW 25-30%; unstable Hb -> electrophoresis alone; chronic loss -> delayed cord clamping; iron duration -> stop at normal Hb; MCA-PSV -> fetal heart rate monitoring; phototherapy -> replaces exchange)
+- heme/04: 2 mismatched distractors replaced (gastric acid -> binds iron into insoluble complexes; toddler oedema -> congenital nephrotic syndrome)
+- heme/04: congenital IF deficiency distractor 'Megaloblastic anaemia' was a second true answer; replaced with 'Anti-intrinsic factor antibodies are present'
+- heme/04 4b962f7254: stem lists DIDMOAD (Wolfram, WFS1) features but keys thiamine; thiamine-responsive anaemia is TRMA (SLC19A2). Left as written; explanation names TRMA and notes the overlap
+- heme/06_bmf ffc690fe3b: porphyria stem says all porphyria defects are cytoplasmic; CPOX, PPOX and FECH are mitochondrial. Left as written; explanation adds a note.
+- heme/07_hemolytic 1327e4ecd0: keyed answer read M:E 'from 1:5 toward 1:1' (reversed); corrected to 'from 5:1 toward 1:1'. Key unchanged.

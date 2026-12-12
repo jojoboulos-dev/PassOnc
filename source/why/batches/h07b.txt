@@ -1,0 +1,321 @@
+@W 1327e4ecd0
+E: Erythroid hyperplasia in chronic haemolysis shifts the marrow myeloid:erythroid ratio from its normal of about 5:1 toward 1:1.
+- Moving from 1:1 to 5:1 would mean fewer red cell precursors, the opposite of haemolysis.
+- The ratio does change, because red cell precursors expand.
+- A ratio of 10:1 means myeloid excess, as in CML or infection.
+- Red cell precursors increase; they disappear in red cell aplasia such as DBA or TEC.
+
+@W 14692f1b56
+E: In overhydrated stomatocytosis, sodium entry swells the cells, raising the MCV and lowering the MCHC.
+- A low MCV with high MCHC suggests dehydrated cells, as in xerocytosis or HS.
+- A normal MCV with high MCHC is typical of hereditary spherocytosis.
+- A low MCV with low MCHC is iron deficiency or thalassaemia.
+- A high MCV with high MCHC is not a typical pattern; dehydrated stomatocytosis can have a mildly high MCV with high MCHC.
+
+@W aa1157ed32
+E: Osmotic fragility is decreased in dehydrated stomatocytosis, because shrunken cells have spare surface for their volume and resist lysis.
+- Markedly increased fragility is seen in HS and overhydrated stomatocytosis.
+- It is not normal in all cases; it is typically decreased.
+- Increased fragility only after incubation is mild HS.
+- Osmotic fragility can be measured, including by ektacytometry.
+
+@W 85d3d42610
+E: Leaky red cells in xerocytosis and cryohydrocytosis lose potassium in stored or cooled samples, giving falsely high potassium (pseudohyperkalaemia).
+- Pseudothrombocytopenia comes from EDTA-induced platelet clumping.
+- Pseudohyponatraemia comes from severe lipaemia or paraproteins.
+- Spurious macrocytosis comes from cold agglutinins clumping red cells.
+- Spurious leukocytosis comes from nucleated red cells or platelet clumps.
+
+@W cc8d579e21
+E: McLeod syndrome is an X-linked absence of Kx antigen (XK gene) with weak Kell antigens, causing acanthocytosis with neuromuscular disease and chorea.
+- Rh null syndrome causes stomatocytosis and haemolysis.
+- Duffy null red cells resist Plasmodium vivax invasion.
+- The Bombay phenotype lacks H antigen and can only receive Bombay blood.
+- Lutheran null is a benign blood group variant.
+
+@W 31a2b5d457
+E: Abetalipoproteinaemia (MTTP mutations) causes fat malabsorption, vitamin E deficiency with retinitis pigmentosa and neuropathy, and acanthocytes.
+- Hereditary spherocytosis causes haemolysis with spherocytes.
+- Wilson disease causes haemolysis with liver and brain disease and Kayser–Fleischer rings.
+- Lead poisoning causes basophilic stippling and microcytosis.
+- B12 deficiency causes macrocytosis and subacute combined degeneration.
+
+@W 390c6ac3db
+E: Zieve syndrome is acquired haemolysis with acanthocytes, hyperlipidaemia, jaundice and abdominal pain in alcohol abuse.
+- HE with dyserythropoiesis is not Zieve syndrome.
+- Drug-induced G6PD haemolysis is oxidant haemolysis with bite cells.
+- PNH with Budd–Chiari syndrome is complement haemolysis with hepatic vein thrombosis.
+- Infantile pyknocytosis is a transient neonatal haemolysis.
+
+@W 5921818b4c
+E: Acanthocytes with ataxia, nystagmus and atypical retinitis pigmentosa point to abetalipoproteinaemia, from deficiency of fat-soluble vitamins, especially vitamin E.
+- HS has no neurological signs.
+- McLeod syndrome has neuromuscular disease and chorea but not retinitis pigmentosa.
+- Wilson disease causes liver disease, movement disorder and Kayser–Fleischer rings.
+- HPP causes severe haemolysis without neurological signs.
+
+@W 5d4ad6392f
+E: PNH comes from a somatic PIG-A mutation in a haemopoietic stem cell, which stops GPI-anchor synthesis so all GPI-linked proteins are absent from the clone.
+- CD59 is lost in PNH, but not through a germline CD59 mutation; inherited CD59 deficiency is a separate rare disease.
+- CD55 is lost in PNH because of the anchor defect; germline CD55 loss causes the CHAPLE syndrome.
+- JAK2 mutations drive myeloproliferative neoplasms.
+- ADAMTS13 deficiency causes TTP.
+
+@W bc24cf4696
+E: Loss of CD55 (DAF) and CD59 (MIRL) leaves red cells unprotected, so C3 convertase and the membrane attack complex form on them.
+- CD16 and CD14 are GPI-linked on neutrophils and monocytes but do not regulate complement.
+- CD34 and CD38 are stem and progenitor cell markers.
+- CD3 and CD19 mark T and B cells.
+- CD41 and CD61 form the platelet GPIIb/IIIa receptor.
+
+@W a836aa4367
+E: Venous thrombosis, especially of the hepatic and cerebral veins, is the most common cause of death in PNH.
+- Renal failure from haemolysis occurs but is a less common cause of death.
+- AML develops rarely.
+- Infection matters with marrow failure but causes fewer deaths.
+- Bleeding is a less common cause of death.
+
+@W 3deaa2ddff
+E: Flow cytometry for GPI-linked proteins (such as CD59 and FLAER) on blood cells is the definitive test for PNH.
+- The Ham acidified serum test is obsolete and insensitive.
+- The DAT is negative in PNH.
+- Osmotic fragility tests for hereditary spherocytosis.
+- A marrow karyotype does not diagnose PNH.
+
+@W ada6318c7a
+E: PNH red cells are destroyed and diluted by transfusion, so the granulocyte clone is usually larger and more reliable to measure.
+- CD55 levels are not the reason.
+- Red cells can be tested and give the type II/III breakdown.
+- PIG-A is on the X chromosome in all cells.
+- PNH does affect red cells; that is why they lyse.
+
+@W da9fb6ff06
+E: Meningococcal vaccination is mandatory before eculizumab, because blocking C5 removes the terminal complement needed against Neisseria meningitidis.
+- BCG protects against tuberculosis and is not required.
+- Rotavirus vaccine is for infants and not related.
+- Yellow fever vaccine is for travel to endemic areas.
+- HPV vaccine prevents HPV cancers and is not required.
+
+@W feaadf00ac
+E: ATG and ciclosporin can treat the aplastic anaemia that accompanies PNH, but not the haemolysis.
+- They do not remove the PIG-A clone.
+- They do not prevent thrombosis.
+- They are not a treatment for haemolysis; complement inhibitors are.
+- They are not contraindicated.
+
+@W 4a567c69ed
+E: HSCT is the only cure for PNH, because it removes the PNH clone; eculizumab controls haemolysis and thrombosis without curing.
+- Eculizumab blocks C5 and controls the disease without curing it.
+- Prednisone may reduce haemolysis briefly but does not cure.
+- Anticoagulation treats and prevents thrombosis.
+- Splenectomy does not affect PNH, where haemolysis is intravascular.
+
+@W aac6dd895c
+E: 35–50% of aplastic anaemia patients have GPI-deficient cells by flow cytometry at some point; overt PNH develops in about 15%.
+- Under 1% underestimates it.
+- 5% underestimates it.
+- 80% overestimates it.
+- Not every patient has a clone.
+
+@W 093ac609c2
+E: Women with PNH should avoid oral contraceptive pills, which add to the already high risk of venous thrombosis.
+- Combined pills raise thrombosis risk.
+- Oestrogen does not reduce haemolysis.
+- Precautions are needed because of thrombosis.
+- High-dose oestrogen is dangerous.
+
+@W 81ae1654cc
+E: Free plasma haemoglobin removes nitric oxide, causing smooth muscle spasm with dysphagia, abdominal pain and impotence; sildenafil may help.
+- Iron does not deposit in the oesophagus.
+- Complement does not attack nerves in PNH.
+- Oesophageal vein thrombosis is not the cause.
+- B12 deficiency causes neuropathy and macrocytosis, not spasm.
+
+@W 84ef241799
+E: Lanzkowsky discourages oral contraceptive pills in PNH, because thrombosis is the main cause of death; venous thrombosis needs long-term anticoagulation.
+- Oral contraceptives are discouraged, not preferred.
+- Contraception is needed, especially as pregnancy is high-risk.
+- Progesterone implants are not the concern.
+- IUDs are not contraindicated.
+
+@W 767ce088f1
+E: Aplastic anaemia is found at presentation in about 10% of PNH; many patients overlap, and PNH clones can also appear after IST for aplastic anaemia.
+- 60% overestimates it.
+- Under 1% underestimates it.
+- It is not present in every case.
+- 40% overestimates it; 35–50% is how many aplastic anaemia patients have a small clone.
+
+@W d53731693f
+E: Pyruvate kinase deficiency is rare, but it is the most common defect of the Embden–Meyerhof (glycolytic) pathway.
+- Hexokinase deficiency is rare.
+- Triosephosphate isomerase deficiency is rare and causes neurological disease.
+- Phosphoglycerate kinase deficiency is rare and X-linked.
+- Aldolase deficiency is very rare.
+
+@W 3f9c733e32
+E: In PK deficiency, 2,3-BPG rises 2–3-fold and shifts the oxygen curve to the right, so oxygen is released more easily and the anaemia is well tolerated.
+- HbF is not raised, and it would increase oxygen affinity, not improve delivery.
+- Plasma volume is not the reason.
+- These patients are anaemic, not polycythaemic.
+- Reticulocytes do not carry extra oxygen.
+
+@W 4713a615d2
+E: PK-deficient cells cannot make ATP from glucose, so autohaemolysis is markedly increased and is corrected by added ATP but not glucose.
+- Autohaemolysis is increased, not normal.
+- Correction by glucose but not ATP is the pattern in HS.
+- Autohaemolysis is not decreased.
+- Glucose does not correct it.
+
+@W c9cef38417
+E: After splenectomy in PK deficiency, the reticulocyte count rises paradoxically while transfusion needs fall, because the spleen no longer removes PK-deficient reticulocytes.
+- The count rises, not falls.
+- It does not normalise.
+- It changes markedly.
+- Haemolysis continues after splenectomy.
+
+@W 580a7b1c8a
+E: Phosphoglycerate kinase deficiency is X-linked and causes haemolysis with intellectual disability and myopathy; G6PD deficiency is also X-linked.
+- Pyruvate kinase deficiency is autosomal recessive (PKLR).
+- Hexokinase deficiency is autosomal recessive.
+- Triosephosphate isomerase deficiency is autosomal recessive.
+- Glucose phosphate isomerase deficiency is autosomal recessive.
+
+@W 9e73a17d36
+E: Phosphofructokinase deficiency (Tarui disease, glycogen storage disease type VII) causes exercise myopathy with mild haemolysis.
+- Triosephosphate isomerase deficiency causes neuromuscular disease and sudden cardiac death.
+- PK deficiency causes haemolysis only.
+- Hexokinase deficiency causes haemolysis.
+- Enolase deficiency is a very rare cause of haemolysis.
+
+@W aedc3ddf19
+E: Triosephosphate isomerase deficiency causes progressive neuromuscular disease, recurrent infections and sometimes sudden cardiac death, with haemolysis.
+- Phosphofructokinase deficiency causes exercise myopathy (glycogen storage disease type VII).
+- Hexokinase deficiency causes haemolysis only.
+- Adenylate kinase deficiency causes haemolysis, sometimes with intellectual disability.
+- PK deficiency causes haemolysis only.
+
+@W b5fce168cb
+E: Pyrimidine 5′-nucleotidase deficiency causes marked basophilic stippling, because undegraded pyrimidine nucleotides clump; lead poisoning blocks the same enzyme.
+- PK deficiency does not cause marked stippling.
+- G6PD deficiency shows bite and blister cells.
+- Hexokinase deficiency does not cause stippling.
+- Glutathione synthetase deficiency causes oxidant haemolysis and 5-oxoprolinuria.
+
+@W 15cb538c45
+E: Red cell PK activity in affected patients is about 5–20% of normal, often from abnormal kinetic variants rather than simple loss.
+- About 50% is the carrier level.
+- About 80% is near normal.
+- Activity is reduced, not raised.
+- Activity is usually measurable.
+
+@W 4131cf46ad
+E: PK deficiency causes iron overload beyond what transfusions explain, so iron needs monitoring even in lightly transfused patients.
+- Thrombocytosis follows splenectomy and is not the main concern.
+- Leukaemia is not linked to PK deficiency.
+- Polycythaemia is not linked; patients are anaemic.
+- Hypercalcaemia is not linked.
+
+@W 079aad1be4
+E: Lanzkowsky calls mitapivat experimental; it has since been FDA-approved (2022) for adults with PK deficiency, and paediatric trials have followed. This is an update beyond the book.
+- It was neither described as standard care nor withdrawn.
+- Mitapivat is a small-molecule PK activator, not a gene therapy.
+- It is not approved for G6PD deficiency.
+- It is approved for adults, not only young children.
+
+@W e1bc4ce232
+E: G6PD deficiency is X-linked recessive; heterozygous females have variable expression because of X inactivation.
+- Autosomal dominant inheritance is typical of HS.
+- Autosomal recessive inheritance is typical of PK deficiency.
+- Mitochondrial inheritance is typical of Pearson syndrome.
+- No haematological disease of this kind is Y-linked.
+
+@W aaaa160e08
+E: G6PD generates NADPH, which keeps glutathione reduced so it can detoxify hydrogen peroxide and other oxidants.
+- ATP comes from glycolysis through enzymes such as pyruvate kinase.
+- 2,3-BPG comes from the Rapoport–Luebering shunt.
+- Haem is made in red cell precursors, not mature red cells.
+- Complement regulators are held by GPI anchors, lost in PNH.
+
+@W 9548e14a38
+E: WHO class I G6PD variants, often sporadic, cause chronic non-spherocytic haemolytic anaemia; classes II and III cause episodic haemolysis.
+- Class II is severe deficiency with episodic haemolysis, such as Mediterranean.
+- Class III is moderate deficiency, such as A−.
+- Class IV has normal activity.
+- Class V has increased activity.
+
+@W 731e318fc3
+E: G6PD A− keeps 10–60% activity (class III) and haemolyses mainly with oxidant drugs or infection.
+- Class I causes chronic haemolysis.
+- Class II is severe deficiency, such as Mediterranean.
+- Class IV has normal activity.
+- Class V has increased activity.
+
+@W 4c5af4fc60
+E: In acute G6PD haemolysis, oxidised haemoglobin forms Heinz bodies, which the spleen removes, leaving bite and blister cells.
+- Spherocytes with a positive DAT suggest autoimmune haemolysis.
+- Sickle cells are HbS disease.
+- Target cells with HbC crystals are HbC disease.
+- Acanthocytes are seen in lipid disorders and liver disease.
+
+@W 542cf70ce8
+E: Rasburicase produces hydrogen peroxide and can cause severe haemolysis and methaemoglobinaemia in G6PD deficiency, so it is contraindicated.
+- Allopurinol blocks xanthine oxidase and is safe.
+- Febuxostat blocks xanthine oxidase and is safe.
+- Probenecid increases urate excretion and is not the contraindicated drug.
+- Sodium bicarbonate alkalinises urine and is safe.
+
+@W ef0c477189
+E: Penicillins are safe in G6PD deficiency, as are tetracyclines and erythromycin.
+- Sulfonamides, such as co-trimoxazole, can cause oxidant haemolysis.
+- Nitrofurans, such as nitrofurantoin, can cause haemolysis.
+- Nalidixic acid can cause haemolysis.
+- Dapsone is a strong oxidant and causes haemolysis.
+
+@W d6f47d6c44
+E: Naphthalene mothballs can trigger haemolysis in G6PD-deficient newborns, as can aniline dyes and marking ink.
+- Lavender oil is not a recognised trigger.
+- Chlorhexidine is a skin antiseptic and not a trigger.
+- Paracetamol in normal doses is safe.
+- Vitamin D drops are safe.
+
+@W 8efa6edad3
+E: G6PD deficiency in liver cells impairs bilirubin conjugation, so much neonatal jaundice in G6PD deficiency is hepatic rather than haemolytic.
+- Biliary atresia causes conjugated jaundice and pale stools.
+- Congenital hypothyroidism causes prolonged unconjugated jaundice, but not through G6PD.
+- Breast milk iron does not cause jaundice.
+- Rh isoimmunisation causes haemolysis only in Rh-incompatible pregnancies.
+
+@W 9d76f13fca
+E: In acute G6PD haemolysis, transfuse when Hb falls below 7 g/dL, or below 9 g/dL with persistent haemoglobinuria.
+- Below 11 g/dL is too liberal.
+- Below 4 g/dL is dangerously late.
+- Heinz bodies alone do not call for transfusion.
+- Transfusion is sometimes needed.
+
+@W 26e2093491
+E: Favism, which can cause renal failure, occurs with severe-deficiency variants such as Mediterranean and Canton.
+- G6PD B is the normal enzyme.
+- G6PD A is a normal-activity variant common in Africa.
+- Class IV variants have normal activity.
+- Class I variants cause chronic haemolysis; favism is classic in class II.
+
+@W ac03e46520
+E: G6PD is a housekeeping enzyme, and complete absence is lethal to the embryo, so all clinical deficiency comes from point mutations that leave some activity.
+- G6PD is on the X chromosome, not the Y.
+- Complete deletion would not be silent; it is not compatible with life.
+- Sickle cell disease comes from a β-globin point mutation.
+- G6PD exists in plants too, but that does not explain the absence of deletions.
+
+@W da23d90678
+E: Glutathione reductase is a flavoprotein, so riboflavin deficiency lowers its activity and mimics glutathione reductase deficiency.
+- Glutathione synthetase does not depend on riboflavin.
+- Glutathione peroxidase depends on selenium.
+- γ-Glutamylcysteine synthetase does not depend on riboflavin.
+- G6PD does not depend on riboflavin.
+
+@W 06315a9c65
+E: Haemolysis severity in G6PD deficiency depends mainly on the residual activity of the variant; class I and II variants cause the worst. Teaching about fava beans, drugs and infections is key.
+- Blood group has no bearing on G6PD haemolysis.
+- Spleen size does not decide severity.
+- Ferritin has no bearing.
+- Age matters for neonatal jaundice, but the variant matters most.

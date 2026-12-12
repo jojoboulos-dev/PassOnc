@@ -1,0 +1,307 @@
+@W 36332a8836
+E: Stopping transfusions after 30 months or more with a normalised TCD and no alternative therapy led to reversion to abnormal TCD and strokes in STOP II, so it is not recommended.
+- It was not safe in STOP II.
+- HbF level does not make it safe.
+- Age over 10 does not make it safe.
+- High ferritin calls for chelation, not stopping protection.
+
+@W 9db4020e82
+E: TWITCH showed hydroxyurea at maximum tolerated dose was non-inferior to continued transfusion for TCD velocities, in children with at least 1 year of transfusion and no severe vasculopathy, after a 6–9-month overlap.
+- Hydroxyurea was non-inferior, not inferior.
+- Transfusion was replaced by hydroxyurea, not stopped without cover.
+- HSCT was not tested in TWITCH.
+- Aspirin was not tested.
+
+@W 9824b8db6c
+E: A TCD velocity of 220 cm/s or more needs no confirmation, so treatment starts; 200–219 cm/s should be repeated within about a week.
+- Repeating in a year is the interval for a normal study.
+- 3–6 months is the interval for a low conditional study.
+- A repeat within a week is for 200–219 cm/s.
+- Waiting for symptoms means waiting for a stroke.
+
+@W c29cc3e6fc
+E: A silent cerebral infarct is a T2 hyperintensity on MRI with no matching focal neurological deficit; it affects about 39% of SS children and impairs cognition.
+- A deficit resolving within 24 hours is a TIA.
+- Abnormal TCD with normal MRI is a velocity finding, not an infarct.
+- Haemorrhage is not an infarct.
+- A seizure without MRI change is not an infarct.
+
+@W 016fc38752
+E: In the silent infarct transfusion trial, new or enlarged infarcts or stroke occurred in 6% with transfusion (Hb over 9 g/dL, HbS under 30%) against 14% with observation.
+- 1% against 50% is not the trial result.
+- 14% against 6% puts the arms the wrong way round.
+- The arms differed.
+- 0% against 70% is not the result; 70% is the untreated stroke recurrence rate.
+
+@W c80dd6101a
+E: A very low TCD velocity (under 70 cm/s) may reflect a severely narrowed vessel with high stroke risk; MRA helps confirm it.
+- Very low velocity is abnormal, not low risk.
+- Overtransfusion is not the explanation.
+- High HbF lowers velocities a little but not to this level.
+- It may be real, so it should not be dismissed as error.
+
+@W abe461217f
+E: A low conditional TCD (170–184 cm/s) is repeated in 3–6 months, sooner in children under 10; high conditional (185–199) is repeated in 6 weeks to 3 months.
+- Yearly is for a normal study.
+- Weekly is excessive.
+- Every 2 years is too long.
+- Screening continues.
+
+@W 0b5d986c19
+E: Acute splenic sequestration in SCD-SS is most common between 5 and 24 months; it can occur later in SC, S-β thalassaemia or children on hydroxyurea or transfusion.
+- The first month is protected by high HbF.
+- 5–10 years is later than typical for SS.
+- Adolescent sequestration is seen in SC and S-β+ thalassaemia.
+- Adults with SS rarely sequester because the spleen has infarcted.
+
+@W 049fbb04c4
+E: In splenic sequestration, transfusion shrinks the spleen and releases trapped red cells, so Hb can overshoot; small aliquots avoid hyperviscosity.
+- Haemolytic reactions are not the reason.
+- The spleen releases cells; it does not destroy them immediately.
+- Iron overload is not the reason.
+- Priapism is not the reason.
+
+@W 1f7217092e
+E: Splenectomy is advised after one major or two minor sequestration episodes; under 2, chronic transfusion may postpone it.
+- One minor episode is too early.
+- Three major episodes is too late; each can be fatal.
+- Five episodes is far too late.
+- Splenectomy is used in SCD.
+
+@W ccceb1cd23
+E: Transient aplastic crisis shows reticulocytopenia with a normal-sized spleen, because parvovirus B19 stops red cell production; sequestration shows a big spleen with reticulocytosis.
+- A falling platelet count is typical of sequestration.
+- A rapidly enlarging spleen is sequestration.
+- High reticulocytes with nucleated red cells is sequestration.
+- Shock is typical of sequestration.
+
+@W bbdf81129c
+E: Transient red cell aplasia in SCD is almost always due to parvovirus B19 and resolves after about 10 days.
+- EBV causes infectious mononucleosis and anti-i cold agglutinins.
+- CMV is not the usual cause.
+- Hepatitis A can rarely trigger aplastic anaemia, but not this crisis.
+- Folate deficiency alone causes megaloblastic change, not red cell aplasia.
+
+@W de447fefdd
+E: Parvovirus spreads within families, so siblings with SCD need close monitoring with CBC, reticulocytes and parvovirus PCR or titres.
+- IVIG is not routine for siblings.
+- Prophylactic transfusion of siblings is not done.
+- Isolating siblings for 6 months is not needed.
+- Monitoring is needed.
+
+@W d818863daf
+E: A child with SCD and priapism lasting more than 2 hours should be seen in the emergency department; 4 hours or more risks irreversible damage and needs urology.
+- 12 hours is far too late.
+- 24 hours is far too late.
+- Every prolonged episode needs assessment, not only the first.
+- It does not always resolve at home.
+
+@W c116db6f62
+E: Aspiration and irrigation of the corpus cavernosum, with dilute adrenaline or phenylephrine, is first-line for priapism of 4 hours or more; shunts are kept for failures.
+- Exchange transfusion alone is not first-line and has risks.
+- Penile shunts are for when irrigation fails.
+- Oral pseudoephedrine alone is for prevention, not established priapism.
+- Waiting another 24 hours risks impotence.
+
+@W b40980241a
+E: Bedtime oral pseudoephedrine 30–60 mg is used to prevent recurrent priapism; leuprolide, hydroxyurea, PDE5 inhibitors and transfusion are other options.
+- Nightly sildenafil 100 mg is not standard; low-dose PDE5 regimens are a specialist option.
+- Testosterone can worsen priapism.
+- Morphine treats pain but does not prevent priapism.
+- Desmopressin treats enuresis.
+
+@W 4ec2c5c3c4
+E: Exchange transfusion for priapism has been linked to acute neurological events (the ASPEN syndrome) and its benefit is unproven, so it is used with caution.
+- It does not always worsen priapism.
+- It may help some patients.
+- It does not cause splenic sequestration.
+- It is not contraindicated in males.
+
+@W 8e1e73e9b0
+E: In parvovirus aplastic crisis, red cell production stops for about 7–14 days; with sickle cells surviving only 10–20 days, Hb falls sharply.
+- 24 hours is too short to cause a crisis.
+- 3 months is too long; the immune response clears the virus.
+- It recovers in a healthy host; chronic infection occurs only in the immunocompromised.
+- 6 months is too long.
+
+@W cd88f7d130
+E: Hyposthenuria is the earliest renal sign of SCD; sickling destroys the vasa recta, causing polyuria, enuresis and risk of dehydration.
+- Nephrotic syndrome comes later, from glomerular damage.
+- End-stage renal failure comes late, mainly in adults.
+- Renal medullary carcinoma is linked to sickle trait.
+- Hypertension is uncommon early; blood pressure is often low in SCD.
+
+@W f2a3c6f4b2
+E: Enuresis from hyposthenuria in SCD is treated with behavioural measures plus bedtime desmopressin (DDAVP).
+- Fluid restriction risks dehydration and sickling.
+- Hydroxyurea alone does not treat enuresis.
+- Thiazides are not used for this.
+- Exchange transfusion is not used for enuresis.
+
+@W a495e7682f
+E: Haematuria in SCD usually comes from renal papillary necrosis; treat with IV fluids and rest, and consider renal medullary carcinoma at the first episode.
+- Glomerulonephritis is a less common cause.
+- Bladder stones are a less common cause.
+- Wilms tumour is not the usual cause; renal medullary carcinoma is the tumour to consider.
+- Renal vein thrombosis is not the usual cause.
+
+@W dab66fca1c
+E: An ACE inhibitor such as enalapril is recommended when proteinuria persists over 4–8 weeks, as it reflects intraglomerular hypertension.
+- One positive dipstick is too early; it may be transient.
+- After dialysis is too late.
+- ACE inhibitors are used in SCD.
+- Waiting 2 years for nephrotic-range proteinuria is too late.
+
+@W 78f2406d13
+E: A tricuspid regurgitant jet velocity of 2.5 m/s or more on echo suggests pulmonary hypertension in SCD; right-heart catheterisation confirms it.
+- 1.0 m/s is normal.
+- 1.5 m/s is normal.
+- 4.0 m/s would miss most cases.
+- 5.0 m/s would miss most cases.
+
+@W c0c14237d5
+E: Sildenafil for SCD-associated pulmonary hypertension increased vaso-occlusive pain episodes, so it should be avoided.
+- It can cause priapism, but not in every patient, and that is not the reason given.
+- It does not worsen haemolysis.
+- It does not raise HbS.
+- Stroke is not the reason.
+
+@W 9992748b83
+E: QTc over 440 ms occurs in 9–38% of children with SCD, mostly SS, and is linked to mortality in adults.
+- Under 1% underestimates it.
+- 50–60% overestimates it.
+- 80% overestimates it.
+- Not every child is affected.
+
+@W 0ebba60d57
+E: Stage 3 chronic sickle lung disease is the first with hypoxaemia at steady state, with severe volume loss and borderline pulmonary hypertension; stage 4 adds severe fibrosis and pulmonary hypertension.
+- Stage 1 has normal oxygen levels.
+- Stage 2 has normal oxygen levels.
+- Hypoxaemia starts before stage 4.
+- Stage 0 is not part of the staging.
+
+@W c6f9ec931d
+E: Raised renal prostaglandins in SCD cause hyporeninaemic hypoaldosteronism, impairing potassium excretion and causing hyperkalaemia.
+- Potassium rises, not falls.
+- Calcium is not affected.
+- Magnesium is not affected.
+- Sodium may be lost, giving hyponatraemia, not hypernatraemia.
+
+@W 7f3a7ecfb3
+E: About half of patients with SCD have left ventricular hypertrophy, from the chronic high-output state; most have cardiomegaly.
+- 5% underestimates it.
+- 20% underestimates it.
+- 90% overestimates it; that is closer to the rate of cardiomegaly.
+- Many do have LVH.
+
+@W dabd36d711
+E: Lanzkowsky states SCD is the commonest cause of femoral head avascular necrosis in childhood, with a cumulative incidence of about 22%.
+- Steroid-related AVN in ALL is less common overall.
+- Perthes disease is idiopathic AVN, not the commonest cause in this sense.
+- Slipped capital femoral epiphysis is a growth plate displacement in adolescents.
+- Gaucher disease can cause AVN but is rare.
+
+@W 5ced719cc9
+E: MRI detects femoral head AVN before collapse or flattening shows on plain radiographs.
+- Ultrasound cannot see early bone changes.
+- Plain films, including frog-leg views, miss early AVN.
+- A bone age film assesses skeletal maturity.
+- CT angiography is not used for AVN.
+
+@W eea070231e
+E: Transfusion and hydroxyurea do not appear to slow AVN progression; physiotherapy and early core decompression may help.
+- Core decompression may help early disease.
+- Physiotherapy helps.
+- Hip replacement treats end-stage disease.
+- Limiting weight-bearing during painful episodes is advised.
+
+@W 26fd8013fe
+E: Proliferative retinopathy is most frequent in SC disease, probably because of higher Hb and viscosity.
+- SS has less proliferative retinopathy than SC.
+- S-β0 thalassaemia has less.
+- Sickle trait rarely causes retinopathy.
+- S/HPFH rarely causes retinopathy.
+
+@W 157e56fd14
+E: Sea fans are clusters of new vessels growing into the vitreous in proliferative sickle retinopathy; they can bleed and cause retinal detachment.
+- Pigmented streaks in Bruch membrane are angioid streaks.
+- Comma-shaped conjunctival vessels are the conjunctival sickling sign.
+- Cotton-wool spots are retinal ischaemia, as in hypertension.
+- Blood in the anterior chamber is hyphaema.
+
+@W c3c503cb9b
+E: Pigment gallstones can appear as early as 2 years and affect at least 30% of patients with SCD by age 18.
+- 2 years is the earliest age stones appear.
+- 5 years is too young for 30%.
+- 30 years is later than when 30% is reached.
+- 50 years is far later.
+
+@W f237c4c2c4
+E: Intrahepatic sickle crisis with massive hyperbilirubinaemia can progress to multiorgan failure, so early exchange transfusion is indicated.
+- Cholecystectomy treats gallstones, not intrahepatic sickling.
+- Phototherapy treats neonatal unconjugated jaundice.
+- Steroids are not used.
+- Watching alone is unsafe.
+
+@W ccc84bad31
+E: Sickle leg ulcers occur over the medial or lateral malleoli, mostly in SS and rarely before age 10.
+- The dorsum of the foot is not typical.
+- The anterior thigh is not typical.
+- The sole is not typical; plantar ulcers suggest neuropathy.
+- The popliteal fossa is not typical.
+
+@W 827ba3954b
+E: Oral zinc sulfate is part of leg ulcer treatment with rest, elevation, protection, debridement and stockings; persistent ulcers may need 3–6 months of transfusion.
+- Iron sulfate is not used and may add to iron overload.
+- Folic acid alone does not heal ulcers.
+- Vitamin A is not used.
+- Magnesium is not used.
+
+@W 8909d73428
+E: Adenotonsillar hypertrophy, which may compensate for lost splenic lymphoid tissue, starts from 18 months and can cause nocturnal hypoxaemia and sickling, so a sleep study and early surgery may be needed.
+- It does not cause splenic sequestration.
+- It does not prevent pneumococcal infection.
+- It is not usually lymphoma.
+- The concern is sleep hypoxaemia, not hearing.
+
+@W 168434be87
+E: In SCD, height and weight lag by 2–6 years; by late adolescence height catches up but weight does not, reflecting high calorie needs.
+- It is height, not weight, that catches up.
+- Height does catch up.
+- Neither exceeds controls.
+- Growth is delayed in childhood.
+
+@W 35be0a6714
+E: SCD causes fish-mouth vertebrae from central endplate infarcts, and a hair-on-end skull from marrow expansion.
+- An Erlenmeyer flask femur is typical of Gaucher disease and thalassaemia.
+- A rugger-jersey spine is renal osteodystrophy.
+- A bamboo spine is ankylosing spondylitis.
+- A Codman triangle is periosteal lifting in osteosarcoma.
+
+@W 68a2dcd7d3
+E: MRI detects femoral head AVN before deformity appears on X-ray; hip examination should start in childhood.
+- Ultrasound cannot see early bone changes.
+- DEXA measures bone density, not AVN.
+- A bone scan can help in some cases.
+- Plain films miss early AVN.
+
+@W 04802c545b
+E: Functional hyposplenism in SCD raises the risk of pneumococcal or Haemophilus sepsis and meningitis 300–600-fold, with the highest risk of death in the first 5 years.
+- 2–3 times greatly underestimates it.
+- 10 times underestimates it.
+- 30 times underestimates it.
+- 10,000 times overestimates it.
+
+@W 14e535a081
+E: Penicillin prophylaxis in SCD-SS starts by 3–4 months of age and continues at least to age 5.
+- Starting at birth is earlier than the standard.
+- 2 years is too late; risk is highest in infancy.
+- 5 years is when it may be stopped, not started.
+- Waiting for sepsis can be fatal.
+
+@W b2ba732ada
+E: Penicillin prophylaxis is 125 mg twice daily under 3 years and 250 mg twice daily from 3 years, so a 4-year-old takes 250 mg twice daily.
+- 62.5 mg twice daily is not a standard dose.
+- 125 mg twice daily is the dose under 3 years.
+- 500 mg three times daily is a treatment dose.
+- A weekly dose is not used; monthly benzathine injections are an alternative.

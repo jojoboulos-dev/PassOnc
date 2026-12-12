@@ -1,0 +1,265 @@
+@W 34d52b7845
+E: Haemoglobinuria, haemosiderinuria and absent haptoglobin are the main practical markers of intravascular haemolysis; bilirubin and LDH rise in both types.
+- Raised unconjugated bilirubin with splenomegaly points to extravascular haemolysis in the spleen.
+- Reticulocytosis and a raised MCV occur in any haemolysis.
+- Spherocytes with a family history suggest hereditary spherocytosis, an extravascular haemolysis.
+- LDH alone also rises with tissue damage and ineffective erythropoiesis.
+
+@W 148eebfd8b
+E: In chronic intravascular haemolysis, renal tubular cells reabsorb filtered haemoglobin, store its iron as haemosiderin and are later shed into the urine.
+- Free haemoglobin passing the glomerulus causes haemoglobinuria, not haemosiderinuria.
+- Bilirubin in urine is conjugated bilirubin from liver or biliary disease.
+- Myoglobin from damaged muscle causes myoglobinuria in rhabdomyolysis.
+- Hepatocyte ferritin is not excreted in urine.
+
+@W 3ada15e960
+E: Albumin binds free haem, forming methaemalbumin, though it cannot bind intact haemoglobin; haptoglobin binds haemoglobin and haemopexin binds haem.
+- Haptoglobin, not albumin, binds intact haemoglobin.
+- Albumin carries bilirubin but does not make haem.
+- Albumin does not oxidise haptoglobin.
+- Albumin is a plasma protein made in the liver, not a red cell content.
+
+@W 7e8df759cb
+E: Normal plasma haemoglobin is under 1 mg/dL; visibly red plasma contains more than 50 mg/dL.
+- About 10 mg/dL is raised, as in mild intravascular haemolysis.
+- About 50 mg/dL is the level at which plasma looks red.
+- About 100 mg/dL is markedly raised and exceeds haptoglobin binding.
+- 1 g/dL is grossly abnormal.
+
+@W 40c5ab8e2c
+E: 2,3-DPG mutase deficiency lowers 2,3-DPG, shifting the oxygen curve to the left; higher oxygen affinity drives erythropoietin and polycythaemia.
+- Pyruvate kinase deficiency raises 2,3-DPG and causes chronic haemolysis.
+- G6PD deficiency causes episodic oxidant haemolysis.
+- Hexokinase deficiency lowers 2,3-DPG but causes haemolysis.
+- Pyrimidine 5′-nucleotidase deficiency causes haemolysis with basophilic stippling.
+
+@W 1327e4ecd0
+E: Erythroid hyperplasia in chronic haemolysis shifts the marrow myeloid:erythroid ratio from about 5:1 toward 1:1. (The answer is written as E:M, 1:5 to 1:1.)
+- Moving to 5:1 would mean fewer red cell precursors.
+- The ratio does change, because red cell precursors expand.
+- A ratio of 10:1 means myeloid excess, as in CML or infection.
+- Red cell precursors increase, not disappear; they disappear in red cell aplasia.
+
+@W fa62637794
+E: Clostridium perfringens sepsis causes acute haemoglobinuria through its lecithinase toxin, which destroys red cell membranes; Bartonella and malaria are other infectious causes.
+- Pneumococcal pneumonia can trigger HUS, but not toxin-driven haemolysis.
+- E. coli urinary infection does not cause haemolysis; Shiga toxin-producing E. coli gut infection causes HUS.
+- Tuberculosis causes anaemia of inflammation, not haemolysis.
+- H. influenzae meningitis does not cause toxin haemolysis.
+
+@W d84890ab06
+E: Bilirubin rises less in intravascular haemolysis because some free haemoglobin is lost in the urine instead of being broken down to bilirubin.
+- The speed of liver conjugation is not the reason.
+- Haptoglobin binds haemoglobin; it does not destroy bilirubin.
+- Bilirubin does rise in intravascular haemolysis, just less.
+- The spleen breaks down red cells but does not store bilirubin.
+
+@W 4958088227
+E: Ankyrin mutations cause 50–60% of hereditary spherocytosis; band 3 and β-spectrin cause about 15–20% each.
+- α-Spectrin defects cause rare recessive, severe HS.
+- Protein 4.1 deficiency causes hereditary elliptocytosis.
+- Glycophorin C deficiency is rare and causes mild elliptocytosis (Leach phenotype).
+- Stomatin is absent from red cells in overhydrated stomatocytosis.
+
+@W 47a8ff498e
+E: HS comes from defects in the vertical links between the skeleton and the lipid bilayer, so the membrane loses surface and cells become spherocytes.
+- Horizontal spectrin self-association defects cause hereditary elliptocytosis.
+- Cation pump and channel defects cause the stomatocytosis disorders.
+- Defective GPI anchors cause PNH.
+- Glycolytic enzyme binding is not the HS defect.
+
+@W bbb08ec14c
+E: Eosin-5-maleimide (EMA) binding by flow cytometry, reduced in HS because band 3 is lost, is the test of choice where available.
+- Unincubated osmotic fragility misses mild cases.
+- The DAT detects antibody-coated cells in immune haemolysis.
+- Haemoglobin electrophoresis detects haemoglobinopathies.
+- The sucrose lysis test was an old screen for PNH.
+
+@W c95156894f
+E: A raised MCHC from dense spherocytes together with a raised RDW makes HS very likely.
+- MCV and MCH are not specific for HS.
+- MCV and RDW together suggest other disorders, such as mixed deficiency.
+- MCH and haematocrit are not specific.
+- MCV in HS is normal or low, not raised.
+
+@W 2c641afca5
+E: In mild HS, increased osmotic fragility may only appear after 24 hours of incubation at 37°C, so the test should include incubation.
+- Fresh samples are not falsely positive; they can be falsely normal.
+- Incubation does not remove spherocytes.
+- Incubation does not affect iron deficiency.
+- Fresh samples can be tested, but they miss mild cases.
+
+@W c9ed1f01cd
+E: About 25% of HS cases have no family history; they are recessive with carrier parents or new mutations. About 75% are dominant.
+- 1% underestimates it.
+- 5% underestimates it.
+- 50% overestimates it.
+- 90% overestimates it.
+
+@W d79a9983e2
+E: Band 3-related HS shows occasional mushroom-shaped (pincered) spherocytes; β-spectrin HS shows acanthocytic spherocytes.
+- Acanthocytes are seen in abetalipoproteinaemia, liver disease and McLeod syndrome.
+- Bite cells are a sign of oxidant haemolysis in G6PD deficiency.
+- Target cells are seen in thalassaemia, HbC and liver disease.
+- Teardrop cells are seen in myelofibrosis and marrow infiltration.
+
+@W f87907293e
+E: Iron deficiency can mask HS by lowering the MCHC and other indices without improving red cell survival; megaloblastic anaemia and obstructive jaundice can also mask it.
+- Gilbert syndrome raises unconjugated bilirubin and increases gallstones in HS.
+- G6PD deficiency causes oxidant haemolysis but does not mask HS.
+- Hypothyroidism can cause macrocytosis but does not mask HS.
+- Asthma does not affect red cell indices.
+
+@W df2bd28b82
+E: α-Spectrin HS is recessive and severe, with contracted cells and poikilocytes, because α-spectrin is made in excess and one normal allele usually suffices.
+- β-Spectrin HS is dominant and mild to moderate.
+- Band 3 HS is dominant and mild to moderate.
+- Dominant ankyrin HS is usually moderate.
+- Protein 4.2 deficiency is recessive, common in Japan, and not always severe.
+
+@W 54936c95fd
+E: HS cells use ATP quickly and lose more surface when they run out; added glucose supplies ATP and corrects autohaemolysis, unlike in PK deficiency.
+- Glucose does not inhibit complement.
+- Glucose does not repair band 3.
+- Glucose does not bind haemoglobin.
+- Glucose does not remove spherocytes.
+
+@W 1c8ff5974a
+E: About half of HS presents in the newborn period, with jaundice, reticulocytosis, spherocytes, a negative DAT and splenomegaly.
+- 5% underestimates it.
+- 20% underestimates it.
+- 80% overestimates it.
+- Many present later in childhood.
+
+@W 7a08738d0b
+E: In parvovirus aplastic crisis, the virus infects erythroid progenitors (CFU-E) and stops maturation, leaving giant pronormoblasts in the marrow.
+- Ring sideroblasts are seen in sideroblastic anaemia.
+- Gaucher cells are lipid-laden macrophages in Gaucher disease.
+- Megaloblasts with hypersegmented neutrophils are B12 or folate deficiency.
+- Binucleate erythroblasts are congenital dyserythropoietic anaemia.
+
+@W 68d4d35d6d
+E: Total splenectomy in HS should be delayed until at least age 5 when possible, because of the risk of overwhelming post-splenectomy sepsis.
+- 6 months carries a high sepsis risk.
+- 1 year carries a high sepsis risk.
+- 10 years delays needlessly in severe disease.
+- 18 years delays needlessly in severe disease.
+
+@W a1035b29d8
+E: Most HS patients with spectrin content under 80% of normal need splenectomy.
+- 98% is almost normal.
+- 20% is very severe disease, not the threshold.
+- Above normal does not occur in HS.
+- Spectrin content predicts severity.
+
+@W ee20f8d321
+E: Partial splenectomy, removing up to 90% of the spleen, may be considered for transfusion-dependent HS under 5, preserving some protection against infection.
+- Total splenectomy at 1 year carries a high risk of sepsis.
+- Steroids help immune haemolysis, not HS.
+- Rituximab treats autoimmune haemolysis, not membrane defects.
+- Chelation treats iron overload but not the anaemia.
+
+@W d17ce2f9b7
+E: Abdominal ultrasound for gallstones should come before splenectomy in HS; if stones are present, the gallbladder is removed at the same operation.
+- A marrow biopsy is not needed for HS.
+- Brain MRI has no role.
+- Cardiac catheterisation has no role.
+- Haemoglobin electrophoresis tests for haemoglobinopathies.
+
+@W 9faa3c5553
+E: Co-inheriting Gilbert syndrome (UGT1A1 promoter variant) raises unconjugated bilirubin further and markedly increases gallstones in HS.
+- G6PD deficiency does not add much gallstone risk in HS.
+- α-Thalassaemia trait causes mild microcytosis and does not add risk.
+- Factor V Leiden raises venous thrombosis risk.
+- Haemochromatosis causes iron overload, not pigment stones.
+
+@W 2a30f5b8bc
+E: After splenectomy for HS, there is a long-term risk of arterial and venous thrombosis and pulmonary hypertension, as well as sepsis.
+- Iron deficiency is not a consequence of splenectomy.
+- Polycythaemia is not a typical consequence; platelets may rise.
+- AML is not linked to splenectomy.
+- Haemolysis improves after splenectomy.
+
+@W 9c0e541049
+E: Folic acid 1 mg/day is recommended in HS to prevent deficiency from high red cell turnover.
+- 50 µg/day is about the dietary requirement and too low.
+- 15 mg/day is far more than needed.
+- 5 mg weekly is not the standard schedule.
+- Folate is recommended.
+
+@W 655a715a40
+E: Hb 6–8 g/dL, reticulocytes 10% or more and bilirubin over 3 mg/dL define severe spherocytosis.
+- HS trait has a normal Hb and reticulocytes.
+- Mild HS has Hb over 11 g/dL.
+- Moderate HS has Hb 8–11 g/dL.
+- These values fit HS.
+
+@W 2dd01a5490
+E: Partial splenectomy reduces haemolysis while the remnant keeps some immune and phagocytic function, though the spleen can regrow.
+- Regrowth can bring haemolysis back.
+- Vaccinations are still needed.
+- It is not quicker than laparoscopic total splenectomy.
+- Gallstone risk remains while haemolysis continues.
+
+@W 68146a47a3
+E: Hereditary elliptocytosis comes from horizontal defects, mostly in α-spectrin (65%) and β-spectrin (30%) self-association.
+- Vertical ankyrin–band 3 defects cause hereditary spherocytosis.
+- PIEZO1 mutations cause dehydrated stomatocytosis (xerocytosis).
+- Defective GPI anchoring causes PNH.
+- Failed Rh complex assembly causes Rh-null disease with stomatocytes.
+
+@W d56bbd6ad6
+E: HE is commoner where malaria is endemic because elliptocytes resist invasion by malaria parasites, giving a survival advantage.
+- Malaria does not cause HE; HE is inherited.
+- Antimalarial drugs do not cause elliptocytes.
+- Fever does not improve HE; heat fragments HPP cells.
+- Mosquitoes do not avoid HE carriers.
+
+@W ca621f9286
+E: In HE, the percentage of microcytes, not elliptocytes, reflects disease severity.
+- The percentage of elliptocytes does not match the degree of anaemia.
+- Target cells are not the severity marker.
+- Heinz bodies reflect oxidant damage, as in G6PD deficiency.
+- Platelet size has no bearing on HE.
+
+@W 4d9c57478e
+E: HPP red cells are highly heat-sensitive and fragment after 10 minutes at about 45–46°C; normal cells fragment at about 49°C.
+- 37°C is body temperature; cells survive it.
+- 4°C is the temperature where cold agglutinins act.
+- 56°C is used to inactivate complement, not the HPP threshold.
+- 60°C for an hour damages all cells.
+
+@W 520a79afff
+E: HPP is a severe form of HE caused by two spectrin defects, homozygous or compound heterozygous.
+- Ankyrin deletions cause HS.
+- Somatic PIG-A mutation causes PNH.
+- G6PD mutations cause oxidant haemolysis.
+- SEC23B mutations cause CDA type II.
+
+@W 02c3d1d250
+E: Splenectomy works well in HPP; Hb rises to about 12 g/dL, though some haemolysis continues.
+- Haemolysis improves, not worsens.
+- Splenectomy is not contraindicated in HPP.
+- There is a clear response.
+- The membrane defect remains.
+
+@W 5ddc38cfb6
+E: Infantile haemolytic elliptocytosis improves over the first 2 years as HbF is replaced by HbA, evolving into mild HE.
+- Southeast Asian ovalocytosis is stable and usually not haemolytic.
+- Spherocytic HE does not change with age.
+- Homozygous common HE stays severe.
+- Silent carriers have no symptoms at any age.
+
+@W 0e005dc2b9
+E: In Southeast Asian ovalocytosis most cells are oval, and some show one or two longitudinal or transverse ridges; it comes from a band 3 deletion.
+- Bite cells are a sign of G6PD deficiency.
+- Spherocytes with a high MCHC are HS.
+- Sickle cells are HbS disease.
+- Acanthocytes are seen in lipid disorders and liver disease.
+
+@W 459d7b3d8e
+E: Lanzkowsky states that no link has been found between the percentage of elliptocytes and the severity of anaemia in HE.
+- Severity is not proportional to elliptocytes.
+- Over 50% elliptocytes does not mean transfusion dependence.
+- Fewer elliptocytes do not mean worse anaemia.
+- There is no inverse relationship either.

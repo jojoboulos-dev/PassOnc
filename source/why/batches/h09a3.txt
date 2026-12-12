@@ -1,0 +1,258 @@
+@W b43d833baf
+E: Erythromycin ethylsuccinate 10 mg/kg twice daily is the recommended prophylaxis for children with SCD who are allergic to penicillin.
+- Ciprofloxacin is a fluoroquinolone with weak pneumococcal cover, and it is not used for prophylaxis in SCD.
+- Co-trimoxazole is used as Pneumocystis prophylaxis during leukaemia therapy, not for pneumococcal prophylaxis in SCD.
+- Doxycycline stains developing teeth in children under 8 and is not used.
+- Prophylaxis is still needed because the risk of pneumococcal sepsis is the same.
+
+@W 0891a0c192
+E: In SCD, PPV23 is given at 2 years with a booster 5 years later, on top of the routine PCV13 series.
+- Polysaccharide vaccines do not work under 2 years; at birth only BCG and hepatitis B are given.
+- 2 months is when the conjugate vaccine (PCV13) series starts.
+- Waiting until adulthood leaves the years of highest risk uncovered.
+- PPV23 is used, because it covers serotypes that PCV13 misses.
+
+@W b49eecb0d1
+E: Functional hyposplenism shows as Howell–Jolly bodies, a pitted red cell count over 3.5% and absent splenic uptake on a sulfur colloid scan.
+- Spherocytes point to hereditary spherocytosis or immune haemolysis.
+- Thrombocytopenia is not a sign; loss of splenic pooling tends to raise the platelet count.
+- Leukopenia is not a sign; hyposplenism tends to raise the white count.
+- Raised HbF reflects genetic modifiers or hydroxyurea, not splenic function.
+
+@W 62eb73d33c
+E: A febrile child with SCD needs prompt IV antibiotics covering encapsulated organisms, such as ceftriaxone, after a blood culture.
+- Oral amoxicillin does not give reliable cover for bacteraemia in a hyposplenic child.
+- Waiting for the culture risks death from pneumococcal sepsis within hours.
+- Vancomycin is added for suspected meningitis or resistant pneumococcus, but alone it misses Haemophilus and gram-negative organisms.
+- Azithromycin is added for atypical organisms in acute chest syndrome; alone it does not cover sepsis.
+
+@W b007232f43
+E: A WBC over 30,000/µL is a high-risk feature that requires admission, as do ill appearance, ACS, meningism, an enlarging spleen, and falling counts or low reticulocytes.
+- 38.2°C triggers assessment and antibiotics, not admission by itself.
+- A mild cough with normal oxygen needs watching for ACS but is not a high-risk feature.
+- Being over 12 months makes a child lower risk and possibly eligible for outpatient care.
+- A fever a year ago has no bearing on this episode.
+
+@W 11f2a75319
+E: A child over 12 months with no high-risk features, reliable contact and follow-up, and blood culture monitoring can be discharged after ceftriaxone and observation.
+- Infants under 6 months have the highest sepsis risk and are admitted.
+- ACS needs admission for oxygen, antibiotics and possible transfusion.
+- An enlarging spleen may be early sequestration and needs admission.
+- A fever falling with antipyretics does not exclude bacteraemia.
+
+@W f6785a14c4
+E: Lanzkowsky cites a median age at death of about 43 years in SCD, with high mortality in adolescence and transition to adult care.
+- About 10 years reflects the era before newborn screening and penicillin prophylaxis.
+- About 20 years underestimates current survival.
+- About 60 years is well beyond the cited median.
+- About 75 years is close to general population life expectancy.
+
+@W 19b09e2d7b
+E: Families should call at once for a single temperature over 38.5°C or three readings between 38 and 38.4°C.
+- Waiting for 40°C delays treatment of sepsis.
+- Waiting 3 days delays treatment; sepsis can kill within hours.
+- A rash is not needed; most bacteraemic children have none.
+- Poor eating is not needed; fever alone is enough.
+
+@W 0dc43e4798
+E: Children under 5 with SCD have the highest risk of invasive pneumococcal sepsis because of functional asplenia, so many centres admit them all when febrile.
+- They can take oral antibiotics; the issue is the sepsis risk.
+- Blood cultures take the same time at any age.
+- Ceftriaxone is safe in children; it is avoided only in neonates with jaundice or IV calcium.
+- Paracetamol is safe in SCD.
+
+@W 9b979aae78
+E: Lanzkowsky cites an alloimmunisation rate of about 17.6% in transfused patients with SCD, most often against Kell, E and C.
+- 1% is lower than in the general transfused population.
+- About 5% is nearer the rate in the general transfused population.
+- 50% overestimates it.
+- 80% overestimates it.
+
+@W 17820b91cf
+E: Kell is the commonest alloantibody target in SCD (about 26%), followed by E (24%) and C (16%).
+- Anti-Duffy antibodies cause delayed haemolytic reactions but are less common.
+- Anti-Kidd antibodies are known for fading and then causing delayed haemolytic reactions, but are less common.
+- Lewis antigens are absorbed from plasma, and anti-Lewis antibodies are mostly cold IgM of little significance.
+- Anti-M antibodies are usually naturally occurring cold antibodies and rarely significant.
+
+@W 73a54153e8
+E: Sickle-negative blood is used so that the HbS percentage can be measured accurately, as it guides transfusion targets.
+- Alloimmunisation is reduced by matching for Rh and Kell.
+- Iron overload is limited by exchange transfusion and chelation.
+- Viral transmission is reduced by donor screening.
+- Sickle-trait blood can be leukoreduced, though filters can clog.
+
+@W a692087f6a
+E: Exchange transfusion (red cell apheresis) removes sickle cells as donor cells are added, so it limits net iron loading.
+- Simple transfusion adds iron with every unit.
+- Whole blood is used for neonatal exchange and massive bleeding.
+- Washing removes plasma proteins to prevent allergic reactions, not iron.
+- Irradiation prevents transfusion-associated GVHD, not iron loading.
+
+@W 61b278c030
+E: An abnormal TCD is an indication for chronic transfusion, as are stroke, silent infarcts, recurrent ACS, pulmonary hypertension and recurrent severe pain.
+- Transient aplastic crisis needs a one-off transfusion.
+- A single sequestration episode needs an acute transfusion.
+- Retinal artery occlusion needs urgent exchange.
+- Multiorgan failure needs urgent exchange.
+
+@W 12fa834325
+E: Patients with SCD should be phenotyped at diagnosis and given blood matched at least for Rh (C, E) and Kell.
+- ABO alone leaves Rh and Kell mismatches that cause most antibodies.
+- HLA matching is used for platelets in refractory patients.
+- Lewis matching is not needed; anti-Lewis antibodies are rarely significant.
+- ABO and D matching is standard for most patients but not enough in SCD.
+
+@W 21f115ca23
+E: Hydroxyurea starts at 15–20 mg/kg/day and rises by 5 mg/kg/day every 8 weeks to a maximum of 35 mg/kg/day.
+- 1–2 mg/kg/day is far below an effective dose.
+- 5 mg/kg/day is the size of each step up, not the starting dose.
+- 35 mg/kg/day is the maximum.
+- 50 mg/kg/day exceeds the maximum.
+
+@W e86cba4a3d
+E: Hydroxyurea is escalated to 35 mg/kg/day, a good response or toxicity, whichever comes first.
+- 20 mg/kg/day is in the starting range.
+- 25 mg/kg/day is an escalation step.
+- 50 mg/kg/day exceeds the maximum.
+- 60 mg/kg/day exceeds the maximum.
+
+@W 1ee1d5d2f1
+E: Hydroxyurea toxicity is an ANC under 1000/µL, platelets under 80,000/µL, a fall in Hb of 2 g/dL, or absolute reticulocytes under 80,000/µL.
+- An ANC of 3000/µL is normal.
+- 150,000/µL is the lower limit of normal; the toxicity threshold is 80,000/µL.
+- A rise in Hb is a response.
+- Macrocytosis is an expected response.
+
+@W 44acd0675d
+E: Hydroxyurea should be offered to all children with SS and S-β0 thalassaemia from 9 months.
+- 2 years is the age in the FDA approval, but treatment is offered earlier.
+- 5 years is too late.
+- 12 years is too late.
+- 18 years is too late.
+
+@W b6ed7e10c8
+E: In the BABY HUG trial, hydroxyurea from 9–18 months reduced dactylitis, pain and ACS, but did not preserve splenic function or prevent hyperfiltration.
+- Splenic function was a primary endpoint that was not met.
+- Renal hyperfiltration was a primary endpoint that was not met.
+- Infections did not increase.
+- There was clinical benefit.
+
+@W d8cf4a828a
+E: Hydroxyurea raises HbF (typically to 10–20%), Hb and MCV, and lowers the WBC, reticulocytes and platelets.
+- MCV rises.
+- Reticulocytes fall as haemolysis decreases.
+- WBC falls.
+- HbF rises.
+
+@W a7dc205e46
+E: Hydroxyurea reduces red cell adhesion molecule expression; the other options are all real effects.
+- Raising HbF is its main effect.
+- Improving red cell hydration is an effect.
+- Releasing nitric oxide is an effect.
+- Lowering the WBC is an effect.
+
+@W db7a0c505b
+E: Voxelotor binds haemoglobin and directly inhibits HbS polymerisation; it raised Hb without proven reduction in pain crises and was withdrawn in 2024.
+- P-selectin blockade is how crizanlizumab works.
+- BCL11A knockdown is a gene therapy approach.
+- Antioxidant effect via glutamine is how L-glutamine works.
+- Iron chelation is done with deferasirox or deferoxamine.
+
+@W 59311aae3b
+E: In the phase 3 trial, L-glutamine reduced pain episodes by about 25% and hospitalisations by 33% over 48 weeks.
+- 5% underestimates it.
+- 50% overestimates it.
+- 75% overestimates it.
+- 90% overestimates it.
+
+@W d664e9a2a8
+E: L-glutamine was approved in 2017 for patients 5 years and older.
+- 6 months is too young.
+- 2 years is too young.
+- 12 years is older than the approved age.
+- 16 years is older than the approved age.
+
+@W 504137afd2
+E: Hydroxyurea is potentially teratogenic and can reduce sperm count, so adolescents need counselling on contraception.
+- Doses are held for low counts, not stopped permanently for fevers.
+- It does not cause iron overload; it may reduce transfusion needs.
+- Monitoring uses blood counts, not marrow examinations.
+- It is not curative; benefit is lost when it stops.
+
+@W 1549c74da1
+E: A sustained HbF of 20% or more clearly reduces SCD severity, because HbF interferes with HbS polymerisation.
+- 1% is about the normal adult level.
+- 5% is too low to change severity.
+- 50% is not required.
+- HbF has a major effect.
+
+@W cda96c4e10
+E: Sickle cell trait is associated with renal medullary carcinoma.
+- Wilms tumour is linked to WT1 syndromes such as WAGR and to Beckwith–Wiedemann.
+- Hepatoblastoma is linked to Beckwith–Wiedemann, FAP and extreme prematurity.
+- Burkitt lymphoma is linked to EBV and MYC translocation.
+- Osteosarcoma is linked to Li–Fraumeni and RB1 mutation.
+
+@W 0bb59c504f
+E: Athletes with sickle trait are at risk of exertional rhabdomyolysis and sudden death, so hydration and gradual conditioning are advised.
+- Stroke at rest is a risk of SS disease, not trait.
+- Splenic sequestration in infancy is a risk of SS disease.
+- Pulmonary hypertension is a complication of SCD.
+- Avascular necrosis is a complication of SS and SC disease.
+
+@W a861bcad58
+E: HbC has lysine in place of glutamic acid at β6, the same codon as HbS.
+- Valine at β6 is HbS.
+- Lysine at β26 is HbE.
+- Tyrosine replacing heme pocket histidine gives HbM.
+- A δβ fusion globin is Hb Lepore.
+
+@W 620001b3ec
+E: Homozygous HbC shows many target cells and intracellular crystal bars, with some spherocytes.
+- Sickle cells with Howell–Jolly bodies are seen in SS disease with hyposplenism.
+- Schistocytes and helmet cells are seen in microangiopathic haemolysis such as HUS and DIC.
+- Bite cells and Heinz bodies are seen in G6PD deficiency after oxidant stress.
+- Acanthocytes are seen in abetalipoproteinaemia, severe liver disease and McLeod phenotype.
+
+@W 27e0f8fcc2
+E: The HbE mutation activates a cryptic splice site, so less βE chain is made, giving a thalassaemic phenotype.
+- Gene deletions cause most α-thalassaemia and some β0-thalassaemia.
+- Polymerisation is the mechanism in HbS.
+- Heme pocket instability is the mechanism in unstable haemoglobins.
+- Increased oxygen affinity is the mechanism in high-affinity variants such as Hb Chesapeake.
+
+@W 0ffce1a75d
+E: HbE disease (EE) is mild, with microcytosis and target cells, whereas HbE/β-thalassaemia ranges from non-transfusion-dependent to transfusion-dependent.
+- EE is not fatal.
+- E/β-thalassaemia can be severe.
+- EE does not sickle.
+- They are managed differently.
+
+@W 89635b0c67
+E: Unstable haemoglobins precipitate on heating to 50°C (or in isopropanol), form Heinz bodies and often show a normal electrophoresis.
+- A positive sickle solubility test detects HbS.
+- Raised HbA2 suggests β-thalassaemia trait.
+- A positive DAT detects immune haemolysis.
+- Increased osmotic fragility detects spherocytosis.
+
+@W 8ece83586f
+E: Hb Chesapeake has high oxygen affinity, so tissue hypoxia drives EPO and causes mild polycythaemia only.
+- Severe haemolytic anaemia is typical of unstable haemoglobins.
+- Cyanosis from methaemoglobin is typical of HbM.
+- Splenic infarction occurs in sickle trait at altitude.
+- Microcytic anaemia is typical of thalassaemia and iron deficiency.
+
+@W d83219cc97
+E: In M haemoglobins, substitutions near the heme favour oxidation of iron to Fe3+, causing methaemoglobinaemia and cyanosis.
+- Sickling is caused by HbS.
+- Severe haemolysis with splenomegaly is typical of unstable haemoglobins.
+- Polycythaemia is typical of high-affinity haemoglobins.
+- Iron overload is not an effect.
+
+@W 1af7c1817c
+E: Infarction in sickle trait is rare and has occurred during flights in unpressurised aircraft and with extreme exertion.
+- Normal daily activity is safe in trait.
+- A mild viral illness is safe in trait.
+- Pressurised cabins are safe in trait.
+- Swimming is generally safe, with normal hydration.

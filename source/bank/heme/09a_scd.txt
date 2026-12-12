@@ -18,99 +18,99 @@ Q: What is the molecular defect in HbS?
 - Lysine replaced by glutamic acid at position 26 of the beta-globin chain
 - Deletion of both beta-globin genes on chromosome 16
 - Valine replaced by glutamic acid at position 6 of the alpha-globin chain
-E: An A-to-T substitution in codon 6 of the beta-globin gene on chromosome 11 replaces glutamic acid with valine. Lysine at position 6 is HbC.
-W: Glu→Lys at β6 is HbC.
-W: β26 Glu→Lys is HbE (and the direction is reversed).
-W: β-globin is on chromosome 11, and SCD is a point mutation.
-W: HbS is a β-chain, not α-chain, change.
+E: HbS comes from an A-to-T substitution in codon 6 of the β-globin gene on chromosome 11, replacing glutamic acid with valine.
+W: Glutamic acid to lysine at β6 is HbC.
+W: HbE is glutamic acid to lysine at β26; this option has the direction reversed.
+W: β-globin is on chromosome 11, and SCD is a point mutation, not a deletion.
+W: HbS is a β-chain change, not an α-chain one.
 Q: What percentage of haemoglobin is HbS in sickle cell trait?
 * 35–45%
 - 5–10%
 - 20–25%
 - 55–60%
 - 80–96%
-E: Trait cells contain 35–45% HbS and 55–60% HbA; 80–96% HbS is typical of SS.
+E: In sickle cell trait, 35–45% of haemoglobin is HbS and 55–60% is HbA.
 W: 5–10% is too low for trait.
-W: 20–25% suggests trait with α-thalassaemia.
-W: 55–60% exceeds trait levels.
-W: 80–96% is SCD-SS.
+W: 20–25% suggests trait with co-inherited α-thalassaemia.
+W: 55–60% is the HbA level in trait.
+W: 80–96% is typical of SCD-SS.
 Q: Why is the ESR usually low in sickle cell disease even during inflammation?
 * Sickle cells fail to form rouleaux
 - Fibrinogen levels are always low
 - Hydroxyurea suppresses acute-phase proteins
 - The anaemia raises plasma viscosity
 - Functional asplenia lowers immunoglobulins
-E: Rigid, abnormally shaped sickle cells do not stack into rouleaux, so the ESR stays low.
-W: Fibrinogen is normal or raised.
-W: Hydroxyurea does not explain it.
-W: Anaemia lowers, not raises, viscosity effects on ESR.
-W: Asplenia does not lower immunoglobulins.
+E: The ESR stays low in SCD because rigid sickle cells cannot stack into rouleaux.
+W: Fibrinogen is normal or raised in SCD.
+W: Hydroxyurea does not explain the low ESR.
+W: Anaemia tends to raise the ESR, not lower it.
+W: Functional asplenia does not lower immunoglobulins.
 Q: Newborn screening shows an FS pattern. Which genotypes are possible?
 * SS or S-beta0 thalassaemia
 - Sickle trait only
 - SC disease only
 - S-beta+ thalassaemia only
 - HbE trait only
-E: FS (no HbA) is seen in SS and S-beta0-thalassaemia; S-beta+ typically gives FSA and trait gives FAS.
-W: Trait gives FAS.
-W: SC gives FSC.
-W: S-β+ gives FSA.
-W: HbE trait gives an FAE pattern.
+E: An FS newborn pattern (no HbA) fits SS or S-β0 thalassaemia.
+W: Sickle trait gives FAS.
+W: SC disease gives FSC.
+W: S-β+ thalassaemia gives FSA.
+W: HbE trait gives FAE.
 Q: Which genotype is associated with HbA2 over 3.5%, no HbA and microcytosis?
 * S-beta0 thalassaemia
 - SS without alpha-thalassaemia
 - SC disease
 - Sickle trait
 - S/HPFH
-E: S-beta0 shows marked microcytosis, raised HbA2 and no HbA; SS has a normal MCV unless alpha-thal is co-inherited.
-W: SS without α-thal is normocytic.
-W: SC has HbC.
-W: Trait has HbA.
-W: S/HPFH has normal HbA2 and MCV near normal.
+E: S-β0 thalassaemia shows marked microcytosis, HbA2 over 3.5% and no HbA; SS has a normal MCV unless α-thalassaemia is co-inherited.
+W: SS without α-thalassaemia is normocytic.
+W: SC disease has HbC and a mildly low MCV.
+W: Sickle trait has HbA.
+W: S/HPFH has a normal HbA2 and near-normal MCV.
 Q: What is the effect of co-inherited alpha-thalassaemia in SCD-SS?
 * Less anaemia and lower stroke risk, but no reduction in pain episodes
 - More haemolysis and higher stroke risk
 - Complete protection from vaso-occlusion
 - Higher HbF and conversion to a mild phenotype in all cases
 - No effect on any feature of the disease
-E: Alpha-thal reduces haemolysis and stroke risk but does not reduce the frequency or severity of vaso-occlusive pain.
-W: It reduces haemolysis.
-W: It does not fully protect.
-W: It does not convert all to mild.
-W: It does have effects.
+E: Co-inherited α-thalassaemia in SS lowers haemolysis, raises Hb and lowers stroke risk, but does not reduce pain episodes.
+W: It reduces haemolysis and stroke risk.
+W: It does not fully protect against vaso-occlusion.
+W: It does not turn every case mild.
+W: It does affect several features.
 Q: Which screening method is most commonly used in newborn screening programmes for SCD?
 * Isoelectric focusing
 - Sickle solubility test
 - Hb electrophoresis on cellulose acetate at pH 8.6 alone
 - Peripheral smear
 - Osmotic fragility testing
-E: Isoelectric focusing of dried blood spots is the most common; HPLC, citrate agar at pH 6.2 and DNA analysis are alternatives.
-W: Solubility tests miss genotype and fail in newborns.
-W: Cellulose acetate alone is less precise.
-W: Smear does not screen.
-W: Osmotic fragility is for HS.
+E: Isoelectric focusing of dried blood spots is the most common newborn screening method; HPLC, citrate agar and DNA tests are alternatives.
+W: Solubility tests miss the genotype and fail in newborns with high HbF.
+W: Cellulose acetate electrophoresis at alkaline pH alone is less precise.
+W: A blood smear does not screen for SCD.
+W: Osmotic fragility tests for hereditary spherocytosis.
 Q: What feature of S/HPFH distinguishes it from S-beta0 thalassaemia?
 * About 15–35% HbF distributed evenly (pancellular) with no clinical disease
 - Absent HbF
 - HbA2 over 5%
 - Severe anaemia with many irreversibly sickled cells
 - Positive sickle preparation only in S-beta0
-E: HPFH gives a homogeneous HbF distribution that protects every cell; S/HPFH is asymptomatic.
-W: HbF is present.
-W: HbA2 is normal.
-W: S/HPFH is mild.
-W: Sickle prep is positive in both.
+E: S/HPFH has about 15–35% HbF spread evenly in every cell, which protects them, so there is no clinical disease.
+W: HbF is high, not absent.
+W: HbA2 is normal; it is raised in S-β0.
+W: S/HPFH is mild, without many irreversibly sickled cells.
+W: The sickle test is positive in both.
 Q: Which factor reduces HbS polymerisation inside the red cell?
 * Fetal haemoglobin (HbF)
 - Dehydration
 - Acidosis
 - Low oxygen tension
 - High MCHC
-E: HbF does not join the HbS polymer, so higher HbF levels reduce sickling and some complications.
-W: Dehydration promotes polymerisation.
-W: Acidosis promotes polymerisation.
-W: Hypoxia promotes polymerisation.
-W: High MCHC promotes polymerisation.
+E: HbF does not join the HbS polymer, so higher HbF reduces sickling and some complications.
+W: Dehydration raises HbS concentration and promotes polymerisation.
+W: Acidosis lowers oxygen affinity and promotes polymerisation.
+W: Low oxygen favours deoxy-HbS, which polymerises.
+W: A high MCHC means more HbS per cell and promotes polymerisation.
 
 
 Q: In HbSS, what does a microcytic MCV suggest?
@@ -119,11 +119,11 @@ Q: In HbSS, what does a microcytic MCV suggest?
 - Hereditary persistence of HbF
 - Folate deficiency
 - Sickle β⁺-thalassaemia is excluded
-E: The MCV is normal in HbSS. Microcytosis suggests α-thalassaemia or iron deficiency.
-W: SC is not microcytic typically.
+E: The MCV is normal in HbSS, so microcytosis suggests co-inherited α-thalassaemia trait or iron deficiency.
+W: SC disease is usually not markedly microcytic.
 W: HPFH does not cause microcytosis.
 W: Folate deficiency causes macrocytosis.
-W: Microcytosis suggests, not excludes, S-β+.
+W: Microcytosis raises, rather than excludes, the possibility of S-β+ thalassaemia.
 
 @T hm-scd-voe | Sickle cell disease | Vaso-occlusive pain, dactylitis and bone infarct vs osteomyelitis | easy | Lanzkowsky 7e, Ch 9
 R: Vaso-occlusive events (VOE) cause episodic pain and inflammation. Dactylitis (hand-foot syndrome) is the typical event under 3 years; long-bone, rib, sternum, spine and pelvic pain dominate later; abdominal VOE mimics an acute abdomen. Bone infarction is hard to distinguish from osteomyelitis (Salmonella, Staphylococcus). Pain is treated stepwise: NSAID/paracetamol, then opioids, with scheduled IV opioids or PCA in hospital and euvolaemic fluids. Hydroxyurea, transfusion and crizanlizumab reduce VOE.
@@ -145,87 +145,87 @@ Q: What is the most common vaso-occlusive manifestation in children with SCD und
 - Priapism
 - Avascular necrosis of the femoral head
 - Leg ulcers
-E: Hand-foot syndrome is most common under 3 because haemopoiesis is still active in the small bones of the hands and feet.
-W: ACS peaks later (2–5 years).
-W: Priapism is in older boys.
-W: AVN is in older children.
-W: Leg ulcers are in adults.
+E: Dactylitis (hand-foot syndrome) is the most common vaso-occlusive event under 3, because the small bones of the hands and feet still contain active marrow.
+W: Acute chest syndrome peaks at 2–5 years.
+W: Priapism affects older boys.
+W: Avascular necrosis of the hip affects older children and adults.
+W: Leg ulcers occur mainly in adults.
 Q: Why is dactylitis unusual in older children with SCD?
 * Haemopoiesis moves from the fingers and toes to central bones with age
 - Hydroxyurea is always started before age 3
 - The spleen auto-infarcts by age 3
 - HbF rises after age 3
 - Older children develop collateral circulation in the hands
-E: As children grow, red marrow retreats from peripheral bones to central sites such as long bones, ribs and sternum.
-W: Hydroxyurea is not the reason.
-W: Splenic infarction is unrelated.
-W: HbF falls, not rises.
-W: Collaterals are not the reason.
+E: Dactylitis becomes rare with age because marrow retreats from the fingers and toes to central bones.
+W: Hydroxyurea timing does not explain it.
+W: Splenic auto-infarction is unrelated to the hands and feet.
+W: HbF falls with age, not rises.
+W: Collateral circulation in the hands is not the reason.
 Q: Which feature favours osteomyelitis over bone infarction in a child with SCD?
 * A positive blood culture for Salmonella or Staphylococcus with a single site of pain
 - Multiple painful sites
 - A preceding typical painful crisis
 - Normal-to-low ESR
 - Spontaneous recovery without antibiotics
-E: Single-site involvement, fever, high bands and ESR, and a positive culture favour osteomyelitis; multiple sites and spontaneous recovery favour infarction.
-W: Multiple sites suggest infarction.
-W: Preceding crisis suggests infarction.
-W: Low ESR does not favour infection.
-W: Spontaneous recovery suggests infarction.
+E: A single painful site with fever, high bands and ESR, and a positive blood culture for Salmonella or Staphylococcus favours osteomyelitis over infarction.
+W: Multiple painful sites favour bone infarction.
+W: A typical preceding pain crisis favours infarction.
+W: A normal-to-low ESR does not favour infection.
+W: Recovery without antibiotics favours infarction.
 Q: How should IV opioids be given to an inpatient with severe vaso-occlusive pain?
 * As scheduled doses rather than as needed, with PCA if control is inadequate
 - Only as needed to avoid dependence
 - Only after NSAIDs have failed for 24 hours
 - As a single daily dose
 - Only intramuscularly
-E: Scheduled IV opioids, NSAIDs, PCA when needed and regular pain scoring are recommended; rapid pain relief is a core principle.
-W: PRN dosing undertreats.
-W: Delaying opioids undertreats.
-W: Once-daily is inappropriate.
-W: IM is painful and avoided.
+E: Severe vaso-occlusive pain is treated with scheduled IV opioids rather than as needed, with NSAIDs, PCA if control is poor, and regular pain scoring.
+W: As-needed dosing leaves pain undertreated.
+W: Waiting 24 hours for NSAIDs to fail delays relief.
+W: A single daily dose cannot control acute pain.
+W: Intramuscular injections are painful and avoided.
 Q: What is the recommended fluid approach in vaso-occlusive pain?
 * Maintain euvolaemia; give an IV saline bolus only for dehydration or poor oral intake
 - Give routine hyperhydration at twice maintenance
 - Restrict fluids to half maintenance
 - Give 20 mL/kg boluses every 4 hours
 - Give hypertonic saline to reduce sickling
-E: Overhydration contributes to acute chest syndrome; fluids should keep the patient euvolaemic.
-W: Hyperhydration risks ACS.
-W: Restriction risks dehydration.
-W: Repeated boluses risk overload.
-W: Hypertonic saline is not used.
+E: In vaso-occlusive pain, fluids aim for euvolaemia; an IV saline bolus is given only for dehydration or poor intake, because overhydration contributes to acute chest syndrome.
+W: Routine hyperhydration risks pulmonary oedema and acute chest syndrome.
+W: Restricting fluids risks dehydration, which promotes sickling.
+W: Repeated 20 mL/kg boluses risk fluid overload.
+W: Hypertonic saline would dehydrate red cells and promote sickling.
 Q: Which mechanism does crizanlizumab target?
 * P-selectin–mediated adhesion
 - HbS polymerisation
 - BCL11A repression of HbF
 - Red cell oxidative stress via NAD redox
 - Complement C5
-E: Crizanlizumab is a humanised anti-P-selectin antibody given IV every 4 weeks (approved for ages 16 and older).
-W: Polymerisation is voxelotor.
-W: BCL11A is gene editing.
-W: NAD redox is L-glutamine.
-W: C5 is eculizumab.
+E: Crizanlizumab is a humanised antibody against P-selectin, blocking cell adhesion; it is given IV every 4 weeks from age 16.
+W: Blocking HbS polymerisation is the action of voxelotor.
+W: BCL11A is the target of gene editing to raise HbF.
+W: L-glutamine acts on NAD redox and oxidative stress.
+W: Eculizumab blocks complement C5.
 Q: About how many VOE per year requiring medical evaluation occur on average in SCD-SS?
 * 0.8 per year
 - 0.1 per year
 - 3 per year
 - 6 per year
 - 12 per year
-E: The average is 0.8 events/year, but this underestimates true pain because many episodes are managed at home; about 5% of patients have a third of all events.
-W: 0.1 underestimates.
-W: 3 overestimates.
-W: 6 overestimates.
-W: 12 overestimates.
+E: SCD-SS averages 0.8 painful events a year needing medical care, though many are managed at home; about 5% of patients have a third of all events.
+W: 0.1 per year underestimates it.
+W: 3 per year overestimates it.
+W: 6 per year overestimates it.
+W: 12 per year overestimates it.
 Q: Which factor is a risk factor for frequent vaso-occlusive pain?
 * High baseline haemoglobin
 - High HbF level
 - Co-inherited alpha-thalassaemia
 - Low baseline haemoglobin
 - Female sex
-E: Higher Hb (higher viscosity), low HbF, nocturnal hypoxaemia and asthma increase pain risk.
+E: A high baseline Hb, through higher viscosity, is a risk factor for frequent pain, as are low HbF, nocturnal hypoxaemia and asthma.
 W: High HbF reduces pain.
-W: α-thal does not reduce pain.
-W: Low Hb is not a risk for pain.
+W: Co-inherited α-thalassaemia does not reduce pain.
+W: Low baseline Hb links to haemolytic complications such as stroke, not pain.
 W: Sex is not a risk factor.
 Q: When should VTE prophylaxis be considered in a hospitalised child with VOE?
 * When mobility is limited and the child is 12 years or older
@@ -233,11 +233,11 @@ Q: When should VTE prophylaxis be considered in a hospitalised child with VOE?
 - Only in children under 2 years
 - Never, because SCD protects against thrombosis
 - Only if HbF is over 20%
-E: Sequential compression devices, and LMWH if indicated, are suggested for immobile patients aged 12 and older.
-W: Not every child needs it.
-W: Under 2 years is low risk.
-W: SCD increases thrombosis.
-W: HbF is irrelevant.
+E: VTE prophylaxis, with compression devices and LMWH if needed, is suggested for children 12 or older with VOE whose mobility is limited.
+W: Not every child admitted with pain needs it.
+W: Children under 2 are at low risk.
+W: SCD increases, rather than protects against, thrombosis.
+W: HbF level does not decide it.
 
 @T hm-scd-acs | Sickle cell disease | Acute chest syndrome | easy | Lanzkowsky 7e, Ch 9
 R: Acute chest syndrome (ACS) is a new lung infiltrate with fever, chest pain, tachypnoea, cough, hypoxaemia or wheeze. It is the commonest cause of death and second commonest cause of admission in children with SCD. Causes are infection (about half: viruses, Mycoplasma, Chlamydia, less often pneumococcus, parvovirus), infarction, fat embolism and overhydration; half develop during admission for pain. Treat with ampicillin-type IV antibiotic plus a macrolide, oxygen, maintenance fluids, careful analgesia, incentive spirometry and transfusion (simple to Hb no higher than 10, exchange if severe).
@@ -256,99 +256,99 @@ Q: What is the most common cause of death in children with sickle cell disease a
 - Splenic sequestration
 - Pneumococcal meningitis
 - Renal failure
-E: ACS is the most common cause of death and the second most common cause of hospitalisation in children with SCD.
-W: Stroke is less common.
-W: Sequestration is earlier and less common.
-W: Meningitis is less common with prophylaxis.
-W: Renal failure is adult.
+E: Lanzkowsky names acute chest syndrome as the most common cause of death and second most common cause of admission in children with SCD.
+W: Overt stroke is serious but causes fewer deaths.
+W: Splenic sequestration kills young children but is less common.
+W: Pneumococcal meningitis is less common with penicillin and vaccines.
+W: Renal failure is mainly an adult problem.
 Q: At what age does ACS incidence peak in SCD-SS?
 * 2–5 years
 - Under 6 months
 - 10–12 years
 - 15–18 years
 - Over 20 years
-E: ACS incidence is about 13 per 100 patient-years in children, peaking at about 25 per 100 in 2–5-year-olds.
-W: Under 6 months is rare.
-W: 10–12 is past peak.
-W: 15–18 is past peak.
-W: Over 20 is past peak.
+E: ACS in SCD-SS peaks at 2–5 years, at about 25 per 100 patient-years, against about 13 across childhood.
+W: Under 6 months is rare, as HbF is still high.
+W: 10–12 years is past the peak.
+W: 15–18 years is past the peak.
+W: Over 20 years is past the peak.
 Q: Which empirical antibiotic regimen is recommended for ACS?
 * A broad-spectrum IV antibiotic such as ampicillin plus an oral macrolide
 - Oral amoxicillin alone
 - IV vancomycin alone
 - IV metronidazole plus gentamicin
 - No antibiotics unless the blood culture is positive
-E: A beta-lactam covers encapsulated bacteria and a macrolide covers Mycoplasma and Chlamydia, which are common causes.
-W: Amoxicillin alone misses atypicals.
-W: Vancomycin alone misses atypicals.
-W: Metronidazole/gentamicin are wrong cover.
-W: Antibiotics are needed.
+E: ACS needs a broad-spectrum IV β-lactam such as ampicillin or a cephalosporin plus an oral macrolide, to cover encapsulated bacteria and Mycoplasma and Chlamydia.
+W: Oral amoxicillin alone misses atypical bacteria.
+W: Vancomycin alone misses atypical bacteria.
+W: Metronidazole and gentamicin cover anaerobes and Gram-negatives, not the usual causes.
+W: Antibiotics are needed without waiting for a culture.
 Q: What is the maximum post-transfusion Hb target when giving a simple transfusion for ACS?
 * About 10 g/dL
 - About 7 g/dL
 - About 12 g/dL
 - About 14 g/dL
 - No limit
-E: Simple transfusion of 10–15 mL/kg should not raise Hb above about 10 g/dL to avoid hyperviscosity; exchange transfusion is used if the patient worsens.
-W: 7 is too low.
-W: 12 risks hyperviscosity.
-W: 14 risks hyperviscosity.
-W: A limit is needed.
+E: Simple transfusion of 10–15 mL/kg in ACS should not raise Hb above about 10 g/dL, to avoid hyperviscosity; exchange is used if the child worsens.
+W: 7 g/dL is too low a ceiling.
+W: 12 g/dL risks hyperviscosity.
+W: 14 g/dL risks hyperviscosity.
+W: A ceiling is needed.
 Q: In about what proportion of cases does ACS develop during a hospital admission (often for pain)?
 * About half
 - About 5%
 - About 10%
 - About 90%
 - Never; ACS always presents from home
-E: About half of ACS episodes develop in hospital, where fat embolism, hypoventilation from opioids and overhydration contribute.
-W: 5% underestimates.
-W: 10% underestimates.
-W: 90% overestimates.
-W: Many develop in hospital.
+E: About half of ACS episodes develop during an admission, often for pain, when fat embolism, opioid hypoventilation and overhydration contribute.
+W: 5% underestimates it.
+W: 10% underestimates it.
+W: 90% overestimates it.
+W: Many episodes start in hospital.
 Q: Which intervention reduces atelectasis and helps prevent ACS in a child admitted with chest or back pain?
 * Incentive spirometry
 - Strict bed rest
 - High-dose opioids to abolish all pain
 - Fluid boluses of 20 mL/kg every 6 hours
 - Routine dexamethasone
-E: Incentive spirometry reduces atelectasis; oversedation and overhydration increase risk.
-W: Bed rest worsens atelectasis.
+E: Incentive spirometry reduces atelectasis and helps prevent ACS in children admitted with chest or back pain.
+W: Strict bed rest worsens atelectasis.
 W: Excess opioids cause hypoventilation.
-W: Boluses risk pulmonary oedema.
-W: Dexamethasone is not routine.
+W: Repeated boluses risk pulmonary oedema.
+W: Dexamethasone is not routine and can cause rebound pain.
 Q: What is a drawback of using corticosteroids in ACS?
 * Rebound vaso-occlusive pain when steroids are stopped
 - They always cause stroke
 - They increase HbS polymerisation
 - They are ineffective in reactive airways disease
 - They cause splenic sequestration
-E: Steroids may help severe ACS or a reactive airways component, but stopping them can trigger rebound pain.
-W: They do not always cause stroke.
-W: They do not increase polymerisation.
-W: They help reactive airways.
-W: They do not cause sequestration.
+E: Steroids may help severe ACS or a reactive airways component, but stopping them can trigger rebound vaso-occlusive pain.
+W: They do not always cause stroke, though readmissions and stroke have been reported.
+W: They do not increase HbS polymerisation.
+W: They do help reactive airways disease.
+W: They do not cause splenic sequestration.
 Q: Which laboratory change is typical during ACS?
 * Hb falls about 1.5 g/dL below baseline, with leukocytosis
 - Hb rises 2 g/dL above baseline
 - Platelets fall below 20,000/µL in all cases
 - Reticulocytes fall to zero
 - WBC falls below 1,000/µL
-E: Leukocytosis and a fall in Hb are common; thrombocytosis often follows the episode.
-W: Hb falls.
-W: Platelets do not fall to that extent.
-W: Retics do not fall to zero.
-W: WBC rises.
+E: During ACS, Hb typically falls about 1.5 g/dL below baseline, with leukocytosis; thrombocytosis often follows.
+W: Hb falls, not rises.
+W: Platelets may fall, and a fall predicts severity, but not usually below 20,000/µL.
+W: Reticulocytes do not fall to zero; that suggests parvovirus aplastic crisis.
+W: WBC rises, not falls.
 Q: Which infectious agents are most often implicated in ACS?
 * Viruses and atypical bacteria (Mycoplasma, Chlamydia)
 - Anaerobes
 - Fungi
 - Mycobacterium tuberculosis
 - Pseudomonas
-E: About half of ACS is infection-associated, mostly viruses and atypical bacteria; pneumococcus is less frequent, and parvovirus B19 can also cause ACS.
-W: Anaerobes are uncommon.
-W: Fungi are uncommon.
-W: TB is uncommon.
-W: Pseudomonas is uncommon.
+E: About half of ACS is linked to infection, mostly viruses and atypical bacteria such as Mycoplasma and Chlamydia; pneumococcus and parvovirus B19 are less frequent.
+W: Anaerobes cause aspiration pneumonia and abscess.
+W: Fungi are uncommon causes.
+W: Tuberculosis is an uncommon cause.
+W: Pseudomonas affects cystic fibrosis and ventilated patients.
 
 @T hm-scd-stroke | Sickle cell disease | Overt stroke: acute management and secondary prevention | easy | Lanzkowsky 7e, Ch 9
 R: Childhood stroke in SCD is usually ischaemic, from stenosis of the distal ICA, MCA and ACA (intimal proliferation, sometimes moyamoya). Before TCD screening, about 11% of SS children had a stroke by age 20. Any acute neurology needs immediate evaluation: treat on suspicion (do not wait for imaging), CT for haemorrhage, diffusion MRI and MRA. Exchange transfusion to HbS under 15–20% and Hb about 10 g/dL is the acute treatment. Without treatment about 70% recur within 3 years, so chronic transfusion (HbS under 30%) or HSCT follows.
@@ -369,43 +369,43 @@ Q: Which vessels are most often affected in sickle cell–related ischaemic stro
 - Vertebral and basilar arteries
 - Cerebral venous sinuses
 - External carotid artery branches
-E: Intimal proliferation narrows or occludes the distal ICA and proximal MCA and ACA; moyamoya collaterals may form.
-W: Small vessels are less typical.
-W: Posterior circulation is less typical.
-W: Venous sinuses are not typical.
-W: External carotid is not involved.
+E: Sickle stroke usually affects the large arteries of the circle of Willis: the distal ICA and proximal MCA and ACA, where intimal proliferation narrows them and moyamoya may form.
+W: Small lenticulostriate vessels are typical of hypertensive stroke.
+W: The vertebrobasilar circulation is less often involved.
+W: Venous sinus thrombosis is not the typical sickle stroke.
+W: External carotid branches supply the face and scalp.
 Q: What is the goal of exchange transfusion for acute stroke in SCD?
 * HbS under 15–20% with Hb about 10 g/dL
 - HbS under 50% with Hb about 7 g/dL
 - HbS under 5% with Hb over 14 g/dL
 - Hb over 12 g/dL regardless of HbS
 - HbS under 30% with Hb about 8 g/dL
-E: Exchange should be done as soon as possible to reduce HbS to under 15–20% while raising Hb to about 10 g/dL.
-W: HbS <50% is inadequate.
-W: <5% with Hb >14 is unsafe.
-W: High Hb without lowering HbS is unsafe.
-W: 30% is the chronic target, not acute.
+E: Exchange transfusion for acute stroke aims for HbS under 15–20% with Hb about 10 g/dL, as soon as possible.
+W: HbS under 50% with Hb 7 g/dL is inadequate.
+W: HbS under 5% with Hb over 14 g/dL is unrealistic and causes hyperviscosity.
+W: A high Hb without lowering HbS causes hyperviscosity.
+W: HbS under 30% with Hb about 8 g/dL is closer to the chronic transfusion target.
 Q: A child with SCD presents with acute hemiparesis. What is the correct approach to imaging and treatment?
 * Begin treatment on clinical suspicion without waiting for imaging; get MRI with diffusion as soon as possible
 - Wait for a normal CT before any transfusion
 - Give tPA immediately
 - Start hydroxyurea and discharge
 - Treat only if CT shows infarction within 6 hours
-E: Treatment must not await imaging. CT can miss early infarction (it detects haemorrhage), while diffusion MRI may show ischaemia within an hour.
-W: Waiting delays treatment.
-W: tPA is not standard.
-W: Discharge is unsafe.
-W: CT is often normal early.
+E: Treatment for suspected stroke starts on clinical grounds without waiting for imaging; diffusion MRI should follow as soon as possible, as CT can miss early infarction.
+W: Waiting for CT delays treatment.
+W: tPA is not standard in children with SCD.
+W: Discharging the child is unsafe.
+W: CT is often normal early, so it cannot decide treatment.
 Q: Without treatment, what proportion of children have a recurrent stroke within 3 years?
 * About 70%
 - About 5%
 - About 15%
 - About 30%
 - Almost none
-E: About 70% recur within 3 years without chronic transfusion, and outcome after recurrence is worse.
-W: 5% underestimates.
-W: 15% underestimates.
-W: 30% underestimates.
+E: Without chronic transfusion, about 70% of children have a recurrent stroke within 3 years, with worse outcomes.
+W: 5% underestimates it.
+W: 15% underestimates it.
+W: 30% underestimates it.
 W: Recurrence is common.
 Q: What pre-transfusion HbS level is the target for secondary stroke prevention?
 * Under 30%
@@ -413,10 +413,10 @@ Q: What pre-transfusion HbS level is the target for secondary stroke prevention?
 - Under 50% from the start
 - Under 70%
 - No target; transfuse only for symptoms
-E: Chronic transfusion keeps HbS under 30%; after 3–4 years low-risk patients may be allowed up to 50%.
-W: <5% is unrealistic.
-W: <50% is inadequate.
-W: <70% is inadequate.
+E: Chronic transfusion for secondary stroke prevention keeps pre-transfusion HbS under 30%; after 3–4 years, low-risk patients may be allowed up to 50%.
+W: Under 5% is unrealistic.
+W: Under 50% from the start is not enough protection.
+W: Under 70% is not enough protection.
 W: A target is needed.
 Q: In the SWiTCH trial, how did hydroxyurea with phlebotomy compare with transfusion and chelation for secondary stroke prevention?
 * Recurrent stroke was 10% on hydroxyurea vs 0% on transfusion, and the trial was stopped
@@ -424,10 +424,10 @@ Q: In the SWiTCH trial, how did hydroxyurea with phlebotomy compare with transfu
 - Both arms had identical stroke rates
 - Hydroxyurea removed more iron and was preferred
 - Transfusion caused more strokes
-E: SWiTCH closed early because of more strokes on the HU arm and no difference in iron reduction; HU is used only when transfusion is not possible.
-W: HU was not superior.
-W: Rates differed.
-W: HU did not remove more iron (phlebotomy did not outperform).
+E: In SWiTCH, recurrent stroke was 10% on hydroxyurea with phlebotomy versus 0% on transfusion and chelation, and the trial stopped early; hydroxyurea is used only when transfusion is not possible.
+W: Hydroxyurea was not superior.
+W: Stroke rates differed.
+W: Hydroxyurea with phlebotomy did not remove more iron.
 W: Transfusion did not cause more strokes.
 Q: Which is a recognised clinical risk factor for overt stroke in SCD?
 * Acute chest syndrome within the previous 2 weeks
@@ -435,33 +435,33 @@ Q: Which is a recognised clinical risk factor for overt stroke in SCD?
 - Co-inherited alpha-thalassaemia
 - High steady-state haemoglobin
 - SC genotype
-E: Recent or frequent ACS, TIAs, prior meningitis, a sibling with stroke, hypertension and nocturnal hypoxaemia are risk factors.
+E: ACS in the past 2 weeks is a risk factor for overt stroke, as are frequent ACS, TIAs, prior meningitis, an affected sibling, hypertension and nocturnal hypoxaemia.
 W: High HbF is protective.
-W: α-thal is protective.
-W: High Hb is not a risk.
-W: SC is lower risk.
+W: Co-inherited α-thalassaemia is protective.
+W: A low steady-state Hb, not a high one, is the risk factor.
+W: SC disease carries lower stroke risk than SS.
 Q: Which surgical procedure may help a child with SCD and severe moyamoya vasculopathy with TIAs?
 * Encephaloduroarteriosynangiosis or pial synangiosis
 - Carotid endarterectomy
 - Ventriculoperitoneal shunt
 - Splenectomy
 - Decompressive craniectomy as routine
-E: Revascularisation procedures may benefit children with significant symptomatic vasculopathy.
-W: Endarterectomy is not used.
-W: VP shunt treats hydrocephalus.
-W: Splenectomy is irrelevant.
-W: Craniectomy is not routine.
+E: Revascularisation surgery such as encephaloduroarteriosynangiosis or pial synangiosis may help children with severe symptomatic moyamoya.
+W: Carotid endarterectomy treats atherosclerotic stenosis in adults.
+W: A VP shunt treats hydrocephalus.
+W: Splenectomy treats sequestration, not cerebral vasculopathy.
+W: Decompressive craniectomy treats raised pressure after large strokes and is not routine.
 Q: How often does gross neurological recovery occur after an overt stroke in a child with SCD?
 * About two-thirds of children
 - Almost never
 - About 10%
 - Always, with no cognitive deficits
 - Only after HSCT
-E: About two-thirds recover grossly, but neurocognitive deficits are common.
+E: About two-thirds of children recover grossly after an overt stroke, but neurocognitive deficits are common.
 W: Recovery is common.
-W: 10% underestimates.
+W: 10% underestimates it.
 W: Cognitive deficits often remain.
-W: HSCT is not required.
+W: HSCT is not needed for recovery.
 
 @T hm-scd-tcd | Sickle cell disease | TCD screening, primary stroke prevention and silent infarcts | easy | Lanzkowsky 7e, Ch 9
 R: Transcranial Doppler measures time-averaged mean maximum velocity (TAMMV) in the distal ICA, bifurcation and MCA: under 170 cm/s normal, 170–199 conditional, 200 or more abnormal. Screen SS and S-beta0 children aged 2–16 years at least yearly. Chronic transfusion to HbS under 30% cuts stroke risk by over 90% with abnormal TCD (STOP); stopping after 30 months is unsafe (STOP II); after at least 1 year with no severe vasculopathy a switch to hydroxyurea is possible (TWITCH). Silent infarcts affect about 39% of SS children; transfusion reduces recurrence (SIT trial).
@@ -480,54 +480,54 @@ Q: What TCD velocity (TAMMV in the ICA/MCA) defines an abnormal, high-risk study
 - 140 cm/s or more
 - 170 cm/s or more
 - 300 cm/s or more
-E: Under 170 is normal, 170–199 conditional, and 200 or more abnormal (high risk).
-W: 100 is normal.
-W: 140 is normal.
-W: 170 is conditional.
-W: 300 is too high a threshold.
+E: A TCD time-averaged mean maximum velocity of 200 cm/s or more in the ICA or MCA is abnormal and high risk; under 170 is normal and 170–199 is conditional.
+W: 100 cm/s is normal.
+W: 140 cm/s is normal.
+W: 170 cm/s is the start of the conditional range.
+W: 300 cm/s would miss many high-risk children.
 Q: Which children should have annual TCD screening?
 * Children with SCD-SS or S-beta0 thalassaemia aged 2–16 years
 - All children with sickle trait
 - Children with SC disease from birth
 - Only children who have had a stroke
 - Adults over 18 with SS
-E: TCD screening is recommended yearly for SS and S-beta0 children aged 2–16 years, more often if prior results were not normal.
-W: Trait does not need screening.
-W: SC is lower risk.
-W: Waiting for stroke misses prevention.
-W: Adults are not screened by TCD.
+E: Children with SCD-SS or S-β0 thalassaemia aged 2–16 should have yearly TCD screening, more often if earlier results were not normal.
+W: Sickle trait does not need TCD screening.
+W: SC disease carries lower risk and is not routinely screened.
+W: Waiting for a stroke misses prevention.
+W: TCD thresholds were not validated in adults.
 Q: By how much does chronic transfusion reduce stroke risk in children with abnormal TCD?
 * More than 90%
 - About 10%
 - About 30%
 - About 50%
 - It does not reduce stroke risk
-E: Keeping HbS under 30% reduces first-stroke risk by over 90% in children with abnormal TCD (STOP trial).
-W: 10% underestimates.
-W: 30% underestimates.
-W: 50% underestimates.
-W: It reduces risk.
+E: In children with abnormal TCD, chronic transfusion keeping HbS under 30% reduces first-stroke risk by over 90% (STOP trial).
+W: 10% underestimates it.
+W: 30% underestimates it.
+W: 50% underestimates it.
+W: It does reduce stroke risk.
 Q: A child with abnormal TCD has had 30 months of transfusion and the TCD has normalised. What does the evidence say about stopping transfusions with no alternative therapy?
 * It is not recommended because of high rates of reversion to abnormal TCD and stroke
 - It is safe and recommended
 - It is safe if HbF is over 10%
 - It is recommended once the child is over 10 years
 - It is recommended if ferritin exceeds 1000 ng/mL
-E: Stopping after 30 months or more without an alternative led to reversion and strokes (STOP II).
-W: It is not safe.
-W: HbF does not justify it.
-W: Age does not justify it.
-W: Ferritin does not justify it.
+E: Stopping transfusions after 30 months or more with a normalised TCD and no alternative therapy led to reversion to abnormal TCD and strokes in STOP II, so it is not recommended.
+W: It was not safe in STOP II.
+W: HbF level does not make it safe.
+W: Age over 10 does not make it safe.
+W: High ferritin calls for chelation, not stopping protection.
 Q: What did the TWITCH trial show?
 * Hydroxyurea was non-inferior to continued transfusion for controlling TCD velocities in selected children
 - Hydroxyurea was inferior and caused more strokes
 - Transfusion could be stopped without any replacement
 - HSCT was superior to transfusion
 - Aspirin was equivalent to transfusion
-E: After at least 1 year of transfusion and no severe vasculopathy on MRA, children can switch to HU at maximum tolerated dose with a 6–9-month overlap.
-W: HU was non-inferior.
-W: Replacement was needed.
-W: HSCT was not tested.
+E: TWITCH showed hydroxyurea at maximum tolerated dose was non-inferior to continued transfusion for TCD velocities, in children with at least 1 year of transfusion and no severe vasculopathy, after a 6–9-month overlap.
+W: Hydroxyurea was non-inferior, not inferior.
+W: Transfusion was replaced by hydroxyurea, not stopped without cover.
+W: HSCT was not tested in TWITCH.
 W: Aspirin was not tested.
 Q: A TCD velocity of 225 cm/s is recorded. What is the next step?
 * Start treatment without waiting for a confirmatory study
@@ -535,54 +535,54 @@ Q: A TCD velocity of 225 cm/s is recorded. What is the next step?
 - Repeat TCD in 3–6 months
 - Repeat TCD in 1 week before acting
 - No action unless symptoms develop
-E: Velocities of 220 cm/s or more need no confirmation; 200–219 should be repeated within about a week.
-W: 1 year is too long.
-W: 3–6 months is for conditional.
-W: Delay is unnecessary.
-W: Action is needed.
+E: A TCD velocity of 220 cm/s or more needs no confirmation, so treatment starts; 200–219 cm/s should be repeated within about a week.
+W: Repeating in a year is the interval for a normal study.
+W: 3–6 months is the interval for a low conditional study.
+W: A repeat within a week is for 200–219 cm/s.
+W: Waiting for symptoms means waiting for a stroke.
 Q: How is a silent cerebral infarct defined?
 * T2 hyperintensity on MRI without a focal neurological deficit matching the lesion
 - Any stroke that resolves within 24 hours
 - Abnormal TCD with normal MRI
 - Hemorrhage seen on CT without symptoms
 - Seizure without MRI changes
-E: Silent infarcts are MRI lesions without a corresponding clinical deficit; they affect about 39% of SS children and impair cognition.
-W: That is a TIA.
-W: Abnormal TCD is not SCI.
-W: Haemorrhage is not SCI.
-W: Seizure without MRI change is not SCI.
+E: A silent cerebral infarct is a T2 hyperintensity on MRI with no matching focal neurological deficit; it affects about 39% of SS children and impairs cognition.
+W: A deficit resolving within 24 hours is a TIA.
+W: Abnormal TCD with normal MRI is a velocity finding, not an infarct.
+W: Haemorrhage is not an infarct.
+W: A seizure without MRI change is not an infarct.
 Q: In the silent infarct transfusion trial, what was the rate of new or enlarged silent infarcts or stroke with transfusion vs observation?
 * 6% vs 14%
 - 1% vs 50%
 - 14% vs 6%
 - 30% vs 30%
 - 0% vs 70%
-E: Chronic transfusion (Hb over 9 g/dL, HbS under 30%) reduced infarct recurrence from 14% to 6%.
-W: 1% vs 50% is wrong.
-W: The order is reversed.
-W: They differed.
-W: 0% vs 70% is wrong.
+E: In the silent infarct transfusion trial, new or enlarged infarcts or stroke occurred in 6% with transfusion (Hb over 9 g/dL, HbS under 30%) against 14% with observation.
+W: 1% against 50% is not the trial result.
+W: 14% against 6% puts the arms the wrong way round.
+W: The arms differed.
+W: 0% against 70% is not the result; 70% is the untreated stroke recurrence rate.
 Q: What may a very low TCD velocity (under 70 cm/s) indicate?
 * Severe stenosis of the vessel with increased stroke risk
 - Normal low-risk flow
 - Overtransfusion
 - High HbF
 - Equipment error only
-E: Very low velocities may reflect a severely stenosed vessel; MRA is helpful.
-W: Very low velocity is abnormal.
-W: It is not overtransfusion.
-W: It is not high HbF.
-W: It may be real.
+E: A very low TCD velocity (under 70 cm/s) may reflect a severely narrowed vessel with high stroke risk; MRA helps confirm it.
+W: Very low velocity is abnormal, not low risk.
+W: Overtransfusion is not the explanation.
+W: High HbF lowers velocities a little but not to this level.
+W: It may be real, so it should not be dismissed as error.
 Q: What is the screening interval after a low-conditional TCD (170–184 cm/s)?
 * Every 3–6 months
 - Annually
 - Every week
 - Every 2 years
 - No further screening
-E: Low conditional studies are repeated in 3–6 months (shorter interval under 10 years); high conditional (185–199) in 6 weeks to 3 months.
-W: Annual is for normal.
+E: A low conditional TCD (170–184 cm/s) is repeated in 3–6 months, sooner in children under 10; high conditional (185–199) is repeated in 6 weeks to 3 months.
+W: Yearly is for a normal study.
 W: Weekly is excessive.
-W: 2 years is too long.
+W: Every 2 years is too long.
 W: Screening continues.
 
 @T hm-scd-acute2 | Sickle cell disease | Priapism, splenic sequestration and aplastic crisis | easy | Lanzkowsky 7e, Ch 9
@@ -604,21 +604,21 @@ Q: At what age is acute splenic sequestration most common in SCD-SS?
 - 5–10 years
 - 12–18 years
 - Over 20 years
-E: Sequestration peaks between 5 and 24 months in SS; it can occur later in SC, S-beta-thal or patients on HU or transfusions.
-W: First month is too early.
-W: 5–10 years is later.
-W: Adolescence is SC/S-β+ territory.
-W: Adults rarely sequester in SS.
+E: Acute splenic sequestration in SCD-SS is most common between 5 and 24 months; it can occur later in SC, S-β thalassaemia or children on hydroxyurea or transfusion.
+W: The first month is protected by high HbF.
+W: 5–10 years is later than typical for SS.
+W: Adolescent sequestration is seen in SC and S-β+ thalassaemia.
+W: Adults with SS rarely sequester because the spleen has infarcted.
 Q: Why should red cells be given in small aliquots during a splenic sequestration crisis (unless the child is unstable)?
 * Transfusion shrinks the spleen and releases trapped red cells, so Hb can overshoot
 - Large volumes cause haemolytic transfusion reactions in all patients
 - The spleen destroys transfused cells immediately
 - Small aliquots prevent iron overload
 - Large volumes cause priapism in all cases
-E: Trapped red cells return to the circulation ("autotransfusion") as the spleen shrinks, raising Hb more than expected.
+E: In splenic sequestration, transfusion shrinks the spleen and releases trapped red cells, so Hb can overshoot; small aliquots avoid hyperviscosity.
 W: Haemolytic reactions are not the reason.
-W: The spleen releases cells.
-W: Iron is not the reason.
+W: The spleen releases cells; it does not destroy them immediately.
+W: Iron overload is not the reason.
 W: Priapism is not the reason.
 Q: After how many sequestration episodes is splenectomy recommended?
 * One major or two minor episodes
@@ -626,43 +626,43 @@ Q: After how many sequestration episodes is splenectomy recommended?
 - Three major episodes
 - Only after five episodes
 - Never; splenectomy is contraindicated in SCD
-E: Splenectomy is advised after one major or two minor episodes; in children under 2, chronic transfusion may postpone it.
-W: One minor is too early.
-W: Three major is too late.
-W: Five is too late.
-W: Splenectomy is used.
+E: Splenectomy is advised after one major or two minor sequestration episodes; under 2, chronic transfusion may postpone it.
+W: One minor episode is too early.
+W: Three major episodes is too late; each can be fatal.
+W: Five episodes is far too late.
+W: Splenectomy is used in SCD.
 Q: Which finding distinguishes transient aplastic crisis from splenic sequestration?
 * Reticulocytopenia with a normal-sized spleen
 - Falling platelet count
 - Rapidly enlarging spleen
 - High reticulocyte count with NRBCs
 - Hypovolaemic shock in every case
-E: Parvovirus B19 halts red cell production, so retics fall while WBC and platelets are usually unaffected; sequestration shows splenomegaly with reticulocytosis.
-W: Platelets fall in sequestration.
-W: Spleen enlarges in sequestration.
-W: High retics are sequestration.
-W: Shock is sequestration.
+E: Transient aplastic crisis shows reticulocytopenia with a normal-sized spleen, because parvovirus B19 stops red cell production; sequestration shows a big spleen with reticulocytosis.
+W: A falling platelet count is typical of sequestration.
+W: A rapidly enlarging spleen is sequestration.
+W: High reticulocytes with nucleated red cells is sequestration.
+W: Shock is typical of sequestration.
 Q: What is the usual cause of transient red cell aplasia in SCD?
 * Parvovirus B19
 - Epstein–Barr virus
 - Cytomegalovirus
 - Hepatitis A
 - Folate deficiency alone
-E: Transient aplastic crisis is almost always due to parvovirus B19 and resolves after about 10 days.
-W: EBV is not the usual cause.
+E: Transient red cell aplasia in SCD is almost always due to parvovirus B19 and resolves after about 10 days.
+W: EBV causes infectious mononucleosis and anti-i cold agglutinins.
 W: CMV is not the usual cause.
-W: Hep A is not the cause.
-W: Folate deficiency is not the usual cause.
+W: Hepatitis A can rarely trigger aplastic anaemia, but not this crisis.
+W: Folate deficiency alone causes megaloblastic change, not red cell aplasia.
 Q: What should be done for siblings with SCD when a child has parvovirus-induced aplastic crisis?
 * Monitor them closely with CBC, reticulocytes and parvovirus PCR or titres
 - Give all siblings IVIG
 - Transfuse all siblings prophylactically
 - Isolate siblings for 6 months
 - No action is needed
-E: Parvovirus can affect several family members, so siblings with SCD need close monitoring.
-W: IVIG is not routine.
-W: Prophylactic transfusion is not done.
-W: Isolation is not needed.
+E: Parvovirus spreads within families, so siblings with SCD need close monitoring with CBC, reticulocytes and parvovirus PCR or titres.
+W: IVIG is not routine for siblings.
+W: Prophylactic transfusion of siblings is not done.
+W: Isolating siblings for 6 months is not needed.
 W: Monitoring is needed.
 Q: When should a patient with SCD and priapism be seen in the emergency department?
 * When an episode lasts more than 2 hours
@@ -670,43 +670,43 @@ Q: When should a patient with SCD and priapism be seen in the emergency departme
 - Only after 24 hours
 - Only if it is the first episode
 - Never; it always resolves at home
-E: ED evaluation is needed after 2 hours; episodes of 4 hours or more risk irreversible ischaemia and need urology.
-W: 12 hours is too late.
-W: 24 hours is too late.
-W: Not only the first episode.
-W: It does not always resolve.
+E: A child with SCD and priapism lasting more than 2 hours should be seen in the emergency department; 4 hours or more risks irreversible damage and needs urology.
+W: 12 hours is far too late.
+W: 24 hours is far too late.
+W: Every prolonged episode needs assessment, not only the first.
+W: It does not always resolve at home.
 Q: What is the procedure of choice for priapism lasting 4 hours or more?
 * Aspiration and irrigation of the corpus cavernosum, with or without dilute adrenaline
 - Immediate exchange transfusion alone
 - Penile shunt surgery first
 - Oral pseudoephedrine only
 - Observation for another 24 hours
-E: Aspiration plus irrigation (with 1:1,000,000 adrenaline, or phenylephrine) is first-line; shunts are reserved for failures.
-W: Exchange alone is not first line.
-W: Shunts are for failures.
-W: Pseudoephedrine alone is insufficient.
-W: Observation risks impotence.
+E: Aspiration and irrigation of the corpus cavernosum, with dilute adrenaline or phenylephrine, is first-line for priapism of 4 hours or more; shunts are kept for failures.
+W: Exchange transfusion alone is not first-line and has risks.
+W: Penile shunts are for when irrigation fails.
+W: Oral pseudoephedrine alone is for prevention, not established priapism.
+W: Waiting another 24 hours risks impotence.
 Q: Which agent can be used at bedtime to prevent recurrent priapism?
 * Pseudoephedrine 30–60 mg orally
 - Sildenafil 100 mg every night as standard
 - Testosterone injections
 - Morphine
 - Desmopressin
-E: Pseudoephedrine at bedtime is used for prevention; leuprolide, HU, PDE5 inhibitors and transfusion are other options.
-W: Sildenafil is not standard.
-W: Testosterone worsens it.
-W: Morphine is not preventive.
-W: DDAVP is for enuresis.
+E: Bedtime oral pseudoephedrine 30–60 mg is used to prevent recurrent priapism; leuprolide, hydroxyurea, PDE5 inhibitors and transfusion are other options.
+W: Nightly sildenafil 100 mg is not standard; low-dose PDE5 regimens are a specialist option.
+W: Testosterone can worsen priapism.
+W: Morphine treats pain but does not prevent priapism.
+W: Desmopressin treats enuresis.
 Q: Why is exchange transfusion used cautiously for acute priapism?
 * It has been associated with acute neurological events
 - It always causes priapism to worsen
 - It is ineffective in all cases
 - It causes splenic sequestration
 - It is contraindicated in males
-E: Exchange for priapism has been linked to neurological events, and its benefit is unproven.
+E: Exchange transfusion for priapism has been linked to acute neurological events (the ASPEN syndrome) and its benefit is unproven, so it is used with caution.
 W: It does not always worsen priapism.
-W: It may help some.
-W: It does not cause sequestration.
+W: It may help some patients.
+W: It does not cause splenic sequestration.
 W: It is not contraindicated in males.
 
 
@@ -716,10 +716,10 @@ Q: How long does red cell production typically stop in a parvovirus aplastic cri
 - About 3 months
 - Permanently
 - About 6 months
-E: With a red cell survival of only ~10–20 days, a 1–2-week arrest causes a profound Hb drop with reticulocytopenia.
-W: 24 hours is too short.
-W: 3 months is too long.
-W: It recovers.
+E: In parvovirus aplastic crisis, red cell production stops for about 7–14 days; with sickle cells surviving only 10–20 days, Hb falls sharply.
+W: 24 hours is too short to cause a crisis.
+W: 3 months is too long; the immune response clears the virus.
+W: It recovers in a healthy host; chronic infection occurs only in the immunocompromised.
 W: 6 months is too long.
 
 @T hm-scd-organ | Sickle cell disease | Chronic organ damage: brain-heart-lung-kidney | easy | Lanzkowsky 7e, Ch 9
@@ -740,63 +740,63 @@ Q: What is the earliest renal manifestation of sickle cell disease?
 - End-stage renal failure
 - Renal medullary carcinoma
 - Hypertension
-E: Sickling obliterates the vasa recta of the medulla, destroying the countercurrent mechanism; this causes polyuria, enuresis and dehydration risk.
-W: Nephrotic syndrome is later.
-W: ESRD is late.
-W: RMC is linked to trait.
-W: Hypertension is uncommon early.
+E: Hyposthenuria is the earliest renal sign of SCD; sickling destroys the vasa recta, causing polyuria, enuresis and risk of dehydration.
+W: Nephrotic syndrome comes later, from glomerular damage.
+W: End-stage renal failure comes late, mainly in adults.
+W: Renal medullary carcinoma is linked to sickle trait.
+W: Hypertension is uncommon early; blood pressure is often low in SCD.
 Q: How is nocturnal enuresis due to hyposthenuria treated in SCD?
 * Behavioural measures plus desmopressin (DDAVP) at bedtime
 - Fluid restriction to 500 mL/day
 - Hydroxyurea dose escalation alone
 - Thiazide diuretics
 - Exchange transfusion
-E: Behaviour modification and bedtime DDAVP are recommended.
-W: Fluid restriction risks sickling.
-W: HU alone is not the treatment.
-W: Thiazides are not used.
-W: Exchange is not used.
+E: Enuresis from hyposthenuria in SCD is treated with behavioural measures plus bedtime desmopressin (DDAVP).
+W: Fluid restriction risks dehydration and sickling.
+W: Hydroxyurea alone does not treat enuresis.
+W: Thiazides are not used for this.
+W: Exchange transfusion is not used for enuresis.
 Q: What is the usual anatomic cause of haematuria in SCD?
 * Renal papillary necrosis
 - Glomerulonephritis
 - Bladder stones
 - Wilms tumour
 - Renal vein thrombosis
-E: Papillary necrosis is the usual lesion; treatment is IV fluids and rest, and renal medullary carcinoma should be considered at the first episode.
-W: GN is less common.
-W: Stones are less common.
-W: Wilms is not the usual cause.
-W: RVT is not the usual cause.
+E: Haematuria in SCD usually comes from renal papillary necrosis; treat with IV fluids and rest, and consider renal medullary carcinoma at the first episode.
+W: Glomerulonephritis is a less common cause.
+W: Bladder stones are a less common cause.
+W: Wilms tumour is not the usual cause; renal medullary carcinoma is the tumour to consider.
+W: Renal vein thrombosis is not the usual cause.
 Q: When is an ACE inhibitor recommended for proteinuria in SCD?
 * When proteinuria persists for more than 4–8 weeks
 - At the first positive dipstick
 - Only after dialysis is started
 - Never; ACE inhibitors are contraindicated in SCD
 - Only if nephrotic-range proteinuria persists for 2 years
-E: Persistent proteinuria reflects intraglomerular hypertension; enalapril is recommended if it persists over 4–8 weeks.
-W: First dipstick is too early.
-W: Dialysis is too late.
-W: ACEi are used.
-W: 2 years is too late.
+E: An ACE inhibitor such as enalapril is recommended when proteinuria persists over 4–8 weeks, as it reflects intraglomerular hypertension.
+W: One positive dipstick is too early; it may be transient.
+W: After dialysis is too late.
+W: ACE inhibitors are used in SCD.
+W: Waiting 2 years for nephrotic-range proteinuria is too late.
 Q: Which tricuspid regurgitant jet velocity suggests possible pulmonary hypertension in SCD?
 * 2.5 m/s or more
 - 1.0 m/s or more
 - 1.5 m/s or more
 - 4.0 m/s or more only
 - 5.0 m/s or more only
-E: TRV of 2.5 m/s or more on echo suggests PHT; right-heart catheterisation is needed for definitive diagnosis.
-W: 1.0 is normal.
-W: 1.5 is normal.
-W: 4.0 is too high a threshold.
-W: 5.0 is too high a threshold.
+E: A tricuspid regurgitant jet velocity of 2.5 m/s or more on echo suggests pulmonary hypertension in SCD; right-heart catheterisation confirms it.
+W: 1.0 m/s is normal.
+W: 1.5 m/s is normal.
+W: 4.0 m/s would miss most cases.
+W: 5.0 m/s would miss most cases.
 Q: Why should sildenafil be avoided for pulmonary hypertension in SCD?
 * It increases vaso-occlusive pain episodes
 - It causes priapism in every patient
 - It worsens haemolysis
 - It raises HbS
 - It causes stroke
-E: Sildenafil treatment of SCD-associated PHT was associated with more VOE.
-W: Not every patient.
+E: Sildenafil for SCD-associated pulmonary hypertension increased vaso-occlusive pain episodes, so it should be avoided.
+W: It can cause priapism, but not in every patient, and that is not the reason given.
 W: It does not worsen haemolysis.
 W: It does not raise HbS.
 W: Stroke is not the reason.
@@ -806,44 +806,44 @@ Q: What proportion of children with SCD have QTc prolongation over 440 ms?
 - About 50–60%
 - About 80%
 - 100%
-E: QTc prolongation occurs in 9–38% of children (mostly SS) and is associated with mortality in adults.
-W: Under 1% underestimates.
-W: 50–60% overestimates.
-W: 80% overestimates.
-W: Not all.
+E: QTc over 440 ms occurs in 9–38% of children with SCD, mostly SS, and is linked to mortality in adults.
+W: Under 1% underestimates it.
+W: 50–60% overestimates it.
+W: 80% overestimates it.
+W: Not every child is affected.
 Q: Which stage of chronic sickle lung disease is the first in which hypoxaemia occurs at steady state?
 * Stage 3
 - Stage 1
 - Stage 2
 - Stage 4 only
 - Stage 0
-E: Stage 3 brings steady-state hypoxaemia with severe reductions in volumes and borderline PHT; stage 4 is severe fibrosis with PHT.
-W: Stage 1 has normal oxygen.
-W: Stage 2 has normal oxygen.
+E: Stage 3 chronic sickle lung disease is the first with hypoxaemia at steady state, with severe volume loss and borderline pulmonary hypertension; stage 4 adds severe fibrosis and pulmonary hypertension.
+W: Stage 1 has normal oxygen levels.
+W: Stage 2 has normal oxygen levels.
 W: Hypoxaemia starts before stage 4.
-W: Stage 0 is not defined.
+W: Stage 0 is not part of the staging.
 Q: Which electrolyte disturbance results from hyporeninaemic hypoaldosteronism in SCD?
 * Impaired potassium excretion (hyperkalaemia)
 - Hypokalaemia
 - Hypercalcaemia
 - Hypermagnesaemia
 - Hypernatraemia
-E: Increased renal prostaglandins cause hyporeninaemic hypoaldosteronism and impaired potassium excretion; sodium loss may cause hyponatraemia.
+E: Raised renal prostaglandins in SCD cause hyporeninaemic hypoaldosteronism, impairing potassium excretion and causing hyperkalaemia.
 W: Potassium rises, not falls.
-W: Calcium is unaffected.
-W: Magnesium is unaffected.
-W: Sodium is unaffected.
+W: Calcium is not affected.
+W: Magnesium is not affected.
+W: Sodium may be lost, giving hyponatraemia, not hypernatraemia.
 Q: What proportion of patients with SCD have left ventricular hypertrophy?
 * About 50%
 - About 5%
 - About 20%
 - About 90%
 - None
-E: Cardiomegaly is found in most patients and LVH in about half, reflecting chronic high-output state.
-W: 5% underestimates.
-W: 20% underestimates.
-W: 90% overestimates.
-W: Some have LVH.
+E: About half of patients with SCD have left ventricular hypertrophy, from the chronic high-output state; most have cardiomegaly.
+W: 5% underestimates it.
+W: 20% underestimates it.
+W: 90% overestimates it; that is closer to the rate of cardiomegaly.
+W: Many do have LVH.
 
 @T hm-scd-organ2 | Sickle cell disease | Chronic organ damage: liver, bone, eye, ENT, skin, growth | easy | Lanzkowsky 7e, Ch 9
 R: Pigment gallstones start as early as 2 years and affect 30% or more by 18 (laparoscopic cholecystectomy if symptomatic). Intrahepatic sickling crisis needs early exchange. SCD is the commonest cause of femoral head AVN in childhood (cumulative about 22%). Proliferative retinopathy with "sea fans" is most common in SC disease; screen the retina yearly from about age 5 (SC) or 8 (SS). Other problems: high-frequency hearing loss, adenotonsillar hypertrophy, malleolar leg ulcers, growth delay (weight more than height), delayed puberty and zinc deficiency.
@@ -867,97 +867,97 @@ Q: What is the most common cause of avascular necrosis of the femoral head in ch
 - Perthes disease
 - Slipped capital femoral epiphysis
 - Gaucher disease
-E: Lanzkowsky states that SCD is the commonest cause of femoral head AVN in childhood, with a cumulative incidence of about 22%.
-W: Steroid AVN is less common overall.
-W: Perthes is idiopathic, not the commonest cause in this sense.
-W: SCFE is different.
-W: Gaucher is rare.
+E: Lanzkowsky states SCD is the commonest cause of femoral head avascular necrosis in childhood, with a cumulative incidence of about 22%.
+W: Steroid-related AVN in ALL is less common overall.
+W: Perthes disease is idiopathic AVN, not the commonest cause in this sense.
+W: Slipped capital femoral epiphysis is a growth plate displacement in adolescents.
+W: Gaucher disease can cause AVN but is rare.
 Q: Which imaging study detects femoral head AVN before deformity is visible on plain radiographs?
 * MRI
 - Ultrasound
 - Plain radiograph with frog-leg view
 - Bone age X-ray
 - CT angiography
-E: MRI shows early AVN before collapse or flattening appears on X-ray.
-W: Ultrasound is insensitive.
-W: Plain films miss early AVN.
-W: Bone age is irrelevant.
-W: CTA is not used.
+E: MRI detects femoral head AVN before collapse or flattening shows on plain radiographs.
+W: Ultrasound cannot see early bone changes.
+W: Plain films, including frog-leg views, miss early AVN.
+W: A bone age film assesses skeletal maturity.
+W: CT angiography is not used for AVN.
 Q: Which therapy has NOT been shown to delay progression of AVN in SCD?
 * Transfusion therapy and hydroxyurea
 - Core decompression in early-stage disease
 - Physiotherapy
 - Total hip replacement for end-stage disease
 - Limitation of weight-bearing during painful episodes
-E: Transfusion and HU do not appear to slow AVN; physiotherapy and early core decompression may help.
-W: Core decompression may help early.
+E: Transfusion and hydroxyurea do not appear to slow AVN progression; physiotherapy and early core decompression may help.
+W: Core decompression may help early disease.
 W: Physiotherapy helps.
-W: Hip replacement treats end-stage.
-W: Limiting weight-bearing is advised.
+W: Hip replacement treats end-stage disease.
+W: Limiting weight-bearing during painful episodes is advised.
 Q: Which SCD genotype has the highest frequency of proliferative retinopathy?
 * SC disease
 - SS
 - S-beta0 thalassaemia
 - Sickle trait
 - S/HPFH
-E: Sickle retinopathy is common in all SCD but is most common in SC disease.
-W: SS has less retinopathy.
-W: S-β0 has less.
-W: Trait has little.
-W: S/HPFH has little.
+E: Proliferative retinopathy is most frequent in SC disease, probably because of higher Hb and viscosity.
+W: SS has less proliferative retinopathy than SC.
+W: S-β0 thalassaemia has less.
+W: Sickle trait rarely causes retinopathy.
+W: S/HPFH rarely causes retinopathy.
 Q: What are "sea fans" in sickle retinopathy?
 * Clusters of neovascular tissue growing into the vitreous
 - Pigmented streaks in Bruch membrane
 - Comma-shaped conjunctival vessels
 - Cotton-wool spots from hypertension
 - Blood in the anterior chamber
-E: Proliferative retinopathy forms sea-fan neovascular fronds that bleed into the vitreous and can cause retinal detachment.
-W: Angioid streaks are Bruch membrane.
-W: Comma vessels are conjunctival sickling.
-W: Cotton-wool spots are ischaemic.
-W: Hyphaema is anterior chamber blood.
+E: Sea fans are clusters of new vessels growing into the vitreous in proliferative sickle retinopathy; they can bleed and cause retinal detachment.
+W: Pigmented streaks in Bruch membrane are angioid streaks.
+W: Comma-shaped conjunctival vessels are the conjunctival sickling sign.
+W: Cotton-wool spots are retinal ischaemia, as in hypertension.
+W: Blood in the anterior chamber is hyphaema.
 Q: By what age are gallstones present in at least 30% of patients with SCD?
 * 18 years
 - 2 years
 - 5 years
 - 30 years
 - 50 years
-E: Pigment stones can appear as early as 2 years and affect at least 30% by age 18.
-W: 2 years is too young.
-W: 5 years is too young.
-W: 30 years is later.
-W: 50 years is later.
+E: Pigment gallstones can appear as early as 2 years and affect at least 30% of patients with SCD by age 18.
+W: 2 years is the earliest age stones appear.
+W: 5 years is too young for 30%.
+W: 30 years is later than when 30% is reached.
+W: 50 years is far later.
 Q: What is the treatment of intrahepatic sickle crisis with massive hyperbilirubinaemia?
 * Early exchange transfusion
 - Urgent cholecystectomy
 - Phototherapy
 - High-dose corticosteroids
 - Observation only
-E: Intrahepatic sickling can progress to multiorgan failure; early exchange transfusion is indicated.
-W: Cholecystectomy does not treat it.
-W: Phototherapy is for neonates.
+E: Intrahepatic sickle crisis with massive hyperbilirubinaemia can progress to multiorgan failure, so early exchange transfusion is indicated.
+W: Cholecystectomy treats gallstones, not intrahepatic sickling.
+W: Phototherapy treats neonatal unconjugated jaundice.
 W: Steroids are not used.
-W: Observation is unsafe.
+W: Watching alone is unsafe.
 Q: Where do leg ulcers typically occur in SCD?
 * Over the medial or lateral malleoli
 - On the dorsum of the foot
 - On the anterior thigh
 - On the sole of the foot
 - Behind the knee
-E: Ulcers occur over the malleoli, mostly in SS and rarely before age 10.
-W: Dorsum is not typical.
-W: Thigh is not typical.
-W: Sole is not typical.
-W: Popliteal fossa is not typical.
+E: Sickle leg ulcers occur over the medial or lateral malleoli, mostly in SS and rarely before age 10.
+W: The dorsum of the foot is not typical.
+W: The anterior thigh is not typical.
+W: The sole is not typical; plantar ulcers suggest neuropathy.
+W: The popliteal fossa is not typical.
 Q: Which oral supplement is part of the treatment of sickle leg ulcers?
 * Zinc sulfate
 - Iron sulfate
 - Folic acid alone
 - Vitamin A
 - Magnesium
-E: Rest, elevation, protection, debridement, stockings and oral zinc sulfate are recommended; persistent ulcers may need 3–6 months of transfusion.
-W: Iron is not used.
-W: Folic acid alone is insufficient.
+E: Oral zinc sulfate is part of leg ulcer treatment with rest, elevation, protection, debridement and stockings; persistent ulcers may need 3–6 months of transfusion.
+W: Iron sulfate is not used and may add to iron overload.
+W: Folic acid alone does not heal ulcers.
 W: Vitamin A is not used.
 W: Magnesium is not used.
 Q: Why does adenotonsillar hypertrophy matter in SCD?
@@ -966,33 +966,33 @@ Q: Why does adenotonsillar hypertrophy matter in SCD?
 - It prevents pneumococcal infection
 - It is a sign of lymphoma in all cases
 - It causes hearing loss only
-E: Hypertrophy (thought to compensate for loss of splenic lymphoid tissue) begins from 18 months and can cause obstructive sleep hypoxaemia.
-W: It does not cause sequestration.
-W: It does not prevent infection.
-W: It is not lymphoma.
-W: Hearing loss is not the concern.
+E: Adenotonsillar hypertrophy, which may compensate for lost splenic lymphoid tissue, starts from 18 months and can cause nocturnal hypoxaemia and sickling, so a sleep study and early surgery may be needed.
+W: It does not cause splenic sequestration.
+W: It does not prevent pneumococcal infection.
+W: It is not usually lymphoma.
+W: The concern is sleep hypoxaemia, not hearing.
 Q: How does growth in SCD typically compare with controls by the end of adolescence?
 * Height catches up but weight does not
 - Weight catches up but height does not
 - Neither height nor weight catches up
 - Both exceed controls
 - Growth is normal at all ages
-E: Height and weight are delayed by 2–6 years (weight more so); by late adolescence height catches up but weight does not, reflecting high caloric needs.
-W: Height catches up; weight lags.
-W: Height catches up.
-W: They do not exceed.
-W: Growth is delayed.
+E: In SCD, height and weight lag by 2–6 years; by late adolescence height catches up but weight does not, reflecting high calorie needs.
+W: It is height, not weight, that catches up.
+W: Height does catch up.
+W: Neither exceeds controls.
+W: Growth is delayed in childhood.
 Q: Which skeletal radiographic sign is described in SCD?
 * Fish-mouth vertebrae
 - Erlenmeyer flask deformity of the femur as the main sign
 - Rugger-jersey spine
 - Bamboo spine
 - Codman triangle
-E: Marrow expansion and infarcts produce hair-on-end skull and fish-mouth vertebrae.
-W: Erlenmeyer flask is Gaucher/thalassaemia.
-W: Rugger-jersey is renal osteodystrophy.
-W: Bamboo spine is AS.
-W: Codman triangle is osteosarcoma.
+E: SCD causes fish-mouth vertebrae from central endplate infarcts, and a hair-on-end skull from marrow expansion.
+W: An Erlenmeyer flask femur is typical of Gaucher disease and thalassaemia.
+W: A rugger-jersey spine is renal osteodystrophy.
+W: A bamboo spine is ankylosing spondylitis.
+W: A Codman triangle is periosteal lifting in osteosarcoma.
 
 
 Q: How can avascular necrosis of the femoral head be detected before deformity is visible on plain X-ray?
@@ -1001,10 +1001,10 @@ Q: How can avascular necrosis of the femoral head be detected before deformity i
 - DEXA scan
 - Bone scan is never useful
 - Plain radiograph only
-E: MRI shows early AVN. Hip examination should start in childhood.
-W: Ultrasound is insensitive.
-W: DEXA measures density.
-W: Bone scan can help.
+E: MRI detects femoral head AVN before deformity appears on X-ray; hip examination should start in childhood.
+W: Ultrasound cannot see early bone changes.
+W: DEXA measures bone density, not AVN.
+W: A bone scan can help in some cases.
 W: Plain films miss early AVN.
 
 @T hm-scd-infection | Sickle cell disease | Hyposplenism, penicillin, vaccines and fever | easy | Lanzkowsky 7e, Ch 9
@@ -1027,121 +1027,121 @@ Q: How much more likely are children with functional hyposplenism from SCD to de
 - 10 times
 - 30 times
 - 10,000 times
-E: Functional asplenia raises the risk of overwhelming encapsulated infection 300–600-fold, with the greatest risk of death in the first 5 years.
-W: 2–3 underestimates.
-W: 10 underestimates.
-W: 30 underestimates.
-W: 10,000 overestimates.
+E: Functional hyposplenism in SCD raises the risk of pneumococcal or Haemophilus sepsis and meningitis 300–600-fold, with the highest risk of death in the first 5 years.
+W: 2–3 times greatly underestimates it.
+W: 10 times underestimates it.
+W: 30 times underestimates it.
+W: 10,000 times overestimates it.
 Q: When should penicillin prophylaxis be started in a child with SCD-SS?
 * By 3–4 months of age
 - At birth
 - At 2 years, after the PPV23 dose
 - At 5 years
 - Only after the first episode of sepsis
-E: Oral penicillin should start by 3–4 months of age and continue at least until age 5.
-W: At birth is earlier than standard.
-W: 2 years is too late.
-W: 5 years is too late.
-W: Waiting for sepsis is too late.
+E: Penicillin prophylaxis in SCD-SS starts by 3–4 months of age and continues at least to age 5.
+W: Starting at birth is earlier than the standard.
+W: 2 years is too late; risk is highest in infancy.
+W: 5 years is when it may be stopped, not started.
+W: Waiting for sepsis can be fatal.
 Q: What is the penicillin prophylaxis dose for a 4-year-old with SCD?
 * 250 mg twice daily
 - 62.5 mg twice daily
 - 125 mg twice daily
 - 500 mg three times daily
 - 1 g once weekly
-E: The dose is 125 mg twice daily under 3 years and 250 mg twice daily from 3 years.
-W: 62.5 is not a dose.
-W: 125 is for under 3 years.
-W: 500 TDS is treatment-level.
-W: Weekly is not used.
+E: Penicillin prophylaxis is 125 mg twice daily under 3 years and 250 mg twice daily from 3 years, so a 4-year-old takes 250 mg twice daily.
+W: 62.5 mg twice daily is not a standard dose.
+W: 125 mg twice daily is the dose under 3 years.
+W: 500 mg three times daily is a treatment dose.
+W: A weekly dose is not used; monthly benzathine injections are an alternative.
 Q: What is the alternative prophylaxis for a child with SCD and penicillin allergy?
 * Erythromycin ethylsuccinate 10 mg/kg twice daily
 - Ciprofloxacin
 - Co-trimoxazole
 - Doxycycline
 - No prophylaxis
-E: Erythromycin 10 mg/kg twice daily is recommended for penicillin-allergic patients.
-W: Ciprofloxacin is not used.
-W: Co-trimoxazole is not standard.
-W: Doxycycline is not used in children.
-W: Prophylaxis is still needed.
+E: Erythromycin ethylsuccinate 10 mg/kg twice daily is the recommended prophylaxis for children with SCD who are allergic to penicillin.
+W: Ciprofloxacin is a fluoroquinolone with weak pneumococcal cover, and it is not used for prophylaxis in SCD.
+W: Co-trimoxazole is used as Pneumocystis prophylaxis during leukaemia therapy, not for pneumococcal prophylaxis in SCD.
+W: Doxycycline stains developing teeth in children under 8 and is not used.
+W: Prophylaxis is still needed because the risk of pneumococcal sepsis is the same.
 Q: When is the 23-valent pneumococcal polysaccharide vaccine given in SCD?
 * At 2 years with a booster 5 years later
 - At birth
 - At 2 months with the primary series
 - Only in adulthood
 - Never; only PCV13 is used
-E: PPV23 is given at 2 years with a booster 5 years later, in addition to routine PCV13.
-W: At birth is too early.
-W: 2 months is PCV.
-W: Adulthood is too late.
-W: PPV23 is used.
+E: In SCD, PPV23 is given at 2 years with a booster 5 years later, on top of the routine PCV13 series.
+W: Polysaccharide vaccines do not work under 2 years; at birth only BCG and hepatitis B are given.
+W: 2 months is when the conjugate vaccine (PCV13) series starts.
+W: Waiting until adulthood leaves the years of highest risk uncovered.
+W: PPV23 is used, because it covers serotypes that PCV13 misses.
 Q: Which finding indicates functional hyposplenism?
 * Pitted red cell count over 3.5%
 - Spherocytes on the smear
 - Thrombocytopenia
 - Leukopenia
 - Raised HbF
-E: Howell–Jolly bodies, a pitted RBC count over 3.5% and absent sulfur colloid uptake show hyposplenism.
-W: Spherocytes suggest HS.
-W: Thrombocytopenia is not.
-W: Leukopenia is not.
-W: HbF is not.
+E: Functional hyposplenism shows as Howell–Jolly bodies, a pitted red cell count over 3.5% and absent splenic uptake on a sulfur colloid scan.
+W: Spherocytes point to hereditary spherocytosis or immune haemolysis.
+W: Thrombocytopenia is not a sign; loss of splenic pooling tends to raise the platelet count.
+W: Leukopenia is not a sign; hyposplenism tends to raise the white count.
+W: Raised HbF reflects genetic modifiers or hydroxyurea, not splenic function.
 Q: A 3-year-old with SCD has a temperature of 39°C, looks well and has a WBC of 14,000/µL. After blood culture, what is the antibiotic of choice?
 * IV ceftriaxone (or another broad-spectrum agent covering encapsulated organisms)
 - Oral amoxicillin and review in 3 days
 - No antibiotic until culture is positive
 - IV vancomycin alone
 - Oral azithromycin alone
-E: Prompt broad-spectrum IV cover of encapsulated organisms (ampicillin or a third-generation cephalosporin) is required.
-W: Oral amoxicillin is inadequate.
-W: Waiting is unsafe.
-W: Vancomycin alone is inadequate.
-W: Azithromycin is inadequate.
+E: A febrile child with SCD needs prompt IV antibiotics covering encapsulated organisms, such as ceftriaxone, after a blood culture.
+W: Oral amoxicillin does not give reliable cover for bacteraemia in a hyposplenic child.
+W: Waiting for the culture risks death from pneumococcal sepsis within hours.
+W: Vancomycin is added for suspected meningitis or resistant pneumococcus, but alone it misses Haemophilus and gram-negative organisms.
+W: Azithromycin is added for atypical organisms in acute chest syndrome; alone it does not cover sepsis.
 Q: Which feature mandates admission for a febrile child with SCD regardless of age?
 * WBC over 30,000/µL
 - Temperature of 38.2°C
 - Mild cough without hypoxaemia
 - Age over 12 months
 - Previous fever 1 year ago
-E: Ill appearance, ACS, meningism, enlarging spleen, WBC over 30,000 and falling counts or low retics are high-risk features.
-W: 38.2 is not high-risk.
-W: Mild cough is not.
-W: Over 12 months is lower risk.
-W: Past fever is irrelevant.
+E: A WBC over 30,000/µL is a high-risk feature that requires admission, as do ill appearance, ACS, meningism, an enlarging spleen, and falling counts or low reticulocytes.
+W: 38.2°C triggers assessment and antibiotics, not admission by itself.
+W: A mild cough with normal oxygen needs watching for ACS but is not a high-risk feature.
+W: Being over 12 months makes a child lower risk and possibly eligible for outpatient care.
+W: A fever a year ago has no bearing on this episode.
 Q: Under which conditions can a febrile child with SCD be considered for discharge after ceftriaxone?
 * Over 12 months, no high-risk features, reliable contact and follow-up, and blood culture monitoring available
 - Any child under 6 months
 - Any child with ACS
 - Any child with an enlarging spleen
 - Any child whose fever settles within 1 hour
-E: A lower-risk subset over 12 months may be discharged after 4–18 hours of observation if follow-up is assured.
-W: Under 6 months needs admission.
-W: ACS needs admission.
-W: Enlarging spleen needs admission.
-W: Settling fever is not enough.
+E: A child over 12 months with no high-risk features, reliable contact and follow-up, and blood culture monitoring can be discharged after ceftriaxone and observation.
+W: Infants under 6 months have the highest sepsis risk and are admitted.
+W: ACS needs admission for oxygen, antibiotics and possible transfusion.
+W: An enlarging spleen may be early sequestration and needs admission.
+W: A fever falling with antipyretics does not exclude bacteraemia.
 Q: What is the median age of death in SCD cited by Lanzkowsky?
 * About 43 years
 - About 10 years
 - About 20 years
 - About 60 years
 - About 75 years
-E: Median age at death is about 43 years, with high mortality during adolescence and transition to adult care.
-W: 10 underestimates.
-W: 20 underestimates.
-W: 60 overestimates.
-W: 75 overestimates.
+E: Lanzkowsky cites a median age at death of about 43 years in SCD, with high mortality in adolescence and transition to adult care.
+W: About 10 years reflects the era before newborn screening and penicillin prophylaxis.
+W: About 20 years underestimates current survival.
+W: About 60 years is well beyond the cited median.
+W: About 75 years is close to general population life expectancy.
 Q: When do fever instructions tell families to call their physician?
 * A single temperature over 38.5°C or three readings between 38 and 38.4°C
 - Only if temperature exceeds 40°C
 - Only if fever lasts more than 3 days
 - Only if there is a rash
 - Only if the child stops eating
-E: Families should call immediately for a single temperature over 38.5°C or three elevations between 38 and 38.4°C.
-W: 40°C is too high.
-W: 3 days is too long.
-W: Rash is not required.
-W: Poor eating is not required.
+E: Families should call at once for a single temperature over 38.5°C or three readings between 38 and 38.4°C.
+W: Waiting for 40°C delays treatment of sepsis.
+W: Waiting 3 days delays treatment; sepsis can kill within hours.
+W: A rash is not needed; most bacteraemic children have none.
+W: Poor eating is not needed; fever alone is enough.
 
 
 Q: Why do many centres admit all febrile children with SCD under 5 years?
@@ -1150,11 +1150,11 @@ Q: Why do many centres admit all febrile children with SCD under 5 years?
 - Blood cultures take longer at this age
 - Ceftriaxone is contraindicated in young children
 - Sickle cell children cannot take paracetamol
-E: Functional asplenia makes young children most vulnerable. Routine vaccines, including Hib and hepatitis B, plus penicillin prophylaxis are essential.
-W: They can take oral antibiotics.
-W: Cultures take the same time.
-W: Ceftriaxone is allowed.
-W: Paracetamol is allowed.
+E: Children under 5 with SCD have the highest risk of invasive pneumococcal sepsis because of functional asplenia, so many centres admit them all when febrile.
+W: They can take oral antibiotics; the issue is the sepsis risk.
+W: Blood cultures take the same time at any age.
+W: Ceftriaxone is safe in children; it is avoided only in neonates with jaundice or IV calcium.
+W: Paracetamol is safe in SCD.
 
 @T hm-scd-transfusion | Sickle cell disease | Transfusion in SCD: indications and alloimmunisation | easy | Lanzkowsky 7e, Ch 9
 R: Episodic transfusion is used for stroke, aplastic crisis, splenic sequestration, ACS, pre-operatively for moderate–high-risk surgery under general anaesthesia, multiorgan failure and retinal artery occlusion. Chronic transfusion is used for stroke, abnormal TCD, silent infarcts, recurrent ACS, pulmonary hypertension and recurrent severe pain. Alloimmunisation affects about 18% (mainly Kell, E, C), so phenotype at diagnosis and give Rh- and Kell-matched, leukoreduced, sickle-negative blood. Exchange transfusion limits iron loading.
@@ -1170,66 +1170,66 @@ Q: What is the overall alloimmunisation rate in transfused patients with SCD cit
 - About 5%
 - About 50%
 - About 80%
-E: Alloimmunisation is about 17.6%, most often against Kell, E and C antigens.
-W: 1% underestimates.
-W: 5% underestimates.
-W: 50% overestimates.
-W: 80% overestimates.
+E: Lanzkowsky cites an alloimmunisation rate of about 17.6% in transfused patients with SCD, most often against Kell, E and C.
+W: 1% is lower than in the general transfused population.
+W: About 5% is nearer the rate in the general transfused population.
+W: 50% overestimates it.
+W: 80% overestimates it.
 Q: Which red cell antigen is the most common target of alloantibodies in SCD?
 * Kell
 - Duffy a
 - Kidd a
 - Lewis a
 - M
-E: Kell (26%), E (24%) and C (16%) antibodies account for most.
-W: Duffy is less common.
-W: Kidd is less common.
-W: Lewis is clinically minor.
-W: M is minor.
+E: Kell is the commonest alloantibody target in SCD (about 26%), followed by E (24%) and C (16%).
+W: Anti-Duffy antibodies cause delayed haemolytic reactions but are less common.
+W: Anti-Kidd antibodies are known for fading and then causing delayed haemolytic reactions, but are less common.
+W: Lewis antigens are absorbed from plasma, and anti-Lewis antibodies are mostly cold IgM of little significance.
+W: Anti-M antibodies are usually naturally occurring cold antibodies and rarely significant.
 Q: Why is sickle-negative blood used for chronic transfusion?
 * To allow accurate monitoring of the HbS percentage
 - To prevent alloimmunisation
 - To prevent iron overload
 - To reduce viral transmission
 - Because sickle-trait blood cannot be leukoreduced
-E: Donor trait cells would confound HbS measurements, which guide transfusion targets.
-W: Antigen matching prevents alloimmunisation.
-W: Exchange limits iron.
-W: Screening reduces infection.
-W: Trait blood can be leukoreduced.
+E: Sickle-negative blood is used so that the HbS percentage can be measured accurately, as it guides transfusion targets.
+W: Alloimmunisation is reduced by matching for Rh and Kell.
+W: Iron overload is limited by exchange transfusion and chelation.
+W: Viral transmission is reduced by donor screening.
+W: Sickle-trait blood can be leukoreduced, though filters can clog.
 Q: Which method of chronic transfusion limits iron loading in SCD?
 * Exchange transfusion
 - Simple transfusion every 2 weeks
 - Whole blood transfusion
 - Washed red cell transfusion
 - Irradiated red cells
-E: Exchange (red cell apheresis) removes sickle cells while adding donor cells, limiting net iron accumulation.
-W: Simple transfusion loads iron.
-W: Whole blood is not used.
-W: Washing does not limit iron.
-W: Irradiation does not limit iron.
+E: Exchange transfusion (red cell apheresis) removes sickle cells as donor cells are added, so it limits net iron loading.
+W: Simple transfusion adds iron with every unit.
+W: Whole blood is used for neonatal exchange and massive bleeding.
+W: Washing removes plasma proteins to prevent allergic reactions, not iron.
+W: Irradiation prevents transfusion-associated GVHD, not iron loading.
 Q: Which is an indication for CHRONIC (not episodic) transfusion in SCD?
 * Abnormal transcranial Doppler
 - Transient aplastic crisis
 - Single episode of splenic sequestration
 - Retinal artery occlusion
 - Multiorgan failure
-E: Chronic transfusion is used for stroke, abnormal TCD, silent infarcts, recurrent ACS, PHT and recurrent severe pain.
-W: TAC is episodic.
-W: Single sequestration is episodic.
-W: Retinal occlusion is acute.
-W: MOF is acute.
+E: An abnormal TCD is an indication for chronic transfusion, as are stroke, silent infarcts, recurrent ACS, pulmonary hypertension and recurrent severe pain.
+W: Transient aplastic crisis needs a one-off transfusion.
+W: A single sequestration episode needs an acute transfusion.
+W: Retinal artery occlusion needs urgent exchange.
+W: Multiorgan failure needs urgent exchange.
 Q: What red cell matching is recommended for patients with SCD at minimum?
 * Phenotypic matching for Rh (C, E) and Kell antigens
 - ABO matching only
 - Full HLA matching
 - Matching for Lewis antigens only
 - No matching beyond ABO and D
-E: Phenotype at diagnosis and match at least for Rh and Kell; Rh variant alleles still cause some alloimmunisation.
-W: ABO only is inadequate.
-W: HLA is not needed.
-W: Lewis is not important.
-W: More than ABO/D is needed.
+E: Patients with SCD should be phenotyped at diagnosis and given blood matched at least for Rh (C, E) and Kell.
+W: ABO alone leaves Rh and Kell mismatches that cause most antibodies.
+W: HLA matching is used for platelets in refractory patients.
+W: Lewis matching is not needed; anti-Lewis antibodies are rarely significant.
+W: ABO and D matching is standard for most patients but not enough in SCD.
 
 @T hm-scd-dmt | Sickle cell disease | Hydroxyurea, L-glutamine, voxelotor and crizanlizumab | easy | Lanzkowsky 7e, Ch 9
 R: HbF of 20% or more lessens SCD severity. Hydroxyurea (the only approved HbF inducer) raises HbF, hydrates red cells, lowers adhesion and counts, and raises NO. It reduces pain, dactylitis, ACS and mortality, including in infants 9–18 months (BABY HUG). Offer it from 9 months to all SS and S-beta0 children. Start 15–20 mg/kg/day, raise by 5 mg/kg every 8 weeks to a maximum of 35 mg/kg/day or toxicity. L-glutamine (5 years and older) cut pain episodes by 25%; voxelotor (12 years and older) raised Hb.
@@ -1249,41 +1249,41 @@ Q: What is the starting dose of hydroxyurea in SCD?
 - 5 mg/kg/day
 - 35 mg/kg/day
 - 50 mg/kg/day
-E: HU starts at 15–20 mg/kg/day and increases by 5 mg/kg/day every 8 weeks up to 35 mg/kg/day.
-W: 1–2 is too low.
-W: 5 is too low.
-W: 35 is the maximum.
-W: 50 is excessive.
+E: Hydroxyurea starts at 15–20 mg/kg/day and rises by 5 mg/kg/day every 8 weeks to a maximum of 35 mg/kg/day.
+W: 1–2 mg/kg/day is far below an effective dose.
+W: 5 mg/kg/day is the size of each step up, not the starting dose.
+W: 35 mg/kg/day is the maximum.
+W: 50 mg/kg/day exceeds the maximum.
 Q: What is the maximum hydroxyurea dose in Lanzkowsky's escalation scheme?
 * 35 mg/kg/day
 - 20 mg/kg/day
 - 25 mg/kg/day
 - 50 mg/kg/day
 - 60 mg/kg/day
-E: Escalate to 35 mg/kg/day, a good response, or toxicity, whichever comes first.
-W: 20 is the start range.
-W: 25 is not the cap.
-W: 50 is excessive.
-W: 60 is excessive.
+E: Hydroxyurea is escalated to 35 mg/kg/day, a good response or toxicity, whichever comes first.
+W: 20 mg/kg/day is in the starting range.
+W: 25 mg/kg/day is an escalation step.
+W: 50 mg/kg/day exceeds the maximum.
+W: 60 mg/kg/day exceeds the maximum.
 Q: Which value indicates hydroxyurea toxicity requiring dose adjustment?
 * Absolute neutrophil count under 1000/µL
 - ANC under 3000/µL
 - Platelets under 150,000/µL
 - Hb rise of 2 g/dL
 - MCV over 100 fL
-E: Toxicity: ANC under 1000, platelets under 80,000, Hb drop of 2 g/dL or absolute retics under 80,000.
-W: 3000 is acceptable.
-W: 150,000 is acceptable (threshold is lower).
-W: Hb rise is a response.
-W: Macrocytosis is a response.
+E: Hydroxyurea toxicity is an ANC under 1000/µL, platelets under 80,000/µL, a fall in Hb of 2 g/dL, or absolute reticulocytes under 80,000/µL.
+W: An ANC of 3000/µL is normal.
+W: 150,000/µL is the lower limit of normal; the toxicity threshold is 80,000/µL.
+W: A rise in Hb is a response.
+W: Macrocytosis is an expected response.
 Q: From what age should hydroxyurea be offered to children with SCD-SS?
 * 9 months
 - 2 years
 - 5 years
 - 12 years
 - 18 years
-E: Although FDA approval is from 2 years, treatment should be offered to all SS and S-beta0 children from 9 months.
-W: 2 years is too late.
+E: Hydroxyurea should be offered to all children with SS and S-β0 thalassaemia from 9 months.
+W: 2 years is the age in the FDA approval, but treatment is offered earlier.
 W: 5 years is too late.
 W: 12 years is too late.
 W: 18 years is too late.
@@ -1293,20 +1293,20 @@ Q: What did the trial of hydroxyurea in infants 9–18 months show?
 - Prevention of glomerular hyperfiltration
 - Increased infections
 - No benefit at all
-E: Early HU reduced dactylitis, pain and ACS but did not prevent splenic dysfunction or hyperfiltration.
-W: Splenic function was not preserved.
-W: Hyperfiltration was not prevented.
+E: In the BABY HUG trial, hydroxyurea from 9–18 months reduced dactylitis, pain and ACS, but did not preserve splenic function or prevent hyperfiltration.
+W: Splenic function was a primary endpoint that was not met.
+W: Renal hyperfiltration was a primary endpoint that was not met.
 W: Infections did not increase.
-W: There was benefit.
+W: There was clinical benefit.
 Q: Which laboratory change indicates a response to hydroxyurea?
 * Rise in HbF (typically 10–20%), Hb and MCV
 - Fall in MCV
 - Rise in reticulocyte count above 30%
 - Rise in WBC
 - Fall in HbF
-E: HU increases HbF, Hb (by 1–2 g/dL) and MCV, and lowers WBC, retics and platelets.
+E: Hydroxyurea raises HbF (typically to 10–20%), Hb and MCV, and lowers the WBC, reticulocytes and platelets.
 W: MCV rises.
-W: Retics fall.
+W: Reticulocytes fall as haemolysis decreases.
 W: WBC falls.
 W: HbF rises.
 Q: Which of the following is NOT an effect of hydroxyurea in SCD?
@@ -1315,66 +1315,66 @@ Q: Which of the following is NOT an effect of hydroxyurea in SCD?
 - Increased red cell hydration
 - Increased nitric oxide production
 - Lower white cell count
-E: HU decreases adhesion molecule expression; the other effects are all beneficial actions of HU.
-W: HbF increase is an effect.
-W: Hydration is an effect.
-W: NO is an effect.
-W: Lower WBC is an effect.
+E: Hydroxyurea reduces red cell adhesion molecule expression; the other options are all real effects.
+W: Raising HbF is its main effect.
+W: Improving red cell hydration is an effect.
+W: Releasing nitric oxide is an effect.
+W: Lowering the WBC is an effect.
 Q: What is the mechanism of voxelotor?
 * Direct inhibition of HbS polymerisation
 - P-selectin blockade
 - BCL11A knockdown
 - Antioxidant via glutamine
 - Iron chelation
-E: Voxelotor binds Hb and prevents HbS polymerisation; it raised Hb without proven VOE reduction (and was later withdrawn in 2024).
-W: P-selectin is crizanlizumab.
-W: BCL11A is gene editing.
-W: Glutamine is antioxidant.
-W: Chelation is not voxelotor.
+E: Voxelotor binds haemoglobin and directly inhibits HbS polymerisation; it raised Hb without proven reduction in pain crises and was withdrawn in 2024.
+W: P-selectin blockade is how crizanlizumab works.
+W: BCL11A knockdown is a gene therapy approach.
+W: Antioxidant effect via glutamine is how L-glutamine works.
+W: Iron chelation is done with deferasirox or deferoxamine.
 Q: In the phase 3 trial of L-glutamine, what was the reduction in pain episodes?
 * About 25%
 - About 5%
 - About 50%
 - About 75%
 - About 90%
-E: L-glutamine reduced pain episodes by 25% and ED visits/hospitalisations by 33% over 48 weeks.
-W: 5% underestimates.
-W: 50% overestimates.
-W: 75% overestimates.
-W: 90% overestimates.
+E: In the phase 3 trial, L-glutamine reduced pain episodes by about 25% and hospitalisations by 33% over 48 weeks.
+W: 5% underestimates it.
+W: 50% overestimates it.
+W: 75% overestimates it.
+W: 90% overestimates it.
 Q: From what age is L-glutamine approved for SCD?
 * 5 years
 - 6 months
 - 2 years
 - 12 years
 - 16 years
-E: L-glutamine was approved in 2017 for adults and children 5 years and older.
+E: L-glutamine was approved in 2017 for patients 5 years and older.
 W: 6 months is too young.
 W: 2 years is too young.
-W: 12 is too old.
-W: 16 is too old.
+W: 12 years is older than the approved age.
+W: 16 years is older than the approved age.
 Q: Which counselling point is essential when starting hydroxyurea in an adolescent?
 * Avoid pregnancy; discuss contraception because of teratogenic risk
 - It must be stopped during every febrile illness permanently
 - It causes iron overload
 - It requires weekly bone marrow examinations
 - It is curative after 1 year
-E: HU is potentially teratogenic and can reduce sperm count and motility.
-W: It is not stopped permanently with fevers.
-W: It does not cause iron overload.
-W: Marrow exams are not needed.
-W: It is not curative.
+E: Hydroxyurea is potentially teratogenic and can reduce sperm count, so adolescents need counselling on contraception.
+W: Doses are held for low counts, not stopped permanently for fevers.
+W: It does not cause iron overload; it may reduce transfusion needs.
+W: Monitoring uses blood counts, not marrow examinations.
+W: It is not curative; benefit is lost when it stops.
 Q: At what HbF level is clinical severity of SCD clearly reduced?
 * Sustained HbF of 20% or more
 - HbF of 1%
 - HbF of 5%
 - HbF of 50% only
 - HbF has no effect
-E: Sustained HbF of 20% or more is associated with reduced severity because HbF interferes with polymerisation.
-W: 1% is too low.
-W: 5% is too low.
+E: A sustained HbF of 20% or more clearly reduces SCD severity, because HbF interferes with HbS polymerisation.
+W: 1% is about the normal adult level.
+W: 5% is too low to change severity.
 W: 50% is not required.
-W: HbF matters.
+W: HbF has a major effect.
 
 @T hm-scd-cure | Sickle cell disease | HSCT and gene therapy for SCD | easy | Lanzkowsky 7e, Ch 9
 R: HSCT is the only established cure; results are best with an HLA-identical sibling (only about 15% have one), with survival over 90% and over 85% surviving disease-free. Indications include stroke or CNS event over 24 hours, cognitive impairment with abnormal MRI, recurrent ACS, recurrent severe VOE, recurrent priapism, nephropathy, bilateral proliferative retinopathy, multiple-joint AVN and alloimmunisation. Gene therapy uses autologous CD34+ cells modified by gene addition (anti-sickling beta T87Q) or by editing the BCL11A erythroid enhancer to raise HbF.
@@ -1392,88 +1392,88 @@ Q: What is the only established curative therapy for SCD described by Lanzkowsky
 - Chronic transfusion
 - Splenectomy
 - L-glutamine
-E: HSCT (including cord blood) is the only established cure; gene therapies were investigational at the time of writing.
-W: HU is not curative.
-W: Transfusion is not curative.
-W: Splenectomy is not curative.
-W: Glutamine is not curative.
+E: Haematopoietic stem cell transplantation, including cord blood, is the only established cure for SCD described by Lanzkowsky.
+W: Hydroxyurea reduces complications but does not cure.
+W: Chronic transfusion prevents complications but does not cure.
+W: Splenectomy treats recurrent sequestration only.
+W: L-glutamine reduces pain episodes but does not cure.
 Q: About what proportion of patients with SCD have an HLA-identical sibling donor?
 * About 15%
 - About 1%
 - About 50%
 - About 75%
 - About 95%
-E: Only about 15% have a matched sibling, which is why alternative donors and gene therapy are being studied.
-W: 1% underestimates.
-W: 50% overestimates.
-W: 75% overestimates.
-W: 95% overestimates.
+E: Only about 15% of patients with SCD have an HLA-identical sibling donor.
+W: 1% underestimates it.
+W: 50% overestimates it.
+W: 75% overestimates it.
+W: 95% overestimates it.
 Q: What disease-free survival is achieved after HLA-matched sibling HSCT for SCD?
 * Over 85%
 - About 20%
 - About 40%
 - About 60%
 - 100%
-E: Survival is over 90% and over 85% survive free of SCD.
-W: 20% underestimates.
-W: 40% underestimates.
-W: 60% underestimates.
-W: Not 100%.
+E: After matched sibling HSCT for SCD, survival is over 90% and disease-free survival over 85%.
+W: 20% underestimates it.
+W: 40% underestimates it.
+W: 60% underestimates it.
+W: 100% ignores graft failure and transplant deaths.
 Q: Which is an accepted indication for HSCT in SCD-SS?
 * Stroke or CNS event lasting more than 24 hours
 - One episode of dactylitis
 - Sickle trait
 - A single uncomplicated VOE
 - Mild leg ulcer
-E: Stroke, cognitive impairment with abnormal MRI, recurrent ACS, frequent severe VOE, priapism, nephropathy, retinopathy, multi-joint AVN and alloimmunisation are indications.
-W: Dactylitis alone is not.
-W: Trait is not.
-W: Single VOE is not.
-W: Mild ulcer is not.
+E: Stroke or a CNS event lasting more than 24 hours is an accepted indication for HSCT in SCD-SS.
+W: One episode of dactylitis is not an indication.
+W: Sickle trait needs no treatment.
+W: A single uncomplicated pain crisis is not an indication; frequent severe crises are.
+W: A mild leg ulcer is not an indication.
 Q: Which gene is targeted in gene-editing approaches to raise HbF in SCD?
 * BCL11A (erythroid enhancer)
 - HBB codon 6 only
 - TMPRSS6
 - KLF1 loss-of-function insertion
 - JAK2
-E: BCL11A represses gamma-globin; disrupting its erythroid enhancer with CRISPR-Cas9 raises HbF.
-W: HBB codon 6 correction is a different approach.
-W: TMPRSS6 regulates hepcidin.
-W: KLF1 is not the target.
-W: JAK2 is not involved.
+E: BCL11A represses γ-globin, so disrupting its erythroid enhancer raises HbF.
+W: Correcting HBB codon 6 is a different approach that fixes the HbS mutation itself.
+W: TMPRSS6 encodes matriptase-2, which regulates hepcidin; its mutation causes iron-refractory iron deficiency anaemia.
+W: KLF1 activates BCL11A, but it is not the target.
+W: JAK2 V617F is the mutation in polycythaemia vera.
 Q: What is the anti-sickling feature of the Lentiglobin BB305 vector?
 * A beta-globin gene with a T87Q substitution
 - A gamma-globin gene under its own promoter
 - An shRNA against BCL11A
 - A corrected HBB codon 6 only
 - A zinc-finger nuclease against KLF1
-E: BB305 adds a beta-globin carrying T87Q, which inhibits HbS polymerisation.
-W: It is not a γ-globin gene.
-W: shRNA is a different vector.
-W: It is not a codon-6 correction.
-W: ZFN is not used.
+E: The BB305 vector adds a β-globin gene carrying the T87Q substitution, which inhibits HbS polymerisation.
+W: Adding a γ-globin gene is a different vector approach.
+W: An shRNA against BCL11A is a different vector.
+W: Correcting codon 6 is a gene-editing approach.
+W: Zinc-finger nucleases are not part of this vector.
 Q: What practical recommendation is made for families of children with severe SCD?
 * HLA type all siblings and consider cord blood collection from future siblings
 - Avoid HLA typing until adulthood
 - Bank the patient's own cord blood for transplant
 - Splenectomy before HSCT
 - Start chelation before HLA typing
-E: Siblings should be HLA typed, and cord blood from prospective siblings can be collected.
-W: Typing should not wait.
-W: The patient's own cord blood carries SCD.
-W: Splenectomy is not needed.
-W: Chelation is unrelated.
+E: Families of children with severe SCD should have all siblings HLA typed and consider collecting cord blood from future siblings.
+W: Typing should not wait until adulthood, when complications have accrued.
+W: The patient's own cord blood carries the SCD mutation.
+W: Splenectomy is not needed before HSCT.
+W: Chelation is unrelated to HLA typing.
 Q: What is the risk of grade III acute or extensive chronic GVHD after matched sibling HSCT for SCD?
 * About 5%
 - About 0.1%
 - About 25%
 - About 50%
 - About 80%
-E: About 5% develop clinically significant GVHD; secondary cancer risk is under 5%.
-W: 0.1% underestimates.
-W: 25% overestimates.
-W: 50% overestimates.
-W: 80% overestimates.
+E: About 5% develop grade III acute or extensive chronic GVHD after matched sibling HSCT for SCD; secondary cancer risk is under 5%.
+W: 0.1% underestimates it.
+W: 25% overestimates it.
+W: 50% overestimates it.
+W: 80% overestimates it.
 
 @T hm-hb-variants | Sickle cell disease | Sickle trait, HbC, HbE and unstable haemoglobins | easy | Lanzkowsky 7e, Ch 9
 R: Sickle trait (AS) is usually silent but carries risks of haematuria, renal medullary carcinoma, exertional rhabdomyolysis/sudden death, complicated hyphema and rare infarction in unpressurised aircraft. HbC (lysine for glutamic acid at the same codon 6) forms crystals; CC disease gives mild microcytic haemolysis with target cells and splenomegaly. HbE creates an alternative splice site, giving a thalassaemic phenotype; HbE/beta-thal can be severe. Unstable haemoglobins have substitutions near the heme pocket and cause Heinz-body haemolysis with a normal electrophoresis and abnormal heat stability.
@@ -1492,64 +1492,64 @@ Q: Which malignancy is associated with sickle cell trait?
 - Hepatoblastoma
 - Burkitt lymphoma
 - Osteosarcoma
-E: Sickle trait carries an increased propensity for renal medullary carcinoma.
-W: Wilms is not linked.
-W: Hepatoblastoma is not linked.
-W: Burkitt is not linked.
-W: Osteosarcoma is not linked.
+E: Sickle cell trait is associated with renal medullary carcinoma.
+W: Wilms tumour is linked to WT1 syndromes such as WAGR and to Beckwith–Wiedemann.
+W: Hepatoblastoma is linked to Beckwith–Wiedemann, FAP and extreme prematurity.
+W: Burkitt lymphoma is linked to EBV and MYC translocation.
+W: Osteosarcoma is linked to Li–Fraumeni and RB1 mutation.
 Q: Which serious risk of sickle trait should be addressed in athletes?
 * Exertional rhabdomyolysis and exercise-related sudden death
 - Stroke at rest
 - Splenic sequestration in infancy
 - Pulmonary hypertension
 - Avascular necrosis
-E: Adequate hydration during sports is advised to reduce exertional rhabdomyolysis and sudden death.
-W: Stroke at rest is not a trait risk.
-W: Sequestration is not a trait risk.
-W: PHT is not a trait risk.
-W: AVN is not a trait risk.
+E: Athletes with sickle trait are at risk of exertional rhabdomyolysis and sudden death, so hydration and gradual conditioning are advised.
+W: Stroke at rest is a risk of SS disease, not trait.
+W: Splenic sequestration in infancy is a risk of SS disease.
+W: Pulmonary hypertension is a complication of SCD.
+W: Avascular necrosis is a complication of SS and SC disease.
 Q: What substitution defines HbC?
 * Lysine for glutamic acid at the same codon as HbS (beta 6)
 - Valine for glutamic acid at beta 6
 - Lysine for glutamic acid at beta 26
 - Tyrosine for histidine in the heme pocket
 - A delta–beta fusion globin
-E: HbC has lysine at beta 6; HbE has lysine at beta 26.
-W: Val at β6 is HbS.
-W: β26 is HbE.
-W: Tyr for His is HbM.
-W: δβ fusion is Hb Lepore.
+E: HbC has lysine in place of glutamic acid at β6, the same codon as HbS.
+W: Valine at β6 is HbS.
+W: Lysine at β26 is HbE.
+W: Tyrosine replacing heme pocket histidine gives HbM.
+W: A δβ fusion globin is Hb Lepore.
 Q: Which smear finding is characteristic of homozygous HbC disease?
 * Numerous target cells with intracellular crystal bars
 - Sickle cells and Howell–Jolly bodies
 - Schistocytes and helmet cells
 - Bite cells and Heinz bodies
 - Acanthocytes
-E: HbC tends to crystallise, producing crystal bars, and CC shows many target cells and some spherocytes.
-W: Sickle cells are HbS.
-W: Schistocytes are MAHA.
-W: Bite cells are G6PD.
-W: Acanthocytes are liver/abetalipoproteinaemia.
+E: Homozygous HbC shows many target cells and intracellular crystal bars, with some spherocytes.
+W: Sickle cells with Howell–Jolly bodies are seen in SS disease with hyposplenism.
+W: Schistocytes and helmet cells are seen in microangiopathic haemolysis such as HUS and DIC.
+W: Bite cells and Heinz bodies are seen in G6PD deficiency after oxidant stress.
+W: Acanthocytes are seen in abetalipoproteinaemia, severe liver disease and McLeod phenotype.
 Q: How does the HbE mutation cause a thalassaemic phenotype?
 * It creates an alternative splice site, reducing production of the abnormal globin
 - It deletes the beta-globin gene
 - It causes polymerisation like HbS
 - It destabilises the heme pocket
 - It increases oxygen affinity
-E: The HbE mutation activates a cryptic splice site, so less beta-E chain is made.
-W: It is not a deletion.
-W: It does not polymerise.
-W: It is not unstable.
-W: O2 affinity is not the mechanism.
+E: The HbE mutation activates a cryptic splice site, so less βE chain is made, giving a thalassaemic phenotype.
+W: Gene deletions cause most α-thalassaemia and some β0-thalassaemia.
+W: Polymerisation is the mechanism in HbS.
+W: Heme pocket instability is the mechanism in unstable haemoglobins.
+W: Increased oxygen affinity is the mechanism in high-affinity variants such as Hb Chesapeake.
 Q: Why is it important to distinguish HbE disease (EE) from HbE/beta-thalassaemia?
 * EE is clinically mild, whereas E/beta-thal can be transfusion-dependent
 - EE is always fatal
 - E/beta-thal is always asymptomatic
 - EE causes sickling crises
 - They are managed identically
-E: EE and E trait cause microcytosis and target cells only; E/beta-thal ranges from NTDT to TDT.
+E: HbE disease (EE) is mild, with microcytosis and target cells, whereas HbE/β-thalassaemia ranges from non-transfusion-dependent to transfusion-dependent.
 W: EE is not fatal.
-W: E/β-thal can be severe.
+W: E/β-thalassaemia can be severe.
 W: EE does not sickle.
 W: They are managed differently.
 Q: Which test supports the diagnosis of an unstable haemoglobin?
@@ -1558,41 +1558,41 @@ Q: Which test supports the diagnosis of an unstable haemoglobin?
 - Raised HbA2 on electrophoresis
 - Positive direct antiglobulin test
 - Increased osmotic fragility
-E: Unstable Hbs precipitate on heating, form Heinz bodies and often show a normal electrophoresis.
-W: Solubility tests detect HbS.
+E: Unstable haemoglobins precipitate on heating to 50°C (or in isopropanol), form Heinz bodies and often show a normal electrophoresis.
+W: A positive sickle solubility test detects HbS.
 W: Raised HbA2 suggests β-thalassaemia trait.
-W: DAT detects immune haemolysis.
-W: Osmotic fragility detects spherocytosis.
+W: A positive DAT detects immune haemolysis.
+W: Increased osmotic fragility detects spherocytosis.
 Q: What is the only clinical manifestation of Hb Chesapeake?
 * Mild polycythaemia
 - Severe haemolytic anaemia
 - Cyanosis from methaemoglobin
 - Splenic infarction
 - Microcytic anaemia
-E: High oxygen affinity causes tissue hypoxia and EPO drive, producing mild polycythaemia.
-W: It is high-affinity, not haemolytic.
-W: Methaemoglobin is HbM.
-W: Splenic infarction is not a feature.
-W: It is not microcytic.
+E: Hb Chesapeake has high oxygen affinity, so tissue hypoxia drives EPO and causes mild polycythaemia only.
+W: Severe haemolytic anaemia is typical of unstable haemoglobins.
+W: Cyanosis from methaemoglobin is typical of HbM.
+W: Splenic infarction occurs in sickle trait at altitude.
+W: Microcytic anaemia is typical of thalassaemia and iron deficiency.
 Q: In M haemoglobins, what is the main clinical effect?
 * Methaemoglobinaemia with cyanosis
 - Sickling
 - Severe haemolysis with splenomegaly
 - Polycythaemia
 - Iron overload
-E: Substitutions near the heme favour oxidation of iron to Fe3+, giving methaemoglobin and cyanosis rather than haemolysis.
-W: Sickling is HbS.
-W: Severe haemolysis is unstable Hb.
-W: Polycythaemia is high-affinity Hb.
-W: Iron overload is not the effect.
+E: In M haemoglobins, substitutions near the heme favour oxidation of iron to Fe3+, causing methaemoglobinaemia and cyanosis.
+W: Sickling is caused by HbS.
+W: Severe haemolysis with splenomegaly is typical of unstable haemoglobins.
+W: Polycythaemia is typical of high-affinity haemoglobins.
+W: Iron overload is not an effect.
 Q: Under which circumstance can infarction occur in sickle cell trait?
 * Flights in unpressurised aircraft
 - Normal daily activities
 - Mild viral illness
 - Routine air travel in pressurised cabins
 - Swimming
-E: Infarction in trait is rare and has occurred during flights in unpressurised aircraft (and with extreme exertion).
-W: Normal activity is safe.
-W: Mild illness is safe.
-W: Pressurised cabins are safe.
-W: Swimming is generally safe.
+E: Infarction in sickle trait is rare and has occurred during flights in unpressurised aircraft and with extreme exertion.
+W: Normal daily activity is safe in trait.
+W: A mild viral illness is safe in trait.
+W: Pressurised cabins are safe in trait.
+W: Swimming is generally safe, with normal hydration.

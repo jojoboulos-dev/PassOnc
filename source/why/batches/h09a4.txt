@@ -1,0 +1,55 @@
+@W 88c44e4541
+E: Haematopoietic stem cell transplantation, including cord blood, is the only established cure for SCD described by Lanzkowsky.
+- Hydroxyurea reduces complications but does not cure.
+- Chronic transfusion prevents complications but does not cure.
+- Splenectomy treats recurrent sequestration only.
+- L-glutamine reduces pain episodes but does not cure.
+
+@W cd89245216
+E: Only about 15% of patients with SCD have an HLA-identical sibling donor.
+- 1% underestimates it.
+- 50% overestimates it.
+- 75% overestimates it.
+- 95% overestimates it.
+
+@W e03f43adc9
+E: After matched sibling HSCT for SCD, survival is over 90% and disease-free survival over 85%.
+- 20% underestimates it.
+- 40% underestimates it.
+- 60% underestimates it.
+- 100% ignores graft failure and transplant deaths.
+
+@W 7152b32413
+E: Stroke or a CNS event lasting more than 24 hours is an accepted indication for HSCT in SCD-SS.
+- One episode of dactylitis is not an indication.
+- Sickle trait needs no treatment.
+- A single uncomplicated pain crisis is not an indication; frequent severe crises are.
+- A mild leg ulcer is not an indication.
+
+@W 926454d833
+E: BCL11A represses γ-globin, so disrupting its erythroid enhancer raises HbF.
+- Correcting HBB codon 6 is a different approach that fixes the HbS mutation itself.
+- TMPRSS6 encodes matriptase-2, which regulates hepcidin; its mutation causes iron-refractory iron deficiency anaemia.
+- KLF1 activates BCL11A, but it is not the target.
+- JAK2 V617F is the mutation in polycythaemia vera.
+
+@W db5adae85a
+E: The BB305 vector adds a β-globin gene carrying the T87Q substitution, which inhibits HbS polymerisation.
+- Adding a γ-globin gene is a different vector approach.
+- An shRNA against BCL11A is a different vector.
+- Correcting codon 6 is a gene-editing approach.
+- Zinc-finger nucleases are not part of this vector.
+
+@W eb82bcde21
+E: Families of children with severe SCD should have all siblings HLA typed and consider collecting cord blood from future siblings.
+- Typing should not wait until adulthood, when complications have accrued.
+- The patient's own cord blood carries the SCD mutation.
+- Splenectomy is not needed before HSCT.
+- Chelation is unrelated to HLA typing.
+
+@W 2b3fac3f48
+E: About 5% develop grade III acute or extensive chronic GVHD after matched sibling HSCT for SCD; secondary cancer risk is under 5%.
+- 0.1% underestimates it.
+- 25% overestimates it.
+- 50% overestimates it.
+- 80% overestimates it.
