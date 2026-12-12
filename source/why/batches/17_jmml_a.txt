@@ -1,0 +1,62 @@
+@W 5315cebd98
+E: JMML requires monocytosis over 1,000/μL, with under 20% blasts, splenomegaly and no BCR–ABL1; raised HbF, circulating myeloid precursors and RAS-pathway mutations support it.
+- BCR–ABL1 excludes JMML; it defines CML.
+- Marrow blasts must be under 20%; 20% or more means AML.
+- Thrombocytopenia is typical of JMML, not thrombocytosis.
+- Eosinophilia is not required. Marked eosinophilia raises other myeloid neoplasms or reactive causes.
+
+@W b0c431219a
+E: Children with NF1 have a 200–500-fold higher risk of JMML, because loss of neurofibromin activates RAS signalling.
+- 2-fold underestimates the risk greatly.
+- 10-fold underestimates the risk.
+- 1,000-fold overestimates the risk.
+- The risk is clearly increased; NF1 is a classic JMML predisposition.
+
+@W 548e359ae7
+E: Infants with Noonan syndrome (germline PTPN11) can develop a JMML-like myeloproliferative disorder that usually resolves on its own, though their JMML risk is higher.
+- Rapid progression needing urgent HSCT is the course of somatic PTPN11 JMML, not the Noonan-related disorder.
+- It does not transform to ALL.
+- It is not usually fatal; most cases resolve.
+- Imatinib targets BCR–ABL1 and has no role here.
+
+@W bd993ba2b4
+E: Somatic PTPN11 mutation is the commonest lesion in JMML; NRAS, KRAS, NF1 and CBL account for most of the rest, so about 90% have a RAS-pathway mutation.
+- JAK2 V617F is the lesion of polycythaemia vera and other myeloproliferative neoplasms.
+- BCR–ABL1 defines CML and excludes JMML.
+- FLT3 mutations are mainly found in AML.
+- GATA1 mutations are found in transient abnormal myelopoiesis and myeloid leukaemia of Down syndrome.
+
+@W 57cc167a4d
+E: Allogeneic HSCT is the only cure for most JMML, curing about half; relapse is the main cause of failure.
+- Hydroxyurea only lowers the counts and is palliative.
+- Azacitidine alone can bring responses and bridge to HSCT, but rarely cures.
+- Splenectomy does not cure JMML, though it is sometimes done before HSCT for massive splenomegaly.
+- Imatinib targets BCR–ABL1 and is ineffective in JMML.
+
+@W 93e614684a
+E: JMML shows a raised HbF for age, monocytosis and GM-CSF hypersensitivity without BCR–ABL1; CML is defined by BCR–ABL1.
+- Basophilia with BCR–ABL1 is typical of CML.
+- A low leucocyte alkaline phosphatase score with the Philadelphia chromosome is typical of CML.
+- Platelets over 1,000,000/μL suggest essential thrombocythaemia or CML; JMML usually has thrombocytopenia.
+- Erythrocytosis suggests polycythaemia vera, not JMML.
+
+@W 243fed28ec
+E: JMML with germline CBL mutation can regress without treatment, as can some NRAS-mutated cases, so they may be watched.
+- Somatic PTPN11 JMML is aggressive and needs HSCT.
+- NF1-associated JMML is aggressive and needs HSCT.
+- Monosomy 7 with KRAS mutation is aggressive and needs HSCT.
+- Somatic KRAS with a high HbF is an adverse combination.
+
+@W 0ddb01472d
+E: In young infants, HHV-6, EBV or CMV infection can mimic JMML with monocytosis and hepatosplenomegaly; haemophagocytosis in the marrow favours infection or HLH.
+- Influenza does not cause the monocytosis and hepatosplenomegaly that mimic JMML.
+- Rotavirus causes gastroenteritis and does not mimic JMML.
+- Hepatitis A causes hepatitis without monocytosis or splenomegaly mimicking JMML.
+- Measles causes rash, cough and leucopenia, not a JMML-like picture.
+
+@W e1576ebd25
+E: Newer data: in a COG phase 2 trial, the MEK inhibitor trametinib produced responses in relapsed or refractory JMML; Lanzkowsky calls MEK inhibitors promising preclinically. HSCT remains the only cure.
+- Imatinib targets BCR–ABL1 and is ineffective in JMML.
+- Ruxolitinib alone was not the trial agent; JAK inhibition has only limited data in JMML.
+- Venetoclax is a BCL-2 inhibitor used in AML, not in JMML trials.
+- Rituximab targets CD20 on B cells and has no role in JMML.
