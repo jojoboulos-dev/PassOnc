@@ -1,0 +1,209 @@
+@W ed81061ff4
+E: CNS2 is fewer than 5 WBC/μL with blasts on cytospin, exactly this picture. CNS3 needs 5 or more WBC/μL with blasts (or a cranial nerve palsy or CNS mass); CNS1 has no blasts.
+- CNS1 is wrong because blasts are present here. CNS1 means no blasts on cytospin, whatever the cell count, and needs only standard intrathecal therapy.
+- CNS3 is wrong because the count is only 3 WBC/μL. CNS3 requires 5 or more WBC/μL with blasts, or clinical CNS disease such as a cranial nerve palsy, and is a high-risk feature.
+- A traumatic tap is wrong here because no red cell contamination is described. A traumatic tap (≥10 RBC/μL) is judged with the Steinherz/Bleyer ratio, not called uninterpretable.
+- CNS negative is wrong because any blasts in the CSF exclude it. "Negative" is CNS1, which by definition has no blasts.
+
+@W 71b54772e4
+E: The Steinherz/Bleyer rule calls CNS disease in a bloody tap when CSF WBC/RBC exceeds twice the blood WBC/RBC, because the extra white cells cannot be explained by blood contamination.
+- A CSF WBC above 5/μL is not enough in a traumatic tap, because contaminating blood carries white cells and blasts into the sample. The ≥5 WBC/μL cut-off defines CNS3 only in a clean tap.
+- Seeing any blasts is not enough in a traumatic tap, because they may simply come from contaminating blood. Blasts plus fewer than 5 WBC/μL in a clean tap define CNS2.
+- CSF protein is not part of CNS status in ALL. A raised protein may accompany CNS disease or a bloody tap, but the classification uses cell counts and cytospin blasts.
+- A low CSF glucose is not a criterion for CNS leukaemia. Low glucose points mainly to bacterial, fungal or TB meningitis, or occasionally heavy meningeal infiltration.
+
+@W fa9f7bdb16
+E: T-ALL typically presents in older boys with a high WBC and extramedullary disease, especially an anterior mediastinal mass that can cause SVC syndrome or airway compression.
+- A low WBC is not typical of T-ALL, which usually presents with a high WBC, often over 50 × 10⁹/L. A low WBC with age 1–9 years is the profile of NCI standard-risk B-ALL.
+- Age 2–5 years is the peak age of precursor B-ALL, not T-ALL. T-ALL is commoner in older children and adolescents, with a strong male excess.
+- Hyperdiploidy is a B-ALL lesion, not a T-ALL feature. High hyperdiploidy (51–67 chromosomes) is found in about 25–30% of B-ALL and is favourable.
+- t(12;21) is not a T-ALL lesion. ETV6–RUNX1 t(12;21) is the cryptic, favourable B-ALL fusion of children aged 2–10, found in about 25% by FISH.
+
+@W ed7107c5af
+E: CNS disease at diagnosis (CNS3) is present in under 5% of children and is usually asymptomatic; without CNS-directed therapy, however, over half would eventually relapse in the CNS.
+- About 15% is too high for CNS involvement at diagnosis, which is under 5%. Overt CNS3 is uncommon, and most CNS disease is found only on CSF cytospin.
+- About 25% is far too high for CNS disease at diagnosis. A quarter is closer to the share of children who present with bone pain.
+- About 40% is far too high; CNS disease is uncommon at diagnosis (under 5%). Lanzkowsky quotes about 40% for pallor at presentation, not for CNS involvement.
+- Over 50% describes the historical CNS relapse rate when no CNS-directed prophylaxis was given, not CNS involvement at diagnosis, which is under 5%.
+
+@W 2637ff22f6
+E: Bone pain is a presenting symptom in about a quarter of children with ALL, from marrow expansion, periosteal infiltration or bone infarction, and can lead to a mistaken diagnosis of arthritis.
+- 5% underestimates bone pain in ALL, which occurs in about 25%. Lanzkowsky quotes under 5% for CNS involvement at diagnosis, not for bone pain.
+- 50% overestimates bone pain, which is about 25%. Half is closer to the share presenting with lassitude, or with a WBC under 10 × 10⁹/L.
+- 75% is far too high for bone pain (about 25%). Most children present with fever, pallor, fatigue or bruising rather than bone pain.
+- 90% is far too high for bone pain. Over 90% is the figure for low platelets at presentation, not for bone pain.
+
+@W a387322fe7
+E: Typhlitis (neutropenic enterocolitis) is necrotising inflammation of the caecum in a profoundly neutropenic patient; it presents with fever and right lower quadrant pain and is managed with bowel rest and broad-spectrum antibiotics.
+- Pneumatosis coli is not the name of neutropenic caecal necrosis. It means gas within the bowel wall, which can be seen on imaging in severe typhlitis or necrotising enterocolitis.
+- Intussusception is not neutropenic caecal necrosis. It is telescoping of one bowel segment into another, classically ileocolic in infants, sometimes with a lymphoma as the lead point.
+- Toxic megacolon is not the term for neutropenic caecal necrosis. It is acute colonic dilatation complicating severe colitis such as ulcerative colitis or C. difficile infection.
+- Mesenteric adenitis is not a necrotising neutropenic process. It is benign inflammation of mesenteric nodes, usually after a viral illness, that mimics appendicitis.
+
+@W 9a833fdf6e
+E: About 20% present with a WBC over 50 × 10⁹/L, an NCI high-risk feature; roughly half present with a WBC under 10 × 10⁹/L. Hyperleukocytosis is commoner in T-ALL and infant ALL.
+- About 2% underestimates; a WBC over 50 × 10⁹/L is seen in about a fifth. Low single-digit percentages describe much rarer features, such as hypercalcaemia.
+- About 50% is the share presenting with a WBC under 10 × 10⁹/L, not over 50. Only about 20% exceed 50 × 10⁹/L.
+- About 75% overestimates; only about 20% present with a WBC over 50 × 10⁹/L. Most children present with a normal or low WBC.
+- About 90% overestimates; only about 20% present with a WBC over 50 × 10⁹/L. Over 90% is the share with thrombocytopenia, not hyperleukocytosis.
+
+@W 2b19f5fce4
+E: Bone or joint pain can come before obvious cytopenias, so ALL may be labelled juvenile idiopathic arthritis. Steroids given for presumed JIA can mask the diagnosis and change risk assignment.
+- A normal blood count does not exclude ALL. Early in the disease, and especially with bone pain, counts can be near normal; a film, LDH and marrow are needed if suspicion remains.
+- Bone pain does not imply CNS involvement. It comes from marrow expansion and periosteal or bone infiltration; CNS disease is defined by CSF findings.
+- Bone pain is not confined to T-ALL. It is common in precursor B-ALL in young children, which is exactly the group mistaken for JIA.
+- Bone pain is not rare in ALL; it occurs in about 25%. Under 5% is the figure for CNS disease at diagnosis.
+
+@W e24d007472
+E: High LDH and uric acid reflect rapid cell turnover; with hyperkalaemia and hyperphosphataemia they predict tumour lysis syndrome, which needs hydration and allopurinol or rasburicase.
+- A low LDH does not reflect tumour turnover. LDH rises with a high tumour burden and fast cell breakdown, so a high, not low, value signals TLS risk.
+- Low potassium is the opposite of the lysis picture. Tumour lysis releases intracellular potassium and causes hyperkalaemia; hypokalaemia in leukaemia is seen with lysozyme release in monocytic AML.
+- A raised alkaline phosphatase is a bone or liver marker, not a measure of tumour turnover. It is typically raised in osteosarcoma and in growing children.
+- Amylase is not a marker of tumour lysis. It rises in pancreatitis, which in ALL is a toxicity of asparaginase.
+
+@W 0404b92570
+E: An anterior mediastinal mass is found in about half to two-thirds of T-ALL; it can compress the airway and SVC, so general anaesthesia and lying flat are avoided until it is assessed.
+- About 5% is far too low for T-ALL. A mediastinal mass is a hallmark of T-ALL and is uncommon in precursor B-ALL.
+- About 15% underestimates the mediastinal mass rate in T-ALL (about 50–60%). Around 15% is the share of all childhood ALL that is T-lineage.
+- 100% overstates it; a mediastinal mass occurs in about half to two-thirds of T-ALL. Many patients present with marrow and blood disease alone.
+- "Never" is wrong; an anterior mediastinal mass is the classic presentation of T-ALL and of T-lymphoblastic lymphoma.
+
+@W 002a5ea6a0
+E: Steroids can lyse lymphoblasts within a day or two and leave samples non-diagnostic, so a diagnostic sample (blood flow cytometry, marrow under local anaesthesia, or pleural fluid) should be taken first if it is safe.
+- A lymph node biopsy under general anaesthesia is dangerous with a mediastinal mass, because induction can cause fatal airway or cardiovascular collapse. Less invasive samples are tried first.
+- Starting steroids before any sample risks losing the diagnosis, because lymphoblasts may become undiagnosable within 24–48 hours. Steroids without a diagnosis are kept for life-threatening compression.
+- Cranial irradiation has no role in diagnosis or in a mediastinal emergency. In ALL it is reserved for selected CNS3 or CNS relapse patients.
+- A central line under general anaesthesia carries the same anaesthetic risk as any GA with a mediastinal mass and is not urgent. Diagnosis and airway safety come first.
+
+@W e31dbd8d4b
+E: Fundoscopy can show retinal haemorrhages or leukaemic infiltrates; optic nerve infiltration threatens vision and is treated as CNS disease, often with urgent radiotherapy.
+- Cataract is not a sign of leukaemic infiltration. It is a late effect of steroids and of cranial or total body irradiation.
+- Blue sclera is not a leukaemic sign. It suggests osteogenesis imperfecta or other connective tissue disorders, and can be normal in infants.
+- Kayser–Fleischer rings are copper deposits in the cornea of Wilson disease, not a sign of leukaemia.
+- Lisch nodules are not a sign of leukaemia. They are iris hamartomas of neurofibromatosis type 1, a condition that predisposes to JMML and gliomas.
+
+@W e76dd91e98
+E: Hypercalcaemia (PTHrP release or bone lysis) can occur at ALL presentation and is classically linked to TCF3–HLF t(17;19) ALL, which also shows DIC and a very poor prognosis.
+- Hypernatraemia is not linked to t(17;19). In leukaemia it is seen mostly with dehydration or with diabetes insipidus from CNS or hypothalamic infiltration.
+- Hypermagnesaemia is not a feature of ALL or of t(17;19). Magnesium is more often low in leukaemia patients, from cisplatin, amphotericin or poor intake.
+- Hypokalaemia is not caused by tumour lysis, which releases potassium and causes hyperkalaemia. Hypokalaemia from lysozymuria is a feature of monocytic AML.
+- Hyperchloraemia is not linked to t(17;19) or to ALL. It mostly reflects saline loading or renal tubular acidosis.
+
+@W c89028eb6a
+E: Painless testicular enlargement suggests leukaemic infiltration (under 1–2% of boys at diagnosis); it is assessed with ultrasound, and if it resolves with induction, routine testicular radiotherapy is no longer given.
+- Gynaecomastia is not a sign of testicular leukaemia. In boys it is usually pubertal or drug-related, and a testicular germ cell tumour secreting hCG is the oncological cause.
+- A purely transilluminating hydrocele is benign fluid around the testis, not infiltration. Leukaemic infiltration causes a firm, painless, non-transilluminating enlargement of the testis itself.
+- An undescended but normal-sized testis is not a sign of leukaemia. It matters mainly for later germ cell tumour risk and fertility.
+- Phimosis is a foreskin problem unrelated to leukaemia and needs no oncological evaluation.
+
+@W 67a17e8c06
+E: About 1–2% of childhood ALL is preceded by a pancytopenic, hypocellular phase that looks like aplastic anaemia; leukaemia emerges weeks to months later. ITP, EBV infection, JIA and neuroblastoma are other mimics.
+- Iron deficiency causes a microcytic, hypochromic anaemia with a normal or high platelet count, not pancytopenia with a hypocellular marrow.
+- Hereditary spherocytosis causes haemolysis with reticulocytosis and splenomegaly; the marrow is hypercellular and erythroid, not hypocellular.
+- β-thalassaemia trait causes only mild microcytosis with a normal or slightly low haemoglobin, without pancytopenia.
+- G6PD deficiency causes episodic oxidant-triggered haemolysis with bite cells and Heinz bodies, not pancytopenia or a hypocellular marrow.
+
+@W 59f00ee1b3
+E: Cytoplasmic CD3 is the lineage-defining T marker in the WHO scheme; CD19 (with supporting markers) defines B lineage and myeloperoxidase defines myeloid lineage.
+- CD7 is not T-specific. It is the earliest and most sensitive T marker, but it is also found on NK cells and in a proportion of AML.
+- CD5 is not T-specific. It is a supportive T marker but is also expressed on some B-cell neoplasms, typically CLL and mantle cell lymphoma.
+- CD10 does not define T lineage. It is the "common ALL antigen" of precursor B-ALL and is also found on some T-ALL and on Burkitt lymphoma.
+- CD34 does not define any lineage. It marks immature haematopoietic progenitors and is found in B-ALL, T-ALL (especially ETP) and AML.
+
+@W 7e518f5111
+E: ETP-ALL comes from very early thymic precursors: CD1a and CD8 negative, CD5 weak, with stem cell or myeloid markers (CD34, CD117, HLA-DR, CD13, CD33, CD11b, CD65). With intensified therapy it no longer carries an independent adverse prognosis.
+- CD10, CD19 and surface IgM describe B-lineage cells, not ETP-ALL. This profile fits a pre-B or transitional B-cell phenotype.
+- CD1a with CD4 and CD8 double positivity is cortical (thymic) T-ALL, the opposite end of maturation from ETP-ALL. Cortical T-ALL has a relatively favourable outcome.
+- TdT-negative, surface Ig-positive blasts are mature B cells, as in Burkitt leukaemia, not ETP-ALL. ETP blasts are precursor T cells.
+- CD20 and CD22 are B-cell markers and do not describe ETP-ALL. CD22 is the target of inotuzumab and CD20 of rituximab.
+
+@W 1571d3ab30
+E: Newer data show better outcomes for most childhood mixed phenotype acute leukaemia when it is treated with ALL-type therapy, and MPAL is now included in COG high-risk B-ALL trials.
+- AML-type therapy alone is no longer preferred for most childhood MPAL; retrospective series show ALL-type therapy gives better results. AML-type therapy is kept for cases that respond poorly.
+- Upfront HSCT without chemotherapy is wrong; remission is first induced with chemotherapy. Transplant is reserved for poor MRD responders.
+- Imatinib alone is wrong; a TKI is added to chemotherapy only when MPAL carries BCR–ABL1. Imatinib is the TKI of Ph+ ALL and CML.
+- Observation is wrong for MPAL, which is an acute leukaemia that is fatal without treatment. Watchful waiting fits conditions such as transient abnormal myelopoiesis of Down syndrome.
+
+@W a46476deeb
+E: Mature B-ALL (TdT-negative, surface Ig-positive, FAB L3) is Burkitt leukaemia with a MYC translocation; it is treated with short, intensive Burkitt-type therapy plus rituximab, with EFS around 85–90%.
+- Standard B-ALL therapy with 2–3 years of maintenance is wrong for mature B-ALL, which relapses early on it. Long maintenance is the strategy for precursor B-ALL.
+- Imatinib is wrong because mature B-ALL has a MYC translocation, not BCR–ABL1. Imatinib is used for Ph+ ALL and CML.
+- Radiotherapy alone cannot treat a disseminated leukaemia. Burkitt disease is extremely chemosensitive and is cured with intensive multi-agent chemotherapy.
+- AML induction is wrong for a mature B-cell neoplasm. Burkitt leukaemia needs high-dose methotrexate, cytarabine and cyclophosphamide-based B-NHL therapy with rituximab.
+
+@W 54c65b1da6
+E: B lineage is assigned on strong CD19 with at least one of cytoplasmic CD79a, cytoplasmic CD22 or CD10 (or weak CD19 with two of them).
+- CD3 and CD7 are T-lineage markers and cannot establish B lineage. Cytoplasmic CD3 is the T-defining marker.
+- Myeloperoxidase and CD13 are myeloid markers. MPO defines myeloid lineage; CD13 alone is often aberrantly expressed in ALL.
+- CD41 and CD61 are megakaryocytic markers, used to diagnose acute megakaryoblastic leukaemia (AML M7), not B lineage.
+- CD34 alone marks immaturity in any lineage, so it cannot assign B lineage. It is found in B-ALL, T-ALL and AML.
+
+@W 66e8e93f8c
+E: About 85% of childhood ALL is B-cell precursor, most of it CD10-positive "common ALL"; T-ALL is about 12–15%.
+- Mature B (surface Ig-positive) ALL is only 1–2% of cases. It is Burkitt leukaemia and is treated on lymphoma protocols.
+- Early T-cell precursor ALL is a small subset (about 10–15%) of T-ALL, which itself is about 15% of ALL.
+- Pro-B (CD10-negative) ALL is not the commonest; it is typical of infant ALL with KMT2A rearrangement.
+- Mixed phenotype acute leukaemia is rare (about 2–3%) and belongs to the acute leukaemias of ambiguous lineage.
+
+@W eaffec1f82
+E: CD10-negative pro-B ALL in an infant, often with myeloid markers (CD15, CD65), suggests a KMT2A rearrangement, most often KMT2A–AFF1 t(4;11).
+- ETV6–RUNX1 ALL is CD10-positive and occurs in children aged 2–10, not in infants. It is the favourable cryptic t(12;21).
+- High hyperdiploid ALL is CD10-positive and typical of children aged 2–10; it is rare in infants and is favourable.
+- BCR–ABL1 ALL is uncommon in infants and is usually CD10-positive. It occurs more in older children and adults (Ph+ ALL).
+- iAMP21 is not an infant lesion; it occurs in older children (median about 9 years) with a low WBC.
+
+@W 3fcceb8274
+E: Myeloid lineage for MPAL is defined by myeloperoxidase (by flow, immunohistochemistry or cytochemistry) or clear monocytic differentiation (NSE, CD11c, CD14, CD64, lysozyme).
+- CD33 alone does not define myeloid lineage, because it is often aberrantly expressed in ALL. It is also the target of gemtuzumab in AML.
+- CD13 alone does not define myeloid lineage; like CD33, it is commonly expressed aberrantly in B-ALL, especially ETV6–RUNX1 and KMT2A-rearranged cases.
+- CD34 is a progenitor marker found in all lineages, so it cannot define myeloid lineage.
+- HLA-DR is expressed on many progenitors, B cells and monocytes, so it is not lineage-defining. Its absence is typical of APL.
+
+@W 617ff50cac
+E: ETP-ALL is CD1a and CD8 negative with weak CD5 and stem or myeloid markers; once thought high risk, with MRD-guided therapy it now does about as well as other T-ALL.
+- Strong CD1a positivity marks cortical (thymic) T-ALL, not ETP-ALL. ETP blasts are by definition CD1a-negative.
+- CD4/CD8 double positivity marks cortical T-ALL, which is more mature than ETP-ALL; ETP blasts are CD8-negative.
+- Surface CD3 with TCRαβ marks mature T-ALL, the last EGIL stage, not the earliest precursor stage of ETP-ALL.
+- CD10 positivity is not a defining ETP feature. CD10 is the hallmark of common precursor B-ALL and is also seen in some cortical T-ALL.
+
+@W 0a2276108a
+E: The EGIL scheme divides T-ALL into pro-T, pre-T, cortical (CD1a-positive) and mature (surface CD3-positive) stages; cortical T-ALL has a relatively favourable outcome.
+- CD34 alone does not define cortical T-ALL. It marks immature progenitors and is seen in pro-T, pre-T and ETP-ALL.
+- CD117 alone does not define cortical T-ALL. It is a stem cell/myeloid marker that can be expressed in ETP-ALL and AML.
+- CD19 is a B-cell marker. Together with CD79a, CD22 or CD10 it establishes B lineage.
+- MPO is the myeloid-defining marker. Its presence with T markers would suggest T/myeloid MPAL.
+
+@W a046106f9b
+E: Aberrant CD13/CD33 expression is common in B-ALL and has no independent prognostic weight with modern therapy; it is associated with ETV6–RUNX1 and KMT2A-rearranged ALL.
+- It does not define MPAL. MPAL needs lineage-defining markers such as myeloperoxidase or monocytic differentiation; CD13/CD33 alone are insufficient.
+- It does not mandate AML therapy. These leukaemias remain ALL and are treated on ALL protocols.
+- It does not predict CNS relapse. CNS relapse risk comes from CNS status at diagnosis, T-lineage, high WBC and some genetic subtypes such as t(1;19).
+- It is not a marker of Ph+ ALL. Myeloid antigens are associated mainly with ETV6–RUNX1 and KMT2A-rearranged ALL.
+
+@W f191cb4202
+E: ETV6–RUNX1 blasts are CD10 and CD19 positive, often express CD13/CD33, and have low CD9 and CD20, so the flow phenotype can hint at the genotype.
+- CD10-negative blasts with CD15 suggest KMT2A-rearranged infant ALL, not ETV6–RUNX1, which is CD10-positive.
+- Surface IgM positivity suggests a transitional pre-B or mature B (Burkitt) phenotype, not the typical early precursor ETV6–RUNX1 blast.
+- CD7 and CD3 indicate T-ALL. ETV6–RUNX1 is exclusively a B-precursor lesion.
+- CD34-negative mature B cells describe Burkitt leukaemia (TdT-negative, surface Ig-positive). ETV6–RUNX1 blasts are precursor B cells.
+
+@W 371a49eb47
+E: TdT is a nuclear DNA polymerase of precursor lymphoid cells, so its presence marks a lymphoblastic (precursor) leukaemia or lymphoma.
+- Burkitt lymphoma is TdT-negative. It is a mature B-cell neoplasm with surface Ig and a MYC translocation.
+- Hodgkin lymphoma is TdT-negative. Classic Reed–Sternberg cells are CD15 and CD30 positive and CD45 negative.
+- Plasma cell neoplasms are TdT-negative. They are terminally differentiated B cells expressing CD38, CD138 and cytoplasmic light chains.
+- Hairy cell leukaemia is TdT-negative. It is a mature B-cell neoplasm of adults (CD11c, CD25, CD103, BRAF V600E).
+
+@W 07da46f670
+E: Mature B-ALL (Burkitt leukaemia) requires surface immunoglobulin with light-chain restriction and a MYC rearrangement; it is TdT-negative and treated as stage IV Burkitt lymphoma.
+- CD10 negativity is not required; Burkitt cells are usually CD10-positive. CD10 negativity in an infant B-ALL suggests KMT2A rearrangement.
+- TdT positivity indicates a precursor (lymphoblastic) neoplasm, which is the opposite of mature B-ALL. Burkitt cells are TdT-negative.
+- CD34 is negative in mature B-cell neoplasms. It is a feature of precursor B-ALL, T-ALL and AML.
+- Cytoplasmic CD3 indicates T lineage. It is the marker that defines T-ALL.
+
+@W 3d1fff259c
+E: Lineage-plastic KMT2A-rearranged ALL, especially in infants, can relapse as AML when CD19-directed therapy (blinatumomab or CAR-T) removes the CD19-positive clone.
+- Imatinib in Ph+ ALL is not the classic setting. Ph+ ALL on TKIs relapses mainly through kinase domain mutations such as T315I.
+- Asparaginase intensification does not cause lineage switch. Its typical problems are allergy, pancreatitis, thrombosis and hepatotoxicity.
+- Cranial irradiation is not linked to lineage switch. Its late risks are neurocognitive deficits, endocrine problems and secondary brain tumours.
+- Nelarabine is a T-ALL drug, and lineage switch is a CD19-pressure phenomenon in B-ALL. Nelarabine's key toxicity is neurotoxicity.

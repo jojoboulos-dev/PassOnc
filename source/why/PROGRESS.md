@@ -1,0 +1,32 @@
+# Rewriting the per-option explanations
+
+Joseph asked (12 Dec 2026) for every MCQ's explanations to teach: each wrong option says why it does
+not answer this particular question, then what that option really is or is associated with.
+Example he gave: if the question asks which translocation goes with hypercalcaemia, the t(1;19) option
+should say that t(1;19) is not linked to hypercalcaemia, and what t(1;19) is actually linked to.
+
+## Rules for each line (W: lines, one per wrong option, in bank order)
+- Sentence 1: why this option does not fit THIS stem (name the stem's target).
+- Sentence 2: what the option really is / is associated with, from the bank's own source
+  (Lanzkowsky for onc and heme; Pizzo for the Pizzo bank). About 20 to 40 words in all.
+- Numbers: give the true figure, and say what the wrong number actually describes when it is a real figure.
+- No association can be stated truthfully (e.g. "Observation", "None of the above"): one plain
+  sentence on why it fails.
+- Newer data that contradict Lanzkowsky: say so ("Newer data: …; Lanzkowsky says …").
+- The E: line (correct answer) is rewritten too when it is thin.
+- A wrong key or a flawed question is fixed and listed under "Flagged" below.
+
+## Tools
+- `python3 source/tools/whydump.py source/bank/FILE.txt` prints each question with its key and current lines.
+- Write a batch file (`@W key`, optional `E:`, then four `- ` lines) and apply it with
+  `python3 source/tools/whyset.py source/bank BATCH.txt`. Batches are kept in `source/why/batches/`.
+- Pushing changes in `source/bank/` to main rebuilds the live site (GitHub Actions).
+
+## Status (files done)
+Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
+
+| File | Questions | Status |
+|---|---|---|
+| 18_all.txt | 195 | 120 rewritten (clin, immuno, cyto, phlike, prog, tx, tcell, infant); epi judged adequate; ds, pgx, relapse, immunotx left |
+
+## Flagged for Joseph's review

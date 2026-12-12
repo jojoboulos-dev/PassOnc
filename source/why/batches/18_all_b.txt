@@ -1,0 +1,314 @@
+@W 38a75c3806
+E: ETV6–RUNX1 t(12;21) is cryptic on standard karyotype (seen in under 1 in 1,000) but is found by FISH or RT-PCR in about 25% of B-ALL; prognosis is excellent.
+- BCR–ABL1 t(9;22) is not cryptic; the Philadelphia chromosome is visible on karyotype. It is found in only about 3–5% of childhood ALL and is treated with a TKI.
+- TCF3–PBX1 is usually visible on karyotype as t(1;19) and is found in about 5% of B-ALL, with a high WBC and an older link to CNS relapse.
+- KMT2A rearrangements are mostly visible on karyotype (11q23) and are found in about 80% of infant ALL but only a few percent of older children.
+- iAMP21 is detected by FISH, but it affects only about 2% of B-ALL, not 25%. It is a high-risk lesion that does better with intensified therapy.
+
+@W bb2b59a24f
+E: Trisomies 4 and 10 within high hyperdiploid ALL ("double trisomy") identify an especially good outcome and are used in COG low-risk assignment.
+- Trisomies 8 and 12 are not the favourable combination in hyperdiploid ALL. Trisomy 8 is a common secondary change in AML and MDS.
+- Trisomies 21 and X are the commonest gains in hyperdiploid ALL, but they are not the specific favourable markers; trisomies 4 and 10 are.
+- Trisomies 5 and 7 have no special favourable meaning in ALL. Loss of 5 or 7 (monosomy) is an adverse change in AML and MDS.
+- Trisomies 13 and 18 are not the favourable pair in ALL. As constitutional conditions they are Patau and Edwards syndromes.
+
+@W e1d1896ac4
+E: Childhood Ph+ ALL usually has the minor (m-bcr) breakpoint producing p190; CML usually has the major breakpoint producing p210.
+- p210 is the typical BCR–ABL1 protein of CML. It is found in only a minority of Ph+ ALL.
+- p230 comes from the micro (μ-bcr) breakpoint and is associated with neutrophilic CML, not Ph+ ALL.
+- p110 is not a BCR–ABL1 isoform; the recognised ones are p190, p210 and p230.
+- p53 is the TP53 tumour suppressor protein, not a fusion protein. Germline TP53 mutation (Li–Fraumeni) is linked to low hypodiploid ALL.
+
+@W 29fb771174
+E: TCF3–HLF t(17;19) is found in about 1% of B-ALL and presents with hypercalcaemia and DIC; it is nearly incurable with chemotherapy alone.
+- t(1;19) TCF3–PBX1 is not linked to hypercalcaemia or DIC. It is found in about 5% of B-ALL with a high WBC and a higher CNS relapse risk, and does well on modern intensive therapy.
+- t(12;21) ETV6–RUNX1 is not linked to hypercalcaemia. It is the cryptic favourable fusion of children aged 2–10, found in about 25% of B-ALL.
+- t(5;14) IL3–IGH is not linked to hypercalcaemia. It drives IL-3 overproduction and presents with marked eosinophilia, sometimes with heart damage.
+- t(8;14) MYC–IGH is not linked to hypercalcaemia in ALL. It defines Burkitt lymphoma/leukaemia, treated with short intensive B-NHL therapy.
+
+@W df10e28a33
+E: Low hypodiploid ALL (32–39 chromosomes) is strongly associated with germline TP53 mutation, so Li–Fraumeni testing (and family counselling) is advised.
+- Fanconi anaemia is not linked to hypodiploid ALL. It predisposes mainly to AML/MDS and squamous cell cancers.
+- Down syndrome is not linked to hypodiploidy. It is associated with CRLF2-rearranged B-ALL and with myeloid leukaemia of DS.
+- NF1 is not linked to hypodiploid ALL. It predisposes to JMML, optic gliomas and malignant peripheral nerve sheath tumours.
+- Bloom syndrome is not linked to hypodiploid ALL. It is a chromosomal breakage syndrome (BLM) with high leukaemia and lymphoma risk.
+
+@W f1221969b0
+E: Recent studies show that HSCT in first remission gives no significant survival benefit in hypodiploid B-ALL, even for MRD-positive patients.
+- HSCT is not mandatory in hypodiploid ALL; transplant in CR1 has not shown a benefit over chemotherapy. Mandatory transplant in CR1 is not standard in any ALL subtype.
+- No subgroup, including near-haploid ALL, has a proven benefit from HSCT in CR1. Near-haploid (24–31 chromosomes) is often linked to Ras-pathway and NF1 lesions.
+- No study shows a 50% survival gain from HSCT in hypodiploid ALL; the reported benefit is none.
+- Transplant is not reserved for MRD-negative patients; they do well without it. Where HSCT is considered at all, it is for persistent MRD.
+
+@W 97f5e044e9
+E: iAMP21 is intrachromosomal amplification of chromosome 21, defined by at least four extra RUNX1 copies (five or more in total) on one abnormal chromosome 21; it is about 2% of B-ALL.
+- Trisomy 21 in the leukaemic clone is a whole-chromosome gain, common in hyperdiploid ALL, not iAMP21.
+- t(12;21) is the ETV6–RUNX1 fusion, which also involves RUNX1 but is a translocation, not an amplification, and is favourable.
+- Constitutional Down syndrome is a germline trisomy 21 that raises ALL and myeloid leukaemia risk; it is not iAMP21.
+- iAMP21 is an amplification, not a deletion of 21q. RUNX1 copy number is increased, not lost.
+
+@W 9d522513d3
+E: TCF3–PBX1 t(1;19) ALL presents with a high WBC and was once adverse, but modern intensive therapy has removed its adverse impact; it retains a higher CNS relapse risk.
+- It is not uniformly fatal; with intensive therapy its outcome is good. Near-incurable disease describes TCF3–HLF t(17;19).
+- Hypercalcaemia and DIC belong to TCF3–HLF t(17;19), not t(1;19).
+- It is not an indication for HSCT in first remission. HSCT in CR1 is kept for persistent MRD or rare very high-risk lesions.
+- It is not mainly an infant lesion; it occurs in older children and is commoner in Black children. Infant ALL is dominated by KMT2A rearrangements.
+
+@W 8ff80097fb
+E: DUX4-rearranged B-ALL, found by sequencing, has an excellent prognosis; MEF2D- and ZNF384-rearranged ALL fare less well.
+- MEF2D-rearranged ALL has a poor prognosis, so it is not the excellent subgroup. It occurs mainly in older children and adolescents.
+- ZNF384-rearranged ALL is intermediate, not excellent, and is often CD10-low with myeloid antigens (some cases are B/myeloid MPAL).
+- Near-haploid ALL (24–31 chromosomes) has a poor prognosis, so it is not the excellent subgroup.
+- TCF3–HLF ALL is nearly incurable with chemotherapy and presents with hypercalcaemia and DIC.
+
+@W 6bc8bf5b90
+E: KMT2A (11q23) rearrangements are found in about 80% of infant ALL, compared with only about 3% of older children.
+- About 3% is the KMT2A rate in older children (and roughly the share of ALL occurring in infants), not the rate within infant ALL.
+- About 25% underestimates KMT2A in infant ALL (about 80%). A quarter is the frequency of ETV6–RUNX1 or high hyperdiploidy in older children.
+- About 50% underestimates KMT2A in infant ALL; it is found in about 80%, and in almost all infants under 6 months.
+- 100% overstates it; about a fifth of infant ALL is KMT2A-germline, and these infants do much better.
+
+@W e875f25681
+E: High hyperdiploidy is 51–67 chromosomes (DNA index ≥1.16); it is found in about 25–30% of B-ALL and is favourable, especially with trisomies 4, 10 and 17.
+- 47–50 chromosomes is low hyperdiploidy, which lacks the favourable prognosis of high hyperdiploidy.
+- 30–39 chromosomes is low hypodiploidy, which is poor-risk and linked to germline TP53 (Li–Fraumeni).
+- 44–45 chromosomes is high hypodiploidy, which is less adverse than near-haploid or low hypodiploid ALL.
+- Over 80 chromosomes is near-triploid or near-tetraploid, not the high hyperdiploid range.
+
+@W a3ed4c5c93
+E: ETV6–RUNX1 is found in about 25% of childhood B-ALL (ages 2–10); it is cryptic on karyotype and carries an excellent prognosis, though late relapses can occur.
+- About 2% underestimates ETV6–RUNX1. About 2% is the frequency of iAMP21.
+- About 50% overestimates ETV6–RUNX1, which is about a quarter of B-ALL.
+- About 75% overestimates it. Up to 75% is the share of ALL with any structural or numerical change.
+- Less than 1% is the rate at which t(12;21) is seen on standard karyotype, because it is cryptic. By FISH it is about 25%.
+
+@W df865d335a
+E: DUX4-rearranged ALL often carries ERG deletions and expresses CD2; its excellent outcome holds even when an IKZF1 deletion is present.
+- BCR–ABL1 is absent in DUX4-rearranged ALL. BCR–ABL1 defines Ph+ ALL, treated with a TKI.
+- MYC rearrangement is not part of DUX4-rearranged ALL. MYC translocations define Burkitt lymphoma/leukaemia.
+- TP53 mutation is not characteristic of DUX4-rearranged ALL. Germline TP53 mutation is typical of low hypodiploid ALL.
+- DUX4-rearranged ALL is not hypodiploid. Hypodiploidy (under 44 chromosomes) is a separate, poor-risk subtype.
+
+@W 50bc9c6c2e
+E: IKZF1 (Ikaros) deletion is an adverse marker, especially in Ph+ and Ph-like ALL; "IKZF1plus" (with CDKN2A/B, PAX5 or PAR1 deletion and no ERG deletion) is used for stratification in some protocols.
+- It does not predict an excellent prognosis; IKZF1 deletion raises relapse risk. Its adverse effect is cancelled only in DUX4-rearranged (ERG-deleted) ALL.
+- It is not linked to a mature B phenotype. IKZF1 deletions occur in precursor B-ALL; mature B-ALL is Burkitt leukaemia.
+- It is not a T-ALL lesion; IKZF1 deletion is characteristic of B-ALL. T-ALL is driven mainly by NOTCH1 and TAL1/TLX lesions.
+- It is not exclusive to Down syndrome; it occurs in DS-ALL but mostly in non-DS Ph+ and Ph-like ALL.
+
+@W 270f6186ce
+E: iAMP21 predicts a poor outcome on standard therapy but does well when treated as high risk with intensified therapy.
+- iAMP21 is not low risk; on standard therapy it relapses more often. Low-risk lesions are ETV6–RUNX1 and high hyperdiploidy.
+- HSCT in CR1 is not needed for all iAMP21 patients, because intensified chemotherapy gives good results.
+- Standard-risk treatment without change gives an inferior outcome in iAMP21, which is why it is upgraded.
+- iAMP21 is a precursor B-ALL lesion, not mature B-ALL. Mature B-ALL is Burkitt leukaemia with a MYC rearrangement.
+
+@W a20558f529
+E: CRLF2 rearrangements (IGH–CRLF2 or P2RY8–CRLF2) account for about two-thirds of Ph-like ALL, often with JAK mutations.
+- ABL-class fusions (ABL1, ABL2, CSF1R, PDGFRB) are the TKI-sensitive group but make up only about a fifth of Ph-like ALL, not the majority.
+- JAK2 rearrangements are a small JAK–STAT subgroup of Ph-like ALL, targeted with ruxolitinib in trials.
+- EPOR rearrangements are rare in Ph-like ALL; they signal through JAK2 and are grouped with the JAK–STAT lesions.
+- BCR–ABL1 defines Ph+ ALL, so by definition it is absent in Ph-like ALL.
+
+@W d0b1e719e9
+E: EBF1–PDGFRB is an ABL-class fusion, and ABL-class Ph-like ALL responds to ABL kinase inhibitors such as dasatinib or imatinib added to chemotherapy.
+- Ruxolitinib is not the agent for PDGFRB fusions. It inhibits JAK1/2 and is studied for JAK–STAT lesions (CRLF2, JAK2, EPOR).
+- Blinatumomab alone is not the lesion-directed choice. It is a CD19×CD3 bispecific used for MRD-positive or relapsed B-ALL.
+- Sorafenib is not used for ABL-class fusions. It is a multikinase inhibitor used for FLT3-ITD AML and hepatocellular carcinoma.
+- ATRA is not used in Ph-like ALL. It is the differentiating agent for APL with PML–RARA.
+
+@W b76852a989
+E: JAK-pathway lesions in Ph-like ALL (CRLF2, JAK2, EPOR rearrangements) are being targeted with the JAK1/2 inhibitor ruxolitinib added to chemotherapy.
+- Imatinib does not target JAK2. It inhibits ABL, KIT and PDGFR, so it is used for Ph+ ALL and ABL-class Ph-like ALL.
+- Gilteritinib does not target JAK2. It is a FLT3 inhibitor used in FLT3-mutated AML.
+- Crizotinib does not target JAK2. It inhibits ALK and ROS1, as in ALK-positive ALCL, inflammatory myofibroblastic tumour and neuroblastoma.
+- Venetoclax does not target JAK2. It is a BCL-2 inhibitor used in AML and CLL and studied in relapsed ALL.
+
+@W 0e8a46f11e
+E: Ph-like lesions are much less frequent in NCI standard-risk patients, so routine screening targets NCI high-risk B-ALL.
+- Testing all NCI standard-risk patients is low yield, because Ph-like ALL is uncommon in that group (about 10%).
+- Infants are not the target group; their ALL is mostly KMT2A-rearranged and Ph-like lesions are rare.
+- Ph-like ALL is a B-ALL entity, so testing T-ALL is not useful.
+- Waiting for relapse is wrong; testing at diagnosis allows a TKI or JAK inhibitor to be added to frontline therapy.
+
+@W 7a6c4b42c9
+E: Before TKIs fewer than 40% of children with Ph+ ALL were cured; imatinib with intensive chemotherapy raised 3-year EFS to about 80%, so HSCT is no longer routine.
+- 20% is far below current results. Poor outcomes like this were seen in some pre-TKI chemotherapy series.
+- 40% is close to the historical chemotherapy-only cure rate before imatinib, not the current 3-year EFS of about 80%.
+- 60% underestimates current imatinib-plus-chemotherapy results (about 80% 3-year EFS).
+- 98% overstates it; Ph+ ALL remains a higher-risk subtype. Outcomes this high are seen in low-risk ETV6–RUNX1 or hyperdiploid ALL.
+
+@W e6da64a087
+E: Ph-like (BCR–ABL1-like) ALL has a gene expression profile like Ph+ ALL but no BCR–ABL1 fusion; it carries kinase-activating lesions and does poorly on conventional therapy.
+- BCR–ABL1 found only by FISH still means Ph+ ALL, because the fusion is present.
+- t(9;22) with a p210 transcript is Ph+ disease (the CML-type transcript), not Ph-like.
+- A Ph chromosome means Ph+ ALL, whatever the ploidy.
+- KMT2A rearrangement is a separate B-ALL subtype, typical of infants, not Ph-like ALL.
+
+@W 34b4c161c0
+E: CRLF2 rearrangements are especially common in Down syndrome ALL (about half) and in Hispanic patients, often with JAK2 mutations.
+- Infant ALL is dominated by KMT2A rearrangements, not CRLF2.
+- CRLF2 lesions occur in B-ALL, not T-ALL. T-ALL is driven by NOTCH1 and TAL1/TLX/HOXA lesions.
+- ETV6–RUNX1 ALL is a separate favourable subtype that does not typically carry CRLF2 lesions.
+- Burkitt leukaemia is driven by MYC translocations, not CRLF2.
+
+@W 9176bc758a
+E: ABL-class fusions (ABL1, ABL2, PDGFRB, CSF1R) respond to imatinib or dasatinib; JAK–STAT lesions are targeted with ruxolitinib instead.
+- CRLF2 rearrangements activate JAK–STAT signalling, so ABL inhibitors do not target them; ruxolitinib is being studied.
+- EPOR rearrangements signal through JAK2, so they are JAK–STAT lesions, not ABL-class.
+- JAK2 point mutations are JAK–STAT lesions, often with CRLF2 rearrangement, and are not sensitive to ABL TKIs.
+- KRAS mutations activate Ras signalling, not ABL; they are common in hyperdiploid ALL and relapse.
+
+@W cb4792367b
+E: Ph-like ALL rises with age: about 10% of standard-risk children, about 13% of high-risk children and about 20–27% of adolescents and young adults.
+- About 1% is far too low for AYAs. About 1% is the frequency of TCF3–HLF ALL.
+- About 50% overestimates Ph-like ALL in AYAs. About half is the share of Ph-like ALL that carries a CRLF2 rearrangement (two-thirds in some series).
+- About 80% overestimates it; Ph-like ALL is about a fifth to a quarter of AYA ALL.
+- Under 0.1% is far too low; Ph-like ALL is one of the commonest high-risk subtypes in older patients.
+
+@W 73bcc1e203
+E: COG AALL0031 and EsPhALL showed TKI plus chemotherapy gives results similar to HSCT, so transplant in CR1 is kept for poor early responders with persistent MRD.
+- HSCT is no longer mandatory for all; trials showed good responders do as well with TKI and chemotherapy.
+- "Never" is wrong; HSCT is still used for poor responders with persistent MRD.
+- T315I is not the only indication. T315I is the gatekeeper mutation, treated with ponatinib or asciminib.
+- Ph+ ALL is rare in infants, so this is not an infant-specific indication. Infant ALL is mostly KMT2A-rearranged.
+
+@W 61c97fb457
+E: Dasatinib penetrates the CNS better than imatinib and is active against many imatinib-resistant mutations; it was used in COG AALL1122 and EsPhALL2017.
+- Imatinib has poor CNS penetration, which is why dasatinib is preferred. Imatinib was the first TKI used with chemotherapy in AALL0031.
+- Ruxolitinib is a JAK1/2 inhibitor for JAK–STAT Ph-like lesions, not a BCR–ABL1 inhibitor.
+- Crizotinib inhibits ALK and ROS1, not BCR–ABL1. It is used in ALK-positive ALCL and inflammatory myofibroblastic tumour.
+- Sorafenib is not used in Ph+ ALL. It is a multikinase (FLT3) inhibitor used in FLT3-ITD AML.
+
+@W a9e0ee1ad6
+E: The gatekeeper mutation T315I blocks imatinib, dasatinib and nilotinib; it remains sensitive to ponatinib and asciminib.
+- E255K is a P-loop mutation that causes imatinib resistance but often remains sensitive to dasatinib or nilotinib, so it does not block all three.
+- V617F is the JAK2 mutation of polycythaemia vera, essential thrombocythaemia and myelofibrosis, not a BCR–ABL1 mutation.
+- D816V is the KIT mutation of systemic mastocytosis (and some core-binding factor AML), not a BCR–ABL1 mutation.
+- G12D is a KRAS (or NRAS) hotspot mutation, common in relapsed ALL and JMML, not a BCR–ABL1 mutation.
+
+@W a53a2ef55d
+E: Ph+ ALL is uncommon in children (about 3–5%) but rises with age to about 25% of adult ALL; BCR–ABL1 is present in about 95% of CML.
+- About 25% is the adult Ph+ ALL frequency, not the paediatric one.
+- About 0.1% underestimates Ph+ ALL in children, which is about 3–5%.
+- About 40% overstates Ph+ ALL at any age in ALL.
+- Infant ALL is mostly KMT2A-rearranged; Ph+ ALL is rare in infants.
+
+@W f505289bb8
+E: Ph-like ALL needs molecular testing: a low-density array or CRLF2 flow screen, then targeted fusion panels or RNA sequencing to find the lesion.
+- Karyotype alone misses most Ph-like lesions, which are cryptic fusions and point mutations. It does show the Ph chromosome of Ph+ ALL.
+- Blood film morphology cannot identify a gene-expression subtype; all B-ALL subtypes look alike.
+- Trephine histology gives cellularity and fibrosis, not fusion information.
+- CSF cytology only gives CNS status (CNS1, 2 or 3), not genetic subtype.
+
+@W b2a6aed278
+E: Persistent high MRD at end of consolidation on a TKI marks poor response; these patients need intensified therapy (newer TKIs, blinatumomab) and are candidates for allogeneic HSCT.
+- De-escalation is wrong; persistent MRD signals resistant disease and high relapse risk. De-escalation is considered only for low-risk, MRD-negative patients.
+- Stopping the TKI removes the most active agent against BCR–ABL1. Mutation testing and switching TKI are the response to resistance.
+- Cranial radiotherapy does not treat marrow disease. In ALL it is reserved for selected CNS3 or CNS relapse cases.
+- Observation risks relapse in a patient with persistent disease; MRD positivity needs action.
+
+@W a16a1af828
+E: NCI standard risk needs both age 1–9.99 years and WBC under 50 × 10⁹/L (50,000/μL), as in a 4-year-old with 30,000/μL.
+- Age 11 years is NCI high risk whatever the WBC, because age 10 or above is a high-risk criterion.
+- Age 8 months is infant ALL, which is outside NCI risk groups and treated on infant protocols because of KMT2A rearrangement and poor outcome.
+- A WBC of 80,000/μL is NCI high risk, because it exceeds 50,000/μL, even at the favourable age of 3.
+- Age 15 years is NCI high risk whatever the WBC. Adolescents also have more T-ALL and Ph-like ALL.
+
+@W ed46ef4dd9
+E: In COG B-ALL risk assignment, day-29 marrow MRD of 0.01% or more is positive and leads to intensified therapy.
+- 1% is far above the COG day-29 threshold. Persistent MRD of 1% or more is very high risk.
+- 5% is the morphological remission threshold (M1 marrow), not an MRD cut-off.
+- 0.1% is used at other time points, such as end of consolidation in T-ALL, not as the day-29 B-ALL threshold.
+- 25% defines an M3 marrow, which is induction failure, not MRD positivity.
+
+@W c16839f6e5
+E: Many T-ALL patients are still MRD-positive at end of induction but do well; MRD at end of consolidation (0.1% or more) separates outcomes best and defines very high risk.
+- Day 8 blood MRD is used in B-ALL risk algorithms and is less discriminating in T-ALL.
+- Day 15 marrow is a BFM timepoint for early response, not the key COG timepoint for T-ALL.
+- Day-29 marrow alone overcalls risk in T-ALL, because slow early clearance is common and often harmless.
+- The start of maintenance is too late to change intensification.
+
+@W 9ddcb7c931
+E: Marrow status is graded M1 (≤5% blasts), M2 (5–25%) and M3 (>25%); an M3 marrow after induction is induction failure.
+- Under 5% blasts is M1, the morphological remission marrow.
+- Over 25% blasts is M3, which after induction means induction failure.
+- Over 50% is not a separate category; it falls within M3.
+- 1–5% blasts is still M1, though MRD testing may show residual disease.
+
+@W 5dfd211750
+E: Next-generation sequencing of immunoglobulin/TCR rearrangements detects 1 leukaemic cell in 10⁶, the most sensitive MRD method.
+- Multicolour flow cytometry detects about 1 in 10⁴, less sensitive than NGS, but it is fast and widely used (COG).
+- PCR of Ig/TCR rearrangements detects about 1 in 10⁵, sensitive but still below NGS. It is the standard MRD method in BFM protocols.
+- FISH detects about 1 in 10³, too insensitive for MRD; it is used to find fusions such as ETV6–RUNX1 at diagnosis.
+- Conventional cytogenetics detects about 2 in 100 cells, useful only for gross abnormalities at diagnosis.
+
+@W a6dab58695
+E: A DNA index above 1.16 (or more than 50 chromosomes) marks favourable high hyperdiploid ALL; a DNA index below 0.81 marks hypodiploidy.
+- 0.81 is the hypodiploid cut-off; a DNA index below it means fewer than 44 chromosomes and a poor prognosis.
+- 1.00 is a normal diploid DNA content.
+- 0.95 is within the near-diploid range, not favourable hyperdiploidy.
+- 2.0 would be near-tetraploid, not the high hyperdiploid range.
+
+@W 1a0ab5c7ae
+E: Infants under 1 year have the worst outcome in childhood ALL, largely because of KMT2A rearrangements; adolescents come next.
+- 1–5 years is the most favourable age group, with the most ETV6–RUNX1 and hyperdiploid ALL.
+- 5–10 years is still favourable, within NCI standard risk up to 9.99 years.
+- 10–15 years is NCI high risk and worse than ages 1–9, but still better than infancy.
+- Young girls (2–5 years) have the best outcomes of all.
+
+@W 1f72eea4bd
+E: NCI high risk is age 10 years or more, or WBC 50 × 10⁹/L or more; standard risk is age 1–9.99 with WBC under 50. Infants are treated separately.
+- Infants under 1 year are a separate group with their own protocols, not the NCI high-risk definition.
+- 20 × 10⁹/L is not the NCI cut-off; the threshold is 50 × 10⁹/L.
+- Female sex is not an NCI criterion and is, if anything, slightly favourable.
+- CD10 positivity is a feature of common precursor B-ALL and, if anything, favourable; CD10 negativity is typical of infant KMT2A ALL.
+
+@W 2d033e6009
+E: End-of-induction MRD sums up leukaemia biology, host pharmacogenomics and adherence in one measure of response, so it outperforms presenting features.
+- MRD does not measure only pharmacokinetics; it reflects leukaemia biology, host genetics and adherence too.
+- MRD does not replace cytogenetics; genetics and MRD are combined for risk assignment.
+- MRD is not independent of therapy; it is a direct measure of response to treatment given.
+- Marrow MRD does not predict CNS status, which comes from CSF examination.
+
+@W d1a810905f
+E: CNS3 at diagnosis (5 or more WBC/μL with blasts, or a cranial nerve palsy or mass) raises CNS relapse risk; it moves the patient to a higher risk group with more intrathecal therapy and, in some protocols, cranial radiotherapy.
+- It is not without prognostic meaning; CNS3 raises CNS relapse risk.
+- It is not a standard-risk feature; CNS3 makes the patient higher risk.
+- CNS3 alone is not an indication for HSCT in CR1. Transplant is for persistent MRD or very high-risk genetics.
+- Testicular radiotherapy is for testicular disease that persists after induction, not for CNS3.
+
+@W 5f483725ab
+E: Day 8 blood MRD adds prognostic information to end-of-induction marrow MRD and is used in some COG algorithms, such as eligibility for the low-risk group.
+- It does not replace marrow MRD; end-of-induction marrow MRD remains the key measure.
+- It does have prognostic value, which is why it is measured.
+- It is used in B-ALL protocols, not only T-ALL; in T-ALL, end-of-consolidation MRD matters most.
+- It says nothing about CNS status, which is defined by CSF examination.
+
+@W d1e2f6c80e
+E: In BFM protocols, prednisone poor response is 1,000 or more blasts/μL in blood on day 8, after 7 days of prednisone and one intrathecal methotrexate; it identifies higher risk.
+- Zero blasts on day 8 is a good prednisone response, not a poor one.
+- A WBC over 50 × 10⁹/L at diagnosis is an NCI high-risk criterion, not the day-8 response definition.
+- An M1 marrow on day 15 is a good early response, not a poor one.
+- Vomiting the prednisone is not a response category; the definition depends on blood blasts on day 8.
+
+@W e8ca27ec96
+E: Boys have historically had slightly worse outcomes, partly from testicular relapse, so older COG protocols gave boys longer maintenance; newer protocols use the same length for both sexes.
+- Girls do slightly better, not much worse, so this is reversed.
+- A small male disadvantage has been observed, so "no difference" is wrong.
+- Older COG protocols treated boys longer, not girls.
+- Boys had more late relapses, including testicular relapses, not fewer.
+
+@W 692d55d54b
+E: NOTCH1/FBXW7 mutation without RAS/PTEN alterations has been linked to a favourable outcome in some T-ALL studies; overall, MRD is the dominant prognostic factor in T-ALL.
+- KMT2A-rearranged ETP-ALL is not a favourable subgroup. KMT2A rearrangements are rare in T-ALL and more typical of infant B-ALL and monocytic AML.
+- TP53 mutation is adverse in leukaemia. Germline TP53 is the Li–Fraumeni lesion linked to low hypodiploid B-ALL.
+- Hypodiploidy is a B-ALL feature with a poor prognosis, not a T-ALL subtype.
+- BCR–ABL1 is rare in T-ALL and is not favourable. It defines Ph+ B-ALL and CML.
+
+@W 9033a055be
+E: Obesity at diagnosis is linked to higher MRD and more relapse (adipocytes protect blasts and alter drug distribution) and to more toxicity, such as asparaginase hepatotoxicity and osteonecrosis.
+- Obesity worsens outcome rather than improving it.
+- Obese patients have more toxicity, not less: hepatotoxicity, osteonecrosis, hyperglycaemia and thrombosis.
+- Obesity has measurable effects on MRD and survival, so "no effect" is wrong.
+- Hyperglycaemia is only one effect; obesity also raises MRD and relapse risk.

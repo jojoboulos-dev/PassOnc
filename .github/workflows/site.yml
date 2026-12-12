@@ -17,6 +17,7 @@ jobs:
       - name: Build data.json
         working-directory: source
         run: |
+          set -o pipefail
           python3 tools/build.py bank data.json | tee build.log
           if grep -q "BADQ" build.log; then echo "::error::A question does not have exactly 5 options (one marked with *). See the BADQ lines:"; grep BADQ build.log | head -20 | sed 's/^/::error::/'; exit 1; fi
       - name: Build index.html

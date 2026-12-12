@@ -1,0 +1,314 @@
+@W 301f7a8d5f
+E: NCI standard-risk B-ALL gets a 3-drug induction of dexamethasone, vincristine and PEG-asparaginase with intrathecal therapy; high-risk patients add an anthracycline (4-drug induction).
+- Prednisone, vincristine and daunorubicin is not the COG standard-risk induction. Daunorubicin (an anthracycline) is added only in the 4-drug induction for high-risk patients.
+- Cytarabine, daunorubicin and etoposide is not ALL therapy. It is an AML induction regimen (ADE).
+- Vincristine, doxorubicin and cyclophosphamide is not a COG ALL induction. VDC is the backbone of Ewing sarcoma and rhabdomyosarcoma regimens.
+- Methotrexate, 6-MP and vincristine is not an induction. Daily 6-MP and weekly methotrexate with vincristine pulses make up ALL maintenance.
+
+@W 86e1b0947c
+E: In high-risk B-ALL (COG AALL0232), interim maintenance with high-dose methotrexate 5 g/m² and leucovorin rescue beat Capizzi escalating methotrexate; in T-ALL the result was the opposite.
+- Capizzi escalating methotrexate was inferior to high-dose methotrexate in high-risk B-ALL (AALL0232). It was the better arm in T-ALL (AALL0434) and in standard-risk B-ALL.
+- Oral methotrexate is not an interim maintenance strategy. Weekly oral methotrexate with daily 6-MP is the maintenance phase.
+- Cranial radiotherapy is not interim maintenance. It is now limited mostly to CNS3 disease.
+- A second delayed intensification did not improve outcome; one delayed intensification is beneficial, a second adds nothing.
+
+@W 08fbf6085a
+E: Dexamethasone improves outcome in standard-risk ALL, but in children older than 10 years it raises the risk of osteonecrosis, so older children often get prednisone in induction.
+- Pancreatitis is an asparaginase toxicity, not a result of swapping prednisone for dexamethasone.
+- Haemorrhagic cystitis is caused by cyclophosphamide and ifosfamide (acrolein) and is prevented with mesna and hydration.
+- Cardiomyopathy is an anthracycline (daunorubicin, doxorubicin) toxicity, reduced by dexrazoxane.
+- Ototoxicity is a platinum toxicity, mainly cisplatin, and not a steroid effect.
+
+@W e457451d7f
+E: COG trials showed that one delayed intensification improves outcome in both standard- and high-risk ALL, while a second one adds no benefit.
+- Delayed intensification is not harmful in standard-risk patients; it improves their outcome too.
+- Two delayed intensifications are not needed; CCG 1991 showed a second one did not help.
+- Delayed intensification cannot replace induction. It is a re-induction and re-consolidation given months later.
+- Delayed intensification is used in both B-ALL and T-ALL, not only T-ALL.
+
+@W 27f21c4a61
+E: Better systemic and intrathecal therapy has removed cranial radiotherapy for nearly everyone; COG keeps it for CNS3 at diagnosis, and some groups (St Jude) omit it even then.
+- Most high-risk patients no longer receive cranial radiotherapy; it is kept for CNS3.
+- Sex is not an indication for cranial radiotherapy. Boys historically had longer maintenance because of testicular relapse.
+- CNS2 is treated with extra intrathecal chemotherapy, not cranial radiotherapy.
+- t(12;21) ETV6–RUNX1 is a favourable B-ALL lesion and never an indication for radiotherapy.
+
+@W d9ee58732a
+E: Complete remission needs under 5% marrow blasts with recovering counts (ANC ≥500/μL, platelets ≥75,000/μL), no extramedullary disease and a normal CSF.
+- 1% is not the morphological threshold; CR is defined at under 5% blasts. Values like 1% belong to MRD reporting.
+- 10% is above the CR threshold; a marrow with 5–25% blasts is M2.
+- 25% is the upper limit of M2; above 25% is an M3 marrow, which after induction is induction failure.
+- 0.01% is the MRD positivity threshold used in COG risk assignment, not the morphological remission definition.
+
+@W ca6c8b6d41
+E: Three- or four-drug induction puts 95–98% of children with ALL into remission.
+- 50–60% reflects remission rates from decades ago, before modern multi-agent induction.
+- 70–75% is too low for contemporary induction; it is closer to complete remission rates in AML.
+- 80–85% underestimates contemporary ALL induction. It is closer to current overall survival in AML or 5-year survival in infant ALL without KMT2A rearrangement.
+- 100% is never reached; about 2% have induction failure and a small number die during induction.
+
+@W d25d0750c2
+E: Older COG protocols gave boys an extra year of maintenance; other groups found no benefit, so current COG protocols treat both sexes for 2 years from the start of interim maintenance.
+- One extra year for boys was the older COG practice, now abandoned.
+- Two extra years for boys were never standard.
+- Boys were never treated for a shorter time; if anything they were treated longer.
+- Testicular biopsy is not used to set treatment length; it is reserved for a testis that stays enlarged after induction.
+
+@W 0428b98550
+E: The low-risk regimen needs NCI standard risk, favourable genetics (ETV6–RUNX1 or double trisomy 4 and 10), CNS1 and MRD under 0.01% in day-8 blood and day-29 marrow; 5-year EFS is about 97%.
+- NCI high-risk patients are not eligible for low-risk therapy, even if MRD-negative.
+- T-ALL is excluded from the low-risk regimen; T-ALL risk is set by MRD at end of consolidation.
+- Down syndrome patients are treated on modified regimens because of treatment toxicity, not on the low-risk arm.
+- CNS3 status excludes low-risk assignment and moves the patient to a higher risk group.
+
+@W 14c3ae5ae4
+E: Interim maintenance delivers methotrexate (high-dose with leucovorin rescue, or Capizzi escalating) with vincristine, giving CNS-directed and systemic consolidation.
+- It is not hormonal therapy; steroids are given in induction, delayed intensification and maintenance pulses.
+- Stem cell harvesting is not part of ALL therapy; autologous transplant has no role in ALL.
+- Cranial radiotherapy is not interim maintenance; it is now limited mostly to CNS3.
+- It is not a rest phase; it is methotrexate-based chemotherapy. Asparaginase is given in induction and delayed intensification.
+
+@W d9a5ab4890
+E: Maintenance is daily oral 6-MP and weekly oral methotrexate, with periodic vincristine and steroid pulses and intrathecal methotrexate, titrated to an ANC of 0.5–1.5 × 10⁹/L.
+- High-dose cytarabine is not ALL maintenance. It is the backbone of AML consolidation.
+- Imatinib is not given to all patients; it is added only in Ph+ ALL (and ABL-class Ph-like ALL).
+- Anthracyclines are not given weekly in maintenance; they are used in induction (high risk) and delayed intensification.
+- Cranial radiotherapy is not a maintenance treatment; it is a single course now limited mostly to CNS3.
+
+@W c785ef80c6
+E: Effective intrathecal therapy (methotrexate or triple intrathecal) with systemic high-dose methotrexate and dexamethasone lets most patients avoid cranial radiotherapy (St Jude Total XV).
+- Oral prednisone alone is weaker in the CNS than dexamethasone, which penetrates better.
+- Daily 6-MP alone has little CNS activity; it is a systemic maintenance drug.
+- Omitting asparaginase worsens outcome; asparaginase is a key systemic drug and also depletes CSF asparagine.
+- Hydroxyurea has no role in ALL CNS therapy. It is used for sickle cell disease and to lower counts in CML and hyperleukocytosis.
+
+@W 9e4ba59555
+E: COG AALL1731 added two blinatumomab blocks to chemotherapy in standard-risk B-ALL and improved 3-year disease-free survival (about 97.5% vs 90%); it is being adopted in frontline therapy.
+- It did not worsen outcome; DFS improved, and the randomisation was stopped early for benefit.
+- It did have an effect: a significant improvement in disease-free survival.
+- It did not increase CNS relapse; the gain came mainly from fewer marrow relapses.
+- It was not abandoned for toxicity; the trial changed practice.
+
+@W 59f7d778e3
+E: Dexamethasone penetrates the CNS better than prednisone and lowers CNS relapse, at the cost of more infections, osteonecrosis (especially over 10 years) and behavioural effects.
+- Dexamethasone raises, not lowers, osteonecrosis risk, especially in children over 10.
+- Dexamethasone causes more infections than prednisone, not fewer.
+- Dexamethasone causes more hyperglycaemia, not less.
+- Dexamethasone causes more behavioural and mood effects, not none.
+
+@W 2a6880ee79
+E: 6-MP and methotrexate are titrated to keep the ANC at about 0.5–1.5 × 10⁹/L; under-dosing (a high ANC) is linked to relapse, so adherence is checked.
+- An ANC over 5 × 10⁹/L suggests under-dosing or poor adherence and is linked to higher relapse risk.
+- An ANC under 0.1 × 10⁹/L is dangerous neutropenia; doses would be held.
+- Fully normal counts mean under-treatment; mild myelosuppression is the aim.
+- Counts are monitored closely; ANC titration is central to maintenance.
+
+@W 4099da57fc
+E: Nelarabine, a prodrug of ara-G, is selectively toxic to T-lymphoblasts; in COG AALL0434 it raised 4-year DFS from 83.3% to 88.9%.
+- Clofarabine is not the ara-G prodrug. It is a purine analogue used in relapsed B-ALL and AML.
+- Fludarabine is not the ara-G prodrug. It is used in reduced-intensity conditioning and in FLAG salvage for AML.
+- Cladribine is not the ara-G prodrug. It is used in refractory Langerhans cell histiocytosis and in AML.
+- Gemcitabine is not the ara-G prodrug. It is a cytidine analogue used in relapsed Hodgkin lymphoma and some sarcomas.
+
+@W 1076f855bf
+E: In COG AALL0434, Capizzi escalating methotrexate beat high-dose methotrexate in T-ALL (5-year DFS 91.5% vs 85.3%), the opposite of high-risk B-ALL.
+- High-dose methotrexate was the inferior arm in T-ALL, though it was the better arm in high-risk B-ALL (AALL0232).
+- Oral methotrexate is a maintenance drug, not an interim maintenance arm.
+- All arms included interim maintenance; omitting it was never tested.
+- Cranial irradiation was not an interim maintenance arm; in AALL0434 it was restricted to CNS3 and some high-risk patients.
+
+@W 924eced34d
+E: Activating NOTCH1 mutations occur in more than 50% of T-ALL, and FBXW7 loss in about 20%; both drive MYC expression.
+- FLT3 mutations are mainly an AML lesion (FLT3-ITD), though they occur in some ETP-ALL.
+- KRAS mutations occur in a minority of T-ALL; they are commoner in B-ALL, especially hyperdiploid and relapsed ALL.
+- TP53 mutations are uncommon at diagnosis; they are commoner at relapse and in low hypodiploid B-ALL.
+- PAX5 is a B-lineage transcription factor gene, altered in about a third of B-ALL, not T-ALL.
+
+@W 2ca6c003ec
+E: In T-ALL, end-of-consolidation MRD of 0.1% or more (or induction failure) defines very high risk, so 0.5% is very high risk.
+- Standard risk needs day-29 MRD under 0.01% with an M1 marrow and CNS1; 0.5% at end of consolidation is far above that.
+- Intermediate risk is day-29 MRD of 0.01% or more but end-of-consolidation MRD under 0.1%; 0.5% exceeds that.
+- "Low risk" is not a COG T-ALL category; even standard risk requires MRD negativity at day 29.
+- WBC does not set T-ALL risk in current COG protocols; MRD response does.
+
+@W 7922afe3a7
+E: In T-ALL, MRD response is the main determinant of outcome and drives COG risk assignment.
+- WBC at diagnosis has lost most prognostic power in T-ALL with modern therapy.
+- Age is less influential than MRD in T-ALL; it remains part of NCI risk in B-ALL.
+- Mediastinal mass size is not independently prognostic, though it matters for anaesthetic safety.
+- NOTCH1 status has some prognostic value but much less than MRD.
+
+@W e4639333c6
+E: Induction failure in T-ALL is a poor-risk feature; up to about half of these patients eventually relapse, so many physicians recommend HSCT in first remission.
+- T-ALL is not resistant to all chemotherapy; most patients respond and are cured with chemotherapy alone.
+- Cranial radiotherapy is possible in T-ALL and is given for CNS3; it is not the reason for HSCT.
+- Nelarabine is not contraindicated; it is part of frontline T-ALL therapy.
+- Nelarabine is effective in T-ALL; AALL0434 showed it improves DFS.
+
+@W 8d2cd09c32
+E: CDKN2A/B deletions are the commonest lesion in T-ALL (about 70%); NOTCH1 activation is found in over 50%, and TAL1, TLX1, TLX3 and HOXA define subgroups.
+- BCR–ABL1 is rare in T-ALL. It is the Ph+ B-ALL and CML fusion; NUP214–ABL1 is the ABL fusion of T-ALL.
+- ETV6–RUNX1 is a B-ALL lesion, the commonest structural rearrangement in children aged 2–10.
+- High hyperdiploidy is a B-ALL lesion found in about 25–30% of cases and is favourable.
+- TCF3–PBX1 t(1;19) is a B-ALL lesion found in about 5%, with a high WBC and a pre-B phenotype.
+
+@W 55ade575cf
+E: TLX1 (HOX11)-rearranged T-ALL, usually t(10;14), has a cortical phenotype and an excellent prognosis.
+- KMT2A-rearranged ETP-ALL is not favourable; ETP-ALL has stem-cell-like biology.
+- NUP214–ABL1 T-ALL without a TKI is not favourable; with an ABL inhibitor it may respond.
+- TP53-mutated leukaemia has an adverse prognosis.
+- Induction failure is a very high-risk feature in T-ALL.
+
+@W 041ce842e2
+E: NUP214–ABL1, an episomal amplified fusion in about 6% of T-ALL, is an ABL-class lesion that may respond to imatinib or dasatinib.
+- ATRA does not target NUP214–ABL1. It is the differentiating agent for APL with PML–RARA.
+- Rituximab does not act on T-ALL. It targets CD20 on B cells and is used in Burkitt and other B-NHL.
+- Blinatumomab does not act on T-ALL. It targets CD19 on B cells and is used in B-ALL.
+- Crizotinib does not target ABL. It inhibits ALK and ROS1, as in ALK-positive ALCL.
+
+@W ea15fe7802
+E: T-lymphoblasts express CD38, and the anti-CD38 antibody daratumumab with chemotherapy produced responses in relapsed T-ALL (DELPHINUS).
+- Blinatumomab targets CD19, which T-ALL lacks. It is used in B-ALL.
+- Rituximab targets CD20 on B cells. It is used in mature B-cell lymphomas and Burkitt leukaemia.
+- Inotuzumab ozogamicin targets CD22 on B cells. It is used in relapsed B-ALL.
+- Gemtuzumab ozogamicin targets CD33. It is used in CD33-positive AML.
+
+@W f73bb05148
+E: Nelarabine causes somnolence, peripheral neuropathy and, rarely, a Guillain–Barré-like ascending paralysis; neurotoxicity is dose-limiting and checked before each course.
+- Cerebellar ataxia alone is not its typical pattern. Cerebellar toxicity is classic for high-dose cytarabine.
+- Hearing loss is a platinum (cisplatin, carboplatin) toxicity, not a nelarabine effect.
+- Ototoxicity with tinnitus is a platinum toxicity; it is also seen with aminoglycosides.
+- Retinal detachment is not a nelarabine effect. Retinal toxicity in oncology is linked to MEK inhibitors and to radiotherapy.
+
+@W 6a581536e9
+E: Current COG practice gives cranial radiotherapy in T-ALL mainly to CNS3 patients (and, in some protocols, very high-risk patients); St Jude omits it entirely with intensified intrathecal therapy.
+- Most T-ALL patients no longer receive cranial radiotherapy; AALL0434 restricted it.
+- "No patients at any time" is wrong; CNS3 patients still receive it in COG protocols.
+- A mediastinal mass is not an indication for cranial radiotherapy; it reflects thymic disease.
+- Sex is not an indication for cranial radiotherapy.
+
+@W 6832fd5613
+E: T-ALL typically presents in older boys with hyperleukocytosis, a mediastinal mass, pleural effusions and CNS involvement.
+- Age 2–5 with a low WBC is the profile of standard-risk precursor B-ALL.
+- Female infants with hepatosplenomegaly fit infant ALL, which is B-lineage and KMT2A-rearranged.
+- Hypercalcaemia with DIC suggests TCF3–HLF t(17;19) B-ALL.
+- A normal LDH is unlikely; T-ALL usually has a high LDH from its large tumour burden.
+
+@W bcce6fe26c
+E: Relapsed T-ALL is hard to salvage, with survival under 30%; nelarabine-based reinduction followed by HSCT is the usual approach.
+- About 80% overestimates salvage in relapsed T-ALL. Salvage that high is seen only in late isolated B-ALL relapses.
+- About 95% grossly overestimates salvage; it is closer to frontline cure rates in low-risk B-ALL.
+- About 60% with chemotherapy alone overestimates; chemotherapy alone rarely salvages relapsed T-ALL.
+- T-ALL does relapse, often early and often in the marrow or CNS.
+
+@W 5525a33acc
+E: COG AALL1231 added bortezomib to chemotherapy; it improved outcome in T-lymphoblastic lymphoma but not in T-ALL, and cranial radiotherapy was largely omitted.
+- Bortezomib did not worsen outcomes overall; it helped T-LBL and was neutral in T-ALL.
+- It did not replace asparaginase, which remained part of the backbone.
+- Steroids were not omitted; dexamethasone remained part of therapy.
+- It was given to children and young adults, not only infants.
+
+@W 013377724c
+E: Infant ALL blasts are early pro-B cells: CD10-negative, often with myeloid antigens, and KMT2A-rearranged in about 75–80%.
+- CD10-positive blasts with t(12;21) are typical of children aged 2–10, not infants.
+- Hyperdiploidy is typical of children aged 2–10 and is rare in infants.
+- Infant ALL is almost always B-lineage; T-ALL is a disease of older boys.
+- Surface Ig marks mature B (Burkitt) leukaemia, not infant pro-B ALL.
+
+@W 655746a599
+E: In infant ALL, age under 3 months, a high WBC, slow response and an 11q23 (KMT2A) translocation are independent adverse factors.
+- CD10 positivity is favourable in infants; CD10 negativity goes with KMT2A rearrangement and a poor outcome.
+- Sex is not an independent risk factor in infant ALL.
+- A low WBC is favourable; a high WBC is adverse.
+- Hyperdiploidy is rare in infants and is a favourable lesion in older children.
+
+@W bb7ad1e404
+E: Interfant-06 found that only high-risk infants (KMT2A-rearranged, under 6 months, with WBC ≥300 × 10⁹/L or poor prednisone response) may benefit from HSCT in CR1; COG reported about 48% EFS regardless of HSCT.
+- Not all KMT2A-rearranged infants benefit; only the highest-risk subgroup.
+- Older infants without other high-risk features did not benefit from transplant.
+- KMT2A-germline infants do well with chemotherapy alone (EFS about 75% or more).
+- HSCT is not contraindicated; it may help a defined high-risk subgroup.
+
+@W 41f8216856
+E: Infant ALL (under 1 year) is rare, about 3–5% of childhood ALL, and biologically distinct, with KMT2A rearrangement in about 75–80%.
+- About 25% is the frequency of ETV6–RUNX1 (or high hyperdiploidy) in childhood B-ALL, not of infant ALL.
+- About 50% is far too high for infant ALL.
+- Under 0.1% underestimates infant ALL, which is a few percent of cases.
+- About 15% overestimates infant ALL; 15% is roughly the share of T-ALL.
+
+@W c12c3d7355
+E: KMT2A–AFF1 (AF4) t(4;11) is the commonest KMT2A fusion in infant ALL, followed by MLLT1 (ENL) t(11;19) and MLLT3 (AF9) t(9;11).
+- MLLT3 (AF9) t(9;11) is the commonest KMT2A partner in infant and childhood AML, especially monocytic AML, not infant ALL.
+- ELL t(11;19)(q23;p13.1) is mainly seen in AML; the t(11;19) of infant ALL is MLLT1 (ENL) at 19p13.3.
+- KMT2A partial tandem duplication occurs in adult AML with normal karyotype, not infant ALL.
+- ETV6 is not a KMT2A partner; it fuses with RUNX1 in t(12;21) B-ALL.
+
+@W f8edd234dd
+E: Infants with ALL often present with hyperleukocytosis, massive hepatosplenomegaly, CNS disease and leukaemia cutis.
+- A low WBC without organomegaly is the opposite of infant ALL.
+- Isolated thrombocytopenia suggests immune thrombocytopenia (ITP), not infant ALL.
+- A mediastinal mass is typical of T-ALL in older boys.
+- Hypercalcaemia is linked to TCF3–HLF t(17;19) B-ALL, not infant ALL.
+
+@W cb69a38976
+E: Interfant protocols combine ALL-type therapy with AML-type drugs (cytarabine) and high-dose methotrexate; Interfant-99 and -06 gave EFS of about 45–50% overall, lower in high-risk KMT2A-rearranged infants.
+- Pure AML therapy is not used; Interfant is an ALL-based hybrid.
+- Imatinib is for Ph+ ALL, which is rare in infants.
+- Radiotherapy and steroids alone are inadequate for a systemic leukaemia, and radiotherapy is avoided in infants.
+- Rituximab targets CD20, which infant pro-B blasts usually lack; it is used in Burkitt and other mature B-NHL.
+
+@W 4761298f91
+E: Interfant-21 pilot data showed that blinatumomab after induction markedly reduced relapse in KMT2A-rearranged infant ALL.
+- Imatinib targets BCR–ABL1 (Ph+ ALL, CML), not KMT2A-rearranged ALL.
+- Ruxolitinib targets JAK–STAT lesions in Ph-like ALL, not KMT2A-rearranged ALL.
+- Bevacizumab is an anti-VEGF antibody used in some solid tumours, not in infant ALL.
+- Rituximab targets CD20, which infant pro-B blasts lack; blinatumomab targets CD19.
+
+@W b392e96ff4
+E: Interfant high risk is KMT2A-rearranged, age under 6 months, with WBC ≥300 × 10⁹/L or poor prednisone response; these infants may benefit from HSCT in CR1.
+- KMT2A-germline infants over 9 months are low risk; they do nearly as well as older children.
+- A low WBC and CD10 positivity are favourable features, not high-risk ones.
+- Down syndrome is not an Interfant risk criterion; DS-ALL is treated on modified regimens for toxicity.
+- Sex is not an Interfant risk criterion.
+
+@W c9a8ca11ec
+E: Revumenib, a menin inhibitor approved by the FDA in 2024 (age 1 year or more), disrupts menin–KMT2A binding; differentiation syndrome and QTc prolongation are its main toxicities.
+- Venetoclax is a BCL-2 inhibitor, used in AML and CLL, not a menin inhibitor.
+- Gilteritinib is a FLT3 inhibitor used in FLT3-mutated AML.
+- Ivosidenib is an IDH1 inhibitor used in IDH1-mutated AML and cholangiocarcinoma.
+- Selinexor is an XPO1 (exportin) inhibitor used in myeloma.
+
+@W 709745cc58
+E: Infant ALL without KMT2A rearrangement has a much better prognosis, with EFS around 75% or more, close to older children.
+- KMT2A-germline infants do better, not worse, than KMT2A-rearranged infants.
+- Infant ALL, with or without KMT2A rearrangement, is B-lineage.
+- CNS disease can still occur in KMT2A-germline infants.
+- HSCT is not needed; these infants do well with chemotherapy.
+
+@W 82067c2b8f
+E: Infants have immature organ function and high treatment-related mortality from infection and toxicity, so doses are reduced by age or weight and supportive care is intensified.
+- Infants metabolise and clear many drugs less efficiently, not faster.
+- Doses are reduced for toxicity, not because the blasts are more sensitive.
+- Avoiding CNS penetration is not the reason; infants still need CNS-directed therapy.
+- Tumour lysis is prevented with hydration and rasburicase, not by reducing doses.
+
+@W 98509d4e13
+E: KMT2A-rearranged infant blasts are resistant in vitro to steroids and asparaginase but sensitive to cytarabine, which explains the hybrid Interfant regimens.
+- Infant blasts are sensitive, not resistant, to cytarabine and cladribine, which is why AML-type drugs are added.
+- Isolated anthracycline resistance is not the typical pattern in infant ALL.
+- Isolated methotrexate resistance is not the characteristic finding; high-dose methotrexate is part of Interfant.
+- There is a clear in vitro pattern: resistance to steroids and asparaginase.
+
+@W 95b8cbcfa9
+E: Identical infant twins with KMT2A-rearranged ALL show near-100% concordance, sharing one clone through placental anastomoses; this supports prenatal origin, where a single hit seems sufficient.
+- Infant ALL presents in infancy, not adolescence, so late onset contradicts prenatal origin.
+- Infection is not required; the "delayed infection" model applies to common precursor B-ALL of older children.
+- A neonatal clone is present, not absent, in KMT2A-rearranged infant leukaemia.
+- Twin concordance is very high, not absent; in older-child ALL it is about 10–20%.
+
+@W c4ef0bc2a7
+E: Infant KMT2A-rearranged leukaemia resembles therapy-related 11q23 leukaemia, suggesting in utero exposure to topoisomerase II inhibitors (some drugs, dietary flavonoids) as a cause.
+- Maternal folate supplementation is not a risk factor and may be protective.
+- Paracetamol in pregnancy has not been linked to KMT2A-rearranged infant leukaemia.
+- Stopping smoking is not a risk factor for infant leukaemia.
+- Mode of delivery is not linked to KMT2A-rearranged infant leukaemia.
