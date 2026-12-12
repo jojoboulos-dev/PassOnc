@@ -1,0 +1,209 @@
+@W 0b0f25c4d5
+E: Rhabdomyosarcoma makes up about 40% of paediatric soft-tissue sarcomas, the largest single group; the rest are non-rhabdomyosarcoma sarcomas.
+- 10% understates it; that is closer to the share of synovial sarcoma.
+- 25% understates it.
+- 60% overstates it; non-rhabdomyosarcoma sarcomas are the larger combined group.
+- 90% overstates it.
+
+@W 914a450507
+E: Costello syndrome, caused by germline HRAS mutation, combines hypertrophic cardiomyopathy, loose joints and coarse features, and RMS is its commonest tumour.
+- Noonan syndrome is mostly PTPN11-driven and carries a lower RMS risk.
+- Beckwith–Wiedemann is an 11p15 overgrowth syndrome linked to embryonal tumours.
+- Li–Fraumeni is a germline TP53 syndrome.
+- Gorlin syndrome is caused by PTCH1 and gives basal cell carcinoma and medulloblastoma.
+
+@W 5ef1bb4fe9
+E: Germline DICER1 mutations predispose to pleuropulmonary blastoma and embryonal RMS, typically of the cervix or bladder, as well as cystic nephroma and Sertoli–Leydig tumours.
+- Alveolar RMS is fusion-driven, and neuroblastoma is linked to ALK and PHOX2B.
+- Osteosarcoma and early breast cancer point to Li–Fraumeni syndrome.
+- Wilms tumour and hepatoblastoma point to Beckwith–Wiedemann.
+- MPNST points to NF1, and synovial sarcoma has no germline syndrome.
+
+@W fc0af21f26
+E: People with NF1 have a lifetime MPNST risk of up to about 15%, usually from a plexiform neurofibroma.
+- 1% understates it.
+- 50% is closer to the share of NF1 patients with plexiform neurofibromas.
+- 75% overstates it.
+- 90% overstates it; that is the penetrance of café-au-lait macules.
+
+@W 94545181b0
+E: Rhabdomyosarcoma accounts for about 3–4% of childhood cancers.
+- 15% is close to the share of CNS tumours among childhood cancers.
+- 0.1% understates it.
+- 25% is close to the share of ALL.
+- 10% overstates it.
+
+@W cf8632dfe1
+E: RMS has two age peaks: 2–6 years, mainly embryonal tumours of the head, neck and genitourinary tract, and adolescence, mainly alveolar tumours of the trunk and limbs.
+- There is no single infant peak, though infants can have spindle cell or embryonal RMS.
+- RMS is not mainly an adult tumour; pleomorphic RMS is the adult form.
+- The age distribution is bimodal.
+- Many cases occur well before adolescence.
+
+@W 42474d43ca
+E: Li–Fraumeni syndrome predisposes particularly to anaplastic embryonal RMS in young children, so TP53 testing is advised for these patients.
+- Alveolar RMS in adolescents is fusion-driven and not linked to TP53.
+- Spindle cell RMS is linked to MYOD1 or NCOA2/VGLL2 changes.
+- Pleomorphic RMS occurs mainly in adults.
+- Botryoid RMS is linked to DICER1.
+
+@W 83328548e8
+E: Beckwith–Wiedemann syndrome predisposes to embryonal tumours, including embryonal RMS, through 11p15 changes.
+- Down syndrome is linked to leukaemia, not RMS.
+- Turner syndrome is linked to gonadoblastoma when Y material is present.
+- Marfan syndrome is a connective tissue disorder without RMS risk.
+- Tuberous sclerosis is linked to SEGA, angiomyolipoma and cardiac rhabdomyoma, which is benign.
+
+@W 1868270d52
+E: NF1 is associated with embryonal RMS of the genitourinary tract, especially bladder and prostate.
+- The orbit is the classic favourable sporadic site, not linked to NF1.
+- Extremity alveolar RMS is fusion-driven and not linked to NF1.
+- Parameningeal RMS is not the NF1 site.
+- Paratesticular RMS is usually sporadic, often spindle cell.
+
+@W ef986a155b
+E: Germline DICER1 mutations are linked to embryonal RMS of the cervix, alongside pleuropulmonary blastoma.
+- Orbital RMS is sporadic and not linked to DICER1.
+- Thigh RMS is often alveolar and not linked to DICER1.
+- Nasopharyngeal RMS is parameningeal and not linked to DICER1.
+- Biliary RMS is a botryoid tumour of young children, not the DICER1 site.
+
+@W 064ec82acf
+E: Costello and Noonan syndromes are RASopathies that predispose to RMS.
+- Turner syndrome is a sex chromosome disorder, not a RASopathy.
+- Klinefelter syndrome is linked to breast cancer and mediastinal germ cell tumours.
+- Prader–Willi is an imprinting disorder of 15q.
+- Fragile X is caused by an FMR1 repeat expansion.
+
+@W 62964d2efa
+E: RMS is slightly more common in boys, at about 1.3–1.5 boys per girl.
+- Girls are slightly less affected.
+- There is a small male excess.
+- Adolescent RMS is not limited to girls.
+- The male excess is not limited to infants.
+
+@W 78b24b65c4
+E: Weak associations with RMS have been reported for parental recreational drug use and prenatal X-ray exposure.
+- Vaccinations have no link to RMS.
+- Breastfeeding has no link to RMS.
+- Fluoride has no link to RMS.
+- Mobile phones have no link to RMS.
+
+@W 8890494536
+E: Embryonal RMS makes up about 60–70% of RMS.
+- About 20–30% is the alveolar share.
+- 90% overstates the embryonal share.
+- 5% is close to the share of rarer spindle cell or pleomorphic types.
+- 40% understates the embryonal share.
+
+@W 5340cc2966
+E: Mosaic variegated aneuploidy (BUB1B) and Gorlin syndrome (PTCH1) both increase RMS risk.
+- They increase, not decrease, risk.
+- Osteosarcoma is linked to Li–Fraumeni and RB1, not these syndromes.
+- Ewing sarcoma has no strong germline syndrome.
+- Both carry cancer risk, such as medulloblastoma in Gorlin syndrome.
+
+@W e37f91c991
+E: Most alveolar RMS carry t(2;13), creating PAX3–FOXO1; a minority have t(1;13), PAX7–FOXO1.
+- t(11;22) EWSR1–FLI1 defines Ewing sarcoma.
+- t(X;18) SS18–SSX defines synovial sarcoma.
+- t(12;15) ETV6–NTRK3 marks infantile fibrosarcoma and cellular mesoblastic nephroma.
+- t(1;22) RBM15–MKL1 marks infant acute megakaryoblastic leukaemia.
+
+@W 03a94746f4
+E: Embryonal RMS characteristically shows loss of heterozygosity at 11p15.5 with IGF2 overexpression.
+- PAX3–FOXO1 defines alveolar RMS.
+- MYCN amplification is mainly found in alveolar RMS and neuroblastoma.
+- SMARCB1 loss defines rhabdoid tumour.
+- EWSR1 rearrangement defines Ewing sarcoma and related tumours.
+
+@W 14a4cd221f
+E: Fusion-negative tumours with alveolar histology behave clinically and genomically like embryonal RMS.
+- Only fusion-positive tumours behave like PAX3–FOXO1 alveolar RMS.
+- Ewing sarcoma is defined by EWSR1 fusions.
+- Synovial sarcoma is defined by SS18–SSX.
+- Undifferentiated sarcoma lacks muscle differentiation.
+
+@W fc1a187c3f
+E: Botryoid RMS needs at least one microscopic field showing a cambium layer, a dense band of tumour cells just beneath an epithelial surface.
+- PAX7–FOXO1 is a fusion of alveolar RMS.
+- Myogenin positivity confirms RMS but does not define the botryoid subtype.
+- Alveolar spaces define alveolar RMS.
+- MYOD1 mutation defines aggressive spindle cell/sclerosing RMS.
+
+@W 3366fd3f60
+E: MYOD1 L122R in spindle cell/sclerosing RMS marks aggressive behaviour, often in adolescents.
+- NCOA2 or VGLL2 fusions mark infantile spindle cell RMS with a good prognosis.
+- PAX7–FOXO1 is an alveolar RMS fusion.
+- TP53 loss is linked to anaplastic embryonal RMS, not the defining lesion here.
+- DICER1 hotspot mutations are linked to botryoid and cervical RMS.
+
+@W a0b6b6f81e
+E: PAX7–FOXO1 alveolar RMS has a better prognosis than PAX3–FOXO1, especially in metastatic disease.
+- PAX3–FOXO1 is the less favourable fusion.
+- The two fusions differ in outcome.
+- Fusion status matters even in localised disease, where it is used in risk grouping.
+- PAX6 is the aniridia gene and is not fused to FOXO1 in RMS.
+
+@W 7582f505c8
+E: Myogenin and MyoD1 are nuclear skeletal muscle transcription factors whose staining confirms RMS.
+- Neural markers such as synaptophysin mark neuroblastoma.
+- Epithelial markers such as cytokeratin mark carcinomas.
+- Vascular markers such as CD31 mark vascular tumours.
+- Lymphoid markers such as CD45 mark lymphoma.
+
+@W 95f3cadec1
+E: Alveolar RMS shows nests of tumour cells separated by fibrous septa, with central loss of cohesion that mimics lung alveoli.
+- Spindle cells in a myxoid stroma suggest embryonal or spindle cell RMS.
+- A cambium layer beneath epithelium defines botryoid RMS.
+- Pleomorphic giant cells suggest pleomorphic RMS of adults.
+- Rosettes suggest neuroblastoma or other embryonal tumours.
+
+@W 41bb6875e1
+E: PAX3–FOXO1 results from t(2;13)(q35;q14).
+- t(1;13)(p36;q14) produces PAX7–FOXO1.
+- t(11;22) produces EWSR1–FLI1 in Ewing sarcoma.
+- t(X;18) produces SS18–SSX in synovial sarcoma.
+- t(12;15) produces ETV6–NTRK3 in infantile fibrosarcoma.
+
+@W 4ea55d7528
+E: Embryonal RMS genomics is marked by 11p15 loss of heterozygosity and RAS pathway mutations.
+- PAX–FOXO1 fusions define alveolar RMS.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- MYCN amplification is mainly a feature of alveolar RMS.
+- SS18–SSX defines synovial sarcoma.
+
+@W 3d3e452197
+E: Fusion status is preferred for risk grouping because fusion-negative alveolar RMS behaves like embryonal RMS, so histology alone misclassifies some patients.
+- Histology can be misleading, which is the reason for the change.
+- Fusion status is strongly prognostic.
+- PAX–FOXO1 fusions occur in alveolar, not embryonal, RMS.
+- Cost is not the reason.
+
+@W 359c5a5e2e
+E: Pleomorphic RMS occurs mainly in adults.
+- Infants with RMS usually have spindle cell or embryonal tumours.
+- Toddlers usually have embryonal RMS.
+- Adolescents with PAX3 fusions have alveolar RMS.
+- Down syndrome is not linked to RMS.
+
+@W 0755ed5dc8
+E: Paratesticular spindle cell RMS in young children has a favourable prognosis.
+- Very poor outcomes go with MYOD1-mutant spindle cell RMS, not this group.
+- MYOD1 mutations are found in aggressive cases in older children, often of the head and neck.
+- PAX3 fusions define alveolar RMS.
+- Anaplasia is not a typical feature.
+
+@W 414e244808
+E: Diffuse membranous CD99 with FLI1 is the Ewing sarcoma pattern and is not expected in RMS.
+- Desmin is a muscle marker expected in RMS.
+- Myogenin is a skeletal muscle nuclear marker expected in RMS.
+- MyoD1 is a skeletal muscle nuclear marker expected in RMS.
+- Muscle-specific actin is expected in RMS.
+
+@W d579b355bf
+E: Anaplasia in RMS is linked to TP53 changes, including Li–Fraumeni, and to a worse outcome in some studies.
+- Anaplasia is not favourable.
+- It is not a criterion for alveolar RMS.
+- It is found mainly in embryonal RMS, not only botryoid.
+- It matters because it should prompt TP53 testing.

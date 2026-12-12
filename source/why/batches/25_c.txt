@@ -1,0 +1,209 @@
+@W 82dfcd97b8
+E: The orbit is a favourable site, as are non-parameningeal head and neck, non-bladder/prostate genitourinary sites and the biliary tract.
+- Bladder and prostate are unfavourable genitourinary sites.
+- The extremity is an unfavourable site.
+- Parameningeal sites are unfavourable.
+- The retroperitoneum is an unfavourable site.
+
+@W e302f20210
+E: A 4 cm node-negative non-metastatic thigh tumour is stage 2: an unfavourable site, 5 cm or less, N0.
+- Stage 1 is for favourable sites of any size, and the thigh is unfavourable.
+- Stage 3 is an unfavourable site over 5 cm or with positive nodes.
+- Stage 4 needs distant metastases.
+- There is no stage 0 in RMS staging.
+
+@W 29d5919012
+E: A tumour that is only biopsied, leaving gross residual disease, is IRS clinical group III.
+- Group I is complete resection.
+- Group IIA is microscopic residual disease without nodal involvement.
+- Group IIC is resected positive nodes with microscopic residual or a positive most distal node.
+- Group IV means distant metastases.
+
+@W a9919b8cf6
+E: COG now treats embryonal RMS with lung-only metastases in children under 10 as intermediate risk, because their outlook is better than other metastatic RMS.
+- Metastatic alveolar or fusion-positive RMS remains high risk.
+- Bone marrow metastases keep a patient high risk.
+- Metastatic disease over 10 years of age is high risk.
+- Metastatic parameningeal alveolar RMS is high risk.
+
+@W f71271115d
+E: All non-metastatic alveolar (fusion-positive) RMS is intermediate risk.
+- Low risk is limited to fusion-negative tumours with favourable stage and group.
+- High risk is for metastatic disease.
+- Very low risk is a subset of low-risk fusion-negative tumours.
+- These tumours have a defined risk group.
+
+@W 255d900627
+E: COG ARST1431 replaced histology with FOXO1 fusion status in risk grouping.
+- Tumour size was already part of TNM staging.
+- Age was already a prognostic factor.
+- Histology was the factor that fusion status replaced.
+- Primary site was already part of staging.
+
+@W 8c4ccfc8a5
+E: Stage 1 RMS is a favourable-site tumour of any size and nodal status without metastases.
+- An unfavourable-site tumour of 5 cm or less with negative nodes is stage 2.
+- Any metastatic tumour is stage 4.
+- An unfavourable-site tumour over 5 cm is stage 3.
+- An unfavourable-site tumour with positive nodes is stage 3.
+
+@W 19908afbc4
+E: Favourable RMS sites are the orbit, non-parameningeal head and neck, non-bladder/prostate genitourinary sites and the biliary tract.
+- The extremity is unfavourable.
+- Parameningeal sites are unfavourable.
+- Bladder and prostate are unfavourable.
+- The trunk is unfavourable.
+
+@W eba1d57098
+E: IRS clinical group I is localised disease that has been completely resected.
+- Gross residual disease is group III.
+- Microscopic residual disease is group II.
+- Distant metastases are group IV.
+- Resected nodes with microscopic residual is group IIC.
+
+@W 5780c04e54
+E: IRS clinical group IV means distant metastases at diagnosis.
+- Gross residual disease is group III.
+- Complete resection is group I.
+- Microscopic residual disease is group II.
+- Regional nodal involvement alone is group II or III depending on residual disease.
+
+@W 7a6049777f
+E: COG low-risk RMS is fusion-negative stage 1 group I–II, or stage 2–3 group I–II, with favourable features.
+- Fusion-positive tumours are intermediate or high risk.
+- Metastatic tumours are high risk, except embryonal lung-only under 10.
+- Parameningeal group III tumours are intermediate risk.
+- Marrow involvement is high risk.
+
+@W 28a0a40805
+E: Oberlin risk factors in metastatic RMS are age under 1 or over 10, an unfavourable primary site, bone or marrow involvement and three or more metastatic sites.
+- Sex is not an Oberlin factor.
+- The orbit is a favourable site and is not a risk factor.
+- LDH is not an Oberlin factor.
+- Tumour size is not an Oberlin factor.
+
+@W 5cd33e8ef1
+E: Embryonal RMS with lung-only metastases in children under 10 does better than other metastatic RMS, which is why COG groups it as intermediate risk.
+- It is not uniformly fatal.
+- It is not treated as low risk.
+- It does occur.
+- HSCT has no proven role in RMS.
+
+@W 2b726c3b2f
+E: EpSSG risk stratification uses fusion status, post-surgical IRS group, site, nodes, size and age.
+- MYCN status is a neuroblastoma marker.
+- LDH is not used in RMS risk grouping.
+- Histology alone has been replaced by fusion status.
+- Sex is not used.
+
+@W 67f767d3cc
+E: RMS staging uses a 5 cm size threshold.
+- 2 cm is not an RMS staging threshold.
+- 10 cm is not an RMS staging threshold.
+- 8 cm is the threshold used in Ewing sarcoma tumour volume, not RMS staging.
+- 3 cm is not an RMS staging threshold.
+
+@W 59e6c0208c
+E: Extent of disease, meaning metastases and how completely the tumour is resected, is the most important prognostic factor in RMS.
+- Sex has little prognostic effect.
+- LDH is not a key RMS factor.
+- RMS is not graded like other sarcomas.
+- Race is not the key factor.
+
+@W 4fd5478eb2
+E: Children aged 1–9 years have the best prognosis in RMS.
+- Infants do worse, mainly from local failure because local therapy is often reduced.
+- Children aged 10–14 do worse than those aged 1–9.
+- Adolescents do worse, with more alveolar and advanced disease.
+- Adults do worse.
+
+@W 50f9575448
+E: Non-metastatic embryonal RMS fails mainly locally, which is why local control with surgery and radiotherapy matters so much.
+- Distant failure dominates alveolar and metastatic disease.
+- CNS failure occurs mainly with parameningeal tumours.
+- Marrow failure occurs in metastatic disease.
+- Isolated nodal failure is uncommon.
+
+@W 1b05688ba3
+E: Metastatic RMS with bone and marrow involvement has overall survival under 10%.
+- 50% overstates it.
+- 70% is closer to the outlook of intermediate-risk RMS.
+- 30% is closer to metastatic RMS overall.
+- 90% is the outlook of low-risk RMS.
+
+@W 9a46a4a51b
+E: Low-risk RMS has about 90% 5-year EFS.
+- About 50% understates it.
+- About 20% is the outlook of high-risk metastatic RMS.
+- About 70% is closer to intermediate-risk RMS.
+- 100% overstates it.
+
+@W 09664baaf7
+E: PAX3–FOXO1 with metastatic disease carries the worst outcome among fusion-positive RMS.
+- Localised PAX7–FOXO1 tumours do better.
+- Fusion-negative embryonal tumours do better.
+- Botryoid RMS does well.
+- Infantile spindle cell RMS does well.
+
+@W a007e4f50b
+E: Infants with RMS do worse, mainly from local failure because radiotherapy and surgery are often reduced to spare them.
+- Children aged 1–9 have the best outcome.
+- Local relapse is the main problem.
+- Infants usually have embryonal or spindle cell histology.
+- Chemotherapy is needed.
+
+@W 6ae8f8959d
+E: Lymph node involvement is adverse in RMS, especially in alveolar RMS.
+- Node involvement is unfavourable.
+- It changes stage and outcome.
+- Orbital RMS rarely involves nodes.
+- HSCT has no proven role in RMS.
+
+@W cb12c84721
+E: A primary tumour larger than 5 cm is adverse in RMS.
+- Large size is unfavourable.
+- It is not neutral; it raises stage at unfavourable sites.
+- It matters at all sites.
+- It matters at all ages.
+
+@W e03fd6bdd5
+E: In EpSSG analyses, early response to induction chemotherapy adds limited prognostic value beyond the other risk factors.
+- Response does not decide all of therapy.
+- It has some prognostic value.
+- Fusion status, stage and resection are stronger factors.
+- Radiotherapy is not omitted on response alone.
+
+@W 0d5ee083f5
+E: RMS relapse generally carries a poor outcome, with about 20–30% overall survival, better if the initial disease was low-risk embryonal.
+- Survival after relapse is far below 80%.
+- It is worse than at first diagnosis.
+- Some patients, especially with initially low-risk disease, are salvaged.
+- Alveolar relapse does worse.
+
+@W 0e97c9ddc7
+E: Among localised RMS, extremity and parameningeal sites have the worst prognosis.
+- The orbit is the best site.
+- Paratesticular tumours do well.
+- Vaginal tumours do well.
+- Biliary tumours do reasonably well.
+
+@W bcd052ffc4
+E: Group III orbital RMS has excellent survival with chemotherapy and radiotherapy, without exenteration.
+- Orbital RMS has the best prognosis of any site.
+- Exenteration is avoided because chemoradiation controls the tumour.
+- Nodal disease is rare in the orbit.
+- Bone metastases are rare.
+
+@W 423de02026
+E: Bladder and prostate RMS has about 70–80% survival, with the bladder preserved in about half.
+- 20% is the outlook of high-risk metastatic RMS.
+- 100% overstates it.
+- 40% understates it.
+- Exenteration is avoided where possible, and chemoradiation preserves the bladder.
+
+@W 639a74e88a
+E: Late relapse, more than 18 months after diagnosis, has a better prognosis than early relapse.
+- Early relapse carries the worse prognosis.
+- The timing of relapse changes the outlook.
+- Relapse is always treated.
+- RMS does not remit spontaneously.

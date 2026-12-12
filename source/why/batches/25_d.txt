@@ -1,0 +1,209 @@
+@W 7150816471
+E: Actinomycin D is held during radiotherapy because it sensitises tissue to radiation and causes radiation recall reactions and liver toxicity.
+- Cardiotoxicity with radiotherapy is a problem of anthracyclines, not actinomycin D.
+- Neuropathy is vincristine's dose-limiting toxicity.
+- It does not antagonise vincristine; the two are routinely given together.
+- It is myelosuppressive, not myeloprotective.
+
+@W 7f2f7aaaf4
+E: Young children are more prone to hepatic sinusoidal obstruction syndrome from actinomycin D, so doses in children under 3 are adjusted by age.
+- Haemorrhagic cystitis is prevented with mesna and hydration, not by age-based dosing.
+- Cardiomyopathy comes from anthracyclines.
+- Peripheral neuropathy comes from vincristine.
+- Nephrotoxicity comes from ifosfamide and cisplatin.
+
+@W cd685a6158
+E: In ARST0531, alternating VAC with vincristine–irinotecan gave the same outcome as VAC alone, with less cyclophosphamide and fewer blood toxicities.
+- EFS did not improve.
+- Overall survival was not worse.
+- Radiotherapy was still needed for local control.
+- Less cyclophosphamide means less, not more, infertility risk.
+
+@W ac2a09c06f
+E: In EpSSG RMS2005, 24 weeks of maintenance IV vinorelbine with low-dose oral cyclophosphamide improved overall survival in high-risk non-metastatic RMS.
+- Imatinib targets BCR–ABL1, KIT and PDGFR and was not tested.
+- Isotretinoin is maintenance in neuroblastoma.
+- Irinotecan with temozolomide is used in relapse, not this maintenance.
+- Interferon-α was not used.
+
+@W 571ce1a017
+E: The interval-compressed multidrug regimen of ARST0431 gave about 38% EFS in metastatic RMS, better than earlier results but still poor.
+- 66% is closer to the EFS of intermediate-risk RMS.
+- 80% overstates it.
+- 10% is closer to the outlook with three or more Oberlin factors.
+- 55% overstates it.
+
+@W 0851b28acc
+E: Completely resected (group I) embryonal RMS does not receive radiotherapy.
+- 36 Gy is the dose for microscopic residual disease or group I fusion-positive tumours.
+- 50.4 Gy is the dose for gross residual disease.
+- Group I fusion-positive tumours do get radiotherapy, but this tumour is embryonal.
+- Site does not change this for group I embryonal RMS.
+
+@W cb17e713fc
+E: Orbital RMS is treated with chemotherapy and radiotherapy, avoiding exenteration.
+- Exenteration is kept for salvage after local failure.
+- Enucleation is not standard.
+- Surgery alone cannot achieve local control.
+- Observation is never appropriate for a malignant tumour.
+
+@W d29df1a939
+E: Second-look surgery after induction can remove residual tumour so that a lower radiation dose is enough, which matters most in young children.
+- Surgery does not replace chemotherapy.
+- Fusion status is known from the diagnostic biopsy.
+- Staging is done at diagnosis whatever the surgery.
+- Vincristine is not omitted after surgery.
+
+@W 3214374bd8
+E: Hyperfractionated radiotherapy added no benefit in RMS, so conventional daily fractions of about 1.8 Gy are recommended.
+- It did not double local control.
+- It is not mandatory for parameningeal tumours.
+- Late effects persist with any fractionation.
+- More acute skin desquamation is not the finding about hyperfractionation.
+
+@W ac23eeac74
+E: Preoperative radiotherapy for sarcoma causes more wound complications, while postoperative radiotherapy causes more late fibrosis.
+- Local recurrence is similar with either sequence.
+- Late fibrosis is greater with postoperative radiotherapy.
+- Preoperative doses are lower, about 50 Gy against 60–66 Gy postoperatively.
+- Preoperative fields are usually smaller.
+
+@W 89cf1e95f6
+E: Vincristine and actinomycin D alone are used for very low-risk fusion-negative RMS, such as completely resected paratesticular tumours.
+- Metastatic RMS needs multi-agent therapy.
+- Parameningeal group III tumours need VAC and radiotherapy.
+- Fusion-positive alveolar RMS needs VAC or more.
+- Marrow involvement is high risk.
+
+@W 7c4dc21c99
+E: Microscopic residual (group II) RMS receives 36 Gy, or 41.4 Gy if nodes are involved.
+- 12 Gy is the whole-lung dose in Wilms tumour.
+- 60 Gy is above standard RMS doses, which top out at 50.4 Gy for gross residual.
+- 70 Gy is an adult head and neck carcinoma dose.
+- Group II tumours need radiotherapy, except some resected embryonal tumours.
+
+@W 2c8e4bb41e
+E: High cumulative cyclophosphamide raises the risk of infertility, especially in boys, and of second cancers such as AML and bladder cancer.
+- Ototoxicity comes from cisplatin and carboplatin.
+- Cardiotoxicity comes mainly from anthracyclines, though very high cyclophosphamide doses can cause it.
+- Peripheral neuropathy comes from vincristine.
+- Hepatic sinusoidal obstruction is linked more to actinomycin D.
+
+@W d101d6a47f
+E: Brachytherapy is useful for bladder, prostate and vaginal RMS in young children, because it limits dose to growing tissues.
+- Adolescent extremity tumours are treated with external beam radiotherapy.
+- Lung metastases are treated with whole-lung radiotherapy.
+- Bone metastases are treated with external beam radiotherapy.
+- The orbit is treated with external beam or proton therapy.
+
+@W 24e2c35a03
+E: EpSSG standard induction for intermediate-risk RMS is IVA (ifosfamide, vincristine, actinomycin D); RMS2005 showed adding doxorubicin gave no benefit.
+- VAC is the COG standard.
+- MAP is the osteosarcoma regimen.
+- ABVD is a Hodgkin lymphoma regimen.
+- BEP is a germ cell tumour regimen.
+
+@W 712148ab62
+E: Synovial sarcoma carries t(X;18), creating SS18–SSX.
+- t(11;22) EWSR1–FLI1 defines Ewing sarcoma.
+- t(12;16) FUS–DDIT3 defines myxoid liposarcoma.
+- t(17;22) COL1A1–PDGFB defines dermatofibrosarcoma protuberans.
+- t(2;13) PAX3–FOXO1 defines alveolar RMS.
+
+@W 54a192602b
+E: Unresectable infantile fibrosarcoma with ETV6–NTRK3 is now treated first with a TRK inhibitor such as larotrectinib.
+- Ifosfamide or vincristine-based chemotherapy is now second line.
+- Amputation is avoided because the tumour responds to TRK inhibitors.
+- Radiotherapy is avoided in infants.
+- Imatinib does not inhibit TRK.
+
+@W 88ea85c289
+E: Dermatofibrosarcoma protuberans carries COL1A1–PDGFB, which drives PDGFB signalling, so it responds to imatinib.
+- Larotrectinib targets NTRK fusions.
+- Crizotinib targets ALK and ROS1.
+- Tazemetostat targets EZH2 in SMARCB1-deficient tumours.
+- Sirolimus targets mTOR, as in vascular anomalies.
+
+@W 919fcc619a
+E: Epithelioid sarcoma has loss of INI1 (SMARCB1) and responds to the EZH2 inhibitor tazemetostat.
+- Synovial sarcoma is defined by SS18–SSX.
+- Alveolar soft part sarcoma is defined by ASPSCR1–TFE3.
+- Clear cell sarcoma is defined by EWSR1–ATF1.
+- Myxoid liposarcoma is defined by FUS–DDIT3.
+
+@W 6b6b981214
+E: Alveolar soft part sarcoma carries ASPSCR1–TFE3 and characteristically metastasises to the brain and lungs.
+- Synovial sarcoma metastasises mainly to the lungs.
+- MPNST is linked to NF1 and spreads mainly to the lungs.
+- Infantile fibrosarcoma rarely metastasises.
+- Desmoplastic small round cell tumour spreads across the peritoneum.
+
+@W 20c1d3f44d
+E: The extent of initial surgical resection is the most important prognostic factor in non-metastatic NRSTS.
+- Sex is not prognostic.
+- Histological subtype matters less than resection.
+- LDH is not used.
+- Laterality has no prognostic value.
+
+@W c49e44811f
+E: A completely resected high-grade NRSTS of 5 cm or less with negative margins is observed without further therapy, as in ARST0332.
+- Radiotherapy is used for larger or incompletely resected high-grade tumours.
+- Chemotherapy is used for high-grade tumours over 5 cm or unresectable disease.
+- HSCT has no role in NRSTS.
+- Amputation is not needed after complete resection.
+
+@W 4d5523def9
+E: Clear cell sarcoma (melanoma of soft parts) carries t(12;22) EWSR1–ATF1 and tends to spread to lymph nodes.
+- t(X;18) defines synovial sarcoma.
+- t(11;22) EWSR1–FLI1 defines Ewing sarcoma.
+- COL1A1–PDGFB defines dermatofibrosarcoma protuberans.
+- Marrow metastases are not typical; nodal spread is.
+
+@W 23f30b1c61
+E: Pazopanib, a multitargeted VEGFR TKI, improved outcomes in NRSTS trials, including with preoperative chemoradiation in ARST1321.
+- Imatinib is used for DFSP and GIST.
+- Sorafenib is used for desmoid tumours.
+- Larotrectinib is used for NTRK-fusion tumours.
+- Vemurafenib targets BRAF V600E.
+
+@W d1ecf253bd
+E: NRSTS make up about half of paediatric soft-tissue sarcomas, with RMS making up most of the rest.
+- 5% understates them.
+- 90% overstates them.
+- 20% understates them.
+- 75% overstates them.
+
+@W 3cc0ff2c5b
+E: Synovial sarcoma carries an SS18–SSX fusion, with SSX1, SSX2 or occasionally SSX4.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- PAX3–FOXO1 defines alveolar RMS.
+- COL1A2–PLAG1 is a fusion of lipoblastoma.
+- ETV6–NTRK3 defines infantile fibrosarcoma.
+
+@W 1147c4ee3c
+E: Desmoid tumour (aggressive fibromatosis) carries CTNNB1 mutations or germline APC changes (FAP, Gardner syndrome); it is locally aggressive and does not metastasise.
+- MYCN amplification is a neuroblastoma marker.
+- EWSR1 fusions define Ewing sarcoma and related tumours.
+- SMARCB1 loss defines rhabdoid tumour and epithelioid sarcoma.
+- TP53 is not the driver of desmoid tumours.
+
+@W 9b1575b3ec
+E: A completely resected low-grade NRSTS of 5 cm or less needs surgery alone.
+- Chemotherapy and radiotherapy add toxicity without benefit here.
+- Radiotherapy alone is inappropriate after complete resection.
+- HSCT has no role in NRSTS.
+- The tumour must be resected.
+
+@W 90ceffee57
+E: Malignant peripheral nerve sheath tumour is linked to NF1 and is relatively chemoresistant, so complete resection is key.
+- Aniridia is part of WAGR syndrome.
+- Beckwith–Wiedemann is linked to Wilms tumour and hepatoblastoma.
+- Li–Fraumeni is only a minor association.
+- Down syndrome is not linked to MPNST.
+
+@W a61c2f1c23
+E: Inflammatory myofibroblastic tumour with ALK fusions responds to the ALK inhibitor crizotinib.
+- Imatinib targets KIT, PDGFR and ABL.
+- Larotrectinib targets NTRK fusions, found in a minority of ALK-negative cases.
+- Tazemetostat targets EZH2.
+- Pazopanib is a VEGFR inhibitor.
