@@ -96,6 +96,9 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | pizzo/h_more3.txt | 16 | done |
 | pizzo/h_more4.txt | 7 of 12 | h-celltx (5) skipped |
 | pizzo/h_more5.txt | 9 | done |
+| pizzo/h_more6.txt | 26 of 50 | 24 skipped by topic (ALL biology, predisposition, glioma, Wilms, Ewing fusion, CAR-T, EBV/PTLD, germline endocrine) |
+| pizzo/hz01_15_basics.txt | 0 | skipped (safety stop) |
+| pizzo/hz05_09_diag.txt | 0 | skipped (safety stop) |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.

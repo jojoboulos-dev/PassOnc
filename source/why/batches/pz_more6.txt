@@ -1,0 +1,181 @@
+@W 3ebd34570f
+E: ATRX loss gives telomere maintenance by alternative lengthening (ALT). It occurs mostly in adolescents and young adults, follows a slow but relentless course and responds poorly to chemotherapy.
+- TERT rearrangement is not the indolent class asked about. It switches on telomerase and marks aggressive high-risk neuroblastoma, usually in children without MYCN amplification.
+- MYCN amplification is not the indolent class. It drives TERT expression and marks rapidly progressive high-risk disease, typically in toddlers.
+- Absence of telomere maintenance is not the relentless class. Tumours without it are low- or intermediate-risk, can regress on their own and have an excellent outcome.
+- ALK amplification is not a telomere maintenance class at all. ALK is a receptor tyrosine kinase activated by mutation or amplification, and it is a target for crizotinib and lorlatinib.
+
+@W 7cfd821fd3
+E: The "RAM" phenotype (CD56 bright, CD45 dim, HLA-DR negative) points to CBFA2T3–GLIS2, a cryptic inv(16)(p13q24) fusion of non-Down infants with megakaryoblastic features and very poor outcome.
+- Auer rod bundles with HLA-DR negativity do not suggest CBFA2T3–GLIS2. They suggest acute promyelocytic leukaemia with PML–RARA, which presents with coagulopathy and is cured with ATRA and arsenic.
+- CD41 and CD61 with GATA1s mutation do not point to CBFA2T3–GLIS2. They define myeloid leukaemia of Down syndrome, which has a good outcome with reduced-intensity therapy.
+- CD19 and CD10 are not myeloid markers. Together they define precursor B-cell (common) ALL.
+- CD7 with CD3 is not a myeloid phenotype. It defines T-cell ALL, which often presents with a mediastinal mass and high white count.
+
+@W c66054d5a9
+E: NUP98–NSD1, from t(5;11)(q35;p15.5), is invisible on standard karyotype and needs RNA sequencing or targeted testing. It often co-occurs with FLT3-ITD and carries a poor prognosis.
+- RUNX1–RUNX1T1 is not cryptic. Its t(8;21) is seen on karyotype and marks favourable core-binding factor AML, often with KIT mutations and chloromas.
+- CBFB–MYH11 is not cryptic. Its inv(16) is seen on karyotype and marks favourable core-binding factor AML with abnormal eosinophils (M4Eo).
+- PML–RARA is not cryptic. Its t(15;17) is usually visible on karyotype and defines acute promyelocytic leukaemia, treated with ATRA and arsenic.
+- RBM15–MKL1 is not the FLT3-ITD-linked cryptic fusion. It comes from a visible t(1;22) and is found in infant non-Down megakaryoblastic leukaemia.
+
+@W 49208ca0c1
+E: Gain of 6p (carrying DEK and E2F3) in aqueous humour cell-free DNA predicts failure of eye-salvage therapy. Aqueous humour sampling works as a liquid biopsy for retinoblastoma.
+- 13q loss in normal cells is not the salvage marker. RB1 lies at 13q14, and a constitutional 13q deletion gives germline retinoblastoma, often with developmental delay and dysmorphic features.
+- MYC loss is not the adverse marker. The related finding in retinoblastoma is MYCN amplification, which defines a rare RB1-intact, aggressive tumour of very young infants.
+- 1p deletion is not the retinoblastoma salvage marker. 1p loss carries prognostic weight in neuroblastoma and, with 16q loss, in Wilms tumour.
+- Trisomy 21 is not a retinoblastoma marker. It is Down syndrome, which raises the risk of leukaemia, not retinoblastoma.
+
+@W 9ac7c9cbce
+E: Larotrectinib and entrectinib were approved for any NTRK fusion-positive solid tumour regardless of site. Infantile fibrosarcoma and cellular mesoblastic nephroma, both with ETV6–NTRK3, respond dramatically.
+- Imatinib and dasatinib do not target TRK. They inhibit BCR-ABL1 and are used in Ph-positive ALL and CML.
+- Vemurafenib and cobimetinib do not target TRK. They inhibit BRAF V600E and MEK, used in BRAF-mutant melanoma, LCH and gliomas.
+- Crizotinib and alectinib do not target TRK. They inhibit ALK, used in ALK-positive ALCL, inflammatory myofibroblastic tumour and ALK-mutant neuroblastoma.
+- Selumetinib and trametinib do not target TRK. They inhibit MEK; selumetinib is approved for NF1 plexiform neurofibromas.
+
+@W d9d15be241
+E: The solvent-front mutation NTRK1 G595R blocks larotrectinib binding. Next-generation TRK inhibitors such as repotrectinib and selitrectinib overcome it.
+- T315I does not cause larotrectinib resistance. It is the BCR-ABL1 gatekeeper mutation that resists imatinib, dasatinib and nilotinib and is overcome by ponatinib or asciminib.
+- F1174L is not a TRK resistance mutation. It is an activating ALK hotspot in neuroblastoma that lowers crizotinib sensitivity; lorlatinib still works.
+- V600E is not a TRK resistance mutation. It is the activating BRAF mutation of LCH, low-grade glioma and melanoma, treated with BRAF and MEK inhibitors.
+- L858R is not a TRK resistance mutation. It is a sensitising EGFR mutation in adult lung adenocarcinoma; resistance there comes from T790M.
+
+@W 690c6a4e18
+E: rEECur randomised several regimens for relapsed or refractory Ewing sarcoma and dropped the weaker arms in stages. High-dose ifosfamide gave the best event-free survival.
+- Irinotecan/temozolomide was not superior to all. It was active but was dropped before the final comparison because it performed worse than the remaining arms.
+- Topotecan/cyclophosphamide was not best. It reached the final head-to-head comparison and gave shorter event-free survival than high-dose ifosfamide.
+- Gemcitabine/docetaxel was not best. It was the least effective arm and was the first to be dropped.
+- It is not true that no regimen worked. Every arm produced responses; the trial ranked them, and high-dose ifosfamide came out on top.
+
+@W c175170cf8
+E: In EURAMOS-1, poor histological responders were randomised to MAP or MAP plus ifosfamide/etoposide (MAPIE). MAPIE did not improve event-free survival and added toxicity and second cancers.
+- MAPIE did not improve overall survival either. Neither event-free nor overall survival improved, while toxicity rose.
+- Interferon was not tested in poor responders. Pegylated interferon maintenance was the randomisation for good responders and did not significantly improve event-free survival.
+- Poor response does not mean amputation. Limb-sparing surgery remains standard whenever clear margins can be achieved; histological response guides chemotherapy, not the type of surgery.
+- Radiotherapy was not added. Osteosarcoma is relatively radioresistant, and radiotherapy is kept for unresectable sites.
+
+@W 62b12901ee
+E: AHOD1331 randomised high-risk pediatric Hodgkin lymphoma to ABVE-PC or brentuximab vedotin in place of bleomycin (Bv-AVEPC). Brentuximab improved 3-year EFS to about 92% versus 83%, with radiotherapy only to slowly responding sites.
+- Radiotherapy was not omitted in all. It was response-adapted and given to slowly responding involved sites, so about half the patients still received it.
+- Nivolumab was not the tested agent. Nivolumab-AVD was compared with brentuximab-AVD in the separate S1826 trial, which enrolled patients from age 12.
+- Rituximab was not tested in classic Hodgkin lymphoma. Reed–Sternberg cells lack CD20; rituximab is used in nodular lymphocyte-predominant Hodgkin lymphoma and mature B-cell NHL.
+- Procarbazine was not the question. ABVE-PC contains no procarbazine; European regimens replaced it with dacarbazine (COPDAC) to protect fertility.
+
+@W a2c7f5b62f
+E: ANBL0532 randomised high-risk neuroblastoma to single or tandem autologous transplant. Tandem transplant improved 3-year EFS to about 62% versus 48%.
+- Allogeneic transplant was not compared. It has no proven role in neuroblastoma; consolidation is autologous.
+- Transplant was not omitted. The trial intensified consolidation, and the benefit of tandem transplant supported keeping it.
+- Isotretinoin was not harmful. It is standard post-consolidation therapy, given with anti-GD2 antibody.
+- Dinutuximab was not tested here. ANBL0032 showed that dinutuximab with cytokines and isotretinoin improved EFS.
+
+@W 6af89104f7
+E: FORUM randomised children with ALL to myeloablative total body irradiation plus etoposide or chemotherapy-only conditioning. TBI gave better overall survival and fewer relapses in children aged 4 and over.
+- Busulfan-based conditioning was not superior. Busulfan or treosulfan with fludarabine and thiotepa formed the chemotherapy arm, which had worse survival.
+- It is not true that there was no difference. Randomisation was stopped early because TBI was clearly better.
+- Reduced-intensity conditioning was not tested. FORUM compared two myeloablative approaches.
+- Cord blood was not required. FORUM used bone marrow or peripheral blood grafts from matched sibling or unrelated donors.
+
+@W b26ea5ede6
+E: Donor-specific anti-HLA antibodies in the recipient attack donor cells and raise graft failure risk. They should be tested before haploidentical or mismatched transplant and reduced with desensitisation or avoided by choosing another donor.
+- Male donor sex does not drive graft failure. Donor sex matters mainly for GVHD, which is more common with a female (especially parous) donor to a male recipient.
+- Young donor age does not raise graft failure risk. Younger donors are preferred because they give less GVHD and better survival.
+- A CMV-negative donor does not raise graft failure risk. CMV serostatus matching affects CMV reactivation and infection, not engraftment.
+- An ABO-identical donor does not raise graft failure risk. ABO mismatch affects red cell recovery and haemolysis, not stem cell engraftment.
+
+@W f04bb7a396
+E: In minor ABO incompatibility, such as a group O donor to a group A recipient, donor B lymphocytes make antibodies against the recipient's red cells. Haemolysis appears 1 to 2 weeks after transplant (passenger lymphocyte syndrome).
+- Major ABO incompatibility does not cause passenger lymphocyte haemolysis. Recipient antibodies against donor red cells cause haemolysis at infusion, delayed red cell engraftment and pure red cell aplasia.
+- Bidirectional mismatch is not needed. Minor incompatibility alone is enough, though bidirectional mismatch carries the risks of both types.
+- Rh incompatibility alone is not the classic cause. Donor-derived anti-D is possible but rare; passenger lymphocyte syndrome is typically ABO-minor.
+- An ABO-identical transplant cannot cause it. With no ABO mismatch, donor lymphocytes have no red cell antigen to target.
+
+@W 5e5248ee20
+E: In ARST0332, low-risk NRSTS (resected low-grade, or high-grade 5 cm or smaller with clear margins) were treated with surgery, plus radiotherapy for close margins, and no chemotherapy. 5-year EFS was about 89%.
+- Chemotherapy was not needed in low-risk patients. It was given only to intermediate- and high-risk groups.
+- Radiotherapy alone was not an arm. Radiotherapy was added after surgery for close margins.
+- Low-risk EFS was not 30%. It was about 89%; poor outcomes were seen mainly in metastatic disease.
+- Amputation was not required. Function-preserving resection with clear margins was the aim.
+
+@W 28791a2d8b
+E: ARST1321 added the oral VEGFR inhibitor pazopanib to neoadjuvant chemoradiation in NRSTS. It increased the rate of near-complete (at least 90%) pathological necrosis.
+- Imatinib was not tested. It targets KIT, PDGFRA and BCR-ABL1 and is used in GIST and CML.
+- Bevacizumab was not the added drug. This anti-VEGF antibody was tested in rhabdomyosarcoma (BERNIE) without clear benefit.
+- Temsirolimus was not the added drug. This mTOR inhibitor was tested in rhabdomyosarcoma (ARST0921 and ARST1431).
+- Dinutuximab was not tested. It is the anti-GD2 antibody used in high-risk neuroblastoma.
+
+@W 061babef62
+E: Atezolizumab, an anti-PD-L1 antibody, was approved in 2022 for unresectable or metastatic alveolar soft part sarcoma from age 2. ASPS is driven by ASPSCR1–TFE3 and is chemoresistant; VEGFR inhibitors also have activity.
+- Imatinib was not the approval. It targets KIT, PDGFRA and BCR-ABL1, none of which drives ASPS.
+- Larotrectinib was not the approval. It is for NTRK fusion tumours such as infantile fibrosarcoma.
+- Brentuximab was not the approval. It targets CD30 on Hodgkin lymphoma and ALCL cells.
+- Tazemetostat was not the approval. This EZH2 inhibitor is approved for INI1-deficient epithelioid sarcoma.
+
+@W f693486825
+E: Letermovir, a CMV terminase inhibitor, is given as prophylaxis to CMV-seropositive recipients after allogeneic HSCT. It does not suppress the marrow; ganciclovir is kept for pre-emptive treatment.
+- Ganciclovir is not the universal prophylaxis. It causes neutropenia and delays engraftment, so it is used pre-emptively when CMV DNA rises.
+- Acyclovir alone does not prevent CMV. It prevents herpes simplex and varicella zoster reactivation.
+- Foscarnet is not routine prophylaxis. It is nephrotoxic and kept for ganciclovir-resistant CMV or when marrow suppression must be avoided.
+- Valganciclovir before engraftment is not used. Like ganciclovir it suppresses the marrow and threatens engraftment.
+
+@W 403aeb1d16
+E: Virilisation from excess adrenal androgens is the commonest presentation of pediatric adrenocortical carcinoma. Cushing syndrome and hypertension may accompany it.
+- Hypoglycaemia is not the usual ACC presentation. It suggests an insulin-secreting tumour or a tumour secreting big IGF2.
+- Diabetes insipidus is not an adrenal presentation. It comes from the hypothalamus or posterior pituitary, as in LCH, germinoma or craniopharyngioma.
+- Hypercalcaemia is not the usual ACC presentation. It is a PTHrP-related finding in tumours such as rhabdoid tumour of the kidney, mesoblastic nephroma and ALL with t(17;19).
+- Hypothyroidism is not an ACC presentation. In children with tumours it follows neck or cranial radiotherapy, or occurs with large haemangiomas that make type 3 deiodinase.
+
+@W d89cf727fb
+E: Mitotane is given with etoposide, doxorubicin and cisplatin in advanced adrenocortical carcinoma. It is adrenolytic, so glucocorticoid replacement is needed and blood levels are monitored.
+- Imatinib has no role in ACC. It targets BCR-ABL1, KIT and PDGFRA in CML, Ph-positive ALL and GIST.
+- Octreotide is not used in ACC. It is a somatostatin analogue for neuroendocrine tumours and also treats chylothorax.
+- Selpercatinib is not used in ACC. It targets RET in medullary thyroid carcinoma and RET-fusion papillary thyroid carcinoma.
+- Vismodegib is not used in ACC. It blocks the hedgehog pathway (SMO) and is used in Gorlin basal cell carcinoma and in SHH medulloblastoma after growth is complete.
+
+@W c53e4e347b
+E: Alpha-blockade (phenoxybenzamine or doxazosin) with salt and fluid loading for 1 to 2 weeks comes first. Beta-blockade is added only afterwards, for tachycardia.
+- Beta-blockade first is wrong. It removes beta-2 vasodilation and leaves alpha vasoconstriction unopposed, which can cause a hypertensive crisis.
+- Beta-blockade alone is wrong for the same reason. Without alpha-blockade, beta-blockade can precipitate a hypertensive crisis.
+- Blockade is needed. Handling the tumour releases a catecholamine surge that can cause intraoperative hypertensive crisis and arrhythmia.
+- Calcium channel blockers are not contraindicated. Nicardipine or amlodipine can be added or used when alpha-blockers are not tolerated.
+
+@W 32cdfbe478
+E: RET fusions (RET/PTC) and NTRK fusions predominate in pediatric papillary thyroid carcinoma, especially after radiation. Children present with more nodal and lung spread, but survival exceeds 95%.
+- BRAF V600E is not the main pediatric event. It is the dominant driver in adult papillary carcinoma and is less frequent in children.
+- TERT promoter mutations are not the main pediatric event. They are an adult finding linked to aggressive and poorly differentiated thyroid cancer.
+- TP53 mutations are not the main pediatric event. They are typical of anaplastic thyroid carcinoma.
+- IDH1 mutations are not a thyroid driver. They are found in adult-type diffuse gliomas and some chondrosarcomas.
+
+@W ddbddf4223
+E: Pediatric nasopharyngeal carcinoma is treated with neoadjuvant cisplatin-based chemotherapy, then chemoradiation. Good responders in pediatric protocols receive reduced radiotherapy doses.
+- Surgery alone is not standard. The nasopharynx sits at the skull base and cannot be resected with margins; surgery is limited to biopsy.
+- 20 Gy alone is not curative. Curative doses are about 54 to 70 Gy, and radiotherapy is combined with chemotherapy.
+- Observation is not an option. Nasopharyngeal carcinoma is a malignant tumour that progresses without treatment.
+- Imatinib has no target here. It inhibits BCR-ABL1, KIT and PDGFRA, none of which drives nasopharyngeal carcinoma.
+
+@W 900a3524dc
+E: NUT carcinoma is defined by a NUTM1 fusion, most often BRD4–NUTM1. Nuclear NUT immunostaining is diagnostic, and the outcome is very poor.
+- EWSR1–FLI1 does not define NUT carcinoma. It defines Ewing sarcoma.
+- ETV6–NTRK3 does not define NUT carcinoma. It defines infantile fibrosarcoma and cellular mesoblastic nephroma, which respond to TRK inhibitors.
+- DNAJB1–PRKACA does not define NUT carcinoma. It defines fibrolamellar hepatocellular carcinoma of adolescents.
+- SS18–SSX does not define NUT carcinoma. It defines synovial sarcoma, from t(X;18).
+
+@W 0dbc95b167
+E: Pleuropulmonary blastoma, usually before age 6, is the hallmark tumour of DICER1 syndrome. DICER1 also causes cystic nephroma, ovarian Sertoli–Leydig cell tumour, multinodular goitre, pineoblastoma and ciliary body medulloepithelioma.
+- Wilms tumour is not the hallmark. DICER1 adds only a small Wilms risk; the classic Wilms predispositions are WT1 disorders (WAGR, Denys–Drash) and Beckwith–Wiedemann syndrome.
+- Neuroblastoma is not a DICER1 tumour. Familial neuroblastoma comes from germline ALK or PHOX2B variants.
+- Hepatoblastoma is not a DICER1 tumour. It is linked to FAP (APC), Beckwith–Wiedemann syndrome, trisomy 18 and extreme prematurity.
+- Retinoblastoma is not a DICER1 tumour. It comes from RB1; the DICER1 eye tumour is ciliary body medulloepithelioma.
+
+@W a99c68aba0
+E: SDH-deficient GIST lacks KIT and PDGFRA mutations, affects mainly girls and young women, arises in the stomach, is often multifocal and spreads to lymph nodes. It does not respond to imatinib.
+- KIT exon 11 GIST is not imatinib-resistant. It is the classic adult GIST and responds well to imatinib.
+- PDGFRA D842V GIST is not the pediatric type asked about. It is an adult GIST that resists imatinib and is treated with avapritinib.
+- NF1-associated GIST is not KIT-mutant. It is KIT/PDGFRA wild-type, arises in the small bowel and is often multiple.
+- BRAF-mutant GIST is not the pediatric type asked about. It is a rare wild-type GIST of adults.
+
+@W 53b2e2591d
+E: Solid pseudopapillary neoplasm of the pancreas affects adolescent girls and young women, carries CTNNB1 (beta-catenin) mutations and is cured by complete resection.
+- Pancreatoblastoma is not the adolescent tumour asked about. It affects young children, may raise AFP, can occur in Beckwith–Wiedemann syndrome and often needs chemotherapy.
+- Insulinoma is not the tumour asked about. It is a neuroendocrine tumour that presents with hypoglycaemia and may be part of MEN1.
+- Pancreatic adenocarcinoma is not the tumour asked about. It is an adult cancer with a poor outcome.
+- Acinar cell carcinoma is not the tumour asked about. It is rare, more aggressive, and can cause lipase-related fat necrosis and arthralgia.
