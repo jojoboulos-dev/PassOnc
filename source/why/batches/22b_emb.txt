@@ -1,0 +1,76 @@
+@W 6520370d75
+E: AT/RT is defined by loss of SMARCB1 (INI1), or rarely SMARCA4, shown as loss of nuclear INI1 staining, which separates it from medulloblastoma and other embryonal tumours.
+- TP53 is linked to choroid plexus carcinoma and SHH medulloblastoma, often through Li–Fraumeni syndrome.
+- PTCH1 loss drives SHH medulloblastoma and Gorlin syndrome.
+- CTNNB1 mutation drives WNT medulloblastoma and adamantinomatous craniopharyngioma.
+- NF1 loss drives optic pathway glioma and neurofibromas.
+
+@W e0598f7fa8
+E: AT/RT is a tumour of infancy, with a median age of about 17 months; it makes up about 10–20% of CNS tumours under 3 years.
+- 8 years is too old; that is closer to the median age for medulloblastoma.
+- 14 years is too old; that fits germ cell tumours.
+- It is not confined to neonates, though congenital cases occur.
+- 25 years is too old; adult AT/RT is very rare.
+
+@W 35056bbd6b
+E: ACNS0333 combined induction with high-dose methotrexate, focal radiotherapy and consolidation with high-dose chemotherapy and stem cell rescue, giving about 37% 4-year EFS and 43% OS.
+- Surgery alone is followed by early relapse in this aggressive tumour.
+- Craniospinal radiotherapy alone is avoided in infants because of severe neurocognitive damage and does not control systemic-like disease.
+- Temozolomide alone has little activity in AT/RT.
+- Vincristine with carboplatin is low-grade glioma therapy.
+
+@W 8b2746ced2
+E: Choroid plexus carcinoma is strongly linked to germline TP53 mutation; about half arise in Li–Fraumeni families, so all affected children should be tested.
+- Pilocytic astrocytoma is driven by BRAF fusion or mutation, or by NF1.
+- Craniopharyngioma carries CTNNB1 (adamantinomatous) or BRAF V600E (papillary) mutations.
+- Germinoma carries KIT and RAS pathway mutations.
+- Myxopapillary ependymoma has no TP53 link.
+
+@W 1b9eb9dbab
+E: Subependymal giant cell astrocytoma in tuberous sclerosis responds to the mTOR inhibitor everolimus, because TSC1 or TSC2 loss activates mTORC1.
+- Optic pathway glioma is linked to NF1 and is treated with chemotherapy or MEK inhibitors.
+- Medulloblastoma is not linked to tuberous sclerosis.
+- Ependymoma is linked to NF2, not tuberous sclerosis.
+- Germinoma is not linked to tuberous sclerosis; it is linked to Klinefelter syndrome.
+
+@W 7473ec82c9
+E: NF2 (merlin, 22q12) causes bilateral vestibular schwannomas, meningiomas and spinal ependymomas.
+- Optic pathway gliomas and plexiform neurofibromas are features of NF1.
+- Medulloblastoma with basal cell carcinomas is Gorlin syndrome.
+- Haemangioblastoma with renal cell carcinoma is von Hippel–Lindau disease.
+- SEGA with cardiac rhabdomyoma is tuberous sclerosis.
+
+@W 17342c3041
+E: Von Hippel–Lindau disease (VHL, 3p25) causes cerebellar, spinal and retinal haemangioblastomas, clear cell renal cell carcinoma and phaeochromocytoma.
+- Medulloblastoma with colorectal polyposis is APC-related Turcot syndrome.
+- Optic glioma with neurofibromas is NF1.
+- Choroid plexus carcinoma with adrenocortical carcinoma is Li–Fraumeni syndrome.
+- Pineoblastoma with pleuropulmonary blastoma is DICER1 syndrome.
+
+@W db19e547a0
+E: Turcot syndrome links colorectal polyposis with brain tumours: mismatch repair defects give gliomas, and APC mutations give medulloblastoma.
+- Gorlin syndrome links basal cell carcinomas, jaw cysts and SHH medulloblastoma.
+- Cowden syndrome (PTEN) links hamartomas with breast, thyroid and endometrial cancer, and Lhermitte–Duclos disease.
+- Beckwith–Wiedemann syndrome is an overgrowth disorder linked to Wilms tumour and hepatoblastoma.
+- Sturge–Weber syndrome links a facial port-wine stain with leptomeningeal angiomas and seizures.
+
+@W bccb9cf336
+E: Selumetinib, a MEK inhibitor, is approved for symptomatic inoperable plexiform neurofibromas in NF1; it shrinks tumours and improves pain and function.
+- Dabrafenib inhibits BRAF V600E, used in BRAF-mutant gliomas and LCH.
+- Everolimus inhibits mTOR, used for SEGA and other tuberous sclerosis lesions.
+- Vismodegib inhibits SMO, used in SHH-driven tumours such as basal cell carcinoma.
+- Crizotinib inhibits ALK, used in ALCL and inflammatory myofibroblastic tumour.
+
+@W 61d1076968
+E: All children with AT/RT should be tested for rhabdoid tumour predisposition syndrome (germline SMARCB1), which carries a risk of synchronous and later rhabdoid tumours and affects family counselling.
+- Lynch syndrome is a mismatch repair disorder; biallelic loss causes constitutional MMR deficiency with gliomas and leukaemia.
+- MEN2 is caused by RET mutations and leads to medullary thyroid cancer and phaeochromocytoma.
+- Fanconi anaemia is a DNA repair disorder linked to marrow failure, AML and squamous cancers.
+- Beckwith–Wiedemann syndrome (11p15) is linked to Wilms tumour and hepatoblastoma.
+
+@W e44482b0c8
+E: DICER1 syndrome predisposes to pineoblastoma, along with pleuropulmonary blastoma, cystic nephroma, ovarian Sertoli–Leydig tumours and multinodular goitre.
+- Germinoma is linked to KIT and RAS mutations and Klinefelter syndrome, not DICER1.
+- Pineocytoma is a slow-growing tumour without a DICER1 link.
+- Teratoma is a germ cell tumour without a DICER1 link.
+- Craniopharyngioma is driven by CTNNB1 or BRAF, not DICER1.

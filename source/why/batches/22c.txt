@@ -1,0 +1,76 @@
+@W 6a4b7d7495
+E: MRI is preferred for brain tumours because it shows the posterior fossa and temporal lobes far better than CT, without ionising radiation; CT remains useful for calcification, bone and acute haemorrhage.
+- Calcification is better seen on CT.
+- MRI takes longer and young children often need sedation; CT is the faster scan.
+- Bone detail is better on CT.
+- MRI costs more than CT.
+
+@W 8b991d9499
+E: MR spectroscopy compares choline, creatine and N-acetylaspartate (NAA); high choline with low NAA suggests active tumour, while a flat spectrum with lactate and lipid suggests necrosis.
+- Gadolinium enhancement is conventional MRI and cannot separate tumour from radiation necrosis reliably.
+- The diffusion coefficient comes from diffusion imaging and reflects cellularity.
+- Blood flow is measured by perfusion imaging.
+- Calcium is shown by CT or susceptibility-weighted MRI, not spectroscopy.
+
+@W 32a397d0d0
+E: High-grade gliomas are usually hypermetabolic on FDG-PET, and PET helps separate recurrence from radiation necrosis.
+- Low-grade gliomas are typically hypometabolic, which is why PET helps grade gliomas.
+- Photopenic (cold) areas fit necrosis or low-grade tumour.
+- High-grade tumours take up more FDG than normal cortex.
+- High-grade gliomas are usually clearly visible on PET.
+
+@W fe52baa99e
+E: Neuroblastoma enters the spinal canal extradurally through the intervertebral foramina ("dumbbell" tumour) and can cause cord compression.
+- Intramedullary tumours are usually astrocytomas or ependymomas.
+- Intradural extramedullary tumours are usually nerve sheath tumours or meningiomas.
+- Intraventricular describes brain tumours, not the spine.
+- An intramedullary tumour of the conus suggests ependymoma or astrocytoma, not neuroblastoma.
+
+@W a7ba70fc48
+E: Back pain worse lying down or at night and eased by sitting up suggests a spinal tumour; pain with coughing or straining, progressive scoliosis and neurological signs are other red flags.
+- Pain after sport that settles with rest is mechanical.
+- Pain with fever and dysuria suggests urinary infection or pyelonephritis.
+- Pain only when the skin is touched is superficial and not from the spine.
+- Pain that settles within a day is usually benign.
+
+@W 9d4d357b2c
+E: Brain tumour sensitivity to chemotherapy depends more on tumour cell kinetics, heterogeneity and drug distribution than on the blood–brain barrier, which is often disrupted within the tumour.
+- Patient sex does not decide chemosensitivity.
+- Tumour colour has no bearing on drug response.
+- Which hemisphere the tumour is in does not affect drug response.
+- CSF glucose reflects infection or leptomeningeal disease, not drug sensitivity.
+
+@W 6ea573f7ab
+E: 3D-conformal radiotherapy cuts the dose to normal brain by up to about 30% compared with older techniques; IMRT and proton therapy reduce it further.
+- 90% overstates the reduction.
+- It does reduce the dose to normal brain.
+- 5% understates the reduction.
+- Conformal planning lowers, not raises, the dose to normal brain.
+
+@W d3c097f6f2
+E: Endoscopic third ventriculostomy or an external ventricular drain relieves moderate to severe hydrocephalus before tumour resection; dexamethasone also reduces oedema.
+- Lumbar puncture can cause herniation when CSF flow is obstructed.
+- Mannitol lowers pressure only briefly and cannot be used for weeks.
+- Craniospinal radiotherapy does not relieve hydrocephalus.
+- Spinal fusion treats scoliosis, not hydrocephalus.
+
+@W 3f48d2a728
+E: Radiation-sparing strategies are used under 3 years because the developing brain suffers severe neurocognitive, growth and white matter damage; chemotherapy alone can cure up to about half of young children with medulloblastoma, mainly desmoplastic SHH tumours.
+- Infant tumours are not radioresistant; toxicity is the problem.
+- Radiotherapy is technically possible at any age.
+- Radiotherapy clearly benefits older children with many brain tumours.
+- Radiation is not "metabolised"; the issue is damage to the developing brain.
+
+@W 200f349c3c
+E: Early postoperative gadolinium MRI with multiplanar sequences, ideally within 48–72 hours, separates residual tumour from surgical change before gliosis and reactive enhancement appear.
+- CT is less sensitive for residual tumour.
+- A plain skull X-ray shows bone only.
+- Angiography shows vessels and is not used for residual disease.
+- EEG records electrical activity and is not imaging.
+
+@W 52066acf41
+E: Robotic assistance and laser interstitial thermal therapy now allow biopsy and treatment of deep tumours once considered inaccessible; neuroendoscopy also improves access.
+- Whole-brain radiotherapy is a treatment, not a way to reach a tumour for biopsy.
+- Intrathecal chemotherapy treats CSF disease and is not targeted to a deep mass.
+- Open craniotomy with lobectomy is more invasive, not a new way to reach deep tumours.
+- Craniospinal irradiation is a treatment for neuraxis spread, not a targeted technique.

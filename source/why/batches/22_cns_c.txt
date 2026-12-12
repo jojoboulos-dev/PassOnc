@@ -1,0 +1,62 @@
+@W 24dd9c39bb
+E: Extent of resection is the strongest prognostic factor in ependymoma; gross total resection markedly improves survival, so second-look surgery is done when residual tumour is resectable.
+- Histological grade (2 vs 3) predicts outcome inconsistently and is less reliable than resection or molecular group.
+- Sex has no prognostic value.
+- Young age is linked to worse outcome partly through PFA biology and delayed radiotherapy, but matters less than resection.
+- No chemotherapy regimen has clearly improved survival; maintenance chemotherapy was tested in ACNS0831.
+
+@W 8bd4664d97
+E: Posterior fossa group A (PFA) ependymoma occurs in young children (median age about 3), shows loss of H3 K27me3, and has a poor prognosis; supratentorial ZFTA (formerly RELA)-fused tumours also do relatively poorly.
+- PFB ependymoma affects adolescents and adults and has a better outcome.
+- YAP1-fused ependymomas are supratentorial tumours of infants with a good outcome.
+- Myxopapillary ependymoma arises at the conus and filum terminale in the spine.
+- Subependymoma is a slow-growing, mostly adult tumour often found incidentally.
+
+@W 34416ae000
+E: After maximal resection, intracranial grade 2 or 3 ependymoma receives focal conformal radiotherapy to about 54–59.4 Gy, because surgery alone leads to frequent local relapse; this is now used even from about 1 year of age.
+- Craniospinal irradiation is reserved for disseminated (M+) disease, since relapse is mostly local.
+- Chemotherapy alone gives poor control and is used mainly to delay radiotherapy in infants.
+- Observation after resection is limited to selected cases, such as completely resected supratentorial tumours.
+- Temozolomide has no proven role in ependymoma.
+
+@W ecdbf4bf32
+E: About two-thirds of paediatric ependymomas arise in the posterior fossa, mostly from the floor or lateral recess of the fourth ventricle, often extending through the foramina into the cerebellopontine angle.
+- Supratentorial ependymomas, often periventricular or in the parenchyma, make up about a third.
+- Convexity location is uncommon and more typical of meningioma.
+- Pineal region tumours are usually germ cell or pineal parenchymal tumours.
+- Sellar tumours are usually craniopharyngioma or germinoma.
+
+@W 9706f3e5e0
+E: Craniopharyngioma has a bimodal age pattern; the childhood (adamantinomatous) peak is at about 5–10 years, with raised pressure, visual loss and endocrine deficits.
+- It is rare under 1 year.
+- 15–20 years is past the childhood peak.
+- 30–40 years falls between the two peaks.
+- The second (papillary) peak is in mid to late adulthood, not childhood.
+
+@W 0805c0020d
+E: Markedly raised AFP in serum or CSF indicates a yolk sac component and so a non-germinomatous germ cell tumour; raised markers can establish the diagnosis without biopsy.
+- Pure germinoma has normal AFP and at most mildly raised β-hCG from syncytiotrophoblast cells.
+- Pineoblastoma is an embryonal tumour that does not secrete AFP.
+- Pineocytoma is a slow-growing pineal tumour without markers.
+- Pilocytic astrocytoma does not secrete tumour markers.
+
+@W eecddb441b
+E: Synchronous pineal and suprasellar germinoma ("bifocal") is usually treated as localised, non-metastatic disease.
+- It is not M3; that term means spinal nodular seeding in medulloblastoma staging.
+- Bifocal tumours are usually germinoma, though markers must exclude NGGCT.
+- Trilateral retinoblastoma is bilateral retinoblastoma with a pineoblastoma.
+- Bifocal germinoma needs whole-ventricular radiotherapy at reduced doses, not 36 Gy craniospinal.
+
+@W b2cc993a86
+E: Pure germinoma has the best outcome of intracranial germ cell tumours, with event-free survival above 90% using chemotherapy and reduced-dose, reduced-volume radiotherapy.
+- Choriocarcinoma, marked by very high β-hCG, has a poor prognosis.
+- Yolk sac tumour, marked by high AFP, has a poor prognosis.
+- Embryonal carcinoma is among the poor-prognosis NGGCTs.
+- Mixed malignant germ cell tumours do worse than pure germinoma and need more intensive therapy.
+
+@W 70cec96b52
+E: When gross total resection of craniopharyngioma would damage the hypothalamus, limited (subtotal) resection followed by focal radiotherapy gives similar tumour control with less hypothalamic morbidity.
+- Systemic carboplatin and vincristine are used for LGG, not craniopharyngioma.
+- Craniospinal irradiation is not used for a localised benign tumour.
+- Observation of residual tumour usually leads to progression.
+- High-dose chemotherapy has no role in craniopharyngioma.

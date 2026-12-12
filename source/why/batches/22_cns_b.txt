@@ -1,0 +1,97 @@
+@W 46ed089c3e
+E: About 80% of DIPGs carry an H3 K27M mutation (in H3F3A or HIST1H3B), defining diffuse midline glioma, H3 K27-altered, a WHO grade 4 tumour with a dismal prognosis.
+- BRAF V600E is found in PXA, ganglioglioma and some LGGs.
+- IDH1 R132H marks adult-type diffuse gliomas.
+- KIAA1549–BRAF is the typical fusion of cerebellar pilocytic astrocytoma.
+- CTNNB1 mutation defines WNT medulloblastoma and adamantinomatous craniopharyngioma.
+
+@W 810d68bebe
+E: Focal radiotherapy to about 54 Gy is the standard for DIPG; it relieves symptoms for a few months but is palliative, with progression usually within 8–12 months.
+- Gross resection is impossible because the tumour infiltrates the pons.
+- Craniospinal irradiation is for tumours that seed the neuraxis, such as medulloblastoma.
+- Carboplatin and vincristine help LGG but have shown no benefit in DIPG.
+- High-dose chemotherapy with stem cell rescue was tried and gave no survival benefit.
+
+@W 325d695925
+E: Typical clinical features (short history, cranial nerve palsies, long-tract signs, ataxia) with a diffuse expansile pontine lesion on MRI are enough to diagnose DIPG; stereotactic biopsy is done safely for trials and targeted therapy.
+- No law requires biopsy.
+- Germinoma is not a realistic alternative for a typical pontine lesion.
+- Age does not decide the need for biopsy, though infants may have a different, more favourable disease.
+- Stereotactic needle biopsy is used, not open biopsy.
+
+@W 64d6486931
+E: Two-year survival for DIPG is only about 10–20%, with median survival under a year.
+- 50% overestimates; it is closer to the survival of some resected high-grade gliomas.
+- 70% overestimates; it is closer to standard-risk medulloblastoma.
+- 90% overestimates; that fits WNT medulloblastoma or pilocytic astrocytoma.
+- Most children survive beyond 6 months, helped by radiotherapy.
+
+@W 9dfff7cd7c
+E: In paediatric high-grade astrocytoma, total or near-total resection is the factor most strongly linked to longer survival.
+- Sex has no proven prognostic value.
+- Bevacizumab added to radiotherapy and temozolomide did not improve survival.
+- Infant high-grade gliomas do have a better outlook, but this is not the main factor for most children.
+- Ki-67 reflects proliferation but is weaker than extent of resection.
+
+@W 72f011e7b7
+E: WNT medulloblastoma (CTNNB1 mutation, monosomy 6) has the best prognosis, with survival above 90%, and is being studied for therapy reduction.
+- SHH with TP53 mutation, often in Li–Fraumeni, has a very poor prognosis.
+- Group 3, often MYC-amplified and metastatic, has the poorest prognosis.
+- Group 4 has an intermediate prognosis.
+- Adult SHH tumours do reasonably well but not as well as WNT.
+
+@W 05872b769c
+E: Group 3 medulloblastoma is marked by MYC amplification, frequent metastases and large-cell/anaplastic histology, and has the worst prognosis.
+- WNT tumours are rarely metastatic and have an excellent prognosis.
+- SHH tumours carry PTCH1, SUFU or SMO mutations and sometimes MYCN amplification, not MYC.
+- Group 4 tumours often have isochromosome 17q and MYCN or CDK6 changes, rarely MYC amplification.
+- Group 3 is that subgroup, so "none" is wrong.
+
+@W d486720aac
+E: Desmoplastic/nodular histology, especially in infants, points to SHH medulloblastoma, which is bimodal (infants and adolescents or adults) and driven by PTCH1, SUFU or SMO mutations.
+- WNT tumours have classic histology and occur in older children.
+- Group 3 tumours have classic or large-cell/anaplastic histology.
+- Group 4 tumours usually have classic histology.
+- ATRT is a separate SMARCB1-deficient embryonal tumour, not a medulloblastoma subgroup.
+
+@W 850ec81efb
+E: Average-risk medulloblastoma receives craniospinal irradiation to 23.4 Gy with a boost to the tumour bed or posterior fossa to 54–55.8 Gy; a trial of 18 Gy was inferior.
+- 36 Gy is the dose for high-risk (metastatic) disease.
+- 18 Gy craniospinal gave more relapses in ACNS0331 and is being studied only for WNT tumours.
+- 12 Gy is far too low for medulloblastoma.
+- Craniospinal radiotherapy is standard for children over about 3 years.
+
+@W ace70edffb
+E: Average-risk medulloblastoma requires age over 3 years, residual tumour no more than 1.5 cm², M0 disease and non-anaplastic histology.
+- 5 cm² of residual would place the child in the high-risk group.
+- 0.5 cm³ is a volume, not the area-based definition used.
+- 3 cm is a diameter, not the 1.5 cm² area cutoff.
+- Residual over 1.5 cm² makes the disease high risk.
+
+@W 6ff0246e3f
+E: In Chang staging, M3 is gross nodular seeding in the spinal subarachnoid space; M1 is tumour cells in CSF, M2 is intracranial nodules and M4 is spread outside the CNS.
+- Tumour cells in CSF only is M1.
+- Gross nodular seeding inside the skull is M2.
+- Spread outside the CNS, such as bone or marrow, is M4.
+- No metastasis is M0.
+
+@W 0aa21a121c
+E: Vincristine is given weekly, for about six to eight doses, during craniospinal radiotherapy for medulloblastoma.
+- Cisplatin is given in maintenance after radiotherapy, with lomustine and vincristine or cyclophosphamide.
+- Temozolomide is used in high-grade glioma, not standard medulloblastoma therapy.
+- Daily carboplatin with radiotherapy was tested in high-risk disease (ACNS0332), not standard for average risk.
+- High-dose methotrexate is used in infant protocols that avoid radiotherapy, not during CSI.
+
+@W c68d66e328
+E: Vismodegib, an SMO inhibitor, gave responses or disease control in some recurrent SHH medulloblastomas with upstream (PTCH1) alterations but is ineffective when the change is downstream (SUFU, GLI2) and can cause growth plate fusion in young children.
+- Dabrafenib targets BRAF V600E in gliomas and LCH.
+- Everolimus targets mTOR, used for SEGA.
+- Crizotinib targets ALK, used in ALCL and neuroblastoma.
+- Selumetinib targets MEK, used in NF1 plexiform neurofibroma and LGG.
+
+@W 8ce659538f
+E: Group 4 is the commonest medulloblastoma subgroup (about 35–40%), often with isochromosome 17q, and has an intermediate prognosis.
+- WNT is the rarest subgroup, about 10%.
+- SHH is about 25–30%.
+- Group 3 is about 25%.
+- "ATRT-like" is not a medulloblastoma subgroup; ATRT is a separate tumour.

@@ -1,0 +1,76 @@
+@W 9226852db5
+E: Tumour cells in lumbar CSF without nodular disease is Chang stage M1.
+- M0 means no metastasis, which positive cytology rules out.
+- M2 means gross nodular seeding inside the skull.
+- M3 means gross nodular seeding in the spinal subarachnoid space.
+- M4 means spread outside the CNS.
+
+@W bf220a0d62
+E: Residual tumour of more than 1.5 cm² after surgery puts medulloblastoma in the high-risk group; up to 1.5 cm² is accepted as average risk.
+- 5 cm³ is a volume and not the threshold used.
+- A small residual up to 1.5 cm² is still average risk.
+- 10 cm² is far above the 1.5 cm² cutoff.
+- A 3 cm diameter is not the definition; the cutoff is an area.
+
+@W 0d0a38b647
+E: Standard average-risk medulloblastoma therapy uses craniospinal irradiation of 23.4 Gy with a tumour bed boost to about 54 Gy; ACNS0331 showed 18 Gy gave more relapses in young children.
+- 36 Gy craniospinal is the high-risk dose, and it is always followed by a boost.
+- 18 Gy was inferior in ACNS0331 and is being tested only in WNT tumours.
+- 12 Gy is far too low for medulloblastoma.
+- 45 Gy craniospinal would be highly toxic and is never used.
+
+@W b57d9fa633
+E: WNT medulloblastoma has the best prognosis, with survival above 90%; it shows nuclear β-catenin, CTNNB1 mutation and monosomy 6.
+- SHH tumours with TP53 mutation have a very poor prognosis.
+- Group 3 tumours, often MYC-amplified, have the worst prognosis.
+- Group 4 tumours have an intermediate prognosis.
+- Large-cell/anaplastic histology is adverse, not a favourable subgroup.
+
+@W 44afc8a8f1
+E: Group 3 medulloblastoma is marked by MYC amplification and frequent metastases, and MYC-amplified tumours have under 50% survival.
+- WNT tumours are rarely metastatic and have an excellent prognosis.
+- SHH tumours may carry MYCN, not MYC, amplification.
+- Group 4 tumours often have isochromosome 17q and rarely MYC amplification.
+- Desmoplastic SHH medulloblastoma of infancy has a favourable outcome.
+
+@W 56299585b1
+E: Gorlin syndrome (germline PTCH1 or SUFU) predisposes to SHH medulloblastoma, and radiotherapy is hazardous because it causes multiple basal cell carcinomas in the radiation field.
+- NF1 predisposes to optic glioma and neurofibromas, not SHH medulloblastoma.
+- Down syndrome predisposes to leukaemia and is protected against most solid tumours.
+- Tuberous sclerosis predisposes to SEGA, not medulloblastoma.
+- Beckwith–Wiedemann syndrome predisposes to Wilms tumour and hepatoblastoma.
+
+@W 16937e6284
+E: SMO inhibitors such as vismodegib and sonidegib cause irreversible growth plate fusion in growing children, so they are limited to skeletally mature patients; they also work only when the SHH lesion is upstream, such as PTCH1.
+- They are active in SHH tumours with upstream mutations.
+- Hearing loss is a cisplatin toxicity, not a reason to restrict SMO inhibitors.
+- Oral dosing is not a reason to restrict them.
+- Second leukaemia follows alkylators and topoisomerase inhibitors, not SMO inhibitors.
+
+@W 9d7917cb11
+E: Sodium thiosulfate given about 6 hours after cisplatin reduces cisplatin hearing loss in children without reducing efficacy in localised tumours.
+- Mesna protects the bladder from ifosfamide and cyclophosphamide.
+- Dexrazoxane protects the heart from anthracyclines.
+- Leucovorin rescues normal cells after high-dose methotrexate.
+- Allopurinol prevents uric acid build-up in tumour lysis.
+
+@W ff7f10c84b
+E: Lumbar CSF cytology for staging is taken 10–14 days after surgery, because earlier samples may contain surgical debris and give false positives.
+- Intraoperative ventricular samples are less sensitive and do not replace lumbar cytology.
+- Within 24 hours of surgery, debris gives false-positive results.
+- Six months is far too late, as treatment depends on staging.
+- It is essential, because a positive result (M1) changes risk group and radiotherapy dose.
+
+@W 0a800d7ee7
+E: Desmoplastic/nodular medulloblastoma and medulloblastoma with extensive nodularity (MBEN) dominate SHH tumours in infants and carry a favourable outcome, often curable with radiation-sparing chemotherapy.
+- Large-cell/anaplastic histology is adverse and linked to MYC or TP53 changes.
+- Classic histology with MYC amplification is group 3 and has a poor outcome.
+- Rhabdoid features suggest AT/RT, a different tumour.
+- "Small cell undifferentiated" is not a medulloblastoma histology category.
+
+@W 89dd8c717c
+E: Cerebellar mutism (posterior fossa) syndrome is delayed mutism with emotional lability, hypotonia and ataxia after midline posterior fossa surgery, affecting about a quarter of children with medulloblastoma.
+- It starts after a lucid interval of hours to days, not as immediate coma from bleeding.
+- It is not hydrocephalus, though the two can coexist.
+- It is not a seizure disorder.
+- It follows surgery, not radiotherapy.
