@@ -1,0 +1,83 @@
+@W 76e61a0118
+E: Absent perforin in NK cells on flow cytometry predicts biallelic PRF1 mutations (FHL2); a CD107a degranulation defect points instead to UNC13D, STXBP2, RAB27A or LYST.
+- Absent CD18 on leucocytes diagnoses leucocyte adhesion deficiency type 1, with delayed cord separation and no pus.
+- An abnormal DHR oxidation test diagnoses chronic granulomatous disease.
+- Absent CD55 and CD59 on red cells and granulocytes diagnoses paroxysmal nocturnal haemoglobinuria.
+- A low CD4 count points to HIV or a combined immunodeficiency such as SCID, not perforin deficiency.
+
+@W 5d743c281e
+E: Griscelli syndrome type 2 (RAB27A) combines HLH with partial albinism and silvery hair, without the giant granules of Chédiak–Higashi.
+- Chédiak–Higashi syndrome (LYST) also has albinism and HLH but shows giant granules in leucocytes.
+- Hermansky–Pudlak syndrome has albinism with a platelet storage pool bleeding defect; most types do not cause HLH.
+- Wiskott–Aldrich syndrome has eczema, small platelets and infections, without albinism.
+- XLP1 (SH2D1A) causes EBV-triggered HLH and lymphoma in boys, without albinism.
+
+@W 503177d738
+E: XIAP deficiency (XLP2) predisposes to recurrent HLH and to inflammatory bowel disease, often Crohn-like colitis.
+- SAP deficiency (XLP1) is linked to fulminant EBV infection, lymphoma and hypogammaglobulinaemia, not IBD.
+- Perforin deficiency causes familial HLH type 2 and is autosomal recessive, not X-linked.
+- STX11 deficiency causes familial HLH type 4 and is autosomal recessive, not X-linked.
+- Griscelli syndrome type 2 (RAB27A) is autosomal recessive, with HLH and partial albinism.
+
+@W 10e47c112d
+E: Emapalumab neutralises interferon-γ, the central cytokine of HLH, and is approved for refractory, recurrent or progressive primary HLH.
+- Tocilizumab blocks the IL-6 receptor and treats cytokine release syndrome after CAR-T.
+- Anakinra blocks IL-1 and is used in macrophage activation syndrome.
+- Rituximab targets CD20 and is used in EBV-driven HLH.
+- Alemtuzumab targets CD52. It is used as salvage in refractory HLH and in transplant conditioning, but it does not target interferon-γ.
+
+@W 295cdb24d2
+E: HLH-94 is built on etoposide and dexamethasone, with intrathecal methotrexate and hydrocortisone for CNS disease.
+- Vincristine and prednisone are not HLH therapy. They are part of ALL induction; vinblastine and prednisone treat LCH.
+- Cyclophosphamide and doxorubicin are lymphoma drugs, as in CHOP, not HLH-94.
+- Rituximab alone is not the backbone. It is added in EBV-driven HLH to clear infected B cells.
+- Ciclosporin was added to etoposide and dexamethasone in HLH-94; it is not used alone.
+
+@W 514b771e15
+E: EBV lives in B cells, so rituximab is added in EBV-driven HLH to deplete infected B cells and lower the viral load.
+- Acyclovir alone does not clear latent EBV in B cells and is not effective treatment for EBV-HLH.
+- Interferon-alpha is not used for EBV-HLH.
+- G-CSF is not used for EBV-HLH. It speeds neutrophil recovery after chemotherapy.
+- Imatinib is a BCR–ABL1 inhibitor for CML and Ph+ ALL, with no role in EBV-HLH.
+
+@W bf3a895a62
+E: Allogeneic HSCT is the only cure for familial HLH, which has a median survival of about 2 months untreated; etoposide, dexamethasone or emapalumab only bridge to transplant.
+- Etoposide maintenance controls HLH but does not cure familial disease, and long-term use risks secondary AML.
+- Emapalumab alone does not cure familial HLH; it controls disease as a bridge to HSCT.
+- Splenectomy does not cure HLH. It may be used for hypersplenism or in selected refractory cases.
+- IVIG does not cure familial HLH and does not control it on its own.
+
+@W 7c25e2d519
+E: A ferritin over 10,000 ng/mL is highly suspicious for HLH in children; HLH-2004 uses ≥500 as one criterion, and over 3,000 is concerning.
+- 50 ng/mL is a normal ferritin.
+- 200 ng/mL is near normal and below even the HLH-2004 criterion.
+- A ferritin below 10 ng/mL suggests iron deficiency and argues against HLH.
+- A ferritin of 500 ng/mL is one of 8 criteria, not diagnostic on its own; 5 of 8 are needed.
+
+@W 8c19d4f71e
+E: Macrophage activation syndrome in systemic JIA usually responds to steroids, ciclosporin and IL-1 blockade with anakinra.
+- TNF blockade alone is less effective in systemic JIA and MAS. It is used more in polyarticular JIA.
+- Anti-CD20 therapy (rituximab) is used in EBV-driven HLH, not MAS.
+- Anti-IL-5 therapy (mepolizumab) treats eosinophilic disorders such as eosinophilic asthma.
+- Hypomethylating agents (azacitidine, decitabine) are used in MDS, JMML and AML.
+
+@W fc571298bc
+E: Malignancy-associated HLH in children is most often linked to T-cell and NK-cell lymphomas, including ALCL, which drive intense cytokine release.
+- Nodular lymphocyte-predominant Hodgkin lymphoma is rarely linked to HLH; it is an indolent B-cell lymphoma.
+- Burkitt lymphoma can trigger HLH, but less often than T/NK lymphomas. Its hallmark is a MYC translocation and very fast growth.
+- Follicular lymphoma is rare in children; the paediatric-type variant is a localised, indolent disease.
+- MALT lymphoma is rare in children and is linked to chronic inflammation such as H. pylori gastritis.
+
+@W cb15d2a00a
+E: Rosai–Dorfman histiocytes are S100-positive, CD163-positive and CD1a-negative, with emperipolesis (intact lymphocytes inside the histiocytes) as the hallmark.
+- CD1a and CD207 positivity defines LCH.
+- Factor XIIIa positivity with S100 negativity fits juvenile xanthogranuloma.
+- CD30 and ALK positivity defines ALK-positive anaplastic large cell lymphoma.
+- MPO positivity marks myeloid cells, as in AML or myeloid sarcoma.
+
+@W 456a399554
+E: JXG histiocytes are CD163- and factor XIIIa-positive and CD1a-negative, with Touton giant cells; children with JXG and NF1 have a higher risk of JMML.
+- CD1a and CD207 positivity defines LCH.
+- S100 positivity with emperipolesis defines Rosai–Dorfman disease.
+- BRAF V600E is not universal in JXG. It is found in about half of LCH and in most Erdheim–Chester disease.
+- CD30 positivity marks ALCL and Reed–Sternberg cells, not JXG.

@@ -1,0 +1,83 @@
+@W 6bab835955
+E: Skull-base LCH lesions (orbit, mastoid, temporal, sphenoid, clivus) are CNS-risk because they predict diabetes insipidus and neurodegeneration, so they are treated systemically even when single.
+- The femur is not a CNS-risk site. A single long-bone lesion is low-risk single-system disease, usually treated with curettage.
+- A rib is not a CNS-risk site. Rib lesions are low-risk bone lesions.
+- The iliac crest is not a CNS-risk site. Pelvic lesions are low-risk bone disease.
+- Lower vertebrae are not CNS-risk. Vertebral LCH typically causes vertebra plana, and lesions with a soft tissue extension into the canal need systemic therapy for a different reason.
+
+@W 2153f8db30
+E: LCH-related diabetes insipidus shows a thickened pituitary stalk (over about 3 mm) with loss of the posterior pituitary bright spot on T1 MRI.
+- An enlarged anterior pituitary with haemorrhage points to pituitary apoplexy, usually in a pituitary adenoma.
+- A calcified suprasellar cyst points to craniopharyngioma, which also causes DI and growth failure.
+- An empty sella with a normal stalk is not the LCH pattern at diagnosis; stalk thinning can come later after treatment.
+- A pineal cyst is usually an incidental finding. A pineal mass with DI raises suspicion of germ cell tumour.
+
+@W c4f6645610
+E: Isolated DI with a thick stalk can be LCH or a suprasellar germinoma, so serum and CSF hCG and AFP are checked; germinoma can secrete hCG.
+- Urine catecholamines (VMA, HVA) are markers of neuroblastoma.
+- CA-125 is a marker of epithelial ovarian cancer.
+- Calcitonin is a marker of medullary thyroid carcinoma (MEN2).
+- PSA is a marker of prostate cancer in adults.
+
+@W b264cb1894
+E: In LCH-III, 12 months of vinblastine and prednisone reduced reactivations compared with 6 months, and adding methotrexate gave no benefit.
+- Methotrexate added no benefit in LCH-III.
+- 12 months was better than 6 months, not the reverse.
+- Etoposide was not part of LCH-III; it is used in HLH-94 for haemophagocytic lymphohistiocytosis.
+- Radiotherapy is not first-line LCH therapy and is avoided in children.
+
+@W cc276ce274
+E: LCH neurodegeneration shows symmetric T2 changes in the cerebellar dentate nuclei, pons and basal ganglia, driven by clonal BRAF V600E microglia-like cells.
+- A ring-enhancing frontal lesion suggests a brain abscess or necrotic tumour.
+- Periventricular calcification suggests congenital CMV or other TORCH infection, or subependymal nodules in tuberous sclerosis.
+- Cortical tubers are a feature of tuberous sclerosis.
+- Spinal leptomeningeal enhancement alone suggests leptomeningeal metastasis, as in medulloblastoma, not LCH neurodegeneration.
+
+@W 3573834395
+E: BRAF inhibitors (dabrafenib, vemurafenib) and MEK inhibitors (trametinib, cobimetinib) give high responses in LCH but rarely cure it, and relapse is common after stopping.
+- Anti-CD20 antibodies (rituximab) target B cells and are not effective in LCH. They are used in B-cell lymphomas and EBV-HLH.
+- JAK inhibitors (ruxolitinib) are not standard for LCH. They are used in refractory HLH and graft-versus-host disease.
+- Proteasome inhibitors (bortezomib) are not used for LCH. They are used in myeloma and have been studied in relapsed ALL.
+- Anti-IL-6 antibodies are not used for LCH. IL-6 blockade (tocilizumab) treats cytokine release syndrome.
+
+@W 91c89f8bc9
+E: About half of children with LCH-related diabetes insipidus develop anterior pituitary deficiency, most often growth hormone deficiency.
+- Almost none underestimates the risk; anterior deficits are common after DI.
+- Not all develop it, and it develops over years, not within a month.
+- About 5% underestimates. 5% is closer to the rate of LCH neurodegeneration.
+- It occurs without radiotherapy; it comes from LCH infiltration of the hypothalamic–pituitary axis.
+
+@W e16aed3ae3
+E: Central diabetes insipidus, from posterior pituitary and hypothalamic infiltration, is the commonest endocrinopathy in LCH.
+- Hypothyroidism is less common. It follows thyroid infiltration or hypothalamic–pituitary failure.
+- Cushing syndrome is rare in LCH. It is usually caused by long-term steroids or ACTH excess.
+- Hyperparathyroidism is not a feature of LCH. Hypercalcaemia with lytic lesions suggests other causes.
+- Precocious puberty is uncommon in LCH; delayed puberty from gonadotropin deficiency is more typical.
+
+@W 89abc9cd4b
+E: Cladribine plus cytarabine rescues many children with refractory risk-organ LCH but causes severe myelosuppression and infection; clofarabine and MAPK inhibitors are alternatives.
+- Vincristine alone has little activity in refractory LCH.
+- Methotrexate alone is not effective for refractory risk-organ LCH, and it added nothing in LCH-III.
+- Hydroxyurea is a gentler option for low-risk recurrent LCH, not for refractory risk-organ disease.
+- Interferon-alpha is not a standard LCH salvage. It was historically used in Erdheim–Chester disease.
+
+@W d35fd94683
+E: Vertebra plana, collapse of a vertebral body with the disc spaces preserved, is the classic spinal sign of LCH.
+- Bamboo spine is a sign of ankylosing spondylitis.
+- Rugger-jersey spine is a sign of renal osteodystrophy (secondary hyperparathyroidism).
+- An ivory (dense) vertebra suggests Hodgkin lymphoma, Paget disease or sclerotic metastases.
+- A butterfly vertebra is a congenital segmentation anomaly, as in Alagille syndrome.
+
+@W c6dca7afb3
+E: About 50–60% of patients whose LCH presents with diabetes insipidus later develop anterior pituitary deficits, usually growth hormone first, so endocrine follow-up is needed.
+- Under 5% underestimates the risk; anterior deficits follow in about half.
+- About 20% underestimates the risk.
+- Not every patient progresses; about half do.
+- 95% within a year overestimates both how many and how fast; deficits appear over years.
+
+@W 5643df28bc
+E: LCH neurodegeneration is linked to clonal BRAF V600E-positive myeloid cells at the damaged sites, so it is seen as a clonal myeloid process and supports early MAPK-targeted therapy.
+- Anti-Purkinje cell antibodies point to paraneoplastic cerebellar degeneration, as with ovarian or breast cancer in adults.
+- Prion deposits cause Creutzfeldt–Jakob disease, not LCH neurodegeneration.
+- JC virus causes progressive multifocal leukoencephalopathy in immunosuppressed patients.
+- EBV is not found in neurons in LCH neurodegeneration. EBV drives some HLH and lymphomas.

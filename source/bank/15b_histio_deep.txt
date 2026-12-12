@@ -10,110 +10,110 @@ Q: Which LCH lesion site is classified as "CNS-risk"?
 - Rib
 - Iliac crest
 - Vertebral body below T10
-E: Craniofacial skull-base lesions predict DI and neurodegeneration.
-W: Femur is not CNS-risk.
-W: Rib is not CNS-risk.
-W: Iliac crest is not CNS-risk.
-W: Low vertebrae are not CNS-risk.
+E: Skull-base LCH lesions (orbit, mastoid, temporal, sphenoid, clivus) are CNS-risk because they predict diabetes insipidus and neurodegeneration, so they are treated systemically even when single.
+W: The femur is not a CNS-risk site. A single long-bone lesion is low-risk single-system disease, usually treated with curettage.
+W: A rib is not a CNS-risk site. Rib lesions are low-risk bone lesions.
+W: The iliac crest is not a CNS-risk site. Pelvic lesions are low-risk bone disease.
+W: Lower vertebrae are not CNS-risk. Vertebral LCH typically causes vertebra plana, and lesions with a soft tissue extension into the canal need systemic therapy for a different reason.
 Q: Which MRI finding supports LCH-related diabetes insipidus?
 * Thickened pituitary stalk with loss of the posterior pituitary bright spot
 - Enlarged anterior pituitary with haemorrhage
 - Calcified suprasellar cyst
 - Empty sella with normal stalk at diagnosis
 - Pineal cyst
-E: Stalk thickening over about 3 mm with absent bright spot is typical.
-W: Anterior haemorrhage suggests apoplexy.
-W: Calcified cyst suggests craniopharyngioma.
-W: Empty sella is not typical.
-W: Pineal cyst is incidental.
+E: LCH-related diabetes insipidus shows a thickened pituitary stalk (over about 3 mm) with loss of the posterior pituitary bright spot on T1 MRI.
+W: An enlarged anterior pituitary with haemorrhage points to pituitary apoplexy, usually in a pituitary adenoma.
+W: A calcified suprasellar cyst points to craniopharyngioma, which also causes DI and growth failure.
+W: An empty sella with a normal stalk is not the LCH pattern at diagnosis; stalk thinning can come later after treatment.
+W: A pineal cyst is usually an incidental finding. A pineal mass with DI raises suspicion of germ cell tumour.
 Q: Which tumour markers help distinguish germinoma from LCH in isolated DI?
 * hCG and AFP in serum and CSF
 - Catecholamines
 - CA-125
 - Calcitonin
 - PSA
-E: Suprasellar germinoma often presents with DI and stalk thickening.
-W: Catecholamines mark NB.
-W: CA-125 is ovarian.
-W: Calcitonin is medullary thyroid.
-W: PSA is prostate.
+E: Isolated DI with a thick stalk can be LCH or a suprasellar germinoma, so serum and CSF hCG and AFP are checked; germinoma can secrete hCG.
+W: Urine catecholamines (VMA, HVA) are markers of neuroblastoma.
+W: CA-125 is a marker of epithelial ovarian cancer.
+W: Calcitonin is a marker of medullary thyroid carcinoma (MEN2).
+W: PSA is a marker of prostate cancer in adults.
 Q: What did the LCH-III trial show?
 * 12 months of therapy reduced reactivations compared with 6 months; methotrexate added no benefit
 - Methotrexate improved survival
 - 6 months is superior to 12 months
 - Etoposide is essential
 - Radiotherapy is first line
-E: Twelve months of vinblastine/prednisone is the standard for systemic LCH.
-W: MTX added no benefit.
-W: 12 months was better.
-W: Etoposide was not part of LCH-III.
-W: RT is not first line.
+E: In LCH-III, 12 months of vinblastine and prednisone reduced reactivations compared with 6 months, and adding methotrexate gave no benefit.
+W: Methotrexate added no benefit in LCH-III.
+W: 12 months was better than 6 months, not the reverse.
+W: Etoposide was not part of LCH-III; it is used in HLH-94 for haemophagocytic lymphohistiocytosis.
+W: Radiotherapy is not first-line LCH therapy and is avoided in children.
 Q: Which MRI pattern suggests LCH-associated neurodegeneration?
 * Symmetric T2 changes in the cerebellar dentate nuclei, pons and basal ganglia
 - Ring-enhancing frontal abscess
 - Periventricular calcification only
 - Cortical tubers
 - Leptomeningeal enhancement of the spine only
-E: Clonal BRAF V600E microglia-like cells drive inflammation in these areas.
-W: Ring-enhancing lesion suggests abscess.
-W: Periventricular calcification suggests TORCH/TSC.
-W: Tubers suggest TSC.
-W: Spinal leptomeningeal enhancement is not typical.
+E: LCH neurodegeneration shows symmetric T2 changes in the cerebellar dentate nuclei, pons and basal ganglia, driven by clonal BRAF V600E microglia-like cells.
+W: A ring-enhancing frontal lesion suggests a brain abscess or necrotic tumour.
+W: Periventricular calcification suggests congenital CMV or other TORCH infection, or subependymal nodules in tuberous sclerosis.
+W: Cortical tubers are a feature of tuberous sclerosis.
+W: Spinal leptomeningeal enhancement alone suggests leptomeningeal metastasis, as in medulloblastoma, not LCH neurodegeneration.
 Q: Which drug class gives high response rates in BRAF V600E LCH but with relapse after stopping?
 * BRAF and MEK inhibitors
 - Anti-CD20 antibodies
 - JAK inhibitors
 - Proteasome inhibitors
 - Anti-IL-6 antibodies
-E: Dabrafenib, vemurafenib, trametinib and cobimetinib control disease but rarely cure it.
-W: Anti-CD20 is not effective.
-W: JAK inhibitors are not standard.
-W: Proteasome inhibitors are not used.
-W: Anti-IL-6 is not used.
+E: BRAF inhibitors (dabrafenib, vemurafenib) and MEK inhibitors (trametinib, cobimetinib) give high responses in LCH but rarely cure it, and relapse is common after stopping.
+W: Anti-CD20 antibodies (rituximab) target B cells and are not effective in LCH. They are used in B-cell lymphomas and EBV-HLH.
+W: JAK inhibitors (ruxolitinib) are not standard for LCH. They are used in refractory HLH and graft-versus-host disease.
+W: Proteasome inhibitors (bortezomib) are not used for LCH. They are used in myeloma and have been studied in relapsed ALL.
+W: Anti-IL-6 antibodies are not used for LCH. IL-6 blockade (tocilizumab) treats cytokine release syndrome.
 Q: What proportion of children with DI from LCH develop anterior pituitary deficiency?
 * About half
 - Almost none
 - All within a month
 - About 5%
 - Only those who received radiotherapy
-E: GH deficiency is the commonest anterior deficit.
-W: Many develop deficiency.
-W: Not all, not within a month.
-W: 5% underestimates.
-W: It occurs without RT.
+E: About half of children with LCH-related diabetes insipidus develop anterior pituitary deficiency, most often growth hormone deficiency.
+W: Almost none underestimates the risk; anterior deficits are common after DI.
+W: Not all develop it, and it develops over years, not within a month.
+W: About 5% underestimates. 5% is closer to the rate of LCH neurodegeneration.
+W: It occurs without radiotherapy; it comes from LCH infiltration of the hypothalamic–pituitary axis.
 Q: Which is the most common endocrinopathy in LCH?
 * Central diabetes insipidus
 - Hypothyroidism
 - Cushing syndrome
 - Hyperparathyroidism
 - Precocious puberty
-E: Posterior pituitary/hypothalamic infiltration causes DI.
-W: Hypothyroidism is less common.
-W: Cushing is rare.
-W: Hyperparathyroidism is not typical.
-W: Precocious puberty is uncommon.
+E: Central diabetes insipidus, from posterior pituitary and hypothalamic infiltration, is the commonest endocrinopathy in LCH.
+W: Hypothyroidism is less common. It follows thyroid infiltration or hypothalamic–pituitary failure.
+W: Cushing syndrome is rare in LCH. It is usually caused by long-term steroids or ACTH excess.
+W: Hyperparathyroidism is not a feature of LCH. Hypercalcaemia with lytic lesions suggests other causes.
+W: Precocious puberty is uncommon in LCH; delayed puberty from gonadotropin deficiency is more typical.
 Q: Which salvage regimen is effective for refractory risk-organ LCH but highly toxic?
 * Cladribine plus cytarabine
 - Vincristine alone
 - Methotrexate alone
 - Hydroxyurea
 - Interferon-alpha
-E: Clofarabine and targeted MAPK inhibitors are alternatives.
-W: VCR alone is ineffective.
-W: MTX alone is ineffective.
-W: Hydroxyurea is for low-risk refractory disease, less toxic.
-W: Interferon is not standard.
+E: Cladribine plus cytarabine rescues many children with refractory risk-organ LCH but causes severe myelosuppression and infection; clofarabine and MAPK inhibitors are alternatives.
+W: Vincristine alone has little activity in refractory LCH.
+W: Methotrexate alone is not effective for refractory risk-organ LCH, and it added nothing in LCH-III.
+W: Hydroxyurea is a gentler option for low-risk recurrent LCH, not for refractory risk-organ disease.
+W: Interferon-alpha is not a standard LCH salvage. It was historically used in Erdheim–Chester disease.
 Q: Which radiological sign of LCH involves the spine?
 * Vertebra plana
 - Bamboo spine
 - Rugger-jersey spine
 - Ivory vertebra in all cases
 - Butterfly vertebra
-E: Collapse of a vertebral body occurs without disc space loss.
-W: Bamboo spine is ankylosing spondylitis.
-W: Rugger-jersey is renal osteodystrophy.
-W: Ivory vertebra suggests lymphoma/Paget/metastasis.
-W: Butterfly vertebra is congenital.
+E: Vertebra plana, collapse of a vertebral body with the disc spaces preserved, is the classic spinal sign of LCH.
+W: Bamboo spine is a sign of ankylosing spondylitis.
+W: Rugger-jersey spine is a sign of renal osteodystrophy (secondary hyperparathyroidism).
+W: An ivory (dense) vertebra suggests Hodgkin lymphoma, Paget disease or sclerotic metastases.
+W: A butterfly vertebra is a congenital segmentation anomaly, as in Alagille syndrome.
 
 
 Q: What proportion of patients whose LCH presents with diabetes insipidus go on to panhypopituitarism?
@@ -122,22 +122,22 @@ Q: What proportion of patients whose LCH presents with diabetes insipidus go on 
 - About 20%
 - 100%
 - About 95% within one year
-E: Anterior pituitary deficits (GH first) follow in about half, so endocrine surveillance is needed.
-W: Under 5% underestimates.
-W: 20% underestimates.
-W: Not all.
-W: 95% within a year overestimates.
+E: About 50–60% of patients whose LCH presents with diabetes insipidus later develop anterior pituitary deficits, usually growth hormone first, so endocrine follow-up is needed.
+W: Under 5% underestimates the risk; anterior deficits follow in about half.
+W: About 20% underestimates the risk.
+W: Not every patient progresses; about half do.
+W: 95% within a year overestimates both how many and how fast; deficits appear over years.
 Q: LCH-associated neurodegeneration has been linked to what finding in the brain?
 * Clonal BRAF V600E+ monocytic/myeloid cells at the sites of degeneration
 - Antibodies to Purkinje cells
 - Prion protein deposits
 - JC virus infection
 - EBV-encoded RNA in neurons
-E: LCH-ND is now seen as a clonal myeloid process, not just a paraneoplastic one. This supports early MAPK-targeted therapy.
-W: Anti-Purkinje antibodies are paraneoplastic.
-W: Prions are not involved.
-W: JC virus causes PML.
-W: EBV is not involved.
+E: LCH neurodegeneration is linked to clonal BRAF V600E-positive myeloid cells at the damaged sites, so it is seen as a clonal myeloid process and supports early MAPK-targeted therapy.
+W: Anti-Purkinje cell antibodies point to paraneoplastic cerebellar degeneration, as with ovarian or breast cancer in adults.
+W: Prion deposits cause Creutzfeldt–Jakob disease, not LCH neurodegeneration.
+W: JC virus causes progressive multifocal leukoencephalopathy in immunosuppressed patients.
+W: EBV is not found in neurons in LCH neurodegeneration. EBV drives some HLH and lymphomas.
 
 @T hlh-deep | Histiocytic disorders | HLH genetics, functional screening and treatment choices | easy | Lanzkowsky ch. 15
 R: Familial HLH is autosomal recessive (PRF1, UNC13D, STX11, STXBP2) or part of syndromes with albinism (RAB27A Griscelli type 2, LYST Chédiak–Higashi) or X-linked lymphoproliferative disease (SH2D1A, XIAP). Rapid flow screens are perforin expression, CD107a degranulation, and SAP/XIAP expression. HLH-94 (etoposide plus dexamethasone, IT therapy for CNS disease) remains standard frontline treatment; emapalumab neutralises interferon-γ for refractory primary HLH; HSCT cures familial and persistent disease. Macrophage activation syndrome complicates systemic JIA and responds to steroids, ciclosporin and IL-1 blockade.
@@ -150,129 +150,129 @@ Q: Which flow cytometric test predicts biallelic PRF1 mutations?
 - Impaired DHR oxidation
 - Absent CD55/CD59
 - Low CD4 count
-E: Degranulation (CD107a) defects instead point to UNC13D, STXBP2, RAB27A or LYST.
-W: Absent CD18 is LAD1.
-W: DHR tests CGD.
-W: CD55/59 tests PNH.
-W: Low CD4 is HIV/SCID.
+E: Absent perforin in NK cells on flow cytometry predicts biallelic PRF1 mutations (FHL2); a CD107a degranulation defect points instead to UNC13D, STXBP2, RAB27A or LYST.
+W: Absent CD18 on leucocytes diagnoses leucocyte adhesion deficiency type 1, with delayed cord separation and no pus.
+W: An abnormal DHR oxidation test diagnoses chronic granulomatous disease.
+W: Absent CD55 and CD59 on red cells and granulocytes diagnoses paroxysmal nocturnal haemoglobinuria.
+W: A low CD4 count points to HIV or a combined immunodeficiency such as SCID, not perforin deficiency.
 Q: Which syndrome combines HLH with partial albinism and silvery hair without giant granules?
 * Griscelli syndrome type 2 (RAB27A)
 - Chédiak–Higashi syndrome
 - Hermansky–Pudlak syndrome only
 - Wiskott–Aldrich syndrome
 - XLP1
-E: Chédiak–Higashi also has albinism but shows giant granules.
-W: Chédiak–Higashi has giant granules.
-W: Hermansky–Pudlak has bleeding and albinism, not typically HLH.
-W: WAS has eczema and thrombocytopenia.
-W: XLP1 lacks albinism.
+E: Griscelli syndrome type 2 (RAB27A) combines HLH with partial albinism and silvery hair, without the giant granules of Chédiak–Higashi.
+W: Chédiak–Higashi syndrome (LYST) also has albinism and HLH but shows giant granules in leucocytes.
+W: Hermansky–Pudlak syndrome has albinism with a platelet storage pool bleeding defect; most types do not cause HLH.
+W: Wiskott–Aldrich syndrome has eczema, small platelets and infections, without albinism.
+W: XLP1 (SH2D1A) causes EBV-triggered HLH and lymphoma in boys, without albinism.
 Q: Which X-linked HLH predisposition is associated with inflammatory bowel disease?
 * XIAP deficiency (XLP2)
 - SAP deficiency (XLP1)
 - Perforin deficiency
 - STX11 deficiency
 - Griscelli syndrome
-E: XLP1 is linked to fulminant EBV and lymphoma.
-W: XLP1 is linked to lymphoma, not IBD.
-W: Perforin deficiency is FHL2.
-W: STX11 is FHL4.
-W: Griscelli has albinism.
+E: XIAP deficiency (XLP2) predisposes to recurrent HLH and to inflammatory bowel disease, often Crohn-like colitis.
+W: SAP deficiency (XLP1) is linked to fulminant EBV infection, lymphoma and hypogammaglobulinaemia, not IBD.
+W: Perforin deficiency causes familial HLH type 2 and is autosomal recessive, not X-linked.
+W: STX11 deficiency causes familial HLH type 4 and is autosomal recessive, not X-linked.
+W: Griscelli syndrome type 2 (RAB27A) is autosomal recessive, with HLH and partial albinism.
 Q: Which agent targets interferon-γ in refractory HLH?
 * Emapalumab
 - Tocilizumab
 - Anakinra
 - Rituximab
 - Alemtuzumab only
-E: IFN-γ is the central cytokine driving HLH in models.
-W: Tocilizumab blocks IL-6R.
-W: Anakinra blocks IL-1.
-W: Rituximab targets CD20.
-W: Alemtuzumab targets CD52.
+E: Emapalumab neutralises interferon-γ, the central cytokine of HLH, and is approved for refractory, recurrent or progressive primary HLH.
+W: Tocilizumab blocks the IL-6 receptor and treats cytokine release syndrome after CAR-T.
+W: Anakinra blocks IL-1 and is used in macrophage activation syndrome.
+W: Rituximab targets CD20 and is used in EBV-driven HLH.
+W: Alemtuzumab targets CD52. It is used as salvage in refractory HLH and in transplant conditioning, but it does not target interferon-γ.
 Q: What are the core frontline drugs of the HLH-94 protocol?
 * Etoposide and dexamethasone
 - Vincristine and prednisone
 - Cyclophosphamide and doxorubicin
 - Rituximab alone
 - Ciclosporin alone
-E: IT methotrexate and hydrocortisone are added for CNS involvement.
-W: VCR/pred is ALL/LCH-type.
-W: CHOP-type drugs are lymphoma.
-W: Rituximab alone is for EBV only.
-W: Ciclosporin was added, not alone.
+E: HLH-94 is built on etoposide and dexamethasone, with intrathecal methotrexate and hydrocortisone for CNS disease.
+W: Vincristine and prednisone are not HLH therapy. They are part of ALL induction; vinblastine and prednisone treat LCH.
+W: Cyclophosphamide and doxorubicin are lymphoma drugs, as in CHOP, not HLH-94.
+W: Rituximab alone is not the backbone. It is added in EBV-driven HLH to clear infected B cells.
+W: Ciclosporin was added to etoposide and dexamethasone in HLH-94; it is not used alone.
 Q: Which agent is added for EBV-driven HLH to deplete infected B cells?
 * Rituximab
 - Acyclovir alone
 - Interferon-alpha
 - G-CSF
 - Imatinib
-E: EBV resides in B cells; rituximab reduces viral load.
-W: Acyclovir does not clear latent EBV.
-W: Interferon is not used.
-W: G-CSF is not used.
-W: Imatinib is not used.
+E: EBV lives in B cells, so rituximab is added in EBV-driven HLH to deplete infected B cells and lower the viral load.
+W: Acyclovir alone does not clear latent EBV in B cells and is not effective treatment for EBV-HLH.
+W: Interferon-alpha is not used for EBV-HLH.
+W: G-CSF is not used for EBV-HLH. It speeds neutrophil recovery after chemotherapy.
+W: Imatinib is a BCR–ABL1 inhibitor for CML and Ph+ ALL, with no role in EBV-HLH.
 Q: Which is the only curative therapy for familial HLH?
 * Allogeneic HSCT
 - Etoposide maintenance
 - Emapalumab alone
 - Splenectomy
 - IVIG
-E: Untreated familial HLH has median survival of about 2 months.
-W: Etoposide does not cure.
-W: Emapalumab is a bridge.
-W: Splenectomy does not cure.
-W: IVIG does not cure.
+E: Allogeneic HSCT is the only cure for familial HLH, which has a median survival of about 2 months untreated; etoposide, dexamethasone or emapalumab only bridge to transplant.
+W: Etoposide maintenance controls HLH but does not cure familial disease, and long-term use risks secondary AML.
+W: Emapalumab alone does not cure familial HLH; it controls disease as a bridge to HSCT.
+W: Splenectomy does not cure HLH. It may be used for hypersplenism or in selected refractory cases.
+W: IVIG does not cure familial HLH and does not control it on its own.
 Q: Which ferritin level is highly suspicious for HLH in children?
 * Over 10,000 ng/mL
 - Over 50 ng/mL
 - Over 200 ng/mL
 - Below 10 ng/mL
 - Exactly 500 ng/mL is diagnostic alone
-E: HLH-2004 uses ≥500 as one criterion, but very high levels are more specific.
-W: 50 is normal.
-W: 200 is too low.
-W: Low ferritin argues against HLH.
-W: 500 is a criterion, not diagnostic alone.
+E: A ferritin over 10,000 ng/mL is highly suspicious for HLH in children; HLH-2004 uses ≥500 as one criterion, and over 3,000 is concerning.
+W: 50 ng/mL is a normal ferritin.
+W: 200 ng/mL is near normal and below even the HLH-2004 criterion.
+W: A ferritin below 10 ng/mL suggests iron deficiency and argues against HLH.
+W: A ferritin of 500 ng/mL is one of 8 criteria, not diagnostic on its own; 5 of 8 are needed.
 Q: Which drug class is particularly effective for macrophage activation syndrome in systemic JIA?
 * IL-1 blockade (anakinra)
 - TNF blockade only
 - Anti-CD20
 - Anti-IL-5
 - Hypomethylating agents
-E: Steroids, ciclosporin and anakinra usually control MAS.
-W: TNF blockade is less effective.
-W: Anti-CD20 is for EBV.
-W: Anti-IL-5 is for eosinophilia.
-W: HMA is for MDS.
+E: Macrophage activation syndrome in systemic JIA usually responds to steroids, ciclosporin and IL-1 blockade with anakinra.
+W: TNF blockade alone is less effective in systemic JIA and MAS. It is used more in polyarticular JIA.
+W: Anti-CD20 therapy (rituximab) is used in EBV-driven HLH, not MAS.
+W: Anti-IL-5 therapy (mepolizumab) treats eosinophilic disorders such as eosinophilic asthma.
+W: Hypomethylating agents (azacitidine, decitabine) are used in MDS, JMML and AML.
 Q: Which lymphoma is most often associated with malignancy-associated HLH?
 * T-/NK-cell lymphomas including ALCL
 - Hodgkin lymphoma nodular lymphocyte predominant
 - Burkitt lymphoma only
 - Follicular lymphoma
 - MALT lymphoma
-E: T/NK and anaplastic large cell lymphomas drive intense cytokine release.
-W: NLPHL is rarely linked.
-W: Burkitt can, but less often.
-W: Follicular lymphoma is rare in children.
-W: MALT is rare.
+E: Malignancy-associated HLH in children is most often linked to T-cell and NK-cell lymphomas, including ALCL, which drive intense cytokine release.
+W: Nodular lymphocyte-predominant Hodgkin lymphoma is rarely linked to HLH; it is an indolent B-cell lymphoma.
+W: Burkitt lymphoma can trigger HLH, but less often than T/NK lymphomas. Its hallmark is a MYC translocation and very fast growth.
+W: Follicular lymphoma is rare in children; the paediatric-type variant is a localised, indolent disease.
+W: MALT lymphoma is rare in children and is linked to chronic inflammation such as H. pylori gastritis.
 Q: Which immunohistochemical profile defines Rosai–Dorfman histiocytes?
 * S100 positive, CD163 positive, CD1a negative, with emperipolesis
 - CD1a and CD207 positive
 - Factor XIIIa positive, S100 negative
 - CD30 and ALK positive
 - MPO positive
-E: Emperipolesis — intact lymphocytes within histiocytes — is the hallmark.
-W: CD1a/CD207 is LCH.
-W: Factor XIIIa without S100 is JXG.
-W: CD30/ALK is ALCL.
-W: MPO is myeloid.
+E: Rosai–Dorfman histiocytes are S100-positive, CD163-positive and CD1a-negative, with emperipolesis (intact lymphocytes inside the histiocytes) as the hallmark.
+W: CD1a and CD207 positivity defines LCH.
+W: Factor XIIIa positivity with S100 negativity fits juvenile xanthogranuloma.
+W: CD30 and ALK positivity defines ALK-positive anaplastic large cell lymphoma.
+W: MPO positivity marks myeloid cells, as in AML or myeloid sarcoma.
 Q: Which feature defines juvenile xanthogranuloma histiocytes?
 * CD163+, factor XIIIa+, CD1a− with Touton giant cells
 - CD1a+, CD207+
 - S100+ with emperipolesis
 - BRAF V600E in 100%
 - CD30+
-E: JXG with NF1 carries a higher JMML risk.
-W: CD1a/CD207 is LCH.
-W: S100 with emperipolesis is RDD.
-W: BRAF is not universal.
-W: CD30 is not JXG.
+E: JXG histiocytes are CD163- and factor XIIIa-positive and CD1a-negative, with Touton giant cells; children with JXG and NF1 have a higher risk of JMML.
+W: CD1a and CD207 positivity defines LCH.
+W: S100 positivity with emperipolesis defines Rosai–Dorfman disease.
+W: BRAF V600E is not universal in JXG. It is found in about half of LCH and in most Erdheim–Chester disease.
+W: CD30 positivity marks ALCL and Reed–Sternberg cells, not JXG.
