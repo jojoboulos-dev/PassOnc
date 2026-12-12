@@ -70,6 +70,11 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/07_hemolytic.txt | 85 | done (1 answer text corrected) |
 | heme/08_extracorp.txt | 30 | done |
 | heme/09a_scd.txt | 129 | done |
+| heme/09b_thal.txt | 62 | done |
+| heme/10_polycythaemia.txt | 30 | done |
+| heme/11_wbc.txt | 34 | done |
+| heme/11b_wbc_other.txt | 36 | done (1 distractor fixed) |
+| heme/12_platelets.txt | 85 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
@@ -80,3 +85,4 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 - heme/04 4b962f7254: stem lists DIDMOAD (Wolfram, WFS1) features but keys thiamine; thiamine-responsive anaemia is TRMA (SLC19A2). Left as written; explanation names TRMA and notes the overlap
 - heme/06_bmf ffc690fe3b: porphyria stem says all porphyria defects are cytoplasmic; CPOX, PPOX and FECH are mitochondrial. Left as written; explanation adds a note.
 - heme/07_hemolytic 1327e4ecd0: keyed answer read M:E 'from 1:5 toward 1:1' (reversed); corrected to 'from 5:1 toward 1:1'. Key unchanged.
+- heme/11b_wbc_other a828909360: two distractors were both splenectomy ('Splenectomy' and 'Prophylactic splenectomy'); the second replaced with 'Lifelong penicillin prophylaxis'. Key unchanged.

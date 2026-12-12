@@ -1,0 +1,146 @@
+@W d11f08c0ac
+E: Splenectomy is considered for hypersplenic cytopenias or a red cell need over 250 mL/kg/year with poorly controlled iron.
+- 50 mL/kg/year is less than most transfused patients need.
+- 100 mL/kg/year is within the usual annual need.
+- 500 mL/kg per month is not a real requirement.
+- Needing transfusion alone does not justify splenectomy.
+
+@W 8102e07a2b
+E: Splenectomy is used less today because, although it lowers transfusion needs, it raises the risk of pulmonary hypertension, thrombosis and infection.
+- It does reduce transfusion needs.
+- It lowers iron loading by reducing transfusions.
+- It can be done in children, preferably after age 5.
+- HbH disease is a form of α-thalassaemia, not a result of surgery.
+
+@W 93ef2b9456
+E: Pneumococcal, meningococcal and Hib vaccines are given at least 2 weeks before elective splenectomy.
+- The response is weaker after splenectomy; if missed, vaccines are given 2 weeks after.
+- 6 months later leaves the riskiest period uncovered.
+- Fever has nothing to do with vaccine timing.
+- Vaccines are needed because asplenia raises the risk of encapsulated bacteria.
+
+@W 33b2dc7c16
+E: Luspatercept is a fusion protein that traps TGF-β superfamily ligands, improving late erythroid maturation and reducing ineffective erythropoiesis.
+- BCL11A inhibition is a gene-editing approach to raise HbF.
+- Chelation is done with deferoxamine, deferasirox or deferiprone.
+- Ruxolitinib is the JAK inhibitor, used in myelofibrosis and GVHD.
+- P-selectin blockade is how crizanlizumab works.
+
+@W 1fa4af3733
+E: In the phase 3 TDT trial, thromboembolism was more common with luspatercept (3.6% against 0.9%); aspirin or prophylaxis may be considered with extra risk factors such as splenectomy.
+- Agranulocytosis is a risk of deferiprone.
+- Hearing loss is a risk of deferoxamine.
+- Cataracts are a risk of chelators.
+- Iron loading did not increase, as transfusion needs fell.
+
+@W 1796f525ae
+E: Children under 14 with an HLA-identical sibling have the best HSCT outcome, with survival over 90%; hepatomegaly, liver fibrosis and poor chelation worsen it.
+- Older adults with haploidentical donors have higher transplant-related mortality.
+- Hepatomegaly with fibrosis is a Pesaro risk factor with the worst outcome.
+- Poor chelation history is a Pesaro risk factor.
+- Unrelated cord blood carries a higher risk of graft failure.
+
+@W 0977eb73be
+E: In thalassaemia, hydroxyurea starts at about 10 mg/kg/day, and neutropenia usually prevents escalation above 20 mg/kg/day.
+- Iron overload is not a dose limit.
+- Thrombocytosis is not a dose limit; hydroxyurea lowers platelets.
+- Renal failure is not the limit.
+- Hair loss is not the limit.
+
+@W 650be86410
+E: In early LentiGlobin BB305 trials, 12 of 13 patients with non-β0/β0 genotypes stopped transfusions, against 3 of 9 with β0/β0 or IVS1-110.
+- β0/β0 patients were less likely to stop transfusions.
+- IVS1-110 is a severe β+ mutation that was grouped with β0/β0 and responded less.
+- Age was not the deciding factor.
+- HbH disease is α-thalassaemia and was not studied.
+
+@W 8b0a50cf9b
+E: In a pilot study, zinc 25 mg daily for 18 months increased whole-body bone mineral content compared with placebo.
+- 1 mg daily is too small a dose.
+- 220 mg three times daily is a high dose of zinc sulfate, not the studied regimen.
+- 500 mg weekly was not the regimen.
+- 10 g daily would be toxic.
+
+@W ba1f96fdf4
+E: Yearly bone densitometry (DXA) and gonadal hormone evaluation should start by age 10 in thalassaemia major.
+- 2 years is too early.
+- 5 years is too early.
+- 18 years is too late; bone loss starts in childhood.
+- 30 years is far too late.
+
+@W 2e626bdd61
+E: Yersinia enterocolitica uses iron, and deferoxamine acts as its siderophore, so iron overload and deferoxamine raise the risk of Yersinia infection.
+- Streptococcus pyogenes causes pharyngitis and cellulitis and is not linked to iron.
+- Candida is linked to neutropenia and central lines.
+- Mycoplasma causes atypical pneumonia and cold agglutinins.
+- Clostridium difficile is linked to antibiotic use.
+
+@W d4f764daf1
+E: In cardiogenic shock from iron cardiomyopathy, continuous IV deferoxamine 50–60 mg/kg/day is started with deferiprone as soon as possible.
+- Stopping chelation leaves toxic iron in the heart.
+- Deferasirox alone at usual dose is not enough.
+- Weekly SC deferoxamine is far too little.
+- Phlebotomy is impossible in an anaemic, transfusion-dependent patient.
+
+@W f49730797f
+E: In septic shock, chelation is held until the infection is controlled, while antibiotics, fluids, pressors and hydrocortisone are given.
+- More deferoxamine feeds organisms that use it as a siderophore, such as Yersinia.
+- Deferiprone risks agranulocytosis during sepsis.
+- Continuing unchanged is not advised.
+- Adding a second chelator is not advised.
+
+@W 47587ff30f
+E: Adrenal insufficiency from iron overload is common, so stress-dose hydrocortisone is given in both cardiogenic and septic shock.
+- Hydrocortisone does not reduce iron absorption.
+- Yersinia is treated with antibiotics.
+- Hydrocortisone does not improve chelation.
+- Transfusion reaction prevention is not the reason here.
+
+@W a1034e49b4
+E: Chronic anaemia raises baseline preload, so aggressive diuresis in cardiogenic shock can cause acute renal failure.
+- Diuretics do not chelate iron.
+- Diuretics do not cause haemolysis.
+- Diuretics are not contraindicated in children.
+- Diuretics do not raise ferritin.
+
+@W 008afbde83
+E: Patients with NTDT (thalassaemia intermedia) usually keep Hb between 7 and 10 g/dL without transfusion.
+- 3–5 g/dL is the range of untreated thalassaemia major.
+- 11–13 g/dL is closer to thalassaemia trait.
+- 13–15 g/dL is normal.
+- Over 15 g/dL is polycythaemia.
+
+@W cdd7adc638
+E: In NTDT, tea with meals inhibits non-heme iron absorption, and iron-fortified foods should be avoided.
+- Vitamin C increases iron absorption.
+- Red meat provides heme iron, which is well absorbed.
+- Fortified cereals add iron.
+- Orange juice contains vitamin C, which increases absorption.
+
+@W de7d1f7281
+E: In NTDT, chelation starts at ferritin 800 ng/mL or more, LIC 5 mg/g dry weight or more, or transferrin saturation 70%, because ferritin underestimates iron here.
+- 100 ng/mL is normal.
+- A small rise above normal is not enough.
+- Waiting for 5000 ng/mL allows severe loading.
+- Chelation is needed because NTDT patients absorb excess iron.
+
+@W 08ea752503
+E: Chronic transfusion can prevent facial bone changes in NTDT but cannot reverse them, so children are monitored for early changes.
+- Splenectomy does not reverse bone changes.
+- Chelation does not reverse bone changes.
+- Facial bone changes do occur in NTDT.
+- Hydroxyurea does not reverse them.
+
+@W 6146ae074a
+E: In NTDT, ineffective erythropoiesis suppresses hepcidin, so dietary iron absorption increases even without transfusion.
+- NTDT patients are not regularly transfused.
+- Parenteral iron is not given.
+- HFE mutations are not present in all patients.
+- Chelators remove iron.
+
+@W ede1fe29a3
+E: Hydroxyurea raises HbF and mean Hb in NTDT and can make some patients, including those with HbE/β-thalassaemia, transfusion-independent.
+- It is used in HbE/β-thalassaemia.
+- It raises HbF; it is not a chelator.
+- It is not limited to α-thalassaemia.
+- It reduces transfusion needs.

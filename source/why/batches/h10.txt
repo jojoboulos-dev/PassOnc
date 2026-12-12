@@ -1,0 +1,209 @@
+@W ee94bce6f5
+E: Primary erythrocytosis comes from progenitors that are hypersensitive to or independent of EPO, so EPO is low; secondary erythrocytosis has normal progenitors driven by raised EPO.
+- Primary erythrocytosis has low EPO.
+- Secondary erythrocytosis is not clonal.
+- Primary erythrocytosis can be inherited, as in PFCP.
+- Secondary erythrocytosis is most often caused by hypoxia.
+
+@W 3a25183bb3
+E: JAK2 mutations are found in over 98% of adults with PV, V617F in about 95% and exon 12 in most of the rest; children carry V617F far less often (25–40%).
+- CALR exon 9 mutations occur in JAK2-negative ET and primary myelofibrosis.
+- MPL W515L mutations occur in ET and primary myelofibrosis.
+- BCR-ABL1 defines CML.
+- EPOR truncation causes primary familial congenital polycythaemia.
+
+@W bbe6e2a043
+E: The WHO 2016 PV criteria lowered the Hb thresholds to over 16.5 g/dL in men and over 16.0 g/dL in women.
+- 18.0 g/dL is higher than any women's threshold; the older 2008 threshold was 16.5.
+- 14.0 g/dL is within the normal range for women.
+- 20.0 g/dL is far too high.
+- 12.0 g/dL is normal.
+
+@W 582607d182
+E: Wilms tumour can secrete EPO and cause inappropriate erythrocytosis, as can hepatoma and cerebellar haemangioblastoma.
+- Neuroblastoma secretes catecholamines and sometimes VIP, not EPO.
+- Rhabdomyosarcoma does not secrete EPO.
+- Ewing sarcoma does not secrete EPO.
+- Hodgkin lymphoma causes fever, pruritus and eosinophilia, not erythrocytosis.
+
+@W 7d3b80a177
+E: Hepatic vein thrombosis (Budd–Chiari) and mesenteric vein thrombosis are relatively specific for PV in younger patients.
+- Cerebral venous sinus thrombosis occurs in PV but has many other causes.
+- Renal vein thrombosis is typical of dehydrated neonates and nephrotic syndrome.
+- Retinal artery occlusion is linked to emboli and SCD.
+- Radial artery thrombosis usually follows arterial lines.
+
+@W 0c957ce527
+E: Erythromelalgia (burning red hands and feet) comes from platelet activation and responds within hours to aspirin.
+- Aquagenic pruritus is treated with antihistamines, SSRIs or ruxolitinib.
+- Gout needs urate-lowering therapy such as allopurinol.
+- Splenomegaly is treated with cytoreduction or ruxolitinib.
+- Hyperviscosity headache is treated with phlebotomy.
+
+@W 821df5a4ac
+E: Phlebotomy in PV aims for a haematocrit under 45%; the resulting iron deficiency later makes control easier.
+- 30% would cause anaemia.
+- 55% leaves thrombosis risk high.
+- 60% leaves thrombosis risk high.
+- 70% leaves thrombosis risk very high.
+
+@W 80ff27865f
+E: Ruxolitinib, a JAK1/2 inhibitor, is approved for PV resistant or intolerant to hydroxyurea and controls the Hct, spleen size and pruritus.
+- Imatinib treats CML and Ph-positive ALL.
+- Anagrelide lowers platelets in ET.
+- Danazol is used in telomere-related marrow failure and ITP.
+- Eltrombopag raises platelets in ITP and aplastic anaemia.
+
+@W 16059e17b0
+E: Without red cell mass studies, erythrocytosis is defined as Hb above the 99th centile for method, age, sex and altitude; relative erythrocytosis comes from low plasma volume.
+- A Hct above 50% ignores age and sex norms.
+- 2 g/dL above the mean is not the definition.
+- The red cell count is high in thalassaemia trait without erythrocytosis.
+- EPO separates causes but does not define erythrocytosis.
+
+@W 7a2f223fcd
+E: Pediatric series find JAK2 V617F in only about 25–40% of children with PV; many probably had an inherited erythrocytosis.
+- About 95% is the adult rate.
+- JAK2 exon 12 mutations are a minority in PV at any age.
+- CALR mutations occur in ET and myelofibrosis, not PV.
+- 60% overestimates the pediatric rate.
+
+@W 9335089d5a
+E: Phlebotomy controls only the haematocrit; leukocytosis and thrombocytosis are not affected, so aspirin and cytoreduction are added when needed.
+- Phlebotomy controls the haematocrit.
+- Phlebotomy relieves hyperviscosity symptoms.
+- Phlebotomy lowers red cell mass.
+- Phlebotomy lowers blood viscosity.
+
+@W 7764339dfd
+E: A cyanotic child with SaO2 under 92% and high EPO has secondary, appropriate (hypoxic) erythrocytosis, most often from heart or lung disease.
+- Primary erythrocytosis has low EPO.
+- Inappropriate EPO comes from tumours, renal cysts or hydronephrosis with normal oxygen saturation.
+- Relative erythrocytosis comes from low plasma volume, as in dehydration.
+- PFCP has low EPO.
+
+@W fffba64393
+E: PFCP is caused by truncating EPOR mutations that remove the receptor's negative regulatory domain, so progenitors are hypersensitive to EPO and EPO is low.
+- JAK2 V617F causes polycythaemia vera.
+- Homozygous VHL R200W causes Chuvash erythrocytosis.
+- High-affinity β-globin variants cause compensatory erythrocytosis with normal or high EPO.
+- PHD2 (EGLN1) loss is an oxygen-sensing defect with inappropriately normal EPO.
+
+@W ca380432e9
+E: PFCP is a benign polyclonal erythroid disorder, without leukocytosis, thrombocytosis, splenomegaly or transformation.
+- PFCP is polyclonal and does not transform; clonal disease that can transform is PV.
+- EPO is low in PFCP.
+- PFCP affects red cells.
+- JAK inhibitors are not used in PFCP.
+
+@W 45a7d14c70
+E: Chuvash erythrocytosis is caused by homozygous VHL R200W, which stabilises HIF and raises EPO despite normal oxygen.
+- Heterozygous EPOR truncation causes PFCP.
+- JAK2 exon 12 mutations cause PV with isolated erythrocytosis.
+- EPAS1 (HIF2α) gain-of-function causes erythrocytosis, sometimes with paraganglioma.
+- High-affinity HBB variants cause compensatory erythrocytosis.
+
+@W adec4e59d7
+E: A low P50 is the reliable screen for high-oxygen-affinity haemoglobins, followed by globin gene sequencing.
+- Hb electrophoresis misses many high-affinity variants.
+- Serum EPO is normal or high and does not identify the cause.
+- JAK2 testing is for PV.
+- Marrow examination is not needed.
+
+@W fc0b742020
+E: In high-affinity haemoglobinopathies the extra red cell mass compensates for poor oxygen unloading, so phlebotomy worsens tissue hypoxia and EPO rises further.
+- Thrombosis is not the reason in all patients.
+- Phlebotomy does not trigger leukaemia.
+- Phlebotomy is possible; it is just harmful.
+- Phlebotomy does not change P50.
+
+@W 466dded1c4
+E: Chuvash erythrocytosis carries more arterial and venous thrombosis, stroke and pulmonary hypertension, especially with phlebotomy.
+- Renal cell carcinoma occurs in VHL disease, not Chuvash erythrocytosis.
+- Haemangioblastoma occurs in VHL disease.
+- AML is not linked.
+- Iron overload is not linked; phlebotomy causes iron deficiency.
+
+@W d7f32e06db
+E: P50, the oxygen tension at which Hb is 50% saturated, is normally about 22–28 mmHg.
+- 5–10 mmHg would mean very high oxygen affinity.
+- 40–50 mmHg would mean low affinity, as in Hb Kansas.
+- 60–80 mmHg is not a P50 value seen in life.
+- About 100 mmHg is a normal arterial PaO2, not a P50.
+
+@W ea3d4ef999
+E: In Chuvash erythrocytosis (homozygous VHL R200W), thrombosis starts in childhood and phlebotomy raises the risk of thrombosis and stroke.
+- Phlebotomy causes iron deficiency, not overload.
+- There is no malignant transformation.
+- EPO rises after phlebotomy.
+- Phlebotomy lowers viscosity.
+
+@W d5d6539ea7
+E: Many high-affinity variants are electrophoretically silent, so P50 measurement is the only reliable screen, and phlebotomy should be avoided.
+- Electrophoresis misses many variants.
+- EPO does not identify the cause.
+- A 2,3-BPG level detects bisphosphoglycerate mutase deficiency, a separate cause of low P50.
+- The blood film is normal.
+
+@W 23881bc7e3
+E: In Pacak–Zhuang syndrome (paraganglioma, somatostatinoma and erythrocytosis), the EPAS1 mutation is somatic in non-blood tissue, so blood testing is negative.
+- NGS panels can include EPAS1.
+- The variant is not a low-level germline mosaic.
+- The mutation is not limited to reticulocytes.
+- EPAS1 is expressed widely, including in the kidney.
+
+@W 94b7adf226
+E: A neonate is polycythaemic when venous Hct exceeds 65%, because viscosity rises exponentially above that level.
+- 45% is normal.
+- 55% is normal for a newborn.
+- 75% is above the threshold.
+- 85% is far above the threshold.
+
+@W 6656b03391
+E: Partial exchange is reserved for symptomatic infants with Hct over 65% or asymptomatic infants with Hct over 70%, because long-term benefit is unproven.
+- Hct over 55% is normal for newborns.
+- Waiting for 85% delays treatment of symptomatic infants.
+- Hyperbilirubinaemia is treated with phototherapy.
+- It is indicated for these groups.
+
+@W 7f29e378fa
+E: Hypoglycaemia affects about 40% of polycythaemic neonates, as the extra red cell mass uses glucose; hypocalcaemia and hyperbilirubinaemia also occur.
+- Hyperkalaemia occurs with haemolysis or stored-blood transfusion.
+- Hypernatraemia occurs with dehydration.
+- Calcium falls, not rises.
+- Metabolic alkalosis is not a feature.
+
+@W 3726ee631c
+E: Neonatal polycythaemia is associated with Beckwith–Wiedemann syndrome, trisomies 13, 18 and 21, and maternal diabetes.
+- Turner syndrome is linked to coarctation, lymphoedema and streak ovaries.
+- Noonan syndrome is linked to pulmonary stenosis and JMML-like disorders.
+- Prader–Willi syndrome is linked to hypotonia and hyperphagia.
+- Fragile X is linked to learning disability and macro-orchidism.
+
+@W db03cf07a3
+E: Over 1000 NRBC/mm3 (or over 10–20 per 100 WBC) at birth suggests chronic fetal hypoxia as the cause of polycythaemia.
+- Nucleated red cells are raised, not low.
+- Platelets are often low.
+- Lymphocyte count does not help.
+- HbA2 is not relevant.
+
+@W 2cb249162a
+E: Normal saline is used for partial exchange; it works as well as plasma products and avoids transfusion risks.
+- FFP adds infection risk without benefit.
+- 25% albumin is hyperoncotic and not used.
+- Packed red cells would raise the Hct.
+- 50% dextrose would cause hyperglycaemia and is not used.
+
+@W 3a5dc1cac6
+E: Lanzkowsky recommends normal saline or Ringer's lactate for partial exchange; they are as effective, cheap and available, and long-term benefit of exchange is unproven.
+- FFP adds infection risk without benefit.
+- Albumin can be used but is not the only option.
+- Red cells would raise the Hct.
+- Maternal blood is not used.
+
+@W 2004cb1e72
+E: Capillary samples overestimate Hb and Hct compared with venous samples, so a venous Hct is needed for diagnosis.
+- They overestimate, not underestimate.
+- Clotting speed is not the problem.
+- Nucleated red cells are not relevant.
+- EDTA is not the problem.

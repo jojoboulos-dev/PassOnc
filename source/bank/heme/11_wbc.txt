@@ -17,77 +17,77 @@ Q: What ANC defines severe neutropenia?
 - 1000/µL or less
 - 2000/µL or less
 - 100/µL or less only
-E: Mild 1001–1500, moderate 501–1000, severe 500 or less; under 200 is agranulocytosis.
-W: 1500 is mild neutropenia.
-W: 1000 is moderate.
-W: 2000 is borderline.
-W: 100 is very severe, not the definition.
+E: Severe neutropenia is an ANC of 500/µL or less; mild is 1001–1500, moderate 501–1000, and under 200 is agranulocytosis.
+W: 1500/µL or less includes mild neutropenia.
+W: 1000/µL or less is the moderate range.
+W: 2000/µL is a normal ANC.
+W: 100/µL is very severe, not the cut-off for severe.
 Q: Which polymorphism explains benign ethnic neutropenia?
 * Duffy antigen (DARC) null polymorphism
 - ELANE mutation
 - HAX1 mutation
 - G6PD deficiency
 - CSF3R activating mutation
-E: Homozygous Duffy-null individuals have lower baseline ANC without increased infections.
-W: ELANE causes SCN.
-W: HAX1 causes Kostmann.
-W: G6PD is not linked.
-W: CSF3R activating mutations cause CNL.
+E: Homozygous Duffy (DARC) null status explains benign ethnic neutropenia, with a lower baseline ANC and no extra infections.
+W: ELANE mutations cause severe congenital and cyclic neutropenia.
+W: HAX1 mutations cause recessive Kostmann syndrome.
+W: G6PD deficiency causes oxidant haemolysis, not low baseline ANC.
+W: Activating CSF3R mutations cause chronic neutrophilic leukaemia.
 Q: What proportion of neutrophils are in the circulating blood at any time?
 * About 2–3%
 - About 50%
 - About 25%
 - About 90%
 - About 10%
-E: About 90% remain in marrow reserves and most of the rest are in tissues.
-W: 50% overestimates.
-W: 25% overestimates.
-W: 90% overestimates.
-W: 10% overestimates.
+E: Only about 2–3% of the body's neutrophils circulate at any time; about 90% stay in the marrow and most of the rest are in tissues.
+W: 50% overestimates it.
+W: 25% overestimates it.
+W: 90% is the share held in the marrow.
+W: 10% overestimates it.
 Q: What defines a leukaemoid reaction?
 * Non-malignant leukocytosis over 50,000/µL with mature neutrophils and left shift
 - Any WBC over 11,000/µL
 - Blast count over 20%
 - Lymphocytosis over 10,000/µL
 - Eosinophilia over 1500/µL
-E: Leukaemoid reactions occur with severe infection, Kawasaki disease and other stresses.
-W: 11,000 is mild leukocytosis.
-W: Blasts >20% is leukaemia.
-W: Lymphocytosis is not leukaemoid.
-W: Eosinophilia is not leukaemoid.
+E: A leukaemoid reaction is a non-malignant leukocytosis over 50,000/µL with mature neutrophils and left shift, seen with severe infection, Kawasaki disease and other stresses.
+W: 11,000/µL is mild leukocytosis.
+W: Blasts over 20% define acute leukaemia.
+W: Marked lymphocytosis suggests pertussis or viral infection.
+W: Eosinophilia over 1500/µL suggests parasites, allergy or hypereosinophilic syndrome.
 Q: Which neutrophil granules contain myeloperoxidase and elastase?
 * Primary (azurophilic) granules
 - Secondary granules
 - Tertiary granules
 - Secretory vesicles
 - Dense granules
-E: Primary granules appear at the promyelocyte stage.
-W: Secondary granules contain lactoferrin.
+E: Primary (azurophilic) granules, which appear at the promyelocyte stage, contain myeloperoxidase and elastase.
+W: Secondary granules contain lactoferrin and B12-binding protein.
 W: Tertiary granules contain gelatinase.
-W: Secretory vesicles contain receptors.
-W: Dense granules are platelet.
+W: Secretory vesicles hold membrane receptors such as CD11b.
+W: Dense granules are platelet granules holding ADP, serotonin and calcium.
 Q: What is the lower limit of normal ANC during the first 24 hours of life?
 * 5000/µL
 - 500/µL
 - 1500/µL
 - 10,000/µL
 - 20,000/µL
-E: Birth stress releases neutrophils; the limit then falls to about 1500 over the first 2 weeks.
-W: 500 is severe neutropenia.
-W: 1500 is the older-child threshold.
-W: 10,000 is too high.
-W: 20,000 is too high.
+E: Birth stress releases neutrophils, so the lower limit of ANC in the first 24 hours is about 5000/µL, falling to about 1500/µL over 2 weeks.
+W: 500/µL is severe neutropenia.
+W: 1500/µL is the lower limit reached after about 2 weeks.
+W: 10,000/µL is within the normal newborn range, not its lower limit.
+W: 20,000/µL is near the upper newborn range.
 Q: Which smear finding suggests Chédiak–Higashi syndrome?
 * Giant azurophilic granules in neutrophils
 - Bilobed neutrophils without granules
 - Döhle bodies alone
 - Hypersegmented neutrophils
 - Auer rods
-E: Giant granules occur in all granule-containing cells in Chédiak–Higashi syndrome.
-W: Bilobed cells are Pelger–Huët.
-W: Döhle bodies are infection/MYH9.
-W: Hypersegmentation is megaloblastic.
-W: Auer rods are AML.
+E: Giant azurophilic granules in neutrophils and other granule-containing cells suggest Chédiak–Higashi syndrome.
+W: Bilobed neutrophils are the Pelger–Huët anomaly, or pseudo-Pelger cells in MDS.
+W: Döhle bodies are seen in infection and MYH9-related giant platelet disorders.
+W: Hypersegmented neutrophils suggest B12 or folate deficiency.
+W: Auer rods are seen in AML, especially APL.
 
 
 Q: In a child with hyperleukocytosis (WBC >100,000/µL), which statement fits Lanzkowsky?
@@ -96,22 +96,22 @@ Q: In a child with hyperleukocytosis (WBC >100,000/µL), which statement fits La
 - It is benign unless the WBC exceeds 300,000/µL
 - It mainly reflects spurious counting from platelet clumps
 - It indicates a viral illness in most cases
-E: Hyperleukocytosis is almost always due to leukaemia or another myeloproliferative process and needs urgent management.
-W: Leukaemoid reactions are usually <100,000.
-W: It is not benign.
-W: Clumps cause spurious counts rarely.
-W: It is not usually viral.
+E: In children, hyperleukocytosis (WBC over 100,000/µL) is almost always due to leukaemia or another myeloproliferative process and is a medical emergency.
+W: Leukaemoid reactions usually stay below 100,000/µL.
+W: It is dangerous at any level over 100,000/µL.
+W: Platelet clumps rarely cause spurious counts of this size.
+W: Viral illness does not cause this level.
 Q: In unexplained neutropenia, which test screens for Shwachman–Diamond syndrome?
 * Faecal elastase and serum isoamylase (with pancreatic ultrasound)
 - Dihydrorhodamine flow cytometry
 - Antineutrophil antibodies
 - Serial counts three times weekly for 6 weeks
 - Bone marrow cytogenetics only
-E: Pancreatic insufficiency marks SDS. Serial counts screen for cyclic neutropenia, and DHR is the test for CGD.
-W: DHR tests CGD.
-W: Antibodies test autoimmune neutropenia.
-W: Serial counts test cyclic neutropenia.
-W: Cytogenetics alone are insufficient.
+E: Faecal elastase and serum isoamylase, with pancreatic ultrasound, screen for the pancreatic insufficiency of Shwachman–Diamond syndrome.
+W: DHR flow cytometry screens for CGD.
+W: Antineutrophil antibodies support autoimmune neutropenia.
+W: Serial counts three times weekly for 6 weeks screen for cyclic neutropenia.
+W: Marrow cytogenetics alone cannot show pancreatic insufficiency.
 
 @T hm-neutropenia-cong | White cell disorders | Congenital neutropenias: ELANE (SCN, cyclic), SDS, WHIM | easy | Lanzkowsky 7e, Ch 11
 R: ELANE mutations cause both severe congenital neutropenia (persistent ANC under 500, promyelocyte arrest, early deep infections, high MDS/AML risk) and cyclic neutropenia (nadirs every 21 days with mouth ulcers and fevers). G-CSF works for both but SCN needs higher doses (start about 5 µg/kg/day) than cyclic neutropenia (about 2.5 µg/kg/day). Shwachman–Diamond syndrome (SBDS, autosomal recessive ribosomopathy) combines neutropenia, exocrine pancreatic insufficiency and skeletal anomalies with an 8% 10-year MDS/AML risk. WHIM syndrome (CXCR4 gain-of-function) gives warts, hypogammaglobulinaemia, infections and myelokathexis (neutrophils trapped in the marrow).
@@ -128,18 +128,18 @@ Q: Which gene causes both severe congenital neutropenia and cyclic neutropenia?
 - SBDS
 - CXCR4
 - G6PC3
-E: ELANE encodes neutrophil elastase; different variants give the SCN or cyclic phenotype.
-W: HAX1 is Kostmann.
-W: SBDS is SDS.
-W: CXCR4 is WHIM.
-W: G6PC3 is syndromic SCN.
+E: ELANE, which encodes neutrophil elastase, causes both severe congenital neutropenia and cyclic neutropenia, depending on the variant.
+W: HAX1 causes recessive Kostmann syndrome, with neurological problems in some.
+W: SBDS causes Shwachman–Diamond syndrome.
+W: CXCR4 causes WHIM syndrome.
+W: G6PC3 causes syndromic SCN with heart and urogenital defects and visible veins.
 Q: What is the typical period of cyclic neutropenia?
 * About 21 days
 - About 7 days
 - About 60 days
 - About 6 months
 - About 1 year
-E: Fevers, mouth ulcers and infections recur at roughly 3-week intervals.
+E: Cyclic neutropenia has a period of about 21 days, with fevers, mouth ulcers and infections every 3 weeks.
 W: 7 days is too short.
 W: 60 days is too long.
 W: 6 months is too long.
@@ -150,10 +150,10 @@ Q: How does G-CSF affect cyclic neutropenia?
 - It worsens the nadir
 - It has no effect
 - It causes permanent neutrophilia
-E: The nadir shrinks from 7–10 days to 1–3 days.
-W: It does not abolish cycling.
-W: It improves the nadir.
-W: It has an effect.
+E: G-CSF shortens the neutropenic nadir of cyclic neutropenia from 7–10 days to 1–3 days but does not abolish cycling.
+W: The cycle continues on G-CSF.
+W: The nadir improves.
+W: It has a clear effect.
 W: It does not cause permanent neutrophilia.
 Q: Which G-CSF starting dose is typical for SCN?
 * About 5 µg/kg/day
@@ -161,43 +161,43 @@ Q: Which G-CSF starting dose is typical for SCN?
 - About 50 µg/kg/day in all
 - About 2.5 µg/kg weekly
 - G-CSF is ineffective in SCN
-E: Most SCN patients respond to 3–10 µg/kg/day, refractory cases need much more; cyclic neutropenia starts around 2.5 µg/kg/day.
-W: 0.5 is too low.
-W: 50 is excessive for all.
-W: Weekly dosing is wrong.
-W: It is effective.
+E: Most patients with SCN respond to G-CSF 3–10 µg/kg/day, so about 5 µg/kg/day is a typical start; cyclic neutropenia starts around 2.5 µg/kg/day.
+W: 0.5 µg/kg/day is too low.
+W: 50 µg/kg/day is kept for refractory cases.
+W: G-CSF is given daily, not weekly.
+W: Most patients with SCN respond to G-CSF.
 Q: Which triad characterises Shwachman–Diamond syndrome?
 * Neutropenia, exocrine pancreatic insufficiency and skeletal anomalies
 - Neutropenia, eczema and thrombocytopenia
 - Neutropenia, albinism and neuropathy
 - Neutropenia, warts and hypogammaglobulinaemia
 - Neutropenia, cardiomyopathy and myopathy
-E: SDS is an SBDS ribosomopathy; pancreatic and skeletal signs may be subtle.
-W: That is WAS.
-W: That is CHS.
-W: That is WHIM.
-W: That is Barth.
+E: Shwachman–Diamond syndrome, an SBDS ribosomopathy, combines neutropenia, exocrine pancreatic insufficiency and skeletal anomalies.
+W: Eczema with thrombocytopenia and small platelets is Wiskott–Aldrich syndrome.
+W: Neutropenia with albinism and neuropathy is Chédiak–Higashi syndrome.
+W: Neutropenia with warts and hypogammaglobulinaemia is WHIM syndrome.
+W: Neutropenia with cardiomyopathy and myopathy is Barth syndrome.
 Q: What is myelokathexis?
 * Retention of mature neutrophils in the bone marrow
 - Absence of myeloid precursors
 - Maturation arrest at the promyelocyte stage
 - Giant granules in neutrophils
 - Excess eosinophils in marrow
-E: In WHIM syndrome, gain-of-function CXCR4 keeps neutrophils in the marrow.
-W: That is aplasia.
-W: That is SCN.
-W: That is CHS.
-W: That is eosinophilia.
+E: Myelokathexis is retention of mature neutrophils in the marrow, caused in WHIM syndrome by gain-of-function CXCR4.
+W: Absent myeloid precursors is marrow aplasia.
+W: Maturation arrest at the promyelocyte stage is typical of SCN.
+W: Giant granules are seen in Chédiak–Higashi syndrome.
+W: Excess marrow eosinophils is eosinophilia.
 Q: Which therapy class targets the cause of WHIM syndrome?
 * CXCR4 antagonists
 - JAK inhibitors
 - Anti-IL-5 antibodies
 - Interferon-gamma
 - Elastase inhibitors only
-E: CXCR4 antagonists release neutrophils and lymphocytes; IVIG and antibiotics are supportive.
-W: JAK inhibitors are not targeted.
-W: Anti-IL-5 is for eosinophilia.
-W: IFN-γ is for CGD.
+E: CXCR4 antagonists target the cause of WHIM syndrome by releasing neutrophils and lymphocytes from the marrow; IVIG and antibiotics are supportive.
+W: JAK inhibitors are used in MPNs and HLH.
+W: Anti-IL-5 antibodies treat hypereosinophilic syndromes.
+W: Interferon-γ is used as prophylaxis in CGD.
 W: Elastase inhibitors are not used.
 Q: What is the 10-year incidence of MDS/AML in Shwachman–Diamond syndrome?
 * About 8%
@@ -205,11 +205,11 @@ Q: What is the 10-year incidence of MDS/AML in Shwachman–Diamond syndrome?
 - About 50%
 - About 80%
 - None
-E: Transformation is common enough to warrant marrow surveillance.
-W: 0.1% underestimates.
-W: 50% overestimates.
-W: 80% overestimates.
-W: Risk exists.
+E: Shwachman–Diamond syndrome carries about an 8% 10-year incidence of MDS/AML, so marrow surveillance is advised.
+W: 0.1% underestimates it.
+W: 50% overestimates it.
+W: 80% overestimates it.
+W: The risk is real.
 
 
 Q: A child has refractory, extensive warts, bronchiectasis and neutropenia, and the marrow neutrophils have hypersegmented pyknotic nuclei. What is the diagnosis?
@@ -218,22 +218,22 @@ Q: A child has refractory, extensive warts, bronchiectasis and neutropenia, and 
 - Shwachman–Diamond syndrome
 - GATA2 deficiency
 - Kostmann syndrome
-E: WHIM (CXCR4 gain-of-function) gives warts, hypogammaglobulinaemia, infections and myelokathexis, with apoptotic hypersegmented neutrophils retained in the marrow.
-W: CHS has giant granules.
-W: SDS has pancreatic insufficiency.
-W: GATA2 has monocytopenia.
-W: Kostmann has maturation arrest.
+E: Warts, hypogammaglobulinaemia, infections and myelokathexis (hypersegmented apoptotic neutrophils retained in the marrow) define WHIM syndrome.
+W: Chédiak–Higashi syndrome has giant granules and partial albinism.
+W: Shwachman–Diamond syndrome has pancreatic insufficiency.
+W: GATA2 deficiency also causes warts, but with monocytopenia, B and NK cell loss and mycobacterial infection.
+W: Kostmann syndrome shows maturation arrest, not marrow retention.
 Q: Which gene is NOT among those Lanzkowsky lists as causing an SDS-like phenotype?
 * ELANE
 - DNAJC21
 - EFL1
 - SRP54
 - None of these; all cause SDS-like disease
-E: DNAJC21, EFL1 and SRP54 cause SDS-like phenotypes. ELANE causes severe congenital and cyclic neutropenia.
+E: ELANE causes severe congenital and cyclic neutropenia; DNAJC21, EFL1 and SRP54 cause SDS-like phenotypes.
 W: DNAJC21 causes SDS-like disease.
 W: EFL1 causes SDS-like disease.
 W: SRP54 causes SDS-like disease.
-W: ELANE does not.
+W: ELANE does not cause SDS-like disease.
 
 @T hm-phagocyte | White cell disorders | Phagocyte function disorders: LAD-1, Chédiak–Higashi, CGD | easy | Lanzkowsky 7e, Ch 11
 R: Leukocyte adhesion deficiency type 1 (ITGB2, defective CD18) causes neutrophilia with no pus, delayed umbilical cord separation, severe periodontitis, non-healing ulcers and poor wound healing; diagnose by flow for CD11b/CD18. Chédiak–Higashi syndrome (LYST) causes partial albinism, giant granules, infections, bleeding, neurodegeneration and an accelerated HLH phase. Chronic granulomatous disease (NADPH oxidase defects, about 1 in 200,000; X-linked CYBB commonest) causes catalase-positive infections (S. aureus, Serratia, Burkholderia, Nocardia, Aspergillus) and granulomatous inflammation; screen with dihydrorhodamine (DHR) flow. CGD needs lifelong co-trimoxazole and azole prophylaxis; HSCT is curative.
@@ -252,76 +252,76 @@ Q: Which clinical sign in a neonate suggests leukocyte adhesion deficiency type 
 - Giant platelet granules
 - Absent thymus
 - Hypocalcaemic seizures
-E: Neutrophils cannot adhere and migrate into tissues, so infections lack pus despite high blood counts.
-W: Umbilical bleeding is FXIII.
-W: Giant granules are CHS.
-W: Absent thymus is DiGeorge.
-W: Hypocalcaemia is DiGeorge.
+E: In LAD-1, neutrophils cannot adhere and migrate, so delayed cord separation, neutrophilia and infections without pus are typical.
+W: Umbilical stump bleeding with normal PT and aPTT suggests factor XIII deficiency.
+W: Giant granules in leukocytes are seen in Chédiak–Higashi syndrome.
+W: An absent thymus is seen in DiGeorge syndrome.
+W: Hypocalcaemic seizures are seen in DiGeorge syndrome.
 Q: Which test confirms LAD-1?
 * Flow cytometry showing absent or dysfunctional CD18/CD11b
 - DHR flow cytometry
 - Nitroblue tetrazolium test
 - Chromosome breakage test
 - Bone marrow biopsy
-E: LAD-1 is due to ITGB2 mutations affecting the beta-2 integrin CD18.
-W: DHR is CGD.
-W: NBT is CGD.
-W: Breakage is FA.
-W: Marrow is not diagnostic.
+E: LAD-1 is confirmed by flow cytometry showing absent or dysfunctional CD18/CD11b, from ITGB2 mutations.
+W: DHR flow cytometry tests for CGD.
+W: The NBT test is the older CGD test.
+W: Chromosome breakage tests for Fanconi anaemia.
+W: Marrow biopsy does not diagnose LAD-1.
 Q: Which oral complication dominates LAD-1 in adolescence?
 * Severe periodontitis with loss of teeth
 - Oral thrush only
 - Macroglossia
 - Cleft palate
 - Gingival hyperplasia from leukaemia
-E: IL-17/IL-23 axis dysregulation causes destructive periodontitis.
-W: Thrush is not dominant.
-W: Macroglossia is not linked.
-W: Cleft palate is not linked.
-W: Leukaemic gums are unrelated.
+E: Severe periodontitis with tooth loss dominates LAD-1 in adolescence, driven by IL-23/IL-17 dysregulation.
+W: Persistent thrush suggests T-cell defects or IL-17 pathway defects.
+W: Macroglossia is seen in Beckwith–Wiedemann syndrome, hypothyroidism and Pompe disease.
+W: Cleft palate is seen in 22q11 deletion.
+W: Leukaemic gum infiltration occurs in monocytic AML.
 Q: Which screening test is used for chronic granulomatous disease?
 * Dihydrorhodamine (DHR) flow cytometry
 - CD18 flow cytometry
 - Sweat chloride
 - DAT
 - Nitroblue tetrazolium on a blood smear only after HSCT
-E: DHR measures the respiratory burst; abnormal results lead to genetic testing.
-W: CD18 is LAD.
-W: Sweat chloride is CF.
-W: DAT is AIHA.
-W: NBT is older, not post-HSCT.
+E: DHR flow cytometry screens for CGD by measuring the respiratory burst; an abnormal result leads to genetic testing.
+W: CD18 flow cytometry tests for LAD-1.
+W: Sweat chloride tests for cystic fibrosis.
+W: The DAT tests for immune haemolysis.
+W: The NBT slide test is the older CGD screen, not a post-HSCT test.
 Q: Which organisms are typical in CGD?
 * Catalase-positive organisms such as S. aureus, Serratia, Burkholderia, Nocardia and Aspergillus
 - Encapsulated bacteria only
 - Neisseria species only
 - Pseudomonas only
 - Mycoplasma only
-E: Catalase-positive organisms degrade their own peroxide, so phagocytes cannot borrow it.
-W: Encapsulated bacteria suggest asplenia/antibody defects.
-W: Neisseria suggests complement deficiency.
-W: Pseudomonas alone is not typical.
-W: Mycoplasma is not typical.
+E: CGD infections are caused by catalase-positive organisms such as S. aureus, Serratia, Burkholderia, Nocardia and Aspergillus.
+W: Encapsulated bacteria suggest asplenia or antibody defects.
+W: Neisseria infections suggest terminal complement deficiency.
+W: Pseudomonas alone suggests neutropenia, CF or burns.
+W: Mycoplasma infections suggest antibody deficiency.
 Q: Which vaccine must be avoided in CGD?
 * BCG
 - Measles–mumps–rubella
 - Varicella
 - Influenza (inactivated)
 - Hepatitis B
-E: Live bacterial vaccines are avoided; live viral vaccines are recommended.
-W: MMR is allowed.
-W: Varicella is allowed.
-W: Influenza is allowed.
-W: Hep B is allowed.
+E: BCG, a live bacterial vaccine, must be avoided in CGD; live viral vaccines are recommended.
+W: MMR is a live viral vaccine and is allowed.
+W: Varicella vaccine is live viral and is allowed.
+W: Inactivated influenza vaccine is allowed.
+W: Hepatitis B vaccine is allowed.
 Q: What is the lifelong prophylaxis for CGD?
 * Co-trimoxazole plus an azole antifungal
 - Penicillin V only
 - IVIG only
 - Acyclovir only
 - No prophylaxis is needed
-E: Antibacterial and antifungal prophylaxis prevents most serious infections; HSCT is curative.
-W: Penicillin is for asplenia.
-W: IVIG is for antibody defects.
-W: Acyclovir is not the prophylaxis.
+E: Lifelong co-trimoxazole plus an azole such as itraconazole prevents most serious CGD infections; HSCT is curative.
+W: Penicillin V is prophylaxis for asplenia and SCD.
+W: IVIG is used for antibody deficiencies.
+W: Acyclovir is antiviral prophylaxis, as after HSCT.
 W: Prophylaxis is needed.
 Q: Which complication marks the accelerated phase of Chédiak–Higashi syndrome?
 * Haemophagocytic lymphohistiocytosis
@@ -329,10 +329,10 @@ Q: Which complication marks the accelerated phase of Chédiak–Higashi syndrome
 - Nephrotic syndrome
 - Myelofibrosis
 - Iron overload
-E: The accelerated HLH-like phase is the main cause of death; HSCT does not prevent later neurological decline.
-W: Pulmonary fibrosis is HPS.
+E: The accelerated phase of Chédiak–Higashi syndrome is an HLH-like illness and the main cause of death; HSCT does not prevent later neurological decline.
+W: Pulmonary fibrosis is a feature of Hermansky–Pudlak syndrome.
 W: Nephrotic syndrome is not linked.
-W: Myelofibrosis is gray platelet.
+W: Myelofibrosis is linked to gray platelet syndrome.
 W: Iron overload is not linked.
 Q: Which inheritance pattern is most common in CGD?
 * X-linked (CYBB)
@@ -340,44 +340,44 @@ Q: Which inheritance pattern is most common in CGD?
 - Mitochondrial
 - Y-linked
 - Autosomal recessive only
-E: About two-thirds are X-linked gp91phox defects; others are autosomal recessive.
-W: AD is rare.
-W: Mitochondrial is wrong.
-W: Y-linked is wrong.
-W: AR forms are less common.
+E: About two-thirds of CGD is X-linked (CYBB, gp91phox); the rest is autosomal recessive.
+W: CGD is not autosomal dominant.
+W: CGD is not mitochondrial.
+W: No disease of this kind is Y-linked.
+W: Autosomal recessive forms make up about a third.
 Q: What is the most common cause of transient neutropenia in children?
 * Viral infection
 - Drug reaction
 - Copper deficiency
 - Cyclic neutropenia
 - Leukaemia
-E: Neutropenia begins early in viral illness and can last through marrow recovery.
-W: Drugs are less common.
+E: Viral infection is the commonest cause of transient neutropenia in children; it starts early in the illness and can last through recovery.
+W: Drug reactions are less common.
 W: Copper deficiency is rare.
 W: Cyclic neutropenia is rare.
-W: Leukaemia is rare.
+W: Leukaemia is rare and usually affects other lines.
 Q: How does alloimmune neonatal neutropenia differ from Rh disease?
 * It can affect the first pregnancy
 - It only affects third pregnancies
 - It is caused by IgM antibodies
 - It never causes infection
 - It is caused by maternal neutropenia
-E: Maternal antibodies against fetal neutrophil antigens cross the placenta, even in a first pregnancy.
-W: It can affect firstborns.
-W: Antibodies are IgG.
-W: It can cause infection.
-W: The mother is not neutropenic.
+E: In alloimmune neonatal neutropenia, maternal IgG against fetal neutrophil antigens crosses the placenta, so even a first pregnancy can be affected.
+W: It can affect first pregnancies.
+W: The antibodies are IgG; IgM does not cross the placenta.
+W: It can cause omphalitis and skin infections.
+W: The mother is not neutropenic; that would be maternal autoimmune neutropenia.
 Q: How do corticosteroids cause neutrophilia?
 * By releasing marrow reserve neutrophils and reducing their egress into tissues
 - By stimulating G-CSF receptor mutations
 - By causing leukaemia
 - By preventing apoptosis in the marrow only
 - By splenic release
-E: Steroids raise the count without increasing production.
-W: Steroids do not mutate receptors.
-W: They do not cause leukaemia.
-W: Not marrow apoptosis only.
-W: Splenic release is minor.
+E: Corticosteroids cause neutrophilia by releasing marrow reserve neutrophils and reducing their exit into tissues, without increasing production.
+W: Steroids do not cause receptor mutations.
+W: Steroids do not cause leukaemia.
+W: The effect is not limited to the marrow.
+W: Splenic release plays a minor part.
 
 Q: In the DHR test for CGD, what produces the fluorescence?
 * Phagocyte hydrogen peroxide oxidising dihydrorhodamine to rhodamine 123
@@ -385,30 +385,30 @@ Q: In the DHR test for CGD, what produces the fluorescence?
 - Myeloperoxidase converting chloride to hypochlorous acid
 - Complement fixation on opsonised bacteria
 - Hypochlorous acid oxidising rhodamine
-E: Activated NADPH oxidase makes H₂O₂, which oxidises DHR to fluorescent rhodamine 123. NBT is the older slide test.
-W: NBT reduction is a different test.
-W: MPO is not the signal.
+E: In the DHR test, hydrogen peroxide made by activated NADPH oxidase oxidises dihydrorhodamine to fluorescent rhodamine 123.
+W: Superoxide reducing NBT to formazan is the older NBT test.
+W: Myeloperoxidase converts peroxide and chloride to hypochlorous acid; it is not the signal.
 W: Complement is not involved.
-W: HOCl is not the oxidant measured.
+W: Hypochlorous acid is not the oxidant measured.
 Q: Which biologic improved periodontitis and wound healing in LAD-1?
 * Ustekinumab (anti-IL-12/23 p40)
 - Tocilizumab (anti-IL-6R)
 - Anakinra (IL-1R antagonist)
 - Emapalumab (anti-IFN-γ)
 - Rituximab
-E: In LAD-1, the IL-23/IL-17 axis drives periodontitis, and blocking it with ustekinumab improved lesions.
-W: Tocilizumab was not used.
-W: Anakinra was not the agent.
-W: Emapalumab is for HLH.
-W: Rituximab is not used.
+E: In LAD-1 the IL-23/IL-17 axis drives periodontitis, and ustekinumab (anti-IL-12/23 p40) improved lesions and wound healing.
+W: Tocilizumab blocks IL-6 and treats cytokine release syndrome and systemic JIA.
+W: Anakinra blocks IL-1 and treats autoinflammatory disease and MAS.
+W: Emapalumab blocks IFN-γ and treats HLH.
+W: Rituximab depletes B cells.
 Q: Which clinical association is described in female carriers of X-linked CGD?
 * Autoimmune and rheumatological features (lupus-like)
 - Progressive myopathy
 - Severe Aspergillus infections in most
 - Neutropenia
 - Recurrent Candida infections only
-E: X-linked CGD carriers often have autoimmune/lupus-like features. Low DHR-positive fractions may also predispose them to infection.
+E: Female carriers of X-linked CGD often have autoimmune or lupus-like features; a low DHR-positive fraction may also predispose them to infection.
 W: Myopathy is not linked.
-W: Most carriers do not get Aspergillus.
+W: Most carriers do not get Aspergillus infections.
 W: Carriers are not neutropenic.
 W: Candida alone is not the association.

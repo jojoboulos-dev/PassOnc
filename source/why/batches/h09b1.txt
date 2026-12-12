@@ -1,0 +1,286 @@
+@W 1517895561
+E: The four α-globin genes sit two on each chromosome 16; the β-globin cluster is on chromosome 11.
+- Chromosome 11 carries the β-globin cluster.
+- Chromosome 6 carries the HLA region and HFE.
+- Chromosome 9 carries the ABO gene.
+- The X chromosome carries G6PD and the factor VIII and IX genes.
+
+@W 058aeb9d8e
+E: Most α-thalassaemia is caused by gene deletions, whereas most β-thalassaemia is caused by point mutations.
+- Promoter point mutations are a cause of mild β+ thalassaemia.
+- Splice-site mutations, such as IVS1-110, are common in β-thalassaemia.
+- Trinucleotide repeat expansions cause fragile X, Huntington disease and Friedreich ataxia.
+- α-gene triplication adds α chains and worsens the phenotype of β-thalassaemia trait.
+
+@W 6dcdc0690d
+E: In β-thalassaemia, unpaired α chains are insoluble, precipitate and kill erythroid precursors in the marrow, causing ineffective erythropoiesis.
+- β4 tetramers (HbH) form in α-thalassaemia, where β chains are in excess.
+- HbF production does not stop; it is often raised in compensation.
+- Iron enters erythroblasts normally; patients load iron.
+- Folate is used up by high red cell turnover, not by HbA2 synthesis.
+
+@W f19d97fbe1
+E: HbH disease results from three α-gene deletions, or trait plus a non-deletional mutation such as Constant Spring, giving β4 tetramers.
+- One deletion gives a silent carrier.
+- Two deletions give α-thalassaemia trait.
+- Four deletions give Hb Barts hydrops fetalis.
+- HbH is a β4 tetramer caused by α-gene loss, not a β-chain variant.
+
+@W 92648a1c7b
+E: Hb Barts is a γ4 tetramer that forms when α chains are lacking in fetal life; HbH is β4.
+- β4 is HbH, which forms after birth.
+- A δβ fusion globin is Hb Lepore.
+- An elongated α chain is Hb Constant Spring.
+- Embryonic haemoglobins pair ζ or α chains with ε or γ chains (Gower and Portland); an ε4 tetramer is not Hb Barts.
+
+@W e5a1281336
+E: On newborn screening, 3–10% Hb Barts suggests α-thalassaemia trait (two deletions); silent carriers have 1–2% and hydrops nearly 100%.
+- A silent carrier (one deletion) has about 1–2% Hb Barts.
+- HbH disease has about 20–40% Hb Barts.
+- Hydrops fetalis has nearly 100% Hb Barts.
+- β-thalassaemia trait does not produce Hb Barts.
+
+@W 378895d093
+E: Heterozygous HPFH shows a normal HbA2 with HbF of 15–30%; δβ-thalassaemia trait has 5–15% HbF.
+- β0-thalassaemia trait has raised HbA2 (about 3.5–7%).
+- β+-thalassaemia trait has raised HbA2.
+- α-thalassaemia trait has normal or low HbA2 and no raised HbF.
+- HbE trait shows HbE on electrophoresis, with microcytosis.
+
+@W 5a5de2d853
+E: Hb Lepore arises from unequal crossover that produces a δβ fusion gene; it is made in small amounts because it is under the weak δ-globin promoter.
+- A mutation at β codon 26 gives HbE.
+- Deletion of all four α genes gives Hb Barts hydrops.
+- An α-chain termination codon mutation gives Hb Constant Spring.
+- γ-gene duplication does not cause Lepore.
+
+@W 82d09744d9
+E: Hb Constant Spring is an elongated α chain made in very small amounts, so it acts like a deletion; with α-thalassaemia trait it causes non-deletional HbH disease.
+- A sickling β-chain variant is HbS.
+- A γ-chain tetramer is Hb Barts.
+- High oxygen affinity variants, such as Hb Chesapeake, cause polycythaemia.
+- A δ-chain defect only lowers HbA2 and causes no disease.
+
+@W 88daa4b9b9
+E: Two silent carriers (−α/αα) can at worst have a child with two deletions (−α/−α), which is α-thalassaemia trait.
+- HbH disease needs three deletions, so one parent must carry the cis deletion (−−/αα).
+- Hydrops needs four deletions, so both parents must carry the cis deletion, as is common in Southeast Asia.
+- β-thalassaemia major needs two β-thalassaemia carriers.
+- Sickle cell disease needs HbS from both parents.
+
+@W 550bf3f4c3
+E: The locus control region (LCR) upstream of the β-globin cluster activates the ε, γ, δ and β genes in turn through development.
+- The α-gene TATA box is a promoter element on chromosome 16.
+- BCL11A represses γ-globin after birth; it does not activate the cluster.
+- HS-40 is the main regulatory element of the α-globin cluster on chromosome 16.
+- The Kozak sequence controls the start of mRNA translation.
+
+@W 2922d04f46
+E: Without treatment about 80% of patients with β-thalassaemia major die in the first decade; with modern care they live into their seventies.
+- 10% underestimates it.
+- 30% underestimates it.
+- 50% underestimates it.
+- Not all die in the first year; most survive infancy because HbF falls gradually.
+
+@W 44dcf38efd
+E: Regular transfusion is indicated for Hb below 7 g/dL on two measurements, or for poor growth, facial bone changes, fractures or other complications.
+- Waiting for 5 g/dL allows growth failure and bone deformity.
+- 9 g/dL is near the pre-transfusion target, not the trigger to start.
+- 10 g/dL is too high a trigger to start.
+- 12 g/dL is too high a trigger to start.
+
+@W 7f503e8a65
+E: In transfusion-dependent thalassaemia, pre-transfusion Hb should stay above 9.5 g/dL to suppress marrow expansion; higher troughs may be needed with heart failure.
+- 7 g/dL is the trigger to start transfusion, too low as a trough.
+- A trough of 12 g/dL adds iron loading without benefit.
+- 14 g/dL is near the upper post-transfusion level.
+- 8 g/dL is too low to suppress ineffective erythropoiesis.
+
+@W c76c3979e2
+E: Typical programmes give 10–15 mL/kg of leukodepleted red cells every 3–5 weeks.
+- 5 mL/kg weekly means too many donor exposures.
+- 20 mL/kg every 8 weeks lets the trough fall too low.
+- 30 mL/kg every 3 months is unsafe in volume and lets Hb fall far too low.
+- Whole blood is not used; packed red cells are.
+
+@W a2aaeb2029
+E: To reduce alloimmunisation in thalassaemia, blood is matched for ABO, Rh C/c and E/e, and Kell.
+- ABO alone leaves Rh and Kell mismatches.
+- ABO and D is standard for general recipients but not enough here.
+- Duffy and Kidd matching is added for patients who already have antibodies.
+- Lewis and P antibodies are mostly cold IgM and rarely significant.
+
+@W c0b5e01769
+E: With little or no β chain, HbF (α2γ2) and HbA2 (α2δ2) rise in β-thalassaemia major.
+- HbA is absent in β0 and reduced in β+ disease.
+- HbH and Hb Barts are seen in α-thalassaemia.
+- HbS and HbC are structural variants.
+- HbA is reduced, not the only haemoglobin.
+
+@W c55a9b2913
+E: Very high erythroid turnover uses up folate, so the marrow can become megaloblastic; non-transfused patients take folic acid 1 mg daily.
+- B12 malabsorption causes megaloblastic anaemia in pernicious anaemia and Imerslund–Gräsbeck syndrome.
+- Hydroxyurea causes macrocytosis, but not all patients take it.
+- Iron overload damages the heart, liver and endocrine glands, not DNA synthesis.
+- Copper deficiency causes sideroblastic anaemia and neutropenia.
+
+@W f4be17eaaf
+E: Osteopenia and osteoporosis are common in thalassaemia and rise with age, affecting about 60% from 20 years.
+- 5% underestimates it.
+- 20% underestimates it.
+- 90% overestimates it.
+- It is common.
+
+@W c3f3b56a33
+E: Marrow expansion widens the diploic spaces, giving the hair-on-end skull of thalassaemia major.
+- Punched-out lytic lesions are seen in LCH and, in adults, myeloma.
+- Craniosynostosis is premature suture fusion, as in Crouzon or Apert syndrome.
+- Wormian bones are seen in osteogenesis imperfecta, cleidocranial dysostosis and hypothyroidism.
+- Intracranial calcification is seen in congenital CMV, toxoplasmosis and tuberous sclerosis.
+
+@W 5109ecb108
+E: Splenectomy raises the risk of thrombosis and pulmonary hypertension, especially in patients who are not regularly transfused.
+- Splenectomy lowers transfusion needs, so it reduces iron loading.
+- Splenectomy treats hypersplenism.
+- Extramedullary haemopoiesis is driven by ineffective erythropoiesis and reduced by transfusion.
+- Growth failure comes from anaemia and iron-related endocrinopathy, not splenectomy.
+
+@W 7fb2cabda2
+E: During chelation, LIC is usually kept at 2–5 mg Fe/g dry weight; 15 or more is linked to cardiac disease and death.
+- Under 0.5 mg/g is near normal and risks over-chelation toxicity.
+- 7–10 mg/g is moderate overload that needs more chelation.
+- 15–20 mg/g is severe overload with cardiac risk.
+- Over 25 mg/g is very severe overload.
+
+@W ab582a9e0b
+E: An LIC of 15 mg Fe/g dry weight or more carries increased risk of cardiac disease and death.
+- 2 mg/g is the lower end of the target.
+- 5 mg/g is the upper end of the target.
+- 7 mg/g is moderate overload, below the high-risk level.
+- Not every raised LIC carries this risk.
+
+@W 3151020079
+E: Cardiac T2* under 10 ms means severe myocardial iron with high risk of arrhythmia and heart failure; 10–19 ms is mild to moderate, and 20 ms or more is the goal.
+- 20 ms or more is normal.
+- 15–19 ms is mild loading.
+- 30–40 ms is normal.
+- Over 50 ms is normal.
+
+@W 0669759062
+E: Liver biopsy is the gold standard for LIC and gives histology, but non-invasive MRI R2 or R2* is now used most.
+- Serum ferritin is indirect and affected by inflammation.
+- Cardiac T2* measures heart iron.
+- Transferrin saturation reflects circulating iron, not stores.
+- Ultrasound cannot quantify iron.
+
+@W a8063a2d24
+E: Ferritin is useful for trends but is altered by infection, inflammation and vitamin C deficiency, so LIC and cardiac T2* give direct measures.
+- Ferritin rises in iron overload.
+- Ferritin does not measure cardiac iron.
+- Ferritin can be measured in thalassaemia.
+- Liver biopsy does not raise ferritin.
+
+@W 4c6b4cd7e7
+E: Cardiac iron clears more slowly than liver iron, so after poor past control and recent intensive chelation, LIC can be low while cardiac T2* is still dangerous.
+- MRI measures liver iron well.
+- Cardiac iron can be high when liver iron is low.
+- Deferiprone removes cardiac iron.
+- The discordance is real and needs cardiac-directed chelation.
+
+@W 951e201251
+E: Cardiac T2* MRI usually starts at about 10 years, earlier if chelation history is unknown or LIC has been over 15.
+- Cardiac iron does not build up from birth.
+- 2 years is too early for most, and young children need sedation.
+- 18 years is too late; cardiac iron can be severe in the teens.
+- Waiting for heart failure misses the chance to prevent it.
+
+@W 921c075544
+E: Deferiprone can cause agranulocytosis, so a CBC with differential is checked weekly.
+- Monthly checks can miss agranulocytosis.
+- 3-monthly checks are far too infrequent.
+- Yearly checks are far too infrequent.
+- Checking only with fever is too late.
+
+@W 80eb06a638
+E: SQUID biomagnetic susceptometry measures liver iron accurately, but the equipment is available in very few centres, so MRI is used instead.
+- SQUID is non-invasive; liver biopsy is invasive.
+- SQUID uses no ionising radiation.
+- SQUID measures liver iron.
+- SQUID does not measure cardiac iron.
+
+@W 1771304de6
+E: Deferoxamine binds iron 1:1 and has poor oral absorption, so it is given SC or IV; deferasirox binds 2:1 and deferiprone 3:1.
+- Deferasirox is an oral once-daily chelator binding 2:1.
+- Deferiprone is an oral chelator binding 3:1.
+- Calcium disodium EDTA treats lead poisoning.
+- Penicillamine treats Wilson disease and cystinuria.
+
+@W 6a6a527546
+E: Deferiprone causes agranulocytosis in about 1–2%, so weekly CBC is required and the drug is held during fever.
+- Cataracts and retinal toxicity occur with deferoxamine and deferasirox.
+- Renal Fanconi syndrome occurs with deferasirox.
+- Hearing loss occurs with deferoxamine.
+- Metaphyseal dysplasia occurs with deferoxamine in young children.
+
+@W e7775bab53
+E: Deferiprone is particularly effective for myocardial iron, alone or combined with deferoxamine or deferasirox.
+- Deferoxamine twice weekly is too little to clear cardiac iron.
+- Low-dose deferasirox alone is not enough for cardiac iron.
+- Calcium EDTA treats lead poisoning.
+- Penicillamine treats copper overload.
+
+@W eed5b2e669
+E: Deferasirox-bound iron is excreted mainly in faeces; deferiprone in urine; deferoxamine in urine and faeces.
+- Urine is the route for deferiprone, and partly for deferoxamine.
+- Sweat is not a route.
+- Mixed urine and faecal excretion is deferoxamine.
+- Breath is not a route.
+
+@W 44e8114538
+E: The deferoxamine therapeutic index (mean daily dose in mg/kg divided by ferritin in ng/mL) should stay under 0.025.
+- 0.25 is ten times too high.
+- 1 is far too high.
+- 2.5 is far too high.
+- 10 is far too high.
+
+@W 00b1202d2d
+E: When iron burden is low, deferoxamine causes more hearing loss, visual changes and metaphyseal dysplasia, especially in young children.
+- Agranulocytosis is the main risk of deferiprone.
+- Proteinuria is a risk of deferasirox.
+- GI bleeding is a risk of deferasirox.
+- Hepatic failure is a rare risk of deferasirox.
+
+@W 6c2a803b56
+E: Deferasirox often raises serum creatinine and can cause proteinuria and occasional Fanconi syndrome, though renal failure is rare.
+- Kidney stones are not its typical renal effect.
+- Acute interstitial nephritis is a hypersensitivity reaction to drugs such as penicillins and NSAIDs.
+- Cystic kidney change is seen in inherited polycystic kidney disease.
+- Haemorrhagic cystitis is caused by cyclophosphamide, ifosfamide and BK virus.
+
+@W 38a9153162
+E: Deferasirox can raise transaminases over 5 times normal and rarely cause fulminant liver failure, so LFTs are checked every 2 weeks for the first month, then monthly.
+- A baseline check alone misses early toxicity.
+- Yearly checks are far too infrequent.
+- 6-monthly checks are far too infrequent.
+- Waiting for jaundice is too late.
+
+@W 7ed6cf0765
+E: Chelation starts when ferritin exceeds 1000 ng/mL on two occasions when well, after about 10–20 transfusions, or when LIC exceeds 5 mg/g dry weight.
+- A ferritin of 300 ng/mL is too low and can reflect inflammation.
+- One transfusion does not load enough iron.
+- An LIC of 1 mg/g is normal.
+- Age alone is not a criterion.
+
+@W 920287e023
+E: Film-coated deferasirox tablets and granules are dosed about 30% lower than the dispersible tablet and lack lactose, so GI effects may be fewer.
+- The dose is lower, not double.
+- It is oral.
+- Deferasirox iron is excreted in faeces.
+- Agranulocytosis is a risk of deferiprone.
+
+@W f351c2601c
+E: When LIC cannot be measured, a ferritin of 500–1500 ng/mL is a reasonable target.
+- Under 50 ng/mL risks over-chelation toxicity.
+- 2000–3000 ng/mL means continuing overload.
+- Over 5000 ng/mL is severe overload with cardiac risk.
+- 1000 ng/mL is the threshold for starting chelation, not a single target.

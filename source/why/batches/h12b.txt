@@ -1,0 +1,188 @@
+@W 0b5c4ba4df
+E: Serum sickness (fever, rash, arthralgia 1–2 weeks after a dose) affects about 5–10% of children given rituximab for ITP, more than adults.
+- Infusion fever and chills are first-dose reactions seen at all ages.
+- Late-onset neutropenia occurs but is not more common in children.
+- HBV reactivation is a concern in carriers of any age, so screening comes first.
+- PML is a very rare complication at any age.
+
+@W 831611209b
+E: Eltrombopag is an oral TPO receptor agonist taken daily; romiplostim is a weekly subcutaneous injection.
+- Romiplostim is given subcutaneously once a week.
+- Recombinant TPO was abandoned after neutralising antibodies caused thrombocytopenia.
+- Avatrombopag is a TPO agonist, but it is oral, not IV.
+- Lusutrombopag is an oral TPO agonist used before procedures in liver disease.
+
+@W 9ee05af692
+E: Eltrombopag can cause hepatotoxicity and cataracts, so liver tests and eye checks are monitored; it also chelates iron.
+- Echocardiograms are monitored with anthracyclines.
+- Marrow is examined if fibrosis is suspected, not monthly.
+- Blood pressure monitoring matters with ciclosporin and steroids.
+- Renal biopsy is not part of TPO agonist monitoring.
+
+@W 1682507ab9
+E: Splenectomy raises the count in about two-thirds but most children remit spontaneously, so it is kept for chronic or life-threatening disease, ideally after 12 months and over 5 years.
+- It raises the count in about two-thirds.
+- It is possible at any age but is delayed to lower sepsis risk.
+- It does not cause chronic ITP.
+- It does not cause leukaemia.
+
+@W acdb193293
+E: Sirolimus targets the abnormal lymphocytes in ALPS and Evans syndrome and gives durable responses; MMF is the alternative.
+- Splenectomy is avoided because of high sepsis risk, especially in ALPS.
+- Long-term high-dose steroids cause growth failure and other toxicity.
+- Romiplostim treats thrombocytopenia but not autoimmune haemolysis.
+- Danazol is an older option for chronic ITP.
+
+@W 40a358a55a
+E: Dapsone is an oxidant drug, so G6PD deficiency is checked before use; it also causes methaemoglobinaemia.
+- Azathioprine needs TPMT testing.
+- Danazol is an androgen; liver tests and virilisation are monitored.
+- Ciclosporin needs renal function, blood pressure and levels monitored.
+- Vincristine needs monitoring for neuropathy.
+
+@W 83c852e582
+E: Children with ITP and counts under 30,000/µL are advised to avoid contact sports; treatment can be discussed to allow participation.
+- 150,000/µL is the lower limit of normal.
+- 100,000/µL is safe for nearly all activity.
+- 5,000/µL is too low a threshold for advice on sports.
+- Advice on sports is part of ITP care.
+
+@W 7e4d45dcc0
+E: Activated factor XI contaminating earlier IVIG caused thrombosis; it is now removed during manufacture, and products have at least two viral inactivation steps.
+- IVIG is not given with heparin.
+- Solvent–detergent treatment inactivates enveloped viruses, not FXIa.
+- IVIG is pooled from donor plasma, not recombinant.
+- IVIG does not contain heparin.
+
+@W 1f46322a04
+E: Lanzkowsky notes more long-term paediatric experience with romiplostim; both romiplostim and eltrombopag are approved for children.
+- Eltrombopag is approved for children but has less long-term paediatric data in Lanzkowsky.
+- Avatrombopag is newer, with little paediatric data.
+- Lusutrombopag is used before procedures in liver disease.
+- Their paediatric data differ.
+
+@W bf6681a371
+E: TTP is defined by ADAMTS13 activity under 10%, which leaves ultralarge VWF multimers that cause platelet microthrombi.
+- Shiga toxin in stool points to STEC-HUS.
+- Low C3 suggests complement-mediated (atypical) HUS.
+- The DAT is negative in TTP; a positive DAT suggests immune haemolysis such as Evans syndrome.
+- Megakaryocytes are present or increased, since platelets are consumed.
+
+@W b42cdee1df
+E: Acquired TTP needs urgent plasma exchange with high-dose steroids and rituximab, started before ADAMTS13 results; delay risks death and stroke.
+- Platelet transfusion may worsen microthrombosis.
+- Eculizumab treats complement-mediated HUS.
+- Untreated TTP is often fatal.
+- Splenectomy is a last resort in refractory TTP.
+
+@W 85e7dca0db
+E: Caplacizumab is an anti-VWF nanobody that blocks VWF binding to platelet GPIb, speeding platelet recovery; bleeding is its main side effect.
+- C5 blockade is eculizumab, used in aHUS.
+- ADAMTS13 is replaced by plasma or recombinant ADAMTS13.
+- B-cell depletion is rituximab.
+- Thrombin inhibition is how argatroban and bivalirudin work.
+
+@W 8012fb9c53
+E: Congenital TTP (ADAMTS13 mutations) has no inhibitor, so plasma infusion every 2–3 weeks replaces enough enzyme; recombinant ADAMTS13 is a newer option.
+- Plasma exchange with rituximab treats acquired TTP with an autoantibody.
+- Eculizumab treats complement-mediated HUS.
+- Splenectomy has no role.
+- Caplacizumab does not replace the missing enzyme.
+
+@W 05fe0820a1
+E: Over 90% of childhood HUS follows Shiga toxin–producing E. coli, usually O157:H7, after bloody diarrhoea.
+- Complement factor H mutations cause atypical HUS.
+- ADAMTS13 deficiency causes TTP.
+- Pneumococcal HUS is a less common form, linked to T-antigen exposure.
+- Drug-induced TMA is less common in children.
+
+@W 179d641cc3
+E: STEC-HUS is treated supportively, with fluids, dialysis and red cells; about half need dialysis, but under 5% develop end-stage renal disease.
+- Eculizumab is reserved for severe neurological cases or atypical HUS.
+- Plasma exchange is not routine in STEC-HUS.
+- Steroids have no proven benefit.
+- Platelets are given only for bleeding or procedures.
+
+@W 3e8e4134f7
+E: Eculizumab blocks C5 cleavage and membrane attack complex formation in complement-mediated HUS; meningococcal vaccination and prophylaxis are required.
+- Rituximab is used in acquired TTP and anti-factor H antibody HUS.
+- Caplacizumab is used in acquired TTP.
+- Desmopressin is used in VWD and mild haemophilia A.
+- Tranexamic acid is an antifibrinolytic for mucosal bleeding.
+
+@W 1c2df07d34
+E: In TTP, platelet transfusion may feed microvascular thrombosis, so it is kept for life-threatening bleeding.
+- Anaphylaxis is not a specific risk in TTP.
+- ADAMTS13 cleaves VWF multimers, not platelets.
+- Platelets do not cause HUS.
+- Transfused platelets can raise the count; the concern is thrombosis.
+
+@W 7a9b87a645
+E: Shiga toxin binds globotriaosylceramide (Gb3/CD77) on glomerular endothelium and renal cells, causing endothelial injury and thrombosis.
+- CD55 (DAF) is a complement regulator lost in PNH.
+- GPIb is the platelet receptor for VWF.
+- The C5a receptor mediates anaphylatoxin effects.
+- CD20 is the B-cell target of rituximab.
+
+@W 7e17986894
+E: Plasma exchange removes rituximab, so it is given after an exchange with ideally no exchange in the next 48 hours or so.
+- Given just before an exchange, it is removed.
+- Waiting 4 weeks delays effective therapy.
+- Rituximab is not mixed into replacement plasma.
+- It is given as a course, not once with the first exchange.
+
+@W 56104fe5cb
+E: Paediatric essential thrombocythaemia is less often JAK2-positive and relatively more often MPL- or CALR-positive or triple-negative; reactive thrombocytosis is far more common.
+- BCR-ABL1 defines CML, which must be excluded.
+- KIT D816V is the mutation of systemic mastocytosis.
+- PDGFRA rearrangements cause myeloid neoplasms with eosinophilia.
+- FIP1L1–PDGFRA causes chronic eosinophilic leukaemia, which responds to imatinib.
+
+@W ba5046b242
+E: Glanzmann thrombasthenia (absent GPIIb/IIIa) shows no aggregation with ADP, thrombin, adrenaline or collagen, while ristocetin agglutination is normal.
+- Absent ristocetin agglutination alone is Bernard–Soulier syndrome or VWD.
+- An absent second wave alone is a storage-pool or release defect.
+- An absent arachidonic acid response alone is aspirin or a COX defect.
+- Aggregation is markedly abnormal.
+
+@W f0b786cbdf
+E: DDAVP raises VWF and FVIII but cannot replace the missing GPIIb/IIIa receptor in Glanzmann thrombasthenia.
+- Platelet transfusion supplies normal receptors.
+- Tranexamic acid helps mucosal bleeding.
+- rFVIIa is licensed for Glanzmann with refractoriness.
+- Hormonal therapy controls menorrhagia.
+
+@W aa0a0cf5ff
+E: Hermansky–Pudlak syndrome combines oculocutaneous albinism, nystagmus and a dense-granule defect; some types bring pulmonary fibrosis or colitis.
+- Gray platelet syndrome lacks α-granules, without albinism.
+- Bernard–Soulier syndrome lacks GPIb-IX-V, without albinism.
+- Wiskott–Aldrich syndrome has small platelets and eczema.
+- Quebec platelet disorder has excess urokinase and delayed bleeding.
+
+@W 0e955591a6
+E: Thrombocytosis in children is nearly always reactive (infection, inflammation, iron deficiency, asplenia) and transient.
+- Essential thrombocythaemia is very rare in children.
+- CML is rare and brings leukocytosis.
+- Familial MPL mutations are rare.
+- Polycythaemia vera is very rare in children.
+
+@W 8d5918013d
+E: JAK2 V617F is the commonest driver of essential thrombocythaemia, followed by CALR and MPL; children have more triple-negative cases.
+- BCR-ABL1 defines CML.
+- FLT3-ITD is an adverse AML mutation.
+- NPM1 is a favourable AML mutation.
+- KIT D816V drives systemic mastocytosis.
+
+@W df428a17c5
+E: Very high platelet counts adsorb large VWF multimers, causing acquired VWD; ristocetin cofactor activity is checked before giving aspirin.
+- The platelet count is high, not low.
+- Vitamin K deficiency prolongs PT and is unrelated.
+- DIC is not a usual feature.
+- High fibrinogen does not cause bleeding.
+
+@W 0f6271a0c6
+E: Patients lacking a glycoprotein can make isoantibodies against it after transfusion, causing refractoriness; HLA-matched, leukodepleted single-donor platelets reduce the risk.
+- NAIT affects the fetus of a sensitised mother.
+- Thrombosis is not a specific risk here.
+- Hyperkalaemia is a risk of red cell transfusion.
+- Haemolysis of the patient's red cells is not a specific risk.

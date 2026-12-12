@@ -14,54 +14,54 @@ Q: What absolute monocyte count defines monocytosis by WHO criteria?
 - Above 5000/µL
 - Above 10% regardless of count
 - Above 200/µL
-E: Use absolute counts, not percentages.
-W: 300 is normal.
-W: 5000 is too high.
-W: Percentage alone is not used.
-W: 200 is normal.
+E: WHO defines monocytosis as an absolute monocyte count above 1000/µL; absolute counts are used, not percentages.
+W: 300/µL is normal.
+W: 5000/µL is well above the threshold.
+W: A percentage alone can mislead when the total WBC is abnormal.
+W: 200/µL is normal or low.
 Q: Which disorder combines monocytopenia, B and NK lymphopenia, mycobacterial infections and MDS risk?
 * GATA2 haploinsufficiency
 - Chronic granulomatous disease
 - Shwachman–Diamond syndrome
 - Wiskott–Aldrich syndrome
 - LAD-1
-E: It was first described as MonoMAC syndrome.
-W: CGD has normal monocytes.
-W: SDS has pancreatic disease.
-W: WAS has small platelets.
-W: LAD-1 has neutrophilia.
+E: GATA2 haploinsufficiency (first called MonoMAC) combines monocytopenia, B and NK lymphopenia, mycobacterial infections and MDS risk.
+W: CGD causes catalase-positive infections with normal blood counts.
+W: Shwachman–Diamond syndrome combines neutropenia with pancreatic insufficiency.
+W: Wiskott–Aldrich syndrome combines eczema, small platelets and immunodeficiency.
+W: LAD-1 causes neutrophilia and delayed cord separation.
 Q: Which cytogenetic change is common when GATA2 deficiency evolves to MDS?
 * Monosomy 7 and/or trisomy 8
 - t(8;21)
 - Deletion 5q only
 - t(15;17)
 - Hyperdiploidy
-E: Hypocellular, fibrotic marrows are typical.
-W: t(8;21) is de novo AML.
-W: 5q alone is adult MDS.
-W: t(15;17) is APL.
-W: Hyperdiploidy is ALL.
+E: When GATA2 deficiency evolves to MDS, monosomy 7 and/or trisomy 8 are common, with hypocellular, fibrotic marrows.
+W: t(8;21) is a favourable de novo AML lesion.
+W: Isolated del(5q) is typical of adult MDS.
+W: t(15;17) defines acute promyelocytic leukaemia.
+W: Hyperdiploidy is a favourable ALL lesion.
 Q: Which prophylaxis is recommended in GATA2 deficiency?
 * Azithromycin against non-tuberculous mycobacteria
 - Penicillin V only
 - Fluconazole only
 - IVIG for all
 - None
-E: HSCT remains the only cure.
-W: Penicillin alone is inadequate.
-W: Fluconazole alone is inadequate.
-W: IVIG is not for all.
-W: Prophylaxis is needed.
+E: Azithromycin prophylaxis against non-tuberculous mycobacteria is recommended in GATA2 deficiency; HSCT is the only cure.
+W: Penicillin is prophylaxis for asplenia and SCD.
+W: Fluconazole covers Candida, not mycobacteria.
+W: IVIG is for antibody deficiencies and is not given to all.
+W: Prophylaxis is needed because mycobacterial infections are common.
 Q: How does autoimmune neutropenia of infancy usually behave?
 * Benign course with spontaneous resolution over months to a few years
 - Progression to AML
 - Fatal sepsis in most
 - Lifelong G-CSF dependence
 - Requires HSCT
-E: Neutrophil production rises appropriately during infection.
+E: Autoimmune neutropenia of infancy is benign and resolves by itself over months to a few years; neutrophils still rise during infection.
 W: It does not progress to AML.
-W: Sepsis is rare.
-W: G-CSF is not lifelong.
+W: Serious infection is rare.
+W: G-CSF, if used, is short-term.
 W: HSCT is not needed.
 Q: Which region must be included when sequencing GATA2?
 * The intron 5 enhancer
@@ -69,22 +69,22 @@ Q: Which region must be included when sequencing GATA2?
 - The 3′ untranslated region only
 - Mitochondrial DNA
 - The promoter of ELANE
-E: Enhancer mutations cause haploinsufficiency despite normal coding sequence.
-W: Exon 1 alone misses enhancer mutations.
-W: 3'UTR alone is insufficient.
-W: mtDNA is irrelevant.
-W: ELANE is a different gene.
+E: GATA2 testing must include the intron 5 enhancer, because mutations there cause haploinsufficiency with a normal coding sequence.
+W: Exon 1 alone misses enhancer and coding mutations.
+W: The 3′ UTR alone is not enough.
+W: Mitochondrial DNA is not relevant.
+W: ELANE is a different gene, mutated in congenital and cyclic neutropenia.
 Q: Which cells can be misclassified as monocytes by automated counters?
 * Hairy cells, Sézary cells and hypogranular blasts
 - Spherocytes
 - Target cells
 - Neutrophils with toxic granulation only
 - Platelets
-E: Smear review prevents missing a malignancy.
+E: Automated counters can call hairy cells, Sézary cells and hypogranular blasts monocytes, so smear review is needed.
 W: Spherocytes are red cells.
 W: Target cells are red cells.
-W: Toxic granulation does not cause misclassification.
-W: Platelets are not misclassified as monocytes.
+W: Toxic granulation does not lead to misclassification as monocytes.
+W: Platelets are not counted as monocytes; clumps can be counted as white cells.
 
 
 Q: Which blood-count abnormality is most frequent in GATA2 deficiency?
@@ -93,22 +93,22 @@ Q: Which blood-count abnormality is most frequent in GATA2 deficiency?
 - Thrombocytosis (~70%)
 - Eosinophilia (~60%)
 - Monocytosis
-E: The figures are B lymphopenia ~86%, NK lymphopenia ~82%, monocytopenia ~78% and neutropenia ~47%.
-W: Neutropenia is less frequent.
+E: B lymphopenia is the commonest count abnormality in GATA2 deficiency (about 86%), followed by NK lymphopenia (82%), monocytopenia (78%) and neutropenia (47%).
+W: Neutropenia occurs in about half, not 90%.
 W: Thrombocytosis is not typical.
 W: Eosinophilia is not typical.
-W: Monocytopenia, not monocytosis.
+W: Monocytes are low, not high.
 Q: Which preventive measure does Lanzkowsky recommend in GATA2 deficiency?
 * Early HPV vaccination
 - Lifelong G-CSF
 - Splenectomy
 - Annual bronchoscopy
-- Prophylactic splenectomy
-E: GATA2 patients get severe HPV disease and dysplasia, so early HPV and varicella vaccination, hearing screening and compression for lymphoedema are advised.
+- Lifelong penicillin prophylaxis
+E: GATA2 patients get severe HPV disease and dysplasia, so early HPV and varicella vaccination, hearing screening and lymphoedema care are advised.
 W: G-CSF is not standard.
 W: Splenectomy is not indicated.
 W: Bronchoscopy is not routine.
-W: Splenectomy is not indicated.
+W: Penicillin prophylaxis is for asplenia; GATA2 deficiency calls for azithromycin.
 
 @T hm-eos-baso | White cell disorders | Eosinophilia, hypereosinophilic syndromes and basophilia | easy | Lanzkowsky 7e, Ch 11
 R: Blood eosinophilia is an AEC over 500/µL (mild 500–1500, moderate 1500–5000, severe over 5000). Hypereosinophilia is AEC over 1500/µL on two occasions at least a month apart, or tissue eosinophilia; hypereosinophilic syndrome adds eosinophil-mediated organ damage. Most pediatric eosinophilia is secondary — helminths (Toxocara in young children, Strongyloides), allergy, drugs (DRESS), immunodeficiency (hyper-IgE, DOCK8, WAS, IPEX, Omenn) and malignancy (Hodgkin, T-cell lymphoma, ALL with t(5;14)). Myeloid neoplasms with PDGFRA (FIP1L1–PDGFRA), PDGFRB, FGFR1 or PCM1–JAK2 rearrangements cause clonal HES; PDGFRA/B forms respond dramatically to imatinib. Basophilia over 1000/µL persisting should prompt evaluation for CML.
@@ -130,121 +130,121 @@ Q: What defines hypereosinophilia?
 - AEC over 300/µL
 - Eosinophils over 5% once
 - AEC over 100,000/µL only
-E: HES additionally requires eosinophil-related organ damage.
-W: 500 once is eosinophilia, not hypereosinophilia.
-W: 300 is normal.
-W: 5% once is insufficient.
-W: 100,000 is not the threshold.
+E: Hypereosinophilia is an AEC over 1500/µL on two occasions at least 1 month apart, or tissue eosinophilia; HES also needs eosinophil-related organ damage.
+W: An AEC over 500/µL once is eosinophilia.
+W: 300/µL is normal.
+W: 5% once is not enough.
+W: 100,000/µL is not the threshold.
 Q: Which fusion defines an imatinib-responsive myeloid neoplasm with eosinophilia?
 * FIP1L1–PDGFRA
 - BCR–ABL1 only
 - FGFR1 fusions
 - ETV6–RUNX1
 - PML–RARA
-E: PDGFRB rearrangements also respond; FGFR1 neoplasms do not.
-W: BCR-ABL1 is CML.
-W: FGFR1 fusions are not imatinib-responsive.
-W: ETV6–RUNX1 is ALL.
-W: PML–RARA is APL.
+E: FIP1L1–PDGFRA defines an imatinib-responsive myeloid neoplasm with eosinophilia; PDGFRB rearrangements also respond, FGFR1 neoplasms do not.
+W: BCR–ABL1 defines CML.
+W: FGFR1 neoplasms do not respond to imatinib.
+W: ETV6–RUNX1 is a favourable B-ALL lesion.
+W: PML–RARA defines APL.
 Q: Why are steroids given before imatinib in HES with cardiac involvement?
 * To prevent imatinib-induced myocardial necrosis from eosinophil degranulation
 - To prevent tumour lysis
 - To enhance imatinib absorption
 - To prevent hypertension
 - To prevent anaphylaxis to imatinib
-E: Rapid eosinophil death can release cardiotoxic granule proteins.
-W: TLS is not the reason.
-W: Absorption is not the reason.
-W: Hypertension is not the reason.
-W: Anaphylaxis is not the reason.
+E: In HES with cardiac involvement, steroids are given before imatinib because rapid eosinophil death can release cardiotoxic granule proteins and cause myocardial necrosis.
+W: Tumour lysis is not the concern.
+W: Steroids do not change imatinib absorption.
+W: Hypertension is not the concern.
+W: Imatinib anaphylaxis is not the concern.
 Q: Which parasite must be excluded before giving steroids for eosinophilia?
 * Strongyloides stercoralis
 - Giardia lamblia
 - Enterobius vermicularis
 - Plasmodium falciparum
 - Toxoplasma gondii
-E: Steroids can trigger fatal hyperinfection syndrome.
-W: Giardia does not hyperinfect.
-W: Enterobius does not hyperinfect.
-W: Plasmodium does not cause eosinophilia.
-W: Toxoplasma is not the concern.
+E: Strongyloides must be excluded before steroids for eosinophilia, because steroids can trigger fatal hyperinfection.
+W: Giardia causes diarrhoea and malabsorption without eosinophilia or hyperinfection.
+W: Enterobius causes perianal itch and little eosinophilia.
+W: Plasmodium falciparum is a protozoan and does not cause eosinophilia.
+W: Toxoplasma is a protozoan and not a steroid hyperinfection risk.
 Q: Which biological agent is approved as steroid-sparing therapy in HES?
 * Mepolizumab (anti-IL-5)
 - Rituximab
 - Tocilizumab
 - Infliximab
 - Eculizumab
-E: IL-5 is the key eosinophil growth factor.
-W: Rituximab is anti-CD20.
-W: Tocilizumab is anti-IL-6R.
-W: Infliximab is anti-TNF.
-W: Eculizumab is anti-C5.
+E: Mepolizumab, an anti-IL-5 antibody, is approved as steroid-sparing therapy in HES.
+W: Rituximab depletes CD20-positive B cells.
+W: Tocilizumab blocks the IL-6 receptor.
+W: Infliximab blocks TNF.
+W: Eculizumab blocks C5 and treats PNH and aHUS.
 Q: Which T-cell phenotype characterises lymphocytic-variant HES?
 * CD3-negative CD4-positive T cells producing IL-5
 - CD8-positive cytotoxic T cells
 - CD19-positive B cells
 - CD56-positive NK cells
 - CD3+CD4−CD8− only with NK markers
-E: Clonal TCR rearrangement is often found; lymphoma may develop.
-W: CD8 cells are not the clone.
-W: B cells are not.
-W: NK cells are not.
-W: DNTs are ALPS.
+E: Lymphocytic-variant HES is driven by IL-5 from aberrant CD3-negative CD4-positive T cells, often clonal, and lymphoma may develop.
+W: Clonal CD8 cytotoxic T cells are seen in T-LGL leukaemia.
+W: B cells are not the source.
+W: NK cells are not the source.
+W: Double-negative T cells are seen in ALPS.
 Q: Which helminth is a common cause of eosinophilia in young children with pica?
 * Toxocara
 - Schistosoma
 - Onchocerca
 - Taenia solium only
 - Trichuris only
-E: Visceral larva migrans causes hepatomegaly and eosinophilia.
-W: Schistosoma is not pica-linked.
-W: Onchocerca is not pica-linked.
-W: T. solium is not the classic answer.
-W: Trichuris is less typical.
+E: Toxocara, picked up by pica from soil contaminated by dog or cat faeces, causes visceral larva migrans with hepatomegaly and eosinophilia.
+W: Schistosoma is acquired from freshwater contact.
+W: Onchocerca is spread by blackfly bites and causes river blindness.
+W: Taenia solium tapeworm comes from undercooked pork.
+W: Trichuris is soil-transmitted but causes colitis with mild eosinophilia, not larva migrans.
 Q: Which clinical cardiac complication is the most feared in HES?
 * Eosinophilic myocarditis with endomyocardial fibrosis and thrombi
 - Aortic dissection
 - Coarctation
 - Mitral valve prolapse only
 - Bradyarrhythmia alone
-E: Troponin, ECG, echocardiography and cardiac MRI screen for it.
-W: Dissection is not typical.
-W: Coarctation is congenital.
-W: MVP is not typical.
-W: Bradyarrhythmia alone is not typical.
+E: The most feared HES complication is eosinophilic myocarditis with endomyocardial fibrosis and thrombi, screened with troponin, ECG, echo and cardiac MRI.
+W: Aortic dissection is linked to Marfan syndrome.
+W: Coarctation is a congenital lesion.
+W: Mitral valve prolapse alone is not typical.
+W: Isolated bradyarrhythmia is not typical.
 Q: Which finding should raise concern for CML in a child?
 * Persistent basophilia above 1000/µL with leukocytosis
 - Basophils of 50/µL
 - Eosinopenia
 - Lymphocytosis with atypical cells
 - Monocytopenia
-E: Basophilia is a classic feature of CML and other MPNs.
-W: 50/µL is normal.
-W: Eosinopenia is not linked.
-W: Atypical lymphocytes suggest EBV.
-W: Monocytopenia is not linked.
+E: Persistent basophilia above 1000/µL with leukocytosis should raise concern for CML or another MPN.
+W: 50/µL basophils is normal.
+W: Eosinopenia is seen with steroids and acute stress.
+W: Atypical lymphocytes suggest EBV infection.
+W: Monocytopenia is seen in hairy cell leukaemia and GATA2 deficiency.
 Q: Which drug reaction combines eosinophilia, rash, fever and organ involvement?
 * DRESS
 - Stevens–Johnson syndrome without eosinophilia
 - Serum sickness
 - Red man syndrome
 - Fixed drug eruption
-E: Carbamazepine, allopurinol, vancomycin and sulfonamides are common triggers.
-W: SJS lacks eosinophilia classically.
-W: Serum sickness lacks organ eosinophilia.
-W: Red man is vancomycin infusion reaction.
-W: FDE is localised.
+E: DRESS combines eosinophilia, rash, fever and organ involvement; carbamazepine, allopurinol, vancomycin and sulfonamides are common triggers.
+W: SJS causes mucosal blistering and skin detachment, classically without eosinophilia.
+W: Serum sickness is an immune-complex reaction with fever, rash and arthralgia.
+W: Red man syndrome is flushing from fast vancomycin infusion.
+W: A fixed drug eruption recurs at the same skin site.
 Q: What proportion of pediatric HES is idiopathic?
 * About half
 - Under 5%
 - 100%
 - About 90%
 - None
-E: Myeloproliferative HES is about 8% in children.
-W: 5% underestimates.
-W: Not all.
-W: 90% overestimates.
-W: Many are idiopathic.
+E: About half of pediatric HES is idiopathic; myeloproliferative HES accounts for about 8%.
+W: Under 5% underestimates it.
+W: Not all cases are idiopathic.
+W: About 90% overestimates it.
+W: Many cases are idiopathic.
 
 
 Q: Which cytokine mainly drives eosinophil release from the marrow?
@@ -253,32 +253,32 @@ Q: Which cytokine mainly drives eosinophil release from the marrow?
 - IL-4
 - G-CSF
 - IL-2
-E: IL-5 drives eosinophil production and marrow egress, and eotaxins recruit them into tissue. Anti-IL-5 depletion is well tolerated.
-W: IL-3 is less specific.
-W: IL-4 is Th2 but not the main driver.
-W: G-CSF drives neutrophils.
-W: IL-2 drives T cells.
+E: IL-5 drives eosinophil production and release from the marrow; eotaxins recruit them into tissue.
+W: IL-3 supports several lineages and is less specific.
+W: IL-4 drives Th2 responses and IgE class switching.
+W: G-CSF drives neutrophil production.
+W: IL-2 drives T-cell growth.
 Q: Lymphocytic HES carries a T-cell clone with which immunophenotype, and what can it progress to?
 * CD3−CD4+ (often CD5 bright, CD7 loss); can progress to angioimmunoblastic T-cell lymphoma
 - CD3+CD8+; progresses to T-LGL leukaemia
 - CD3+CD4−CD8−; progresses to ALPS
 - CD19+CD5+; progresses to CLL
 - CD3+CD4+CD8+; progresses to Sézary syndrome
-E: L-HES is driven by IL-5 from an aberrant T-cell clone. It is usually indolent but can transform to angioimmunoblastic T-cell lymphoma.
-W: CD8 clones are T-LGL.
-W: DNTs are ALPS.
-W: CD5+ B cells are CLL.
-W: CD4+CD8+ are not typical.
+E: Lymphocytic HES carries a CD3−CD4+ clone (often CD5 bright with CD7 loss), usually indolent but able to progress to angioimmunoblastic T-cell lymphoma.
+W: Clonal CD3+CD8+ cells define T-LGL leukaemia.
+W: CD3+CD4−CD8− double-negative cells define ALPS.
+W: CD19+CD5+ B cells define CLL.
+W: Sézary cells are CD4-positive with CD7 or CD26 loss, not CD4+CD8+.
 Q: What is the approximate lifespan of a circulating basophil?
 * 2–3 days
 - 6–8 hours
 - 2–3 weeks
 - 120 days
 - About 24 hours
-E: Basophils survive about 2–3 days. The C/EBPα versus GATA2 balance decides basophil versus mast-cell fate.
-W: 6–8 hours is neutrophil circulation.
+E: Circulating basophils survive about 2–3 days; the balance of C/EBPα and GATA2 decides basophil or mast-cell fate.
+W: 6–8 hours is the neutrophil's time in circulation.
 W: 2–3 weeks is too long.
-W: 120 days is red cells.
+W: 120 days is the red cell lifespan.
 W: 24 hours is too short.
 
 @T hm-lymph | White cell disorders | Lymphocytosis, lymphopenia, SCID and newborn TREC screening | easy | Lanzkowsky 7e, Ch 11
@@ -300,121 +300,121 @@ Q: What does a low TREC on newborn screening indicate?
 - Neutropenia
 - Complement deficiency
 - Normal finding in all preterm infants
-E: Maternal T cells or oligoclonal expansion cannot raise TRECs.
-W: B-cell deficiency uses KRECs.
+E: A low TREC means poor thymic output of naïve T cells, as in SCID; maternal T cells or oligoclonal expansion cannot raise TRECs.
+W: B-cell deficiency is screened with KRECs.
 W: Neutropenia is not detected.
-W: Complement is not detected.
-W: Not normal in all preterms.
+W: Complement deficiency is not detected.
+W: Preterm infants can have low TRECs, but not all, and it still needs follow-up.
 Q: Which SCID is not detected by TREC screening?
 * ZAP70 deficiency
 - IL2RG deficiency
 - RAG1 deficiency
 - ADA deficiency (classic)
 - Artemis deficiency
-E: ZAP70, MHC class II deficiency and NEMO may produce normal TRECs.
-W: IL2RG is detected.
-W: RAG1 is detected.
-W: ADA is detected.
-W: Artemis is detected.
+E: ZAP70 deficiency, MHC class II deficiency and NEMO can give normal TRECs, so newborn screening misses them.
+W: IL2RG SCID has absent T cells and low TRECs.
+W: RAG1 SCID has low TRECs.
+W: Classic ADA deficiency has low TRECs.
+W: Artemis SCID has low TRECs.
 Q: What T-cell count defines typical SCID?
 * CD3 below 300/µL or absent naïve T cells
 - CD3 below 1500/µL
 - CD4 below 500/µL only
 - CD8 below 1000/µL
 - Normal CD3 with absent B cells
-E: A pathogenic variant or very low ADA activity completes the diagnosis.
-W: 1500 is too high.
-W: CD4 alone is not the definition.
-W: CD8 alone is not the definition.
-W: Absent B cells is XLA.
+E: Typical SCID is CD3 below 300/µL or absent naïve T cells; a pathogenic variant or very low ADA activity completes the diagnosis.
+W: 1500/µL is the range of leaky SCID or other T-cell lymphopenia.
+W: A low CD4 count alone is not the definition.
+W: A low CD8 count alone is seen in ZAP70 deficiency.
+W: Normal T cells with absent B cells is XLA.
 Q: Which is the commonest form of SCID?
 * X-linked common γ-chain (IL2RG) deficiency
 - ADA deficiency
 - RAG1 deficiency
 - IL7R deficiency
 - Artemis deficiency
-E: It produces a T−B+NK− phenotype.
-W: ADA is less common.
-W: RAG1 is less common.
-W: IL7R is less common.
-W: Artemis is less common.
+E: X-linked IL2RG (common γ-chain) deficiency is the commonest SCID, with a T−B+NK− phenotype.
+W: ADA deficiency is T−B−NK− and less common.
+W: RAG1 deficiency is T−B−NK+ and less common.
+W: IL7R deficiency is T−B+NK+ and less common.
+W: Artemis deficiency is T−B−NK+, radiosensitive and less common.
 Q: Which SCID types are radiosensitive?
 * Artemis (DCLRE1C) and other DNA-repair SCIDs
 - IL2RG SCID
 - IL7R SCID
 - JAK3 SCID
 - ZAP70 deficiency
-E: Conditioning must avoid radiation and limit alkylators.
-W: IL2RG is not radiosensitive.
-W: IL7R is not.
-W: JAK3 is not.
-W: ZAP70 is not.
+E: Artemis (DCLRE1C) and other DNA-repair SCIDs are radiosensitive, so conditioning avoids radiation and limits alkylators.
+W: IL2RG SCID is a cytokine signalling defect, not radiosensitive.
+W: IL7R SCID is not radiosensitive.
+W: JAK3 SCID is not radiosensitive.
+W: ZAP70 deficiency is a TCR signalling defect, not radiosensitive.
 Q: Which feature defines Omenn syndrome?
 * Oligoclonal autoreactive T cells with erythroderma, lymphadenopathy and eosinophilia
 - Absent T cells and no rash
 - B-cell lymphocytosis
 - Isolated neutropenia
 - Polycythaemia
-E: Hypomorphic RAG mutations are a classic cause.
-W: Absent T cells is classic SCID.
-W: B lymphocytosis is not Omenn.
-W: Neutropenia is not Omenn.
-W: Polycythaemia is not Omenn.
+E: Omenn syndrome has oligoclonal autoreactive T cells with erythroderma, lymphadenopathy and eosinophilia; hypomorphic RAG mutations are a classic cause.
+W: Absent T cells without rash is classic SCID.
+W: B-cell lymphocytosis is seen in BENTA.
+W: Isolated neutropenia is not a feature.
+W: Polycythaemia is not a feature.
 Q: Which precaution is essential for a low-TREC infant awaiting diagnosis?
 * Avoid live vaccines and give only irradiated, CMV-safe blood
 - Give BCG at birth
 - Give rotavirus vaccine
 - Transfuse non-irradiated fresh blood
 - Continue breastfeeding from a CMV-positive mother
-E: Transfusion-associated GVHD and vaccine-strain infections can be fatal.
-W: BCG is live and dangerous.
-W: Rotavirus is live.
-W: Non-irradiated blood risks TA-GVHD.
-W: CMV-positive breast milk risks CMV.
+E: A low-TREC infant must avoid live vaccines and receive only irradiated, CMV-safe blood, because vaccine-strain infection and transfusion GVHD can be fatal.
+W: BCG is a live vaccine that can disseminate.
+W: Rotavirus vaccine is live.
+W: Non-irradiated blood risks transfusion-associated GVHD.
+W: Breast milk from a CMV-positive mother can transmit CMV.
 Q: Which gene is mutated in X-linked agammaglobulinaemia?
 * BTK
 - CD40L
 - AICDA
 - IL2RG
 - WAS
-E: XLA accounts for about 85% of congenital agammaglobulinaemia.
-W: CD40L is hyper-IgM.
-W: AICDA is AR hyper-IgM.
-W: IL2RG is SCID.
-W: WAS is WAS.
+E: X-linked agammaglobulinaemia is caused by BTK mutations and accounts for about 85% of congenital agammaglobulinaemia.
+W: CD40L mutations cause X-linked hyper-IgM.
+W: AICDA mutations cause recessive hyper-IgM.
+W: IL2RG mutations cause X-linked SCID.
+W: WAS mutations cause Wiskott–Aldrich syndrome.
 Q: Which infection explains lymphocytosis with small cleaved lymphocytes in an infant with paroxysmal cough?
 * Bordetella pertussis
 - EBV
 - CMV
 - Toxoplasma
 - Adenovirus
-E: Pertussis toxin blocks lymphocyte migration into lymphoid tissue.
-W: EBV gives atypical lymphocytes.
-W: CMV gives atypical lymphocytes.
-W: Toxoplasma gives atypical lymphocytes.
-W: Adenovirus is not classic.
+E: Pertussis toxin blocks lymphocyte migration into lymphoid tissue, giving lymphocytosis with small cleaved lymphocytes in an infant with paroxysmal cough.
+W: EBV causes atypical reactive lymphocytes.
+W: CMV causes atypical reactive lymphocytes.
+W: Toxoplasma causes atypical reactive lymphocytes.
+W: Adenovirus does not cause this picture.
 Q: Which germline mutation causes congenital B-cell lymphocytosis (BENTA)?
 * CARD11 gain-of-function
 - BTK loss-of-function
 - FAS loss-of-function
 - STAT3 gain-of-function
 - PIK3CD gain-of-function only
-E: B-cell expansion coexists with T-cell anergy and poor vaccine responses.
-W: BTK loss is XLA.
-W: FAS loss is ALPS.
-W: STAT3 GOF is autoimmunity.
-W: PIK3CD GOF is APDS.
+E: Germline CARD11 gain-of-function causes BENTA, with B-cell expansion, T-cell anergy and poor vaccine responses.
+W: BTK loss causes XLA, with absent B cells.
+W: FAS loss causes ALPS.
+W: STAT3 gain-of-function causes early-onset autoimmunity and lymphoproliferation.
+W: PIK3CD gain-of-function causes APDS.
 Q: Which lymphocytes expand in EBV infectious mononucleosis?
 * CD8 T cells responding to infected B cells
 - Malignant B cells
 - NK cells only
 - CD4 T cells only
 - Plasma cells
-E: These are the atypical lymphocytes on the smear.
-W: B cells are infected, not malignant.
+E: In infectious mononucleosis, CD8 T cells expand in response to EBV-infected B cells and appear as atypical lymphocytes.
+W: The infected B cells are not malignant.
 W: NK cells are not the main expansion.
-W: CD4 cells are not the main expansion.
-W: Plasma cells are not.
+W: CD4 T cells are not the main expansion.
+W: Plasma cells are not the main expansion.
 
 Q: During thymic selection, what determines whether a double-positive thymocyte becomes CD4 or CD8?
 * The class of self-MHC it binds in the cortex: class II → CD4, class I → CD8
@@ -422,19 +422,19 @@ Q: During thymic selection, what determines whether a double-positive thymocyte 
 - Whether it expresses γδ or αβ TCR
 - Its affinity for Fas ligand
 - Expression of CD1a in the medulla
-E: Positive selection on cortical epithelial self-MHC sets the lineage. Negative selection in the medulla removes autoreactive cells.
-W: Cytokines are not the determinant.
-W: γδ vs αβ is a separate lineage.
-W: Fas ligand is not.
-W: CD1a is cortical, not the determinant.
+E: A double-positive thymocyte's fate depends on the self-MHC class it binds in the cortex: class II gives CD4, class I gives CD8.
+W: Medullary cytokines do not set the lineage.
+W: γδ against αβ TCR is a separate lineage choice.
+W: Fas ligand is not involved.
+W: CD1a marks cortical thymocytes and does not set the lineage.
 Q: Defective CD40–CD40L interaction between Tfh cells and B cells causes which disease?
 * Hyper-IgM syndrome
 - ALPS
 - IPEX
 - Familial HLH
 - Wiskott–Aldrich syndrome
-E: CD40L is needed for class switching, so its absence gives high IgM with low IgG and IgA. Fas defects cause ALPS, perforin defects HLH, and FOXP3 (Treg) defects IPEX.
-W: ALPS is FAS.
-W: IPEX is FOXP3.
-W: FHL is cytotoxicity.
-W: WAS is WASP.
+E: CD40L is needed for class switching, so defective CD40–CD40L interaction causes hyper-IgM syndrome with high IgM and low IgG and IgA.
+W: ALPS is caused by FAS pathway defects.
+W: IPEX is caused by FOXP3 (Treg) defects.
+W: Familial HLH is caused by cytotoxicity defects such as perforin.
+W: Wiskott–Aldrich syndrome is caused by WASP defects.
