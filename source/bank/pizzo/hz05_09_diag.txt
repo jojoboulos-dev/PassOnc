@@ -9,10 +9,10 @@ Q: Which immunophenotype defines blastic plasmacytoid dendritic cell neoplasm?
 - CD19+, CD10+, TdT+
 - CD30+, ALK+
 E: BPDCN is often cutaneous and can mimic AML. Tagraxofusp targets CD123.
-W: CD34/CD117/MPO is AML.
-W: CD3/CD7/CD1a is T-ALL.
-W: CD19/CD10/TdT is B-ALL.
-W: CD30/ALK is ALCL.
+W: CD34, CD117 and myeloperoxidase define acute myeloid leukaemia, which blastic plasmacytoid dendritic cell neoplasm can mimic clinically but not immunophenotypically.
+W: CD3, CD7 and CD1a define cortical T-ALL, with cytoplasmic CD3 as the lineage-defining marker.
+W: CD19, CD10 and TdT define common B-ALL, the commonest childhood leukaemia phenotype.
+W: CD30 with ALK defines anaplastic large cell lymphoma, usually with the NPM1-ALK fusion of t(2;5).
 Q: What fraction of TAM in Down syndrome progresses to acute megakaryoblastic leukaemia?
 * About 10%
 - About 90%
@@ -20,10 +20,10 @@ Q: What fraction of TAM in Down syndrome progresses to acute megakaryoblastic le
 - Under 0.1%
 - 100%
 E: Acquiring additional somatic mutations on top of GATA1s leads to ML-DS. Not every ML-DS is preceded by recognised TAM.
-W: 90% overestimates.
-W: 50% overestimates.
-W: 0.1% underestimates.
-W: Not all.
+W: About 90% greatly overstates it; most transient abnormal myelopoiesis resolves spontaneously within the first 3 months.
+W: About 50% also overstates it; if half progressed, every affected neonate would need close haematological follow-up for years rather than monitoring.
+W: Under 0.1% understates it; the risk is high enough to justify surveillance in every neonate with documented transient abnormal myelopoiesis.
+W: 100% is wrong; the majority never develop leukaemia, and not every case of myeloid leukaemia of Down syndrome follows recognised transient abnormal myelopoiesis.
 Q: How frequently is 19q13.42 (C19MC) amplification found in ETMR?
 * About 90–95% of primary tumours
 - About 10%
@@ -31,10 +31,10 @@ Q: How frequently is 19q13.42 (C19MC) amplification found in ETMR?
 - Never
 - Only at relapse
 E: FISH for C19MC amplification is diagnostic. LIN28A immunostaining is also useful.
-W: 10% underestimates.
-W: 50% underestimates.
-W: It is found.
-W: It is present at diagnosis.
+W: About 10% understates it badly; C19MC amplification is the defining lesion of embryonal tumour with multilayered rosettes.
+W: About 50% still understates it; the figure is 90 to 95%, which is why FISH for the locus is diagnostic.
+W: Never is wrong; the amplification is precisely what unified three previously separate entities into one.
+W: Only at relapse is incorrect; the amplification is present at diagnosis and is used to make the diagnosis.
 Q: Why is spleen size unreliable for staging lymphoma?
 * An involved spleen may be normal-sized, and splenomegaly may occur without involvement
 - The spleen is never involved in lymphoma
@@ -42,10 +42,10 @@ Q: Why is spleen size unreliable for staging lymphoma?
 - Splenic involvement is always nodular on ultrasound
 - PET does not detect the spleen
 E: FDG-PET uptake pattern is more reliable than size.
-W: The spleen can be involved.
-W: CT images the spleen.
-W: Involvement is not always nodular.
-W: PET detects the spleen.
+W: The spleen is never involved in lymphoma is plainly wrong; splenic involvement defines stage III disease in Ann Arbor terms.
+W: CT cannot image the spleen is untrue; CT images it well, but size alone does not indicate involvement.
+W: Involvement always being nodular on ultrasound is not the case; diffuse infiltration without focal lesions is common.
+W: PET not detecting the spleen is wrong; FDG uptake pattern in the spleen is in fact the more reliable indicator than size.
 Q: Which HLA class binds CD8 through a non-polymorphic region?
 * Class I (HLA-A, B, C)
 - Class II (HLA-DR, DP, DQ)
@@ -53,10 +53,10 @@ Q: Which HLA class binds CD8 through a non-polymorphic region?
 - HLA-E only
 - CD1d
 E: CD4 binds class II. This dictates which T-cell subset recognises each peptide–MHC complex.
-W: Class II binds CD4.
-W: Class III is complement.
-W: Not HLA-E only.
-W: CD1d presents lipids.
+W: Class II molecules, HLA-DR, DP and DQ, bind CD4 and present exogenous peptides from the endosomal pathway to helper T cells.
+W: Class III genes encode complement components and some cytokines; they are not peptide-presenting molecules at all.
+W: HLA-E is a non-classical class I molecule that presents leader peptides to NK cell receptors, not the general CD8 ligand.
+W: CD1d is a class I-like molecule that presents lipid antigens to natural killer T cells, not peptides to CD8 T cells.
 Q: Why does GVHD or mediastinal irradiation cause prolonged CD4 lymphopenia even in young patients?
 * It damages the thymus, depleting thymic reserve for new naïve T cells
 - It destroys bone marrow B cells
@@ -64,7 +64,7 @@ Q: Why does GVHD or mediastinal irradiation cause prolonged CD4 lymphopenia even
 - It increases CD4 apoptosis by Fas only
 - It converts CD4 cells to CD8 cells
 E: Thymic output, not peripheral expansion, regenerates a diverse naïve CD4 pool.
-W: Marrow B cells recover; the deficit here is in T cells.
-W: Anti-CD4 antibodies are not the mechanism.
-W: Fas-mediated apoptosis alone does not explain the prolonged deficit.
-W: CD4 cells do not convert to CD8 cells.
+W: Destroying marrow B cells does not explain it; B cells recover from marrow precursors, and the prolonged deficit here is specifically in naive CD4 T cells.
+W: Anti-CD4 antibodies are not the mechanism; the problem is a failure of production rather than peripheral destruction.
+W: Fas-mediated apoptosis alone does not account for a deficit lasting years; peripheral expansion could compensate if thymic output were intact.
+W: CD4 cells do not convert to CD8 cells; lineage is fixed during thymic selection and does not switch in the periphery.

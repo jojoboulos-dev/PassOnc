@@ -8,10 +8,10 @@ Q: Why is vincristine clearance often higher in African-American children?
 - TPMT activity is higher
 - They have lower albumin
 E: Caucasians mostly carry non-functional CYP3A5 alleles (*3), which leads to higher vincristine exposure and more neuropathy.
-W: CYP3A4 is present; the difference lies in CYP3A5 expression.
-W: P-glycoprotein deficiency would reduce, not increase, clearance.
-W: TPMT affects thiopurines, not vincristine.
-W: Albumin is not the determinant.
+W: Lacking CYP3A4 is not the difference; CYP3A4 is present in everyone and is the major hepatic drug-metabolising enzyme. The variation lies in whether CYP3A5 is expressed.
+W: P-glycoprotein deficiency would reduce drug efflux and raise exposure, the opposite of higher clearance; P-glycoprotein is the ABCB1 transporter that pumps drugs out of cells.
+W: TPMT activity governs thiopurine inactivation by S-methylation and has no effect on vincristine, which is cleared by CYP3A.
+W: Lower albumin would raise the free fraction of a bound drug rather than increase clearance, and albumin is not the determinant for vincristine.
 Q: What reaction does NUDT15 catalyse?
 * Conversion of TGTP to the inactive TGMP, preventing incorporation into DNA
 - Methylation of 6-MP to 6-MMP
@@ -19,10 +19,10 @@ Q: What reaction does NUDT15 catalyse?
 - Oxidation of 6-MP by xanthine oxidase
 - Glucuronidation of thioguanine
 E: Loss-of-function NUDT15 alleles (common in East Asian and Hispanic populations) raise active TGTP and cause myelosuppression.
-W: Methylation is TPMT.
-W: 6-MP to TIMP is HGPRT.
-W: Oxidation is xanthine oxidase.
-W: Glucuronidation is not it.
+W: Methylation of mercaptopurine to methylmercaptopurine is the TPMT reaction, which inactivates the drug by a different route and competes with activation.
+W: Conversion of mercaptopurine to thioinosine monophosphate is the HGPRT reaction, the first activating step that leads on to the thioguanine nucleotides.
+W: Oxidation of mercaptopurine is the xanthine oxidase reaction, which is why allopurinol raises mercaptopurine levels and forces a dose reduction.
+W: Glucuronidation is a UGT reaction, relevant to irinotecan's SN-38 metabolite and to bilirubin, not to thiopurine nucleotide handling.
 Q: Which enzyme mainly activates dacarbazine?
 * CYP1A2 (hepatic N-demethylation)
 - Aldehyde dehydrogenase
@@ -30,10 +30,10 @@ Q: Which enzyme mainly activates dacarbazine?
 - Thymidine phosphorylase
 - Glutathione S-transferase
 E: Temozolomide, by contrast, converts spontaneously to the same active metabolite, MTIC, without needing hepatic activation.
-W: Aldehyde dehydrogenase inactivates cyclophosphamide metabolites.
-W: Carboxylesterase activates irinotecan.
-W: Thymidine phosphorylase activates capecitabine.
-W: Glutathione S-transferase detoxifies rather than activates.
+W: Aldehyde dehydrogenase inactivates cyclophosphamide metabolites, and its high level in haematopoietic stem cells is why they survive cyclophosphamide conditioning.
+W: Carboxylesterase activates irinotecan by converting it to SN-38, a quite different prodrug reaction.
+W: Thymidine phosphorylase carries out the final activating step of capecitabine to 5-fluorouracil, preferentially within tumour tissue.
+W: Glutathione S-transferase conjugates and detoxifies electrophilic drug metabolites; it inactivates rather than activates.
 Q: After lumbar intrathecal methotrexate, how do lumbar and ventricular CSF levels compare?
 * Lumbar levels are higher than ventricular levels
 - Ventricular levels are higher
@@ -41,10 +41,10 @@ Q: After lumbar intrathecal methotrexate, how do lumbar and ventricular CSF leve
 - MTX never reaches the ventricles
 - Ventricular levels exceed plasma levels
 E: Intraventricular (Ommaya) dosing gives more uniform distribution. CSF obstruction delays MTX clearance and raises neurotoxicity.
-W: Ventricular levels are lower.
-W: They differ.
-W: MTX reaches the ventricles.
-W: Ventricular levels do not exceed plasma.
+W: Ventricular levels being higher reverses the gradient; drug given at the lumbar level mixes poorly upward against the flow of cerebrospinal fluid.
+W: Identical levels would make the route of administration irrelevant, whereas the uneven distribution is precisely why an Ommaya reservoir gives more uniform exposure.
+W: Methotrexate never reaching the ventricles is too absolute; it does reach them, but at lower concentration than at the lumbar site.
+W: Ventricular levels exceeding plasma levels after lumbar injection is wrong; the ventricular concentration is the lowest of the three compartments in this setting.
 @T hz-targeted-hsct-rt | Principles of therapy | Pizzo gap-fill: targeted pathways, HSCT indications and radiotherapy physics | hard | Pizzo ch. 12–14
 R: Pizzo second pass on targeted therapy, HSCT and radiotherapy. Apoptosis follows when BAX and BAK oligomerise and permeabilise the mitochondrial outer membrane (MOMP), releasing cytochrome C. Arsenic targets the PML moiety of PML–RARA, causing SUMOylation and proteasomal degradation, while ATRA targets RARA. Up to 90% of JMML carries a PTPN11, KRAS, NRAS, CBL or NF1 lesion, and MEK inhibition is under study (NCT03190915). Entrectinib is an ALK/ROS1 inhibitor developed for its NTRK cross-reactivity. The RACE for Children Act (FDARA 2017) requires pediatric studies of adult cancer drugs aimed at targets relevant to children. Hedgehog signalling runs from PTCH1 de-repression of SMO to GLI activation.
 N: Pizzo HSCT: infant KMT2A-r ALL — 29 of 44 transplanted in CR1, 3-year EFS 64%; relapse after autologous vs allogeneic HSCT 86% vs 23% (GVL); pre-HSCT MRD is the most important determinant in ALL; in relapsed AML before modern immunotherapy only ~30% of the 40% achieving CR survived HSCT; AAML03P1 showed MRD by flow predicted relapse in standard-risk patients; NPM1 and CEBPA mutations now favourable; plerixafor plus G-CSF for poor mobilisers; VZIG promptly after varicella exposure post-HSCT.
@@ -56,10 +56,10 @@ Q: How does arsenic trioxide act on PML–RARA?
 - It blocks DNA methyltransferase
 - It activates caspase-8 via Fas
 E: ATRA targets RARA, so the two agents degrade the fusion protein through different moieties, which explains their synergy.
-W: All-trans retinoic acid binds the RARA portion.
-W: FLT3 inhibition is a different mechanism.
-W: Hypomethylating agents block DNA methyltransferase.
-W: Fas-mediated caspase-8 activation is not the mechanism.
+W: Binding the RARA ligand-binding domain is what all-trans retinoic acid does, displacing co-repressors and releasing the differentiation block.
+W: FLT3 inhibition is the mechanism of midostaurin, gilteritinib and sorafenib, relevant in AML but not to the PML-RARA fusion.
+W: Blocking DNA methyltransferase is the mechanism of azacitidine and decitabine, the hypomethylating agents used in myelodysplasia.
+W: Activating caspase-8 through Fas is the death-receptor apoptotic pathway, the one defective in ALPS; it is not how arsenic works.
 Q: In the study comparing relapse after autologous versus allogeneic HSCT, what were the 5-year relapse probabilities?
 * 86% after autologous versus 23% after allogeneic, attributed to GVL
 - 23% versus 86%
@@ -67,10 +67,10 @@ Q: In the study comparing relapse after autologous versus allogeneic HSCT, what 
 - 10% versus 5%
 - 60% versus 60%
 E: The graft-versus-leukaemia effect is the main reason allogeneic HSCT is preferred in leukaemia.
-W: The figures are the wrong way round.
-W: The two arms were not equal.
-W: Both figures are far too low.
-W: The two arms differed markedly.
+W: 23% against 86% reverses the two arms; the higher relapse rate was after autologous transplantation, which lacks any graft-versus-leukaemia effect.
+W: Equal at 50% denies the difference that the comparison was designed to demonstrate.
+W: 10% against 5% is far below either observed figure and would imply relapse was a minor problem after transplant.
+W: 60% against 60% again denies a difference that was large and is the basis for preferring allogeneic transplantation in leukaemia.
 Q: What is the estimated risk of radiation myelopathy at 59 Gy to the spinal cord?
 * About 5% (versus about 0.03% at 45 Gy)
 - About 50%
@@ -78,10 +78,10 @@ Q: What is the estimated risk of radiation myelopathy at 59 Gy to the spinal cor
 - About 25%
 - Zero below 70 Gy
 E: Classical teaching put myelopathy at ≥50 Gy, but newer data refine the dose–risk relationship.
-W: 50% overestimates.
-W: 0.001% underestimates.
-W: 25% overestimates.
-W: Risk exists below 70 Gy.
+W: About 50% greatly overestimates the risk; a figure of that order would make spinal irradiation at these doses unusable.
+W: About 0.001% understates it by several orders; the risk at 45 Gy is about 0.03%, and rises steeply above that.
+W: About 25% overestimates it substantially and does not match the published dose-risk curves.
+W: Zero risk below 70 Gy is wrong; measurable risk begins well below that, which is why 45 to 50 Gy is treated as the practical cord tolerance.
 Q: What did the RACE for Children Act (FDARA 2017) change?
 * It requires pediatric investigation of new adult cancer drugs whose molecular targets are relevant to pediatric cancers
 - It banned off-label oncology drug use in children
@@ -89,10 +89,10 @@ Q: What did the RACE for Children Act (FDARA 2017) change?
 - It removed orphan drug exemptions for adults only
 - It mandated proton therapy coverage
 E: It closed the PREA orphan-drug loophole that let many adult cancer drugs avoid pediatric study.
-W: It did not ban off-label use.
-W: It did not fund all trials.
-W: That is not its change.
-W: It does not cover proton therapy.
+W: Banning off-label use is not what the Act did; off-label prescribing remains common and necessary in paediatric oncology.
+W: Funding all paediatric trials publicly was not part of it; the Act imposes a requirement on sponsors rather than providing money.
+W: Removing orphan drug exemptions for adults only misstates it; the point was to close the orphan exemption for paediatric study of adult cancer drugs.
+W: Mandating proton therapy coverage is a reimbursement matter and has nothing to do with drug development legislation.
 Q: When does focal radiation necrosis of the brain typically present?
 * 6–24 months after irradiation, within the high-dose volume
 - Within 2 weeks
@@ -100,7 +100,7 @@ Q: When does focal radiation necrosis of the brain typically present?
 - Only during treatment
 - At 3 months, in the low-dose volume
 E: It must be distinguished from progression using diffusion and perfusion MRI, MRS or PET.
-W: 2 weeks is acute reaction.
-W: Not only after 10 years.
-W: Not during treatment.
-W: It occurs in the high-dose volume.
+W: Within 2 weeks is the timing of the acute reaction, which is oedema and inflammation rather than necrosis and responds to steroids.
+W: After 10 years only is too late; that interval fits second malignancy and vasculopathy rather than focal necrosis.
+W: Only during treatment is wrong; focal necrosis is a late effect appearing months after radiotherapy has finished.
+W: At 3 months in the low-dose volume gets both the timing and the location wrong; necrosis arises in the high-dose volume.

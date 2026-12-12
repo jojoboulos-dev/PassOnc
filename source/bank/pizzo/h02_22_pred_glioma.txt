@@ -14,10 +14,10 @@ Q: Which childhood tumours have a hereditary basis in 50% or more of cases accor
 - Ewing sarcoma and osteosarcoma
 - Medulloblastoma and ependymoma
 E: Leukaemia and neuroblastoma fall in the 1–10% range.
-W: NB and ALL are rarely hereditary.
-W: HL and Burkitt are rarely hereditary.
-W: Ewing is rarely hereditary; osteosarcoma only sometimes.
-W: Medulloblastoma and ependymoma are mostly sporadic.
+W: Neuroblastoma and ALL are hereditary in only about 1 to 10% of cases; familial neuroblastoma is usually ALK or PHOX2B, and inherited ALL predisposition is rare.
+W: Hodgkin lymphoma and Burkitt lymphoma are rarely hereditary; both are driven by acquired events, Burkitt by MYC translocation, often with Epstein-Barr virus.
+W: Ewing sarcoma is almost never hereditary and has no established predisposition gene; osteosarcoma is hereditary only in a minority, through germline TP53 or RB1.
+W: Medulloblastoma and ependymoma are mostly sporadic; germline SUFU, PTCH1 or APC account for a minority of medulloblastoma, and ependymoma has almost no inherited component.
 Q: Twenty years after Wilms tumour, the rate of renal failure in Denys–Drash syndrome is approximately:
 * 62%
 - 5%
@@ -25,10 +25,10 @@ Q: Twenty years after Wilms tumour, the rate of renal failure in Denys–Drash s
 - 38%
 - 90%
 E: WAGR is 38%; WT1-mutant patients need long-term renal monitoring.
-W: 5% is the sporadic Wilms rate.
-W: 20% fits other syndromes.
-W: 38% underestimates DDS.
-W: 90% overestimates.
+W: 5% is nearer the renal failure rate after sporadic Wilms tumour treated with nephrectomy, where the remaining kidney is normal.
+W: 20% fits other Wilms-associated syndromes with milder renal involvement, not the diffuse mesangial sclerosis of Denys-Drash.
+W: 38% is the figure quoted for WAGR syndrome at 20 years, where the WT1 deletion causes less severe glomerulopathy than the dominant-negative missense mutations of Denys-Drash.
+W: 90% overestimates it; although renal failure is the rule rather than the exception, the 20-year figure is about 62%.
 Q: Parents of a child with bilateral retinoblastoma who have normal eye examinations still have a recurrence risk of about:
 * 6% because of germline mosaicism
 - 0%
@@ -36,10 +36,10 @@ Q: Parents of a child with bilateral retinoblastoma who have normal eye examinat
 - 25%
 - 1 in 17,000
 E: Siblings should undergo genetic evaluation and ophthalmologic surveillance from birth.
-W: Mosaicism means risk is not zero.
-W: 50% applies to germline carriers.
-W: 25% overestimates.
-W: 1 in 17,000 is the population incidence.
+W: 0% would be true only if a normal eye examination excluded germline disease, but mosaicism means the parent may carry the mutation in gonadal tissue without ocular disease.
+W: 50% is the recurrence risk for a known germline carrier, since retinoblastoma predisposition is autosomal dominant with high penetrance.
+W: 25% is the recurrence risk for an autosomal recessive condition and does not apply to retinoblastoma.
+W: 1 in 17,000 is roughly the population incidence of retinoblastoma, not the recurrence risk in this family.
 Q: Approximately what proportion of RB1 germline mutation carriers never develop retinoblastoma?
 * About 10%
 - About 50%
@@ -47,10 +47,10 @@ Q: Approximately what proportion of RB1 germline mutation carriers never develop
 - About 30%
 - None
 E: Incomplete penetrance, especially with missense or splice-site (low-penetrance) alleles.
-W: 50% overestimates non-penetrance.
-W: 1% underestimates.
-W: 30% overestimates (except low-penetrance alleles).
-W: Some carriers never develop RB.
+W: About 50% greatly overstates non-penetrance; if half of carriers never developed a tumour, bilateral disease would not be the reliable marker of germline mutation that it is.
+W: About 1% understates it; the quoted figure is about 10%, which matters for counselling apparently unaffected relatives.
+W: About 30% overstates the overall figure, though it approaches the behaviour of the low-penetrance missense and splice-site alleles.
+W: None is wrong; incomplete penetrance is well recognised and is the reason unaffected carriers can transmit the disease.
 Q: In BWS, screened children compared with unscreened children presenting with Wilms tumour:
 * Were far less likely to have advanced-stage disease (0/12 vs 25/59)
 - Had identical stage distribution
@@ -58,10 +58,10 @@ Q: In BWS, screened children compared with unscreened children presenting with W
 - Had worse survival
 - Had more anaplasia
 E: Surveillance enables earlier-stage detection.
-W: Stage distribution differed.
-W: Bilateral disease was not more common.
-W: Survival was not worse.
-W: Anaplasia was not more common.
+W: An identical stage distribution is the opposite of the finding; the whole point of surveillance is that it shifts detection to earlier stage.
+W: More bilateral disease was not observed; surveillance detects tumours earlier, it does not change their laterality.
+W: Worse survival was not found; earlier-stage detection means less intensive therapy and at least equivalent outcome.
+W: More anaplasia was not found; anaplasia is a biological property of the tumour and is not affected by when it is detected.
 Q: Which gene was found mutated in 3 of 35 familial Wilms tumour kindreds by exome sequencing?
 * CTR9
 - WT1
@@ -69,10 +69,10 @@ Q: Which gene was found mutated in 3 of 35 familial Wilms tumour kindreds by exo
 - PAX6
 - GPC3
 E: CTR9 is part of the RNA polymerase II–associated PAF1 complex.
-W: WT1 is a known gene, not this finding.
-W: TP53 is Li–Fraumeni.
-W: PAX6 is aniridia.
-W: GPC3 is Simpson–Golabi–Behmel.
+W: WT1 was already a known Wilms predisposition gene, identified in 1990 from WAGR deletions, so it was not the new exome finding.
+W: TP53 is the Li-Fraumeni gene; germline mutation gives adrenocortical carcinoma, choroid plexus carcinoma, sarcoma and early breast cancer rather than familial Wilms tumour.
+W: PAX6 lies next to WT1 at 11p13 and causes aniridia when deleted; it is not itself a Wilms predisposition gene.
+W: GPC3 causes Simpson-Golabi-Behmel syndrome, an X-linked overgrowth disorder that does carry Wilms risk, but it was already known and is not the exome finding described.
 Q: Constitutional point mutations causing Denys–Drash syndrome are generally located in:
 * WT1 exons 8 and 9 (zinc-finger region)
 - WT1 exon 1
@@ -80,10 +80,10 @@ Q: Constitutional point mutations causing Denys–Drash syndrome are generally l
 - IGF2
 - CDKN1C
 E: Missense mutations in the DNA-binding zinc fingers act in a dominant-negative fashion.
-W: Exon 1 mutations are not typical.
-W: PAX6 is aniridia.
-W: IGF2 is 11p15.
-W: CDKN1C is BWS.
+W: WT1 exon 1 mutations are not the typical Denys-Drash lesion; the syndrome depends on missense change within the DNA-binding zinc fingers.
+W: PAX6 mutation causes aniridia, which is why WAGR patients with a contiguous 11p13 deletion have both aniridia and Wilms risk.
+W: IGF2 lies at 11p15 and is the imprinted growth factor behind Beckwith-Wiedemann syndrome, a different mechanism and a different syndrome.
+W: CDKN1C is the maternally expressed cyclin-dependent kinase inhibitor at 11p15 whose mutation causes familial Beckwith-Wiedemann syndrome, with a comparatively low Wilms risk.
 
 @T h-glioma | Central nervous system tumors | Advanced glioma and ependymoma biology (Pizzo) | hard | Pizzo ch. 22A
 R: WHO 2016 integrated diagnoses: RELA-fusion ependymoma, H3 K27M-mutant diffuse midline glioma, IDH-mutant gliomas, SHH-activated/TP53-mutant MB. Infants: desmoplastic infantile ganglioglioma — massive cystic, malignant-appearing but favourable; choroid plexus papilloma presents with hydrocephalus; congenital tumours (<2 months) occupy >1/3 of intracranial volume in 75%. Pilocytic astrocytoma: MAPK activation in vast majority — BRAF tandem duplication at 7q34 (KIAA1549-BRAF), BRAF point mutations, NTRK2/NTRK3 and FGFR1/FGFR3 fusions; FGFR1 TKD duplication/hotspot in DNET. Selumetinib (MEK) active in BRAF-altered and NF1 LGG: toxicities rash, raised CPK, diarrhoea, no significant myelosuppression; 2-y PFS 96% in NF1 LGG (25 patients, 13 OPG); phase 3 trials vs chemo. NF1 OPG PFS better than non-NF1 (69% vs 45%). Weekly vinblastine delays RT. Ependymoma: 3 subgroups per compartment (one = subependymoma); PF-A (infants, balanced genome, H3K27me3 loss/EZHIP) vs PF-B (adolescents, chromosomal instability). GTR survival 66–75% vs 0–11% for less complete resection; spinal ependymoma best outcome.
@@ -101,10 +101,10 @@ Q: Which MEK inhibitor achieved a 2-year PFS of 96% in NF1-associated low-grade 
 - Vemurafenib
 - Binimetinib
 E: Toxicities include rash, raised CPK and diarrhoea, without significant myelosuppression.
-W: Trametinib was not the cited trial.
-W: Dabrafenib is BRAF.
-W: Vemurafenib is BRAF.
-W: Binimetinib is not the cited agent.
+W: Trametinib is an active MEK inhibitor in low-grade glioma and is used widely, but the 2-year progression-free survival of 96% in NF1-associated disease comes from the selumetinib trials.
+W: Dabrafenib is a BRAF inhibitor, used for BRAF V600E tumours; it is not a MEK inhibitor and is ineffective, even harmful, in KIAA1549-BRAF fusion tumours.
+W: Vemurafenib is likewise a BRAF inhibitor for V600E disease, with the same caution about paradoxical activation in fusion-positive tumours.
+W: Binimetinib is a MEK inhibitor used mainly in melanoma and is not the agent in the cited paediatric low-grade glioma trial.
 Q: The KIAA1549-BRAF fusion in pilocytic astrocytoma results from:
 * A tandem duplication at 7q34
 - A reciprocal t(7;19) translocation
@@ -112,10 +112,10 @@ Q: The KIAA1549-BRAF fusion in pilocytic astrocytoma results from:
 - Point mutation V600E
 - Chromothripsis of chromosome 1
 E: The duplication fuses KIAA1549 to the BRAF kinase domain, causing constitutive MAPK activation.
-W: It is not a reciprocal translocation.
-W: It is not amplification.
-W: V600E is a different alteration.
-W: Chromothripsis is not the mechanism.
+W: A reciprocal t(7;19) translocation is not the mechanism; the lesion is intrachromosomal, a tandem duplication within 7q34.
+W: BRAF amplification on 17q is wrong on both counts, since BRAF lies on chromosome 7 and the lesion is duplication producing a fusion, not amplification.
+W: The V600E point mutation is the alternative BRAF lesion in paediatric low-grade glioma; the two are mutually exclusive, and V600E behaves differently, particularly with CDKN2A deletion.
+W: Chromothripsis of chromosome 1 is a shattering-and-reassembly event seen in osteosarcoma and some medulloblastoma, not in pilocytic astrocytoma.
 Q: Desmoplastic infantile ganglioglioma typically:
 * Appears massive, cystic and malignant on imaging but has a favourable prognosis
 - Is H3 K27M-mutant
@@ -123,10 +123,10 @@ Q: Desmoplastic infantile ganglioglioma typically:
 - Requires craniospinal RT
 - Occurs in adolescents
 E: Infants present with seizures and macrocephaly.
-W: It is not H3K27M.
-W: It rarely metastasises.
-W: CSI is not required.
-W: It occurs in infants.
+W: H3 K27M mutation defines diffuse midline glioma, a lethal tumour of the pons and thalamus; desmoplastic infantile ganglioglioma is a different and far better entity.
+W: Metastasis along the neuraxis is characteristic of medulloblastoma and of ependymoma, not of desmoplastic infantile ganglioglioma, which rarely disseminates.
+W: Craniospinal irradiation is not required, and would be particularly harmful in an infant; surgery alone often suffices.
+W: Occurring in adolescents is wrong; the tumour presents in the first two years with seizures and macrocephaly, which is part of its name.
 Q: Which ependymoma group has a relatively balanced genome and occurs in infants?
 * PF-A (posterior fossa A)
 - PF-B
@@ -134,10 +134,10 @@ Q: Which ependymoma group has a relatively balanced genome and occurs in infants
 - Myxopapillary spinal
 - Subependymoma
 E: PF-B tumours occur in adolescents and show chromosomal instability.
-W: PF-B is in older children with CNVs.
-W: YAP1 is supratentorial.
-W: Myxopapillary is spinal.
-W: Subependymoma is adult.
+W: PF-B ependymoma occurs in older children and adolescents and shows widespread copy number abnormalities, which is the opposite of a balanced genome.
+W: Supratentorial YAP1-fusion ependymoma occurs in very young children but is supratentorial, not posterior fossa, and is defined by its fusion rather than by genomic balance.
+W: Myxopapillary ependymoma arises in the filum terminale and conus, typically in adolescents and adults, and is a distinct WHO entity.
+W: Subependymoma is an indolent adult tumour, usually an incidental finding in the fourth ventricle or lateral ventricles.
 Q: According to Pizzo, survival after gross-total resection of ependymoma is approximately 66–75% versus what after less complete resection?
 * 0–11%
 - 40–50%
@@ -145,10 +145,10 @@ Q: According to Pizzo, survival after gross-total resection of ependymoma is app
 - 25–35%
 - 90%
 E: Extent of resection is the single most important prognostic factor.
-W: 40–50% overestimates.
-W: 60% overestimates.
-W: 25–35% overestimates.
-W: 90% overestimates.
+W: 40 to 50% greatly overestimates survival after incomplete resection, and would weaken the argument for aggressive surgery that the figures are quoted to support.
+W: 60% overestimates it even more, approaching the gross-total resection figure itself.
+W: 25 to 35% still overestimates it; the quoted range after less complete resection is 0 to 11%.
+W: 90% is far higher than any reported figure for ependymoma, however resected.
 Q: In a COG trial, 5-year PFS for optic pathway glioma in NF1 versus non-NF1 children was:
 * 69% vs 45%
 - 45% vs 69%
@@ -156,10 +156,10 @@ Q: In a COG trial, 5-year PFS for optic pathway glioma in NF1 versus non-NF1 chi
 - 30% vs 80%
 - 10% vs 50%
 E: NF1-associated OPGs behave more indolently.
-W: The order is reversed.
-W: They differed.
-W: 30% vs 80% is wrong.
-W: 10% vs 50% is wrong.
+W: 45% against 69% reverses the two groups; NF1-associated optic pathway gliomas do better, not worse, than sporadic ones.
+W: 90% against 90% denies a real difference that is central to how NF1 tumours are managed, often with observation alone.
+W: 30% against 80% inverts the relationship and exaggerates the gap in the wrong direction.
+W: 10% against 50% is wrong in both direction and magnitude; neither group does as badly as 10%.
 Q: FGFR1 tyrosine kinase domain duplications and hotspot mutations are characteristically found in:
 * Dysembryoplastic neuroepithelial tumour (DNET)
 - Medulloblastoma
@@ -167,7 +167,7 @@ Q: FGFR1 tyrosine kinase domain duplications and hotspot mutations are character
 - ATRT
 - Craniopharyngioma
 E: They may be somatic or germline.
-W: Medulloblastoma lacks FGFR1 duplications.
-W: DIPG is H3K27M.
-W: ATRT is SMARCB1.
-W: Craniopharyngioma is CTNNB1/BRAF.
+W: Medulloblastoma is defined by its four molecular subgroups — WNT, SHH, Group 3 and Group 4 — and does not carry FGFR1 kinase domain duplications.
+W: Diffuse intrinsic pontine glioma is defined by H3 K27M or other K27-altering changes, with ACVR1 and TP53 as common partners.
+W: Atypical teratoid/rhabdoid tumour is defined by biallelic SMARCB1 loss, with loss of nuclear INI1 staining as the diagnostic test.
+W: Craniopharyngioma carries CTNNB1 mutations in the adamantinomatous type and BRAF V600E in the papillary type.

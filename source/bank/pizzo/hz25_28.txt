@@ -9,10 +9,10 @@ Q: What 10-year OS did Pizzo report for low-, intermediate- and high-risk RMS?
 - About 80%, 80% and 80%
 - About 60%, 40% and 20%
 E: Outcomes for metastatic (high-risk) disease have barely improved across IRS generations.
-W: Those overestimate.
-W: Those underestimate.
-W: They differ.
-W: Those underestimate.
+W: 99%, 90% and 70% overstates every group, particularly the high-risk figure, which has barely moved across four decades of trials.
+W: 70%, 50% and 10% understates all three, most seriously the low-risk group, which does very well.
+W: 80%, 80% and 80% denies the risk stratification altogether, when the whole point is that outcome differs threefold between groups.
+W: 60%, 40% and 20% understates each group and would not justify the current risk-adapted approach.
 Q: How does PAX3–FOXO1 drive alveolar RMS?
 * By establishing de novo myogenic super-enhancers with MYOG, MYOD and MYCN
 - By inactivating TP53 directly
@@ -20,10 +20,10 @@ Q: How does PAX3–FOXO1 drive alveolar RMS?
 - By acting as a kinase
 - By deleting CDKN2A
 E: The fusion is a chimeric transcription factor that reprogrammes chromatin. Fusion status is now the key prognostic marker.
-W: It does not inactivate TP53.
-W: It does not activate SHH.
-W: It is a transcription factor.
-W: It does not delete CDKN2A.
+W: Inactivating TP53 directly is not the mechanism; fusion-positive tumours have a low mutational burden and TP53 lesions belong to the fusion-negative group.
+W: Activating the sonic hedgehog pathway is the mechanism implicated in some embryonal rhabdomyosarcoma through PTCH1, not in the fusion-driven alveolar form.
+W: Acting as a kinase is wrong; the fusion is a chimeric transcription factor combining PAX DNA binding with the FOXO1 transactivation domain.
+W: Deleting CDKN2A is a secondary event in some tumours, but it is not how the fusion itself transforms the cell.
 Q: In IRS-III paratesticular RMS, how often did RPLND find nodal disease in boys with radiographically negative nodes?
 * About 14%
 - About 50%
@@ -31,10 +31,10 @@ Q: In IRS-III paratesticular RMS, how often did RPLND find nodal disease in boys
 - About 80%
 - About 35%
 E: This finding led to ipsilateral RPLND being recommended mainly for boys ≥10 years or those with abnormal imaging.
-W: 50% overestimates.
-W: 1% underestimates.
-W: 80% overestimates.
-W: 35% overestimates.
+W: About 50% overstates it; if half of radiographically negative boys had nodal disease, retroperitoneal dissection would be mandatory for all.
+W: About 1% understates it; the 14% figure is high enough to justify dissection in older boys.
+W: About 80% is far above any reported rate and would make imaging worthless.
+W: About 35% overstates it and would change the age threshold for dissection.
 Q: What proportion of pediatric MPNST occurs in children with NF1?
 * 25–51%
 - Under 5%
@@ -42,10 +42,10 @@ Q: What proportion of pediatric MPNST occurs in children with NF1?
 - 100%
 - About 10%
 E: Atypical neurofibromas (ANNUBP) and low-grade MPNST share molecular changes, so they are monitored as premalignant lesions.
-W: Under 5% underestimates.
-W: 90% overestimates.
-W: Not all.
-W: 10% underestimates.
+W: Under 5% badly understates the association; neurofibromatosis type 1 is the dominant predisposing condition for malignant peripheral nerve sheath tumour in children.
+W: About 90% overstates it; a substantial minority of these tumours arise sporadically or after radiotherapy.
+W: 100% is wrong, since sporadic and radiation-induced cases occur.
+W: About 10% understates it and would weaken the case for surveillance of plexiform neurofibromas.
 Q: Which synovial sarcoma fusion transcript is most frequent?
 * SS18–SSX1 (about two-thirds)
 - SS18–SSX2 (about two-thirds)
@@ -53,10 +53,10 @@ Q: Which synovial sarcoma fusion transcript is most frequent?
 - EWSR1–ATF1
 - ASPSCR1–TFE3
 E: SS18–SSX1 accounts for two-thirds and SSX2 for one-third. Earlier studies linked SSX1 to worse outcome.
-W: SSX2 is about one-third.
-W: SSX4 is rare.
-W: EWSR1–ATF1 is clear cell sarcoma.
-W: ASPSCR1–TFE3 is ASPS.
+W: SS18-SSX2 accounts for about one third of cases, not two thirds, and was historically associated with a slightly better outcome.
+W: SS18-SSX4 is a rare variant found in a small number of tumours.
+W: EWSR1-ATF1 defines clear cell sarcoma of soft tissue, the so-called melanoma of soft parts.
+W: ASPSCR1-TFE3 defines alveolar soft part sarcoma, from the unbalanced t(X;17).
 Q: How does trabectedin act in myxoid liposarcoma?
 * It induces adipocytic differentiation by targeting FUS–DDIT3 (CHOP)-mediated transcription
 - It inhibits MDM2
@@ -64,10 +64,10 @@ Q: How does trabectedin act in myxoid liposarcoma?
 - It is a TRK inhibitor
 - It depletes PD-L1
 E: Trabectedin is active in liposarcoma and leiomyosarcoma.
-W: It does not inhibit MDM2.
-W: It does not block VEGFR.
-W: It is not a TRK inhibitor.
-W: It does not act on PD-L1.
+W: Inhibiting MDM2 is the mechanism of the nutlin-class agents, relevant in well-differentiated liposarcoma with MDM2 amplification rather than in the myxoid type.
+W: Blocking VEGFR is the mechanism of pazopanib and the other antiangiogenic tyrosine kinase inhibitors used in soft tissue sarcoma.
+W: TRK inhibition is the mechanism of larotrectinib and entrectinib, used for NTRK-fusion tumours such as infantile fibrosarcoma.
+W: Depleting PD-L1 is not a recognised mechanism; checkpoint inhibitors block the receptor-ligand interaction rather than removing the ligand.
 @T hz-bone | Malignant bone tumors | Pizzo gap-fill: Ewing biology and reconstruction, osteosarcoma imaging and biology | hard | Pizzo ch. 27–28
 R: Pizzo second pass on bone tumours. EWSR1–FLI1 binds both high-affinity ETS sites and GGAA microsatellites, which it turns into de novo enhancers. It recruits CREBBP/EP300 and RNA polymerase II, drives an E2F3 proliferative switch and alters splicing (TERT, CLK1, CASP3). Biopsy tissue should be split for FISH imprints, formalin, frozen tissue and cytogenetics. Image-guided needle biopsy can be up to 95% accurate. FDG-PET is more sensitive than bone scan for skeletal metastases. In about 100 patients on one COG study, TP53 and CDKN2A status did not predict outcome. In the old IESS data, VAC plus lung irradiation beat VAC alone, and VACD was best.
 N: Pizzo reconstruction outcomes: 5-year implant survival ~90% cemented proximal femur vs 60% distal femur vs 50% proximal tibia; intercalary femoral allografts — non-union 13%, fracture 17%.
@@ -79,10 +79,10 @@ Q: What does EWSR1–FLI1 do at GGAA microsatellites?
 - It splices them out of mRNA
 - It has no interaction with them
 E: GGAA repeat binding is unique to the fusion (wild-type FLI1 doesn't do this). Polymorphic GGAA repeat length near EGR2 affects susceptibility.
-W: It activates, not represses.
-W: It does not delete them.
-W: It does not splice them.
-W: It interacts with them.
+W: Repressing them by DNA methylation is the opposite of the fusion's action, which converts inert repeats into active enhancers.
+W: Deleting them is not what happens; the repeats remain in place and are bound rather than removed.
+W: Splicing them out of messenger RNA is irrelevant, because these are non-coding genomic repeats, not exonic sequence.
+W: Having no interaction with them contradicts the defining property that distinguishes the fusion from wild-type FLI1.
 Q: Which imaging test does Pizzo prefer for detecting skeletal metastases in Ewing sarcoma?
 * FDG-PET, which is more sensitive than bone scan
 - Plain skeletal survey
@@ -90,10 +90,10 @@ Q: Which imaging test does Pizzo prefer for detecting skeletal metastases in Ewi
 - Whole-body CT
 - Ultrasound
 E: Bone marrow sampling and chest CT complete the staging.
-W: Skeletal survey is insensitive.
-W: Bone scan is less sensitive.
-W: CT is not preferred.
-W: Ultrasound is not used.
+W: A plain skeletal survey is insensitive for marrow-based metastasis and exposes the whole skeleton to radiation for little yield.
+W: Technetium bone scan detects osteoblastic reaction and is less sensitive than FDG-PET for the marrow lesions of Ewing sarcoma.
+W: Whole-body CT is the test for pulmonary metastasis and gives poor contrast for marrow disease.
+W: Ultrasound cannot see through cortical bone and has no role in skeletal staging.
 Q: Which reconstruction has the best 5-year implant survival?
 * Cemented proximal femoral replacement (~90%)
 - Distal femoral replacement (~60%)
@@ -101,10 +101,10 @@ Q: Which reconstruction has the best 5-year implant survival?
 - Intercalary allograft (non-union 13%)
 - Rotationplasty prosthesis (~20%)
 E: Endoprosthetic survival varies by site. Proximal tibial replacements fail most often.
-W: Distal femur is lower.
-W: Proximal tibia is lower.
-W: Allografts have non-union.
-W: Rotationplasty is not a prosthesis figure.
+W: Distal femoral replacement has lower implant survival, around 60% at 5 years, because of the stresses across the knee.
+W: Proximal tibial replacement fails most often, around 50%, partly because of the thin soft tissue cover and extensor mechanism reconstruction.
+W: Intercalary allograft is a different reconstruction, limited by non-union in about 13% and by fracture.
+W: Rotationplasty is not an endoprosthesis at all; it uses the patient's own ankle as a knee and has excellent durability but a distinctive appearance.
 Q: Which MRI sequence is most accurate for marrow extent and skip lesions in osteosarcoma?
 * T1-weighted images
 - T2-weighted images
@@ -112,10 +112,10 @@ Q: Which MRI sequence is most accurate for marrow extent and skip lesions in ost
 - Diffusion-weighted imaging
 - Gradient echo
 E: Tumour is low on T1 against bright fatty marrow, and T2/STIR overestimate extent because of oedema.
-W: T2 overestimates extent (oedema).
-W: STIR overestimates.
-W: DWI is not the standard.
-W: Gradient echo is not the standard.
+W: T2-weighted images overestimate tumour extent because peritumoural oedema is bright and indistinguishable from tumour.
+W: STIR suppresses fat and makes oedema even more conspicuous, so it exaggerates extent further.
+W: Diffusion-weighted imaging helps assess cellularity and treatment response but is not the standard sequence for measuring marrow extent.
+W: Gradient echo is useful for blood products and calcification rather than for defining marrow involvement.
 Q: What did the EOI dose-intensity analysis of 287 patients given doxorubicin/cisplatin show?
 * Higher received dose intensity did not improve outcome
 - Doubling dose intensity doubled survival
@@ -123,7 +123,7 @@ Q: What did the EOI dose-intensity analysis of 287 patients given doxorubicin/ci
 - It proved methotrexate unnecessary
 - It led to adding ifosfamide for all
 E: This, among other results, led to the international EURAMOS-1 collaboration (COG, COSS, EOI, SSG).
-W: It did not double survival.
-W: Lower intensity did not improve.
-W: It did not address MTX.
-W: It did not lead to ifosfamide for all.
+W: Doubling dose intensity doubling survival is the opposite of the finding, which is why dose escalation was abandoned as a strategy.
+W: Lower dose intensity improving outcome was not shown either; the analysis found no relationship in either direction.
+W: Proving methotrexate unnecessary was not within the scope of a doxorubicin and cisplatin dose-intensity analysis.
+W: Leading to ifosfamide for all is not what followed; the trial that addressed added agents was EURAMOS-1, based on histological response.

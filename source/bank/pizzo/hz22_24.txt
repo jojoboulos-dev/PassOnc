@@ -10,10 +10,10 @@ Q: Which MRI technique is more sensitive than post-contrast imaging for non-enha
 - Arterial spin labelling
 - MR spectroscopy for lactate
 E: Pizzo notes that DWI improves detection of non-enhancing leptomeningeal disease. Diffusion also helps grade tumours and assess response.
-W: T1 without contrast is insensitive.
-W: MRA images vessels.
-W: ASL measures perfusion.
-W: MRS lactate is not it.
+W: T1 without contrast is the least sensitive sequence for leptomeningeal disease, since the whole point of contrast is to show meningeal enhancement.
+W: MR angiography images vessels and is used for vascular malformations and vasculopathy after radiotherapy.
+W: Arterial spin labelling measures perfusion without contrast and helps grade tumours, but it is not the sequence for leptomeningeal spread.
+W: MR spectroscopy for lactate reflects anaerobic metabolism and necrosis, useful in distinguishing recurrence from radiation change rather than in detecting meningeal disease.
 Q: In COG ACNS0121, what 5-year EFS was achieved for classic supratentorial ependymoma after gross total resection without adjuvant therapy?
 * About 61%
 - About 95%
@@ -21,10 +21,10 @@ Q: In COG ACNS0121, what 5-year EFS was achieved for classic supratentorial epen
 - About 85%
 - About 40%
 E: Observation after GTR was feasible for selected supratentorial classic ependymomas, but many relapsed.
-W: 95% overestimates.
-W: 20% underestimates.
-W: 85% overestimates.
-W: 40% underestimates.
+W: About 95% overstates it considerably; if that were the result, observation after gross total resection would be uncontroversial.
+W: About 20% understates it; the outcome was good enough to make observation reasonable in selected children.
+W: About 85% overstates it, and would imply adjuvant therapy was almost never needed.
+W: About 40% understates it; the reported figure was about 61%.
 Q: What was the main conclusion of COG A9952 (CV versus TPCV for progressive LGG)?
 * Both regimens controlled LGG and delayed radiotherapy; TPCV had a modestly better EFS in non-NF1 patients but carries alkylator toxicity
 - CV was clearly superior in EFS and OS
@@ -32,10 +32,10 @@ Q: What was the main conclusion of COG A9952 (CV versus TPCV for progressive LGG
 - TPCV was superior in NF1 patients and is preferred for them
 - RT was found to be better than both
 E: The primary publication reported 5-year EFS of 39% (CV) versus 52% (TPCV) in non-NF1 patients, with similar OS. Pizzo's quoted rates differ, which the note flags. CV stays first choice, especially in NF1, because of TPCV's leukaemogenic and gonadal toxicity.
-W: Carboplatin and vincristine was not clearly superior.
-W: Both regimens had activity.
-W: The difference favoured non-NF1 patients.
-W: Radiotherapy was being delayed, not compared as superior.
+W: Carboplatin with vincristine being clearly superior reverses the modest finding, which slightly favoured the thioguanine-based regimen in non-NF1 patients.
+W: Neither regimen having activity contradicts the main message, which is that both delayed radiotherapy successfully.
+W: The thioguanine regimen being superior specifically in NF1 patients is the wrong subgroup; the modest advantage was seen in non-NF1 children, and alkylator toxicity is especially unwelcome in NF1.
+W: Radiotherapy being better than both misses the design; radiotherapy was the thing being postponed, not a comparator arm.
 Q: Which DIPG diffusion pattern is seen at presentation?
 * Increased ADC and reduced fractional anisotropy
 - Restricted diffusion with low ADC
@@ -43,10 +43,10 @@ Q: Which DIPG diffusion pattern is seen at presentation?
 - No diffusion change until progression
 - Low ADC with haemorrhage
 E: ADC falls after RT begins. These metrics are explored as response biomarkers.
-W: ADC is not low.
-W: FA is reduced.
-W: Changes are present.
-W: Haemorrhage is not typical.
+W: Restricted diffusion with a low apparent diffusion coefficient is the pattern of a densely cellular tumour such as medulloblastoma or lymphoma, and is the opposite of what is described at presentation.
+W: A normal coefficient with high fractional anisotropy would indicate intact white matter tracts, whereas the tracts are displaced and disrupted.
+W: No diffusion change until progression is incorrect; the abnormality is present from diagnosis and shifts during treatment.
+W: A low coefficient with haemorrhage is not typical; haemorrhage into a diffuse midline glioma is uncommon at presentation.
 Q: About what proportion of ETMRs are metastatic at diagnosis (Rare Brain Tumor Consortium)?
 * 20–30%
 - Under 5%
@@ -54,10 +54,10 @@ Q: About what proportion of ETMRs are metastatic at diagnosis (Rare Brain Tumor 
 - About 90%
 - Exactly 50%
 E: ETMR is a C19MC-amplified (or DICER1-altered) embryonal tumour of infants with a poor prognosis.
-W: Under 5% underestimates.
-W: 60% overestimates.
-W: 90% overestimates.
-W: Not exactly 50%.
+W: Under 5% understates it and would make staging investigations largely unnecessary, which they are not.
+W: About 60% overstates it; most of these infants present with localised disease even though the prognosis is poor.
+W: About 90% overstates it considerably; metastasis is a minority presentation.
+W: Exactly 50% is too high and too precise for the reported range of 20 to 30%.
 Q: How common are intracranial germ cell tumours in East Asia compared with the US?
 * Up to 15% of pediatric brain tumours versus under 4% of intracranial tumours in the US
 - Equal frequency
@@ -65,10 +65,10 @@ Q: How common are intracranial germ cell tumours in East Asia compared with the 
 - Only seen in adults in East Asia
 - About 50% of pediatric brain tumours in East Asia
 E: GCTs make up up to 75% of pineal neoplasms.
-W: Not equal.
-W: They are commoner.
-W: They occur in children.
-W: 50% overestimates.
+W: Equal frequency denies a well-documented geographical difference, which is one of the clearest in neuro-oncology.
+W: Being rarer in East Asia reverses the pattern; intracranial germ cell tumours are several times commoner there.
+W: Occurring only in adults is wrong; these are tumours of the second decade, presenting with diabetes insipidus or Parinaud syndrome.
+W: About 50% of paediatric brain tumours overstates it by more than threefold.
 Q: What should be added to the work-up of a young child with ATRT?
 * Abdominal ultrasound for a synchronous renal rhabdoid tumour (rhabdoid predisposition syndrome)
 - Bone marrow aspirate in all cases
@@ -76,10 +76,10 @@ Q: What should be added to the work-up of a young child with ATRT?
 - Echocardiogram only
 - Chest CT for lung metastases
 E: Germline SMARCB1 (or SMARCA4) alterations cause multifocal rhabdoid tumours. Spine MRI and CSF cytology are also needed.
-W: Marrow examination is not routinely required.
-W: Testicular ultrasound is not part of the work-up.
-W: Echocardiography alone misses the renal tumour.
-W: Lung metastases are not the characteristic synchronous finding.
+W: A bone marrow aspirate is not routinely required in atypical teratoid/rhabdoid tumour; these tumours spread through the cerebrospinal fluid rather than to marrow.
+W: Testicular ultrasound has no place here; the paired lesion to look for is in the kidney, where rhabdoid tumour arises.
+W: Echocardiography assesses cardiac function before anthracyclines but would miss the synchronous renal tumour entirely.
+W: Chest CT looks for pulmonary metastases, which are not the characteristic synchronous finding; a second primary rhabdoid tumour in the kidney is.
 @T hz-nb | Neuroblastoma | Pizzo gap-fill: neuroblastoma genomics, OMAS and immunotherapy | hard | Pizzo ch. 23
 R: Pizzo second pass on neuroblastoma. About 75% of primaries are abdominal, and adrenal primaries are commoner in children (40%) than in infants (25%). TERT is a MYCN target, so MYCN-amplified tumours also express TERT highly, and TERT rearrangements are another route to telomere maintenance. Chromothripsis is seen in ~20% of high-risk tumours. CHK1 and WEE1 are highly expressed in MYCN-amplified tumours and are therapeutic targets. Circulating tumour DNA is readily detectable, especially in metastatic disease. In stage 2B disease, hyperdiploid tumours had an EFS/OS of 89%/99%, versus 75%/84% for diploid tumours.
 N: Pizzo: OMAS — full work-up with ¹²³I-MIBG and high-resolution cross-sectional imaging; randomised trial: IVIG added to prednisone and risk-adapted chemo improved neurological response; dinutuximab long-term follow-up showed fewer late relapses; GD2-directed immunotherapy and ALK inhibitors tested in induction (COG); INRGSS L2 may involve contiguous compartments on one side; INPC uses stroma, differentiation, MKI and age.
@@ -90,10 +90,10 @@ Q: Why do MYCN-amplified neuroblastomas usually express TERT highly?
 - TERT is amplified with MYCN on 2p
 - They lack telomeres
 E: Telomere maintenance runs via MYCN-driven TERT, TERT rearrangement, or ATRX loss (ALT), and is a defining feature of high-risk disease.
-W: Promoter mutations are an alternative, largely mutually exclusive mechanism.
-W: ATRX deletions mark a different telomere class.
-W: TERT is on 5p, not co-amplified with MYCN on 2p.
-W: Tumour cells maintain telomeres rather than lacking them.
+W: Always carrying TERT promoter mutations is wrong; promoter mutations and rearrangements are an alternative route, and are largely mutually exclusive with MYCN amplification.
+W: ATRX deletion defines the third telomere class, alternative lengthening of telomeres, seen in adolescent neuroblastoma and again mutually exclusive with MYCN amplification.
+W: TERT lies on chromosome 5p and MYCN on 2p24, so the two are not co-amplified; the link is transcriptional, not positional.
+W: Lacking telomeres is the opposite of the point; every high-risk tumour must solve the telomere problem in order to keep dividing.
 Q: In the randomised OMAS trial, what was the effect of adding IVIG to prednisone and risk-adapted chemotherapy?
 * Improved neurological response rate
 - No benefit
@@ -101,10 +101,10 @@ Q: In the randomised OMAS trial, what was the effect of adding IVIG to prednison
 - Increased relapse
 - Benefit only in MYCN-amplified tumours
 E: IVIG plus steroids (± rituximab) is standard for neuroblastoma-associated OMAS.
-W: There was benefit.
-W: Tumour outcome was not worse.
-W: Relapse did not increase.
-W: Not MYCN-specific.
+W: No benefit is contradicted by the trial, which showed a higher neurological response rate with immunoglobulin added.
+W: Worse tumour outcome was not seen; the neuroblastoma in opsoclonus-myoclonus is usually of favourable biology and localised.
+W: Increased relapse was not observed; the immune modulation targets the paraneoplastic syndrome rather than the tumour.
+W: Benefit confined to MYCN-amplified tumours is wrong; opsoclonus-myoclonus is characteristically associated with low-risk, non-amplified tumours.
 Q: Which kinases are highly expressed in MYCN-amplified neuroblastoma and are therapeutic targets?
 * CHK1 and WEE1
 - BTK and SYK
@@ -112,10 +112,10 @@ Q: Which kinases are highly expressed in MYCN-amplified neuroblastoma and are th
 - BRAF and MEK only
 - JAK2 and TYK2
 E: Replication stress from MYCN makes tumours dependent on checkpoint kinases.
-W: BTK/SYK are B-cell kinases.
-W: FLT3/KIT are AML.
-W: BRAF/MEK alone are not.
-W: JAK2/TYK2 are not.
+W: BTK and SYK are B-cell receptor pathway kinases, targeted by ibrutinib and fostamatinib in lymphoid malignancy.
+W: FLT3 and KIT are myeloid receptor tyrosine kinases, targeted in acute myeloid leukaemia and gastrointestinal stromal tumour.
+W: BRAF and MEK are the MAPK kinases targeted in low-grade glioma and Langerhans cell histiocytosis, not the replication-stress checkpoint.
+W: JAK2 and TYK2 are cytokine-receptor-associated kinases, relevant to Ph-like ALL and the myeloproliferative neoplasms.
 Q: How often is chromothripsis found in high-risk neuroblastoma?
 * About 20%
 - About 1%
@@ -123,10 +123,10 @@ Q: How often is chromothripsis found in high-risk neuroblastoma?
 - About 90%
 - Never
 E: Chromothripsis is massive rearrangement of a chromosomal region in a single event, and it is associated with poor outcome.
-W: 1% underestimates.
-W: 60% overestimates.
-W: 90% overestimates.
-W: It does occur.
+W: About 1% understates it; chromothripsis is common enough in high-risk disease to be a recognised adverse feature.
+W: About 60% overstates it considerably and would make it the dominant genomic pattern.
+W: About 90% overstates it even more; most high-risk tumours show segmental changes without chromothripsis.
+W: Never is wrong; chromothripsis was in fact first characterised in neuroblastoma and other paediatric tumours.
 @T hz-renal | Renal tumors | Pizzo gap-fill: Wilms genetics, imaging and non-Wilms pathology | hard | Pizzo ch. 24
 R: Pizzo second pass on renal tumours. Wilms tumours are initiated by changes at imprinting centre 1 (IC1, IGF2/H19). Loss of imprinting leads to biallelic expression of IGF2, an embryonal growth factor. BWS arises from aberrations in IC1 or IC2 at 11p15. A single WT1 mutation causes the Denys–Drash genitourinary phenotype, but tumour formation needs biallelic loss. 1q gain is present in ~30%, correlates with 1p/16q LOH and is more useful clinically. Gadolinium should be avoided when GFR is <60 mL/min/1.73 m² (risk of nephrogenic systemic fibrosis).
 N: Pizzo: COG recommends upfront nephrectomy, SIOP preoperative chemo; COG does not recommend nephron-sparing surgery for unilateral WT except syndromic/bilateral-risk cases; 45–65% of lung lesions resolve with chemo; pain in ~40% (poorly correlated with rupture); peritoneal "soiling" = any biopsy, preoperative rupture, intraoperative spill; IVC thrombus removed piecemeal; CCSK histology diverse (sclerosing, myxoid, epithelioid, cellular); a fibrous pseudocapsule favours WT over infiltrative CMN, CCSK, MRT and lymphoma; translocation RCC shows TFE3/TFEB IHC.
@@ -137,10 +137,10 @@ Q: What is the significance of 1q gain in favourable-histology Wilms tumour, per
 - Found only in anaplastic tumours
 - Seen only in bilateral tumours
 E: 1q gain is now used in COG risk stratification (AREN1921/AREN2231).
-W: It is not 1%.
-W: It is adverse, not protective.
-W: Not only anaplastic.
-W: Not only bilateral.
+W: Being present in only 1% would make it statistically useless; 1q gain is found in about 30% of favourable-histology tumours, which is why it is practical.
+W: Being protective reverses the association; 1q gain predicts worse event-free survival.
+W: Occurring only in anaplastic tumours is wrong; the point is that it stratifies risk within favourable-histology disease.
+W: Occurring only in bilateral tumours is also wrong; it is found across unilateral and bilateral disease.
 Q: Which gross feature helps distinguish Wilms tumour from CMN, CCSK, rhabdoid tumour and renal lymphoma?
 * A fibrous pseudocapsule (the others have infiltrative borders)
 - Haemorrhagic necrosis
@@ -148,10 +148,10 @@ Q: Which gross feature helps distinguish Wilms tumour from CMN, CCSK, rhabdoid t
 - Cystic change
 - Lobulated surface
 E: The pseudocapsule reflects the expansile growth of Wilms tumour.
-W: Haemorrhagic necrosis is non-specific.
-W: Calcification is non-specific.
-W: Cystic change is non-specific.
-W: Lobulation is non-specific.
+W: Haemorrhagic necrosis occurs in many renal tumours of childhood and does not separate them.
+W: Calcification is non-specific; it is more typical of neuroblastoma than of any particular renal tumour.
+W: Cystic change occurs in Wilms tumour, cystic nephroma and cystic partially differentiated nephroblastoma alike.
+W: A lobulated surface is common to several renal masses and is not a discriminating feature.
 Q: Below what GFR should gadolinium be avoided because of nephrogenic systemic fibrosis risk?
 * 60 mL/min/1.73 m²
 - 120 mL/min/1.73 m²
@@ -159,10 +159,10 @@ Q: Below what GFR should gadolinium be avoided because of nephrogenic systemic f
 - 90 mL/min/1.73 m²
 - Gadolinium is safe at any GFR
 E: This matters especially after nephrectomy or in bilateral disease.
-W: 120 is normal.
-W: 15 is too low a threshold.
-W: 90 is too high.
-W: It is not safe at any GFR.
+W: 120 mL/min/1.73 m2 is a normal or even augmented filtration rate, where gadolinium carries no particular risk.
+W: 15 mL/min/1.73 m2 is advanced renal failure; waiting until that level would miss most of the at-risk group.
+W: 90 mL/min/1.73 m2 is within the normal range and would restrict contrast unnecessarily in healthy children.
+W: Gadolinium being safe at any filtration rate is wrong; nephrogenic systemic fibrosis is the reason the threshold exists.
 Q: What does Pizzo say about the genetics of Denys–Drash syndrome?
 * One mutant WT1 allele causes the genitourinary phenotype, but tumour formation needs biallelic WT1 loss
 - Both phenotypes need only one allele
@@ -170,7 +170,7 @@ Q: What does Pizzo say about the genetics of Denys–Drash syndrome?
 - WT1 mutations never cause tumours
 - It is caused by IC2 hypomethylation
 E: Dominant-negative WT1 missense mutations (zinc-finger) disrupt gonadal and renal development.
-W: Tumours need both alleles.
-W: WT1 is a suppressor.
-W: WT1 mutations do cause tumours.
-W: IC2 is BWS.
+W: Both phenotypes needing only one allele is wrong; the genitourinary malformation follows from the single dominant-negative allele, but the tumour requires loss of the second.
+W: WT1 as an oncogene is incorrect in this context; it behaves as a tumour suppressor in the kidney, although it is overexpressed in some leukaemias.
+W: WT1 mutations never causing tumours contradicts the whole basis of WAGR and Denys-Drash surveillance.
+W: Imprinting centre 2 hypomethylation is the mechanism of Beckwith-Wiedemann syndrome at 11p15, a different locus and a different syndrome.

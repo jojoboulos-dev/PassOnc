@@ -1,0 +1,155 @@
+@W 40231af537
+- Lacking CYP3A4 is not the difference; CYP3A4 is present in everyone and is the major hepatic drug-metabolising enzyme. The variation lies in whether CYP3A5 is expressed.
+- P-glycoprotein deficiency would reduce drug efflux and raise exposure, the opposite of higher clearance; P-glycoprotein is the ABCB1 transporter that pumps drugs out of cells.
+- TPMT activity governs thiopurine inactivation by S-methylation and has no effect on vincristine, which is cleared by CYP3A.
+- Lower albumin would raise the free fraction of a bound drug rather than increase clearance, and albumin is not the determinant for vincristine.
+@W 185b105311
+- Methylation of mercaptopurine to methylmercaptopurine is the TPMT reaction, which inactivates the drug by a different route and competes with activation.
+- Conversion of mercaptopurine to thioinosine monophosphate is the HGPRT reaction, the first activating step that leads on to the thioguanine nucleotides.
+- Oxidation of mercaptopurine is the xanthine oxidase reaction, which is why allopurinol raises mercaptopurine levels and forces a dose reduction.
+- Glucuronidation is a UGT reaction, relevant to irinotecan's SN-38 metabolite and to bilirubin, not to thiopurine nucleotide handling.
+@W de957b8100
+- Aldehyde dehydrogenase inactivates cyclophosphamide metabolites, and its high level in haematopoietic stem cells is why they survive cyclophosphamide conditioning.
+- Carboxylesterase activates irinotecan by converting it to SN-38, a quite different prodrug reaction.
+- Thymidine phosphorylase carries out the final activating step of capecitabine to 5-fluorouracil, preferentially within tumour tissue.
+- Glutathione S-transferase conjugates and detoxifies electrophilic drug metabolites; it inactivates rather than activates.
+@W d43ea8865f
+- Ventricular levels being higher reverses the gradient; drug given at the lumbar level mixes poorly upward against the flow of cerebrospinal fluid.
+- Identical levels would make the route of administration irrelevant, whereas the uneven distribution is precisely why an Ommaya reservoir gives more uniform exposure.
+- Methotrexate never reaching the ventricles is too absolute; it does reach them, but at lower concentration than at the lumbar site.
+- Ventricular levels exceeding plasma levels after lumbar injection is wrong; the ventricular concentration is the lowest of the three compartments in this setting.
+@W f3b0894eff
+- Binding the RARA ligand-binding domain is what all-trans retinoic acid does, displacing co-repressors and releasing the differentiation block.
+- FLT3 inhibition is the mechanism of midostaurin, gilteritinib and sorafenib, relevant in AML but not to the PML-RARA fusion.
+- Blocking DNA methyltransferase is the mechanism of azacitidine and decitabine, the hypomethylating agents used in myelodysplasia.
+- Activating caspase-8 through Fas is the death-receptor apoptotic pathway, the one defective in ALPS; it is not how arsenic works.
+@W 50dcc97808
+- 23% against 86% reverses the two arms; the higher relapse rate was after autologous transplantation, which lacks any graft-versus-leukaemia effect.
+- Equal at 50% denies the difference that the comparison was designed to demonstrate.
+- 10% against 5% is far below either observed figure and would imply relapse was a minor problem after transplant.
+- 60% against 60% again denies a difference that was large and is the basis for preferring allogeneic transplantation in leukaemia.
+@W 5079391656
+- About 50% greatly overestimates the risk; a figure of that order would make spinal irradiation at these doses unusable.
+- About 0.001% understates it by several orders; the risk at 45 Gy is about 0.03%, and rises steeply above that.
+- About 25% overestimates it substantially and does not match the published dose-risk curves.
+- Zero risk below 70 Gy is wrong; measurable risk begins well below that, which is why 45 to 50 Gy is treated as the practical cord tolerance.
+@W 55065a2ba4
+- Banning off-label use is not what the Act did; off-label prescribing remains common and necessary in paediatric oncology.
+- Funding all paediatric trials publicly was not part of it; the Act imposes a requirement on sponsors rather than providing money.
+- Removing orphan drug exemptions for adults only misstates it; the point was to close the orphan exemption for paediatric study of adult cancer drugs.
+- Mandating proton therapy coverage is a reimbursement matter and has nothing to do with drug development legislation.
+@W 0c05587d09
+- Within 2 weeks is the timing of the acute reaction, which is oedema and inflammation rather than necrosis and responds to steroids.
+- After 10 years only is too late; that interval fits second malignancy and vasculopathy rather than focal necrosis.
+- Only during treatment is wrong; focal necrosis is a late effect appearing months after radiotherapy has finished.
+- At 3 months in the low-dose volume gets both the timing and the location wrong; necrosis arises in the high-dose volume.
+@W 1d98a355f5
+- 5% is the remission threshold; a marrow with under 5% blasts is in morphological remission, not diagnostic of leukaemia.
+- 10% is too low for a confident diagnosis and overlaps with regenerating marrow and with myelodysplasia.
+- 50% is far above the diagnostic requirement; waiting for that would delay treatment unnecessarily.
+- 30% was the older FAB threshold for acute leukaemia, superseded by the 20% figure in the WHO classification.
+@W 0eb4c7788f
+- ETV6-RUNX1 cases still do worse with IKZF1 deletion, so the favourable fusion does not cancel the adverse effect.
+- Hyperdiploid cases likewise retain the adverse effect of IKZF1 loss despite their otherwise excellent prognosis.
+- T-ALL with NOTCH1 mutation is a favourable T-ALL group, but it is not the stated exception to the IKZF1 rule.
+- BCR-ABL1-positive ALL is where IKZF1 deletion is both commonest and most strongly adverse, the opposite of an exception.
+@W 8c6456232f
+- CD19 is the B-lineage marker and the target of blinatumomab and CAR-T; it is not a cytokine receptor chain.
+- FLT3 and KIT are receptor tyrosine kinases of myeloid progenitors, not partners of CRLF2.
+- MPL is the thrombopoietin receptor, which pairs with JAK2 in the myeloproliferative neoplasms rather than with CRLF2.
+- CD3 is the T-cell receptor signalling complex and has no role in B-precursor cytokine signalling.
+@W 26f470f9f9
+- p210 from the major breakpoint is the chronic myeloid leukaemia protein, and is also found in about a third of adult Philadelphia-positive ALL.
+- p230 from the micro breakpoint is associated with the rare chronic neutrophilic variant of CML.
+- p120 is not a BCR-ABL1 isoform at all; the recognised products are p190, p210 and p230.
+- p185 is essentially the same protein as p190, named for a slightly different estimate of its size, and it is the ALL rather than the CML form.
+@W b3c6aeb9ff
+- About 30% understates it; nine partners cover the great majority, which is why a small FISH panel detects most rearrangements.
+- About 50% still understates it and would leave half of cases unexplained by the common partners.
+- 100% is wrong, because more than 130 partners are described and rare ones are still being found.
+- About 10% badly understates it and would make targeted testing useless.
+@W 057f5c58df
+- Hypodiploid B-ALL has fewer than 44 chromosomes and is a quite different, adverse entity, often with germline TP53 mutation.
+- KMT2A-rearranged infant ALL has a pro-B phenotype and a near-diploid karyotype with a balanced translocation.
+- Philadelphia-positive ALL is defined by t(9;22) rather than by chromosome number.
+- Low-hypodiploid ALL, with 32 to 39 chromosomes, is the group that may double to a masked hyperdiploid karyotype, which is a different trap entirely.
+@W 3bce797d7c
+- TAL1 activation through a 1p32 deletion is a common somatic mechanism in sporadic T-ALL, creating the STIL-TAL1 fusion, but it was not the vector integration site.
+- NOTCH1 point mutation is the commonest somatic lesion in T-ALL generally, occurring in over half of cases, but again was not the insertional event.
+- MYC translocation to the immunoglobulin heavy chain locus defines Burkitt lymphoma, not vector-induced T-ALL.
+- IKZF1 deletion is a B-ALL lesion associated with adverse outcome, not the gene activated by retroviral insertion.
+@W acb18c06d3
+- CYP2D6*4 affects codeine activation and tamoxifen metabolism; it has no bearing on methotrexate handling.
+- UGT1A1*28 reduces glucuronidation of SN-38 and increases irinotecan toxicity, with diarrhoea and neutropenia.
+- DPYD*2A impairs dihydropyrimidine dehydrogenase and causes severe fluoropyrimidine toxicity.
+- ABCB1 C3435T has been studied across several drugs but the association with methotrexate toxicity is weak and inconsistent.
+@W 98c5cb978d
+- About 25% was the central nervous system relapse rate before effective prophylaxis, when the brain was a true pharmacological sanctuary.
+- About 50% exceeds even the historical rate and is incompatible with current cure rates.
+- Under 0.1% understates it; central nervous system relapse remains a real if uncommon event, and is the reason intrathecal therapy continues.
+- About 15% overestimates current figures by about twofold and would not justify the move away from cranial irradiation.
+@W 1831476938
+- No difference in any outcome contradicts the trial finding, which supported matched sibling donor transplantation in this risk group.
+- Worse overall survival from treatment-related mortality is not what was observed; survival favoured transplantation.
+- Benefit only in core binding factor AML is wrong; those patients are favourable risk and are not transplanted in first remission.
+- Improved disease-free survival with worse overall survival would suggest salvage after relapse offsets the benefit, which was not the result.
+@W 8528de5879
+- Giving AML induction until complete remission adds toxicity and delay without improving transplant outcome, and complete remission rates are only 40 to 70% even in therapy-related AML.
+- Hypomethylating agents alone are not curative in therapy-related myelodysplasia; they may serve as a bridge but do not replace transplant.
+- Supportive care alone is not curative and allows progression to overt leukaemia.
+- Low-dose cytarabine is a palliative option for patients unfit for intensive treatment, not a curative strategy in a child.
+@W d0b7333744
+- About 2 would be barely above background and would not justify myeloid surveillance in Diamond-Blackfan anaemia.
+- About 28 is the observed-to-expected ratio for AML in this condition, not for myelodysplasia, which is roughly tenfold higher again.
+- About 1,000 overstates it; the quoted figure is about 287.
+- About 10,000 overstates it by more than an order of magnitude.
+@W 4927ab4ab2
+- About 5% understates it greatly and would not explain why transplantation is considered before marrow failure becomes severe.
+- About 90% overstates it; although the risk is high, roughly half of patients reach 40 without myelodysplasia or leukaemia.
+- About 20% understates it by more than half.
+- About 1% is far too low and is closer to the background population risk.
+@W 58345c653d
+- CD33 is retained in monocytic leukaemia and is in fact brightly expressed on monocytes, which is why gemtuzumab is relevant.
+- CD64, the high-affinity IgG receptor, is retained and is one of the more reliable markers of monocytic differentiation.
+- CD14, the lipopolysaccharide co-receptor, is retained on mature monocytic cells, though it may be absent on monoblasts.
+- CD11b, the Mac-1 integrin alpha chain, is retained and marks mature myelomonocytic cells.
+@W fd1bd4106d
+- FAB M3 with t(15;17) usually presents with a low white cell count, apart from the microgranular variant; the danger there is coagulopathy, not leucostasis.
+- t(8;21) with FAB M2 is a core binding factor leukaemia presenting with maturation and myeloid sarcoma rather than hyperleukocytosis.
+- Down syndrome with M7 presents as megakaryoblastic leukaemia with marrow fibrosis and usually a low blast count in the aspirate.
+- Myeloid leukaemia of Down syndrome likewise presents with cytopenias and preceding myelodysplasia rather than with a high white cell count.
+@W e2ee0d0401
+- Bortezomib added to standard induction was tested in AAML1031, and did not improve outcome.
+- Gemtuzumab ozogamicin in induction was the question in AAML0531, where it improved event-free survival by reducing relapse.
+- Sorafenib in FLT3-ITD AML was also studied within AAML1031, as a targeted addition for that subgroup.
+- CPX-351, the liposomal daunorubicin-cytarabine formulation, was tested in separate relapse and adult trials.
+@W 733061f7a8
+- Tyr412 lies in the ABL1 activation loop and its autophosphorylation is part of kinase activation, but it is not the GRB2 docking site.
+- Thr315 is the gatekeeper residue whose mutation to isoleucine blocks most tyrosine kinase inhibitors; it is a resistance site, not a signalling adaptor site.
+- Tyr705 is the STAT3 phosphorylation site, downstream in the JAK-STAT pathway rather than on BCR itself.
+- Ser354 is not a recognised BCR-ABL1 signalling residue.
+@W 79686b1750
+- Imatinib is the first-generation inhibitor and first-line treatment, but T315I resistance is precisely what it cannot overcome.
+- Dasatinib is a second-generation inhibitor with broader activity and better central nervous system penetration, but it does not cover T315I.
+- Bosutinib is likewise a second-generation inhibitor without activity against the gatekeeper mutation.
+- Nilotinib is a second-generation inhibitor, more potent than imatinib against most mutations but not against T315I.
+@W 63bbdd5488
+- 50% and 10% understate both figures considerably and reflect the pre-tyrosine-kinase-inhibitor era.
+- 100% and 90% overstate them; advanced-phase disease still carries real mortality.
+- 70% and 30% understate both, particularly for accelerated phase, which responds well to inhibitors.
+- 80% and 80% makes the two phases equivalent, whereas blast phase does considerably worse than accelerated phase.
+@W cec7642aaf
+- TP53 mutation is the characteristic lesion of myeloid blast phase, occurring in 25 to 30%, rather than of lymphoid blast phase.
+- RUNX1 mutation is also a myeloid blast phase lesion, consistent with its role in myeloid differentiation.
+- ASXL1 mutation is a myeloid lesion associated with progression in several myeloid neoplasms.
+- BCR is half of the defining fusion gene and is not deleted; the fusion is retained throughout blast phase.
+@W 4e02a48ced
+- Cure in most patients without transplantation is far from the result; juvenile myelomonocytic leukaemia remains a transplant disease.
+- Closure for toxicity is not what happened; the trial completed and the drug was tolerated but ineffective.
+- Benefit confined to NF1-associated disease was not shown; no subgroup derived durable benefit.
+- A 30% improvement in event-free survival was not seen; event-free survival was unchanged.
+@W 7e8bd40ffa
+- Deleting a RAS GTPase-activating protein describes NF1 loss, which removes the brake that accelerates RAS-GTP hydrolysis.
+- Preventing GTP hydrolysis directly describes the RAS mutations themselves, at codons 12, 13 and 61, which lock RAS in the active state.
+- Amplifying the GM-CSF receptor is not a recognised mechanism; the hypersensitivity to GM-CSF in this disease comes from the signalling lesion, not from receptor numbers.
+- Inactivating NF1 is a separate and mutually exclusive route into the same pathway, found in about 10% of cases.

@@ -1,0 +1,110 @@
+@W 908ef94b6e
+- Omitting all alkylators is not what was done; cyclophosphamide and dacarbazine remain in the later COPDAC and COPP blocks of these regimens.
+- Radiotherapy alone does not cure advanced Hodgkin lymphoma and would add growth, cardiac and second-cancer toxicity, which is the opposite of the aim.
+- Replacing doxorubicin with mitoxantrone was not the substitution; both are anthracyclines or anthracenediones with cardiac rather than gonadal toxicity.
+- Halving the cyclophosphamide dose was not the change; the gonadotoxic agent singled out in boys was procarbazine.
+@W a02d1b3502
+- 95% against 60% exaggerates both the absolute results and the size of the difference, which was small and not significant.
+- No radiotherapy being significantly better is not the finding; the point is that it was not significantly worse, which is what allows omission.
+- 70% against 50% understates both arms considerably; event-free survival in rapid complete responders was in the mid-eighties.
+- Radiotherapy improving overall survival was not shown; overall survival was essentially identical, which is why the question is about event-free survival.
+@W 442c97f6a8
+- LMP1 is the EBV latent membrane protein that mimics a constitutively active CD40 receptor, and it is the mechanism in EBV-positive cases.
+- BCR-ABL1 is the chronic myeloid leukaemia fusion, a constitutively active tyrosine kinase, with no role in Hodgkin lymphoma.
+- NOTCH1 activation drives over half of T-ALL by releasing the intracellular domain to the nucleus; it is not the NF-kappaB route in Hodgkin lymphoma.
+- EBNA2 is an EBV latent protein expressed in type III latency, as in post-transplant disease; Reed-Sternberg cells show type II latency without it.
+@W aef51de3cc
+- A peak after 60 with nodular sclerosis is part of the bimodal high-income pattern, where the older peak is mixed cellularity and the young-adult peak nodular sclerosis.
+- No childhood cases at all is the opposite of the low-income pattern, which is defined by its early childhood peak.
+- A female predominance with nodular lymphocyte-predominant disease is wrong on both counts; that entity is strongly male-predominant.
+- A peak in infancy is not seen; the early peak falls before adolescence rather than in the first years of life.
+@W c55b9b82ff
+- 95% against 95% overstates the outcome for primary mediastinal B-cell lymphoma, which was the problem that prompted a change of regimen.
+- 30% against 85% understates the mediastinal result; it was about 66%, poor but not that poor.
+- 85% against 66% reverses the two groups; the mediastinal lymphomas did worse, not better.
+- 50% against 50% understates both and denies the difference that led to DA-EPOCH-R.
+@W 3071f435a7
+- Under 1% would mean the molecular and morphological classifications agreed almost perfectly, which would make the unclassifiable categories unnecessary.
+- About 50% overstates the disagreement; if half of cases were misclassified, morphology would be unusable.
+- About 80% would mean the two methods were essentially unrelated, which is not the case.
+- About 5% understates it; the quoted figure is about a fifth, which is why intermediate categories exist.
+@W 36bda140ec
+- A starry-sky pattern comes from tingible-body macrophages among rapidly dividing cells and is characteristic of Burkitt lymphoma.
+- Reed-Sternberg cells are the diagnostic cell of classic Hodgkin lymphoma, CD30 and CD15 positive with weak PAX5.
+- Langhans giant cells, with peripherally arranged nuclei, suggest granulomatous disease such as tuberculosis or sarcoidosis.
+- Plasmacytoid monocyte nodules are described in Castleman disease and in some reactive nodes, not in paediatric marginal zone lymphoma.
+@W a44763b060
+- About 25% is the proportion that is precursor B-cell lymphoblastic lymphoma, which typically presents with skin and bone disease rather than a mediastinal mass.
+- About 50% understates the T-cell share, which is roughly three quarters.
+- About 95% overstates it; a quarter of cases are B-lineage.
+- About 10% badly understates the T-cell proportion and would not fit the typical mediastinal presentation.
+@W 1be80579f5
+- CD4 is the MHC class II co-receptor on helper T cells and the receptor for HIV gp120, not for EBV.
+- CD19 is the B-cell co-receptor and the commonest immunotherapy target in B-ALL, but it is not the viral entry receptor.
+- CCR5 is a chemokine receptor used as an HIV co-receptor, the target of maraviroc and the basis of the CCR5-delta32 resistance.
+- CD40 is a costimulatory receptor on B cells whose signalling LMP1 mimics after infection, but it is not the entry receptor.
+@W 6d84d7e846
+- Kaposi sarcoma is the classic HIV-associated tumour in adults, driven by HHV-8, and is relatively less prominent in children.
+- Hodgkin lymphoma occurs with increased frequency in HIV infection at all ages and is not the paediatric-specific excess described.
+- Cervical carcinoma is an HPV-driven AIDS-defining cancer of adult women and cannot explain a paediatric pattern.
+- Burkitt lymphoma occurs in both children and adults with HIV, so it does not distinguish the two groups.
+@W 4557802632
+- PTLD being always T-cell derived is wrong; the great majority are B-cell proliferations, which is why rituximab works at all.
+- Rituximab never selecting CD20-negative clones is incorrect; treatment pressure can select antigen-negative disease, as with CD19 after blinatumomab.
+- EBV masking the antigen is not a recognised mechanism; the virus drives proliferation rather than hiding surface markers.
+- PTLD never expressing B-cell markers is wrong; CD79a and CD22 are typically retained even when CD20 is lost.
+@W 009427f6bc
+- Both integrating is wrong for EBV, which persists as a circular episome tethered to host chromatin by EBNA1.
+- Both persisting as episomes is wrong for the retroviruses, whose life cycle requires integration by the viral integrase.
+- EBV integrating with HIV episomal reverses the two entirely.
+- Retroviruses not establishing latency is incorrect; latent proviral reservoirs are precisely why HIV cannot be eradicated by antiretroviral therapy.
+@W 4755871962
+- CD1a with CD207 and S100 is the Langerhans cell histiocytosis profile; CD207 is langerin, the protein of the Birbeck granule.
+- CD30 with ALK defines anaplastic large cell lymphoma, usually from the NPM1-ALK fusion of t(2;5).
+- CD68 and CD163 negative is the opposite of juvenile xanthogranuloma, which is a macrophage-lineage lesion expressing both.
+- CD1a positive with CD207 negative suggests an indeterminate cell histiocytosis rather than juvenile xanthogranuloma.
+@W e72ef4e92f
+- Rituximab depletes B cells and is used in EBV-driven haemophagocytosis to remove the viral reservoir, but it is not the approved agent for primary disease.
+- Tocilizumab blocks the IL-6 receptor and is used for cytokine release syndrome after CAR-T, where IL-6 rather than interferon gamma is the driver.
+- Imatinib is a BCR-ABL1 and KIT inhibitor with no role in haemophagocytic lymphohistiocytosis.
+- Alemtuzumab is an anti-CD52 antibody used as salvage and as a bridge to transplant, but it was not the agent approved for this indication.
+@W 388050d546
+- Being diagnostic on its own is wrong; ferritin is one of eight HLH-2004 criteria and a raised level has many other causes.
+- Excluding haemophagocytic lymphohistiocytosis is the opposite; a level above 500 is sensitive, so a normal ferritin argues against the diagnosis.
+- Being relevant only in adults is wrong; the threshold comes from paediatric criteria.
+- Being specific for primary disease is incorrect; secondary haemophagocytosis from infection, malignancy or rheumatic disease raises ferritin just as high.
+@W ab27e790cb
+- Always BRAF V600E is not the case; BRAF V600E dominates Langerhans cell histiocytosis and Erdheim-Chester disease, whereas Rosai-Dorfman carries a mixture of MAPK lesions.
+- Monoclonal immunoglobulin heavy chain rearrangement would indicate a B-cell lymphoma; the proliferating cell here is a histiocyte.
+- EBV in all cases is not found; no single virus has been established as the cause.
+- Clonal T-cell receptor rearrangement would indicate a T-cell lymphoma, again the wrong lineage for a histiocytic proliferation.
+@W cb2cdd13a3
+- T1 without contrast is the least sensitive sequence for leptomeningeal disease, since the whole point of contrast is to show meningeal enhancement.
+- MR angiography images vessels and is used for vascular malformations and vasculopathy after radiotherapy.
+- Arterial spin labelling measures perfusion without contrast and helps grade tumours, but it is not the sequence for leptomeningeal spread.
+- MR spectroscopy for lactate reflects anaerobic metabolism and necrosis, useful in distinguishing recurrence from radiation change rather than in detecting meningeal disease.
+@W 6c56edf5f1
+- About 95% overstates it considerably; if that were the result, observation after gross total resection would be uncontroversial.
+- About 20% understates it; the outcome was good enough to make observation reasonable in selected children.
+- About 85% overstates it, and would imply adjuvant therapy was almost never needed.
+- About 40% understates it; the reported figure was about 61%.
+@W 475cfc35c2
+- Carboplatin with vincristine being clearly superior reverses the modest finding, which slightly favoured the thioguanine-based regimen in non-NF1 patients.
+- Neither regimen having activity contradicts the main message, which is that both delayed radiotherapy successfully.
+- The thioguanine regimen being superior specifically in NF1 patients is the wrong subgroup; the modest advantage was seen in non-NF1 children, and alkylator toxicity is especially unwelcome in NF1.
+- Radiotherapy being better than both misses the design; radiotherapy was the thing being postponed, not a comparator arm.
+@W db9776db7e
+- Restricted diffusion with a low apparent diffusion coefficient is the pattern of a densely cellular tumour such as medulloblastoma or lymphoma, and is the opposite of what is described at presentation.
+- A normal coefficient with high fractional anisotropy would indicate intact white matter tracts, whereas the tracts are displaced and disrupted.
+- No diffusion change until progression is incorrect; the abnormality is present from diagnosis and shifts during treatment.
+- A low coefficient with haemorrhage is not typical; haemorrhage into a diffuse midline glioma is uncommon at presentation.
+@W 6c3acebdff
+- Under 5% understates it and would make staging investigations largely unnecessary, which they are not.
+- About 60% overstates it; most of these infants present with localised disease even though the prognosis is poor.
+- About 90% overstates it considerably; metastasis is a minority presentation.
+- Exactly 50% is too high and too precise for the reported range of 20 to 30%.
+@W dec0de85ef
+- Equal frequency denies a well-documented geographical difference, which is one of the clearest in neuro-oncology.
+- Being rarer in East Asia reverses the pattern; intracranial germ cell tumours are several times commoner there.
+- Occurring only in adults is wrong; these are tumours of the second decade, presenting with diabetes insipidus or Parinaud syndrome.
+- About 50% of paediatric brain tumours overstates it by more than threefold.

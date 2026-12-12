@@ -9,10 +9,10 @@ Q: How does the excess ALL incidence in Hispanic children change with age?
 - Lower than white children
 - About 200% higher in infancy
 E: The excess tracks Native American ancestry and risk alleles such as GATA3 and ARID5B.
-W: Not only infancy.
-W: Not equal.
-W: Not lower.
-W: 200% overestimates.
+W: Higher only in infancy is wrong; the excess is present through childhood and widens in adolescence.
+W: Equality with white children contradicts a consistently reported disparity, which tracks Native American genetic ancestry.
+W: Lower than white children reverses the direction; Hispanic children have the highest ALL incidence of any United States group.
+W: About 200% higher in infancy overstates the magnitude and puts the peak in the wrong age band.
 Q: Why should an infant with aniridia have array CGH?
 * To determine whether the PAX6 deletion extends to WT1 (WAGR), which indicates Wilms tumour risk
 - To diagnose retinoblastoma
@@ -20,10 +20,10 @@ Q: Why should an infant with aniridia have array CGH?
 - To detect MYCN amplification
 - To find BWS methylation changes
 E: WT1 deletion carries a high Wilms risk, so these children need renal ultrasound surveillance.
-W: RB is unrelated.
-W: FA is unrelated.
-W: MYCN is unrelated.
-W: BWS is unrelated.
+W: Diagnosing retinoblastoma is unrelated; retinoblastoma is diagnosed by examination under anaesthesia and is caused by RB1 on chromosome 13.
+W: Screening for Fanconi anaemia is unrelated to aniridia and is done by chromosomal breakage testing with diepoxybutane or mitomycin C.
+W: Detecting MYCN amplification is a neuroblastoma test performed on tumour tissue, not a constitutional investigation for aniridia.
+W: Finding Beckwith-Wiedemann methylation changes concerns 11p15, a different region from the 11p13 deletion that links aniridia to Wilms tumour.
 Q: What dual products does CDKN2A encode?
 * p16INK4A (CDK4/6 inhibitor) and, via an alternative reading frame, p14/p19ARF (MDM2 inhibitor)
 - p53 and MDM2
@@ -31,10 +31,10 @@ Q: What dual products does CDKN2A encode?
 - p21 and p27
 - Cyclin D1 and CDK4
 E: A single 9p21 deletion therefore disables both the RB and p53 pathways.
-W: p53/MDM2 are separate genes.
-W: RB1/E2F1 are separate genes.
-W: p21/p27 are separate genes.
-W: Cyclin D1/CDK4 are separate genes.
+W: p53 and MDM2 are separate genes on chromosomes 17 and 12; CDKN2A acts on that pathway indirectly, through p14ARF inhibiting MDM2.
+W: RB1 and E2F1 are separate genes; CDKN2A acts on that pathway indirectly too, through p16 inhibiting CDK4 and CDK6 so that RB stays unphosphorylated.
+W: p21 and p27 are cyclin-dependent kinase inhibitors encoded by CDKN1A and CDKN1B, different genes on different chromosomes.
+W: Cyclin D1 and CDK4 are the targets p16 inhibits, not products of the CDKN2A locus.
 Q: How does the H3K27M mutation alter chromatin?
 * It inhibits PRC2/EZH2, causing global loss of H3K27 trimethylation
 - It increases H3K27me3 globally
@@ -42,10 +42,10 @@ Q: How does the H3K27M mutation alter chromatin?
 - It deletes SMARCB1
 - It blocks histone acetylation by EP300
 E: H3K27M defines diffuse midline glioma, H3 K27-altered (DIPG).
-W: It decreases H3K27me3.
-W: It does not activate DNMT3A.
-W: It does not delete SMARCB1.
-W: It does not block EP300.
+W: Increasing H3K27me3 globally is the opposite of what happens; the mutant histone poisons EZH2 and the mark is lost genome-wide.
+W: Activating DNMT3A is not the mechanism; DNA methyltransferase mutations occur in AML and in some gliomas but are a separate lesion.
+W: Deleting SMARCB1 is the mechanism of rhabdoid tumour and atypical teratoid/rhabdoid tumour, a different chromatin lesion entirely.
+W: Blocking histone acetylation by EP300 is not how K27M acts; EP300 and CREBBP write acetyl marks, and their loss is a feature of relapsed ALL.
 Q: Which assisted-reproduction association does Pizzo describe?
 * Increased BWS risk, with 4 of 16 hepatoblastoma patients conceived by ART having BWS
 - Increased retinoblastoma in all IVF children
@@ -53,10 +53,10 @@ Q: Which assisted-reproduction association does Pizzo describe?
 - No association with imprinting disorders
 - Increased Down syndrome only
 E: ART is linked to imprinting disorders (BWS from IC2 loss of methylation), which carry embryonal tumour risks.
-W: RB was not increased in all.
-W: Wilms risk was not decreased.
-W: There is an imprinting association.
-W: Down syndrome is not the link.
+W: Increased retinoblastoma in all children conceived by assisted reproduction is not the described association; the link reported is with imprinting disorders.
+W: A decreased Wilms risk is the opposite of what an imprinting disorder would produce; Beckwith-Wiedemann syndrome raises embryonal tumour risk.
+W: No association with imprinting disorders contradicts the central observation, which is loss of methylation at imprinting centre 2.
+W: Increased Down syndrome is a maternal age effect rather than a consequence of the technique, and is not the association described.
 Q: In COG AHEP0731, which biopsy approach had the fewest complications?
 * Percutaneous image-guided biopsy
 - Open wedge biopsy
@@ -64,7 +64,7 @@ Q: In COG AHEP0731, which biopsy approach had the fewest complications?
 - Fine-needle aspiration only
 - Excisional biopsy
 E: Core needle biopsy gives enough tissue for histology and biology with less morbidity.
-W: Open biopsy has more complications.
-W: Laparoscopy has more complications.
-W: FNA is inadequate.
-W: Excision is more morbid.
+W: Open wedge biopsy gives generous tissue but at the cost of a laparotomy, with more bleeding and more delay before chemotherapy.
+W: Laparoscopic biopsy is less morbid than open surgery but still carries more complications than image-guided core needle biopsy.
+W: Fine-needle aspiration gives cytology only, which is inadequate for histological subtyping and for the biology studies these protocols require.
+W: Excisional biopsy of a liver tumour is the most morbid option of all and is not appropriate before chemotherapy in a PRETEXT-staged tumour.
