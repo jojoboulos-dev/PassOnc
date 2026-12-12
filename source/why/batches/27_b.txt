@@ -1,0 +1,209 @@
+@W cd8bad51d6
+E: Osteosarcoma is the most common second cancer after heritable retinoblastoma, in and outside radiation fields.
+- Cutaneous melanoma is increased too, but it is less common than osteosarcoma.
+- AML is linked to etoposide and alkylators, but it is not the main second cancer here.
+- Breast cancer risk may rise in adult survivors, but it is less common than sarcomas.
+- Glioblastoma is not a typical second cancer; brain tumours here are mostly pineoblastoma in early childhood.
+
+@W c606b8bb8e
+E: External beam radiotherapy roughly triples the risk of second cancers in heritable retinoblastoma.
+- Radiotherapy does raise the risk, mostly within the field.
+- Radiotherapy raises the risk; it never lowers it.
+- The increase is far more than 10%.
+- A 50-fold rise overstates it.
+
+@W d55c445255
+E: Episcleral plaque brachytherapy gives a very local dose and has not been shown to raise second-cancer risk.
+- Photon external beam radiotherapy irradiates the orbit and face and raises sarcoma risk.
+- Whole-orbit radiotherapy raises the risk of in-field sarcomas.
+- Craniospinal irradiation exposes a large volume and raises second-cancer risk.
+- Total body irradiation raises second-cancer risk.
+
+@W 383d3be37c
+E: About 60% of second cancers after retinoblastoma arise within the radiation field; the rest arise elsewhere because of the germline RB1 variant.
+- 10% understates it.
+- 30% understates it.
+- 90% overstates it; many arise outside the field.
+- Sarcomas and melanomas arise outside the field too.
+
+@W e19c69f4d9
+E: 13q deletion syndrome causes developmental delay and facial features such as hypertelorism and micrognathia, with retinoblastoma risk.
+- Macroglossia and hemihypertrophy are features of Beckwith–Wiedemann syndrome.
+- Café-au-lait macules are a feature of NF1.
+- Aniridia is part of WAGR syndrome (11p13 deletion).
+- Radial ray defects suggest Fanconi anaemia or Rothmund–Thomson syndrome.
+
+@W 0539743cc7
+E: Lanzkowsky advises routine clinical review with prompt work-up of symptoms; regular whole-body MRI has not been shown to help.
+- Annual whole-body MRI from birth is used by some centres, but Lanzkowsky says its value is unproven.
+- PET-CT adds radiation, which carriers should avoid.
+- Bone scans add radiation.
+- Regular CT adds radiation.
+
+@W 9ef82dd516
+E: 13q deletion syndrome combines developmental delay, dysmorphic features and retinoblastoma.
+- Aniridia is part of WAGR syndrome.
+- Hemihypertrophy is a feature of Beckwith–Wiedemann syndrome.
+- Café-au-lait spots are a feature of NF1.
+- Polycythaemia is not a feature.
+
+@W f5dfddbe6f
+E: Survivors of heritable retinoblastoma are at risk of osteosarcoma, soft-tissue sarcomas and melanoma.
+- Wilms tumour is linked to WT1 and 11p15, not RB1.
+- Neuroblastoma is not linked to RB1.
+- Hodgkin lymphoma is not a main risk.
+- AML is not the main risk.
+
+@W 536b42fae6
+E: About 35–40% of heritable retinoblastoma survivors develop a second cancer by age 50, more after radiotherapy.
+- 1% understates it; that is closer to non-heritable survivors.
+- 90% overstates it.
+- 5% understates it.
+- 70% overstates it.
+
+@W d7c7c7e187
+E: Radiotherapy before 1 year of age markedly raises second-cancer risk in heritable retinoblastoma.
+- Radiotherapy raises the risk.
+- Age at radiotherapy has a clear effect.
+- Radiotherapy raises osteosarcoma risk in the field.
+- Late effects also include orbital growth problems and second cancers.
+
+@W 336245687b
+E: CT is avoided because ionising radiation raises second-cancer risk in germline RB1 carriers; MRI and ultrasound are used.
+- CT shows calcification well; that is not the reason to avoid it.
+- CT is more sensitive than plain X-ray.
+- Contrast toxicity is not the reason.
+- Imaging does not spread tumour.
+
+@W 6603f24ec0
+E: Pineoblastoma is screened for with brain MRI at diagnosis and periodically per protocol.
+- CT adds radiation and is avoided.
+- PET is not used for this.
+- Lumbar puncture is not routine.
+- Skull X-ray cannot show a pineal tumour.
+
+@W 3256d68d75
+E: Leiomyosarcoma is a recognised late second cancer in heritable retinoblastoma, in or near the radiation field or in later adulthood.
+- It does occur.
+- It is linked to the germline RB1 variant, not to unilateral non-heritable disease.
+- It occurs in both sexes.
+- It is linked to radiation and RB1, not chemotherapy.
+
+@W f6d7cef579
+E: Survivors of heritable retinoblastoma are advised to avoid tobacco and minimise UV and ionising radiation.
+- High-dose vitamin A is not recommended.
+- Daily aspirin is not recommended.
+- Exercise is encouraged.
+- Advice is needed because of lifelong second-cancer risk.
+
+@W 0deb7c9dae
+E: Cutaneous melanoma risk is increased in heritable retinoblastoma survivors, so the skin should be examined.
+- Risk is increased, not decreased.
+- Risk is raised.
+- The raised risk is cutaneous, not ocular.
+- The risk is raised even without radiotherapy.
+
+@W cf88f35e4b
+E: Flexner–Wintersteiner rosettes are characteristic of retinoblastoma.
+- Homer Wright rosettes occur in neuroblastoma and medulloblastoma.
+- Perivascular pseudorosettes are typical of ependymoma.
+- Call–Exner bodies are typical of granulosa cell tumour.
+- Schiller–Duval bodies are typical of yolk sac tumour.
+
+@W 80529217f5
+E: Leukocoria, a white pupillary reflex, is the most common presenting sign of retinoblastoma.
+- Strabismus is the second most common sign.
+- Proptosis means orbital spread.
+- Hyphema is uncommon.
+- Nystagmus is uncommon.
+
+@W bb86dedcd5
+E: Persistent fetal vasculature is a common mimic of retinoblastoma in children under 2 years.
+- Toxocariasis occurs mainly in older children who have contact with dogs and soil.
+- Familial exudative vitreoretinopathy is less common.
+- Uveal melanoma is an adult tumour.
+- Optic glioma causes vision loss and proptosis, not leukocoria.
+
+@W f2c096ecf7
+E: Biopsy is avoided because it can rupture the eye and seed tumour inside and outside it.
+- Histology is diagnostic; the problem is seeding.
+- Vascularity is not the reason.
+- MRI is not always diagnostic; diagnosis rests on examination under anaesthesia.
+- Biopsy does not need enucleation; it is avoided because of seeding.
+
+@W d2c6e521f2
+E: CT of the brain and orbits is avoided because radiation raises second-cancer risk in RB1 carriers.
+- MRI of the brain and orbits is the preferred imaging.
+- Ultrasound biomicroscopy is safe and helps assess the anterior segment.
+- OCT is safe.
+- RetCam imaging is safe.
+
+@W 79e235d6e0
+E: Retinoma (retinocytoma) does not shrink with chemotherapy and carries about a 5% risk of turning malignant.
+- It is not always bilateral.
+- It is benign, not more aggressive.
+- It lacks necrosis and mitoses; Flexner–Wintersteiner rosettes and necrosis are retinoblastoma features.
+- Retinoma is observed, not enucleated.
+
+@W 578d722f48
+E: In a COG study, central review revised about 16% of local retinoblastoma pathology reports.
+- 1% understates it.
+- 50% overstates it.
+- 80% overstates it.
+- 5% understates it.
+
+@W 8bdd40f36c
+E: Flexner–Wintersteiner rosettes show photoreceptor differentiation in retinoblastoma.
+- Neuroblastoma shows Homer Wright rosettes.
+- Ewing sarcoma shows Homer Wright rosettes at most.
+- Medulloblastoma shows Homer Wright rosettes.
+- Ependymoma shows perivascular pseudorosettes.
+
+@W 1ecb6c834a
+E: Calcification in an intraocular mass of a young child strongly suggests retinoblastoma.
+- Coats disease has exudates without calcification.
+- Persistent fetal vasculature has no calcification.
+- Toxocariasis rarely calcifies.
+- Retinopathy of prematurity has no calcification.
+
+@W 87e09b8003
+E: Retinoblastoma is diagnosed by examination under anaesthesia with indirect ophthalmoscopy, plus ultrasound and MRI.
+- Biopsy is avoided because of seeding.
+- CT is avoided because of radiation.
+- No blood test diagnoses it; blood RB1 testing shows heritability only.
+- No urine test diagnoses it; urine catecholamines are for neuroblastoma.
+
+@W 5bc95368fd
+E: A pseudohypopyon in retinoblastoma is a layer of tumour cells in the anterior chamber.
+- A true hypopyon is pus from infection.
+- A layer of blood is a hyphema.
+- A cataract is a lens opacity.
+- A corneal ulcer is a corneal defect.
+
+@W a6db9fff89
+E: Coats disease has exudative retinal telangiectasia without calcification and occurs mostly in boys.
+- Calcification suggests retinoblastoma.
+- Coats disease is usually unilateral.
+- Coats disease is not familial.
+- Rosettes are a feature of retinoblastoma histology.
+
+@W c1ccf389db
+E: Persistent fetal vasculature presents with a small eye, leukocoria and cataract.
+- A calcified mass suggests retinoblastoma.
+- A pseudohypopyon suggests retinoblastoma.
+- Proptosis suggests orbital disease.
+- Hypopyon suggests infection.
+
+@W c0781f06de
+E: Massive choroidal invasion, post-laminar optic nerve invasion and scleral invasion are high-risk features after enucleation.
+- Focal choroidal invasion alone is low risk.
+- Pre-laminar optic nerve invasion alone is low risk.
+- Retinoma is benign.
+- Calcification is common and carries no risk.
+
+@W 21bd22f80c
+E: The red reflex should be checked at birth and at every routine well-child visit.
+- Waiting for symptoms delays diagnosis.
+- Age 5 is too late; most cases are diagnosed by 2 years.
+- Both sexes need screening.
+- Screening is recommended.

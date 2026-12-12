@@ -1,0 +1,209 @@
+@W 0a5290a903
+E: About half of retinoblastoma (Lanzkowsky gives about 40–50%) is heritable, from a germline RB1 variant; the rest comes from two somatic hits.
+- 10% is far too low; all bilateral cases alone make up about a quarter of all retinoblastoma.
+- 25% matches the share of bilateral cases, but heritable cases also include about 15% of unilateral ones.
+- 75% overstates it; most unilateral cases are not heritable.
+- 90% overstates it; 90% is the share of heritable cases that are new (de novo) mutations.
+
+@W f65bdaafdd
+E: Retinoblastoma makes up about 13% of cancers in the first year of life, but only about 3% of cancers under 15 years.
+- 3% is its share of all cancers under 15 years, not in infancy.
+- 1% is far too low.
+- 25% overstates it; neuroblastoma is the most common cancer in infancy.
+- 40% overstates it.
+
+@W 6824a5a6d5
+E: About 10–15% of children with unilateral retinoblastoma and no family history still carry a germline RB1 variant, so germline testing is recommended.
+- Unilateral disease does not exclude a germline variant.
+- Testing is recommended, as it decides screening for the child, siblings and future offspring.
+- Most unilateral patients never develop disease in the other eye.
+- Familial retinoblastoma is usually bilateral and presents earlier.
+
+@W 36777bdcc8
+E: Heritable retinoblastoma typically presents in the first year with bilateral, multifocal tumours.
+- A single unilateral tumour at about 2–3 years is typical of non-heritable retinoblastoma.
+- Presentation after 5 years is rare and is usually unilateral and non-heritable.
+- An orbital mass in an adolescent suggests rhabdomyosarcoma or other orbital tumours.
+- An isolated pineal tumour without eye tumours is pineoblastoma, not typical heritable retinoblastoma; with eye tumours it is trilateral disease.
+
+@W 2a0efaf201
+E: Only about 15% of heritable retinoblastoma has a family history; most cases are new germline mutations.
+- 50% overstates it.
+- About 85% have no family history; that is the reverse figure.
+- 95% overstates it.
+- 5% understates it.
+
+@W 2cd45aac5d
+E: The median age at diagnosis of retinoblastoma is about 2 years; two-thirds are diagnosed by then.
+- Diagnosis at 6 months is typical only of bilateral or familial cases found early.
+- 4 years is older than the median.
+- 5 years is about the age after which retinoblastoma is rare.
+- 7 years is well past the usual age.
+
+@W 7d767e7e50
+E: Retinoblastoma occurs in about 1 in 15,000–20,000 live births.
+- 1 in 1,000 is far too common.
+- 1 in 500,000 is far too rare.
+- 1 in 100 is far too common.
+- 1 in 5 million is far too rare.
+
+@W ccfc16676a
+E: About 25–30% of retinoblastoma is bilateral, and all bilateral cases are heritable.
+- 5% understates it.
+- 60% is closer to the share of non-heritable unilateral cases.
+- 90% overstates it.
+- 10% understates it.
+
+@W 8db0731dc4
+E: Bilateral retinoblastoma is diagnosed at a median of about 12 months, earlier than unilateral disease (about 2 years).
+- 3 years is older than the median for unilateral disease.
+- 5 years is about when retinoblastoma becomes rare.
+- Age at diagnosis varies; it is not fixed at 6 months.
+- 8 years is far too old.
+
+@W 9882898132
+E: Survival from retinoblastoma exceeds 95% in high-income countries.
+- About 50% is closer to survival in some low-income countries.
+- 30% is far too low for high-income settings.
+- 70% is too low for high-income settings.
+- 10% is far too low.
+
+@W 259f6505dc
+E: Worldwide, late diagnosis with extraocular spread is the main reason for poor outcomes.
+- Tumour genetics affects laterality and second cancers, but delay matters more for survival.
+- Sex does not affect outcome.
+- Laterality affects treatment, but survival depends mainly on stage at diagnosis.
+- Blood group has no effect.
+
+@W 24371465c3
+E: Retinoblastoma rarely presents after 5 years of age.
+- Many children present after 1 year; the median is 2 years.
+- Many children present after 2 years, mostly with unilateral disease.
+- Presentation at 15 years would be exceptional; the cut-off is much earlier.
+- Most children present after 6 months.
+
+@W 09d9554554
+E: Retinoblastoma has no consistent sex or racial predilection.
+- There is no male predominance.
+- There is no female predominance.
+- It occurs in all populations.
+- It occurs in all populations.
+
+@W 32ba00d01d
+E: New germline RB1 mutations are linked to advanced paternal age, as most arise on the paternal allele.
+- Young maternal age is not associated.
+- Advanced maternal age is linked to chromosome non-disjunction, such as trisomy 21, not to new RB1 mutations.
+- There is an association with paternal age.
+- Older, not younger, fathers carry the risk.
+
+@W 4a1981c7d4
+E: Strabismus in retinoblastoma means the macula is involved and central vision is lost.
+- Orbital invasion causes proptosis.
+- CNS metastasis causes headache, vomiting or neurological signs.
+- Cataract causes leukocoria from the lens, not strabismus.
+- Glaucoma causes a red, painful eye and, in infants, an enlarged eye.
+
+@W a0aab95f03
+E: RB1 lies at 13q14.
+- 11p13 holds WT1, linked to WAGR and Wilms tumour.
+- 17p13 holds TP53, linked to Li–Fraumeni syndrome.
+- 1p36 deletion is an adverse marker in neuroblastoma.
+- 22q11 holds the DiGeorge region and EWSR1 at 22q12.
+
+@W cc624644ba
+E: In Knudson's two-hit model, the first hit can be germline or somatic, but the second hit is always somatic.
+- If both hits were germline, every cell would lack RB1, which is not viable.
+- The hits are not required to come from the father; paternal origin applies only to most new germline mutations.
+- Heritable retinoblastoma still needs a second, somatic hit in the retinal cell.
+- The second hit is a somatic event in the retina, often loss of heterozygosity.
+
+@W 7e7c2b65bd
+E: RB protein holds cells in G1 by binding and inhibiting the E2F transcription factors, such as E2F1.
+- MYCN is amplified in some RB1-normal retinoblastomas, but it is not the factor RB controls.
+- p53 is a separate checkpoint protein, mutated in Li–Fraumeni syndrome.
+- NF-κB is an inflammatory signalling factor, unrelated to RB.
+- WT1 is a transcription factor linked to Wilms tumour.
+
+@W 90226d53f7
+E: About 90% of new germline RB1 mutations are on the paternal allele, from errors in sperm production.
+- Maternal origin is uncommon.
+- Origin is not equal between parents.
+- Origin does not depend on the child's sex.
+- Parental origin can be found by testing.
+
+@W 987b15eb24
+E: MYCN-amplified retinoblastoma with normal RB1 is unilateral, aggressive, and diagnosed very early, at a median of about 4 months.
+- It presents in infancy, not adolescence.
+- It is unilateral and unifocal.
+- It does not regress.
+- Its histology is aggressive and undifferentiated, unlike a benign retinoma.
+
+@W a7fe478629
+E: A germline RB1 variant has a penetrance of about 90–95%.
+- 50% understates it; it is the chance of passing the variant on.
+- 30% understates it, though low-penetrance variants exist.
+- 70% understates it.
+- Penetrance is incomplete; some carriers never develop tumours.
+
+@W c4301f0d1e
+E: Non-heritable unilateral unifocal retinoblastoma, from two somatic hits, is the most common form, about 60% of cases.
+- New germline (sporadic heritable) cases are the next most common.
+- Familial cases are about 10–15% of heritable retinoblastoma.
+- Mosaic cases are uncommon.
+- 13q deletion syndrome is rare.
+
+@W f752b63870
+E: Mosaic retinoblastoma passes to offspring only if the post-zygotic mutation is present in the germ cells.
+- Bilateral disease does not by itself decide transmission in a mosaic patient.
+- MYCN amplification occurs in RB1-normal tumours and is not inherited.
+- Which parent carries it does not decide transmission.
+- Radiotherapy does not affect transmission.
+
+@W 0081240f48
+E: A negative blood RB1 test makes heritable retinoblastoma much less likely, but low-level mosaicism can still be missed.
+- Blood testing cannot rule out mosaicism completely.
+- Siblings still need screening unless the tumour's mutations are known and absent from blood.
+- A negative test does not prove mosaicism.
+- A negative blood test says nothing about MYCN amplification.
+
+@W 3f771b0e6d
+E: Cell-free DNA from aqueous humour, taken at intravitreal injection, is used as a liquid biopsy for retinoblastoma.
+- Tears carry too little tumour DNA.
+- Urine catecholamines are a neuroblastoma marker.
+- Vitreous needle biopsy risks seeding tumour outside the eye.
+- Saliva does not carry tumour DNA.
+
+@W 0b1e0900b6
+E: About 90% of germline RB1 carriers develop retinoblastoma, often bilateral and multifocal.
+- 10% understates it.
+- 50% is the chance of passing the variant to a child, not penetrance.
+- Penetrance is high but incomplete.
+- Most carriers develop tumours.
+
+@W 33bc601e51
+E: A survivor of heritable retinoblastoma passes the RB1 variant to 50% of children (autosomal dominant).
+- 5% understates it.
+- 25% is the risk for an autosomal recessive condition.
+- 100% overstates it; each child has a one in two chance.
+- 1% is the risk when no germline variant is found.
+
+@W 45054e462d
+E: When no germline variant is found and the tumour's mutations are known, offspring risk is close to that of the general population, under 1%.
+- 50% applies to germline carriers.
+- 25% overstates it.
+- 10% overstates it.
+- 100% is never the risk.
+
+@W 1b5a6f56b9
+E: Preimplantation genetic diagnosis can be offered to germline RB1 carriers.
+- Parents without an RB1 variant do not need it.
+- Unilateral patients without a germline variant do not need it.
+- It is offered to all germline carriers, not only mosaics.
+- It is offered to carriers.
+
+@W 020ca435b6
+E: Low-penetrance RB1 variants are usually missense or promoter mutations that leave partial protein function.
+- Large deletions remove the gene and are high penetrance.
+- Nonsense mutations truncate the protein and are high penetrance.
+- Frameshift mutations truncate the protein and are high penetrance.
+- MYCN amplification occurs in RB1-normal tumours.

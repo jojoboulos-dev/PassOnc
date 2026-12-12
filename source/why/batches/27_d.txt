@@ -1,0 +1,104 @@
+@W c0f78903e6
+E: Standard chemoreduction for intraocular retinoblastoma is carboplatin, etoposide and vincristine (CEV), for 6 cycles.
+- VAC is the regimen for rhabdomyosarcoma.
+- Cisplatin, doxorubicin and methotrexate is close to MAP, the osteosarcoma regimen.
+- ICE is a relapse regimen for solid tumours.
+- Cytarabine and daunorubicin is AML induction.
+
+@W 8128733f69
+E: Pre-laminar optic nerve invasion alone is low risk and does not need adjuvant chemotherapy.
+- Massive choroidal invasion (3 mm or more) does need adjuvant chemotherapy.
+- Post-laminar optic nerve invasion does need adjuvant chemotherapy.
+- Tumour at the cut end of the optic nerve needs chemotherapy and radiotherapy.
+- Extrascleral extension into the orbit needs chemotherapy and radiotherapy.
+
+@W e290aba3aa
+E: Tumour at the cut end of the optic nerve needs orbital radiotherapy as well as adjuvant chemotherapy.
+- Massive choroidal invasion alone needs chemotherapy only.
+- Post-laminar invasion with a clear margin needs chemotherapy only.
+- Anterior segment invasion needs chemotherapy only.
+- Focal choroidal invasion needs no further therapy.
+
+@W 7dddcb16c1
+E: Melphalan is the main drug injected into the vitreous for seeds, sometimes with topotecan.
+- Carboplatin is given periocularly (subtenon), not usually intravitreally.
+- Vincristine is given systemically.
+- Intravitreal methotrexate is used for vitreoretinal lymphoma.
+- Etoposide is given systemically.
+
+@W 5445060951
+E: About a quarter of children having intra-arterial chemotherapy have an autonomic cardiorespiratory reflex, with hypoxia, bradycardia and hypotension.
+- Anaphylaxis to melphalan is rare.
+- Stroke is a rare complication.
+- Renal failure is rare.
+- Tumour lysis does not occur with this local therapy.
+
+@W ab924dcb26
+E: Group A eyes can usually be treated with focal therapy (laser or cryotherapy) alone.
+- Group C usually needs chemotherapy with focal therapy.
+- Group D needs chemotherapy, often intra-arterial.
+- Unilateral Group E eyes are usually enucleated.
+- Group A can be treated focally without chemotherapy.
+
+@W b9a1780491
+E: Infants under 10 kg receive chemotherapy dosed by weight (mg/kg), not body surface area.
+- A fixed 50% BSA reduction is not the rule.
+- BSA dosing overdoses small infants.
+- Adult doses would be lethal.
+- Dosing by age in months is not used.
+
+@W abd1e1e507
+E: Plaque brachytherapy suits solitary medium-sized tumours more than 3 mm from the optic disc or fovea.
+- Diffuse vitreous seeds need intra-arterial or intravitreal chemotherapy.
+- Tumours touching the disc cannot be covered safely by a plaque.
+- Orbital disease needs systemic therapy and radiotherapy.
+- Trilateral retinoblastoma is a CNS tumour.
+
+@W 95751808a2
+E: Cryotherapy suits small tumours (about 3 mm or less across, 2 mm or less high), usually anterior, with triple freeze–thaw.
+- Large tumours with seeds need chemotherapy.
+- Optic nerve invasion needs enucleation.
+- Neovascular glaucoma needs enucleation.
+- Orbital recurrence needs systemic therapy and radiotherapy.
+
+@W d2843aa5b9
+E: For stage 2–3 extraocular retinoblastoma, vincristine, etoposide, cisplatin and cyclophosphamide with radiotherapy gives about 70% survival.
+- 10% understates it.
+- 30% understates it.
+- 95% is the survival of intraocular disease.
+- 50% understates it, and stem cell transplant is kept for stage 4.
+
+@W 81ebafddbf
+E: About a third of children enucleated for unilateral Group E retinoblastoma have high-risk pathology and need adjuvant chemotherapy.
+- Some need adjuvant chemotherapy.
+- 5% understates it.
+- Two-thirds overstates it.
+- Not all need it; only those with high-risk features.
+
+@W fb8ce39fff
+E: Choroidal atrophy and rhegmatogenous retinal detachment after intra-arterial chemotherapy can cause permanent blindness.
+- Cataract can be removed surgically.
+- Corneal ulcer is not a typical complication.
+- Strabismus does not cause blindness.
+- Ptosis does not cause blindness.
+
+@W cf24bb42f9
+E: Plaque brachytherapy for retinoblastoma prescribes about 30–35 Gy to the tumour apex, per the bank's source.
+- 4 Gy is far too low.
+- 70 Gy is too high.
+- 12 Gy is too low.
+- 100 Gy is far too high.
+
+@W 304e75c5a3
+E: Laser or thermotherapy is best for small posterior tumours.
+- Diffuse seeds need intra-arterial or intravitreal chemotherapy.
+- Orbital tumours need systemic therapy.
+- Anterior chamber tumours need enucleation.
+- Group E eyes need enucleation.
+
+@W b506772221
+E: Periocular carboplatin is used with systemic chemotherapy as added treatment for vitreous seeds.
+- Group E eyes need enucleation.
+- Orbital disease needs systemic therapy and radiotherapy.
+- Metastatic disease needs systemic therapy.
+- It does not replace enucleation.

@@ -1,0 +1,209 @@
+@W 2d0d796d6a
+E: Trilateral retinoblastoma is bilateral (heritable) retinoblastoma with a pineoblastoma.
+- A suprasellar embryonal tumour is a recognised variant (sometimes called quadrilateral), but the pineal is the classic site.
+- Cerebellar tumours such as medulloblastoma are not part of trilateral disease.
+- The optic chiasm can be reached by spread along the optic nerve, but that is metastasis, not trilateral disease.
+- Marrow involvement is haematogenous metastasis.
+
+@W 70fb1922cd
+E: About 4% of children with familial, multifocal or bilateral retinoblastoma develop trilateral disease.
+- 0.1% understates it.
+- 15% overstates it.
+- 25% overstates it.
+- 40% overstates it; it is closer to the share of heritable retinoblastoma overall.
+
+@W 76bf90d6e0
+E: Exophytic growth into the subretinal space causes retinal detachment.
+- A white hazy vitreous mass with seeds comes from endophytic growth.
+- Hyphema is uncommon.
+- Proptosis means orbital spread.
+- Optic atrophy is not typical.
+
+@W 6bc9212d5d
+E: Retinoblastoma spreads through the blood mainly to bone marrow and bone.
+- Liver spread is uncommon and late.
+- Lung spread is uncommon.
+- Skin spread is uncommon.
+- Kidney spread is uncommon.
+
+@W 1c19f2a166
+E: When retinoblastoma reaches the conjunctiva, it spreads through lymphatics to the preauricular and submandibular nodes.
+- Axillary nodes drain the arm and breast.
+- Supraclavicular nodes are not the first nodes to drain the eye.
+- Mediastinal nodes drain the chest.
+- Para-aortic nodes drain the abdomen and gonads.
+
+@W abfc6f4ca0
+E: Endophytic retinoblastoma grows into the vitreous and seeds it.
+- Growth into the subretinal space is exophytic.
+- Direct orbital extension means extrascleral spread.
+- Optic nerve involvement is invasion, a high-risk feature.
+- Choroidal involvement is invasion, a high-risk feature.
+
+@W 118d0c3503
+E: Retinoblastoma reaches the CNS mainly along the optic nerve into the subarachnoid space.
+- The eye has no lymphatics except in the conjunctiva.
+- Haematogenous spread goes mainly to bone and marrow.
+- The cornea is not a route.
+- Conjunctival lymphatics lead to the neck nodes, not the CNS.
+
+@W 949e935935
+E: Orbital retinoblastoma needs systemic chemotherapy, surgery (enucleation) and orbital radiotherapy.
+- Without treatment, orbital disease is fatal.
+- Laser treats small intraocular tumours only.
+- Intravitreal melphalan treats vitreous seeds only.
+- Cryotherapy treats small anterior tumours only.
+
+@W 54ca7e73d4
+E: Retinoblastoma that has spread to the CNS has a very poor prognosis even with intensive therapy.
+- Prognosis is poor, not excellent.
+- It does not remit on its own.
+- Focal eye therapy cannot reach CNS disease.
+- Intraocular disease has over 95% survival; CNS disease is far worse.
+
+@W 7dc14bf28a
+E: Distant metastatic retinoblastoma without CNS disease can be cured with intensive chemotherapy followed by high-dose chemotherapy and autologous stem cell rescue.
+- Enucleation does not treat metastases.
+- Focal therapy does not treat metastases.
+- Without treatment, metastatic disease is fatal.
+- Steroids are not curative.
+
+@W fddddcb024
+E: High-risk pathology after enucleation prompts marrow examination, CSF cytology and MRI of the brain and orbits.
+- Chest CT alone does not look at marrow, CSF or brain.
+- PET alone is not enough.
+- Urine VMA is for neuroblastoma.
+- AFP is for germ cell tumours and hepatoblastoma.
+
+@W d789848618
+E: Trilateral retinoblastoma usually appears within 1–2 years of the eye diagnosis, typically after the age of 2.
+- It usually follows the eye tumours.
+- It occurs in early childhood, usually before age 5.
+- It occurs in heritable retinoblastoma, not unilateral non-heritable disease.
+- It does occur, in about 4% of heritable cases.
+
+@W a145168d9f
+E: Systemic chemoreduction may lower trilateral disease rates by treating or preventing early pineal tumours.
+- No pineal atrophy mechanism is known.
+- Melatonin has nothing to do with it.
+- Chemotherapy does not block radiation.
+- Chemotherapy cannot stop the germline RB1 loss.
+
+@W 263d5d3d5e
+E: Optic nerve invasion beyond the lamina cribrosa is a high-risk feature that calls for adjuvant chemotherapy.
+- It is high risk.
+- It changes management.
+- Observation is not appropriate.
+- Retinoma does not invade.
+
+@W 09c6c24a05
+E: In the International Retinoblastoma Staging System, stage 0 means the eye is treated conservatively, without enucleation.
+- Enucleation with complete resection is stage I.
+- Orbital disease is stage II or III.
+- Distant metastasis is stage IV.
+- CNS disease is stage IVb.
+
+@W cb9ac52ee0
+E: Vitreous seeds more than 3 mm from the tumour, or diffuse seeding, make the eye ICRB Group D.
+- Group A has small tumours with no seeds.
+- Group B has larger tumours with no seeds.
+- Group C has focal seeds within 3 mm of the tumour.
+- Group E has destructive features such as glaucoma.
+
+@W 87df6b5278
+E: Neovascular glaucoma puts the eye in ICRB Group E.
+- Group B has no glaucoma or seeds.
+- Group C has focal seeds, not glaucoma.
+- Group D has diffuse seeds, not glaucoma.
+- Group A has small tumours only.
+
+@W 5fcfc758b1
+E: A tumour of 3 mm or less, away from the fovea and disc, without seeds, is ICRB Group A.
+- Group B has larger tumours, or tumours near the fovea or disc.
+- Group C has focal seeds.
+- Group D has diffuse seeds.
+- Group E has destructive features.
+
+@W a51cfa5625
+E: The AJCC 8th edition TNMH system adds an H category for heritability.
+- Reese–Ellsworth predicts eye salvage with external beam radiotherapy.
+- ICRB groups intraocular disease for eye salvage but has no H category.
+- INSS is the older neuroblastoma staging system.
+- St Jude (Murphy) staging is used for non-Hodgkin lymphoma.
+
+@W 8bc359b6af
+E: ICRB Group A means small tumours, 3 mm or less, away from the fovea and optic disc.
+- Diffuse vitreous seeding is Group D.
+- Neovascular glaucoma is Group E.
+- Retinal detachment of more than one quadrant is Group D.
+- Tumour filling over half the globe is Group E.
+
+@W 1c5aabefa4
+E: ICRB Group B means larger tumours, or tumours near the macula or disc, with limited subretinal fluid and no seeds.
+- Diffuse seeding is Group D.
+- Phthisis is Group E.
+- Anterior chamber invasion is Group E.
+- Neovascular glaucoma is Group E.
+
+@W b6e1004ce8
+E: ICRB Group C means focal vitreous or subretinal seeding.
+- Diffuse seeding is Group D.
+- Glaucoma is Group E.
+- A small tumour without seeds is Group A.
+- Orbital invasion is extraocular disease, outside ICRB.
+
+@W be3b736424
+E: ICRB Group D means diffuse vitreous or subretinal seeding.
+- Small tumours are Group A.
+- Focal seeds are Group C.
+- Anterior segment involvement is Group E.
+- Phthisis bulbi is Group E.
+
+@W 5b9bba496c
+E: ICRB Group E includes neovascular glaucoma, anterior segment tumour, haemorrhage, phthisis, or tumour filling over half the globe.
+- Small tumours are Group A.
+- Focal seeding is Group C.
+- Diffuse seeding without destructive features is Group D.
+- Retinal detachment alone falls in Groups B to D.
+
+@W 338912c57d
+E: The AJCC 8th edition adds a heritable trait (H) category to retinoblastoma staging.
+- MYCN amplification is not part of AJCC staging.
+- Laterality is not the new category.
+- Age is not the new category.
+- Genetics is captured as heritability (H), not tumour genetics.
+
+@W df0247d6bb
+E: Chemoreduction with focal therapy saves about 40–50% of Group D eyes.
+- 95% is closer to the salvage rate for Groups A–C.
+- Some Group D eyes are saved.
+- 80% overstates it.
+- 10% understates it.
+
+@W feac81b395
+E: Chemoreduction with focal therapy saves over 90% of Group A–C eyes.
+- 50% is closer to Group D.
+- 20% understates it.
+- High salvage is not limited to Group A.
+- Below 10% understates it.
+
+@W de472b543c
+E: Intra-arterial chemotherapy can save some Group D, and selected Group E, eyes that would otherwise be enucleated.
+- Group A is treated with focal therapy alone.
+- Some eyes can be saved.
+- Orbital disease needs systemic therapy and radiotherapy.
+- Metastatic disease needs systemic therapy.
+
+@W 2ef2766356
+E: Reese–Ellsworth was designed to predict eye salvage with external beam radiotherapy.
+- It does not predict survival.
+- It does not predict metastasis.
+- It does not address heritability.
+- It predates intra-arterial chemotherapy.
+
+@W 8705120343
+E: A unilateral Group E eye is best treated by primary enucleation.
+- Observation is inappropriate.
+- Laser treats small tumours only.
+- Cryotherapy treats small anterior tumours only.
+- Plaque brachytherapy treats solitary medium-sized tumours.
