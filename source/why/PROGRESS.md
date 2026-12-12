@@ -80,6 +80,18 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/13b_coag_extra.txt | 18 | done |
 | heme/14_vascular.txt | 40 | done (2 duplicate pairs noted) |
 | heme/35_transfusion.txt | 38 | done |
+| pizzo/h02_22_pred_glioma.txt | 0 | skipped (safety stop) |
+| pizzo/h16_all.txt | 17 | done |
+| pizzo/h17_aml.txt | 10 | done |
+| pizzo/h18_19_lymph.txt | 7 of 11 | 4 EBV items skipped |
+| pizzo/h21_29_histio_gct.txt | 12 | done |
+| pizzo/h23_nb.txt | 11 | done |
+| pizzo/h24_wt.txt | 0 | skipped (safety stop) |
+| pizzo/h25_27_sarc.txt | 0 | skipped (safety stop) |
+| pizzo/h28_22_os_cns.txt | 13 | done |
+| pizzo/h32_rb.txt | 16 | done |
+| pizzo/h45_36_late_inf.txt | 12 | done |
+| pizzo/h_more1.txt | 21 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
@@ -92,3 +104,4 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 - heme/07_hemolytic 1327e4ecd0: keyed answer read M:E 'from 1:5 toward 1:1' (reversed); corrected to 'from 5:1 toward 1:1'. Key unchanged.
 - heme/11b_wbc_other a828909360: two distractors were both splenectomy ('Splenectomy' and 'Prophylactic splenectomy'); the second replaced with 'Lifelong penicillin prophylaxis'. Key unchanged.
 - heme/14_vascular: two pairs of near-identical questions (4f0eda9637 and 95d54877c4 on EHE fusions; 2ddbc9dc7f and a818119b99 on the KMP triad). Left as written; consider deleting one of each.
+- pizzo/h_more1 8f0e7e0da3: Pizzo says CSF3R mutations occur in about 40% of atypical CML; later series find CSF3R mainly in chronic neutrophilic leukaemia. Pizzo's answer kept; the explanation notes the newer data.

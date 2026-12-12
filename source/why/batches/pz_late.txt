@@ -1,0 +1,83 @@
+@W 74d1ce86a3
+E: In SJLIFE, the cumulative incidence of a severe, life-threatening or fatal chronic health condition by age 50 was about 96%. Survivors had on average 4.7 such conditions, against 2.3 in community controls.
+- 25% underestimates it by far.
+- 50% underestimates it.
+- 70% underestimates it.
+- 10% underestimates it by far.
+
+@W 7c9cf9720f
+E: Besides redox cycling with free radicals and iron, topoisomerase IIβ in cardiomyocytes is proposed to mediate anthracycline heart injury. Dexrazoxane binds topoisomerase IIβ and also chelates iron.
+- Topoisomerase I is the target of irinotecan and topotecan.
+- HER2 is the target of trastuzumab, whose cardiotoxicity is usually reversible.
+- Tubulin is the target of vinca alkaloids and taxanes.
+- Ribonucleotide reductase is the target of hydroxyurea.
+
+@W 79f7c3fe6c
+E: Variants in RARG, SLC28A3, UGT1A6, CELF4 and HAS3 have been linked to anthracycline cardiotoxicity, covering drug transport and metabolism, cardiomyocyte injury and cardiac remodelling.
+- TPMT and NUDT15 variants predict thiopurine (mercaptopurine) toxicity.
+- DPYD variants predict 5-fluorouracil toxicity and UGT1A1 variants predict irinotecan toxicity.
+- BRCA1 and BRCA2 are cancer predisposition genes, not markers of anthracycline cardiotoxicity.
+- CYP2D6 affects drugs such as codeine, ondansetron and tamoxifen; it is not the anthracycline marker.
+
+@W ab2676521c
+E: Survivors of neuroblastoma, hepatoblastoma, CNS tumours and Hodgkin lymphoma had the highest excess risk of hospitalisation. Female sex, chronic conditions, second cancers and earlier radiotherapy also raised the risk.
+- ALL and Wilms tumour survivors had a lower excess risk.
+- Retinoblastoma survivors were not singled out as the highest-risk group.
+- Germ cell tumour survivors had a lower excess risk.
+- Langerhans cell histiocytosis survivors were not among the groups named.
+
+@W 8cdfe1c80b
+E: Cranial radiation is the strongest predictor of neurocognitive impairment in survivors. The risk rises with dose and is worse with young age at treatment, shunts, seizures and stroke.
+- Vincristine causes peripheral and autonomic neuropathy, not lasting cognitive impairment.
+- Anthracyclines cause cardiomyopathy.
+- Asparaginase causes pancreatitis, thrombosis including cerebral venous thrombosis, and allergy.
+- G-CSF causes bone pain; it is not neurotoxic.
+
+@W edccb57dc5
+E: Frailty in survivors is thought to arise from early cellular senescence, a pro-inflammatory state and mitochondrial dysfunction. It predicts later chronic conditions and death.
+- Vitamin D excess causes hypercalcaemia; survivors are more often vitamin D deficient.
+- Autoimmune myositis is not the proposed mechanism.
+- Hyperthyroidism can follow neck radiotherapy, but hypothyroidism is more common and neither explains frailty.
+- Growth hormone deficiency, not excess, is the common late effect after cranial radiotherapy.
+
+@W e5fb4c8961
+E: Stenotrophomonas maltophilia is intrinsically resistant to carbapenems because of its own metallo-β-lactamase, so it emerges in patients receiving them. Trimethoprim–sulfamethoxazole is the preferred treatment.
+- Pseudomonas aeruginosa is often susceptible to carbapenems, though it can acquire resistance.
+- Escherichia coli is usually susceptible unless it carries a carbapenemase.
+- Wild-type Klebsiella pneumoniae is susceptible; carbapenem-resistant strains carry acquired carbapenemases such as KPC.
+- Enterobacter cloacae is usually susceptible to carbapenems; its AmpC enzyme makes it resistant to third-generation cephalosporins.
+
+@W 384198c05a
+E: Posaconazole is the triazole with activity against Mucorales that is FDA-approved for prophylaxis from age 13. Isavuconazole also has some Mucorales activity, while voriconazole has none.
+- Fluconazole covers most Candida but has no activity against moulds.
+- Voriconazole is first-line for invasive aspergillosis but has no Mucorales activity, and mucormycosis can break through on it.
+- Itraconazole has mould activity but is not the agent approved for this prophylaxis and has poor absorption.
+- Ketoconazole is no longer used systemically because of liver toxicity.
+
+@W 08916b4493
+E: Cidofovir stays active against ganciclovir-resistant CMV because it does not need the viral kinase (UL97, or thymidine kinase in HSV) for its first phosphorylation. It is also active against adenovirus and thymidine kinase-deficient HSV; probenecid and hydration lower its nephrotoxicity.
+- It does not block viral entry; it inhibits the viral DNA polymerase.
+- It is not a protease inhibitor; protease inhibitors are used in HIV and hepatitis C.
+- It does not boost interferon.
+- It is not a monoclonal antibody; it is a nucleotide analogue.
+
+@W 654cd97283
+E: BK virus, a polyomavirus, causes haemorrhagic cystitis after HSCT. The other human polyomavirus, JC virus, causes progressive multifocal leukoencephalopathy.
+- JC virus causes progressive multifocal leukoencephalopathy.
+- Adenovirus (especially type 11) also causes haemorrhagic cystitis, but it is not a polyomavirus.
+- HHV-6 causes encephalitis and delayed engraftment after HSCT.
+- Parvovirus B19 causes red cell aplasia.
+
+@W ae53fa5df2
+E: Isavuconazole has no activity against Scedosporium prolificans (Lomentospora prolificans) and limited activity against Fusarium.
+- It covers Aspergillus fumigatus and is an alternative to voriconazole for invasive aspergillosis.
+- It covers Candida albicans.
+- It covers some Mucor species and is used for mucormycosis.
+- It covers dimorphic fungi such as Histoplasma and Blastomyces.
+
+@W 5bc3358fb8
+E: In paediatric studies of levofloxacin prophylaxis during intensive chemotherapy, musculoskeletal side effects did not differ significantly at 2 or 12 months. The benefit may outweigh the theoretical risk to cartilage, but tendinopathy should be watched for.
+- Arthropathy needing discontinuation was not frequent.
+- Growth plates were not affected.
+- Achilles tendon rupture did not occur in 10%; tendon rupture is a rare fluoroquinolone effect mostly in older adults.
+- Mortality did not increase; levofloxacin reduced bacteraemia.

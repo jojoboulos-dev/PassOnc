@@ -13,66 +13,66 @@ Q: In the MSTS (Enneking) staging system, most localised paediatric high-grade o
 - IB
 - IIA
 - III
-E: Cortical breakthrough to periosteum makes them extracompartmental (T2) and high grade (B).
-W: IA is low-grade intracompartmental.
-W: IB is low-grade extracompartmental.
-W: IIA is high-grade intracompartmental.
-W: III is metastatic.
+E: Most localised high-grade osteosarcomas are MSTS stage IIB: they are high grade (II) and have broken through the cortex into the soft tissue, which makes them extracompartmental (B).
+W: Stage IA is a low-grade tumour that stays inside its compartment, like a parosteal osteosarcoma confined to the bone surface.
+W: Stage IB is a low-grade tumour that has spread outside its compartment, such as a low-grade surface tumour that has reached the soft tissue.
+W: Stage IIA is a high-grade tumour still inside the bone, which is uncommon because most break through the cortex early.
+W: Stage III means distant metastases, most often in the lung, at any grade.
 Q: According to Pizzo, metastatic disease is present at diagnosis in approximately what proportion of osteosarcoma patients?
 * 25%
 - 5%
 - 50%
 - 75%
 - 90%
-E: Lungs are involved in 81–88% of metastatic cases; lung-only in 61–70%.
-W: 5% underestimates.
-W: 50% overestimates.
-W: 75% overestimates.
-W: 90% overestimates.
+E: About 25% of patients with osteosarcoma have metastases at diagnosis. The lungs are involved in 81–88% of these patients, and in 61–70% the lungs are the only site.
+W: 5% is too low. It is closer to the share of patients with skip lesions or with bone-only metastases.
+W: 50% is too high. Only about a quarter of patients have metastases that can be seen at diagnosis.
+W: 75% is too high. It is closer to the survival rate for localised disease treated with MAP chemotherapy and surgery.
+W: 90% is too high. About 80–90% of patients relapsed with surgery alone before chemotherapy, which showed hidden micrometastases, but visible metastases at diagnosis are far fewer.
 Q: Homozygous germline RECQL4 mutation (Rothmund–Thomson syndrome) confers an osteosarcoma incidence of about:
 * 30%
 - 1%
 - 5%
 - 60%
 - 90%
-E: RECQL4 is a DNA helicase; WRN (Werner) and BLM (Bloom) are related helicases also predisposing to OS.
-W: 1% underestimates.
-W: 5% underestimates.
-W: 60% overestimates.
-W: 90% overestimates.
+E: Homozygous or compound heterozygous RECQL4 mutations (Rothmund–Thomson syndrome type 2) carry an osteosarcoma risk of about 30%. RECQL4 is a DNA helicase, like WRN (Werner syndrome) and BLM (Bloom syndrome), which also predispose to osteosarcoma.
+W: 1% underestimates the risk by far.
+W: 5% underestimates the risk.
+W: 60% overestimates the risk.
+W: 90% overestimates the risk; no syndrome makes osteosarcoma nearly certain.
 Q: For local staging of osteosarcoma, CT is superior to MRI for:
 * Detecting small areas of mineralised matrix
 - Marrow extent
 - Neurovascular relationships
 - Skip lesions within the medullary cavity
 - Soft-tissue contrast
-E: Overall, CT and MRI were equally accurate for local staging in a multi-institutional study.
-W: MRI is better for marrow.
-W: MRI is better for vessels.
-W: MRI is better for skip lesions.
-W: MRI is better for soft tissue.
+E: CT shows small areas of mineralised matrix better than MRI. Overall, a multi-institutional study found CT and MRI equally accurate for local staging, though MRI is preferred for most other features.
+W: MRI is better than CT for measuring how far the tumour extends in the marrow, which sets the surgical margin.
+W: MRI is better than CT for showing the tumour's relation to the nerves and vessels.
+W: MRI of the whole bone is the test for skip lesions within the medullary cavity.
+W: MRI gives better soft-tissue contrast than CT, so it shows the extraosseous mass better.
 Q: When ordering FDG-PET for osteosarcoma staging, Pizzo emphasises:
 * Ordering head-to-toe imaging and a diagnostic-quality chest CT
 - Imaging only the primary limb
 - Replacing MRI of the primary
 - Avoiding PET in adolescents
 - Using MIBG instead
-E: Standard protocols may omit parts of the skeleton; low-dose PET-CT chest is not diagnostic.
-W: Not primary only.
-W: It does not replace MRI.
-W: It is used in adolescents.
-W: MIBG is NB.
+E: Pizzo advises ordering FDG-PET from head to toe, because standard protocols can leave out parts of the skeleton, together with a diagnostic-quality chest CT, because the low-dose CT of a PET-CT cannot detect small lung nodules.
+W: Imaging only the primary limb misses distant bone metastases, which is the reason for doing PET.
+W: PET does not replace MRI of the primary, which is still needed to plan the surgery.
+W: PET is used in adolescents with osteosarcoma; avoiding it is not the advice.
+W: MIBG scanning is used in neuroblastoma, not osteosarcoma.
 Q: The second, smaller peak of osteosarcoma incidence in older adults is associated with:
 * Paget disease and prior radiotherapy (though half have neither)
 - Li–Fraumeni only
 - Retinoblastoma
 - Growth hormone therapy
 - Smoking
-E: The adult peak occurs in the 6th–7th decades.
-W: LFS alone is not the link.
-W: RB is a childhood risk.
-W: GH is not linked.
-W: Smoking is not linked.
+E: The second, smaller osteosarcoma peak, in the 6th and 7th decades, is linked to Paget disease of bone and earlier radiotherapy, though about half of these patients have neither.
+W: Li–Fraumeni syndrome raises osteosarcoma risk mainly in children and young adults, not as the cause of the late peak.
+W: Hereditary retinoblastoma raises osteosarcoma risk in childhood and adolescence, especially in the radiation field.
+W: Growth hormone therapy has not been shown to cause osteosarcoma.
+W: Smoking is not a risk factor for osteosarcoma.
 
 @T h-mb | Central nervous system tumors | Advanced medulloblastoma predisposition and subgroup biology (Pizzo) | hard | Pizzo ch. 22B
 R: Medulloblastoma >60% of CNS embryonal tumours; ~10% of paediatric CNS tumours; M:F 1.6:1. ~5% have germline predisposition (higher in SHH: up to 20%). FAP (APC; Turcot type II) → CTNNB1-wild-type WNT medulloblastoma. Germline PTCH1/SUFU → SHH MB in infancy (<3 y); SUFU → desmoplastic/nodular. Gorlin syndrome (PTCH1, less often SUFU): macrocrania, odontogenic keratocysts, multiple BCCs (in RT fields — avoid RT when possible); MB risk ~2% with PTCH1 vs ~30% with SUFU; Gorlin MB has worse PFS (44% vs >70%) from local recurrence. Li–Fraumeni → SHH MB in older children (TP53-mutant SHH, poor). Germline predisposition overall: 5-y PFS 52%, OS 65%. MRI clues: WNT in cerebellopontine angle/cerebellar peduncle, SHH in cerebellar hemispheres, groups 3/4 midline; group 4 often non-enhancing; MRS taurine high in groups 3/4. MBEN (extensive nodularity) in very young children. WNT/SHH/non-WNT-non-SHH can be distinguished by IHC; primary and metastases retain subgroup.
@@ -89,74 +89,74 @@ Q: Patients with familial adenomatous polyposis (APC) are predisposed to which m
 - Group 3
 - Group 4
 - ETMR
-E: APC loss stabilises β-catenin, producing WNT medulloblastoma without CTNNB1 mutation (Turcot type II).
-W: SHH is Gorlin/LFS.
-W: Group 3 is not syndromic.
-W: Group 4 is not syndromic.
-W: ETMR is C19MC.
+E: Familial adenomatous polyposis (germline APC) predisposes to WNT medulloblastoma. APC loss stabilises β-catenin, so these tumours are WNT-activated without a CTNNB1 mutation (Turcot syndrome type 2).
+W: SHH medulloblastoma is the subgroup linked to Gorlin syndrome (PTCH1, SUFU), Li–Fraumeni syndrome (TP53) and ELP1.
+W: Group 3 medulloblastoma, often MYC-amplified, has few germline links.
+W: Group 4 medulloblastoma, the commonest subgroup, has few germline links.
+W: ETMR is a separate embryonal tumour defined by C19MC amplification.
 Q: Germline SUFU mutation predisposes particularly to:
 * Desmoplastic/nodular SHH medulloblastoma in infancy
 - Group 3 medulloblastoma with MYC amplification
 - WNT medulloblastoma in adolescents
 - ATRT
 - Pineoblastoma
-E: SUFU carriers have ~30% MB risk versus ~2% for PTCH1 Gorlin carriers.
-W: Group 3 is not SUFU.
-W: WNT is APC.
-W: ATRT is SMARCB1.
-W: Pineoblastoma is DICER1/RB1.
+E: Germline SUFU mutation predisposes to desmoplastic/nodular SHH medulloblastoma in infants. SUFU carriers have a medulloblastoma risk of about 30%, against about 2% for PTCH1 carriers with Gorlin syndrome.
+W: Group 3 medulloblastoma with MYC amplification affects infants and young children with poor outcome, but it is not linked to SUFU.
+W: WNT medulloblastoma in older children and adolescents is linked to germline APC, not SUFU.
+W: ATRT is linked to germline SMARCB1 (or SMARCA4) in rhabdoid tumour predisposition syndrome.
+W: Pineoblastoma is linked to germline DICER1 and RB1 (trilateral retinoblastoma).
 Q: Why should radiotherapy be avoided where possible in medulloblastoma patients with Gorlin syndrome?
 * Very high risk of basal cell carcinomas within the radiation field
 - They are radioresistant
 - They have DNA repair defects causing acute toxicity
 - RT triggers HLH
 - RT causes leukaemia in all
-E: Gorlin patients develop multiple BCCs in irradiated skin.
-W: They are not radioresistant.
-W: Acute toxicity is not the issue.
-W: RT does not trigger HLH.
-W: Not leukaemia in all.
+E: In Gorlin syndrome, radiotherapy leads to many basal cell carcinomas in the irradiated skin, so it is avoided where possible, especially in infants with SHH medulloblastoma.
+W: These tumours are not radioresistant; the problem is the late skin cancers.
+W: Gorlin syndrome is not a DNA repair defect causing severe acute toxicity, unlike ataxia–telangiectasia or Nijmegen breakage syndrome.
+W: Radiotherapy does not trigger HLH in these patients.
+W: Radiotherapy does not cause leukaemia in every patient; the specific late risk is basal cell carcinoma, along with meningioma.
 Q: On MRI, a medulloblastoma in the cerebellopontine angle/cerebellar peduncle suggests which subgroup?
 * WNT
 - SHH
 - Group 3
 - Group 4
 - ATRT
-E: SHH tumours tend to be hemispheric; groups 3 and 4 midline.
-W: SHH is hemispheric.
-W: Group 3 is midline.
-W: Group 4 is midline.
-W: ATRT is a different tumour.
+E: A medulloblastoma centred in the cerebellopontine angle or cerebellar peduncle suggests the WNT subgroup.
+W: SHH medulloblastomas tend to arise in the cerebellar hemispheres.
+W: Group 3 medulloblastomas usually lie in the midline, in the fourth ventricle.
+W: Group 4 medulloblastomas usually lie in the midline, in the fourth ventricle.
+W: ATRT is a different tumour; in the posterior fossa it can lie off the midline but is not a medulloblastoma subgroup.
 Q: Medulloblastoma in a Li–Fraumeni patient is typically:
 * SHH subgroup with TP53 mutation, presenting in older children with poor prognosis
 - WNT subgroup in infants
 - Group 4 with excellent prognosis
 - Group 3 in adults
 - Desmoplastic MBEN in infants
-E: TP53-mutant SHH MB carries an unfavourable outcome.
-W: WNT is not LFS-linked.
-W: Group 4 is not.
-W: Group 3 is not.
-W: MBEN is SUFU/PTCH1.
+E: Medulloblastoma in Li–Fraumeni syndrome is usually SHH subgroup with a TP53 mutation, presenting in older children, often with chromothripsis, and with a poor prognosis.
+W: WNT medulloblastoma is linked to germline APC and has the best prognosis; it does not occur mainly in infants.
+W: Group 4 medulloblastoma has an intermediate prognosis and is not linked to Li–Fraumeni syndrome.
+W: Group 3 medulloblastoma affects young children rather than adults and is not linked to Li–Fraumeni syndrome.
+W: Medulloblastoma with extensive nodularity in infants is linked to SUFU and PTCH1, not TP53.
 Q: Children with germline predisposition to medulloblastoma have a 5-year PFS of approximately:
 * 52%
 - 90%
 - 75%
 - 20%
 - 5%
-E: PFS 52% and OS 65%, lower than spontaneous cases.
-W: 90% overestimates.
-W: 75% overestimates.
-W: 20% underestimates.
-W: 5% underestimates.
+E: Children with a germline predisposition to medulloblastoma had a 5-year PFS of about 52% and OS of about 65%, lower than children with sporadic tumours.
+W: 90% is closer to the survival of WNT medulloblastoma.
+W: 75% is closer to the overall survival of standard-risk medulloblastoma.
+W: 20% underestimates it.
+W: 5% underestimates it by far.
 Q: Approximately what proportion of SHH-subgroup medulloblastoma patients carry germline cancer-predisposition mutations?
 * Up to 20%
 - <1%
 - 5%
 - 50%
 - 80%
-E: SHH MB has the highest germline predisposition rate (PTCH1, SUFU, TP53, ELP1).
-W: <1% underestimates.
-W: 5% underestimates.
-W: 50% overestimates.
-W: 80% overestimates.
+E: Up to 20% of children with SHH medulloblastoma carry a germline predisposition mutation (PTCH1, SUFU, TP53 or ELP1), the highest rate of any subgroup.
+W: Under 1% underestimates it.
+W: 5% is closer to the rate across all medulloblastomas.
+W: 50% overestimates it.
+W: 80% overestimates it.

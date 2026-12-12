@@ -1,0 +1,146 @@
+@W 2a5b5eb553
+E: After a malignant mediastinal mass, thrombosis from central venous catheters and other intravascular devices is now the second most common cause of SVC syndrome in children.
+- Tuberculous mediastinitis can compress the SVC through enlarged nodes but is now less common than device thrombosis.
+- Congenital heart disease causes SVC obstruction mainly after cardiac surgery, less often than catheter thrombosis.
+- Histoplasmosis causes fibrosing mediastinitis in endemic areas but is less common.
+- Aortic aneurysm is a cause of SVC syndrome in adults and is rare in children.
+
+@W 014a858386
+E: Mediastinal masses wider than 45% of the transthoracic diameter are more often symptomatic than those under 30%, which helps judge anaesthetic risk.
+- 10% describes a small mass that is rarely symptomatic.
+- 20% describes a small mass that is rarely symptomatic.
+- Under 30% is the range in which masses are less often symptomatic.
+- 80% is well beyond the threshold, not the cut-off itself.
+
+@W 67223f3cfe
+E: Empiric IV corticosteroids followed by chemotherapy (cyclophosphamide, vincristine, anthracycline) have replaced radiotherapy as the emergency treatment of SVC syndrome from presumed lymphoma or leukaemia, acting fast with less toxicity. Steroids can hide the diagnosis, so tissue should be obtained as soon as safely possible.
+- Surgical debulking under anaesthesia risks fatal airway or cardiovascular collapse.
+- Thrombolysis treats SVC syndrome caused by catheter thrombosis, not by a tumour.
+- Stenting is used mainly in adults and is not first line in children.
+- Hyperbaric oxygen has no role in SVC syndrome.
+
+@W 0adb2993c3
+E: Invasive pulmonary aspergillosis is the most common cause of massive haemoptysis in children with cancer, especially as neutrophils recover, which speeds necrosis and erosion into arteries. The halo sign and later the air-crescent sign are typical on CT.
+- Aspirated blood from epistaxis is the most common cause of mild haemoptysis.
+- Pulmonary metastases of Wilms tumour rarely bleed massively.
+- Bronchiectasis causes haemoptysis in cystic fibrosis but is uncommon in children with cancer.
+- Thrombocytopenia worsens bleeding but alone rarely causes massive haemoptysis.
+
+@W 8d91d34fb2
+E: In massive haemoptysis from a known right lung lesion, the patient lies on the right side, bleeding side down, so blood does not spill into the healthy left lung.
+- Lying on the left side puts the healthy lung down and floods it with blood.
+- Lying prone does not keep blood away from the healthy lung.
+- The Trendelenburg position does not protect the healthy lung.
+- Sitting upright does not stop blood running into the other lung.
+
+@W a872fdd55b
+E: Spontaneous pneumothorax can be the first sign of pleuropulmonary blastoma, because the cystic (type I) form can rupture. PPB is linked to germline DICER1 mutations.
+- Wilms tumour metastasises to the lung as solid nodules and rarely causes pneumothorax at presentation.
+- Hepatoblastoma metastasises to the lung as solid nodules, rarely with pneumothorax at presentation.
+- Neuroblastoma rarely involves the lung.
+- Retinoblastoma does not present with lung disease.
+
+@W a427a9c6b6
+E: The most common cause of mild haemoptysis in a child with cancer is swallowed or aspirated blood from epistaxis, often with thrombocytopenia. Massive haemoptysis is rare in children and usually fungal.
+- Pulmonary embolism is uncommon in children with cancer and rarely presents with haemoptysis.
+- Aspergillosis is the main cause of massive haemoptysis, not mild bleeding.
+- Pulmonary metastases rarely cause haemoptysis in children.
+- Tuberculosis is an uncommon cause in children with cancer.
+
+@W ba251dbb94
+E: A pulsus paradoxus over 10 mmHg suggests pericardial tamponade. Other signs are tachycardia, hypotension and cyanosis, and the symptoms can mimic heart failure.
+- 2 mmHg is within the normal fall in systolic pressure on inspiration.
+- 5 mmHg is within the normal fall on inspiration.
+- 40 mmHg is far above the threshold.
+- 60 mmHg is far above the threshold.
+
+@W 3480b4ceab
+E: The two haploidentical HSCT approaches most used in children are TCRαβ/CD19 depletion of the graft and post-transplant cyclophosphamide. Both have brought outcomes close to those with matched donors.
+- CD34 selection with ATG is an older, more profoundly T-depleting method with slow immune recovery.
+- Cord blood and donor lymphocyte infusion are not haploidentical platforms.
+- Total body irradiation and alemtuzumab (Campath) are parts of conditioning, not a haplo platform.
+- Methotrexate with tacrolimus is standard GVHD prophylaxis for matched donors.
+
+@W f6e58c1cd9
+E: Cord blood tolerates less strict HLA matching because its lymphocytes have had little antigen exposure in the womb and a different immune makeup. The traditional minimum is 4/6, but better matching, at allele level 8/8, improves outcomes.
+- Cord blood has a lower stem cell dose than marrow, which is its main limit.
+- Cord blood contains T cells, though they are naive.
+- HLA homozygosity is not universal in cord blood.
+- Engraftment after cord blood is slower, not faster.
+
+@W fd9e5eca06
+E: In the CIBMTR study of AML refractory at transplant, 3-year overall survival was 19% for the whole cohort. Patients with none of the five adverse factors had 42%.
+- 5% underestimates it.
+- 42% is the survival of the subgroup with no adverse factors.
+- 60% is closer to survival after HSCT for AML in first remission.
+- 75% overestimates it.
+
+@W cfab5823f6
+E: A first complete remission lasting under 6 months is one of the five adverse factors. The others are circulating blasts, a donor other than a sibling, a Karnofsky or Lansky score under 90 and poor-risk cytogenetics.
+- Sex was not one of the factors.
+- A matched sibling donor is favourable; a donor other than a sibling is the adverse factor.
+- A Lansky score of 90 or more is favourable; under 90 is adverse.
+- Favourable cytogenetics are favourable; poor-risk cytogenetics are adverse.
+
+@W 1e02b41376
+E: In JMML, the COG trial of reduced-toxicity fludarabine/busulfan conditioning had high rates of graft rejection and treatment failure, so intensive busulfan-based regimens remain preferred, with survival of about 50–55%.
+- Survival was not better than with standard conditioning.
+- Relapses still occurred; relapse is the main cause of failure in JMML.
+- The trial failed through rejection and treatment failure, not through less GVHD.
+- Engraftment was not universal; rejection was frequent.
+
+@W 1e2f7a0481
+E: A rising recipient chimerism or MRD after HSCT for ALL is commonly managed by quickly withdrawing immunosuppression, with or without donor lymphocyte infusion, to boost graft-versus-leukaemia. DLI works less well in ALL than in CML.
+- Increasing immunosuppression would blunt the graft-versus-leukaemia effect.
+- An immediate second transplant is premature at this stage.
+- Watching alone risks frank relapse.
+- Splenectomy has no role.
+
+@W dcea5c6ac7
+E: Minor histocompatibility antigens matter in matched sibling HSCT because mismatches drive both GVHD and the graft-versus-leukaemia effect.
+- ABO compatibility is a separate red cell antigen system that affects haemolysis and red cell recovery, not GVHD.
+- They do more than predict engraftment speed.
+- They are non-HLA peptides presented by HLA, not HLA class I genes.
+- They are clinically relevant, which explains GVHD despite full HLA matching.
+
+@W ad2770dd79
+E: CML is almost never diagnosed in children younger than 4. It makes up about 3% of childhood leukaemia and peaks in the 4th and 5th decades.
+- Adolescents can develop CML, and most paediatric cases are in older children and teenagers.
+- Young adults develop CML.
+- Adults in their 40s are near the peak age.
+- Older adults develop CML.
+
+@W 151872fd7a
+E: BCR-ABL1 differs from normal ABL1 by having constant kinase activity, sitting in the cytoplasm and binding F-actin, which make cells independent of growth factors.
+- It gains kinase activity rather than losing it.
+- Normal ABL1 moves between nucleus and cytoplasm; BCR-ABL1 is cytoplasmic.
+- BCR-ABL1 autophosphorylates, which drives its signalling.
+- It makes cells independent of growth factors.
+
+@W d02ad0ab48
+E: A Ph-negative myeloid neoplasm with eosinophilia and t(5;12) PDGFRB rearrangement responds durably to imatinib.
+- Ruxolitinib, a JAK inhibitor, may help PCM1-JAK2 rearranged neoplasms, not PDGFRB ones.
+- Hydroxyurea only lowers counts and does not target the fusion.
+- ATRA treats acute promyelocytic leukaemia.
+- Interferon is used in polycythaemia vera and hypereosinophilic syndrome but is not first line here.
+
+@W 8f0e7e0da3
+E: Pizzo cites CSF3R mutations in about 40% of atypical (BCR-ABL1-negative) CML, with SETBP1 in about 25% and JAK2 V617F in about 10%. Later series find CSF3R mainly in chronic neutrophilic leukaemia and less often in atypical CML.
+- JAK2 V617F is the main mutation of polycythaemia vera and is found in about half of ET and PMF.
+- CALR mutations occur in JAK2-negative ET and PMF.
+- MPL mutations occur in a small share of ET and PMF.
+- NPM1 mutations occur in AML with normal karyotype.
+
+@W b39c927554
+E: In atomic bomb survivors, CML appeared on average about 8 years after exposure. Ionising radiation is the only established environmental cause of CML.
+- 6 months is too short for radiation-induced leukaemia.
+- 2 years is too short; it is closer to the earliest latency of therapy-related AML after topoisomerase II inhibitors.
+- 20 years is closer to the latency of radiation-induced solid tumours.
+- 40 years is too long for leukaemia.
+
+@W 69d552d978
+E: Growth deceleration is the main long-term TKI concern in children with CML, because imatinib affects bone metabolism and linear growth before puberty.
+- Hearing loss is a late effect of cisplatin and cranial radiotherapy, not TKIs.
+- Pulmonary fibrosis is linked to bleomycin and busulfan; dasatinib causes pleural effusions instead.
+- Cardiomyopathy is not universal; vascular events are a concern mainly with nilotinib and ponatinib in adults.
+- Hypothyroidism occurs with some TKIs, mainly sunitinib, but not universally.
