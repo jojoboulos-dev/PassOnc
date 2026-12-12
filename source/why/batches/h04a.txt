@@ -1,0 +1,342 @@
+@W f0537c2b64
+E: A term newborn has about 75 mg/kg of body iron, enough for about 6 months without dietary iron (2–3 months in a preterm infant).
+- 15 mg/kg is about a fifth of the true figure.
+- 35 mg/kg is closer to the total body iron of an adult woman.
+- 150 mg/kg is double the true figure.
+- 250 mg/kg is far above any normal value.
+
+@W 8a329c484b
+E: Without dietary iron, a preterm infant's stores run out at about 2–3 months, because the stores are smaller and catch-up growth is faster; a term infant's last about 6 months.
+- At 2–3 weeks even a preterm infant still has iron stores.
+- About 6 months is when a term infant's stores run out.
+- At 9 months a preterm infant without iron would long since be deficient.
+- At 12 months a preterm infant without iron would long since be deficient.
+
+@W e873a4919b
+E: Preterm or low-birth-weight infants, and infants anaemic or with significant blood loss as newborns, need 2 mg/kg/day of iron started by 2 weeks of age.
+- 1 mg/kg/day is the preventive dose for term infants, too little for a preterm infant.
+- 1 mg/kg/day by 6 months is too little and too late; a preterm infant's stores run out at 2–3 months.
+- 3 mg/kg/day is the treatment dose for established iron deficiency anaemia.
+- 6 mg/kg/day is a treatment-range dose, not prevention.
+
+@W 3d1102c56b
+E: Breast milk and cow's milk both contain only 0.5–1.5 mg/L of iron, but infants absorb 20–80% of breast-milk iron and only about 10% of cow's milk iron.
+- Breast milk does not contain more iron; the difference is absorption.
+- Intrinsic factor carries vitamin B12 to the ileum, not iron.
+- Some cow's milk iron is absorbed, about 10%.
+- Hepcidin reduces iron absorption; it does not raise it.
+
+@W 3d7f79ae8b
+E: Standard US iron-fortified infant formula contains 12 mg of iron per litre, so formula-fed term infants need no extra iron.
+- 1.5 mg/L is about the level of low-iron formula, close to milk.
+- About 4 mg/L is typical of some European formulas.
+- 25 mg/L is about twice the US standard.
+- 50 mg/L is far above any formula.
+
+@W ac3d7cd255
+E: The iron allowance for an adolescent girl is 15 mg/day, more than the 11 mg/day for boys because of menstrual loss.
+- 7 mg/day is the allowance for children aged 1–3 years.
+- 8 mg/day is the allowance for children aged 9–13 years.
+- 11 mg/day is the allowance for adolescent boys.
+- 30 mg/day is about twice the allowance.
+
+@W 5b003ec4c1
+E: Haem iron from meat, fish and poultry is absorbed best, and its absorption does not depend on gastric acid; non-haem iron needs acid to dissolve.
+- Ferric iron from leafy vegetables is non-haem iron and poorly absorbed.
+- Non-haem iron in fortified cereals needs acid and is absorbed less well than haem iron.
+- Phytates bind iron into insoluble complexes and block absorption.
+- Iron in cow's milk is poorly absorbed, about 10%.
+
+@W 73d69aa7ea
+E: Tea inhibits iron absorption, as do phosphates and phytates; vitamin C and meat, fish and poultry enhance it.
+- Vitamin C keeps iron in the absorbable ferrous form and enhances absorption.
+- Meat supplies haem iron and enhances absorption of non-haem iron.
+- Fish enhances absorption in the same way as meat.
+- Poultry enhances absorption in the same way as meat.
+
+@W e3f2a0b6ab
+E: An average period loses about 40 mL of blood, about 20 mg of iron; heavy bleeding or a bleeding disorder raises this.
+- About 2 mg is about a tenth of the average loss.
+- About 5 mg is about a quarter of the average loss.
+- About 200 mL (100 mg) is far above the roughly 80 mL that defines heavy menstrual bleeding.
+- About 500 mL (250 mg) is a major haemorrhage, not a normal period.
+
+@W 1d2fba01b6
+E: A 12-year-old boy on a normal diet is not in a usual risk group for iron deficiency, so look for gut blood loss or malabsorption with stool guaiac and consider a gastroenterology referral for IBD or coeliac disease.
+- A marrow iron stain is invasive and does not find the cause of the loss.
+- TMPRSS6 sequencing is for iron deficiency that does not respond to iron (IRIDA), after common causes are excluded.
+- Haemoglobin electrophoresis looks for thalassaemia and does not find the cause of iron deficiency.
+- Oral iron alone without a search for the cause risks missing gut disease.
+
+@W 36635f1edf
+E: Gastric acid turns insoluble dietary iron salts into an absorbable form, so achlorhydria, PPIs and H. pylori reduce non-haem iron absorption.
+- Haem iron is absorbed whatever the acidity; acid does not inactivate it.
+- Ferroportin is blocked by hepcidin, not by acid.
+- Acid does not break down hepcidin.
+- Binding iron into insoluble complexes is what phytates, phosphates and tea do; acid does the opposite.
+
+@W 52435f731d
+E: Iron deficiency with low albumin and oedema in a toddler suggests cow's milk protein enteropathy, with gut loss of plasma proteins, including transferrin, and blood.
+- Iron deficiency does not cause nephrotic syndrome.
+- Kwashiorkor is protein-energy malnutrition with a different history and picture.
+- Hereditary atransferrinaemia is very rare and congenital, with iron overload of the tissues.
+- Congenital nephrotic syndrome presents in the first months with heavy proteinuria.
+
+@W a9d2c829eb
+E: Lanzkowsky lists an intake of 24 oz (about 700 mL) or more of whole cow's milk a day as one setting in which milk should be suspected as the cause of iron deficiency.
+- 4 oz a day is too little to displace iron-rich foods.
+- 8 oz a day is within a reasonable intake.
+- 12 oz a day is below the threshold.
+- 64 oz a day would certainly be suspect, but the threshold is much lower.
+
+@W 47b2c37de1
+E: In cow's milk exudative enteropathy, albumin, transferrin, immunoglobulins, copper and calcium leak into the gut along with blood, so hypoalbuminaemia and oedema come with iron deficiency.
+- Iron deficiency does not cause nephrotic syndrome.
+- These children are iron-deficient, not iron-overloaded.
+- Oral iron does not cause intestinal lymphangiectasia.
+- Heart failure is not the mechanism; the protein is lost in the gut.
+
+@W 5cf4be0709
+E: IV iron is needed when gut lesions or inflammation impair iron absorption, so the deficiency does not respond to oral iron; cow's milk-related loss responds to oral iron with milk reduced.
+- Dietary iron deficiency with a normal gut responds to oral iron.
+- Cow's milk blood loss without enteropathy responds to oral iron and less milk.
+- Cow's milk exudative enteropathy responds to oral iron and stopping milk.
+- A breastfed infant over 6 months without supplements responds to oral iron.
+
+@W 897ef0c53d
+E: Hookworm, Necator americanus and Ancylostoma duodenale, causes iron deficiency through chronic gut blood loss.
+- Giardia causes diarrhoea and malabsorption.
+- Diphyllobothrium latum, the fish tapeworm, causes B12 deficiency.
+- Enterobius (pinworm) causes perianal itching.
+- Ascaris causes intestinal or biliary obstruction.
+
+@W bd4c70a7e6
+E: Idiopathic pulmonary haemosiderosis causes iron deficiency, because bleeding into the lungs traps iron in alveolar macrophages; Goodpasture syndrome does the same.
+- Without haemoptysis there is no lung bleeding; iron deficiency in cystic fibrosis comes mainly from malabsorption and inflammation.
+- Asthma does not cause bleeding into the lungs.
+- Bronchopulmonary dysplasia does not cause bleeding into the lungs.
+- Pulmonary sequestration does not usually cause iron deficiency.
+
+@W 8d18507bc8
+E: In nephrotic syndrome, transferrin is small enough to be lost in the urine, causing iron deficiency.
+- Hepcidin loss in urine would not cause iron deficiency and is not the mechanism.
+- EPO is not increased; if anything it may also be lost in urine.
+- Ferritin is not trapped in the kidney.
+- Intrinsic factor is not lost in the urine and concerns B12, not iron.
+
+@W 158b8934f1
+E: A stool occult blood test can be negative when bleeding is intermittent or less than about 5 mL, so it should be repeated; oral iron does not make the test positive.
+- Oral iron does not cause false-negative results.
+- Guaiac detects blood from the lower bowel as well as the upper.
+- Haemoglobin keeps its peroxidase activity in iron deficiency.
+- Cow's milk protein does not block the guaiac reaction.
+
+@W c4a67385fe
+E: Excess cow's milk causes iron deficiency by low intake and gut blood loss, not by raising demand.
+- Prematurity raises demand through rapid catch-up growth.
+- Twin pregnancy raises demand, because twins share maternal iron and are often small.
+- Cyanotic heart disease raises demand by driving red cell production.
+- The adolescent growth spurt raises demand.
+
+@W 57849f707c
+E: Ferritin is the first marker to fall as iron deficiency develops, because stores are used up before serum iron or the haemoglobin change.
+- Haemoglobin falls last, when anaemia finally develops.
+- MCV falls late, once iron-deficient red cells are made.
+- Serum iron falls after the stores are gone.
+- FEP rises, rather than falls, once haem synthesis lacks iron.
+
+@W 9eab3bb3a7
+E: In iron-deficient erythropoiesis, before anaemia, sTfR rises and reticulocyte haemoglobin content falls, along with low serum iron and high TIBC.
+- TIBC rises, not falls, when iron is short.
+- Ferritin falls in iron deficiency.
+- Microcytic anaemia with a high RDW is the next stage, not this one.
+- FEP rises, not falls, when haem synthesis lacks iron.
+
+@W 2c66bc4b7c
+E: On iron treatment, the abnormalities correct in reverse order of development, so the anaemia resolves first and ferritin, the stores, recovers last.
+- Ferritin normalises last, not first.
+- The parameters correct at different times.
+- RDW changes slowly, as the old small cells are replaced.
+- FEP falls only slowly; the reticulocyte rise comes first.
+
+@W a01ebb6ec9
+E: A ferritin below 15 ng/mL is diagnostic of iron deficiency; a low ferritin always fits iron deficiency.
+- Below 50 ng/mL can suggest depletion when inflammation is present, but it does not prove deficiency.
+- Below 100 ng/mL includes many normal values.
+- Below 5 ng/mL is too strict and would miss many cases.
+- Above 300 ng/mL suggests inflammation or iron overload.
+
+@W 713bda3ac7
+E: In Crohn disease ferritin is raised by inflammation, so soluble transferrin receptor, or the sTfR/log ferritin ratio, which inflammation hardly affects, best shows coexisting iron deficiency.
+- Repeating the ferritin does not remove the effect of inflammation.
+- Serum iron is lowered by inflammation as well as by iron deficiency.
+- Haemoglobin electrophoresis looks for thalassaemia.
+- ESR measures inflammation, not iron.
+
+@W 8aa89e42bf
+E: sTfR rises with erythroid hyperplasia and falls with erythroid hypoplasia, so it is low in aplastic anaemia, red cell aplasia and chronic renal failure.
+- Iron deficiency raises sTfR.
+- β-thalassaemia raises sTfR through erythroid expansion.
+- Haemolytic anaemia raises sTfR through erythroid hyperplasia.
+- Iron deficiency with inflammation still raises sTfR, which is why the test is useful.
+
+@W 6472c1ca36
+E: FEP is raised in iron deficiency but much higher in lead poisoning; it is normal in thalassaemia trait.
+- β-thalassaemia trait has a normal FEP, which helps separate it from iron deficiency.
+- α-thalassaemia trait has a normal FEP.
+- Hereditary spherocytosis has a normal FEP.
+- Folate deficiency has a normal FEP.
+
+@W 3fef844d18
+E: The RDW is usually high (over 14.5%) in iron deficiency and normal (under 13%) in thalassaemia trait, though the rule is not absolute.
+- Both have a low MCV.
+- This reverses the usual RDW pattern.
+- MCHC is low in both.
+- Raised platelets go with iron deficiency, not thalassaemia trait, and do not reliably separate them.
+
+@W 59f3069e16
+E: Reticulocyte haemoglobin content (Ret-He or CHr) is one of the first values to correct on iron, because it reflects iron in red cells made over the last few days.
+- Ferritin corrects last, once stores are rebuilt.
+- RDW changes slowly as old cells are replaced.
+- MCV changes slowly for the same reason.
+- TIBC changes slowly.
+
+@W c92ddd6ec4
+E: Pica often resolves within days of starting iron, before the haemoglobin recovers, which suggests an effect of tissue iron.
+- It does not wait for ferritin to normalise.
+- It does not worsen on iron.
+- No transfusion is needed; iron alone works.
+- Iron treatment usually ends it.
+
+@W 151693ba67
+E: Breath-holding spells are among the CNS effects of iron deficiency, with irritability, fatigue, lower cognitive scores, short attention span and papilloedema.
+- Absence seizures are not linked to iron deficiency.
+- Subacute combined degeneration of the cord is caused by B12 deficiency.
+- Wernicke encephalopathy is caused by thiamine deficiency.
+- Chorea is linked to rheumatic fever and other causes, not iron deficiency.
+
+@W 0d3f595af6
+E: Iron deficiency increases uptake of other divalent metals, so lead and cadmium absorption rise, one reason lead poisoning and iron deficiency often occur together.
+- Mercury and arsenic are toxic, but their absorption is not listed as increased.
+- Aluminium and copper are not the metals listed.
+- Zinc and selenium are essential nutrients, not the toxic metals concerned.
+- Manganese and cobalt are not the metals listed.
+
+@W f7a94bba63
+E: Chronic iron deficiency can cause oesophageal webs with dysphagia (Kelly–Paterson or Plummer–Vinson syndrome) and atrophic glossitis.
+- Barrett oesophagus comes from chronic acid reflux.
+- Achalasia is a motility disorder from loss of oesophageal nerve cells.
+- Eosinophilic oesophagitis is an allergic inflammation.
+- Oesophageal varices come from portal hypertension.
+
+@W faa66508c4
+E: IRIDA is an autosomal recessive disorder of TMPRSS6, which encodes matriptase-2, a brake on hepcidin.
+- HFE mutations cause classic hereditary haemochromatosis.
+- Ferroportin (SLC40A1) mutations cause ferroportin disease, a form of iron overload.
+- TFRC encodes transferrin receptor 1; its known mutation causes an immunodeficiency.
+- HAMP encodes hepcidin; its loss causes juvenile haemochromatosis.
+
+@W ec83717d52
+E: In IRIDA hepcidin is inappropriately high, because without matriptase-2 nothing restrains it, so iron absorption and release stay blocked.
+- Undetectably low hepcidin is what normal iron deficiency should produce, not IRIDA.
+- A normal hepcidin would still be inappropriate, but in IRIDA it is high.
+- Appropriately low hepcidin is seen in ordinary iron deficiency.
+- Hepcidin in IRIDA is not driven by menstruation.
+
+@W fe3219e508
+E: IRIDA shows marked microcytosis and very low transferrin saturation, with ferritin normal or borderline low, and no response to oral iron.
+- IRIDA is microcytic, not macrocytic.
+- The MCV is low, and ferritin is not very high.
+- Raised HbA2 points to β-thalassaemia trait.
+- In IRIDA ferritin does not correct with oral iron.
+
+@W b5697e5508
+E: Iron deficiency lowers HbA2 and can hide the raised HbA2 of β-thalassaemia trait, so the diagnosis usually waits until iron deficiency is corrected.
+- Iron deficiency does not raise HbF.
+- The MCV stays low in both.
+- Thalassaemia trait can be diagnosed in childhood.
+- Most variants are still detected; the problem is the lowered HbA2.
+
+@W b3bbe171be
+E: Oral iron most often seems to fail because the cause, such as ongoing loss, is not corrected or the child does not take it; IRIDA accounts for under 1% of iron deficiency.
+- IRIDA is rare, under 1% of cases.
+- Atransferrinaemia is a rare congenital disorder.
+- Antibodies to the transferrin receptor are rare.
+- Sideroblastic anaemia is rare and has raised iron indices.
+
+@W 652d0d95a4
+E: Microcytosis with raised serum iron and ferritin and ring sideroblasts in the marrow is sideroblastic anaemia; iron deficiency has low iron indices.
+- Iron deficiency has low serum iron and ferritin and absent marrow iron.
+- Anaemia of chronic disease has low serum iron.
+- α-thalassaemia trait has normal iron studies and no ring sideroblasts.
+- IRIDA has low serum iron and transferrin saturation.
+
+@W 65c2cd0101
+E: Anaemia of chronic infection gives low serum iron and low TIBC with normal or raised ferritin, because iron is trapped in macrophages.
+- Low iron, high TIBC and low ferritin is iron deficiency.
+- High iron with low ferritin is a contradictory pattern.
+- Raised HbA2 points to β-thalassaemia trait.
+- Raised HbA2 points to β-thalassaemia trait, and high serum iron does not fit inflammation.
+
+@W f56b949aab
+E: α-thalassaemia trait (two-gene deletion) gives microcytosis with a normal adult haemoglobin electrophoresis.
+- β-thalassaemia trait raises HbA2.
+- β-thalassaemia major shows mostly HbF.
+- HbH disease shows an HbH band.
+- HbE trait shows HbE, about 25–30%.
+
+@W 4ed6bf3366
+E: Lanzkowsky gives 3 mg/kg of elemental iron once daily for infants and young children, and 65–130 mg once daily for older children.
+- 1 mg/kg/day is the preventive dose, not treatment.
+- 6 mg/kg/day in three doses is the older regimen, and salt weight is not elemental iron.
+- 10 mg/kg/day is more than three times the dose and causes more side effects.
+- 15 mg/kg/day is five times the dose and nears toxic amounts.
+
+@W 5daa57cde7
+E: After oral iron is started, reticulocytes peak on days 5–10, followed by a clear rise in haemoglobin.
+- Days 1–2 is too early; the marrow has barely responded.
+- By days 14–21 the reticulocyte peak has passed.
+- By day 28 the reticulocytes have settled.
+- After 6 weeks the haemoglobin, not the reticulocytes, is the measure.
+
+@W 22eb632716
+E: A rise of about 1 g/dL after 1 month of oral iron, or more than 2 g/dL in moderate-to-severe anaemia, confirms iron deficiency.
+- 0.2 g/dL is too small to count as a response.
+- 0.5 g/dL is too small to count as a response.
+- 4 g/dL is not required.
+- The haemoglobin need not be normal by 1 month.
+
+@W 157dd8e988
+E: After the reticulocyte peak, haemoglobin rises 0.25–0.4 g/dL a day (haematocrit about 1% a day) for 7–10 days, then more slowly.
+- 0.01–0.02 g/dL a day would be almost no response.
+- 0.1–0.15 g/dL a day is the slower rate after the first 7–10 days.
+- 1–2 g/dL a day is a transfusion-scale rise.
+- 3 g/dL a day is impossible from iron alone.
+
+@W 0ffdad5c6b
+E: Oral iron is given for at least 3 months to rebuild stores; checking ferritin before stopping helps decide whether to go on.
+- 2 weeks is barely enough for the reticulocyte response.
+- 4 weeks may correct the haemoglobin but not the stores.
+- Stopping when the haemoglobin is normal leaves the stores empty.
+- 12 months is longer than usually needed.
+
+@W affcfe122f
+E: Ferric iron preparations often taste better but are absorbed less well than ferrous salts.
+- Ferrous sulfate is well absorbed and the standard choice.
+- Ferrous fumarate is a well-absorbed ferrous salt.
+- Ferrous gluconate is a well-absorbed ferrous salt.
+- Ferrous glycine sulfate is a well-absorbed ferrous salt.
+
+@W 83f3b8651a
+E: Oral iron darkens stools but does not cause false-positive occult blood tests.
+- Oral iron does not cause false-positive results.
+- Testing for occult blood can continue on iron.
+- On oral iron, black stools are expected from unabsorbed iron; melaena is tarry and tests positive.
+- Oral iron does not cause false-negative results.
+
+@W 9eaaf06640
+E: Congenital IRIDA is the least likely reason for failure of oral iron; poor adherence, low dose, ongoing loss and wrong diagnosis come first.
+- Poor adherence is the commonest reason.
+- Ongoing blood loss is a common reason.
+- A wrong diagnosis, such as thalassaemia trait, is a common reason.
+- Inflammatory bowel disease commonly impairs absorption and adds blood loss.

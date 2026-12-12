@@ -1,0 +1,97 @@
+@W 40ad928452
+E: FISH, read with the karyotype and PCR, is the standard way to find known recurrent translocations at diagnosis, because a probe for each fusion gives a fast, sensitive answer.
+- Sanger sequencing reads one gene at a time for point mutations and small indels; it does not show translocations.
+- Linkage analysis maps an inherited disease locus by following markers through a family; it plays no part in diagnosing leukaemia.
+- Whole-exome sequencing reads coding sequence, so most translocation breakpoints, which lie in introns, are missed.
+- Haemoglobin electrophoresis separates haemoglobin variants such as HbS and HbA2; it says nothing about leukaemia genetics.
+
+@W b76773fe54
+E: Sanger sequencing reads short stretches of DNA base by base, so it misses copy number changes and structural rearrangements; array CGH or SNP arrays filled that gap.
+- Point mutations are exactly what Sanger sequencing detects well.
+- It is a single-gene method, not a genome-wide test.
+- Sequencing millions of fragments in parallel describes next-generation sequencing.
+- Methylation needs bisulfite or methylation-specific methods; standard Sanger sequencing does not show it.
+
+@W 51beb6772f
+E: Linkage analysis follows markers that travel with disease through a family, so it can point to a causal variant hidden in non-coding regulatory DNA that exome sequencing would miss.
+- A known variant is better found with a targeted test such as PCR.
+- Somatic tumour profiling uses NGS panels or sequencing of tumour against germline.
+- MRD is measured by flow cytometry, PCR or NGS of the leukaemic clone.
+- HLA typing is its own test used to match transplant donors.
+
+@W 47288c6fa4
+E: Targeted PCR is the quick, cheap test for one known variant such as factor V Leiden, though it finds only the variant it was designed for.
+- Whole-genome sequencing reads everything and is far more than a single known variant needs.
+- A karyotype shows chromosome number and large rearrangements, not single-base changes such as factor V Leiden.
+- Array CGH detects copy number gains and losses, not point mutations.
+- A bone marrow biopsy assesses haematopoiesis and infiltration; germline thrombophilia testing uses blood DNA.
+
+@W 62228a1c59
+E: When leukaemic cells circulate, cultured skin fibroblasts are used for germline testing, because blood, marrow and even buccal cells can carry the malignant clone.
+- Peripheral blood contains the leukaemic clone, so somatic changes would be mistaken for germline ones.
+- Bone marrow contains the most leukaemic cells of all.
+- Buccal swabs can be contaminated by blood cells carrying the leukaemic clone.
+- Tumour tissue shows the somatic changes, which germline testing is trying to separate out.
+
+@W 0dc97fac42
+E: Whole-exome sequencing reads only the protein-coding exons, about 1–2% of the genome, so most intronic and regulatory DNA is not covered; whole-genome sequencing covers both.
+- The exons are exactly what exome sequencing reads.
+- Mitochondrial DNA is often poorly covered, but that is far from the main thing missed.
+- X-chromosome exons are sequenced like any others.
+- It leaves out most of the genome, so "nothing" is wrong.
+
+@W 86026f03d4
+E: Lanzkowsky raises whether the ordering physician must disclose incidental germline findings, since exome or genome testing can reveal unrelated variants and variants of uncertain significance.
+- Billing is a practical matter, not the ethical issue discussed.
+- Genomic panels do not replace imaging, and this is not raised as an ethical question.
+- A blood count needs only routine consent and raises no genomic issue.
+- Electronic storage of results is not the issue Lanzkowsky raises.
+
+@W 43dfba142f
+E: Mean term cord blood haemoglobin is about 16.8 g/dL, rising briefly to about 18.4 g/dL on day 1 as plasma shifts out of the circulation.
+- About 11 g/dL is close to the physiological nadir a term infant reaches at about 2 months.
+- About 22 g/dL is above the normal range and would suggest polycythaemia.
+- About 13 g/dL is near the lower limit at birth, not the mean.
+- About 9 g/dL is near the nadir seen in preterm infants at 1–2 months; at birth it means anaemia.
+
+@W 7b59917a07
+E: A term newborn's blood volume is about 80–85 mL/kg, falling to the adult figure of about 70 mL/kg with age.
+- About 40 mL/kg is less than half the true figure.
+- About 120 mL/kg is too high; even preterm infants are about 90–105 mL/kg.
+- About 60 mL/kg is below even the adult figure of about 70 mL/kg.
+- About 150 mL/kg is far above any normal value.
+
+@W 08475bc33e
+E: A term newborn's MCV is about 105–110 fL, because fetal red cells are large; it falls through infancy to a low of about 70–80 fL in early childhood.
+- About 70 fL is the microcytic range of iron deficiency or thalassaemia trait at birth, and the normal low point in early childhood.
+- About 85 fL is the range of an older child or adult.
+- About 130 fL is the MCV of the early fetus at about 18–21 weeks.
+- About 60 fL is markedly microcytic at any age.
+
+@W 64a376fd58
+E: HbF is about 60–80% at birth and falls to adult levels, below about 2%, by about 1–2 years.
+- At 1 week HbF is still about 60–80%.
+- By 10 years HbF has long been at adult levels.
+- HbF does fall after birth as the β-globin switch completes; persisting high HbF suggests HPFH or a haemoglobinopathy.
+- By puberty HbF has been at adult levels for years.
+
+@W 9142f36fc1
+E: Term newborns have low vitamin K-dependent factors (II, VII, IX, X) and contact factors (XI, XII); fibrinogen, factor V and factor VIII are near adult levels and VWF is high.
+- Fibrinogen and factor VIII are at or near adult levels at birth.
+- VWF is higher than in adults, with more large multimers.
+- Factor V is close to adult levels at birth.
+- The vitamin K-dependent and contact factors are well below adult levels.
+
+@W 3c6249d7af
+E: Fetal MCV falls with gestation, from about 131 fL at 18–21 weeks to about 114 fL after 30 weeks, as large early fetal red cells give way to smaller definitive ones.
+- The fetus takes iron from the mother, and iron deficiency does not explain a normal fall.
+- Thalassaemia is not universal in fetuses; the fall happens in every fetus.
+- Dehydration does not explain a steady fall with gestation.
+- The fall is real and consistent, not measurement error.
+
+@W e3375be228
+E: Lymphocytes outnumber neutrophils from about 2 weeks to 4–5 years of age; neutrophils predominate at birth and again from early childhood on.
+- In the first 24 hours neutrophils predominate and peak.
+- In adolescence the differential is adult-like, with neutrophils predominating.
+- There is a phase of lymphocyte predominance in early childhood.
+- After 10 years neutrophils predominate, as in adults.

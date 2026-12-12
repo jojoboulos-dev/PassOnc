@@ -1,0 +1,419 @@
+@W 56d9d1f55c
+E: An adolescent with gut side effects on daily iron can take iron every other day, which is better tolerated and works well, partly because each dose raises hepcidin for about a day.
+- IM iron is painful, stains the skin and is no longer recommended where IV iron exists.
+- Transfusion is not needed for resolving anaemia.
+- Three doses a day worsen side effects and add little absorption.
+- Stopping iron leaves the stores unfilled.
+
+@W 90638978a9
+E: The Ganzoni formula estimates the total iron deficit before IV iron: weight × (target minus current haemoglobin) × 2.4, plus iron for stores.
+- The Mosteller formula calculates body surface area.
+- The Schwartz formula estimates GFR in children.
+- The Holliday–Segar formula calculates maintenance fluids.
+- The Cockcroft–Gault formula estimates adult creatinine clearance.
+
+@W a1a1d5ab56
+E: Ferric derisomaltose, at 100 mg/mL, is the most concentrated IV iron; carboxymaltose and low-molecular-weight iron dextran are 50 mg/mL.
+- Iron sucrose is 20 mg/mL, so large doses need several infusions.
+- Ferric gluconate is 12.5 mg/mL, the least concentrated.
+- Ferumoxytol is 30 mg/mL.
+- Low-molecular-weight iron dextran is 50 mg/mL, half the strength.
+
+@W ae43e6e955
+E: The strength of the iron–carbohydrate complex sets how much IV iron can be given at once; stronger complexes release less free iron, so reactions are fewer and single doses larger.
+- The child's ferritin guides whether iron is needed, not the safe single dose.
+- Concentration per mL alone does not set the safe dose.
+- Blood group has nothing to do with iron dosing.
+- Infusion rate matters, but the complex's stability sets the limit.
+
+@W 50c67c4727
+E: Active acute or chronic infection is a contraindication to parenteral iron, because of concern that free iron feeds bacteria.
+- Inflammatory bowel disease is a main indication for IV iron, because absorption is poor.
+- Menorrhagia with iron deficiency is an indication when oral iron cannot keep up.
+- IRIDA does not respond to oral iron, so IV iron is the treatment.
+- Erythropoietin therapy demands more iron than the gut supplies, so IV iron is used.
+
+@W 015b6cbc82
+E: IM iron is no longer recommended where IV iron is available because it is painful, stains the skin and is absorbed unpredictably; it is still used in low-resource settings.
+- It does not cause iron overload in every patient.
+- It is absorbed, though unpredictably.
+- It does not cause haemolysis.
+- Age is not the reason it was abandoned.
+
+@W 07564128f4
+E: Transfusion in iron deficiency is kept for a debilitated child with infection or heart failure and haemoglobin around 4 g/dL or less, where rapid correction is needed.
+- At 9 g/dL oral iron is enough; transfusion is far too liberal.
+- Ferritin shows stores and does not guide transfusion.
+- Waiting 6 months on failed oral iron is unsafe; the cause should be sought much sooner.
+- Severe decompensated anaemia sometimes needs transfusion.
+
+@W 435f1f2b06
+E: A severely iron-deficient child needing emergency surgery can have a partial exchange transfusion to reach 9–10 g/dL, enough for safe anaesthesia without fluid overload.
+- 5–6 g/dL is still too low for safe anaesthesia.
+- 7 g/dL is lower than the target given.
+- 12–13 g/dL is more than needed and raises the risk of overload.
+- 15 g/dL is above normal for a child.
+
+@W c0d6ce0657
+E: Patients on erythropoietin, for example on dialysis or chemotherapy, need IV iron, because stimulated marrow uses more iron than the gut can absorb.
+- Hereditary haemochromatosis is iron overload treated by venesection.
+- Transfused β-thalassaemia major is iron-overloaded and needs chelation.
+- Sideroblastic anaemia tends toward iron overload.
+- Anaemia of chronic disease with high ferritin and no ESA is treated by treating the disease.
+
+@W 043dcfe4d0
+E: The intrinsic factor–B12 complex is absorbed in the terminal ileum through the cubilin–amnionless (CUBAM) receptor, then enters the blood on transcobalamin II.
+- DMT1 in the duodenum takes up iron.
+- Parietal cells in the stomach secrete intrinsic factor; they do not absorb B12.
+- The proton-coupled folate transporter in the upper small bowel absorbs folate.
+- Colonic bacteria make B12, but the colon cannot absorb it for the host.
+
+@W 23f746759f
+E: The commonest cause of B12 deficiency in infants is maternal deficiency in pregnancy or breastfeeding, as with vegan mothers, unrecognised pernicious anaemia or bariatric surgery.
+- Congenital intrinsic factor deficiency is a rare inherited cause.
+- Imerslund–Gräsbeck syndrome is a rare inherited defect of ileal uptake.
+- Transcobalamin II deficiency is a rare inherited transport defect.
+- Juvenile pernicious anaemia is rare and affects older children.
+
+@W 82da9607fd
+E: In Imerslund–Gräsbeck syndrome the ileal receptor is faulty, so giving intrinsic factor does not correct B12 absorption; in congenital IF deficiency it does.
+- Gastric acid is normal in both.
+- Anti-IF antibodies belong to juvenile pernicious anaemia, not either disorder.
+- It presents in childhood, usually in the first few years.
+- Serum B12 is low.
+
+@W e43a5234b8
+E: Imerslund–Gräsbeck syndrome often has benign proteinuria, because cubilin and amnionless also work in the kidney.
+- Glycosuria points to diabetes or a renal tubular disorder.
+- Haemoglobinuria points to intravascular haemolysis, such as PNH.
+- Orotic aciduria is the sign of UMP synthase deficiency.
+- FIGLU in urine points to glutamate formiminotransferase deficiency or folate deficiency.
+
+@W 3f3af65fb0
+E: In juvenile pernicious anaemia, anti-intrinsic factor antibodies are found in about 90%, with parietal cell antibodies in about 10%, gastric atrophy and achlorhydria.
+- Antibodies to transcobalamin are not the marker of juvenile PA.
+- Antibodies to cubilin are not the marker of juvenile PA.
+- Antibodies to the transferrin receptor have nothing to do with B12.
+- Anti-tissue transglutaminase antibodies mark coeliac disease.
+
+@W c872028e91
+E: Juvenile pernicious anaemia clusters with other autoimmune endocrine diseases: diabetes, hypothyroidism, Addison disease and hypoparathyroidism.
+- Kawasaki disease and rheumatic fever are not linked.
+- Psoriasis and ankylosing spondylitis are not linked.
+- Myasthenia gravis is not the main association.
+- Juvenile dermatomyositis is not the main association.
+
+@W 0f682eb361
+E: The fish tapeworm Diphyllobothrium latum takes up B12 in the gut and can cause B12 deficiency.
+- Taenia solium, the pork tapeworm, causes cysticercosis.
+- Echinococcus granulosus causes hydatid cysts.
+- Hymenolepis nana, the dwarf tapeworm, usually causes mild gut symptoms.
+- Necator americanus, a hookworm, causes iron deficiency from blood loss.
+
+@W d9b26677bd
+E: A 4-week-old with megaloblastic anaemia, normal serum B12 and raised MMA and homocysteine fits transcobalamin II deficiency: serum B12 sits mostly on haptocorrin, but delivery to tissues fails.
+- Maternal B12 deficiency gives a low serum B12.
+- Haptocorrin (TC I) deficiency gives low serum B12 with no anaemia.
+- Juvenile pernicious anaemia gives low serum B12 and occurs in older children.
+- Imerslund–Gräsbeck syndrome gives low serum B12 and presents after the first months.
+
+@W 510ed111b2
+E: Haptocorrin (TC I) deficiency lowers serum B12, because most serum B12 rides on haptocorrin, but working B12 on TC II is normal, so MMA, homocysteine and blood counts are normal.
+- It does not cause anaemia; severe early megaloblastic anaemia suggests TC II deficiency.
+- Serum B12 is low, not normal, and MMA is normal.
+- It causes no pancytopenia and is unrelated to folate.
+- Benign proteinuria belongs to Imerslund–Gräsbeck syndrome.
+
+@W b099a2e06d
+E: Metformin impairs B12 absorption; Lanzkowsky also lists p-aminosalicylic acid, colchicine, neomycin, ethanol and oral contraceptives.
+- Ondansetron is an antiemetic with no B12 effect.
+- Ceftriaxone can cause biliary sludge, but it does not affect B12.
+- Paracetamol does not affect B12.
+- Ibuprofen does not affect B12.
+
+@W 94cc387492
+E: The B12 allowance for children is 0.9–2.4 µg/day, so deficiency takes a long time to develop once stores are full.
+- 0.1 µg/day is far below the allowance.
+- 10–20 µg/day is well above the allowance.
+- 100 µg/day is a supplement dose.
+- 1000 µg is a treatment dose given by injection.
+
+@W bcab8e5a52
+E: In congenital intrinsic factor deficiency some patients have no detectable IF and others have IF that is detectable but does not work; the stomach and acid are normal and there are no autoantibodies.
+- Parietal cell antibodies belong to autoimmune pernicious anaemia.
+- The gastric mucosa is normal, unlike in pernicious anaemia.
+- It presents in early childhood, not only in adolescence.
+- Anti-intrinsic factor antibodies mark juvenile pernicious anaemia, not the congenital deficiency.
+
+@W 346b3fa2c8
+E: Adenosylcobalamin is the cofactor for methylmalonyl-CoA mutase, so its lack blocks conversion to succinyl-CoA and methylmalonic acid builds up.
+- Homocysteine rises when methylcobalamin is lacking.
+- Orotic acid builds up in pyrimidine synthesis defects and some urea cycle disorders.
+- FIGLU builds up in folate pathway defects.
+- Lactate rises in many conditions and is not specific.
+
+@W 65c8a035b8
+E: Methylcobalamin is the cofactor for methionine synthase, so its lack raises homocysteine (homocystinuria) and lowers methionine.
+- Methylmalonic acidaemia reflects lack of adenosylcobalamin.
+- Orotic aciduria is unrelated.
+- Hyperammonaemia is a feature of organic acidaemias such as methylmalonic acidaemia, not of methylcobalamin lack.
+- Hypoglycaemia is not a typical feature.
+
+@W 5680f9721b
+E: cblC, cblD and cblF impair making both adenosylcobalamin and methylcobalamin, so they cause methylmalonic aciduria and homocystinuria together.
+- cblA and cblB affect adenosylcobalamin only, giving isolated methylmalonic aciduria.
+- cblE and cblG affect methylcobalamin only, giving isolated homocystinuria.
+- mut0 and mut− are defects of the mutase itself, giving isolated methylmalonic aciduria.
+- Haptocorrin deficiency is benign, with low serum B12 and no metabolic disease.
+
+@W d2e69621ae
+E: In mut0 the mutase enzyme itself is missing, so extra B12 cannot help; treatment is protein restriction, antibiotics to cut propionate from gut bacteria, and carnitine.
+- cblA disease usually responds to hydroxocobalamin.
+- cblC disease responds to hydroxocobalamin with betaine.
+- cblE disease responds to hydroxocobalamin.
+- Transcobalamin II deficiency responds to large doses of B12.
+
+@W 14c6fe35fd
+E: Homocystinuria and megaloblastic anaemia without methylmalonic aciduria fit cblE or cblG disease, which impair only methylcobalamin synthesis.
+- cblA disease causes isolated methylmalonic aciduria.
+- mut0 causes methylmalonic aciduria without anaemia.
+- TC I deficiency is benign.
+- Glutamate formiminotransferase deficiency raises FIGLU, not homocysteine.
+
+@W 286c7ada2c
+E: Hereditary folate malabsorption comes from loss of the proton-coupled folate transporter (SLC46A1), which absorbs folate in the gut and carries it into the CSF, so serum, red cell and CSF folate are all low.
+- The reduced folate carrier (SLC19A1) moves folate into cells and is not the cause.
+- Cubilin is part of the ileal B12 receptor.
+- DMT1 absorbs iron.
+- Ferroportin exports iron.
+
+@W d79a2976f5
+E: Severe MTHFR deficiency responds poorly to treatment; betaine started early, ideally after prenatal diagnosis, gives the best outcome.
+- Folic acid alone does not bypass the MTHFR block.
+- B12 alone does not correct an MTHFR defect.
+- Uridine treats hereditary orotic aciduria.
+- Thiamine treats thiamine-responsive megaloblastic anaemia.
+
+@W f400f18290
+E: Glutamate formiminotransferase deficiency leads to FIGLU excretion, because the formimino group cannot pass to tetrahydrofolate.
+- Methylmalonic acid points to a cobalamin defect.
+- Orotic acid points to UMP synthase deficiency.
+- Homocysteine points to a cobalamin or MTHFR defect.
+- Succinylacetone is the marker of tyrosinaemia type 1.
+
+@W 718e47f3bd
+E: The cobalamin metabolism disorders are all autosomal recessive, with a combined incidence of about 1 in 61,000.
+- 1 in 600 would make them common disorders.
+- 1 in 6,000 overestimates them tenfold.
+- 1 in a million underestimates them.
+- 1 in 10 million greatly underestimates them.
+
+@W 2931c76645
+E: Dietary folate is absorbed mainly in the duodenum and upper jejunum, after brush-border enzymes trim it to the monoglutamate form.
+- The terminal ileum absorbs B12, not folate.
+- The stomach does not absorb folate.
+- The colon does not absorb dietary folate.
+- Folate absorption is proximal and has nothing to do with B12 binding.
+
+@W f7078e7bb1
+E: Unfortified goat's milk contains very little folate (about 6 µg/L) and causes megaloblastic anaemia in infants.
+- Breast milk supplies enough folate for a term infant.
+- Formula is fortified with folate.
+- Soy formula is fortified with folate.
+- Meat contains folate and does not cause deficiency.
+
+@W 130aa37d35
+E: Chronic haemolytic anaemias such as pyruvate kinase deficiency raise folate turnover and may need lifelong folate.
+- Iron deficiency anaemia does not raise folate needs.
+- ITP destroys platelets and does not raise folate needs.
+- Haemophilia A does not raise folate needs.
+- Von Willebrand disease does not raise folate needs.
+
+@W a1ff46574f
+E: Phenytoin, primidone and barbiturates impair folate absorption and use.
+- Levetiracetam is not linked to folate deficiency.
+- Ethosuximide is not linked to folate deficiency.
+- Lacosamide is not linked to folate deficiency.
+- Clobazam is not linked to folate deficiency.
+
+@W 516251d583
+E: Extensive psoriasis or dermatitis herpetiformis raises folate needs through rapid skin cell turnover; dermatitis herpetiformis also comes with coeliac malabsorption.
+- Eczema limited to the flexures does not raise folate needs.
+- Vitiligo does not raise folate needs.
+- Acne does not raise folate needs.
+- Alopecia areata does not raise folate needs.
+
+@W 908778b995
+E: 5,10-methylene-tetrahydrofolate gives the carbon for thymidylate synthesis, so its lack stalls DNA synthesis.
+- 5-methyl-tetrahydrofolate is the main circulating form, used to make methionine.
+- 10-formyl-tetrahydrofolate supplies carbons for purine synthesis.
+- Folate polyglutamates are the form stored in cells.
+- Dihydrofolate must be reduced by DHFR before it can be used.
+
+@W 1586709d93
+E: The folate allowance rises from 150 µg/day at 1–3 years to 400 µg/day in adolescence.
+- The allowance rises with age; it does not fall.
+- 50 µg/day is far too low and the allowance is not constant.
+- 1–5 mg/day is a treatment dose.
+- 10–40 µg/day is far below the allowance.
+
+@W 62749b292a
+E: More than 95% of megaloblastic anaemia comes from folate or B12 deficiency, according to Lanzkowsky.
+- About 25% greatly underestimates it.
+- About 50% underestimates it.
+- About 75% underestimates it.
+- About 10% would make drugs and inherited defects the main causes, which they are not.
+
+@W bb5352524a
+E: Hypersegmented neutrophils, 5% or more with 5 or more lobes, are a hallmark of B12 or folate deficiency.
+- Pelger–Huët cells have bilobed, hyposegmented nuclei.
+- Döhle bodies are seen in infection and MYH9 disorders.
+- Toxic granulation is seen in infection.
+- Auer rods are seen in AML.
+
+@W 952fe7c694
+E: Serum methylmalonic acid rises specifically in B12 deficiency, while homocysteine rises in both B12 and folate deficiency.
+- Serum folate measures folate, not B12.
+- Red cell folate measures folate stores, not B12.
+- LDH rises in many conditions with cell turnover.
+- The reticulocyte count is low in many anaemias and is not specific.
+
+@W edac86f1dc
+E: LDH and indirect bilirubin rise in megaloblastic anaemia because megaloblasts die in the marrow before maturing (ineffective erythropoiesis).
+- The destruction is not autoimmune.
+- The spleen is not the main site of destruction.
+- B12 deficiency does not cause liver failure.
+- Marrow necrosis is rare and not the usual cause.
+
+@W 130491be5d
+E: An 8-month-old breastfed by a vegan mother who loses head control and sitting with hypotonia most likely has B12 deficiency, which causes regression of motor milestones and abnormal movements.
+- Iron deficiency affects development but does not cause loss of skills like this.
+- Folate deficiency in infants comes from goat's milk; vegan breast milk is not short of folate.
+- Lead poisoning causes encephalopathy with raised pressure and seizures, not this picture.
+- Copper deficiency causes anaemia and neutropenia but is rare in a breastfed infant.
+
+@W 075556782d
+E: Subacute combined degeneration affects the posterior columns (vibration and position sense) and lateral corticospinal tracts, often with peripheral neuropathy.
+- Anterior horn cell loss is seen in spinal muscular atrophy and polio.
+- The spinothalamic tracts are not the main target.
+- The anterior columns are not typically affected.
+- The central grey matter is affected in syringomyelia, not B12 deficiency.
+
+@W 9869e88a7e
+E: A serum B12 below 80 pg/mL is almost always due to deficiency; the normal range is 200–800 pg/mL, though serum B12 is not the most sensitive test.
+- Below 200 pg/mL is low or borderline and needs MMA to confirm.
+- Below 400 pg/mL includes many normal values.
+- Below 800 pg/mL includes most normal values.
+- Above 1000 pg/mL is high, as with supplements or myeloproliferative disease.
+
+@W 70941a7736
+E: A red cell folate below 160 ng/mL is low; for serum folate, below 3 ng/mL is low and 3–5 ng/mL borderline.
+- Below 3 ng/mL is the cutoff for serum folate, not red cell folate.
+- Below 500 ng/mL includes many normal values.
+- 20 ng/mL is in the range of serum folate, far below any red cell value.
+- Above 400 ng/mL is normal.
+
+@W e49a91c138
+E: Hydroxyurea inhibits ribonucleotide reductase and causes megaloblastic change, as do cytarabine and purine and pyrimidine analogues such as 6-MP, thioguanine and 5-FU.
+- Vincristine blocks microtubules and causes neuropathy, not megaloblastosis.
+- Doxorubicin is an anthracycline that damages DNA and the heart.
+- Cyclophosphamide is an alkylating agent.
+- L-asparaginase depletes asparagine and affects protein synthesis.
+
+@W 4f32dbc1c3
+E: The megaloblastic marrow is hypercellular with megaloblasts, giant metamyelocytes with horseshoe nuclei and hyperlobulated megakaryocytes.
+- Ring sideroblasts belong to sideroblastic anaemia.
+- Erythroid aplasia belongs to pure red cell aplasia.
+- A fatty, hypocellular marrow belongs to aplastic anaemia.
+- Fibrosis with teardrop cells belongs to myelofibrosis or marrow infiltration.
+
+@W 08c980514b
+E: B12 or folate deficiency raises homocysteine, which is linked to vascular thrombosis.
+- Megaloblastic anaemia usually lowers platelets; thrombocytosis is not the mechanism.
+- These children are anaemic, not polycythaemic.
+- Protein C is not reduced.
+- Antiphospholipid antibodies are not induced.
+
+@W ca8f267712
+E: Neurological signs such as paraesthesia, neuropathy and gait trouble point to B12 rather than folate deficiency.
+- Glossitis occurs in both.
+- Pallor occurs in both.
+- Diarrhoea occurs in both.
+- Weight loss occurs in both.
+
+@W d4cfd4b5d3
+E: Folic acid alone in B12 deficiency can correct the anaemia while the neurological damage continues or worsens.
+- Folic acid does not cause haemolysis.
+- Folic acid does not block B12 absorption.
+- Folic acid does not cause iron overload.
+- Folic acid does correct the anaemia, which is exactly the danger.
+
+@W c7a4a816b8
+E: After B12 is given, reticulocytes rise by day 3–4, peak at days 6–8 and settle by about 3 weeks.
+- Day 1 is too early for a reticulocyte response.
+- By days 14–21 the peak has passed.
+- By day 30 the reticulocytes have settled.
+- After 3 months the haemoglobin has long since recovered.
+
+@W f2c6abe23f
+E: After B12 treatment the marrow reverts from megaloblastic to normoblastic quickly, usually within about 3 days.
+- Changes begin within hours, but reversal is not complete in 6 hours.
+- 2 weeks is much slower than the usual reversal.
+- 6 weeks is far too slow.
+- 6 months is far too slow.
+
+@W 1c02e3fccc
+E: Oral folic acid 1–5 mg/day is usually enough to treat folate deficiency, even with malabsorption.
+- 50 µg/day is below even the daily allowance for a child.
+- 100 mg/day IV is far more than needed.
+- 1000 µg IM monthly is a B12 regimen.
+- 15 mg/kg/day is far more than needed.
+
+@W c93cb75761
+E: Folinic acid bypasses dihydrofolate reductase, so it is used for toxicity from DHFR inhibitors such as methotrexate or pyrimethamine and for hereditary DHFR deficiency.
+- Dietary folate deficiency is treated with ordinary folic acid.
+- B12 deficiency needs B12.
+- Pernicious anaemia needs B12.
+- Iron deficiency needs iron.
+
+@W 289307e763
+E: Complete TC II deficiency needs large doses, such as 1000 µg B12 IM two or three times a week, to drive uptake without the carrier.
+- 100 µg monthly is a standard deficiency dose and too little here.
+- Oral 25 µg daily is far too little.
+- Folic acid alone does not treat a B12 transport defect.
+- High-dose B12 treatment works.
+
+@W 4b962f7254
+E: This picture is thiamine-responsive megaloblastic anaemia, a thiamine transporter (SLC19A2) defect with diabetes and deafness that Lanzkowsky groups with DIDMOAD features; thiamine corrects the anaemia and may lower insulin needs.
+- B12 does not correct a thiamine transporter defect.
+- Folic acid does not correct it.
+- Uridine treats hereditary orotic aciduria.
+- Pyridoxine treats some sideroblastic anaemias.
+
+@W 4b25914f54
+E: Hereditary orotic aciduria is a pyrimidine synthesis defect; oral uridine bypasses the block, and the anaemia does not respond to B12 or folate.
+- The megaloblastic anaemia of Lesch–Nyhan syndrome responds to adenine.
+- Thiamine-responsive megaloblastic anaemia responds to thiamine.
+- Imerslund–Gräsbeck syndrome responds to injected B12.
+- Hereditary folate malabsorption responds to folinic acid.
+
+@W 41e0072152
+E: The megaloblastic anaemia of Lesch–Nyhan syndrome, a defect of purine salvage (HPRT), responds to adenine.
+- Uridine treats hereditary orotic aciduria.
+- Thiamine treats thiamine-responsive megaloblastic anaemia.
+- Folinic acid does not fix a purine salvage defect.
+- Hydroxocobalamin does not fix a purine salvage defect.
+
+@W 562e30e523
+E: Folic acid for dietary deficiency is given for several months, until a new red cell population has formed; lifelong folate is needed only with chronic malabsorption or haemolysis.
+- A single dose cannot rebuild stores.
+- 3 days barely starts the reticulocyte response.
+- 1 week is too short to replace the red cells.
+- Lifelong folate is needed only with an ongoing cause.
+
+@W 53f7b1ff4a
+E: After folic acid is started, reticulocytes rise at 2–4 days and peak at 4–7 days; the haemoglobin normalises in 2–6 weeks.
+- Day 1 is too early.
+- By days 14–21 the peak has passed.
+- By day 30 the reticulocytes have settled.
+- By day 60 the haemoglobin has usually normalised.

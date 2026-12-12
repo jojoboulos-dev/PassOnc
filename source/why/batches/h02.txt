@@ -1,0 +1,251 @@
+@W 4049dfdc0c
+E: Factor VIII separates the two: it is made by endothelial cells and rises as an acute-phase protein, so it stays normal or high in liver failure but falls in DIC through consumption.
+- Factor VII falls in both, from poor synthesis in liver failure and consumption in DIC, so it cannot tell them apart.
+- Factor II (prothrombin) is low in both for the same reasons.
+- Factor X is low in both for the same reasons.
+- Fibrinogen can be low in both advanced liver failure and DIC, so it discriminates less well than factor VIII.
+
+@W 4d32d049b2
+E: Factor VII falls first in liver disease because it has the shortest half-life, about 4–6 hours, of the vitamin K-dependent factors, so the PT prolongs early.
+- Factor VIII is made outside the liver, by endothelium, and is preserved or raised.
+- Factor XIII has a long half-life of about 9–12 days, so it falls late.
+- VWF rises in liver disease, as an acute-phase protein made by endothelium.
+- Factor XII has a half-life of about 2–3 days and is not the first to fall.
+
+@W 5061233b66
+E: Factor V is made in the liver but does not need vitamin K, so low factor V with low factor VII points to liver failure rather than vitamin K deficiency.
+- Factor IX is vitamin K-dependent, so it falls in vitamin K deficiency too.
+- Factor X is vitamin K-dependent.
+- Factor II is vitamin K-dependent.
+- Factor VII is vitamin K-dependent; it is the first to fall in either condition.
+
+@W 853997bf10
+E: Idiopathic pulmonary haemosiderosis is shown by haemosiderin-laden macrophages in bronchoalveolar lavage or gastric aspirate; repeated alveolar bleeding leads to iron deficiency anaemia.
+- Ring sideroblasts in the marrow define sideroblastic anaemia, a defect of haem synthesis.
+- A positive DAT points to immune haemolysis, such as autoimmune haemolytic anaemia.
+- Schistocytes point to microangiopathic haemolysis such as HUS, TTP or DIC.
+- A raised HbF is non-specific, seen in stress erythropoiesis, JMML and haemoglobinopathies.
+
+@W c0365fb999
+E: Repeated phlebotomy in cyanotic heart disease causes iron deficiency, and the resulting rigid microcytes raise viscosity and the risk of stroke; it is kept for symptomatic hyperviscosity in hydrated, iron-replete patients.
+- Phlebotomy lowers the haematocrit; the polycythaemia comes from hypoxia.
+- The harm is iron deficiency, not an EPO surge; EPO is already raised by hypoxia.
+- Iron deficiency can raise the platelet count, but the main danger is from microcytes and viscosity.
+- Phlebotomy does not destroy red cells, so it does not cause haemolysis.
+
+@W 9a84b07c0f
+E: The commonest blood finding in coeliac disease is iron deficiency anaemia that does not respond to oral iron, because the duodenum, where iron is absorbed, is damaged; folate deficiency and hyposplenism may coexist.
+- Polycythaemia is not a feature of coeliac disease.
+- Autoimmune conditions such as ITP are more common in coeliac disease, but they are far from universal.
+- Neutrophilia is not a typical finding.
+- Haemolytic anaemia is not a typical finding.
+
+@W 438916150a
+E: Advanced cirrhosis causes spur cells (acanthocytes), because abnormal lipoproteins load the red cell membrane with cholesterol; the spleen then destroys them, giving spur cell haemolysis.
+- Sickle cells come from HbS polymerising in sickle cell disease.
+- Spherocytes from hereditary spherocytosis come from an inherited membrane protein defect.
+- Bite cells come from oxidative haemolysis, as in G6PD deficiency.
+- Hereditary stomatocytosis is an inherited cation leak; it is not the typical red cell change of cirrhosis.
+
+@W ac792f6fe6
+E: High-shear lesions such as aortic stenosis or a VSD stretch VWF so ADAMTS13 cleaves its large multimers, causing acquired von Willebrand syndrome.
+- Acquired haemophilia A comes from an autoantibody against factor VIII.
+- Vitamin K deficiency comes from poor intake, malabsorption or drugs, not from cardiac shear.
+- Glanzmann thrombasthenia is an inherited defect of the platelet αIIbβ3 receptor.
+- Factor XIII deficiency is almost always inherited.
+
+@W afaee481ab
+E: The 22q11.2 deletion of DiGeorge syndrome removes one copy of GP1BB, giving a Bernard–Soulier-like picture with large platelets.
+- Gray platelet syndrome comes from NBEAL2 mutations, with large platelets lacking α-granules.
+- MYH9 disorders give large platelets with Döhle-like inclusions, nephritis and deafness, not a 22q11 deletion.
+- Wiskott–Aldrich syndrome is X-linked, with small platelets, eczema and immunodeficiency.
+- Glanzmann thrombasthenia has a normal platelet count and size.
+
+@W 5d40da4e30
+E: Wilson disease can first show itself in adolescents as Coombs-negative haemolysis, because free copper released from the liver damages red cells; check ceruloplasmin and urine copper.
+- Gilbert syndrome gives mild unconjugated jaundice from low UGT1A1 activity, with no haemolysis.
+- Hepatitis A causes hepatitis; haemolysis is rare, mostly with G6PD deficiency.
+- Alagille syndrome is a cholestatic disease with too few bile ducts, from JAG1 mutations.
+- Budd–Chiari syndrome is hepatic vein obstruction, sometimes caused by PNH, but it does not itself cause haemolysis.
+
+@W 7c82bf9a6e
+E: Ulcerative colitis mainly causes pure iron deficiency from blood loss, while Crohn's disease adds anaemia of inflammation and, with ileal disease, B12 deficiency.
+- B12 deficiency belongs to Crohn's disease of the terminal ileum, not to ulcerative colitis.
+- Neither disease typically causes haemolysis; blood loss happens in both.
+- Both commonly cause anaemia in children.
+- Anaemia of inflammation is a large part of Crohn's anaemia, while ulcerative colitis is mainly iron deficiency.
+
+@W 61aea7ddb4
+E: Hypothyroidism alone gives only mild macrocytosis, so a megaloblastic marrow points to coexisting autoimmune gastritis with pernicious anaemia.
+- The child is hypothyroid, not thyrotoxic.
+- Hereditary spherocytosis is not linked to thyroid disease or megaloblastic change.
+- Lead poisoning gives microcytosis with basophilic stippling.
+- Scurvy can cause anaemia, but it is not the autoimmune link with hypothyroidism.
+
+@W 0d30c2cc21
+E: Parvovirus B19 enters erythroid progenitors through the P antigen (globoside), so people who lack P antigen cannot be infected.
+- The Duffy antigen is the receptor for Plasmodium vivax.
+- Kell antigens matter in alloimmunisation and HDFN, not parvovirus entry.
+- Rh D matters in transfusion and HDFN, not parvovirus entry.
+- The I antigen is the target of anti-I cold agglutinins after Mycoplasma infection.
+
+@W 74abc348f3
+E: A transient aplastic crisis is a falling haemoglobin with reticulocytopenia, usually from parvovirus B19, in a child whose red cells already have a short lifespan.
+- Reticulocytosis with jaundice is ongoing haemolysis with an active marrow, the opposite of aplasia.
+- Thrombocytosis is not the defining feature.
+- Neutrophilia is not the defining feature.
+- A raised HbF is not the defining feature.
+
+@W ce031ac6ec
+E: Chronic parvovirus B19 infection in an immunocompromised child is treated with IVIG, whose neutralising antibodies clear the virus.
+- Acyclovir acts on herpesviruses and has no activity against parvovirus.
+- Splenectomy has no role; the problem is viral destruction of red cell progenitors.
+- EPO alone does not help while the virus kills the progenitors it would stimulate.
+- Steroids deepen immunosuppression and delay clearance.
+
+@W 243548c04e
+E: In pneumococcal HUS, neuraminidase exposes the T antigen on red cells, and natural anti-T in donor plasma can worsen haemolysis, so unwashed plasma is avoided.
+- Washed red cells have the plasma, and its anti-T, removed, so they are safe.
+- Albumin contains no anti-T and is safe.
+- Saline is safe.
+- Platelets can be given when needed, washed or with little plasma.
+
+@W ca1baef74d
+E: ADAMTS13 activity separates TTP from HUS: below 10% defines TTP.
+- Factor VIII level does not diagnose TTP.
+- The DAT detects immune haemolysis; it may be positive in pneumococcal HUS, but it does not exclude TTP.
+- Haemoglobin electrophoresis diagnoses haemoglobinopathies.
+- Osmotic fragility tests for membrane disorders such as hereditary spherocytosis.
+
+@W e4f2908567
+E: Complement-mediated atypical HUS is treated with eculizumab, a C5 inhibitor; meningococcal vaccination is needed before or during treatment.
+- Rituximab alone treats immune TTP, by removing the B cells that make anti-ADAMTS13.
+- Plasma exchange was the older treatment and is inferior to C5 blockade as long-term therapy.
+- Hydroxyurea is used in sickle cell disease and myeloproliferative disorders.
+- Heparin does not treat complement-driven aHUS.
+
+@W efe35c804a
+E: Cobalamin C (MMACHC) defect can cause HUS treatable with hydroxocobalamin; high homocysteine with methylmalonic acid is the clue.
+- Phenylketonuria is a defect of phenylalanine hydroxylase that affects the brain, not the kidneys or red cells.
+- Galactosaemia causes liver failure, cataracts and E. coli sepsis in newborns.
+- Gaucher disease is a lysosomal storage disorder with splenomegaly and cytopenias.
+- Wilson disease causes Coombs-negative haemolysis, but not HUS.
+
+@W cfe57727e1
+E: Lymphopenia, from loss of CD4 T cells, is the defining cytopenia when a child presents with AIDS.
+- Thrombocytopenia occurs in HIV but is less common.
+- Neutropenia occurs in about half of children with HIV, often from drugs or infection, but is less constant.
+- Anaemia is very common over the course of HIV, but the CD4 lymphopenia that defines AIDS is the constant finding.
+- Pancytopenia is less common at presentation.
+
+@W cd660e516c
+E: Visceral leishmaniasis causes massive splenomegaly with pancytopenia; amastigotes are seen in marrow macrophages.
+- Enterobius (pinworm) causes perianal itching and is harmless to the blood.
+- Giardia causes diarrhoea and malabsorption.
+- Toxocara causes eosinophilia with liver enlargement or eye disease.
+- Trichuris (whipworm) causes dysentery, rectal prolapse and iron deficiency.
+
+@W b7290b4d30
+E: Babesia infects red cells as malaria does, and in asplenic patients it can cause severe haemolysis that needs exchange transfusion.
+- Hookworm causes iron deficiency from gut blood loss.
+- Typhoid causes fever and can lower blood counts, but not severe haemolysis.
+- Tuberculosis causes anaemia of inflammation and can infiltrate the marrow, but it does not cause haemolysis.
+- Giardiasis causes malabsorption, not haemolysis.
+
+@W 93a55fe919
+E: About half of children with falciparum malaria have a positive IgG Coombs test; immune red cell destruction adds to lysis of infected cells, splenic clearance and poor red cell production.
+- About 5% greatly underestimates it.
+- About 90% overestimates it.
+- A positive Coombs test is common in malaria, not absent.
+- About 20% underestimates it.
+
+@W 715d98d6c9
+E: In children with HIV, anaemia occurs in about 70–80% and neutropenia in about 50%, from HIV in the marrow, drugs, infections such as MAC and CMV, and immune destruction.
+- Anaemia is the commonest cytopenia in HIV, not a rare one.
+- Thrombocytopenia occurs in a minority, nowhere near 90%.
+- Cytopenias often improve with antiretroviral therapy.
+- Most children do not have pancytopenia at diagnosis.
+
+@W c4087e3d38
+E: In anaemia of inflammation, IL-6 raises hepcidin, which degrades the iron exporter ferroportin and traps iron in macrophages and gut cells.
+- Erythroferrone, made by erythroblasts, lowers hepcidin and frees iron, the opposite effect.
+- Transferrin receptor 2 mutations cause type 3 haemochromatosis, not anaemia of inflammation.
+- Ferritin rises in inflammation as an acute-phase protein.
+- DMT1 takes iron into gut cells; hepcidin acts on ferroportin, not by raising DMT1.
+
+@W a56f4871df
+E: Anaemia of inflammation gives low serum iron with low TIBC and normal or high ferritin, because iron is trapped in stores.
+- Low iron with high TIBC and low ferritin is iron deficiency.
+- High iron, ferritin and saturation is iron overload.
+- A very high TIBC points to iron deficiency.
+- High TIBC with high ferritin is a contradictory pair that fits neither.
+
+@W 8a69750abd
+E: Soluble transferrin receptor, and the sTfR/log ferritin index, rises when erythropoiesis lacks iron and is little affected by inflammation, so it reveals iron deficiency hidden by inflammation.
+- Ferritin rises with inflammation, so a normal value can hide iron deficiency.
+- ESR measures inflammation, not iron.
+- CRP measures inflammation, not iron.
+- Haptoglobin falls in haemolysis; it says nothing about iron.
+
+@W c799e96335
+E: Coarse basophilic stippling is the hallmark of lead poisoning, because lead inhibits pyrimidine 5′-nucleotidase and RNA remnants stay in red cells.
+- Howell–Jolly bodies are nuclear remnants seen after splenectomy or with hyposplenism.
+- Schistocytes are fragments from microangiopathic haemolysis.
+- Spherocytes point to hereditary spherocytosis or immune haemolysis.
+- Pappenheimer bodies are iron granules seen in sideroblastic anaemia and after splenectomy.
+
+@W 88b295f57d
+E: A leukoerythroblastic picture, with nucleated red cells, myelocytes and teardrop cells, points to marrow infiltration with blood formation outside the marrow.
+- Iron deficiency gives microcytic hypochromic cells without immature cells.
+- Thalassaemia trait gives uniform microcytes without immature white cells.
+- Hereditary spherocytosis gives spherocytes and reticulocytosis.
+- Scurvy causes bleeding into skin, gums and bone, not a leukoerythroblastic picture.
+
+@W 7476ba3dcc
+E: Gaucher disease is a deficiency of β-glucocerebrosidase, so glucocerebroside builds up in macrophages, which become Gaucher cells.
+- Acid sphingomyelinase deficiency is Niemann–Pick disease types A and B.
+- Hexosaminidase A deficiency is Tay–Sachs disease.
+- α-galactosidase A deficiency is Fabry disease.
+- Arylsulfatase A deficiency is metachromatic leukodystrophy.
+
+@W 6dca0fbc08
+E: At least one N370S allele predicts non-neuronopathic (type 1) Gaucher disease, because it keeps enough enzyme to spare the brain.
+- Homozygous L444P is linked to neuronopathic (type 3) disease.
+- Nonsense mutations destroy the enzyme and lead to severe disease.
+- Homozygous D409H gives a type 3 variant with heart valve and aortic calcification.
+- Two null alleles leave no enzyme and are lethal.
+
+@W accc75f4dd
+E: Anaemia in Gaucher disease comes from hypersplenism and marrow infiltration, and Gaucher cells take up iron, so routine iron does not help; treat the disease with enzyme or substrate reduction therapy.
+- Iron does not cause bone crises; those come from Gaucher infiltration of bone.
+- Iron does not inactivate enzyme replacement therapy.
+- Iron does not cause haemolysis.
+- Patients are not always iron-overloaded; the point is that iron is not what is missing.
+
+@W fe88a8b911
+E: Malignant infantile osteopetrosis is treated by allogeneic HSCT, because donor-derived osteoclasts restore bone resorption.
+- Enzyme replacement therapy treats Gaucher disease.
+- Bisphosphonates block osteoclasts further and would worsen the disease.
+- Splenectomy may ease hypersplenism but does not fix the bone defect.
+- Calcitriol alone has been tried to stimulate osteoclasts but is not enough.
+
+@W cd1f7104b4
+E: Splenectomy in Niemann–Pick type B is avoided because it worsens the interstitial lung disease.
+- Gaucher cells belong to Gaucher disease; splenectomy does not create them.
+- Splenectomy does not cause hyperkalaemia.
+- Type B is the non-neuronopathic form, so neurological worsening is not the concern.
+- Type B does have splenomegaly; the concern is the lungs.
+
+@W 13457f3cf0
+E: Gaucher disease is confirmed by low β-glucocerebrosidase activity in leukocytes or fibroblasts, with GBA sequencing; marrow Gaucher cells support it but do not confirm it.
+- Gaucher-like cells can appear in the marrow in other conditions, so marrow alone does not confirm the diagnosis.
+- Chitotriosidase is a marker of disease activity, used for monitoring, and is absent in some people.
+- Serum ACE is raised in Gaucher disease and sarcoidosis, so it is not specific.
+- A skeletal survey shows bone involvement but does not diagnose Gaucher disease.
+
+@W 0e9fa0a35f
+E: Felty syndrome is rheumatoid arthritis with splenomegaly and neutropenia; G-CSF used for the neutropenia has been linked to splenic rupture.
+- Polycythaemia is not part of Felty syndrome.
+- Thrombocytosis is not part of the triad.
+- Eosinophilia is not part of the triad.
+- Lymphocytosis is not part of the classic triad, though some patients have an expansion of large granular lymphocytes.

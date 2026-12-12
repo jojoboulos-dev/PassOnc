@@ -20,110 +20,110 @@ Q: What is the approximate total body iron content of a term newborn?
 - 35 mg/kg
 - 150 mg/kg
 - 250 mg/kg
-E: A term newborn has about 75 mg/kg of iron, which lasts about 6 months without dietary iron (2–3 months in a preterm infant).
-W: 15 mg/kg underestimates.
-W: 35 mg/kg underestimates.
-W: 150 mg/kg overestimates.
-W: 250 mg/kg overestimates.
+E: A term newborn has about 75 mg/kg of body iron, enough for about 6 months without dietary iron (2–3 months in a preterm infant).
+W: 15 mg/kg is about a fifth of the true figure.
+W: 35 mg/kg is closer to the total body iron of an adult woman.
+W: 150 mg/kg is double the true figure.
+W: 250 mg/kg is far above any normal value.
 Q: Without dietary iron, by about what age are neonatal iron stores exhausted in a premature infant?
 * 2–3 months
 - 2–3 weeks
 - 6 months
 - 9 months
 - 12 months
-E: Stores run out at about 6 months in term infants but only 2–3 months in premature infants, who have smaller stores and faster catch-up growth.
-W: 2–3 weeks is too early.
-W: 6 months applies to term infants.
-W: 9 months is too late.
-W: 12 months is too late.
+E: Without dietary iron, a preterm infant's stores run out at about 2–3 months, because the stores are smaller and catch-up growth is faster; a term infant's last about 6 months.
+W: At 2–3 weeks even a preterm infant still has iron stores.
+W: About 6 months is when a term infant's stores run out.
+W: At 9 months a preterm infant without iron would long since be deficient.
+W: At 12 months a preterm infant without iron would long since be deficient.
 Q: What daily iron supplementation is recommended for a preterm or low-birth-weight infant, and when should it start?
 * 2 mg/kg/day by 2 weeks of age
 - 1 mg/kg/day from birth
 - 1 mg/kg/day by 6 months of age
 - 3 mg/kg/day by 1 month of age
 - 6 mg/kg/day from 2 months of age
-E: Preterm/LBW infants, those anaemic in the neonatal period and those with significant blood loss need 2 mg/kg/day, started by 2 weeks of age.
-W: 1 mg/kg from birth is the term-infant amount.
-W: 6 months is too late.
-W: 3 mg/kg at 1 month is not the recommendation.
-W: 6 mg/kg is a treatment dose.
+E: Preterm or low-birth-weight infants, and infants anaemic or with significant blood loss as newborns, need 2 mg/kg/day of iron started by 2 weeks of age.
+W: 1 mg/kg/day is the preventive dose for term infants, too little for a preterm infant.
+W: 1 mg/kg/day by 6 months is too little and too late; a preterm infant's stores run out at 2–3 months.
+W: 3 mg/kg/day is the treatment dose for established iron deficiency anaemia.
+W: 6 mg/kg/day is a treatment-range dose, not prevention.
 Q: Why is breast milk a better iron source than cow's milk even though both contain similar amounts of iron?
 * Breastfed infants absorb 20–80% of the iron versus about 10% from cow's milk
 - Breast milk contains about ten times more iron per litre
 - Breast milk contains intrinsic factor that carries iron across the ileum
 - Cow's milk iron is all in the ferric form and cannot be absorbed at all
 - Breast milk contains hepcidin, which increases iron absorption
-E: Both milks contain only 0.5–1.5 mg iron/L, but breast-milk iron is much more bioavailable (20–80% absorbed vs about 10% from cow's milk).
-W: Breast milk does not contain more iron.
-W: Intrinsic factor carries B12, not iron.
-W: Cow's milk iron is partly absorbable.
-W: Hepcidin decreases absorption.
+E: Breast milk and cow's milk both contain only 0.5–1.5 mg/L of iron, but infants absorb 20–80% of breast-milk iron and only about 10% of cow's milk iron.
+W: Breast milk does not contain more iron; the difference is absorption.
+W: Intrinsic factor carries vitamin B12 to the ileum, not iron.
+W: Some cow's milk iron is absorbed, about 10%.
+W: Hepcidin reduces iron absorption; it does not raise it.
 Q: How much iron does standard US iron-fortified infant formula contain?
 * 12 mg/L
 - 1.5 mg/L
 - 4 mg/L
 - 25 mg/L
 - 50 mg/L
-E: Fortified formula contains 12 mg of iron per litre, so term formula-fed infants do not need additional iron.
-W: 1.5 mg/L is low-iron formula.
-W: 4 mg/L is European-type.
-W: 25 mg/L is excessive.
-W: 50 mg/L is excessive.
+E: Standard US iron-fortified infant formula contains 12 mg of iron per litre, so formula-fed term infants need no extra iron.
+W: 1.5 mg/L is about the level of low-iron formula, close to milk.
+W: About 4 mg/L is typical of some European formulas.
+W: 25 mg/L is about twice the US standard.
+W: 50 mg/L is far above any formula.
 Q: What is the recommended daily iron allowance for an adolescent girl?
 * 15 mg/day
 - 7 mg/day
 - 8 mg/day
 - 11 mg/day
 - 30 mg/day
-E: Adolescent RDAs are 11 mg for boys and 15 mg for girls; girls need more because of menstrual loss.
-W: 7 mg/day is for toddlers.
-W: 8 mg/day is for 4–8 years.
-W: 11 mg/day is for boys.
-W: 30 mg/day is excessive.
+E: The iron allowance for an adolescent girl is 15 mg/day, more than the 11 mg/day for boys because of menstrual loss.
+W: 7 mg/day is the allowance for children aged 1–3 years.
+W: 8 mg/day is the allowance for children aged 9–13 years.
+W: 11 mg/day is the allowance for adolescent boys.
+W: 30 mg/day is about twice the allowance.
 Q: Which form of dietary iron is absorbed best and independently of gastric pH?
 * Heme iron from animal sources
 - Ferric iron from leafy vegetables
 - Non-heme iron from fortified cereals
 - Iron bound to phytates
 - Iron in cow's milk
-E: Heme iron is the most readily absorbed form and does not depend on gastric acidity; non-heme iron needs acid to become soluble.
-W: Ferric vegetable iron is poorly absorbed.
-W: Non-heme cereal iron needs acid.
-W: Phytate-bound iron is poorly absorbed.
-W: Cow's milk iron is poorly absorbed.
+E: Haem iron from meat, fish and poultry is absorbed best, and its absorption does not depend on gastric acid; non-haem iron needs acid to dissolve.
+W: Ferric iron from leafy vegetables is non-haem iron and poorly absorbed.
+W: Non-haem iron in fortified cereals needs acid and is absorbed less well than haem iron.
+W: Phytates bind iron into insoluble complexes and block absorption.
+W: Iron in cow's milk is poorly absorbed, about 10%.
 Q: Which of these dietary factors inhibits iron absorption?
 * Tea
 - Vitamin C
 - Meat
 - Fish
 - Poultry
-E: Tea, phosphates and phytates inhibit absorption; vitamin C and meat, fish and poultry enhance it.
-W: Vitamin C enhances absorption.
-W: Meat enhances absorption.
-W: Fish enhances absorption.
-W: Poultry enhances absorption.
+E: Tea inhibits iron absorption, as do phosphates and phytates; vitamin C and meat, fish and poultry enhance it.
+W: Vitamin C keeps iron in the absorbable ferrous form and enhances absorption.
+W: Meat supplies haem iron and enhances absorption of non-haem iron.
+W: Fish enhances absorption in the same way as meat.
+W: Poultry enhances absorption in the same way as meat.
 Q: How much iron is lost on average with each menstrual cycle in an adolescent?
 * About 20 mg (about 40 mL of blood)
 - About 2 mg (about 4 mL of blood)
 - About 5 mg (about 10 mL of blood)
 - About 100 mg (about 200 mL of blood)
 - About 250 mg (about 500 mL of blood)
-E: Average menstrual loss is about 40 mL per cycle, which is about 20 mg of iron; it is more with heavy menstrual bleeding or a bleeding disorder.
-W: 2 mg underestimates.
-W: 5 mg underestimates.
-W: 100 mg overestimates.
-W: 250 mg overestimates.
+E: An average period loses about 40 mL of blood, about 20 mg of iron; heavy bleeding or a bleeding disorder raises this.
+W: About 2 mg is about a tenth of the average loss.
+W: About 5 mg is about a quarter of the average loss.
+W: About 200 mL (100 mg) is far above the roughly 80 mL that defines heavy menstrual bleeding.
+W: About 500 mL (250 mg) is a major haemorrhage, not a normal period.
 Q: A 12-year-old boy has iron-deficiency anaemia and eats a normal diet. What is the most appropriate next step?
 * Stool guaiac testing and consideration of gastroenterology referral
 - Bone marrow aspirate with iron stain
 - TMPRSS6 gene sequencing
 - Haemoglobin electrophoresis only
 - Reassurance and oral iron without further evaluation
-E: IDA outside the usual high-risk groups (young children, adolescent girls) should prompt a search for GI blood loss or malabsorption, such as IBD or celiac disease.
-W: Marrow is not the next step.
-W: TMPRSS6 is for refractory cases.
-W: Electrophoresis does not find the cause.
-W: A boy with IDA and normal diet needs a cause sought.
+E: A 12-year-old boy on a normal diet is not in a usual risk group for iron deficiency, so look for gut blood loss or malabsorption with stool guaiac and consider a gastroenterology referral for IBD or coeliac disease.
+W: A marrow iron stain is invasive and does not find the cause of the loss.
+W: TMPRSS6 sequencing is for iron deficiency that does not respond to iron (IRIDA), after common causes are excluded.
+W: Haemoglobin electrophoresis looks for thalassaemia and does not find the cause of iron deficiency.
+W: Oral iron alone without a search for the cause risks missing gut disease.
 
 
 Q: How does gastric acid affect dietary iron?
@@ -131,23 +131,23 @@ Q: How does gastric acid affect dietary iron?
 - It inactivates haem iron
 - It blocks ferroportin
 - It degrades hepcidin
-- Coeliac disease from iron deficiency
-E: Achlorhydria, PPIs and H. pylori impair non-haem iron absorption.
-W: Acid does not inactivate heme iron.
-W: Acid does not block ferroportin.
-W: Acid does not degrade hepcidin.
-W: Phytates bind iron; acid does not.
+- It binds iron into insoluble complexes
+E: Gastric acid turns insoluble dietary iron salts into an absorbable form, so achlorhydria, PPIs and H. pylori reduce non-haem iron absorption.
+W: Haem iron is absorbed whatever the acidity; acid does not inactivate it.
+W: Ferroportin is blocked by hepcidin, not by acid.
+W: Acid does not break down hepcidin.
+W: Binding iron into insoluble complexes is what phytates, phosphates and tea do; acid does the opposite.
 Q: Iron deficiency with hypoalbuminaemia and oedema in a toddler suggests what?
 * Cow's milk protein-induced exudative enteropathy with low transferrin
 - Nephrotic syndrome from iron deficiency
 - Kwashiorkor without iron deficiency
 - Hereditary atransferrinaemia
-- It is always associated with achlorhydria
-E: Enteric protein and blood loss from cow's milk cause hypoalbuminaemia and hypotransferrinaemia.
+- Congenital nephrotic syndrome
+E: Iron deficiency with low albumin and oedema in a toddler suggests cow's milk protein enteropathy, with gut loss of plasma proteins, including transferrin, and blood.
 W: Iron deficiency does not cause nephrotic syndrome.
-W: Kwashiorkor is a different picture.
-W: Atransferrinaemia is rare and congenital.
-W: Congenital nephrotic syndrome presents earlier with proteinuria.
+W: Kwashiorkor is protein-energy malnutrition with a different history and picture.
+W: Hereditary atransferrinaemia is very rare and congenital, with iron overload of the tissues.
+W: Congenital nephrotic syndrome presents in the first months with heavy proteinuria.
 
 @T hm-ida-cowmilk | Nutritional anemias | Cow's milk, enteropathy and blood-loss causes of IDA | easy | Lanzkowsky 7e, Ch 4
 R: Excess whole cow's milk is a classic cause of IDA in toddlers. It displaces iron-rich food, and a heat-labile milk protein can cause occult GI bleeding and an exudative enteropathy ("leaky gut") with loss of albumin, transferrin, immunoglobulin, copper and calcium. Severe chronic IDA from any cause can itself cause enteropathy and malabsorption. Other blood-loss causes include menstrual loss, parasites (hookworm, whipworm), epistaxis, idiopathic pulmonary hemosiderosis, Goodpasture, hematuria/hemoglobinuria and dialysis.
@@ -165,88 +165,88 @@ Q: At about what daily intake of whole cow's milk should milk be suspected as th
 - 8 ounces or more per day
 - 12 ounces or more per day
 - 64 ounces or more per day
-E: Lanzkowsky lists intake of 24 oz or more per day as one of the circumstances in which cow's milk should be considered the cause.
-W: 4 oz is too little.
-W: 8 oz is too little.
-W: 12 oz is below the threshold.
-W: 64 oz is far above.
+E: Lanzkowsky lists an intake of 24 oz (about 700 mL) or more of whole cow's milk a day as one setting in which milk should be suspected as the cause of iron deficiency.
+W: 4 oz a day is too little to displace iron-rich foods.
+W: 8 oz a day is within a reasonable intake.
+W: 12 oz a day is below the threshold.
+W: 64 oz a day would certainly be suspect, but the threshold is much lower.
 Q: A toddler with IDA has oedema and a low serum albumin. Which mechanism best explains this?
 * Cow's-milk-induced exudative enteropathy with gut loss of plasma proteins
 - Nephrotic syndrome caused by iron deficiency
 - Hepatic synthetic failure from iron overload
 - Protein-losing enteropathy caused by intestinal lymphangiectasia from oral iron
 - Dilutional hypoalbuminaemia from high-output heart failure
-E: In the leaky-gut syndrome, albumin, transferrin, immunoglobulins, copper and calcium are lost into the gut along with red cells; the hypoalbuminaemia comes with hypotransferrinaemia.
+E: In cow's milk exudative enteropathy, albumin, transferrin, immunoglobulins, copper and calcium leak into the gut along with blood, so hypoalbuminaemia and oedema come with iron deficiency.
 W: Iron deficiency does not cause nephrotic syndrome.
-W: Iron overload is not present.
-W: Oral iron does not cause lymphangiectasia.
-W: Heart failure is not the mechanism.
+W: These children are iron-deficient, not iron-overloaded.
+W: Oral iron does not cause intestinal lymphangiectasia.
+W: Heart failure is not the mechanism; the protein is lost in the gut.
 Q: In Lanzkowsky's classification of IDA by gut involvement, which situation requires intravenous rather than oral iron?
 * Anatomic lesions or inflammation causing impaired iron absorption
 - Dietary deficiency with no gut changes
 - Guaiac-positive IDA from cow's milk with loss of red cells only
 - Exudative enteropathy from cow's milk
 - IDA in a breastfed infant over 6 months without supplements
-E: When the gut lesion impairs iron absorption (IDA refractory to oral iron), and in transient enteropathy from duodenitis, IV iron is used; cow's-milk-related loss responds to oral iron plus stopping milk.
-W: Dietary deficiency responds to oral iron.
-W: Cow's milk blood loss responds to oral iron.
-W: Exudative enteropathy responds to oral iron.
-W: Breastfed IDA responds to oral iron.
+E: IV iron is needed when gut lesions or inflammation impair iron absorption, so the deficiency does not respond to oral iron; cow's milk-related loss responds to oral iron with milk reduced.
+W: Dietary iron deficiency with a normal gut responds to oral iron.
+W: Cow's milk blood loss without enteropathy responds to oral iron and less milk.
+W: Cow's milk exudative enteropathy responds to oral iron and stopping milk.
+W: A breastfed infant over 6 months without supplements responds to oral iron.
 Q: Which intestinal parasite is a classic cause of iron deficiency through chronic blood loss?
 * Hookworm (Necator americanus)
 - Giardia lamblia
 - Diphyllobothrium latum
 - Enterobius vermicularis
 - Ascaris lumbricoides
-E: Hookworm (Necator americanus, Ancylostoma duodenale) and whipworm cause GI blood loss; Diphyllobothrium latum is a cause of B12 deficiency instead.
-W: Giardia causes malabsorption.
-W: D. latum causes B12 deficiency.
-W: Pinworm causes itching.
-W: Ascaris causes obstruction.
+E: Hookworm, Necator americanus and Ancylostoma duodenale, causes iron deficiency through chronic gut blood loss.
+W: Giardia causes diarrhoea and malabsorption.
+W: Diphyllobothrium latum, the fish tapeworm, causes B12 deficiency.
+W: Enterobius (pinworm) causes perianal itching.
+W: Ascaris causes intestinal or biliary obstruction.
 Q: Which pulmonary condition is a recognised cause of iron-deficiency anaemia in children?
 * Idiopathic pulmonary hemosiderosis
 - Cystic fibrosis without hemoptysis
 - Asthma
 - Bronchopulmonary dysplasia
 - Pulmonary sequestration
-E: Bleeding into the lung (idiopathic pulmonary hemosiderosis, Goodpasture syndrome) sequesters iron in alveolar macrophages and causes IDA.
-W: CF without haemoptysis does not cause blood loss.
-W: Asthma does not.
-W: BPD does not.
-W: Sequestration does not.
+E: Idiopathic pulmonary haemosiderosis causes iron deficiency, because bleeding into the lungs traps iron in alveolar macrophages; Goodpasture syndrome does the same.
+W: Without haemoptysis there is no lung bleeding; iron deficiency in cystic fibrosis comes mainly from malabsorption and inflammation.
+W: Asthma does not cause bleeding into the lungs.
+W: Bronchopulmonary dysplasia does not cause bleeding into the lungs.
+W: Pulmonary sequestration does not usually cause iron deficiency.
 Q: In nephrotic syndrome, what is the mechanism of iron deficiency listed by Lanzkowsky?
 * Urinary loss of transferrin
 - Urinary loss of hepcidin
 - Increased renal erythropoietin production
 - Renal sequestration of ferritin
 - Loss of intrinsic factor in urine
-E: Transferrin is a small enough protein to be lost in the urine in nephrotic syndrome.
-W: Hepcidin loss is not the mechanism.
-W: EPO is not increased.
-W: Ferritin is not sequestered.
-W: IF is not lost in urine.
+E: In nephrotic syndrome, transferrin is small enough to be lost in the urine, causing iron deficiency.
+W: Hepcidin loss in urine would not cause iron deficiency and is not the mechanism.
+W: EPO is not increased; if anything it may also be lost in urine.
+W: Ferritin is not trapped in the kidney.
+W: Intrinsic factor is not lost in the urine and concerns B12, not iron.
 Q: Why might a stool occult blood test be negative despite GI blood loss?
 * Bleeding may be intermittent or less than about 5 mL
 - Oral iron always causes false-negative results
 - Guaiac detects only upper GI blood
 - Iron-deficient blood lacks peroxidase activity
 - Cow's milk protein blocks the guaiac reaction
-E: Small (under 5 mL) or intermittent bleeding can be missed, so testing should be repeated. Oral iron darkens stools but does not cause false-positive guaiac results.
-W: Oral iron does not cause false negatives.
-W: Guaiac detects lower GI blood too.
-W: Hb peroxidase activity is present.
-W: Milk does not block guaiac.
+E: A stool occult blood test can be negative when bleeding is intermittent or less than about 5 mL, so it should be repeated; oral iron does not make the test positive.
+W: Oral iron does not cause false-negative results.
+W: Guaiac detects blood from the lower bowel as well as the upper.
+W: Haemoglobin keeps its peroxidase activity in iron deficiency.
+W: Cow's milk protein does not block the guaiac reaction.
 Q: Which of the following is NOT a cause of increased iron demand in Lanzkowsky's classification?
 * Excessive cow's milk intake
 - Prematurity
 - Twin pregnancy
 - Cyanotic congenital heart disease
 - Adolescent growth spurt
-E: Excess cow's milk is a cause of deficient intake (and blood loss), not increased demand.
-W: Prematurity increases demand.
-W: Twins increase demand.
-W: Cyanotic heart disease increases demand.
-W: Growth spurt increases demand.
+E: Excess cow's milk causes iron deficiency by low intake and gut blood loss, not by raising demand.
+W: Prematurity raises demand through rapid catch-up growth.
+W: Twin pregnancy raises demand, because twins share maternal iron and are often small.
+W: Cyanotic heart disease raises demand by driving red cell production.
+W: The adolescent growth spurt raises demand.
 
 @T hm-ida-labs | Nutritional anemias | Stages of iron depletion and laboratory diagnosis | easy | Lanzkowsky 7e, Ch 4
 R: Iron deficiency develops in three stages: depletion of stores (ferritin falls first), iron-deficient erythropoiesis (serum iron falls, TIBC and soluble transferrin receptor rise, reticulocyte Hb content falls), and finally anaemia with microcytosis, hypochromia, high RDW and high FEP. Treatment reverses the stages in reverse order. Ferritin under 15 ng/mL is diagnostic, but ferritin is an acute-phase reactant. sTfR is not affected by inflammation, and the sTfR/log ferritin ratio is best in inflammation.
@@ -272,98 +272,98 @@ Q: Which laboratory marker is the first to fall as iron deficiency develops?
 - Mean corpuscular volume
 - Serum iron
 - Free erythrocyte protoporphyrin
-E: In the iron-depletion stage, stores fall without changes in Hct or serum iron, and ferritin is the first marker to decrease.
-W: Hb falls last.
-W: MCV falls late.
-W: Serum iron falls after ferritin.
-W: FEP rises later.
+E: Ferritin is the first marker to fall as iron deficiency develops, because stores are used up before serum iron or the haemoglobin change.
+W: Haemoglobin falls last, when anaemia finally develops.
+W: MCV falls late, once iron-deficient red cells are made.
+W: Serum iron falls after the stores are gone.
+W: FEP rises, rather than falls, once haem synthesis lacks iron.
 Q: In the stage of iron-deficient erythropoiesis (before anaemia), which change is expected?
 * Rising soluble transferrin receptor and falling reticulocyte haemoglobin content
 - Falling TIBC
 - Rising serum ferritin
 - Microcytic anaemia with high RDW
 - Falling FEP
-E: Once macrophage stores are gone, serum iron falls, TIBC and sTfR rise, and Ret-He/CHr falls, while the haematocrit is still normal.
-W: TIBC rises.
-W: Ferritin falls.
-W: Anaemia comes later.
-W: FEP rises.
+E: In iron-deficient erythropoiesis, before anaemia, sTfR rises and reticulocyte haemoglobin content falls, along with low serum iron and high TIBC.
+W: TIBC rises, not falls, when iron is short.
+W: Ferritin falls in iron deficiency.
+W: Microcytic anaemia with a high RDW is the next stage, not this one.
+W: FEP rises, not falls, when haem synthesis lacks iron.
 Q: When iron therapy is started, in what order do the abnormalities correct?
 * In reverse order of their development, so anaemia resolves first
 - Ferritin normalises first, then serum iron, then Hb
 - All parameters normalise simultaneously by 2 weeks
 - RDW normalises first, then ferritin, then Hb
 - FEP normalises first, before reticulocytosis
-E: Lanzkowsky notes that parameters improve in the reverse order to which they developed; ferritin (stores) is the last to recover.
-W: Ferritin corrects last.
-W: They do not correct together.
-W: RDW does not correct first.
-W: FEP lags.
+E: On iron treatment, the abnormalities correct in reverse order of development, so the anaemia resolves first and ferritin, the stores, recovers last.
+W: Ferritin normalises last, not first.
+W: The parameters correct at different times.
+W: RDW changes slowly, as the old small cells are replaced.
+W: FEP falls only slowly; the reticulocyte rise comes first.
 Q: Which serum ferritin level is considered diagnostic of iron deficiency?
 * Less than 15 ng/mL
 - Less than 50 ng/mL
 - Less than 100 ng/mL
 - Less than 5 ng/mL only
 - Greater than 300 ng/mL
-E: A ferritin below 15 ng/mL is diagnostic; a low ferritin is always consistent with iron deficiency.
-W: 50 is not diagnostic.
-W: 100 is not diagnostic.
-W: Under 5 is too strict.
-W: Over 300 is overload/inflammation.
+E: A ferritin below 15 ng/mL is diagnostic of iron deficiency; a low ferritin always fits iron deficiency.
+W: Below 50 ng/mL can suggest depletion when inflammation is present, but it does not prove deficiency.
+W: Below 100 ng/mL includes many normal values.
+W: Below 5 ng/mL is too strict and would miss many cases.
+W: Above 300 ng/mL suggests inflammation or iron overload.
 Q: A child with Crohn disease has microcytic anaemia and a ferritin of 60 ng/mL. Which test best identifies coexisting iron deficiency?
 * Soluble transferrin receptor (or sTfR/log ferritin ratio)
 - Repeat serum ferritin
 - Serum iron
 - Haemoglobin electrophoresis
 - Erythrocyte sedimentation rate
-E: Ferritin is an acute-phase reactant; sTfR is unaffected by inflammation, and the sTfR/log ferritin ratio gives the best sensitivity and specificity in inflammation (over 2.9 confirms, under 2.2 excludes).
-W: Repeat ferritin is still confounded.
-W: Serum iron is confounded.
-W: Electrophoresis tests thalassaemia.
-W: ESR does not assess iron.
+E: In Crohn disease ferritin is raised by inflammation, so soluble transferrin receptor, or the sTfR/log ferritin ratio, which inflammation hardly affects, best shows coexisting iron deficiency.
+W: Repeating the ferritin does not remove the effect of inflammation.
+W: Serum iron is lowered by inflammation as well as by iron deficiency.
+W: Haemoglobin electrophoresis looks for thalassaemia.
+W: ESR measures inflammation, not iron.
 Q: In which condition is the soluble transferrin receptor DECREASED?
 * Aplastic anaemia
 - Iron-deficiency anaemia
 - Beta-thalassaemia
 - Haemolytic anaemia with erythroid hyperplasia
 - Iron deficiency with chronic inflammation
-E: sTfR rises with erythroid hyperplasia and falls with erythroid hypoplasia (aplastic anaemia, red cell aplasia, chronic renal failure).
-W: IDA raises sTfR.
-W: β-thal raises sTfR.
-W: Haemolysis raises sTfR.
-W: IDA with inflammation raises sTfR.
+E: sTfR rises with erythroid hyperplasia and falls with erythroid hypoplasia, so it is low in aplastic anaemia, red cell aplasia and chronic renal failure.
+W: Iron deficiency raises sTfR.
+W: β-thalassaemia raises sTfR through erythroid expansion.
+W: Haemolytic anaemia raises sTfR through erythroid hyperplasia.
+W: Iron deficiency with inflammation still raises sTfR, which is why the test is useful.
 Q: Free erythrocyte protoporphyrin (FEP) is raised in iron deficiency. In which other condition is it raised even more?
 * Lead poisoning
 - Beta-thalassaemia trait
 - Alpha-thalassaemia trait
 - Hereditary spherocytosis
 - Folate deficiency
-E: FEP is raised in both iron deficiency and lead poisoning but much higher in lead poisoning; it is normal in thalassaemia trait.
-W: β-thal trait has normal FEP.
-W: α-thal trait has normal FEP.
-W: HS has normal FEP.
-W: Folate deficiency has normal FEP.
+E: FEP is raised in iron deficiency but much higher in lead poisoning; it is normal in thalassaemia trait.
+W: β-thalassaemia trait has a normal FEP, which helps separate it from iron deficiency.
+W: α-thalassaemia trait has a normal FEP.
+W: Hereditary spherocytosis has a normal FEP.
+W: Folate deficiency has a normal FEP.
 Q: Which red cell index pattern best separates iron deficiency from thalassaemia trait?
 * High RDW (over 14.5%) in iron deficiency versus normal RDW (under 13%) in thalassaemia trait
 - Low MCV in iron deficiency versus high MCV in thalassaemia trait
 - Normal RDW in iron deficiency versus high RDW in thalassaemia trait
 - Low MCHC only in thalassaemia trait
 - High platelet count only in thalassaemia trait
-E: Although not absolute, RDW is usually high in iron deficiency and normal in thalassaemia trait.
-W: Both have low MCV.
-W: The RDW pattern is reversed.
+E: The RDW is usually high (over 14.5%) in iron deficiency and normal (under 13%) in thalassaemia trait, though the rule is not absolute.
+W: Both have a low MCV.
+W: This reverses the usual RDW pattern.
 W: MCHC is low in both.
-W: Platelets are not the discriminator.
+W: Raised platelets go with iron deficiency, not thalassaemia trait, and do not reliably separate them.
 Q: Which laboratory parameter is one of the first to correct after oral iron is started?
 * Reticulocyte haemoglobin content (Ret-He/CHr)
 - Serum ferritin
 - RDW
 - Mean corpuscular volume
 - Total iron-binding capacity
-E: Ret-He/CHr falls before Hb drops and is one of the earliest parameters to correct on iron therapy.
-W: Ferritin is last.
-W: RDW changes slowly.
-W: MCV changes slowly.
+E: Reticulocyte haemoglobin content (Ret-He or CHr) is one of the first values to correct on iron, because it reflects iron in red cells made over the last few days.
+W: Ferritin corrects last, once stores are rebuilt.
+W: RDW changes slowly as old cells are replaced.
+W: MCV changes slowly for the same reason.
 W: TIBC changes slowly.
 Q: Pica in a child with iron deficiency typically does what after iron is started?
 * Resolves within a few days, before the anaemia corrects
@@ -371,44 +371,44 @@ Q: Pica in a child with iron deficiency typically does what after iron is starte
 - Worsens transiently for 2 weeks
 - Resolves only if transfusion is given
 - Is unaffected by iron therapy
-E: Pica often reverses within days of iron treatment, before the haemoglobin recovers, which points to a tissue-iron effect.
-W: It does not wait for ferritin.
-W: It does not worsen.
-W: Transfusion is not needed.
-W: It responds to iron.
+E: Pica often resolves within days of starting iron, before the haemoglobin recovers, which suggests an effect of tissue iron.
+W: It does not wait for ferritin to normalise.
+W: It does not worsen on iron.
+W: No transfusion is needed; iron alone works.
+W: Iron treatment usually ends it.
 Q: Which neurological or behavioural association of iron deficiency is listed by Lanzkowsky?
 * Breath-holding spells
 - Absence seizures
 - Subacute combined degeneration of the cord
 - Wernicke encephalopathy
 - Chorea
-E: The CNS effects listed include irritability, fatigue, reduced cognitive scores, shortened attention span, breath-holding spells and papilloedema. Subacute combined degeneration is a B12 feature.
-W: Absences are not linked.
-W: SCD is B12.
-W: Wernicke is thiamine.
-W: Chorea is not linked.
+E: Breath-holding spells are among the CNS effects of iron deficiency, with irritability, fatigue, lower cognitive scores, short attention span and papilloedema.
+W: Absence seizures are not linked to iron deficiency.
+W: Subacute combined degeneration of the cord is caused by B12 deficiency.
+W: Wernicke encephalopathy is caused by thiamine deficiency.
+W: Chorea is linked to rheumatic fever and other causes, not iron deficiency.
 Q: Iron deficiency increases intestinal absorption of which toxic metals?
 * Lead and cadmium
 - Mercury and arsenic
 - Aluminium and copper
 - Zinc and selenium
 - Manganese and cobalt
-E: Iron deficiency upregulates divalent metal uptake, so lead and cadmium absorption increase, which is one reason lead poisoning and IDA often coexist.
-W: Mercury/arsenic are not listed.
-W: Aluminium/copper are not listed.
-W: Zinc/selenium are not toxic.
-W: Manganese/cobalt are not listed.
+E: Iron deficiency increases uptake of other divalent metals, so lead and cadmium absorption rise, one reason lead poisoning and iron deficiency often occur together.
+W: Mercury and arsenic are toxic, but their absorption is not listed as increased.
+W: Aluminium and copper are not the metals listed.
+W: Zinc and selenium are essential nutrients, not the toxic metals concerned.
+W: Manganese and cobalt are not the metals listed.
 Q: Which oesophageal finding is associated with chronic iron deficiency?
 * Oesophageal webs (Kelly–Paterson syndrome)
 - Barrett oesophagus
 - Achalasia
 - Eosinophilic oesophagitis
 - Oesophageal varices
-E: Dysphagia with oesophageal webs (Kelly–Paterson/Plummer–Vinson) and atrophic glossitis are GI effects of iron deficiency.
-W: Barrett is reflux.
-W: Achalasia is motility.
-W: EoE is allergic.
-W: Varices are portal hypertension.
+E: Chronic iron deficiency can cause oesophageal webs with dysphagia (Kelly–Paterson or Plummer–Vinson syndrome) and atrophic glossitis.
+W: Barrett oesophagus comes from chronic acid reflux.
+W: Achalasia is a motility disorder from loss of oesophageal nerve cells.
+W: Eosinophilic oesophagitis is an allergic inflammation.
+W: Oesophageal varices come from portal hypertension.
 
 @T hm-ida-ddx | Nutritional anemias | Microcytic anaemia differential and IRIDA | easy | Lanzkowsky 7e, Ch 4
 R: The differential of microcytic anaemia includes iron deficiency, thalassaemia trait (beta: raised HbA2; alpha: normal electrophoresis), HbH disease, anaemia of chronic disease and sideroblastic anaemia. Iron deficiency lowers HbA2, so beta-thalassaemia trait may be missed until iron is replaced. IRIDA is a rare autosomal recessive disorder of TMPRSS6 (matriptase-2), which normally suppresses hepcidin; patients have very high hepcidin, marked microcytosis, very low transferrin saturation and normal-to-low ferritin.
@@ -429,88 +429,88 @@ Q: Iron-refractory iron-deficiency anaemia (IRIDA) is caused by mutations in whi
 - SLC40A1 (ferroportin)
 - TFRC
 - HAMP
-E: IRIDA is an autosomal recessive disorder of TMPRSS6, which encodes matriptase-2, a negative regulator of hepcidin.
-W: HFE is haemochromatosis.
-W: Ferroportin is ferroportin disease.
-W: TFRC is the transferrin receptor.
-W: HAMP is juvenile haemochromatosis.
+E: IRIDA is an autosomal recessive disorder of TMPRSS6, which encodes matriptase-2, a brake on hepcidin.
+W: HFE mutations cause classic hereditary haemochromatosis.
+W: Ferroportin (SLC40A1) mutations cause ferroportin disease, a form of iron overload.
+W: TFRC encodes transferrin receptor 1; its known mutation causes an immunodeficiency.
+W: HAMP encodes hepcidin; its loss causes juvenile haemochromatosis.
 Q: What is the hepcidin level in IRIDA?
 * Inappropriately high
 - Undetectably low
 - Normal
 - Low, appropriate for the iron deficiency
 - Fluctuating with menstruation
-E: Loss of matriptase-2 removes the brake on hepcidin signalling, so hepcidin stays high and blocks iron absorption and release.
-W: It is not low.
-W: It is not normal.
-W: It is not appropriately low.
-W: It is not menstrual.
+E: In IRIDA hepcidin is inappropriately high, because without matriptase-2 nothing restrains it, so iron absorption and release stay blocked.
+W: Undetectably low hepcidin is what normal iron deficiency should produce, not IRIDA.
+W: A normal hepcidin would still be inappropriate, but in IRIDA it is high.
+W: Appropriately low hepcidin is seen in ordinary iron deficiency.
+W: Hepcidin in IRIDA is not driven by menstruation.
 Q: Which laboratory pattern is typical of IRIDA?
 * Marked microcytosis, very low transferrin saturation, normal or borderline-low ferritin
 - Macrocytosis with low ferritin
 - Normal MCV with very high ferritin
 - Microcytosis with raised HbA2 and normal transferrin saturation
 - Low ferritin that corrects promptly with oral iron
-E: IRIDA shows striking microcytosis and very low transferrin saturation, with ferritin normal or only borderline low, and no response to oral iron.
-W: IRIDA is microcytic.
-W: MCV is low and ferritin not very high.
-W: Raised HbA2 is β-thal trait.
-W: It does not correct with oral iron.
+E: IRIDA shows marked microcytosis and very low transferrin saturation, with ferritin normal or borderline low, and no response to oral iron.
+W: IRIDA is microcytic, not macrocytic.
+W: The MCV is low, and ferritin is not very high.
+W: Raised HbA2 points to β-thalassaemia trait.
+W: In IRIDA ferritin does not correct with oral iron.
 Q: Why can beta-thalassaemia trait be missed in a child who is also iron deficient?
 * Iron deficiency lowers HbA2, masking the raised HbA2 of the trait
 - Iron deficiency raises HbF, which hides the trait
 - Iron deficiency normalises the MCV
 - Thalassaemia trait cannot be diagnosed before puberty
 - Iron deficiency causes false-negative Hb electrophoresis for all variants
-E: HbA2 is reduced in iron deficiency, so the diagnosis of beta-thal trait usually needs to wait until iron deficiency has been corrected.
+E: Iron deficiency lowers HbA2 and can hide the raised HbA2 of β-thalassaemia trait, so the diagnosis usually waits until iron deficiency is corrected.
 W: Iron deficiency does not raise HbF.
-W: MCV stays low.
-W: Trait can be diagnosed in childhood.
-W: Not all variants are missed.
+W: The MCV stays low in both.
+W: Thalassaemia trait can be diagnosed in childhood.
+W: Most variants are still detected; the problem is the lowered HbA2.
 Q: What is the most common reason for apparent failure of oral iron therapy?
 * Uncorrected underlying cause or poor adherence
 - IRIDA (TMPRSS6 mutation)
 - Atransferrinaemia
 - Anti-transferrin-receptor antibodies
 - Sideroblastic anaemia
-E: IRIDA accounts for under 1% of IDA; most iron resistance is due to ongoing loss, non-adherence or GI disease affecting absorption.
-W: IRIDA is rare.
-W: Atransferrinaemia is rare.
-W: Antibodies are rare.
-W: Sideroblastic anaemia is rare.
+E: Oral iron most often seems to fail because the cause, such as ongoing loss, is not corrected or the child does not take it; IRIDA accounts for under 1% of iron deficiency.
+W: IRIDA is rare, under 1% of cases.
+W: Atransferrinaemia is a rare congenital disorder.
+W: Antibodies to the transferrin receptor are rare.
+W: Sideroblastic anaemia is rare and has raised iron indices.
 Q: A child has microcytic anaemia, raised serum iron, raised ferritin and increased marrow iron with ringed precursors. What is the most likely diagnosis?
 * Sideroblastic anaemia
 - Iron-deficiency anaemia
 - Anaemia of chronic disease
 - Alpha-thalassaemia trait
 - IRIDA
-E: Sideroblastic anaemia shows raised iron indices and increased marrow iron (ring sideroblasts), unlike iron deficiency.
-W: IDA has low iron and ferritin.
-W: ACD has low iron.
-W: α-thal trait has normal iron studies.
-W: IRIDA has low iron.
+E: Microcytosis with raised serum iron and ferritin and ring sideroblasts in the marrow is sideroblastic anaemia; iron deficiency has low iron indices.
+W: Iron deficiency has low serum iron and ferritin and absent marrow iron.
+W: Anaemia of chronic disease has low serum iron.
+W: α-thalassaemia trait has normal iron studies and no ring sideroblasts.
+W: IRIDA has low serum iron and transferrin saturation.
 Q: Which pattern fits anaemia of chronic infection?
 * Low serum iron, low TIBC, normal or raised ferritin
 - Low serum iron, high TIBC, low ferritin
 - High serum iron, high TIBC, low ferritin
 - Normal serum iron, high TIBC, raised HbA2
 - High serum iron, low TIBC, raised HbA2
-E: In anaemia of inflammation iron is trapped in macrophages: serum iron and TIBC are low, ferritin and marrow iron normal or high.
-W: That pattern is iron deficiency.
-W: High iron with low ferritin is contradictory.
-W: Raised HbA2 is thalassaemia.
-W: Raised HbA2 is thalassaemia.
+E: Anaemia of chronic infection gives low serum iron and low TIBC with normal or raised ferritin, because iron is trapped in macrophages.
+W: Low iron, high TIBC and low ferritin is iron deficiency.
+W: High iron with low ferritin is a contradictory pattern.
+W: Raised HbA2 points to β-thalassaemia trait.
+W: Raised HbA2 points to β-thalassaemia trait, and high serum iron does not fit inflammation.
 Q: Which microcytic condition typically has a normal haemoglobin electrophoresis?
 * Alpha-thalassaemia trait (alpha-thal-1)
 - Beta-thalassaemia trait
 - Beta-thalassaemia major
 - HbH disease
 - HbE trait
-E: Alpha-thal trait gives microcytosis with a normal adult electrophoresis; beta-thal trait raises HbA2, HbH disease shows HbH and beta-thal major shows high HbF.
-W: β-thal trait has raised HbA2.
-W: β-thal major has high HbF.
-W: HbH disease shows HbH.
-W: HbE trait shows HbE.
+E: α-thalassaemia trait (two-gene deletion) gives microcytosis with a normal adult haemoglobin electrophoresis.
+W: β-thalassaemia trait raises HbA2.
+W: β-thalassaemia major shows mostly HbF.
+W: HbH disease shows an HbH band.
+W: HbE trait shows HbE, about 25–30%.
 
 @T hm-ida-oral | Nutritional anemias | Oral iron therapy and expected response | easy | Lanzkowsky 7e, Ch 4
 R: The diagnostic test of IDA is the response to oral iron: elemental iron 3 mg/kg once daily (65–130 mg once daily in older children) as a ferrous salt. Reticulocytes peak at day 5–10, Hb then rises 0.25–0.4 g/dL/day (Hct about 1%/day) for 7–10 days, then 0.1–0.15 g/dL/day. Expect at least a 1 g/dL rise in a month (over 2 g/dL in moderate–severe IDA). Continue for at least 3 months to refill stores; check ferritin before stopping. Alternate-day dosing may be better tolerated.
@@ -529,99 +529,99 @@ Q: What is the standard oral iron treatment dose for an infant with iron-deficie
 - 6 mg/kg/day of ferrous sulfate salt divided three times daily
 - 10 mg/kg/day of elemental iron
 - 15 mg/kg/day of elemental iron
-E: Lanzkowsky recommends 3 mg/kg of elemental iron once daily for infants and young children, and 65–130 mg once daily for older children.
-W: 1 mg/kg is prophylaxis.
-W: 6 mg/kg salt is not elemental dosing.
-W: 10 mg/kg is excessive.
-W: 15 mg/kg is toxic.
+E: Lanzkowsky gives 3 mg/kg of elemental iron once daily for infants and young children, and 65–130 mg once daily for older children.
+W: 1 mg/kg/day is the preventive dose, not treatment.
+W: 6 mg/kg/day in three doses is the older regimen, and salt weight is not elemental iron.
+W: 10 mg/kg/day is more than three times the dose and causes more side effects.
+W: 15 mg/kg/day is five times the dose and nears toxic amounts.
 Q: After starting oral iron, when does the reticulocyte count peak?
 * Days 5–10
 - Days 1–2
 - Days 14–21
 - Day 28
 - After 6 weeks
-E: Reticulocytes peak on days 5–10, followed by a significant Hb rise.
-W: Days 1–2 is too early.
-W: Days 14–21 is too late.
-W: Day 28 is too late.
-W: 6 weeks is too late.
+E: After oral iron is started, reticulocytes peak on days 5–10, followed by a clear rise in haemoglobin.
+W: Days 1–2 is too early; the marrow has barely responded.
+W: By days 14–21 the reticulocyte peak has passed.
+W: By day 28 the reticulocytes have settled.
+W: After 6 weeks the haemoglobin, not the reticulocytes, is the measure.
 Q: What minimum Hb rise after 1 month of oral iron confirms iron-deficiency anaemia?
 * About 1 g/dL (more than 2 g/dL in moderate-to-severe IDA)
 - About 0.2 g/dL
 - About 0.5 g/dL
 - About 4 g/dL in every case
 - Normalisation of Hb in every case
-E: A rise of 1 g/dL in a month (over 2 g/dL when anaemia is moderate-severe) is the expected response to a therapeutic trial.
-W: 0.2 is too small.
-W: 0.5 is too small.
-W: 4 is not required.
-W: Normalisation is not required by 1 month.
+E: A rise of about 1 g/dL after 1 month of oral iron, or more than 2 g/dL in moderate-to-severe anaemia, confirms iron deficiency.
+W: 0.2 g/dL is too small to count as a response.
+W: 0.5 g/dL is too small to count as a response.
+W: 4 g/dL is not required.
+W: The haemoglobin need not be normal by 1 month.
 Q: In the first 7–10 days after the reticulocyte peak, how fast does Hb typically rise on oral iron?
 * 0.25–0.4 g/dL per day
 - 0.01–0.02 g/dL per day
 - 0.1–0.15 g/dL per day
 - 1–2 g/dL per day
 - 3 g/dL per day
-E: Hb rises 0.25–0.4 g/dL/day (Hct about 1%/day) for 7–10 days, then more slowly at 0.1–0.15 g/dL/day.
-W: 0.01–0.02 is too slow.
-W: 0.1–0.15 is too slow.
-W: 1–2 is too fast.
-W: 3 is too fast.
+E: After the reticulocyte peak, haemoglobin rises 0.25–0.4 g/dL a day (haematocrit about 1% a day) for 7–10 days, then more slowly.
+W: 0.01–0.02 g/dL a day would be almost no response.
+W: 0.1–0.15 g/dL a day is the slower rate after the first 7–10 days.
+W: 1–2 g/dL a day is a transfusion-scale rise.
+W: 3 g/dL a day is impossible from iron alone.
 Q: What is the minimum duration of oral iron therapy needed to replenish iron stores?
 * 3 months
 - 2 weeks
 - 4 weeks
 - Until Hb normalises
 - 12 months
-E: At least 3 months is needed to replete stores; checking ferritin before stopping helps decide whether to continue.
-W: 2 weeks is too short.
-W: 4 weeks is too short.
-W: Stopping at normal Hb leaves stores empty.
-W: 12 months is unnecessary.
+E: Oral iron is given for at least 3 months to rebuild stores; checking ferritin before stopping helps decide whether to go on.
+W: 2 weeks is barely enough for the reticulocyte response.
+W: 4 weeks may correct the haemoglobin but not the stores.
+W: Stopping when the haemoglobin is normal leaves the stores empty.
+W: 12 months is longer than usually needed.
 Q: Which iron preparation type is absorbed less efficiently, though it often tastes better?
 * Ferric iron preparations
 - Ferrous sulfate
 - Ferrous fumarate
 - Ferrous gluconate
 - Ferrous glycine sulfate
-E: Ferrous salts are effective; ferric preparations tend to taste better but are less well absorbed.
-W: Ferrous sulfate is well absorbed.
-W: Ferrous fumarate is well absorbed.
-W: Ferrous gluconate is well absorbed.
-W: Ferrous glycine sulfate is well absorbed.
+E: Ferric iron preparations often taste better but are absorbed less well than ferrous salts.
+W: Ferrous sulfate is well absorbed and the standard choice.
+W: Ferrous fumarate is a well-absorbed ferrous salt.
+W: Ferrous gluconate is a well-absorbed ferrous salt.
+W: Ferrous glycine sulfate is a well-absorbed ferrous salt.
 Q: A child on oral iron has black stools. What is true about stool guaiac testing?
 * Oral iron does not produce false-positive occult blood results
 - Oral iron always produces false-positive results
 - Guaiac must be stopped for the whole course of iron
 - Black stools prove upper GI bleeding
 - Iron produces false-negative results in all cases
-E: Stools may be dark, but oral iron does not produce false-positive tests for occult blood.
-W: It does not cause false positives.
-W: Testing can continue.
-W: Black stools come from iron.
-W: It does not cause false negatives.
+E: Oral iron darkens stools but does not cause false-positive occult blood tests.
+W: Oral iron does not cause false-positive results.
+W: Testing for occult blood can continue on iron.
+W: On oral iron, black stools are expected from unabsorbed iron; melaena is tarry and tests positive.
+W: Oral iron does not cause false-negative results.
 Q: Which is the LEAST likely reason for failure to respond to oral iron?
 * Congenital IRIDA
 - Poor adherence
 - Ongoing blood loss
 - Incorrect diagnosis such as thalassaemia
 - Coexisting inflammatory bowel disease
-E: IRIDA is rare and listed as the least likely reason; adherence, dose, ongoing loss and wrong diagnosis come first.
-W: Poor adherence is common.
-W: Ongoing loss is common.
-W: Misdiagnosis is common.
-W: IBD is common.
+E: Congenital IRIDA is the least likely reason for failure of oral iron; poor adherence, low dose, ongoing loss and wrong diagnosis come first.
+W: Poor adherence is the commonest reason.
+W: Ongoing blood loss is a common reason.
+W: A wrong diagnosis, such as thalassaemia trait, is a common reason.
+W: Inflammatory bowel disease commonly impairs absorption and adds blood loss.
 Q: An adolescent with GI side effects on daily iron and resolving anaemia could be switched to what?
 * Iron once every other day
 - Intramuscular iron
 - Red cell transfusion
 - Iron three times daily with meals
 - Stop iron completely
-E: Alternate-day dosing may be better tolerated with good effect in children with GI side effects or after anaemia has resolved.
-W: IM iron is painful.
-W: Transfusion is unnecessary.
-W: TDS worsens side effects.
-W: Stopping leaves deficiency.
+E: An adolescent with gut side effects on daily iron can take iron every other day, which is better tolerated and works well, partly because each dose raises hepcidin for about a day.
+W: IM iron is painful, stains the skin and is no longer recommended where IV iron exists.
+W: Transfusion is not needed for resolving anaemia.
+W: Three doses a day worsen side effects and add little absorption.
+W: Stopping iron leaves the stores unfilled.
 
 @T hm-ida-iv | Nutritional anemias | Intravenous iron, transfusion and parenteral iron safety | easy | Lanzkowsky 7e, Ch 4
 R: IV iron is used for oral iron failure or intolerance, bowel disease impairing absorption, chronic bleeding faster than oral iron can replace, need for rapid repletion, inflammation, ESA therapy, IRIDA, refusal of transfusion and heart failure. The total deficit is estimated with the Ganzoni formula. Formulations differ in strength of the iron–carbohydrate complex, which sets the maximum single dose. Transfusion is reserved for debilitated children (infection, cardiac dysfunction, Hb 4 g/dL or less).
@@ -639,88 +639,88 @@ Q: Which formula is used to estimate the total iron deficit before IV iron?
 - Schwartz formula
 - Holliday–Segar formula
 - Cockcroft–Gault formula
-E: The Ganzoni formula uses weight and current versus target Hb (× 2.4) plus an allowance for stores to estimate the iron needed.
-W: Mosteller calculates BSA.
-W: Schwartz estimates GFR.
-W: Holliday–Segar estimates fluids.
-W: Cockcroft–Gault estimates CrCl.
+E: The Ganzoni formula estimates the total iron deficit before IV iron: weight × (target minus current haemoglobin) × 2.4, plus iron for stores.
+W: The Mosteller formula calculates body surface area.
+W: The Schwartz formula estimates GFR in children.
+W: The Holliday–Segar formula calculates maintenance fluids.
+W: The Cockcroft–Gault formula estimates adult creatinine clearance.
 Q: Which IV iron preparation is the most concentrated?
 * Ferric derisomaltose (100 mg/mL)
 - Iron sucrose (20 mg/mL)
 - Ferric gluconate (12.5 mg/mL)
 - Ferumoxytol (30 mg/mL)
 - Low-molecular-weight iron dextran (50 mg/mL)
-E: Ferric derisomaltose contains 100 mg/mL; carboxymaltose and LMW iron dextran 50 mg/mL; ferumoxytol 30; iron sucrose 20; ferric gluconate 12.5 mg/mL.
-W: Iron sucrose is 20 mg/mL.
-W: Ferric gluconate is 12.5 mg/mL.
+E: Ferric derisomaltose, at 100 mg/mL, is the most concentrated IV iron; carboxymaltose and low-molecular-weight iron dextran are 50 mg/mL.
+W: Iron sucrose is 20 mg/mL, so large doses need several infusions.
+W: Ferric gluconate is 12.5 mg/mL, the least concentrated.
 W: Ferumoxytol is 30 mg/mL.
-W: LMW iron dextran is 50 mg/mL.
+W: Low-molecular-weight iron dextran is 50 mg/mL, half the strength.
 Q: What determines how much iron can be safely given in a single IV infusion?
 * The strength of the iron–carbohydrate complex, which limits free iron release
 - The child's ferritin level
 - The concentration of iron per mL only
 - The patient's blood group
 - The infusion rate alone
-E: Stronger complexes release less free iron, which reduces hypersensitivity reactions and allows larger single doses.
-W: Ferritin does not set the limit.
-W: Concentration alone does not.
-W: Blood group is irrelevant.
-W: Rate alone does not.
+E: The strength of the iron–carbohydrate complex sets how much IV iron can be given at once; stronger complexes release less free iron, so reactions are fewer and single doses larger.
+W: The child's ferritin guides whether iron is needed, not the safe single dose.
+W: Concentration per mL alone does not set the safe dose.
+W: Blood group has nothing to do with iron dosing.
+W: Infusion rate matters, but the complex's stability sets the limit.
 Q: Which is a contraindication to parenteral iron?
 * Active acute or chronic infection
 - Inflammatory bowel disease
 - Menorrhagia
 - Iron-refractory iron-deficiency anaemia
 - Concurrent erythropoietin therapy
-E: Parenteral iron is avoided in infection because of concern about "feeding" bacteria; IBD, menorrhagia, IRIDA and ESA use are indications.
-W: IBD is an indication.
-W: Menorrhagia is an indication.
-W: IRIDA is an indication.
-W: EPO therapy is an indication.
+E: Active acute or chronic infection is a contraindication to parenteral iron, because of concern that free iron feeds bacteria.
+W: Inflammatory bowel disease is a main indication for IV iron, because absorption is poor.
+W: Menorrhagia with iron deficiency is an indication when oral iron cannot keep up.
+W: IRIDA does not respond to oral iron, so IV iron is the treatment.
+W: Erythropoietin therapy demands more iron than the gut supplies, so IV iron is used.
 Q: Why is intramuscular iron no longer recommended where IV iron is available?
 * Injection pain, skin staining and variable absorption
 - It causes iron overload in all patients
 - It is not absorbed at all
 - It causes haemolysis
 - It is contraindicated in children under 12
-E: IM iron is painful, stains the skin and is absorbed unpredictably; it may still be used in low-resource settings.
-W: It does not overload all.
-W: It is absorbed.
+E: IM iron is no longer recommended where IV iron is available because it is painful, stains the skin and is absorbed unpredictably; it is still used in low-resource settings.
+W: It does not cause iron overload in every patient.
+W: It is absorbed, though unpredictably.
 W: It does not cause haemolysis.
-W: Age is not the issue.
+W: Age is not the reason it was abandoned.
 Q: When should a child with iron-deficiency anaemia receive a red cell transfusion?
 * When debilitated with infection or cardiac dysfunction and Hb around 4 g/dL or less
 - Whenever Hb is below 9 g/dL
 - Whenever ferritin is below 15 ng/mL
 - Only if oral iron has failed for 6 months
 - Never; iron deficiency is always treated with iron alone
-E: Transfusion is reserved for severe anaemia needing rapid correction, especially with infection or cardiac decompensation at Hb 4 g/dL or less.
-W: 9 g/dL is too liberal.
-W: Ferritin does not guide transfusion.
-W: Waiting 6 months is unsafe.
-W: Transfusion is sometimes needed.
+E: Transfusion in iron deficiency is kept for a debilitated child with infection or heart failure and haemoglobin around 4 g/dL or less, where rapid correction is needed.
+W: At 9 g/dL oral iron is enough; transfusion is far too liberal.
+W: Ferritin shows stores and does not guide transfusion.
+W: Waiting 6 months on failed oral iron is unsafe; the cause should be sought much sooner.
+W: Severe decompensated anaemia sometimes needs transfusion.
 Q: A severely iron-deficient child needs emergency surgery. What is the target Hb with partial exchange transfusion?
 * 9–10 g/dL
 - 5–6 g/dL
 - 7 g/dL
 - 12–13 g/dL
 - 15 g/dL
-E: Partial exchange is used to reach a final Hb of 9–10 g/dL for safe anaesthesia while avoiding volume overload.
-W: 5–6 is too low.
-W: 7 is too low.
-W: 12–13 is unnecessary.
-W: 15 is excessive.
+E: A severely iron-deficient child needing emergency surgery can have a partial exchange transfusion to reach 9–10 g/dL, enough for safe anaesthesia without fluid overload.
+W: 5–6 g/dL is still too low for safe anaesthesia.
+W: 7 g/dL is lower than the target given.
+W: 12–13 g/dL is more than needed and raises the risk of overload.
+W: 15 g/dL is above normal for a child.
 Q: Which patient group needs IV iron to ensure a steady iron supply during their treatment?
 * Patients receiving erythropoietin (e.g., on dialysis or chemotherapy)
 - Patients with hereditary haemochromatosis
 - Patients with beta-thalassaemia major on transfusions
 - Patients with sideroblastic anaemia
 - Patients with anaemia of chronic disease and high ferritin without ESA
-E: ESA therapy demands more iron than can be absorbed orally; IV iron ensures an ample supply.
-W: Haemochromatosis needs venesection.
-W: β-thal major is iron-overloaded.
-W: Sideroblastic anaemia is overloaded.
-W: High ferritin without ESA does not need IV iron.
+E: Patients on erythropoietin, for example on dialysis or chemotherapy, need IV iron, because stimulated marrow uses more iron than the gut can absorb.
+W: Hereditary haemochromatosis is iron overload treated by venesection.
+W: Transfused β-thalassaemia major is iron-overloaded and needs chelation.
+W: Sideroblastic anaemia tends toward iron overload.
+W: Anaemia of chronic disease with high ferritin and no ESA is treated by treating the disease.
 
 @T hm-b12-causes | Nutritional anemias | Vitamin B12: absorption and causes of deficiency | easy | Lanzkowsky 7e, Ch 4
 R: B12 comes from animal foods. Acid and pepsin free it from food protein; it binds haptocorrin, is released by pancreatic proteases, binds intrinsic factor, and the IF–Cbl complex is taken up in the terminal ileum by cubilin–amnionless (CUBAM) in the presence of calcium, then carried in blood by transcobalamin II. In infants the commonest cause of deficiency is a B12-deficient mother (vegan, pernicious anaemia, bariatric surgery). Congenital IF deficiency, Imerslund–Gräsbeck syndrome and TC II deficiency are rare autosomal recessive causes.
@@ -743,121 +743,121 @@ Q: Where is the intrinsic factor–cobalamin complex absorbed?
 - Gastric fundus, via parietal cells
 - Jejunum, via the proton-coupled folate transporter
 - Colon, via bacterial uptake
-E: IF–Cbl is taken up by ileal CUBAM receptors in the presence of calcium, then released into portal blood bound to transcobalamin II.
-W: DMT1 is iron.
-W: Parietal cells secrete IF.
-W: PCFT is folate.
-W: Colonic bacteria do not absorb B12 for the host.
+E: The intrinsic factor–B12 complex is absorbed in the terminal ileum through the cubilin–amnionless (CUBAM) receptor, then enters the blood on transcobalamin II.
+W: DMT1 in the duodenum takes up iron.
+W: Parietal cells in the stomach secrete intrinsic factor; they do not absorb B12.
+W: The proton-coupled folate transporter in the upper small bowel absorbs folate.
+W: Colonic bacteria make B12, but the colon cannot absorb it for the host.
 Q: What is the most common cause of vitamin B12 deficiency in infants?
 * Maternal B12 deficiency during pregnancy or breastfeeding
 - Congenital intrinsic factor deficiency
 - Imerslund–Gräsbeck syndrome
 - Transcobalamin II deficiency
 - Juvenile pernicious anaemia
-E: Infants of vegan/vegetarian mothers, or mothers with unrecognised pernicious anaemia or bariatric surgery, are at greatest risk.
-W: Congenital IF deficiency is rare.
-W: IGS is rare.
-W: TC II deficiency is rare.
-W: Juvenile PA is rare.
+E: The commonest cause of B12 deficiency in infants is maternal deficiency in pregnancy or breastfeeding, as with vegan mothers, unrecognised pernicious anaemia or bariatric surgery.
+W: Congenital intrinsic factor deficiency is a rare inherited cause.
+W: Imerslund–Gräsbeck syndrome is a rare inherited defect of ileal uptake.
+W: Transcobalamin II deficiency is a rare inherited transport defect.
+W: Juvenile pernicious anaemia is rare and affects older children.
 Q: Which feature distinguishes Imerslund–Gräsbeck syndrome from congenital intrinsic factor deficiency?
 * B12 malabsorption is not corrected by giving intrinsic factor
 - Gastric acid is absent
 - Anti-intrinsic factor antibodies are present
 - It presents only in adulthood
 - Serum B12 is normal
-E: In Imerslund–Gräsbeck the ileal IF–Cbl receptor pathway is defective, so supplying IF does not help; in congenital IF deficiency, adding normal IF corrects absorption.
-W: Acid is normal.
-W: Antibodies are absent.
-W: It presents in childhood.
-W: B12 is low.
+E: In Imerslund–Gräsbeck syndrome the ileal receptor is faulty, so giving intrinsic factor does not correct B12 absorption; in congenital IF deficiency it does.
+W: Gastric acid is normal in both.
+W: Anti-IF antibodies belong to juvenile pernicious anaemia, not either disorder.
+W: It presents in childhood, usually in the first few years.
+W: Serum B12 is low.
 Q: Which urinary finding is associated with Imerslund–Gräsbeck syndrome?
 * Benign proteinuria
 - Glycosuria
 - Haemoglobinuria
 - Orotic aciduria
 - Formiminoglutamic aciduria
-E: Imerslund–Gräsbeck patients often have benign proteinuria and aminoaciduria; cubilin and amnionless are also expressed in the kidney.
-W: Glycosuria is not typical.
-W: Haemoglobinuria is not typical.
-W: Orotic aciduria is UMPS deficiency.
-W: FIGLU is folate pathway.
+E: Imerslund–Gräsbeck syndrome often has benign proteinuria, because cubilin and amnionless also work in the kidney.
+W: Glycosuria points to diabetes or a renal tubular disorder.
+W: Haemoglobinuria points to intravascular haemolysis, such as PNH.
+W: Orotic aciduria is the sign of UMP synthase deficiency.
+W: FIGLU in urine points to glutamate formiminotransferase deficiency or folate deficiency.
 Q: Which antibody is most frequently found in juvenile (autoimmune) pernicious anaemia according to Lanzkowsky's table?
 * Anti-intrinsic factor antibody (about 90%)
 - Anti-transcobalamin antibody
 - Anti-cubilin antibody
 - Anti-transferrin-receptor antibody
 - Anti-tissue transglutaminase antibody
-E: In juvenile PA, IF antibodies are found in about 90% and parietal cell antibodies in about 10%, with gastric atrophy and achlorhydria.
-W: Anti-TC is not the main antibody.
-W: Anti-cubilin is not the main antibody.
-W: Anti-TfR is not relevant.
-W: Anti-tTG is coeliac.
+E: In juvenile pernicious anaemia, anti-intrinsic factor antibodies are found in about 90%, with parietal cell antibodies in about 10%, gastric atrophy and achlorhydria.
+W: Antibodies to transcobalamin are not the marker of juvenile PA.
+W: Antibodies to cubilin are not the marker of juvenile PA.
+W: Antibodies to the transferrin receptor have nothing to do with B12.
+W: Anti-tissue transglutaminase antibodies mark coeliac disease.
 Q: Which autoimmune conditions are associated with juvenile pernicious anaemia?
 * Diabetes mellitus, hypothyroidism, Addison disease, hypoparathyroidism
 - Kawasaki disease and rheumatic fever
 - Psoriasis and ankylosing spondylitis
 - Myasthenia gravis only
 - Juvenile dermatomyositis only
-E: Juvenile PA clusters with other autoimmune endocrinopathies.
-W: Kawasaki/RF are not linked.
-W: Psoriasis/AS are not linked.
-W: MG is not the main link.
-W: JDM is not the main link.
+E: Juvenile pernicious anaemia clusters with other autoimmune endocrine diseases: diabetes, hypothyroidism, Addison disease and hypoparathyroidism.
+W: Kawasaki disease and rheumatic fever are not linked.
+W: Psoriasis and ankylosing spondylitis are not linked.
+W: Myasthenia gravis is not the main association.
+W: Juvenile dermatomyositis is not the main association.
 Q: Which fish tapeworm competes for vitamin B12?
 * Diphyllobothrium latum
 - Taenia solium
 - Echinococcus granulosus
 - Hymenolepis nana
 - Necator americanus
-E: The fish tapeworm takes up B12 in the gut; hookworm causes iron deficiency instead.
-W: T. solium causes cysticercosis.
-W: Echinococcus causes hydatid cysts.
-W: H. nana is dwarf tapeworm.
-W: Necator causes iron deficiency.
+E: The fish tapeworm Diphyllobothrium latum takes up B12 in the gut and can cause B12 deficiency.
+W: Taenia solium, the pork tapeworm, causes cysticercosis.
+W: Echinococcus granulosus causes hydatid cysts.
+W: Hymenolepis nana, the dwarf tapeworm, usually causes mild gut symptoms.
+W: Necator americanus, a hookworm, causes iron deficiency from blood loss.
 Q: A 4-week-old infant has failure to thrive and megaloblastic anaemia. Serum B12 is normal but MMA and homocysteine are raised. What is the most likely diagnosis?
 * Transcobalamin II deficiency
 - Maternal B12 deficiency
 - Haptocorrin (TC I) deficiency
 - Juvenile pernicious anaemia
 - Imerslund–Gräsbeck syndrome
-E: In TC II deficiency, serum B12 (mostly on haptocorrin) is usually normal, but tissue delivery fails; it presents at 3–5 weeks and needs high-dose IM B12.
-W: Maternal deficiency gives low serum B12.
-W: TC I deficiency has no anaemia.
-W: Juvenile PA gives low B12.
-W: IGS gives low B12.
+E: A 4-week-old with megaloblastic anaemia, normal serum B12 and raised MMA and homocysteine fits transcobalamin II deficiency: serum B12 sits mostly on haptocorrin, but delivery to tissues fails.
+W: Maternal B12 deficiency gives a low serum B12.
+W: Haptocorrin (TC I) deficiency gives low serum B12 with no anaemia.
+W: Juvenile pernicious anaemia gives low serum B12 and occurs in older children.
+W: Imerslund–Gräsbeck syndrome gives low serum B12 and presents after the first months.
 Q: What is characteristic of transcobalamin I (haptocorrin) deficiency?
 * Low serum B12 without raised MMA or homocysteine and without megaloblastic anaemia
 - Severe megaloblastic anaemia in the first month of life
 - Normal serum B12 with very high MMA
 - Pancytopenia responsive to folate
 - Benign proteinuria
-E: Most serum B12 is carried on haptocorrin, so the level is low, but functional B12 (on TC II) is normal; there is no haematological disease.
-W: It does not cause anaemia.
-W: Serum B12 is low, not normal.
-W: It is not folate-responsive.
-W: Proteinuria is IGS.
+E: Haptocorrin (TC I) deficiency lowers serum B12, because most serum B12 rides on haptocorrin, but working B12 on TC II is normal, so MMA, homocysteine and blood counts are normal.
+W: It does not cause anaemia; severe early megaloblastic anaemia suggests TC II deficiency.
+W: Serum B12 is low, not normal, and MMA is normal.
+W: It causes no pancytopenia and is unrelated to folate.
+W: Benign proteinuria belongs to Imerslund–Gräsbeck syndrome.
 Q: Which drug is listed as impairing B12 absorption or utilisation?
 * Metformin
 - Ondansetron
 - Ceftriaxone
 - Paracetamol
 - Ibuprofen
-E: Metformin, p-aminosalicylic acid, colchicine, neomycin, ethanol and oral contraceptives are listed.
-W: Ondansetron is not linked.
-W: Ceftriaxone is not linked.
-W: Paracetamol is not linked.
-W: Ibuprofen is not linked.
+E: Metformin impairs B12 absorption; Lanzkowsky also lists p-aminosalicylic acid, colchicine, neomycin, ethanol and oral contraceptives.
+W: Ondansetron is an antiemetic with no B12 effect.
+W: Ceftriaxone can cause biliary sludge, but it does not affect B12.
+W: Paracetamol does not affect B12.
+W: Ibuprofen does not affect B12.
 Q: What is the recommended dietary allowance of vitamin B12 for children?
 * 0.9–2.4 µg/day
 - 0.1 µg/day
 - 10–20 µg/day
 - 100 µg/day
 - 1000 µg/day
-E: The paediatric RDA is 0.9–2.4 µg/day, which is why deficiency takes a long time to develop once stores are adequate.
-W: 0.1 µg is too low.
-W: 10–20 µg is above the RDA.
-W: 100 µg is a supplement dose.
-W: 1000 µg is a treatment dose.
+E: The B12 allowance for children is 0.9–2.4 µg/day, so deficiency takes a long time to develop once stores are full.
+W: 0.1 µg/day is far below the allowance.
+W: 10–20 µg/day is well above the allowance.
+W: 100 µg/day is a supplement dose.
+W: 1000 µg is a treatment dose given by injection.
 
 
 Q: In congenital intrinsic factor deficiency, which statement is true?
@@ -865,12 +865,12 @@ Q: In congenital intrinsic factor deficiency, which statement is true?
 - Antibodies to parietal cells are always present
 - The gastric mucosa is atrophic
 - It presents in adolescence only
-- Megaloblastic anaemia
-E: Congenital IF deficiency has normal gastric mucosa and acid and no autoantibodies, unlike juvenile pernicious anaemia.
-W: Parietal antibodies are not present.
-W: Mucosa is normal.
-W: It presents in early childhood.
-W: Anti-IF antibodies are absent.
+- Anti-intrinsic factor antibodies are present
+E: In congenital intrinsic factor deficiency some patients have no detectable IF and others have IF that is detectable but does not work; the stomach and acid are normal and there are no autoantibodies.
+W: Parietal cell antibodies belong to autoimmune pernicious anaemia.
+W: The gastric mucosa is normal, unlike in pernicious anaemia.
+W: It presents in early childhood, not only in adolescence.
+W: Anti-intrinsic factor antibodies mark juvenile pernicious anaemia, not the congenital deficiency.
 
 @T hm-cbl-inborn | Nutritional anemias | Inborn errors of cobalamin and folate metabolism | easy | Lanzkowsky 7e, Ch 4
 R: Intracellular B12 must be converted to adenosylcobalamin (cofactor for methylmalonyl-CoA mutase, so deficiency raises MMA) and methylcobalamin (cofactor for methionine synthase, so deficiency raises homocysteine). The cbl disorders are autosomal recessive (about 1 in 61,000): cblA/cblB (AdoCbl only: methylmalonic aciduria), cblE/cblG (MeCbl only: homocystinuria with megaloblastic anaemia), cblC/D/F (both). Folate inborn errors include hereditary folate malabsorption (PCFT/SLC46A1), MTHFR deficiency and glutamate formiminotransferase deficiency.
@@ -890,99 +890,99 @@ Q: Deficiency of adenosylcobalamin causes accumulation of which metabolite?
 - Orotic acid
 - Formiminoglutamic acid
 - Lactic acid
-E: AdoCbl is the cofactor for methylmalonyl-CoA mutase; without it methylmalonyl-CoA is not converted to succinyl-CoA and MMA accumulates.
-W: Homocysteine reflects methylcobalamin.
-W: Orotic acid is pyrimidine pathway.
-W: FIGLU is folate pathway.
-W: Lactate is not specific.
+E: Adenosylcobalamin is the cofactor for methylmalonyl-CoA mutase, so its lack blocks conversion to succinyl-CoA and methylmalonic acid builds up.
+W: Homocysteine rises when methylcobalamin is lacking.
+W: Orotic acid builds up in pyrimidine synthesis defects and some urea cycle disorders.
+W: FIGLU builds up in folate pathway defects.
+W: Lactate rises in many conditions and is not specific.
 Q: Deficiency of methylcobalamin leads mainly to what?
 * Hyperhomocysteinaemia and homocystinuria
 - Methylmalonic acidaemia only
 - Orotic aciduria
 - Hyperammonaemia only
 - Hypoglycaemia only
-E: MeCbl is needed by methionine synthase to methylate homocysteine; its lack raises homocysteine and lowers methionine.
-W: MMA reflects adenosylcobalamin.
+E: Methylcobalamin is the cofactor for methionine synthase, so its lack raises homocysteine (homocystinuria) and lowers methionine.
+W: Methylmalonic acidaemia reflects lack of adenosylcobalamin.
 W: Orotic aciduria is unrelated.
-W: Hyperammonaemia is not typical.
-W: Hypoglycaemia is not typical.
+W: Hyperammonaemia is a feature of organic acidaemias such as methylmalonic acidaemia, not of methylcobalamin lack.
+W: Hypoglycaemia is not a typical feature.
 Q: Which cobalamin disorders cause combined methylmalonic aciduria and homocystinuria?
 * cblC, cblD and cblF
 - cblA and cblB
 - cblE and cblG
 - mut0 and mut−
 - Haptocorrin deficiency
-E: cblC/D/F impair synthesis of both AdoCbl and MeCbl; cblA/B affect AdoCbl only and cblE/G MeCbl only.
-W: cblA/B cause isolated MMA.
-W: cblE/G cause isolated homocystinuria.
-W: mut causes isolated MMA.
-W: Haptocorrin deficiency is benign.
+E: cblC, cblD and cblF impair making both adenosylcobalamin and methylcobalamin, so they cause methylmalonic aciduria and homocystinuria together.
+W: cblA and cblB affect adenosylcobalamin only, giving isolated methylmalonic aciduria.
+W: cblE and cblG affect methylcobalamin only, giving isolated homocystinuria.
+W: mut0 and mut− are defects of the mutase itself, giving isolated methylmalonic aciduria.
+W: Haptocorrin deficiency is benign, with low serum B12 and no metabolic disease.
 Q: Which disorder of B12 metabolism does NOT respond to vitamin B12 therapy?
 * Methylmalonyl-CoA mutase apoenzyme deficiency (mut0)
 - cblA disease
 - cblC disease
 - cblE disease
 - Transcobalamin II deficiency
-E: In mut0 the enzyme itself is defective, so extra cofactor does not help; treatment is protein restriction, antibiotics and carnitine.
-W: cblA responds to B12.
-W: cblC responds to B12.
-W: cblE responds to B12.
-W: TC II deficiency responds to B12.
+E: In mut0 the mutase enzyme itself is missing, so extra B12 cannot help; treatment is protein restriction, antibiotics to cut propionate from gut bacteria, and carnitine.
+W: cblA disease usually responds to hydroxocobalamin.
+W: cblC disease responds to hydroxocobalamin with betaine.
+W: cblE disease responds to hydroxocobalamin.
+W: Transcobalamin II deficiency responds to large doses of B12.
 Q: An infant has severe neurological dysfunction, megaloblastic anaemia, homocystinuria and normal serum B12 and folate, without methylmalonic aciduria. Which disorder fits best?
 * cblE or cblG disease
 - cblA disease
 - mut0 deficiency
 - TC I deficiency
 - Glutamate formiminotransferase deficiency
-E: cblE/cblG impair methylcobalamin synthesis only, so homocystinuria and megaloblastic anaemia occur without MMA elevation.
-W: cblA causes MMA.
-W: mut0 causes MMA.
-W: TC I is benign.
-W: Formiminotransferase deficiency lacks homocystinuria.
+E: Homocystinuria and megaloblastic anaemia without methylmalonic aciduria fit cblE or cblG disease, which impair only methylcobalamin synthesis.
+W: cblA disease causes isolated methylmalonic aciduria.
+W: mut0 causes methylmalonic aciduria without anaemia.
+W: TC I deficiency is benign.
+W: Glutamate formiminotransferase deficiency raises FIGLU, not homocysteine.
 Q: Hereditary folate malabsorption is caused by loss of which transporter?
 * Proton-coupled folate transporter (PCFT, SLC46A1)
 - Reduced folate carrier (SLC19A1)
 - Cubilin
 - DMT1
 - Ferroportin
-E: PCFT is needed for intestinal folate absorption and transport into the CSF, so serum, red cell and CSF folate are all low.
-W: RFC is not the cause.
-W: Cubilin is B12.
-W: DMT1 is iron.
-W: Ferroportin is iron.
+E: Hereditary folate malabsorption comes from loss of the proton-coupled folate transporter (SLC46A1), which absorbs folate in the gut and carries it into the CSF, so serum, red cell and CSF folate are all low.
+W: The reduced folate carrier (SLC19A1) moves folate into cells and is not the cause.
+W: Cubilin is part of the ileal B12 receptor.
+W: DMT1 absorbs iron.
+W: Ferroportin exports iron.
 Q: What is the best treatment for severe MTHFR deficiency?
 * Betaine, ideally started after prenatal diagnosis
 - High-dose oral folic acid only
 - IM hydroxocobalamin only
 - Oral uridine
 - Thiamine
-E: MTHFR deficiency is resistant to treatment; betaine started early after prenatal diagnosis gives the best outcomes.
-W: Folic acid alone is ineffective.
-W: B12 is ineffective.
-W: Uridine is for orotic aciduria.
-W: Thiamine is for TRMA.
+E: Severe MTHFR deficiency responds poorly to treatment; betaine started early, ideally after prenatal diagnosis, gives the best outcome.
+W: Folic acid alone does not bypass the MTHFR block.
+W: B12 alone does not correct an MTHFR defect.
+W: Uridine treats hereditary orotic aciduria.
+W: Thiamine treats thiamine-responsive megaloblastic anaemia.
 Q: Which metabolite is excreted in glutamate formiminotransferase deficiency?
 * Formiminoglutamic acid (FIGLU)
 - Methylmalonic acid
 - Orotic acid
 - Homocysteine
 - Succinylacetone
-E: The enzyme transfers the formimino group to tetrahydrofolate; its absence leads to FIGLU excretion.
-W: MMA is cobalamin.
-W: Orotic acid is UMPS.
-W: Homocysteine is cobalamin/MTHFR.
-W: Succinylacetone is tyrosinaemia.
+E: Glutamate formiminotransferase deficiency leads to FIGLU excretion, because the formimino group cannot pass to tetrahydrofolate.
+W: Methylmalonic acid points to a cobalamin defect.
+W: Orotic acid points to UMP synthase deficiency.
+W: Homocysteine points to a cobalamin or MTHFR defect.
+W: Succinylacetone is the marker of tyrosinaemia type 1.
 Q: What is the approximate combined incidence of the cobalamin metabolism disorders?
 * 1 in 61,000
 - 1 in 600
 - 1 in 6,000
 - 1 in 1,000,000
 - 1 in 10,000,000
-E: All the cbl metabolism disorders are autosomal recessive with an estimated incidence of about 1 in 61,000.
-W: 1 in 600 overestimates.
-W: 1 in 6,000 overestimates.
-W: 1 in a million underestimates.
-W: 1 in 10 million underestimates.
+E: The cobalamin metabolism disorders are all autosomal recessive, with a combined incidence of about 1 in 61,000.
+W: 1 in 600 would make them common disorders.
+W: 1 in 6,000 overestimates them tenfold.
+W: 1 in a million underestimates them.
+W: 1 in 10 million greatly underestimates them.
 
 @T hm-folate | Nutritional anemias | Folate deficiency: causes and requirements | easy | Lanzkowsky 7e, Ch 4
 R: Dietary folate (polyglutamate) is deconjugated at the brush border and absorbed in the duodenum and upper jejunum, then converted in the liver to 5-methyltetrahydrofolate. Folate deficiency is the second most common micronutrient deficiency after iron. Causes include poor intake (unfortified goat's milk, malnutrition, special PKU/MSUD diets), increased needs (prematurity, pregnancy, chronic haemolysis, hypermetabolism, skin disease), malabsorption (sprue, celiac, resection), drugs (methotrexate, phenytoin, trimethoprim, pyrimethamine), and inborn errors.
@@ -1002,11 +1002,11 @@ Q: Where is dietary folate mainly absorbed?
 - Stomach
 - Colon
 - Distal jejunum only after B12 binding
-E: Polyglutamate folate is hydrolysed at the brush border and absorbed in the duodenum and upper small intestine; B12 is absorbed in the terminal ileum.
-W: Terminal ileum absorbs B12.
-W: Stomach does not absorb folate.
-W: Colon does not.
-W: B12 binding is irrelevant.
+E: Dietary folate is absorbed mainly in the duodenum and upper jejunum, after brush-border enzymes trim it to the monoglutamate form.
+W: The terminal ileum absorbs B12, not folate.
+W: The stomach does not absorb folate.
+W: The colon does not absorb dietary folate.
+W: Folate absorption is proximal and has nothing to do with B12 binding.
 Q: Which infant feeding practice is a classic cause of folate deficiency?
 * Unfortified goat's milk
 - Exclusive breastfeeding of a term infant
@@ -1014,21 +1014,21 @@ Q: Which infant feeding practice is a classic cause of folate deficiency?
 - Soy-based formula
 - Early introduction of meat
 E: Unfortified goat's milk contains very little folate (about 6 µg/L) and causes megaloblastic anaemia in infants.
-W: Term breastfeeding is adequate.
-W: Formula is fortified.
-W: Soy formula is fortified.
-W: Meat does not cause deficiency.
+W: Breast milk supplies enough folate for a term infant.
+W: Formula is fortified with folate.
+W: Soy formula is fortified with folate.
+W: Meat contains folate and does not cause deficiency.
 Q: Which haematological condition increases folate requirements and may need lifelong folate?
 * Pyruvate kinase deficiency (chronic haemolysis)
 - Iron-deficiency anaemia
 - Immune thrombocytopenia
 - Haemophilia A
 - Von Willebrand disease
-E: Chronic haemolytic anaemias, especially with ineffective erythropoiesis, raise folate turnover; patients may need lifelong supplementation.
-W: IDA does not raise folate needs.
-W: ITP does not.
-W: Haemophilia does not.
-W: VWD does not.
+E: Chronic haemolytic anaemias such as pyruvate kinase deficiency raise folate turnover and may need lifelong folate.
+W: Iron deficiency anaemia does not raise folate needs.
+W: ITP destroys platelets and does not raise folate needs.
+W: Haemophilia A does not raise folate needs.
+W: Von Willebrand disease does not raise folate needs.
 Q: Which anticonvulsant is a well-known cause of folate deficiency?
 * Phenytoin
 - Levetiracetam
@@ -1036,43 +1036,43 @@ Q: Which anticonvulsant is a well-known cause of folate deficiency?
 - Lacosamide
 - Clobazam
 E: Phenytoin, primidone and barbiturates impair folate absorption and use.
-W: Levetiracetam is not linked.
-W: Ethosuximide is not linked.
-W: Lacosamide is not linked.
-W: Clobazam is not linked.
+W: Levetiracetam is not linked to folate deficiency.
+W: Ethosuximide is not linked to folate deficiency.
+W: Lacosamide is not linked to folate deficiency.
+W: Clobazam is not linked to folate deficiency.
 Q: Which skin conditions increase folate requirements?
 * Extensive psoriasis or dermatitis herpetiformis
 - Atopic dermatitis limited to flexures
 - Vitiligo
 - Acne vulgaris
 - Alopecia areata
-E: Extensive skin disease with high cell turnover increases folate needs.
-W: Limited eczema does not.
-W: Vitiligo does not.
-W: Acne does not.
-W: Alopecia does not.
+E: Extensive psoriasis or dermatitis herpetiformis raises folate needs through rapid skin cell turnover; dermatitis herpetiformis also comes with coeliac malabsorption.
+W: Eczema limited to the flexures does not raise folate needs.
+W: Vitiligo does not raise folate needs.
+W: Acne does not raise folate needs.
+W: Alopecia areata does not raise folate needs.
 Q: Which form of folate is used directly for thymidylate (DNA) synthesis?
 * 5,10-Methylene-tetrahydrofolate
 - 5-Methyl-tetrahydrofolate
 - 10-Formyl-tetrahydrofolate
 - Folic acid polyglutamate
 - Dihydrofolate
-E: 5,10-Methylene-THF donates the carbon for thymidylate synthesis; 5-methyl-THF is used for methionine and 10-formyl-THF for purines.
-W: 5-methyl-THF is the circulating form.
-W: 10-formyl-THF is for purines.
-W: Polyglutamate is storage.
-W: DHF must be reduced first.
+E: 5,10-methylene-tetrahydrofolate gives the carbon for thymidylate synthesis, so its lack stalls DNA synthesis.
+W: 5-methyl-tetrahydrofolate is the main circulating form, used to make methionine.
+W: 10-formyl-tetrahydrofolate supplies carbons for purine synthesis.
+W: Folate polyglutamates are the form stored in cells.
+W: Dihydrofolate must be reduced by DHFR before it can be used.
 Q: What happens to the folate RDA between ages 1 and 18 years?
 * It rises from 150 to 400 µg/day
 - It falls from 400 to 150 µg/day
 - It stays constant at 50 µg/day
 - It rises from 1 to 5 mg/day
 - It rises from 10 to 40 µg/day
-E: The folate RDA increases from 150 to 400 µg/day through childhood and adolescence.
-W: It rises, not falls.
-W: It is not constant.
-W: mg doses are excessive.
-W: µg values are too low.
+E: The folate allowance rises from 150 µg/day at 1–3 years to 400 µg/day in adolescence.
+W: The allowance rises with age; it does not fall.
+W: 50 µg/day is far too low and the allowance is not constant.
+W: 1–5 mg/day is a treatment dose.
+W: 10–40 µg/day is far below the allowance.
 
 @T hm-mega-dx | Nutritional anemias | Megaloblastic anaemia: clinical features and diagnosis | easy | Lanzkowsky 7e, Ch 4
 R: Megaloblastic anaemia reflects impaired DNA synthesis: nuclear–cytoplasmic dyssynchrony, macrocytosis (MCV up to 110–140 fL), low reticulocytes, hypersegmented neutrophils and often pancytopenia. Ineffective erythropoiesis raises LDH and indirect bilirubin and lowers haptoglobin. Over 95% is due to B12 or folate deficiency. MMA is the more specific test for B12 deficiency; homocysteine rises in both. B12 deficiency causes developmental regression in infants and subacute combined degeneration in older children.
@@ -1096,121 +1096,121 @@ Q: What proportion of megaloblastic anaemia is due to B12 or folate deficiency?
 - About 50%
 - About 75%
 - About 10%
-E: Lanzkowsky states that more than 95% of megaloblastic anaemia results from folate and B12 deficiency.
-W: 25% underestimates.
-W: 50% underestimates.
-W: 75% underestimates.
-W: 10% underestimates.
+E: More than 95% of megaloblastic anaemia comes from folate or B12 deficiency, according to Lanzkowsky.
+W: About 25% greatly underestimates it.
+W: About 50% underestimates it.
+W: About 75% underestimates it.
+W: About 10% would make drugs and inherited defects the main causes, which they are not.
 Q: Which neutrophil finding is characteristic of megaloblastic anaemia?
 * Hypersegmentation (5% or more with at least 5 lobes)
 - Pelger–Huët bilobed nuclei
 - Döhle bodies
 - Toxic granulation
 - Auer rods
-E: Hypersegmented neutrophils are a hallmark of B12/folate deficiency.
-W: Pelger–Huët is hyposegmented.
-W: Döhle bodies are infection.
-W: Toxic granulation is infection.
-W: Auer rods are AML.
+E: Hypersegmented neutrophils, 5% or more with 5 or more lobes, are a hallmark of B12 or folate deficiency.
+W: Pelger–Huët cells have bilobed, hyposegmented nuclei.
+W: Döhle bodies are seen in infection and MYH9 disorders.
+W: Toxic granulation is seen in infection.
+W: Auer rods are seen in AML.
 Q: Which test is more specific for vitamin B12 deficiency than homocysteine?
 * Serum methylmalonic acid
 - Serum folate
 - Red cell folate
 - LDH
 - Reticulocyte count
-E: MMA rises specifically with B12 (AdoCbl) deficiency; homocysteine rises in both B12 and folate deficiency.
-W: Serum folate assesses folate.
-W: Red cell folate assesses folate.
-W: LDH is non-specific.
-W: Retics are non-specific.
+E: Serum methylmalonic acid rises specifically in B12 deficiency, while homocysteine rises in both B12 and folate deficiency.
+W: Serum folate measures folate, not B12.
+W: Red cell folate measures folate stores, not B12.
+W: LDH rises in many conditions with cell turnover.
+W: The reticulocyte count is low in many anaemias and is not specific.
 Q: Why are LDH and indirect bilirubin raised in megaloblastic anaemia?
 * Ineffective erythropoiesis with intramedullary death of megaloblasts
 - Autoimmune haemolysis of mature red cells
 - Splenic sequestration
 - Hepatic dysfunction caused by B12 deficiency
 - Bone marrow necrosis in every case
-E: Megaloblasts undergo apoptosis during maturation in the marrow, raising LDH and indirect bilirubin and lowering haptoglobin.
-W: It is not autoimmune.
-W: It is not splenic.
-W: It is not hepatic.
-W: Necrosis is not universal.
+E: LDH and indirect bilirubin rise in megaloblastic anaemia because megaloblasts die in the marrow before maturing (ineffective erythropoiesis).
+W: The destruction is not autoimmune.
+W: The spleen is not the main site of destruction.
+W: B12 deficiency does not cause liver failure.
+W: Marrow necrosis is rare and not the usual cause.
 Q: An 8-month-old exclusively breastfed by a vegan mother loses head control and sitting and has hypotonia. What is the most likely cause?
 * Vitamin B12 deficiency
 - Iron deficiency
 - Folate deficiency from goat's milk
 - Lead poisoning
 - Copper deficiency
-E: Infant B12 deficiency causes developmental regression, especially motor milestones, hypotonia and athetoid movements; maternal veganism is the commonest cause.
-W: Iron deficiency does not cause regression.
-W: Folate deficiency comes from goat's milk, not vegan breast milk.
-W: Lead causes encephalopathy differently.
-W: Copper deficiency is rare here.
+E: An 8-month-old breastfed by a vegan mother who loses head control and sitting with hypotonia most likely has B12 deficiency, which causes regression of motor milestones and abnormal movements.
+W: Iron deficiency affects development but does not cause loss of skills like this.
+W: Folate deficiency in infants comes from goat's milk; vegan breast milk is not short of folate.
+W: Lead poisoning causes encephalopathy with raised pressure and seizures, not this picture.
+W: Copper deficiency causes anaemia and neutropenia but is rare in a breastfed infant.
 Q: Which spinal cord columns are affected in subacute combined degeneration?
 * Posterior and lateral columns
 - Anterior horn cells only
 - Spinothalamic tracts only
 - Anterior and lateral columns
 - Central grey matter
-E: B12 deficiency damages the posterior columns (vibration, position sense) and lateral corticospinal tracts, with peripheral neuropathy.
-W: Anterior horn is motor neuron disease.
-W: Spinothalamic alone is wrong.
-W: Anterior columns are not typical.
-W: Central grey is not typical.
+E: Subacute combined degeneration affects the posterior columns (vibration and position sense) and lateral corticospinal tracts, often with peripheral neuropathy.
+W: Anterior horn cell loss is seen in spinal muscular atrophy and polio.
+W: The spinothalamic tracts are not the main target.
+W: The anterior columns are not typically affected.
+W: The central grey matter is affected in syringomyelia, not B12 deficiency.
 Q: Which serum B12 level is almost always diagnostic of deficiency?
 * Below 80 pg/mL
 - Below 200 pg/mL
 - Below 400 pg/mL
 - Below 800 pg/mL
 - Above 1000 pg/mL
-E: Normal is 200–800 pg/mL; values under 80 pg/mL are almost always due to deficiency, though serum B12 is not the most sensitive test.
-W: 200 is borderline.
-W: 400 is normal.
-W: 800 is normal.
-W: Above 1000 is high.
+E: A serum B12 below 80 pg/mL is almost always due to deficiency; the normal range is 200–800 pg/mL, though serum B12 is not the most sensitive test.
+W: Below 200 pg/mL is low or borderline and needs MMA to confirm.
+W: Below 400 pg/mL includes many normal values.
+W: Below 800 pg/mL includes most normal values.
+W: Above 1000 pg/mL is high, as with supplements or myeloproliferative disease.
 Q: Which red cell folate level is considered low?
 * Below 160 ng/mL
 - Below 3 ng/mL
 - Below 500 ng/mL
 - Below 20 ng/mL
 - Above 400 ng/mL
-E: Red cell folate under 160 ng/mL is low; serum folate under 3 ng/mL is low and 3–5 borderline.
-W: 3 ng/mL is a serum folate value.
-W: 500 is normal.
-W: 20 is too low.
-W: Above 400 is normal.
+E: A red cell folate below 160 ng/mL is low; for serum folate, below 3 ng/mL is low and 3–5 ng/mL borderline.
+W: Below 3 ng/mL is the cutoff for serum folate, not red cell folate.
+W: Below 500 ng/mL includes many normal values.
+W: 20 ng/mL is in the range of serum folate, far below any red cell value.
+W: Above 400 ng/mL is normal.
 Q: Which chemotherapy drug can cause megaloblastic changes by inhibiting ribonucleotide reductase?
 * Hydroxyurea
 - Vincristine
 - Doxorubicin
 - Cyclophosphamide
 - L-asparaginase
-E: Ribonucleotide reductase inhibitors (hydroxyurea, cytarabine) and purine/pyrimidine analogues (6-MP, thioguanine, 5-FU) cause megaloblastosis.
-W: Vincristine is a microtubule agent.
-W: Doxorubicin is an anthracycline.
-W: Cyclophosphamide is alkylating.
-W: Asparaginase depletes asparagine.
+E: Hydroxyurea inhibits ribonucleotide reductase and causes megaloblastic change, as do cytarabine and purine and pyrimidine analogues such as 6-MP, thioguanine and 5-FU.
+W: Vincristine blocks microtubules and causes neuropathy, not megaloblastosis.
+W: Doxorubicin is an anthracycline that damages DNA and the heart.
+W: Cyclophosphamide is an alkylating agent.
+W: L-asparaginase depletes asparagine and affects protein synthesis.
 Q: Which bone marrow feature is typical of megaloblastic anaemia?
 * Giant metamyelocytes with horseshoe-shaped nuclei
 - Ring sideroblasts in every case
 - Erythroid aplasia
 - Hypocellular marrow with fat replacement
 - Fibrosis with teardrop cells only
-E: The marrow is hypercellular with megaloblasts, giant metamyelocytes and hyperlobulated megakaryocytes.
-W: Ring sideroblasts are SA.
-W: Erythroid aplasia is PRCA.
-W: Fat replacement is AA.
-W: Fibrosis is myelofibrosis.
+E: The megaloblastic marrow is hypercellular with megaloblasts, giant metamyelocytes with horseshoe nuclei and hyperlobulated megakaryocytes.
+W: Ring sideroblasts belong to sideroblastic anaemia.
+W: Erythroid aplasia belongs to pure red cell aplasia.
+W: A fatty, hypocellular marrow belongs to aplastic anaemia.
+W: Fibrosis with teardrop cells belongs to myelofibrosis or marrow infiltration.
 Q: What is the thrombosis-related risk of B12 or folate deficiency?
 * Hyperhomocysteinaemia increases the risk of vascular thrombosis
 - Thrombocytosis causes arterial thrombosis
 - Polycythaemia increases viscosity
 - Reduced protein C synthesis
 - Antiphospholipid antibodies are always induced
-E: Both deficiencies raise homocysteine, which is associated with vascular thrombosis.
-W: Thrombocytosis is not the mechanism.
-W: Polycythaemia is not present.
+E: B12 or folate deficiency raises homocysteine, which is linked to vascular thrombosis.
+W: Megaloblastic anaemia usually lowers platelets; thrombocytosis is not the mechanism.
+W: These children are anaemic, not polycythaemic.
 W: Protein C is not reduced.
-W: APL antibodies are not induced.
+W: Antiphospholipid antibodies are not induced.
 
 
 Q: Which clinical feature points to B12 rather than folate deficiency in a child with megaloblastic anaemia?
@@ -1219,7 +1219,7 @@ Q: Which clinical feature points to B12 rather than folate deficiency in a child
 - Pallor
 - Diarrhoea
 - Weight loss
-E: Neurological involvement suggests B12 deficiency. Both deficiencies cause glossitis, pallor and GI symptoms.
+E: Neurological signs such as paraesthesia, neuropathy and gait trouble point to B12 rather than folate deficiency.
 W: Glossitis occurs in both.
 W: Pallor occurs in both.
 W: Diarrhoea occurs in both.
@@ -1242,54 +1242,54 @@ Q: Why should folic acid not be given alone to a patient with B12 deficiency?
 - It blocks B12 absorption completely
 - It causes iron overload
 - It has no haematological effect in B12 deficiency
-E: Folate may produce a haematological response but does nothing for, and may accelerate, the neurological damage of B12 deficiency.
-W: It does not cause haemolysis.
-W: It does not block B12 absorption.
-W: It does not cause iron overload.
-W: It does correct the anaemia.
+E: Folic acid alone in B12 deficiency can correct the anaemia while the neurological damage continues or worsens.
+W: Folic acid does not cause haemolysis.
+W: Folic acid does not block B12 absorption.
+W: Folic acid does not cause iron overload.
+W: Folic acid does correct the anaemia, which is exactly the danger.
 Q: After B12 is given for deficiency, when does the reticulocyte count peak?
 * Days 6–8
 - Day 1
 - Days 14–21
 - Day 30
 - After 3 months
-E: Reticulocytes rise on day 3–4, peak at day 6–8 and return to normal at about 3 weeks.
-W: Day 1 is too early.
-W: Days 14–21 is too late.
-W: Day 30 is too late.
-W: 3 months is too late.
+E: After B12 is given, reticulocytes rise by day 3–4, peak at days 6–8 and settle by about 3 weeks.
+W: Day 1 is too early for a reticulocyte response.
+W: By days 14–21 the peak has passed.
+W: By day 30 the reticulocytes have settled.
+W: After 3 months the haemoglobin has long since recovered.
 Q: How quickly does the bone marrow revert from megaloblastic to normoblastic after B12 treatment?
 * Usually within about 3 days
 - Within 6 hours
 - After 2 weeks
 - After 6 weeks
 - Only after 6 months
-E: Marrow reversal begins rapidly and is usually complete within about 3 days.
-W: 6 hours is too fast.
-W: 2 weeks is too slow.
-W: 6 weeks is too slow.
-W: 6 months is too slow.
+E: After B12 treatment the marrow reverts from megaloblastic to normoblastic quickly, usually within about 3 days.
+W: Changes begin within hours, but reversal is not complete in 6 hours.
+W: 2 weeks is much slower than the usual reversal.
+W: 6 weeks is far too slow.
+W: 6 months is far too slow.
 Q: What dose of folic acid is typically sufficient to treat folate deficiency, even with malabsorption?
 * 1–5 mg/day orally
 - 50 µg/day orally
 - 100 mg/day IV
 - 1000 µg IM monthly
 - 15 mg/kg/day orally
-E: Oral folic acid 1–5 mg/day is usually enough, even in malabsorption.
-W: 50 µg is too low.
-W: 100 mg IV is excessive.
-W: IM monthly is B12 dosing.
-W: 15 mg/kg is excessive.
+E: Oral folic acid 1–5 mg/day is usually enough to treat folate deficiency, even with malabsorption.
+W: 50 µg/day is below even the daily allowance for a child.
+W: 100 mg/day IV is far more than needed.
+W: 1000 µg IM monthly is a B12 regimen.
+W: 15 mg/kg/day is far more than needed.
 Q: When is folinic acid (rather than folic acid) indicated?
 * Toxicity of dihydrofolate reductase inhibitors such as methotrexate or pyrimethamine
 - All cases of dietary folate deficiency
 - Vitamin B12 deficiency
 - Pernicious anaemia
 - Iron deficiency with macrocytosis
-E: Folinic acid bypasses DHFR, so it is used for methotrexate/pyrimethamine toxicity and hereditary DHFR deficiency.
-W: Dietary deficiency uses folic acid.
+E: Folinic acid bypasses dihydrofolate reductase, so it is used for toxicity from DHFR inhibitors such as methotrexate or pyrimethamine and for hereditary DHFR deficiency.
+W: Dietary folate deficiency is treated with ordinary folic acid.
 W: B12 deficiency needs B12.
-W: PA needs B12.
+W: Pernicious anaemia needs B12.
 W: Iron deficiency needs iron.
 Q: What dosing is needed in complete transcobalamin II deficiency?
 * Large doses, e.g., 1000 µg B12 IM two or three times weekly
@@ -1297,63 +1297,63 @@ Q: What dosing is needed in complete transcobalamin II deficiency?
 - Oral B12 25 µg daily
 - Folic acid alone
 - No treatment is effective
-E: TC II deficiency responds only to large amounts of B12 to drive uptake without the carrier.
-W: Monthly 100 µg is inadequate.
-W: Oral 25 µg is inadequate.
-W: Folic acid alone is inadequate.
-W: Treatment is effective.
+E: Complete TC II deficiency needs large doses, such as 1000 µg B12 IM two or three times a week, to drive uptake without the carrier.
+W: 100 µg monthly is a standard deficiency dose and too little here.
+W: Oral 25 µg daily is far too little.
+W: Folic acid alone does not treat a B12 transport defect.
+W: High-dose B12 treatment works.
 Q: A child has megaloblastic anaemia, diabetes mellitus, diabetes insipidus, optic atrophy and deafness. Which treatment corrects the anaemia?
 * Thiamine
 - Vitamin B12
 - Folic acid
 - Uridine
 - Pyridoxine
-E: Wolfram (DIDMOAD) syndrome is a thiamine transporter defect; the anaemia responds to thiamine (megaloblastic changes persist) and insulin needs may fall.
-W: B12 does not correct TRMA.
+E: This picture is thiamine-responsive megaloblastic anaemia, a thiamine transporter (SLC19A2) defect with diabetes and deafness that Lanzkowsky groups with DIDMOAD features; thiamine corrects the anaemia and may lower insulin needs.
+W: B12 does not correct a thiamine transporter defect.
 W: Folic acid does not correct it.
-W: Uridine is for orotic aciduria.
-W: Pyridoxine is for sideroblastic anaemia.
+W: Uridine treats hereditary orotic aciduria.
+W: Pyridoxine treats some sideroblastic anaemias.
 Q: Which megaloblastic anaemia responds to oral uridine?
 * Hereditary orotic aciduria
 - Lesch–Nyhan syndrome
 - Thiamine-responsive megaloblastic anaemia
 - Imerslund–Gräsbeck syndrome
 - Hereditary folate malabsorption
-E: Orotic aciduria is a pyrimidine synthesis defect; uridine bypasses the block, and the anaemia does not respond to B12 or folate.
-W: Lesch–Nyhan responds to adenine.
-W: TRMA responds to thiamine.
-W: IGS responds to B12.
-W: HFM responds to folinic acid.
+E: Hereditary orotic aciduria is a pyrimidine synthesis defect; oral uridine bypasses the block, and the anaemia does not respond to B12 or folate.
+W: The megaloblastic anaemia of Lesch–Nyhan syndrome responds to adenine.
+W: Thiamine-responsive megaloblastic anaemia responds to thiamine.
+W: Imerslund–Gräsbeck syndrome responds to injected B12.
+W: Hereditary folate malabsorption responds to folinic acid.
 Q: The megaloblastic anaemia of Lesch–Nyhan syndrome responds to which treatment?
 * Adenine
 - Uridine
 - Thiamine
 - Folinic acid
 - Hydroxocobalamin
-E: Lesch–Nyhan (HPRT deficiency) blocks purine regeneration; adenine corrects the megaloblastic anaemia.
-W: Uridine is orotic aciduria.
-W: Thiamine is TRMA.
-W: Folinic acid is not the answer.
-W: Hydroxocobalamin is not the answer.
+E: The megaloblastic anaemia of Lesch–Nyhan syndrome, a defect of purine salvage (HPRT), responds to adenine.
+W: Uridine treats hereditary orotic aciduria.
+W: Thiamine treats thiamine-responsive megaloblastic anaemia.
+W: Folinic acid does not fix a purine salvage defect.
+W: Hydroxocobalamin does not fix a purine salvage defect.
 Q: How long is folic acid usually given for dietary folate deficiency?
 * Several months, until a new red cell population has formed
 - A single dose
 - 3 days
 - 1 week
 - Lifelong in every patient
-E: Folic acid is continued for several months; lifelong supplements are needed only with chronic malabsorption or chronic haemolysis.
-W: A single dose is insufficient.
-W: 3 days is insufficient.
-W: 1 week is insufficient.
-W: Lifelong is not needed for all.
+E: Folic acid for dietary deficiency is given for several months, until a new red cell population has formed; lifelong folate is needed only with chronic malabsorption or haemolysis.
+W: A single dose cannot rebuild stores.
+W: 3 days barely starts the reticulocyte response.
+W: 1 week is too short to replace the red cells.
+W: Lifelong folate is needed only with an ongoing cause.
 Q: After folic acid is started, when do reticulocytes peak?
 * Days 4–7
 - Day 1
 - Days 14–21
 - Day 30
 - Day 60
-E: Reticulocytes rise at 2–4 days and peak at 4–7 days; Hb normalises in 2–6 weeks.
+E: After folic acid is started, reticulocytes rise at 2–4 days and peak at 4–7 days; the haemoglobin normalises in 2–6 weeks.
 W: Day 1 is too early.
-W: Days 14–21 is too late.
-W: Day 30 is too late.
-W: Day 60 is too late.
+W: By days 14–21 the peak has passed.
+W: By day 30 the reticulocytes have settled.
+W: By day 60 the haemoglobin has usually normalised.
