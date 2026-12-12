@@ -1,0 +1,62 @@
+@W d9b399d9a7
+E: The MaGIC risk system pooled trial data from the COG (US) and the CCLG (UK), later joined by adult groups.
+- SIOP and EORTC are European groups that did not create MaGIC.
+- NCCN and ESMO write guidelines; they do not run these trials.
+- St Jude and MSKCC are single institutions.
+- GPOH (Germany) and AIEOP (Italy) are national groups outside the MaGIC merger.
+
+@W cd672b1c98
+E: Paediatric PEb gives bleomycin once per cycle (hence the lower-case "b"), not weekly as in adult BEP.
+- Bleomycin is still given.
+- It is not given daily.
+- Bleomycin is never given intrathecally.
+- It is not replaced by vincristine.
+
+@W 41ff4ec73d
+E: A child with stage III ovarian yolk sac tumour receives four cycles of PEb (or carboplatin-based JEb in the UK).
+- Stage III needs chemotherapy.
+- Weekly bleomycin is the adult BEP schedule.
+- TIP is a salvage regimen.
+- Radiotherapy is not used.
+
+@W 110f8405b1
+E: An adolescent with good-risk (IGCCC) testicular NGGCT receives three cycles of BEP with weekly bleomycin, as adults do.
+- Four cycles of PEb is the regimen for younger children.
+- Observation is for stage I.
+- Single-agent carboplatin is used for stage I seminoma.
+- High-dose chemotherapy with stem cell rescue is for salvage.
+
+@W 1bfe06525e
+E: Five-year overall survival for poor-risk extragonadal germ cell tumours in postpubertal patients is about 40%.
+- 10% understates it.
+- 60% overstates it.
+- 83% is closer to good-risk outcomes.
+- 95% is closer to low-risk outcomes.
+
+@W 09b867d78c
+E: After orchiectomy alone for stage I testicular germ cell tumour, 6-year OS is 100% and EFS about 78%, as relapses are salvaged with chemotherapy.
+- 50% understates it.
+- 78% is the EFS, not the OS.
+- EFS is about 78%, not 90%.
+- 60% understates it.
+
+@W 9fce7030ae
+E: Relapsed or refractory germ cell tumours are treated with TIP (paclitaxel, ifosfamide, cisplatin) or TI-CE with high-dose carboplatin and etoposide.
+- VAC is the rhabdomyosarcoma regimen.
+- MAP is the osteosarcoma regimen.
+- ABVD is a Hodgkin lymphoma regimen.
+- CEV is the retinoblastoma chemoreduction regimen.
+
+@W a16dec40d9
+E: BEP has been the regimen of choice since 1987, when it proved as effective as PVB and less toxic.
+- 1957 predates cisplatin.
+- 1977 was the start of the PVB (cisplatin, vinblastine, bleomycin) era.
+- 1997 is too late.
+- 2007 is too late.
+
+@W ba12f5a55b
+E: COG AGCT1531 is testing carboplatin in place of cisplatin, and accelerated BEP, in germ cell tumours.
+- ANBL0532 was a neuroblastoma tandem transplant trial.
+- AREN0533 was a Wilms tumour trial.
+- AAML1831 is an AML trial.
+- ARST0531 was a rhabdomyosarcoma trial.
