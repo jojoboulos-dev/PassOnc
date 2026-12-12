@@ -1,0 +1,209 @@
+@W fe0feb1014
+E: Standard osteosarcoma chemotherapy is MAP: high-dose methotrexate, doxorubicin and cisplatin, given before and after surgery.
+- VDC alternating with IE is the backbone for Ewing sarcoma.
+- ICE (ifosfamide, carboplatin, etoposide) is a salvage regimen for relapsed solid tumours.
+- VAC is the standard regimen for rhabdomyosarcoma.
+- Gemcitabine and docetaxel is a salvage option for relapsed sarcoma, not first-line therapy.
+
+@W c6663a7bdf
+E: A good histological response is 90% or more tumour necrosis after neoadjuvant chemotherapy, the strongest prognostic factor in localised osteosarcoma.
+- 50% necrosis is a poor response.
+- 70% necrosis is still a poor response.
+- 99% necrosis is grade IV (near-complete) response, stricter than the good-response cut-off.
+- 100% necrosis is complete response, stricter than the 90% threshold.
+
+@W c74f3fa1a1
+E: In EURAMOS-1, adding ifosfamide and etoposide after surgery for poor responders (MAPIE) did not improve EFS and added toxicity.
+- EFS did not improve with MAPIE.
+- Response is measured once, at surgery; postoperative therapy cannot change it.
+- Overall survival did not improve either.
+- No subgroup, metastatic or otherwise, benefited.
+
+@W ed06b7535b
+E: Glucarpidase is given when methotrexate levels are toxic and clearance is delayed, usually because of acute kidney injury.
+- Mucositis is managed with supportive care and adequate leucovorin rescue.
+- Most patients clear high-dose methotrexate with hydration, alkalinisation and leucovorin, so routine use is not needed.
+- An undetectable level needs no antidote.
+- Glucarpidase is not a substitute for leucovorin; it treats delayed clearance.
+
+@W 50b9a66fc0
+E: In INT-0133, adding mifamurtide (MTP-PE) improved 6-year overall survival from 70% to 78%, without a significant EFS gain.
+- EFS did not improve significantly; the gain was in overall survival.
+- Overall survival did improve.
+- It is approved in Europe, not by the FDA.
+- It was added to chemotherapy; doxorubicin remained.
+
+@W 10480075a5
+E: Osteosarcoma is relatively radioresistant, so radiotherapy is kept for unresectable sites such as the pelvis or spine, or for positive margins.
+- Surgery, not radiotherapy, is the standard local control.
+- Whole-lung irradiation is used in Ewing sarcoma lung metastases, not osteosarcoma.
+- Surgery is preferred for limb tumours.
+- After amputation with clear margins, radiotherapy adds nothing.
+
+@W 5a0d02d698
+E: About 85% of patients with limb osteosarcoma now have limb-salvage surgery.
+- 10% reflects the era before neoadjuvant chemotherapy.
+- 40% understates current practice.
+- 60% understates current practice.
+- Amputation or rotationplasty is still needed when wide margins can't be reached.
+
+@W 8bd451de9c
+E: About 70% of patients with localised osteosarcoma survive 5 years with MAP and surgery.
+- 30% is closer to the survival of metastatic disease.
+- 50% understates it.
+- 90% overstates it.
+- 15% was the survival with surgery alone before chemotherapy.
+
+@W 04d2dfb4e2
+E: Mifamurtide is approved in Europe (EMA) but not by the FDA; it improved overall survival without a clear EFS gain.
+- The FDA did not approve it, so it is not standard worldwide.
+- It was not withdrawn for toxicity.
+- It was studied and approved for osteosarcoma.
+- The European approval is for resectable, non-metastatic osteosarcoma.
+
+@W 9f63c270c8
+E: Methotrexate levels are checked from the end of the 4-hour infusion and then every 24 hours, with alkaline hydration, until they are safe.
+- Waiting until 72 hours misses delayed clearance, which needs early leucovorin increases or glucarpidase.
+- A level before the dose tells nothing about clearance.
+- Levels are checked routinely; a rise in creatinine often follows high levels.
+- Leucovorin doses are adjusted to the levels, so levels come first.
+
+@W 084572a5b1
+E: Limb salvage needs wide margins around the tumour and a sound reconstruction, after neoadjuvant chemotherapy.
+- Intralesional curettage leaves tumour behind.
+- Marginal margins raise the risk of local recurrence.
+- Osteosarcoma is radioresistant, so preoperative radiotherapy is not standard.
+- Neoadjuvant chemotherapy is standard and shrinks the tumour before surgery.
+
+@W 788f2ddc82
+E: Rotationplasty suits young children with distal femoral tumours; the rotated ankle acts as a knee, giving below-knee prosthesis function.
+- Humeral tumours are managed with limb salvage or amputation; rotationplasty is for the leg.
+- Pelvic tumours need internal hemipelvectomy or other reconstruction.
+- Rotationplasty is not used for spinal tumours.
+- Lung metastases are treated by thoracotomy, not rotationplasty.
+
+@W a8c482ec0d
+E: Leucovorin rescue starts 24 hours after the start of methotrexate and is adjusted by methotrexate levels.
+- Leucovorin given before methotrexate would neutralise it.
+- Without rescue, high-dose methotrexate causes fatal toxicity.
+- Leucovorin is given routinely; glucarpidase is added only for delayed clearance.
+- Rescue continues every 6 hours until levels are safe.
+
+@W d7f1742899
+E: Cisplatin is monitored with audiology for hearing loss and renal function, including magnesium.
+- Echocardiography monitors anthracycline cardiotoxicity.
+- Pulmonary function tests monitor bleomycin and busulfan.
+- Bone density is affected by steroids and methotrexate, not mainly by cisplatin.
+- Visual fields are not affected by cisplatin.
+
+@W 82a0f7750e
+E: MAP gives a cumulative doxorubicin dose of about 450 mg/m² (6 courses of 75 mg/m²).
+- 150 mg/m² is too low; that is two courses.
+- 900 mg/m² is far above any accepted cumulative limit.
+- 60–75 mg/m² is a single course.
+- 1,200 mg/m² is far above any accepted cumulative limit.
+
+@W 1fc61d7776
+E: The lung is the most common site of osteosarcoma relapse.
+- Bone is the second most common site of relapse.
+- Brain relapse is rare.
+- Liver relapse is rare.
+- Marrow relapse is rare in osteosarcoma; it is more typical of Ewing sarcoma.
+
+@W 6f700a9e5a
+E: Open thoracotomy lets the surgeon palpate the lung, and about a third of nodules found this way were not seen on CT.
+- Thoracotomy needs general anaesthesia.
+- Osteosarcoma is radioresistant, so whole-lung radiotherapy is not the reason.
+- VATS can be used, but it cannot palpate and misses impalpable nodules.
+- Thoracotomy is more invasive and costly; cost is not the reason.
+
+@W eaf61b87e3
+E: Relapse within 2 years of diagnosis is an adverse factor in relapsed osteosarcoma.
+- A single lung nodule is a favourable factor.
+- Complete resection of the relapse is the strongest favourable factor.
+- Late relapse after 5 years is favourable.
+- Lung involvement on one side only is favourable.
+
+@W a19dee873d
+E: Osteosarcoma usually relapses in the lungs, within 2–3 years of diagnosis.
+- Marrow relapse is rare in osteosarcoma.
+- Brain relapse is rare.
+- Nodal relapse is rare; osteosarcoma spreads by blood, not lymph.
+- Skin relapse is rare.
+
+@W 8134ebe701
+E: Complete surgical removal of all metastases is essential to cure relapsed osteosarcoma.
+- Second-line chemotherapy alone rarely cures.
+- Osteosarcoma is radioresistant, so radiotherapy alone does not cure.
+- Stem cell transplant has no proven role.
+- Immunotherapy alone has shown little activity.
+
+@W 6b6cad775a
+E: About 20–30% of patients survive after pulmonary relapse, mostly those whose disease is fully resected.
+- 80% overstates it.
+- Resected late relapses can be cured, so 5% understates it.
+- 60% overstates it.
+- Surgery helps but doesn't guarantee cure, as most relapse again.
+
+@W 2e78d6cf78
+E: Regorafenib and cabozantinib, multi-kinase inhibitors, have shown activity in relapsed osteosarcoma.
+- Imatinib targets BCR–ABL1 and KIT and has no meaningful activity in osteosarcoma.
+- Crizotinib targets ALK, ROS1 and MET, as in ALK-positive ALCL and IMT.
+- Larotrectinib targets NTRK fusions, as in infantile fibrosarcoma.
+- Ibrutinib targets BTK in B-cell malignancies.
+
+@W 0c85ee84e6
+E: Late relapse (more than 2 years), few nodules and complete resection are favourable after relapse.
+- Relapse within 2 years is an adverse factor.
+- Bone metastases carry a worse outlook than isolated lung disease.
+- Multiple bilateral nodules are an adverse factor.
+- Disease that can't be fully resected is rarely cured.
+
+@W a48a1d0978
+E: Samarium-153 EDTMP is a bone-seeking radiopharmaceutical used mainly to palliate bone metastases.
+- It targets bone, not lung.
+- It is palliative, not curative primary therapy.
+- It is a treatment, not a tool to measure residual disease.
+- It is a treatment; bone scans with technetium are used for diagnosis.
+
+@W 75db81d005
+E: For relapse, ifosfamide is given at high dose with mesna, often with etoposide.
+- Low-dose oral ifosfamide is not the standard approach.
+- Ifosfamide is usually paired with etoposide, not cisplatin.
+- Ifosfamide is never given intrathecally.
+- Mesna is needed to prevent haemorrhagic cystitis.
+
+@W 38b14800c1
+E: Lung nodules at relapse are assessed with chest CT and surgical exploration with palpation.
+- A chest X-ray misses small nodules.
+- PET is insensitive for small lung nodules.
+- Ultrasound cannot image the aerated lung.
+- Bronchoscopy does not reach peripheral nodules.
+
+@W efc325d6b6
+E: About 20–30% of patients with metastatic osteosarcoma at diagnosis survive 5 years.
+- 70% is the survival of localised disease.
+- 5% understates it; resectable lung metastases can be cured.
+- 90% overstates it.
+- 50% overstates it.
+
+@W 7569d70224
+E: Checkpoint inhibitors have shown little activity in osteosarcoma so far.
+- They are not curative in osteosarcoma.
+- MAP remains frontline therapy.
+- They have not replaced chemotherapy.
+- They are not contraindicated; they simply work poorly.
+
+@W 6000539101
+E: Ewing sarcoma is radiosensitive, so radiotherapy has a larger role at relapse than in osteosarcoma.
+- Osteosarcoma is relatively radioresistant.
+- They differ in radiosensitivity.
+- Ewing sarcoma responds well to radiotherapy.
+- Parosteal osteosarcoma is low grade and treated by surgery.
+
+@W 981b4a7fda
+E: Bone relapse carries a worse prognosis than isolated lung relapse.
+- Bone relapse does worse, not better.
+- Prognosis differs by site.
+- Osteosarcoma does not regress without treatment.
+- It needs treatment, often surgery, chemotherapy and radiotherapy for palliation.

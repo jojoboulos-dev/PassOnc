@@ -47,6 +47,7 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | 24_renal.txt | 135 | done |
 | 25_rms.txt | 120 | done |
 | 25b_sarcoma_rb_deep.txt | 45 | done |
+| 26_bone.txt | 120 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.

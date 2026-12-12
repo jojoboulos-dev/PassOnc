@@ -12,55 +12,55 @@ Q: The peak incidence of osteosarcoma in girls is at about age:
 - 16 years
 - 20 years
 - 8 years
-E: Peaks coincide with puberty: 12 y in girls and 16 y in boys.
-W: 5 years is too young.
-W: 16 years is the male peak.
-W: 20 years is past the peak.
-W: 8 years is too young.
+E: Osteosarcoma peaks with the adolescent growth spurt, so it peaks earlier in girls (about 12 years) than in boys (about 16 years).
+W: 5 years is well before the growth spurt, when osteosarcoma is rare.
+W: 16 years is the peak in boys, whose growth spurt comes later.
+W: 20 years is after growth has ended, when incidence is already falling.
+W: 8 years is before puberty, when osteosarcoma is uncommon.
 Q: Which is the most common primary site of osteosarcoma?
 * Distal femur
 - Pelvis
 - Skull
 - Diaphysis of humerus
 - Ribs
-E: >50% arise around the knee (distal femur, proximal tibia), in metaphyses of fast-growing bones.
-W: Pelvis is less common (and worse prognosis).
-W: Skull is uncommon except after RT.
-W: Humeral diaphysis is not typical (metaphysis is).
-W: Ribs are uncommon.
+E: The distal femur is the most common site of osteosarcoma, followed by the proximal tibia and proximal humerus, the sites of fastest growth.
+W: Pelvic osteosarcoma is uncommon and carries a worse prognosis, as it is hard to resect.
+W: Skull osteosarcoma is rare, and is mostly seen after radiotherapy or with Paget disease in adults.
+W: Osteosarcoma arises in the metaphysis of the humerus, not its diaphysis; diaphyseal lesions suggest Ewing sarcoma.
+W: Ribs are a typical site of Ewing sarcoma, not osteosarcoma.
 Q: Approximately what percentage of patients with apparently sporadic osteosarcoma carry a germline TP53 mutation?
 * 3%
 - 0.1%
 - 20%
 - 40%
 - 60%
-E: About 3% have Li–Fraumeni syndrome.
-W: 0.1% underestimates.
-W: 20% overestimates.
-W: 40% overestimates.
-W: 60% overestimates.
+E: About 3% of children with apparently sporadic osteosarcoma carry a germline TP53 mutation, which is why TP53 testing is offered.
+W: 0.1% is far too low; germline TP53 is a recognised cause in a small but real minority.
+W: 20% is far higher than the germline rate in unselected patients.
+W: 40% is far too high for germline mutations; somatic TP53 alterations, not germline, are present in most tumours.
+W: 60% is far too high for germline mutations; somatic TP53 alteration, not germline, is near-universal.
 Q: Which autosomal recessive syndrome with poikiloderma, sparse hair, and radial ray defects predisposes to osteosarcoma?
 * Rothmund–Thomson syndrome
 - Werner syndrome
 - Bloom syndrome
 - Fanconi anaemia
 - Gorlin syndrome
-E: Rothmund–Thomson (RECQL4) causes skin changes, skeletal defects and osteosarcoma risk.
-W: Werner syndrome causes premature ageing.
-W: Bloom syndrome has photosensitive erythema and short stature, not radial defects.
-W: Fanconi anaemia has radial defects but predisposes mainly to AML/squamous cancers.
-W: Gorlin is PTCH1.
+E: Rothmund–Thomson syndrome (RECQL4, autosomal recessive) combines poikiloderma, sparse hair and radial ray defects, and carries a high risk of osteosarcoma.
+W: Werner syndrome (WRN) causes adult-onset premature ageing, without poikiloderma in infancy or radial defects.
+W: Bloom syndrome (BLM) causes short stature and photosensitive facial erythema, and predisposes mainly to leukaemia, lymphoma and carcinomas.
+W: Fanconi anaemia has radial defects but predisposes mainly to marrow failure, AML and squamous cancers, not osteosarcoma.
+W: Gorlin syndrome (PTCH1) causes basal cell carcinomas, jaw keratocysts and SHH medulloblastoma.
 Q: Which cytogenetic feature characterises osteosarcoma?
 * Complex karyotypes without a characteristic translocation
 - t(11;22)
 - t(X;18)
 - MYCN amplification in most
 - Isochromosome 12p
-E: OS is genetically chaotic; TP53 and RB pathway alterations are common.
-W: t(11;22) is Ewing.
-W: t(X;18) is synovial sarcoma.
-W: MYCN amplification is neuroblastoma.
-W: i(12p) is germ cell tumours.
+E: Osteosarcoma has highly complex, unstable karyotypes with no characteristic translocation.
+W: t(11;22), EWSR1–FLI1, defines Ewing sarcoma.
+W: t(X;18), SS18–SSX, defines synovial sarcoma.
+W: MYCN amplification marks high-risk neuroblastoma.
+W: Isochromosome 12p is the hallmark of malignant germ cell tumours.
 
 
 Q: Which inherited syndrome with poikiloderma and skeletal defects predisposes to osteosarcoma?
@@ -69,11 +69,11 @@ Q: Which inherited syndrome with poikiloderma and skeletal defects predisposes t
 - Neurofibromatosis type 1
 - Costello syndrome
 - Marfan syndrome
-E: Rothmund–Thomson, Li–Fraumeni, hereditary RB, Bloom, Werner and DBA all raise osteosarcoma risk.
-W: Gorlin predisposes to BCC/medulloblastoma.
-W: NF1 predisposes to MPNST/glioma.
-W: Costello predisposes to RMS.
-W: Marfan syndrome has no cancer predisposition.
+E: Rothmund–Thomson syndrome, caused by RECQL4 mutations, combines poikiloderma and skeletal defects with a high risk of osteosarcoma.
+W: Gorlin syndrome (PTCH1) predisposes to basal cell carcinoma and medulloblastoma.
+W: NF1 predisposes to optic and other gliomas, MPNST and JMML.
+W: Costello syndrome (HRAS) predisposes to embryonal RMS, neuroblastoma and bladder cancer.
+W: Marfan syndrome (FBN1) affects connective tissue and carries no cancer predisposition.
 
 
 Q: Osteosarcoma is the most common primary malignant bone tumour in children, accounting for about:
@@ -82,99 +82,99 @@ Q: Osteosarcoma is the most common primary malignant bone tumour in children, ac
 - 90%
 - 30%
 - 75%
-E: Ewing sarcoma is the second most common (~35%).
-W: 10% underestimates.
-W: 90% overestimates.
-W: 30% underestimates.
-W: 75% overestimates.
+E: Osteosarcoma is the most common paediatric bone sarcoma, about 55–60% of cases; Ewing sarcoma makes up most of the rest.
+W: 10% is far too low for the most common bone sarcoma.
+W: 90% overstates it; Ewing sarcoma makes up about a third.
+W: 30% is closer to the share of Ewing sarcoma.
+W: 75% overstates it.
 Q: Osteosarcoma peaks during:
 * Adolescent growth spurt
 - Infancy
 - Early childhood (2–5 years)
 - Middle age only
 - Old age only
-E: A second peak occurs in older adults (Paget disease, post-RT).
-W: Infancy is not the peak.
-W: Early childhood is not the peak.
-W: Middle age is not a peak.
-W: The second peak is in older adults, but the paediatric peak is adolescence.
+E: Osteosarcoma peaks during the adolescent growth spurt, linked to rapid bone growth.
+W: Osteosarcoma is rare in infancy.
+W: Early childhood is the peak for neuroblastoma and Wilms tumour, not osteosarcoma.
+W: There is a second, smaller peak in older adults, often with Paget disease or after radiotherapy, but it is not the main peak.
+W: Old age gives the second peak, not the paediatric one.
 Q: Hereditary retinoblastoma survivors have increased risk of osteosarcoma:
 * Both in and outside the radiation field
 - Only in the radiation field
 - Not at all
 - Only in the orbit
 - Only after chemotherapy
-E: RB1 loss is a key osteosarcoma driver.
-W: Risk is not limited to the RT field.
-W: Risk is markedly increased.
-W: Not limited to the orbit.
-W: Risk is not chemotherapy-dependent.
+E: Survivors of heritable retinoblastoma have a raised osteosarcoma risk both inside and outside the radiation field, because of the germline RB1 mutation.
+W: Radiation adds to the risk inside the field, but the germline RB1 mutation raises it everywhere.
+W: The risk is markedly raised; osteosarcoma is the most common second cancer in these survivors.
+W: Osteosarcoma arises in long bones and the skull, not only the orbit.
+W: Chemotherapy is not needed; the germline RB1 mutation is the cause.
 Q: Which syndrome with RECQL4 mutation predisposes to osteosarcoma?
 * Rothmund–Thomson syndrome
 - Bloom syndrome
 - Werner syndrome only
 - Diamond–Blackfan only
 - Gorlin syndrome
-E: RECQL4 helicase deficiency; Werner (WRN) and Bloom (BLM) are related helicase disorders.
-W: Bloom syndrome is BLM.
-W: Werner syndrome is WRN.
-W: DBA is ribosomal protein genes.
-W: Gorlin is PTCH1.
+E: Rothmund–Thomson syndrome type 2 is caused by RECQL4 mutations and carries a high risk of osteosarcoma.
+W: Bloom syndrome is caused by BLM and predisposes mainly to leukaemia, lymphoma and carcinomas.
+W: Werner syndrome is caused by WRN and causes adult premature ageing; it raises sarcoma risk in adults, but RECQL4 is not its gene.
+W: Diamond–Blackfan anaemia does predispose to osteosarcoma, but it is caused by ribosomal protein genes such as RPS19, not RECQL4.
+W: Gorlin syndrome is caused by PTCH1 or SUFU.
 Q: Which haematological syndrome predisposes to osteosarcoma?
 * Diamond–Blackfan anaemia
 - Sickle cell disease
 - Thalassaemia
 - Haemophilia
 - Hereditary spherocytosis
-E: DBA patients have increased osteosarcoma, AML and MDS risk.
-W: Sickle cell disease is not a predisposition.
-W: Thalassaemia is not a predisposition.
-W: Haemophilia is not a predisposition.
-W: Spherocytosis is not a predisposition.
+E: Diamond–Blackfan anaemia, a ribosomopathy, predisposes to osteosarcoma as well as MDS, AML and colon cancer.
+W: Sickle cell disease causes bone infarcts and osteomyelitis, not osteosarcoma.
+W: Thalassaemia causes marrow expansion and iron overload, not osteosarcoma.
+W: Haemophilia causes bleeding into joints and pseudotumours, not osteosarcoma.
+W: Hereditary spherocytosis causes haemolysis and gallstones, not osteosarcoma.
 Q: Radiation-induced osteosarcoma typically occurs:
 * About 10–20 years after RT within the field
 - Within 1 year
 - Only after chemotherapy
 - Outside the field only
 - Never
-E: Doses above ~10 Gy, especially with alkylators, increase risk.
-W: Latency is long, not within 1 year.
-W: Chemotherapy is not required.
-W: It arises within the field.
-W: It does occur.
+E: Radiation-induced osteosarcoma arises within the radiation field, usually 10–20 years after treatment.
+W: One year is far too short; radiation-induced sarcomas have a long latency.
+W: Chemotherapy, especially alkylators, adds to the risk, but radiation alone is enough.
+W: These sarcomas arise inside the irradiated field.
+W: Radiation-induced osteosarcoma is well described.
 Q: Which part of long bones is most commonly affected by osteosarcoma?
 * Metaphysis
 - Diaphysis
 - Epiphysis
 - Joint capsule
 - Periosteum only
-E: Distal femur, proximal tibia and proximal humerus.
-W: The diaphysis is typical of Ewing.
-W: The epiphysis is typical of GCTB/chondroblastoma.
-W: Osteosarcoma does not arise from the joint capsule.
-W: Surface variants are uncommon.
+E: Osteosarcoma arises in the metaphysis, the zone of fastest bone growth.
+W: The diaphysis is the typical site of Ewing sarcoma.
+W: The epiphysis is the typical site of chondroblastoma, and of giant cell tumour of bone once the growth plate has closed.
+W: Osteosarcoma arises in bone, not in the joint capsule.
+W: Surface osteosarcomas (parosteal, periosteal) arise on the bone surface, but they are the minority.
 Q: Osteosarcoma has a slight predominance in:
 * Males
 - Females
 - Equal
 - Only females in adolescence
 - Only infants
-E: Male peak is later than female peak.
-W: Males predominate slightly.
-W: There is a male excess.
-W: Not limited to adolescent girls.
-W: Infants rarely get osteosarcoma.
+E: Osteosarcoma is slightly more common in males.
+W: Females are slightly less often affected, though they present younger.
+W: Incidence is not equal; males have a slight excess.
+W: Girls present earlier, at about 12 years, but males predominate overall.
+W: Osteosarcoma is rare in infants.
 Q: Which gene alterations are near-universal in osteosarcoma?
 * TP53 (including intron 1 rearrangements) and RB1 pathway alterations
 - EWSR1 fusions
 - PAX3–FOXO1
 - MYCN amplification
 - BCR–ABL1
-E: Osteosarcoma has chaotic genomes with chromothripsis.
-W: EWSR1 fusions define Ewing.
-W: PAX3–FOXO1 is alveolar RMS.
-W: MYCN amplification is neuroblastoma.
-W: BCR–ABL1 is leukaemia.
+E: TP53 alterations (including intron 1 rearrangements) and RB1 pathway alterations are near-universal in osteosarcoma.
+W: EWSR1 fusions define Ewing sarcoma and desmoplastic small round cell tumour.
+W: PAX3–FOXO1 defines fusion-positive (alveolar) rhabdomyosarcoma.
+W: MYCN amplification marks high-risk neuroblastoma.
+W: BCR–ABL1 defines CML and Ph-positive ALL.
 
 @T os-dx | Malignant bone tumors | Clinical features, imaging and work-up of osteosarcoma | easy | Lanzkowsky ch. 26
 R: Pain (90%) for ~3 months, swelling, reduced range of motion (45%). 10–20% metastatic at diagnosis (lungs, then bone). Alkaline phosphatase raised in 30–50% (worse prognosis); LDH. X-ray: metaphyseal destruction, soft-tissue mass (75%), sunburst calcification (60%), Codman triangle, sclerosis. MRI of entire bone (skip lesions, neurovascular involvement); chest CT; bone scan (still standard; ~10% bone mets) and/or FDG PET. Baseline echo, audiogram, GFR; sperm banking/oocyte cryopreservation. Biopsy by experienced team, tract planned for en bloc resection. Hallmark: malignant osteoid production; subtypes osteoblastic, chondroblastic, fibroblastic, telangiectatic, small cell; parosteal OS is low grade — surgery alone.
@@ -191,55 +191,55 @@ Q: What is the pathological hallmark of osteosarcoma?
 - CD99 membranous staining
 - Chondroid matrix only
 - Small round cells with rosettes
-E: Malignant osteoid defines osteosarcoma.
-W: EWSR1 rearrangement is Ewing.
-W: CD99 is Ewing.
-W: Pure chondroid matrix is chondrosarcoma.
-W: Rosettes suggest NB/Ewing.
+E: Osteoid made directly by malignant cells is the diagnostic hallmark of osteosarcoma, even when it is scant.
+W: EWSR1 rearrangement defines Ewing sarcoma.
+W: Strong membranous CD99 staining is typical of Ewing sarcoma.
+W: Pure chondroid matrix without tumour osteoid points to chondrosarcoma.
+W: Small round cells with rosettes suggest neuroblastoma or Ewing sarcoma.
 Q: Which radiographic sign is classic for osteosarcoma?
 * Sunburst periosteal reaction with Codman triangle
 - Onion-peel periosteal reaction in the diaphysis
 - Soap-bubble epiphyseal lesion
 - Ring-and-arc calcification
 - Sequestrum
-E: Sunburst calcification (60%) and Codman triangle are typical; onion-peel suggests Ewing sarcoma.
-W: Onion-peel in the diaphysis is Ewing.
-W: Soap-bubble epiphyseal lesions suggest GCTB.
-W: Ring-and-arc calcification is cartilage.
-W: Sequestrum suggests osteomyelitis.
+E: Osteosarcoma classically shows a sunburst periosteal reaction with a Codman triangle on X-ray.
+W: Onion-peel periosteal reaction in the diaphysis is typical of Ewing sarcoma.
+W: A soap-bubble epiphyseal lesion suggests giant cell tumour of bone.
+W: Ring-and-arc calcification is the matrix of cartilage tumours.
+W: A sequestrum suggests osteomyelitis.
 Q: Which laboratory value is elevated in 30–50% of patients and carries adverse prognosis in osteosarcoma?
 * Alkaline phosphatase
 - Ferritin
 - AFP
 - Calcium
 - Uric acid
-E: Raised alkaline phosphatase (and LDH) is associated with worse outcome.
-W: Ferritin is a neuroblastoma marker.
-W: AFP is a hepatoblastoma/GCT marker.
-W: Calcium is not prognostic here.
-W: Uric acid is a TLS marker.
+E: Alkaline phosphatase is raised in about 30–50% of osteosarcomas and is an adverse sign, as is a high LDH.
+W: Ferritin is a prognostic marker in neuroblastoma.
+W: AFP is a marker of hepatoblastoma and yolk sac tumour.
+W: Calcium is usually normal and is not prognostic in osteosarcoma.
+W: Uric acid is used to monitor tumour lysis in leukaemia and lymphoma.
 Q: Which osteosarcoma variant is low grade and treated with surgery alone?
 * Parosteal osteosarcoma
 - Telangiectatic osteosarcoma
 - Small cell osteosarcoma
 - Chondroblastic osteosarcoma
 - Periosteal osteosarcoma of high grade
-E: Parosteal OS is a surface low-grade variant.
-W: Telangiectatic is high grade.
-W: Small cell is high grade.
-W: Chondroblastic is a conventional high-grade subtype.
-W: High-grade periosteal needs chemotherapy.
+E: Parosteal osteosarcoma is a low-grade surface tumour treated by wide excision alone.
+W: Telangiectatic osteosarcoma is high grade and needs MAP chemotherapy.
+W: Small cell osteosarcoma is high grade and needs chemotherapy.
+W: Chondroblastic osteosarcoma is a subtype of high-grade conventional osteosarcoma.
+W: Periosteal osteosarcoma is intermediate grade, and a high-grade surface tumour needs chemotherapy.
 Q: What percentage of osteosarcoma patients have metastatic disease detectable at diagnosis?
 * 10–20%
 - <1%
 - 50%
 - 75%
 - 90%
-E: Clinically detectable metastases in 10–20%, but micrometastases in 80–90%.
-W: <1% underestimates.
-W: 50% overestimates.
-W: 75% overestimates.
-W: 90% is the presumed micrometastatic rate, not detectable disease.
+E: About 10–20% of patients have detectable metastases at diagnosis, mostly in the lungs.
+W: Under 1% understates it.
+W: 50% overstates detectable disease.
+W: 75% overstates it.
+W: About 80–90% have micrometastases, which is why surgery alone cures few patients, but that is not detectable disease.
 
 
 Q: Osteosarcoma presents most commonly with:
@@ -248,110 +248,110 @@ Q: Osteosarcoma presents most commonly with:
 - Pathological fracture in most
 - Neurological deficits
 - Joint effusion only
-E: Pain is often attributed to sports injury, delaying diagnosis.
-W: Systemic symptoms are uncommon.
-W: Pathological fracture occurs in a minority.
-W: Neurological deficits are rare.
-W: Joint effusion alone is not the typical presentation.
+E: Osteosarcoma usually presents with local pain, often at night, and swelling over the affected bone.
+W: Fever and weight loss are more typical of Ewing sarcoma.
+W: Pathological fracture occurs in only a minority, more often in telangiectatic tumours.
+W: Neurological deficits occur only with spinal or pelvic tumours.
+W: A joint effusion alone is not the usual presentation.
 Q: Elevated serum LDH in osteosarcoma is associated with:
 * Metastatic disease and poorer prognosis
 - Favourable outcome
 - Low-grade variant
 - Ewing sarcoma only
 - Spontaneous regression
-E: ALP and LDH are prognostic.
-W: High LDH is unfavourable.
-W: It is not linked to low-grade variants.
-W: It is relevant to osteosarcoma too.
-W: Osteosarcoma does not regress.
+E: A raised LDH in osteosarcoma is linked to metastatic disease and a poorer prognosis.
+W: A high LDH is unfavourable, not favourable.
+W: Low-grade variants such as parosteal osteosarcoma do not raise LDH.
+W: LDH is prognostic in Ewing sarcoma too, but not only there.
+W: Osteosarcoma does not regress without treatment; regression is a feature of stage MS neuroblastoma.
 Q: Staging for osteosarcoma includes:
 * MRI of entire bone, CT chest and bone scan/PET
 - Bone marrow biopsy in all
 - CSF cytology
 - AFP
 - Urine catecholamines
-E: Marrow biopsy is not needed (unlike Ewing).
-W: Marrow biopsy is not routine in osteosarcoma.
-W: CSF cytology is not needed.
-W: AFP is not relevant.
-W: Catecholamines are for neuroblastoma.
+E: Osteosarcoma staging needs MRI of the whole affected bone (for skip lesions), CT of the chest, and a bone scan or PET.
+W: Bone marrow biopsy is part of Ewing sarcoma staging, not osteosarcoma staging.
+W: CSF cytology is for CNS tumours and leukaemia.
+W: AFP is a marker for hepatoblastoma and germ cell tumours.
+W: Urine catecholamines are for neuroblastoma.
 Q: Parosteal osteosarcoma is:
 * Low-grade surface osteosarcoma of the posterior distal femur, treated with wide excision
 - High-grade intramedullary tumour
 - Treated with chemotherapy only
 - Seen in infants
 - A variant of Ewing
-E: MDM2 amplification is characteristic.
-W: It is not intramedullary high grade.
-W: Chemotherapy is not standard.
+E: Parosteal osteosarcoma is a low-grade surface tumour, classically on the posterior distal femur, treated by wide excision.
+W: High-grade intramedullary tumours are conventional osteosarcoma.
+W: Chemotherapy is not standard for this low-grade tumour.
 W: It occurs in young adults, not infants.
-W: It is not a Ewing variant.
+W: It is an osteosarcoma variant, not a Ewing variant.
 Q: Telangiectatic osteosarcoma can mimic:
 * Aneurysmal bone cyst
 - Osteoid osteoma
 - Fibrous dysplasia
 - Enchondroma
 - Langerhans cell histiocytosis
-E: Treated like conventional high-grade osteosarcoma.
-W: Osteoid osteoma is small with a nidus.
-W: Fibrous dysplasia is ground-glass.
-W: Enchondroma is chondroid.
-W: LCH is punched-out lytic.
+E: Telangiectatic osteosarcoma has blood-filled spaces and fluid–fluid levels, so it can mimic an aneurysmal bone cyst.
+W: Osteoid osteoma is a small painful lesion with a nidus that is relieved by NSAIDs.
+W: Fibrous dysplasia has a ground-glass appearance.
+W: Enchondroma is a cartilage lesion with chondroid calcification.
+W: Langerhans cell histiocytosis causes punched-out lytic lesions, often in the skull.
 Q: The "Codman triangle" refers to:
 * Periosteal elevation at the margin of a rapidly growing lesion
 - Onion-skin layering
 - Sclerotic rim
 - Fluid-fluid levels
 - Central nidus
-E: Seen in osteosarcoma, Ewing and osteomyelitis.
-W: Onion-skin layering is lamellated reaction.
-W: A sclerotic rim suggests a benign lesion.
-W: Fluid levels suggest ABC.
-W: A nidus suggests osteoid osteoma.
+E: A Codman triangle is periosteum lifted at the edge of a fast-growing lesion, as in osteosarcoma.
+W: Onion-skin layering is a lamellated periosteal reaction, typical of Ewing sarcoma.
+W: A sclerotic rim suggests a slow-growing, usually benign lesion.
+W: Fluid–fluid levels suggest an aneurysmal bone cyst or telangiectatic osteosarcoma.
+W: A central nidus suggests osteoid osteoma.
 Q: Which biopsy principle is critical in osteosarcoma?
 * Performed at the treating centre, biopsy tract excised at definitive surgery
 - Excisional biopsy always
 - Transverse incision
 - Multiple biopsy tracts
 - Through the joint
-E: Poor biopsies compromise limb salvage.
-W: Excisional biopsy contaminates tissue planes.
-W: Transverse incisions are harder to excise.
-W: Multiple tracts increase contamination.
-W: Joint violation spreads tumour.
+E: The biopsy should be done at the treating centre, along the line of the planned resection, so that the tract can be removed at definitive surgery.
+W: Excisional biopsy contaminates tissue planes and can rule out limb salvage.
+W: A transverse incision is hard to excise with the tumour; a longitudinal one is used.
+W: Several tracts spread contamination further.
+W: Going through a joint seeds tumour into it.
 Q: Periosteal osteosarcoma is:
 * Intermediate-grade, chondroblastic surface tumour of the diaphysis
 - Low-grade parosteal type
 - Intramedullary high-grade
 - Always metastatic
 - A benign lesion
-E: Chemotherapy role is debated.
-W: Low-grade surface tumours are parosteal.
-W: It is a surface, not intramedullary, tumour.
-W: It is not always metastatic.
-W: It is malignant.
+E: Periosteal osteosarcoma is an intermediate-grade, mostly chondroblastic surface tumour, usually on the tibial or femoral diaphysis.
+W: Low-grade surface osteosarcoma is the parosteal type.
+W: Intramedullary high-grade tumours are conventional osteosarcoma.
+W: It is usually localised at diagnosis.
+W: It is malignant, though of intermediate grade.
 Q: Pulmonary metastases in osteosarcoma at diagnosis occur in:
 * About 15–20%
 - About 1%
 - About 50%
 - About 80%
 - About 5% only
-E: Micrometastases are presumed in ~80%, justifying systemic chemotherapy.
-W: 1% underestimates.
-W: 50% overestimates.
-W: 80% refers to micrometastatic disease.
-W: 5% underestimates.
+E: About 15–20% of patients have lung metastases visible at diagnosis.
+W: 1% understates it.
+W: 50% overstates it.
+W: About 80% is the share with micrometastases, not visible metastases.
+W: 5% understates it.
 Q: Osteosarcoma histology subtypes in conventional high-grade tumours include:
 * Osteoblastic, chondroblastic and fibroblastic
 - Embryonal and alveolar
 - Clear cell and rhabdoid
 - Blastemal and stromal
 - Spindle and pleomorphic only
-E: Subtype does not change treatment.
-W: Embryonal/alveolar are RMS subtypes.
-W: Clear cell/rhabdoid are renal tumours.
-W: Blastemal/stromal are Wilms subtypes.
-W: Spindle/pleomorphic are not the main osteosarcoma subtypes.
+E: High-grade conventional osteosarcoma is subtyped as osteoblastic, chondroblastic or fibroblastic, by its main matrix.
+W: Embryonal and alveolar are the rhabdomyosarcoma subtypes.
+W: Clear cell sarcoma and rhabdoid tumour are paediatric renal tumours.
+W: Blastemal and stromal are Wilms tumour components.
+W: Spindle and pleomorphic describe other sarcomas, not the osteosarcoma subtypes.
 
 @T os-tx | Malignant bone tumors | Treatment of osteosarcoma (MAP, surgery, histologic response) | easy | Lanzkowsky ch. 26
 R: Without chemo >80–90% develop metastases (micrometastases). Standard: neoadjuvant MAP (high-dose methotrexate 12 g/m², doxorubicin, cisplatin) → surgery (limb salvage ~85%) → adjuvant MAP. Contraindications to limb salvage: neurovascular involvement, pathological fracture with compartment seeding, inadequate soft tissue. OS is radioresistant; RT only for unresectable sites (e.g., head/neck). Histologic response (Huvos): grade I ≤50%, II >50%, III >90%, IV 100% necrosis; ≥90% = good response, independent predictor of EFS/OS. EURAMOS-1: intensifying post-op therapy for poor responders (adding IE) failed; adding interferon for good responders failed. MTP-PE (mifamurtide) improved OS 70→78% but not EFS (approved in Europe only). HDMTX: alkalinised hydration, levels monitored, leucovorin rescue; glucarpidase 50 U/kg for toxic levels with renal dysfunction (no leucovorin within 2 h). Non-metastatic survival ~70%; metastatic 10–50% (lung-only resectable better).
@@ -372,88 +372,88 @@ Q: What are the three core drugs of standard osteosarcoma chemotherapy?
 - Ifosfamide, carboplatin, etoposide
 - Vincristine, dactinomycin, cyclophosphamide
 - Gemcitabine and docetaxel
-E: MAP is the backbone; ifosfamide and etoposide are active second-line agents.
-W: VDC is Ewing (with IE).
-W: ICE is relapse therapy.
-W: VAC is RMS therapy.
-W: Gemcitabine/docetaxel is salvage therapy.
+E: Standard osteosarcoma chemotherapy is MAP: high-dose methotrexate, doxorubicin and cisplatin, given before and after surgery.
+W: VDC alternating with IE is the backbone for Ewing sarcoma.
+W: ICE (ifosfamide, carboplatin, etoposide) is a salvage regimen for relapsed solid tumours.
+W: VAC is the standard regimen for rhabdomyosarcoma.
+W: Gemcitabine and docetaxel is a salvage option for relapsed sarcoma, not first-line therapy.
 Q: A good histologic response to neoadjuvant chemotherapy in osteosarcoma is defined as tumour necrosis of at least:
 * 90%
 - 50%
 - 70%
 - 99%
 - 100%
-E: ≥90% necrosis (Huvos III–IV) predicts superior EFS and OS.
-W: 50% is too low.
-W: 70% is too low.
-W: 99% is too strict.
-W: 100% is complete necrosis, not the threshold.
+E: A good histological response is 90% or more tumour necrosis after neoadjuvant chemotherapy, the strongest prognostic factor in localised osteosarcoma.
+W: 50% necrosis is a poor response.
+W: 70% necrosis is still a poor response.
+W: 99% necrosis is grade IV (near-complete) response, stricter than the good-response cut-off.
+W: 100% necrosis is complete response, stricter than the 90% threshold.
 Q: In EURAMOS-1, adding ifosfamide and etoposide postoperatively for poor responders:
 * Did not improve outcome and increased toxicity
 - Improved EFS by 20%
 - Converted poor responders to good responders
 - Improved OS but not EFS
 - Was only beneficial in metastatic patients
-E: Intensifying therapy based on poor histologic response was unsuccessful.
-W: EFS did not improve.
-W: Poor responders were not converted.
-W: OS did not improve.
-W: No subgroup benefit was shown.
+E: In EURAMOS-1, adding ifosfamide and etoposide after surgery for poor responders (MAPIE) did not improve EFS and added toxicity.
+W: EFS did not improve with MAPIE.
+W: Response is measured once, at surgery; postoperative therapy cannot change it.
+W: Overall survival did not improve either.
+W: No subgroup, metastatic or otherwise, benefited.
 Q: Glucarpidase is indicated in high-dose methotrexate therapy when:
 * Plasma MTX levels are toxic with delayed clearance due to renal dysfunction
 - Mucositis develops
 - Any patient receives HDMTX
 - MTX level is undetectable
 - Leucovorin is unavailable
-E: Glucarpidase cleaves MTX; leucovorin should not be given within 2 h because it is a substrate.
-W: Mucositis is managed with supportive care and leucovorin.
-W: Routine use is not indicated.
-W: Undetectable MTX needs no antidote.
-W: Leucovorin shortage is not the indication.
+E: Glucarpidase is given when methotrexate levels are toxic and clearance is delayed, usually because of acute kidney injury.
+W: Mucositis is managed with supportive care and adequate leucovorin rescue.
+W: Most patients clear high-dose methotrexate with hydration, alkalinisation and leucovorin, so routine use is not needed.
+W: An undetectable level needs no antidote.
+W: Glucarpidase is not a substitute for leucovorin; it treats delayed clearance.
 Q: Mifamurtide (MTP-PE) added to chemotherapy for osteosarcoma:
 * Improved 6-year OS from 70% to 78% without improving EFS
 - Improved EFS but not OS
 - Had no effect
 - Is FDA-approved as standard therapy
 - Replaced doxorubicin
-E: Approved in Europe but not the US.
-W: EFS did not significantly improve.
-W: OS did improve.
-W: It is not FDA-approved.
-W: It did not replace doxorubicin.
+E: In INT-0133, adding mifamurtide (MTP-PE) improved 6-year overall survival from 70% to 78%, without a significant EFS gain.
+W: EFS did not improve significantly; the gain was in overall survival.
+W: Overall survival did improve.
+W: It is approved in Europe, not by the FDA.
+W: It was added to chemotherapy; doxorubicin remained.
 Q: What is the role of radiotherapy in osteosarcoma?
 * Limited — used for unresectable sites or positive margins because OS is relatively radioresistant
 - Standard local control for all patients
 - Whole-lung RT is standard for lung metastases
 - Preferred over surgery for limb tumours
 - Required after amputation
-E: Surgery is essential for cure; RT is reserved for unresectable tumours, often head and neck or pelvis.
-W: RT is not standard local control.
-W: Whole-lung RT is not standard for osteosarcoma.
-W: Surgery is preferred.
-W: RT after amputation is not required.
+E: Osteosarcoma is relatively radioresistant, so radiotherapy is kept for unresectable sites such as the pelvis or spine, or for positive margins.
+W: Surgery, not radiotherapy, is the standard local control.
+W: Whole-lung irradiation is used in Ewing sarcoma lung metastases, not osteosarcoma.
+W: Surgery is preferred for limb tumours.
+W: After amputation with clear margins, radiotherapy adds nothing.
 Q: What proportion of osteosarcoma patients are managed with limb-salvage surgery?
 * About 85%
 - About 10%
 - About 40%
 - About 60%
 - 100%
-E: Most patients can have limb-sparing surgery; amputation is used when wide margins are impossible.
-W: 10% underestimates.
-W: 40% underestimates.
-W: 60% underestimates.
-W: Some still need amputation.
+E: About 85% of patients with limb osteosarcoma now have limb-salvage surgery.
+W: 10% reflects the era before neoadjuvant chemotherapy.
+W: 40% understates current practice.
+W: 60% understates current practice.
+W: Amputation or rotationplasty is still needed when wide margins can't be reached.
 Q: The 5-year survival for localised osteosarcoma is approximately:
 * 70%
 - 30%
 - 50%
 - 90%
 - 15%
-E: About 70% for non-metastatic disease; metastatic disease is 10–50%.
-W: 30% underestimates.
-W: 50% underestimates.
-W: 90% overestimates.
-W: 15% underestimates.
+E: About 70% of patients with localised osteosarcoma survive 5 years with MAP and surgery.
+W: 30% is closer to the survival of metastatic disease.
+W: 50% understates it.
+W: 90% overstates it.
+W: 15% was the survival with surgery alone before chemotherapy.
 
 
 Q: What is the status of mifamurtide (liposomal MTP-PE) in osteosarcoma?
@@ -462,22 +462,22 @@ Q: What is the status of mifamurtide (liposomal MTP-PE) in osteosarcoma?
 - Withdrawn for toxicity
 - Used only in Ewing sarcoma
 - Approved only for metastatic disease
-E: The INT-0133 data were contested. Mifamurtide is an innate immune stimulant.
-W: It is not FDA-approved.
-W: It was not withdrawn.
-W: It is for osteosarcoma.
-W: It is not limited to metastatic disease.
+E: Mifamurtide is approved in Europe (EMA) but not by the FDA; it improved overall survival without a clear EFS gain.
+W: The FDA did not approve it, so it is not standard worldwide.
+W: It was not withdrawn for toxicity.
+W: It was studied and approved for osteosarcoma.
+W: The European approval is for resectable, non-metastatic osteosarcoma.
 Q: When should HDMTX levels first be checked in osteosarcoma?
 * From 4 hours after the start of infusion, then every 24 hours with alkalinised fluids
 - Only at 72 hours
 - Before the dose only
 - Only if creatinine rises
 - Only after leucovorin is stopped
-E: Early levels detect delayed clearance so leucovorin and glucarpidase can be adjusted. Urine alkalinisation is continued until levels fall.
-W: Waiting 72 hours misses early toxicity.
-W: Pre-dose levels are irrelevant.
-W: Levels are checked routinely.
-W: Leucovorin is adjusted according to levels.
+E: Methotrexate levels are checked from the end of the 4-hour infusion and then every 24 hours, with alkaline hydration, until they are safe.
+W: Waiting until 72 hours misses delayed clearance, which needs early leucovorin increases or glucarpidase.
+W: A level before the dose tells nothing about clearance.
+W: Levels are checked routinely; a rise in creatinine often follows high levels.
+W: Leucovorin doses are adjusted to the levels, so levels come first.
 
 
 Q: Limb salvage requires:
@@ -486,55 +486,55 @@ Q: Limb salvage requires:
 - Marginal margins only
 - RT before surgery in all
 - No neoadjuvant chemotherapy
-E: Endoprostheses, allografts and rotationplasty are options.
-W: Intralesional curettage leaves tumour.
-W: Marginal margins risk recurrence.
-W: RT is not standard.
-W: Neoadjuvant chemotherapy is standard.
+E: Limb salvage needs wide margins around the tumour and a sound reconstruction, after neoadjuvant chemotherapy.
+W: Intralesional curettage leaves tumour behind.
+W: Marginal margins raise the risk of local recurrence.
+W: Osteosarcoma is radioresistant, so preoperative radiotherapy is not standard.
+W: Neoadjuvant chemotherapy is standard and shrinks the tumour before surgery.
 Q: Rotationplasty is suited for:
 * Young children with distal femoral tumours, giving a functional below-knee amputation
 - Adolescents with humerus tumours
 - Pelvic tumours
 - Spine tumours
 - Lung metastases
-E: The ankle serves as a knee joint.
-W: Humerus tumours are not rotationplasty candidates.
-W: Pelvic tumours need other approaches.
-W: Spine tumours are unsuitable.
-W: Lung metastases are not treated this way.
+E: Rotationplasty suits young children with distal femoral tumours; the rotated ankle acts as a knee, giving below-knee prosthesis function.
+W: Humeral tumours are managed with limb salvage or amputation; rotationplasty is for the leg.
+W: Pelvic tumours need internal hemipelvectomy or other reconstruction.
+W: Rotationplasty is not used for spinal tumours.
+W: Lung metastases are treated by thoracotomy, not rotationplasty.
 Q: Leucovorin rescue after HD-MTX is:
 * Started 24 hours after MTX and adjusted by MTX levels
 - Given before MTX
 - Not needed
 - Given only with glucarpidase
 - Given orally once
-E: Urinary alkalinisation and hydration are essential.
-W: Leucovorin before MTX would neutralise it.
-W: Rescue is essential.
-W: Glucarpidase is only for delayed clearance.
-W: Rescue continues until levels are safe.
+E: Leucovorin rescue starts 24 hours after the start of methotrexate and is adjusted by methotrexate levels.
+W: Leucovorin given before methotrexate would neutralise it.
+W: Without rescue, high-dose methotrexate causes fatal toxicity.
+W: Leucovorin is given routinely; glucarpidase is added only for delayed clearance.
+W: Rescue continues every 6 hours until levels are safe.
 Q: Cisplatin toxicity monitoring in osteosarcoma includes:
 * Audiology and renal function (magnesium)
 - Echocardiography only
 - Pulmonary function only
 - Bone density
 - Visual fields
-E: Sodium thiosulfate reduces hearing loss in localised hepatoblastoma (not established in OS).
-W: Echo monitors anthracyclines.
-W: PFTs monitor bleomycin.
-W: Bone density is not the cisplatin issue.
-W: Visual fields are not monitored.
+E: Cisplatin is monitored with audiology for hearing loss and renal function, including magnesium.
+W: Echocardiography monitors anthracycline cardiotoxicity.
+W: Pulmonary function tests monitor bleomycin and busulfan.
+W: Bone density is affected by steroids and methotrexate, not mainly by cisplatin.
+W: Visual fields are not affected by cisplatin.
 Q: Doxorubicin cumulative dose in MAP is about:
 * 450 mg/m²
 - 150 mg/m²
 - 900 mg/m²
 - 60 mg/m²
 - 1,200 mg/m²
-E: Dexrazoxane is used for cardioprotection.
-W: 150 mg/m² is too low.
-W: 900 mg/m² is far too high.
-W: 60 mg/m² is a single course dose range.
-W: 1,200 mg/m² is far too high.
+E: MAP gives a cumulative doxorubicin dose of about 450 mg/m² (6 courses of 75 mg/m²).
+W: 150 mg/m² is too low; that is two courses.
+W: 900 mg/m² is far above any accepted cumulative limit.
+W: 60–75 mg/m² is a single course.
+W: 1,200 mg/m² is far above any accepted cumulative limit.
 
 @T os-relapse | Malignant bone tumors | Metastatic and relapsed osteosarcoma | easy | Lanzkowsky ch. 26
 R: ~20% metastatic at presentation (survival 10–50%). Complete surgical resection of all metastases is essential; ~one-third have nodules not visible on CT found by palpation at thoracotomy. >85% of relapses occur in the lung, often lung only. Complete resection of relapse is the only proven option. Adverse factors at relapse: early relapse (<2 y), incomplete resection, >1–2 nodules, bilateral lung involvement, pleural disruption. Agents under study: dinutuximab, denosumab, regorafenib (TKIs), trastuzumab (controversial), gemcitabine/docetaxel salvage.
@@ -548,33 +548,33 @@ Q: What is the most common site of osteosarcoma relapse?
 - Brain
 - Liver
 - Bone marrow
-E: >85% of recurrences are pulmonary, often isolated to the lung.
-W: Bone relapse is second.
+E: The lung is the most common site of osteosarcoma relapse.
+W: Bone is the second most common site of relapse.
 W: Brain relapse is rare.
 W: Liver relapse is rare.
-W: Marrow relapse is rare.
+W: Marrow relapse is rare in osteosarcoma; it is more typical of Ewing sarcoma.
 Q: Why has open thoracotomy historically been preferred for resection of osteosarcoma pulmonary metastases?
 * About one-third of nodules are not visible on CT but are palpable
 - It avoids anaesthesia
 - It allows whole-lung RT
 - VATS is contraindicated in children
 - It is cheaper
-E: Palpation detects additional nodules; complete resection of metastases is key to cure.
-W: Thoracotomy needs anaesthesia.
-W: RT is not the reason.
-W: VATS can be used, but misses impalpable nodules.
-W: Cost is not the reason.
+E: Open thoracotomy lets the surgeon palpate the lung, and about a third of nodules found this way were not seen on CT.
+W: Thoracotomy needs general anaesthesia.
+W: Osteosarcoma is radioresistant, so whole-lung radiotherapy is not the reason.
+W: VATS can be used, but it cannot palpate and misses impalpable nodules.
+W: Thoracotomy is more invasive and costly; cost is not the reason.
 Q: Which is an adverse prognostic factor in relapsed osteosarcoma?
 * Relapse within 2 years of diagnosis
 - Single pulmonary nodule
 - Complete resection of relapse
 - Late relapse after 5 years
 - Unilateral lung involvement
-E: Early relapse, incomplete resection, multiple/bilateral nodules and pleural disruption are adverse.
-W: A single nodule is favourable.
-W: Complete resection is favourable.
-W: Late relapse is favourable.
-W: Unilateral involvement is favourable.
+E: Relapse within 2 years of diagnosis is an adverse factor in relapsed osteosarcoma.
+W: A single lung nodule is a favourable factor.
+W: Complete resection of the relapse is the strongest favourable factor.
+W: Late relapse after 5 years is favourable.
+W: Lung involvement on one side only is favourable.
 
 
 Q: Relapsed osteosarcoma most commonly recurs:
@@ -583,10 +583,10 @@ Q: Relapsed osteosarcoma most commonly recurs:
 - In the brain
 - In lymph nodes
 - In the skin
-E: About 30–40% of localised patients relapse.
-W: Marrow relapse is rare.
+E: Osteosarcoma usually relapses in the lungs, within 2–3 years of diagnosis.
+W: Marrow relapse is rare in osteosarcoma.
 W: Brain relapse is rare.
-W: Nodal relapse is rare.
+W: Nodal relapse is rare; osteosarcoma spreads by blood, not lymph.
 W: Skin relapse is rare.
 Q: The key to cure in relapsed osteosarcoma is:
 * Complete surgical resection of all metastatic disease
@@ -594,121 +594,121 @@ Q: The key to cure in relapsed osteosarcoma is:
 - RT alone
 - HSCT
 - Immunotherapy alone
-E: Without complete resection, survival is near zero.
-W: Chemotherapy alone rarely cures.
-W: RT alone does not cure.
-W: HSCT has no role.
-W: Immunotherapy alone is ineffective.
+E: Complete surgical removal of all metastases is essential to cure relapsed osteosarcoma.
+W: Second-line chemotherapy alone rarely cures.
+W: Osteosarcoma is radioresistant, so radiotherapy alone does not cure.
+W: Stem cell transplant has no proven role.
+W: Immunotherapy alone has shown little activity.
 Q: Survival after pulmonary relapse of osteosarcoma is about:
 * 20–30%
 - 80%
 - 5% regardless
 - 60%
 - 100% with surgery
-E: Late, solitary relapse fares better.
-W: 80% overestimates.
-W: Resected late relapse can be salvaged.
-W: 60% overestimates.
-W: Surgery does not guarantee cure.
+E: About 20–30% of patients survive after pulmonary relapse, mostly those whose disease is fully resected.
+W: 80% overstates it.
+W: Resected late relapses can be cured, so 5% understates it.
+W: 60% overstates it.
+W: Surgery helps but doesn't guarantee cure, as most relapse again.
 Q: Which TKIs show activity in relapsed osteosarcoma?
 * Regorafenib and cabozantinib
 - Imatinib only
 - Crizotinib
 - Larotrectinib
 - Ibrutinib
-E: These improved PFS in phase 2 trials.
-W: Imatinib has no activity.
-W: Crizotinib is for ALK-driven tumours.
-W: Larotrectinib is for NTRK fusions.
-W: Ibrutinib is for B-cell malignancies.
+E: Regorafenib and cabozantinib, multi-kinase inhibitors, have shown activity in relapsed osteosarcoma.
+W: Imatinib targets BCR–ABL1 and KIT and has no meaningful activity in osteosarcoma.
+W: Crizotinib targets ALK, ROS1 and MET, as in ALK-positive ALCL and IMT.
+W: Larotrectinib targets NTRK fusions, as in infantile fibrosarcoma.
+W: Ibrutinib targets BTK in B-cell malignancies.
 Q: Favourable features after osteosarcoma relapse include:
 * Late relapse (>2 years), few nodules and complete resectability
 - Early relapse
 - Bone metastases
 - Multiple bilateral nodules
 - Unresectable disease
-E: Number of nodules and timing are key.
-W: Early relapse is adverse.
-W: Bone metastases are adverse.
-W: Multiple bilateral nodules are adverse.
-W: Unresectable disease is adverse.
+E: Late relapse (more than 2 years), few nodules and complete resection are favourable after relapse.
+W: Relapse within 2 years is an adverse factor.
+W: Bone metastases carry a worse outlook than isolated lung disease.
+W: Multiple bilateral nodules are an adverse factor.
+W: Disease that can't be fully resected is rarely cured.
 Q: Samarium-153 EDTMP is used in osteosarcoma for:
 * Palliation of bone metastases (bone-seeking radiopharmaceutical)
 - Lung metastases
 - Curative primary therapy
 - MRD monitoring
 - Diagnosis
-E: High-dose with stem cell rescue has been tried.
+E: Samarium-153 EDTMP is a bone-seeking radiopharmaceutical used mainly to palliate bone metastases.
 W: It targets bone, not lung.
-W: It is not curative.
-W: It is not an MRD tool.
-W: It is not diagnostic.
+W: It is palliative, not curative primary therapy.
+W: It is a treatment, not a tool to measure residual disease.
+W: It is a treatment; bone scans with technetium are used for diagnosis.
 Q: Ifosfamide in relapsed osteosarcoma is typically given:
 * At high dose with mesna, with or without etoposide
 - At low dose orally
 - With cisplatin only
 - As IT therapy
 - Alone without mesna
-E: Monitor for nephrotoxicity and encephalopathy (methylene blue).
-W: Oral low-dose ifosfamide is not standard.
-W: Cisplatin is not paired this way.
-W: Ifosfamide is not given IT.
-W: Mesna is required.
+E: For relapse, ifosfamide is given at high dose with mesna, often with etoposide.
+W: Low-dose oral ifosfamide is not the standard approach.
+W: Ifosfamide is usually paired with etoposide, not cisplatin.
+W: Ifosfamide is never given intrathecally.
+W: Mesna is needed to prevent haemorrhagic cystitis.
 Q: Pulmonary nodules at relapse are evaluated by:
 * CT chest and surgical exploration with palpation
 - Chest X-ray only
 - PET only
 - Ultrasound
 - Bronchoscopy
-E: CT underestimates nodule number.
-W: CXR misses nodules.
-W: PET is insensitive for small nodules.
-W: Ultrasound cannot image lungs.
-W: Bronchoscopy is not useful.
+E: Lung nodules at relapse are assessed with chest CT and surgical exploration with palpation.
+W: A chest X-ray misses small nodules.
+W: PET is insensitive for small lung nodules.
+W: Ultrasound cannot image the aerated lung.
+W: Bronchoscopy does not reach peripheral nodules.
 Q: The 5-year OS for metastatic osteosarcoma at diagnosis is:
 * About 20–30%
 - About 70%
 - About 5%
 - About 90%
 - About 50%
-E: Lung-only resectable metastases fare better.
-W: 70% overestimates.
-W: 5% underestimates.
-W: 90% overestimates.
-W: 50% overestimates.
+E: About 20–30% of patients with metastatic osteosarcoma at diagnosis survive 5 years.
+W: 70% is the survival of localised disease.
+W: 5% understates it; resectable lung metastases can be cured.
+W: 90% overstates it.
+W: 50% overstates it.
 Q: Immunotherapy (checkpoint inhibitors) in osteosarcoma:
 * Has shown limited activity
 - Is curative
 - Is standard frontline
 - Replaced chemotherapy
 - Is contraindicated
-E: Novel strategies (GD2, HER2 CAR-T, B7-H3) are being studied.
-W: They are not curative.
-W: They are not standard frontline.
+E: Checkpoint inhibitors have shown little activity in osteosarcoma so far.
+W: They are not curative in osteosarcoma.
+W: MAP remains frontline therapy.
 W: They have not replaced chemotherapy.
-W: They are not contraindicated.
+W: They are not contraindicated; they simply work poorly.
 Q: Ewing sarcoma vs osteosarcoma at relapse: which is more amenable to RT?
 * Ewing sarcoma (radiosensitive)
 - Osteosarcoma
 - Both equally
 - Neither
 - Only parosteal OS
-E: Osteosarcoma is relatively radioresistant.
-W: Osteosarcoma is radioresistant.
-W: They differ.
-W: Ewing is radiosensitive.
-W: Parosteal OS is treated surgically.
+E: Ewing sarcoma is radiosensitive, so radiotherapy has a larger role at relapse than in osteosarcoma.
+W: Osteosarcoma is relatively radioresistant.
+W: They differ in radiosensitivity.
+W: Ewing sarcoma responds well to radiotherapy.
+W: Parosteal osteosarcoma is low grade and treated by surgery.
 Q: Bone relapse in osteosarcoma has:
 * Poorer prognosis than isolated lung relapse
 - Better prognosis
 - Same prognosis
 - Spontaneous remission
 - No treatment
-E: Multifocal bone disease is rarely curable.
-W: Bone relapse is worse.
-W: Prognosis differs.
-W: It does not remit spontaneously.
-W: It requires treatment.
+E: Bone relapse carries a worse prognosis than isolated lung relapse.
+W: Bone relapse does worse, not better.
+W: Prognosis differs by site.
+W: Osteosarcoma does not regress without treatment.
+W: It needs treatment, often surgery, chemotherapy and radiotherapy for palliation.
 
 @T ewing-bio | Malignant bone tumors | Biology and pathology of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Ewing sarcoma family: osseous and extraosseous Ewing, PNET, Askin tumour (chest wall). Second commonest bone malignancy; 80% <20 y; rare in Black and Asian children; not usually familial. Small round blue cells, ground-glass chromatin, PAS+ glycogen. CD99 (MIC2) shows membranous "honeycomb" staining (also in T-lymphoblastic lymphoma, but cytoplasmic in others). Translocations: t(11;22)(q24;q12) EWSR1-FLI1 (~85%), t(21;22) EWSR1-ERG (~10%), others with ETS partners; detected by RT-PCR/FISH. Fusion type no longer prognostic with modern therapy.
@@ -725,55 +725,55 @@ Q: What is the most common translocation in Ewing sarcoma?
 - t(X;18) SS18-SSX
 - t(12;22) EWSR1-ATF1
 - t(2;13) PAX3-FOXO1
-E: EWSR1-FLI1 is found in ~85%; EWSR1-ERG in ~10%.
-W: EWSR1–ERG is the second commonest (~10%).
-W: SS18–SSX is synovial sarcoma.
-W: EWSR1–ATF1 is clear cell sarcoma.
-W: PAX3–FOXO1 is alveolar RMS.
+E: About 85% of Ewing sarcomas carry t(11;22)(q24;q12), which makes the EWSR1–FLI1 fusion.
+W: EWSR1–ERG from t(21;22) is the second most common Ewing fusion, in about 10%.
+W: SS18–SSX from t(X;18) defines synovial sarcoma.
+W: EWSR1–ATF1 from t(12;22) defines clear cell sarcoma of soft parts.
+W: PAX3–FOXO1 from t(2;13) defines fusion-positive (alveolar) rhabdomyosarcoma.
 Q: Which immunohistochemical marker shows membranous "honeycomb" staining in Ewing sarcoma?
 * CD99 (MIC2)
 - Desmin
 - Myogenin
 - Synaptophysin
 - CD45
-E: CD99 is sensitive but not specific; it is also positive in T-lymphoblastic lymphoma.
-W: Desmin is a muscle marker.
-W: Myogenin is RMS.
-W: Synaptophysin is neuroendocrine.
-W: CD45 is lymphoma.
+E: CD99 (MIC2) gives strong membranous honeycomb staining in Ewing sarcoma.
+W: Desmin marks muscle differentiation, as in rhabdomyosarcoma.
+W: Myogenin is a nuclear marker of rhabdomyosarcoma, strongest in the alveolar type.
+W: Synaptophysin marks neuroendocrine tumours such as neuroblastoma.
+W: CD45 marks haematopoietic cells, as in lymphoma and leukaemia.
 Q: A chest wall Ewing sarcoma is also known as:
 * Askin tumour
 - Pancoast tumour
 - Wilms tumour
 - Triton tumour
 - Codman tumour
-E: Askin tumour is an EFT of the thoracopulmonary region.
-W: Pancoast tumour is an apical lung cancer.
-W: Wilms tumour is renal.
-W: Triton tumour is MPNST with rhabdomyoblastic differentiation.
-W: Codman tumour is chondroblastoma.
+E: Askin tumour is the old name for Ewing sarcoma of the chest wall.
+W: A Pancoast tumour is a lung cancer at the apex of the lung.
+W: Wilms tumour is an embryonal tumour of the kidney.
+W: A triton tumour is an MPNST with rhabdomyoblastic differentiation.
+W: A Codman tumour is chondroblastoma, an epiphyseal cartilage tumour.
 Q: Which racial pattern is characteristic of Ewing sarcoma?
 * Very low incidence in Black and Asian children
 - Higher incidence in Black children
 - Equal incidence in all races
 - Highest in Asian children
 - Exclusively in Caucasian adults
-E: Ewing sarcoma is strikingly rare in children of African and Asian ancestry.
-W: Black children have lower incidence.
-W: Incidence is not equal.
-W: Asian children have low incidence.
-W: It occurs mainly in children/adolescents.
+E: Ewing sarcoma is very rare in Black and East Asian children and most common in children of European descent.
+W: Black children have a much lower incidence, not a higher one.
+W: Incidence differs clearly by ancestry.
+W: Asian children have a low incidence.
+W: It occurs mainly in children and adolescents, not only adults.
 Q: With current therapy, does the EWSR1 fusion type (FLI1 vs ERG) affect prognosis?
 * No, modern protocols have erased its prognostic significance
 - Yes, ERG is uniformly fatal
 - Yes, FLI1 type 2 is worse
 - Only in metastatic disease
 - Only in extraosseous tumours
-E: Re-examination showed no independent prognostic effect.
-W: ERG tumours are not uniformly fatal.
-W: Fusion subtype is no longer prognostic.
-W: Not prognostic even in metastatic disease.
-W: Not prognostic in extraosseous tumours.
+E: With modern intensive therapy, the type of EWSR1 fusion (FLI1 or ERG, or FLI1 type 1 or 2) no longer predicts outcome.
+W: ERG-fusion tumours do as well as FLI1-fusion tumours.
+W: The early advantage of type 1 FLI1 fusions vanished in later studies.
+W: Fusion type is not prognostic in metastatic disease either.
+W: Fusion type is not prognostic in extraosseous tumours either.
 
 
 Q: Which immunostain is most useful in supporting a diagnosis of Ewing sarcoma?
@@ -782,11 +782,11 @@ Q: Which immunostain is most useful in supporting a diagnosis of Ewing sarcoma?
 - Synaptophysin
 - WT1
 - Cytokeratin
-E: CD99 is strongly membranous but not specific. Fusion testing (EWSR1–FLI1) confirms the diagnosis.
-W: Desmin supports RMS.
-W: Synaptophysin supports neuroendocrine tumours.
-W: WT1 supports DSRCT.
-W: Cytokeratin may be focal but is not diagnostic.
+E: CD99 (MIC2) membranous staining is the most useful immunostain for Ewing sarcoma, supported by NKX2.2 and confirmed by finding the EWSR1 fusion.
+W: Desmin supports rhabdomyosarcoma.
+W: Synaptophysin supports neuroendocrine tumours such as neuroblastoma.
+W: WT1 (C-terminal) supports desmoplastic small round cell tumour and CIC-rearranged sarcoma.
+W: Cytokeratin can be focally positive in Ewing sarcoma but is not diagnostic.
 
 
 Q: EWSR1–ERG results from:
@@ -795,99 +795,99 @@ Q: EWSR1–ERG results from:
 - t(2;13)
 - t(X;18)
 - t(12;15)
-E: Occurs in ~10% of Ewing; FET–ETS fusions define Ewing sarcoma.
-W: t(11;22)(q24;q12) is EWSR1–FLI1.
-W: t(2;13) is PAX3–FOXO1.
-W: t(X;18) is SS18–SSX.
-W: t(12;15) is ETV6–NTRK3.
+E: EWSR1–ERG comes from t(21;22)(q22;q12), found in about 10% of Ewing sarcomas.
+W: t(11;22)(q24;q12) makes EWSR1–FLI1, the most common Ewing fusion.
+W: t(2;13) makes PAX3–FOXO1 in alveolar rhabdomyosarcoma.
+W: t(X;18) makes SS18–SSX in synovial sarcoma.
+W: t(12;15) makes ETV6–NTRK3 in infantile fibrosarcoma and congenital mesoblastic nephroma.
 Q: Ewing sarcoma is thought to arise from:
 * Mesenchymal stem cells or neural crest-derived cells
 - Osteoblasts
 - Myoblasts
 - Germ cells
 - Lymphocytes
-E: Origin remains debated.
-W: Osteoblasts give osteosarcoma.
-W: Myoblasts give RMS.
-W: Germ cells give GCTs.
-W: Lymphocytes give lymphoma.
+E: Ewing sarcoma is thought to arise from mesenchymal stem cells or neural crest-derived cells.
+W: Osteosarcoma arises from cells of the osteoblast lineage.
+W: Rhabdomyosarcoma arises from cells of the skeletal muscle lineage.
+W: Germ cell tumours arise from primordial germ cells.
+W: Lymphomas arise from lymphocytes.
 Q: Ewing sarcoma is rare in which population?
 * Black and East Asian populations
 - White populations
 - Hispanic populations
 - Northern Europeans
 - None
-E: Germline variants near EGR2 (GGAA microsatellites) partly explain differences.
+E: Ewing sarcoma is rare in people of Black African and East Asian descent.
 W: White populations have the highest incidence.
-W: Hispanic incidence is not the lowest.
-W: Northern Europeans have high incidence.
-W: It is rare in some populations.
+W: Hispanic populations have an incidence close to that of White populations.
+W: Northern Europeans have a high incidence.
+W: It is markedly rarer in some populations.
 Q: CIC-rearranged sarcoma (CIC–DUX4) differs from Ewing sarcoma in:
 * Worse prognosis and patchy CD99, WT1 positivity
 - Better prognosis
 - EWSR1–FLI1 positivity
 - Exclusive bone origin
 - Radiosensitivity
-E: Now classified separately.
-W: CIC sarcoma has worse, not better, prognosis.
-W: It lacks EWSR1–FLI1.
+E: CIC-rearranged sarcoma (CIC–DUX4) has a worse prognosis than Ewing sarcoma, with patchy CD99 and WT1 and ETV4 positivity.
+W: It does worse, not better, than Ewing sarcoma.
+W: It lacks an EWSR1–FLI1 fusion.
 W: It usually arises in soft tissue.
-W: It is less radiosensitive.
+W: It responds less well to Ewing-type chemotherapy.
 Q: BCOR-rearranged sarcoma (BCOR–CCNB3) occurs mainly in:
 * Adolescent males, often bone
 - Infants only
 - Elderly women
 - DS patients
 - Retina
-E: Treated with Ewing-type regimens.
-W: Not only infants.
-W: Not elderly women.
-W: Not DS-associated.
-W: Not retinal.
+E: BCOR–CCNB3 sarcoma occurs mainly in adolescent boys, often in bone.
+W: It is not limited to infants; infants are typical of BCOR internal tandem duplication tumours.
+W: It is not a tumour of elderly women.
+W: It has no link to Down syndrome.
+W: BCOR alterations occur in other tumours, but this sarcoma does not arise in the retina.
 Q: Ewing sarcoma cells show which morphology?
 * Small round blue cells with PAS-positive glycogen
 - Spindle cells with osteoid
 - Large pleomorphic cells
 - Cells with cross-striations
 - Rosettes with neuropil only
-E: PAS-positive, diastase-sensitive glycogen.
-W: Osteoid indicates osteosarcoma.
-W: Pleomorphic cells suggest high-grade sarcoma.
-W: Cross-striations suggest RMS.
-W: Neuropil suggests neuroblastoma.
+E: Ewing sarcoma is a small round blue cell tumour with PAS-positive glycogen.
+W: Spindle cells with osteoid indicate osteosarcoma.
+W: Large pleomorphic cells suggest a high-grade pleomorphic sarcoma.
+W: Cross-striations suggest rhabdomyosarcoma.
+W: Rosettes with neuropil suggest neuroblastoma.
 Q: NKX2.2 immunostaining is useful because:
 * It is a sensitive marker of EWSR1–FLI1 transcriptional activity
 - It identifies RMS
 - It marks osteosarcoma
 - It marks lymphoma
 - It is negative in Ewing
-E: NKX2.2 plus CD99 supports diagnosis.
-W: It does not identify RMS.
-W: It does not mark osteosarcoma.
-W: It does not mark lymphoma.
-W: It is positive in Ewing.
+E: NKX2.2 is switched on by EWSR1–FLI1, so it is a sensitive nuclear marker of Ewing sarcoma.
+W: Rhabdomyosarcoma is marked by myogenin and MyoD1.
+W: Osteosarcoma has no specific marker; SATB2 supports osteoblastic differentiation.
+W: Lymphomas are marked by CD45 and lineage markers.
+W: It is positive in most Ewing sarcomas.
 Q: STAG2 and TP53 mutations in Ewing sarcoma are:
 * Associated with worse prognosis
 - Favourable markers
 - Diagnostic of CIC sarcoma
 - Germline in all
 - Seen only in extraskeletal tumours
-E: Co-occurrence of STAG2 and TP53 is particularly adverse.
-W: They are adverse.
-W: They are not diagnostic of CIC sarcoma.
-W: They are somatic.
-W: Not limited to extraskeletal tumours.
+E: STAG2 and TP53 mutations in Ewing sarcoma are linked to a worse prognosis.
+W: They are adverse, not favourable.
+W: CIC sarcoma is defined by a CIC fusion, not these mutations.
+W: They are somatic mutations in the tumour.
+W: They occur in bone and soft-tissue tumours alike.
 Q: Extraskeletal Ewing sarcoma:
 * Is treated like skeletal Ewing sarcoma
 - Requires surgery alone
 - Is benign
 - Responds only to RT
 - Is a lymphoma
-E: Common sites: paravertebral, chest wall, extremities.
-W: Surgery alone is inadequate.
-W: It is malignant.
-W: It needs chemotherapy.
-W: It is a sarcoma.
+E: Extraskeletal Ewing sarcoma is treated with the same multimodal therapy as Ewing sarcoma of bone.
+W: Surgery alone leaves micrometastatic disease untreated.
+W: It is a malignant tumour.
+W: It needs systemic chemotherapy as well as local control.
+W: It is a sarcoma, not a lymphoma.
 
 @T ewing-clin | Malignant bone tumors | Clinical features and work-up of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Pain (96%), swelling (61%), fever (mimics osteomyelitis); symptoms 3–6 months; duration doesn't affect survival. Lower extremity commonest, then pelvis; diaphyseal in long bones. X-ray: permeative/moth-eaten destruction, onion-peel periosteal reaction, large soft-tissue mass. Work-up: LDH (adverse), MRI primary, chest CT, FDG-PET/CT (better than bone scan), bilateral marrow aspirates/biopsies. ~25% metastatic at diagnosis (lung, bone, marrow). Adverse factors: metastases (most important), pelvic/axial site, large volume (>200 mL), age >15, raised LDH, poor response.
@@ -903,44 +903,44 @@ Q: Which radiographic pattern is typical of Ewing sarcoma?
 - Well-defined lytic epiphyseal lesion
 - Ring-and-arc calcifications
 - Fallen fragment sign
-E: Ewing sarcoma typically involves the diaphysis with layered (onion-skin) periosteal reaction.
-W: Metaphyseal sunburst suggests osteosarcoma.
-W: Lytic epiphyseal lesions suggest GCTB/chondroblastoma.
-W: Ring-and-arc suggests cartilage tumours.
-W: Fallen fragment suggests a bone cyst.
+E: Ewing sarcoma typically shows a permeative diaphyseal lesion with an onion-peel periosteal reaction and a soft-tissue mass.
+W: A metaphyseal sunburst reaction suggests osteosarcoma.
+W: A well-defined lytic epiphyseal lesion suggests chondroblastoma or giant cell tumour of bone.
+W: Ring-and-arc calcification suggests a cartilage tumour.
+W: The fallen fragment sign suggests a simple bone cyst with a fracture.
 Q: Ewing sarcoma is often initially misdiagnosed as osteomyelitis because:
 * Fever and raised inflammatory markers are common
 - It always occurs in the metaphysis
 - It responds to antibiotics
 - It lacks a soft-tissue mass
 - It occurs only in infants
-E: Systemic features such as fever increase the risk of misdiagnosis.
-W: Ewing is diaphyseal more often.
-W: It does not respond to antibiotics.
-W: It usually has a soft-tissue mass.
-W: It occurs in older children.
+E: Ewing sarcoma is often first mistaken for osteomyelitis because fever and raised inflammatory markers are common.
+W: Ewing sarcoma is more often diaphyseal; metaphyseal location points to osteomyelitis or osteosarcoma.
+W: It does not respond to antibiotics, though pain may wax and wane.
+W: It usually has a large soft-tissue mass.
+W: It occurs mainly in older children and adolescents, not infants.
 Q: What is the most important prognostic factor in Ewing sarcoma?
 * Presence of metastatic disease at diagnosis
 - Fusion type
 - Duration of symptoms
 - Sex
 - CD99 intensity
-E: Metastatic disease is the strongest adverse factor; lung-only metastases do better than bone/marrow.
-W: Fusion type is no longer prognostic.
-W: Symptom duration is not key.
-W: Sex is not key.
-W: CD99 intensity is not prognostic.
+E: Metastatic disease at diagnosis is the strongest prognostic factor in Ewing sarcoma.
+W: Fusion type is no longer prognostic with modern therapy.
+W: A long history of symptoms is common but is not a key prognostic factor.
+W: Sex is not a key prognostic factor.
+W: CD99 is diagnostic, and its intensity carries no prognostic weight.
 Q: Which imaging modality appears most accurate for detecting osseous and marrow metastases in Ewing sarcoma?
 * FDG PET/CT
 - Plain skeletal survey
 - MIBG scan
 - Ultrasound
 - Gallium scan
-E: PET/CT appears more accurate than bone scan; marrow biopsy is still performed.
-W: Skeletal surveys are insensitive.
-W: MIBG is for neuroblastoma.
-W: Ultrasound cannot survey bones.
-W: Gallium is outdated.
+E: FDG PET/CT is the most accurate test for bone and marrow metastases in Ewing sarcoma.
+W: A plain skeletal survey is insensitive.
+W: MIBG is taken up by neuroblastoma, not Ewing sarcoma.
+W: Ultrasound cannot survey the skeleton.
+W: Gallium scanning has been replaced by PET.
 
 
 Q: Where should a Ewing sarcoma biopsy preferably be taken?
@@ -949,11 +949,11 @@ Q: Where should a Ewing sarcoma biopsy preferably be taken?
 - From the marrow cavity distant from the mass
 - From the lungs if nodules are present
 - From the regional lymph nodes
-E: The biopsy tract must fit the planned resection, so it should be planned by the musculoskeletal oncology team.
-W: Coring through the cortex risks fracture.
-W: Distant marrow sampling may miss tumour.
-W: Lung biopsy is not the first choice.
-W: Lymph nodes are rarely involved.
+E: Biopsy should sample the soft-tissue component where possible, to avoid weakening the bone and causing a fracture.
+W: Coring through the cortex risks a pathological fracture.
+W: Marrow away from the mass may miss the tumour.
+W: Biopsy of the primary is preferred over lung nodules.
+W: Ewing sarcoma rarely involves lymph nodes.
 
 
 Q: Ewing sarcoma most commonly arises in:
@@ -962,110 +962,110 @@ Q: Ewing sarcoma most commonly arises in:
 - Epiphysis of long bones
 - Hand bones
 - Mandible
-E: Pelvis ~25%, femur ~20%, chest wall ~15%.
-W: Skull is uncommon.
-W: The epiphysis is not typical.
-W: Hand bones are uncommon.
-W: The mandible is uncommon.
+E: Ewing sarcoma arises mostly in the pelvis, the diaphysis of long bones and the chest wall.
+W: The skull is an uncommon site.
+W: Ewing sarcoma is diaphyseal; the epiphysis is typical of chondroblastoma.
+W: Hand bones are uncommon sites.
+W: The mandible is an uncommon site.
 Q: Systemic symptoms in Ewing sarcoma include:
 * Fever, weight loss and raised ESR/CRP
 - Hypercalcaemia only
 - Hypertension
 - Polycythaemia
 - Hypoglycaemia
-E: Systemic symptoms suggest metastatic disease.
-W: Hypercalcaemia is not typical.
-W: Hypertension is not typical.
-W: Polycythaemia is not typical.
-W: Hypoglycaemia is not typical.
+E: Fever, weight loss and raised ESR or CRP are common in Ewing sarcoma, especially with metastases.
+W: Hypercalcaemia is not typical; it occurs in alveolar RMS and some leukaemias.
+W: Hypertension is typical of Wilms tumour and neuroblastoma.
+W: Polycythaemia can occur with Wilms tumour or hepatoblastoma, not Ewing sarcoma.
+W: Hypoglycaemia is not a feature.
 Q: Ewing sarcoma staging requires:
 * CT chest, PET/bone scan, MRI primary and bone marrow evaluation
 - Chest X-ray only
 - CSF cytology
 - Urine VMA
 - AFP
-E: Marrow involvement (by aspiration/biopsy) defines metastases.
-W: CXR alone is inadequate.
-W: CSF is not needed.
-W: VMA is for NB.
-W: AFP is for GCT.
+E: Ewing sarcoma staging needs MRI of the primary, CT of the chest, PET or bone scan, and marrow assessment.
+W: A chest X-ray misses small lung nodules.
+W: CSF cytology is for CNS tumours and leukaemia.
+W: Urine VMA is for neuroblastoma.
+W: AFP is for germ cell tumours and hepatoblastoma.
 Q: Metastatic disease at diagnosis in Ewing sarcoma occurs in:
 * About 25%
 - About 5%
 - About 60%
 - About 90%
 - About 50%
-E: Lungs, bone and marrow are common sites.
-W: 5% underestimates.
-W: 60% overestimates.
-W: 90% overestimates.
-W: 50% overestimates.
+E: About 25% of patients have metastases at diagnosis, mostly in the lungs, bone and marrow.
+W: 5% understates it.
+W: 60% overstates it.
+W: 90% overstates it.
+W: 50% overstates it.
 Q: Which Ewing primary site has the worst prognosis?
 * Pelvis/axial sites
 - Distal extremity
 - Rib only
 - Hand
 - Foot
-E: Axial tumours are larger and harder to resect.
-W: Distal extremity is favourable.
+E: Pelvic and other axial primaries carry the worst prognosis in Ewing sarcoma.
+W: Distal limb primaries are favourable.
 W: Rib tumours are intermediate.
-W: Hand tumours are favourable.
-W: Foot tumours are favourable.
+W: Hand primaries are favourable and easier to resect.
+W: Foot primaries are favourable.
 Q: Large tumour volume (>200 mL) in Ewing sarcoma:
 * Is an adverse factor
 - Is favourable
 - Has no effect
 - Mandates amputation
 - Indicates lymphoma
-E: Size is prognostic.
-W: Large volume is unfavourable.
-W: It has an effect.
-W: Amputation is not mandated.
-W: It does not indicate lymphoma.
+E: A tumour volume over 200 mL is an adverse factor in Ewing sarcoma.
+W: A large tumour does worse, not better.
+W: Volume has a clear prognostic effect.
+W: Local control is by surgery, radiotherapy or both; amputation is not required.
+W: It is a feature of the sarcoma, not of lymphoma.
 Q: Histological response after induction in Ewing sarcoma:
 * Is prognostic (poor response = >10% viable tumour)
 - Is irrelevant
 - Determines RT dose only
 - Predicts lung metastases
 - Is not assessed
-E: Poor responders have worse EFS.
-W: Response is relevant.
-W: It influences more than RT dose.
-W: It does not predict lung metastases.
-W: It is assessed routinely.
+E: Histological response after induction is prognostic in Ewing sarcoma; 10% or more viable tumour is a poor response.
+W: Response is a major prognostic factor.
+W: It guides more than radiotherapy dose, such as intensification in some trials.
+W: It reflects chemosensitivity, not the site of later spread.
+W: It is assessed routinely on the resected specimen.
 Q: Plain radiograph of rib Ewing sarcoma may show:
 * Destructive lesion with large extrapleural soft-tissue mass and pleural effusion
 - Sclerotic sunburst lesion
 - Fluid-fluid levels only
 - Normal appearance always
 - Vertebra plana
-E: Askin tumour of the chest wall.
-W: Sunburst suggests osteosarcoma.
-W: Fluid levels suggest ABC.
+E: Rib Ewing sarcoma often shows a destructive rib lesion with a large extrapleural mass and pleural effusion.
+W: A sclerotic sunburst lesion suggests osteosarcoma.
+W: Fluid–fluid levels suggest an aneurysmal bone cyst.
 W: The radiograph is usually abnormal.
-W: Vertebra plana suggests LCH.
+W: Vertebra plana suggests Langerhans cell histiocytosis.
 Q: Age over 15 years in Ewing sarcoma is:
 * Adverse
 - Favourable
 - Neutral
 - Only relevant in girls
 - Protective
-E: Older age correlates with worse outcome.
-W: Older age is unfavourable.
-W: It is not neutral.
-W: Not sex-specific.
-W: Not protective.
+E: Age over 15 years is an adverse factor in Ewing sarcoma.
+W: Older age does worse, not better.
+W: Age has prognostic weight.
+W: It applies to both sexes.
+W: It is not protective.
 Q: Which test checks for marrow metastases in Ewing sarcoma?
 * Bilateral bone marrow aspirate/biopsy (may be omitted if PET negative per some protocols)
 - CSF cytology
 - Urine VMA
 - Chest X-ray
 - Serum AFP
-E: Marrow involvement confers poor prognosis.
-W: CSF is not used.
-W: VMA is for neuroblastoma.
-W: CXR is for lungs.
-W: AFP is not relevant.
+E: Bilateral marrow aspirates and biopsies check for marrow spread; some protocols omit them when PET is negative.
+W: CSF cytology is not part of Ewing sarcoma staging.
+W: Urine VMA is for neuroblastoma.
+W: A chest X-ray looks at the lungs.
+W: AFP is a marker for germ cell tumours and hepatoblastoma.
 
 @T ewing-tx | Malignant bone tumors | Treatment of Ewing sarcoma | easy | Lanzkowsky ch. 26
 R: Localised: interval-compressed (every 2 weeks, with G-CSF) VDC alternating with IE — superior to 3-weekly; 6 cycles induction → local control (surgery or RT) → consolidation VDC/IE/VC to complete ~14 cycles. AEWS1031 tested adding VTC (vincristine/topotecan/cyclophosphamide). Ewing sarcoma is radiosensitive: definitive RT 45–60 Gy (55.8 Gy for gross disease; 45–50.4 Gy for microscopic residual); surgery preferred when feasible (avoids secondary sarcomas); whole-lung RT 12–21 Gy for pulmonary metastases. Localised 5-y EFS 60–70%; metastatic 10–30% (lung-only better). IE added to VDC did not help metastatic disease. Euro-EWING 99/R2pulm: BuMel HDT benefit for poor responders localised disease (not for lung mets). Relapse: early (<2 y) poor; salvage irinotecan/temozolomide, topotecan/cyclophosphamide, high-dose IE.
@@ -1085,65 +1085,65 @@ Q: The standard chemotherapy for localised Ewing sarcoma in North America is:
 - VAC every 3 weeks only
 - IE alone
 - Carboplatin/etoposide
-E: Interval compression with G-CSF support was superior to 3-weekly cycles.
-W: MAP is osteosarcoma.
-W: 3-weekly VAC alone is inferior.
-W: IE alone is incomplete.
-W: Carboplatin/etoposide is not standard.
+E: North American standard for localised Ewing sarcoma is VDC alternating with IE every 2 weeks (interval compression, AEWS0031).
+W: MAP (methotrexate, doxorubicin, cisplatin) is the osteosarcoma regimen.
+W: VAC alone every 3 weeks was the older Ewing regimen, inferior to adding IE.
+W: IE alone leaves out vincristine, doxorubicin and cyclophosphamide.
+W: Carboplatin and etoposide is not a standard Ewing regimen.
 Q: What is the typical whole-lung radiation dose for pulmonary metastatic Ewing sarcoma?
 * 12–21 Gy (often 15 Gy)
 - 45 Gy
 - 55.8 Gy
 - 6 Gy
 - 30 Gy
-E: Whole-lung irradiation of 12–21 Gy is recommended, though randomised evidence is lacking.
-W: 45 Gy is too high for whole lung.
-W: 55.8 Gy is a primary tumour dose.
-W: 6 Gy is too low.
-W: 30 Gy is too high.
+E: Whole-lung radiotherapy for lung metastases of Ewing sarcoma is about 12–21 Gy, usually 15 Gy (12 Gy in younger children).
+W: 45 Gy would cause severe pneumonitis; it is close to a postoperative dose for a primary.
+W: 55.8 Gy is the definitive dose for an unresected primary tumour.
+W: 6 Gy is too low to control microscopic lung disease.
+W: 30 Gy would exceed whole-lung tolerance.
 Q: Which salvage regimen is commonly used for relapsed Ewing sarcoma?
 * Irinotecan and temozolomide
 - MAP
 - ATRA
 - Imatinib
 - Vincristine and dactinomycin
-E: Irinotecan/temozolomide and topotecan/cyclophosphamide are standard salvage options.
-W: MAP is osteosarcoma.
-W: ATRA is APL.
-W: Imatinib is not effective.
-W: VA is Wilms.
+E: Irinotecan with temozolomide (often with vincristine) is a common salvage regimen for relapsed Ewing sarcoma.
+W: MAP is the frontline osteosarcoma regimen.
+W: ATRA treats acute promyelocytic leukaemia and high-risk neuroblastoma maintenance.
+W: Imatinib has no meaningful activity in Ewing sarcoma.
+W: Vincristine and dactinomycin is the regimen for low-risk Wilms tumour.
 Q: The 5-year EFS for localised Ewing sarcoma is approximately:
 * 60–70%
 - 10–30%
 - 90%
 - 40%
 - 95%
-E: Localised disease 60–70%; metastatic disease 10–30%.
-W: 10–30% underestimates.
-W: 90% overestimates.
-W: 40% underestimates.
-W: 95% overestimates.
+E: Localised Ewing sarcoma has a 5-year EFS of about 60–70%, up to about 73% with interval-compressed chemotherapy.
+W: 10–30% is the EFS of metastatic or relapsed disease.
+W: 90% overstates it.
+W: 40% is closer to the EFS with lung-only metastases.
+W: 95% overstates it.
 Q: For definitive radiotherapy of an unresectable gross Ewing primary, the dose is approximately:
 * 55.8 Gy
 - 21 Gy
 - 36 Gy
 - 70 Gy
 - 12 Gy
-E: Definitive RT ranges 45–60 Gy; gross disease standard 55.8 Gy.
-W: 21 Gy is too low.
-W: 36 Gy is too low for gross disease.
-W: 70 Gy is too high.
-W: 12 Gy is too low.
+E: Definitive radiotherapy for an unresectable Ewing primary is about 55.8 Gy.
+W: 21 Gy is in the range of whole-lung irradiation.
+W: 36 Gy is too low for gross tumour.
+W: 70 Gy exceeds what is used and raises late toxicity.
+W: 12 Gy is a whole-lung dose for young children, not a primary dose.
 Q: Which is a poor prognostic factor at relapse of Ewing sarcoma?
 * Relapse within 2 years of diagnosis
 - Late isolated lung relapse
 - Normal LDH
 - Single site recurrence
 - Younger age
-E: Early relapse, high LDH and combined local plus distant relapse are adverse.
-W: Late isolated lung relapse is favourable.
-W: Normal LDH is favourable.
-W: Single site recurrence is favourable.
+E: Relapse within 2 years of diagnosis is a poor prognostic factor in Ewing sarcoma.
+W: Late relapse confined to the lungs has the best outlook.
+W: A normal LDH is a favourable sign.
+W: Relapse at one site does better than relapse at several sites.
 W: Younger age is favourable.
 
 
@@ -1153,22 +1153,22 @@ Q: Lanzkowsky says BuMel/PBSC added no survival benefit in Ewing sarcoma. Which 
 - BuMel helped only with bone metastases
 - No randomised data exist
 - BuMel helped only patients with marrow metastases
-E: The app flags this difference from Lanzkowsky. Interpretation depends on the patient group.
-W: BuMel was not harmful in all groups.
-W: Benefit was for localised poor responders, not bone metastases.
-W: Randomised data exist (Euro-EWING 99/2012).
-W: Marrow metastasis was not the benefiting group.
+E: In Euro-EWING 99/2012 R2Loc, busulfan–melphalan with stem cell rescue improved EFS and OS for localised poor responders, but not for lung-only metastases (R2pulm). This updates Lanzkowsky's statement.
+W: BuMel was not harmful overall, though toxicity was higher.
+W: Benefit was in localised poor responders, not in bone metastases.
+W: Randomised data exist from Euro-EWING 99 and EE2008.
+W: Marrow metastases were not the group that benefited.
 Q: How do checkpoint inhibitors perform in Ewing sarcoma?
 * No responses were seen in SARC028
 - They produce high response rates
 - They are standard first-line therapy
 - They work only in EWSR1–ERG tumours
 - They are effective only with radiotherapy
-E: Ewing sarcoma has a low mutational burden. PARP inhibitors and other targeted agents remain investigational.
-W: Response rates were negligible.
-W: They are not first line.
-W: No fusion-specific benefit.
-W: RT combination is not established.
+E: In SARC028, pembrolizumab produced no responses in Ewing sarcoma.
+W: Response rates were negligible, not high.
+W: They are not used first line.
+W: No fusion-specific benefit has been shown.
+W: Combination with radiotherapy has not been shown to work.
 
 
 Q: VDC/IE alternation every 2 weeks (AEWS0031) showed:
@@ -1177,10 +1177,10 @@ Q: VDC/IE alternation every 2 weeks (AEWS0031) showed:
 - No difference
 - Higher cardiotoxicity only
 - Increased mortality
-E: Interval compression is COG standard.
-W: EFS improved.
-W: There was a difference.
-W: Cardiotoxicity was not the only change.
+E: In AEWS0031, giving VDC/IE every 2 weeks improved EFS over 3-weekly cycles (about 73% vs 65% at 5 years) without more toxicity.
+W: EFS improved, not worsened.
+W: There was a clear EFS difference.
+W: Toxicity was not increased.
 W: Mortality did not increase.
 Q: Local control of Ewing sarcoma can be:
 * Surgery, RT or both
@@ -1188,66 +1188,66 @@ Q: Local control of Ewing sarcoma can be:
 - Observation
 - HSCT only
 - Immunotherapy only
-E: Surgery is preferred where feasible; RT for unresectable sites or margins.
-W: Chemotherapy alone is inadequate.
-W: Observation is inappropriate.
-W: HSCT is not local control.
-W: Immunotherapy is not local control.
+E: Local control of Ewing sarcoma is by surgery, radiotherapy or both.
+W: Chemotherapy alone leads to a high rate of local relapse.
+W: Observation is never appropriate for a malignant tumour.
+W: Stem cell transplant is consolidation, not local control.
+W: Immunotherapy has no established role.
 Q: Postoperative RT in Ewing sarcoma is indicated for:
 * Positive margins or poor histological response
 - All resected tumours
 - Never
 - Only lung metastases
 - Only pelvic tumours
-E: Doses ~45–50.4 Gy for microscopic residual.
-W: Not all resected tumours need RT.
-W: RT is sometimes needed.
-W: It is for the primary, not only lungs.
-W: Not only pelvic tumours.
+E: Radiotherapy after surgery is given for positive margins or a poor histological response.
+W: Fully resected tumours with good response and clear margins need no radiotherapy.
+W: Radiotherapy is needed in some resected patients.
+W: Lung irradiation is separate from postoperative radiotherapy to the primary site.
+W: The indication applies to any primary site.
 Q: Vincristine/irinotecan/temozolomide in Ewing sarcoma is used for:
 * Relapsed disease
 - Frontline localised
 - Prevention of second cancers
 - Maintenance only
 - Lung RT replacement
-E: Topotecan/cyclophosphamide and high-dose ifosfamide are other options.
-W: It is not frontline.
+E: Vincristine, irinotecan and temozolomide is a salvage regimen for relapsed Ewing sarcoma.
+W: Frontline therapy is VDC/IE.
 W: It does not prevent second cancers.
-W: It is not maintenance.
-W: It does not replace lung RT.
+W: It is not a maintenance regimen.
+W: It does not replace whole-lung irradiation.
 Q: Survival after relapse of Ewing sarcoma is about:
 * 10–20%
 - 80%
 - 50%
 - 0%
 - 95%
-E: Late relapse (>2 years) and lung-only relapse fare better.
-W: 80% overestimates.
-W: 50% overestimates.
-W: Some patients survive.
-W: 95% overestimates.
+E: Only about 10–20% of patients survive after relapse of Ewing sarcoma.
+W: 80% overstates it.
+W: 50% overstates it.
+W: Some patients, mainly those with late lung relapse, survive.
+W: 95% overstates it.
 Q: Ewing sarcoma metastatic to lungs only has 5-year EFS of about:
 * 30–40%
 - 5%
 - 80%
 - 60%
 - 95%
-E: Bone/marrow metastases have <20%.
-W: 5% underestimates.
-W: 80% overestimates.
-W: 60% overestimates.
-W: 95% overestimates.
+E: Ewing sarcoma with lung-only metastases has a 5-year EFS of about 30–40%.
+W: 5% understates it; lung-only disease does better than bone or marrow spread.
+W: 80% overstates it.
+W: 60% is closer to localised disease.
+W: 95% overstates it.
 Q: Ganitumab (IGF-1R antibody) in AEWS1031:
 * Did not improve EFS and increased toxicity
 - Improved survival
 - Replaced chemotherapy
 - Is standard of care
 - Was used only for RMS
-E: Targeting IGF-1R remains investigational.
+E: In AEWS1031, adding ganitumab (an IGF-1R antibody) did not improve EFS and increased toxicity.
 W: Survival did not improve.
-W: It did not replace chemotherapy.
-W: It is not standard.
-W: It was for Ewing sarcoma.
+W: It was added to chemotherapy, not instead of it.
+W: It is not standard of care.
+W: The trial was in metastatic Ewing sarcoma.
 
 @T chondro-gctb | Malignant bone tumors | Chondrosarcoma and giant cell tumour of bone | easy | Lanzkowsky ch. 26
 R: Chondrosarcoma: <10% in children; >90% low grade/slow; arises de novo or from osteochondromas (hereditary multiple exostoses — EXT1/EXT2) or enchondromas (Ollier, Maffucci). IDH1/IDH2 mutations in 40–56%; mesenchymal chondrosarcoma (HEY1-NCOA2) is the commonest in youth, axial, one-third extraosseous, chemo-responsive. X-ray: ring-and-arc calcification. Surgery is standard; radio- and chemoresistant (except mesenchymal/dedifferentiated). Giant cell tumour of bone: young adults after physeal closure, epiphyseal, female predominance; denosumab (RANKL inhibitor) for unresectable disease.
@@ -1263,44 +1263,44 @@ Q: Hereditary multiple exostoses, a precursor of secondary chondrosarcoma, is ca
 - TP53
 - RB1
 - GNAS
-E: Autosomal dominant EXT1/EXT2 mutations cause multiple osteochondromas.
-W: IDH1 is enchondroma/Ollier.
-W: TP53 is Li–Fraumeni.
-W: RB1 is retinoblastoma.
-W: GNAS is fibrous dysplasia.
+E: Hereditary multiple exostoses is caused by EXT1 or EXT2 mutations and can progress to secondary chondrosarcoma.
+W: IDH1 and IDH2 mutations occur in enchondromas, Ollier disease and Maffucci syndrome.
+W: Germline TP53 causes Li–Fraumeni syndrome.
+W: Germline RB1 causes heritable retinoblastoma.
+W: GNAS mutations cause fibrous dysplasia and McCune–Albright syndrome.
 Q: Which chondrosarcoma subtype is most common in children/adolescents and carries HEY1-NCOA2?
 * Mesenchymal chondrosarcoma
 - Conventional central chondrosarcoma
 - Clear cell chondrosarcoma
 - Dedifferentiated chondrosarcoma
 - Periosteal chondrosarcoma
-E: Mesenchymal chondrosarcoma is high grade, often axial, and can respond to chemotherapy.
-W: Conventional chondrosarcoma is adult.
-W: Clear cell chondrosarcoma is rare and epiphyseal.
-W: Dedifferentiated is adult.
-W: Periosteal chondrosarcoma is rare.
+E: Mesenchymal chondrosarcoma is the chondrosarcoma subtype of children and young adults, and carries HEY1–NCOA2.
+W: Conventional central chondrosarcoma is a tumour of older adults.
+W: Clear cell chondrosarcoma is a rare epiphyseal tumour of adults.
+W: Dedifferentiated chondrosarcoma occurs in older adults.
+W: Periosteal chondrosarcoma is a rare surface tumour of adults.
 Q: Mutations in which genes occur in about half of enchondromas and chondrosarcomas?
 * IDH1 and IDH2
 - EXT1 and EXT2
 - KRAS and NRAS
 - BRAF
 - MDM2
-E: IDH1/2 point mutations occur in 40–56%.
-W: EXT1/2 cause osteochondromas.
-W: KRAS/NRAS are not typical.
-W: BRAF is not typical.
-W: MDM2 is parosteal osteosarcoma.
+E: IDH1 and IDH2 mutations occur in about half of enchondromas and central chondrosarcomas.
+W: EXT1 and EXT2 cause osteochondromas and hereditary multiple exostoses.
+W: KRAS and NRAS mutations are not typical of cartilage tumours.
+W: BRAF V600E is typical of LCH, not cartilage tumours.
+W: MDM2 amplification marks parosteal and low-grade central osteosarcoma.
 Q: Unresectable giant cell tumour of bone is treated with which targeted agent?
 * Denosumab (RANKL inhibitor)
 - Imatinib
 - Trastuzumab
 - Bevacizumab
 - Larotrectinib
-E: GCTB osteoclast-like giant cells depend on RANKL signalling.
-W: Imatinib is not used.
-W: Trastuzumab is HER2.
-W: Bevacizumab is VEGF.
-W: Larotrectinib is TRK.
+E: Denosumab, a RANKL inhibitor, is used for unresectable giant cell tumour of bone.
+W: Imatinib targets BCR–ABL1, KIT and PDGFR, as in CML and GIST.
+W: Trastuzumab targets HER2.
+W: Bevacizumab targets VEGF.
+W: Larotrectinib targets NTRK fusions.
 
 Q: What fraction of giant cell tumours of bone present with pathological fracture?
 * 10–35%
@@ -1308,11 +1308,11 @@ Q: What fraction of giant cell tumours of bone present with pathological fractur
 - About 75%
 - 100%
 - About 60%
-E: GCTB is epiphyseal, extending to subchondral bone. It is treated with curettage plus adjuvants, and denosumab is used for unresectable disease.
-W: Under 2% underestimates.
-W: 75% overestimates.
-W: 100% overestimates.
-W: 60% overestimates.
+E: About 10–35% of giant cell tumours of bone present with a pathological fracture.
+W: Under 2% understates it.
+W: 75% overstates it.
+W: Most present with pain and swelling, not fracture.
+W: 60% overstates it.
 
 Q: Ollier disease and Maffucci syndrome predispose to:
 * Chondrosarcoma (multiple enchondromas; Maffucci with haemangiomas)
@@ -1320,98 +1320,98 @@ Q: Ollier disease and Maffucci syndrome predispose to:
 - Ewing sarcoma
 - RMS
 - Lymphoma
-E: IDH1/2 mutations underlie these syndromes.
-W: Osteosarcoma is not the main risk.
-W: Ewing is not linked.
-W: RMS is not linked.
-W: Lymphoma is not linked.
+E: Ollier disease (multiple enchondromas) and Maffucci syndrome (enchondromas with haemangiomas) predispose to chondrosarcoma.
+W: Osteosarcoma is linked to TP53, RB1, Rothmund–Thomson syndrome and radiation.
+W: Ewing sarcoma has no recognised predisposition syndrome.
+W: Rhabdomyosarcoma is linked to Li–Fraumeni, NF1, Costello and DICER1.
+W: Lymphoma is not linked to these syndromes.
 Q: Mesenchymal chondrosarcoma carries which fusion?
 * HEY1–NCOA2
 - EWSR1–FLI1
 - SS18–SSX
 - PAX3–FOXO1
 - ETV6–NTRK3
-E: Occurs in young adults; chemotherapy has some role.
-W: EWSR1–FLI1 is Ewing.
-W: SS18–SSX is synovial sarcoma.
-W: PAX3–FOXO1 is alveolar RMS.
-W: ETV6–NTRK3 is infantile fibrosarcoma.
+E: Mesenchymal chondrosarcoma carries the HEY1–NCOA2 fusion.
+W: EWSR1–FLI1 defines Ewing sarcoma.
+W: SS18–SSX defines synovial sarcoma.
+W: PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+W: ETV6–NTRK3 defines infantile fibrosarcoma.
 Q: Conventional chondrosarcoma is treated primarily with:
 * Wide surgical resection (chemo- and radioresistant)
 - Chemotherapy
 - RT alone
 - Observation
 - HSCT
-E: Grade determines prognosis.
-W: Chemotherapy is ineffective.
-W: RT alone is ineffective.
-W: Observation is inappropriate.
-W: HSCT is not used.
+E: Conventional chondrosarcoma is resistant to chemotherapy and radiotherapy, so wide resection is the main treatment.
+W: Chemotherapy does not work in conventional chondrosarcoma.
+W: Radiotherapy alone does not control it, though protons are used for skull-base tumours.
+W: Observation is inappropriate for a malignant tumour.
+W: Stem cell transplant has no role.
 Q: Giant cell tumour of bone typically occurs in:
 * Epiphysis of long bones in skeletally mature young adults
 - Diaphysis in infants
 - Metaphysis in toddlers
 - Skull in children
 - Spine in infants
-E: Distal femur and proximal tibia are commonest.
-W: Not diaphyseal infant lesions.
-W: Not metaphyseal toddler lesions.
-W: Not skull lesions in children.
-W: Not infant spine lesions.
+E: Giant cell tumour of bone arises in the epiphysis of long bones in skeletally mature young adults.
+W: Diaphyseal lesions in infants are not typical of any GCTB.
+W: GCTB occurs after the growth plate closes, not in toddlers.
+W: Skull lesions in children suggest LCH.
+W: Spinal lesions in infants are not typical of GCTB.
 Q: GCTB is characterised by:
 * H3F3A (H3.3 G34W) mutation
 - IDH1 mutation
 - EWSR1 fusion
 - TP53 loss
 - MDM2 amplification
-E: Neoplastic stromal cells express RANKL, recruiting osteoclast-like giant cells.
-W: IDH1 is chondroid tumours.
-W: EWSR1 is Ewing family.
-W: TP53 is osteosarcoma.
-W: MDM2 is parosteal osteosarcoma.
+E: Giant cell tumour of bone carries an H3F3A (H3.3 G34W) mutation in almost all cases.
+W: IDH1 mutations occur in enchondromas and chondrosarcomas.
+W: EWSR1 fusions occur in Ewing sarcoma and related tumours.
+W: TP53 alteration is typical of osteosarcoma.
+W: MDM2 amplification marks parosteal and low-grade central osteosarcoma.
 Q: Denosumab acts by:
 * Inhibiting RANKL
 - Inhibiting VEGF
 - Blocking EGFR
 - Inhibiting BRAF
 - Targeting CD20
-E: Used for unresectable GCTB; rebound hypercalcaemia can follow discontinuation in children.
-W: VEGF is bevacizumab.
-W: EGFR is cetuximab.
-W: BRAF is vemurafenib.
-W: CD20 is rituximab.
+E: Denosumab is a monoclonal antibody that inhibits RANKL, blocking osteoclast activation.
+W: Bevacizumab inhibits VEGF.
+W: Cetuximab blocks EGFR.
+W: Vemurafenib and dabrafenib inhibit BRAF.
+W: Rituximab targets CD20.
 Q: GCTB can metastasise benignly to:
 * Lungs
 - Brain
 - Bone marrow
 - Lymph nodes
 - Skin
-E: "Benign pulmonary implants" occur in a few percent.
-W: Brain metastases do not occur.
-W: Marrow metastases do not occur.
-W: Nodal metastases do not occur.
-W: Skin metastases do not occur.
+E: Giant cell tumour of bone can send benign metastases to the lungs, in a small minority of cases.
+W: Brain metastases are not a feature.
+W: Marrow metastases are not a feature.
+W: Nodal metastases are not a feature.
+W: Skin metastases are not a feature.
 Q: Aneurysmal bone cyst shows:
 * Fluid-fluid levels on MRI and USP6 rearrangement
 - Sunburst periosteal reaction
 - Onion-skin reaction
 - Central nidus
 - Ground-glass matrix
-E: Telangiectatic osteosarcoma must be excluded.
-W: Sunburst is osteosarcoma.
-W: Onion-skin is Ewing.
-W: A nidus is osteoid osteoma.
-W: Ground-glass is fibrous dysplasia.
+E: Aneurysmal bone cyst shows fluid–fluid levels on MRI and carries a USP6 rearrangement.
+W: A sunburst reaction is typical of osteosarcoma.
+W: An onion-skin reaction is typical of Ewing sarcoma.
+W: A central nidus is typical of osteoid osteoma.
+W: A ground-glass matrix is typical of fibrous dysplasia.
 Q: Osteoid osteoma differs from osteoblastoma in:
 * Small size (<2 cm), night pain relieved by NSAIDs
 - Large size >2 cm
 - Malignant behaviour
 - Spine predominance only
 - Requires chemotherapy
-E: Radiofrequency ablation is curative.
-W: Osteoblastoma is >2 cm.
-W: Neither is malignant.
-W: Osteoblastoma prefers the spine.
+E: Osteoid osteoma is small (under about 2 cm) and causes night pain relieved by NSAIDs.
+W: Osteoblastoma is the larger lesion, over 2 cm.
+W: Both are benign.
+W: Osteoblastoma, not osteoid osteoma, prefers the spine.
 W: Neither needs chemotherapy.
 Q: Langerhans cell histiocytosis of bone shows:
 * Punched-out lytic lesions and vertebra plana
@@ -1419,8 +1419,8 @@ Q: Langerhans cell histiocytosis of bone shows:
 - Sclerotic metaphyseal lesion
 - Onion-skin only
 - Soap-bubble epiphyseal lesion
-E: BRAF V600E mutation in ~50%.
-W: Sunburst is osteosarcoma.
-W: Sclerotic metaphyseal lesions suggest osteosarcoma.
-W: Onion-skin is Ewing.
-W: Soap-bubble is GCTB.
+E: Langerhans cell histiocytosis of bone causes punched-out lytic lesions, and vertebra plana in the spine.
+W: A sunburst periosteal reaction is typical of osteosarcoma.
+W: A sclerotic metaphyseal lesion suggests osteosarcoma.
+W: An onion-skin reaction is typical of Ewing sarcoma.
+W: A soap-bubble epiphyseal lesion suggests giant cell tumour of bone.

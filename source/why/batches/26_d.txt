@@ -1,0 +1,209 @@
+@W 31bf954c45
+E: North American standard for localised Ewing sarcoma is VDC alternating with IE every 2 weeks (interval compression, AEWS0031).
+- MAP (methotrexate, doxorubicin, cisplatin) is the osteosarcoma regimen.
+- VAC alone every 3 weeks was the older Ewing regimen, inferior to adding IE.
+- IE alone leaves out vincristine, doxorubicin and cyclophosphamide.
+- Carboplatin and etoposide is not a standard Ewing regimen.
+
+@W 3b4b8ec8ac
+E: Whole-lung radiotherapy for lung metastases of Ewing sarcoma is about 12–21 Gy, usually 15 Gy (12 Gy in younger children).
+- 45 Gy would cause severe pneumonitis; it is close to a postoperative dose for a primary.
+- 55.8 Gy is the definitive dose for an unresected primary tumour.
+- 6 Gy is too low to control microscopic lung disease.
+- 30 Gy would exceed whole-lung tolerance.
+
+@W b9ca3be4d2
+E: Irinotecan with temozolomide (often with vincristine) is a common salvage regimen for relapsed Ewing sarcoma.
+- MAP is the frontline osteosarcoma regimen.
+- ATRA treats acute promyelocytic leukaemia and high-risk neuroblastoma maintenance.
+- Imatinib has no meaningful activity in Ewing sarcoma.
+- Vincristine and dactinomycin is the regimen for low-risk Wilms tumour.
+
+@W 11b5a2d447
+E: Localised Ewing sarcoma has a 5-year EFS of about 60–70%, up to about 73% with interval-compressed chemotherapy.
+- 10–30% is the EFS of metastatic or relapsed disease.
+- 90% overstates it.
+- 40% is closer to the EFS with lung-only metastases.
+- 95% overstates it.
+
+@W a843166534
+E: Definitive radiotherapy for an unresectable Ewing primary is about 55.8 Gy.
+- 21 Gy is in the range of whole-lung irradiation.
+- 36 Gy is too low for gross tumour.
+- 70 Gy exceeds what is used and raises late toxicity.
+- 12 Gy is a whole-lung dose for young children, not a primary dose.
+
+@W 8111d66a52
+E: Relapse within 2 years of diagnosis is a poor prognostic factor in Ewing sarcoma.
+- Late relapse confined to the lungs has the best outlook.
+- A normal LDH is a favourable sign.
+- Relapse at one site does better than relapse at several sites.
+- Younger age is favourable.
+
+@W 45969d3d31
+E: In Euro-EWING 99/2012 R2Loc, busulfan–melphalan with stem cell rescue improved EFS and OS for localised poor responders, but not for lung-only metastases (R2pulm). This updates Lanzkowsky's statement.
+- BuMel was not harmful overall, though toxicity was higher.
+- Benefit was in localised poor responders, not in bone metastases.
+- Randomised data exist from Euro-EWING 99 and EE2008.
+- Marrow metastases were not the group that benefited.
+
+@W e04f5b8588
+E: In SARC028, pembrolizumab produced no responses in Ewing sarcoma.
+- Response rates were negligible, not high.
+- They are not used first line.
+- No fusion-specific benefit has been shown.
+- Combination with radiotherapy has not been shown to work.
+
+@W fcf1fb0016
+E: In AEWS0031, giving VDC/IE every 2 weeks improved EFS over 3-weekly cycles (about 73% vs 65% at 5 years) without more toxicity.
+- EFS improved, not worsened.
+- There was a clear EFS difference.
+- Toxicity was not increased.
+- Mortality did not increase.
+
+@W 48dfedac48
+E: Local control of Ewing sarcoma is by surgery, radiotherapy or both.
+- Chemotherapy alone leads to a high rate of local relapse.
+- Observation is never appropriate for a malignant tumour.
+- Stem cell transplant is consolidation, not local control.
+- Immunotherapy has no established role.
+
+@W 828cec2bb8
+E: Radiotherapy after surgery is given for positive margins or a poor histological response.
+- Fully resected tumours with good response and clear margins need no radiotherapy.
+- Radiotherapy is needed in some resected patients.
+- Lung irradiation is separate from postoperative radiotherapy to the primary site.
+- The indication applies to any primary site.
+
+@W adff06f9c5
+E: Vincristine, irinotecan and temozolomide is a salvage regimen for relapsed Ewing sarcoma.
+- Frontline therapy is VDC/IE.
+- It does not prevent second cancers.
+- It is not a maintenance regimen.
+- It does not replace whole-lung irradiation.
+
+@W 2e98948d80
+E: Only about 10–20% of patients survive after relapse of Ewing sarcoma.
+- 80% overstates it.
+- 50% overstates it.
+- Some patients, mainly those with late lung relapse, survive.
+- 95% overstates it.
+
+@W 476408a3fd
+E: Ewing sarcoma with lung-only metastases has a 5-year EFS of about 30–40%.
+- 5% understates it; lung-only disease does better than bone or marrow spread.
+- 80% overstates it.
+- 60% is closer to localised disease.
+- 95% overstates it.
+
+@W 994aa6372e
+E: In AEWS1031, adding ganitumab (an IGF-1R antibody) did not improve EFS and increased toxicity.
+- Survival did not improve.
+- It was added to chemotherapy, not instead of it.
+- It is not standard of care.
+- The trial was in metastatic Ewing sarcoma.
+
+@W 10d4febff3
+E: Hereditary multiple exostoses is caused by EXT1 or EXT2 mutations and can progress to secondary chondrosarcoma.
+- IDH1 and IDH2 mutations occur in enchondromas, Ollier disease and Maffucci syndrome.
+- Germline TP53 causes Li–Fraumeni syndrome.
+- Germline RB1 causes heritable retinoblastoma.
+- GNAS mutations cause fibrous dysplasia and McCune–Albright syndrome.
+
+@W b5992a8012
+E: Mesenchymal chondrosarcoma is the chondrosarcoma subtype of children and young adults, and carries HEY1–NCOA2.
+- Conventional central chondrosarcoma is a tumour of older adults.
+- Clear cell chondrosarcoma is a rare epiphyseal tumour of adults.
+- Dedifferentiated chondrosarcoma occurs in older adults.
+- Periosteal chondrosarcoma is a rare surface tumour of adults.
+
+@W f3c02053da
+E: IDH1 and IDH2 mutations occur in about half of enchondromas and central chondrosarcomas.
+- EXT1 and EXT2 cause osteochondromas and hereditary multiple exostoses.
+- KRAS and NRAS mutations are not typical of cartilage tumours.
+- BRAF V600E is typical of LCH, not cartilage tumours.
+- MDM2 amplification marks parosteal and low-grade central osteosarcoma.
+
+@W 7898ec4e7d
+E: Denosumab, a RANKL inhibitor, is used for unresectable giant cell tumour of bone.
+- Imatinib targets BCR–ABL1, KIT and PDGFR, as in CML and GIST.
+- Trastuzumab targets HER2.
+- Bevacizumab targets VEGF.
+- Larotrectinib targets NTRK fusions.
+
+@W 3e81c039c8
+E: About 10–35% of giant cell tumours of bone present with a pathological fracture.
+- Under 2% understates it.
+- 75% overstates it.
+- Most present with pain and swelling, not fracture.
+- 60% overstates it.
+
+@W 98a8e79abd
+E: Ollier disease (multiple enchondromas) and Maffucci syndrome (enchondromas with haemangiomas) predispose to chondrosarcoma.
+- Osteosarcoma is linked to TP53, RB1, Rothmund–Thomson syndrome and radiation.
+- Ewing sarcoma has no recognised predisposition syndrome.
+- Rhabdomyosarcoma is linked to Li–Fraumeni, NF1, Costello and DICER1.
+- Lymphoma is not linked to these syndromes.
+
+@W 1c15563cf0
+E: Mesenchymal chondrosarcoma carries the HEY1–NCOA2 fusion.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- SS18–SSX defines synovial sarcoma.
+- PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+- ETV6–NTRK3 defines infantile fibrosarcoma.
+
+@W 5f3571e26b
+E: Conventional chondrosarcoma is resistant to chemotherapy and radiotherapy, so wide resection is the main treatment.
+- Chemotherapy does not work in conventional chondrosarcoma.
+- Radiotherapy alone does not control it, though protons are used for skull-base tumours.
+- Observation is inappropriate for a malignant tumour.
+- Stem cell transplant has no role.
+
+@W e2ccf94b41
+E: Giant cell tumour of bone arises in the epiphysis of long bones in skeletally mature young adults.
+- Diaphyseal lesions in infants are not typical of any GCTB.
+- GCTB occurs after the growth plate closes, not in toddlers.
+- Skull lesions in children suggest LCH.
+- Spinal lesions in infants are not typical of GCTB.
+
+@W 2cbb49d8fe
+E: Giant cell tumour of bone carries an H3F3A (H3.3 G34W) mutation in almost all cases.
+- IDH1 mutations occur in enchondromas and chondrosarcomas.
+- EWSR1 fusions occur in Ewing sarcoma and related tumours.
+- TP53 alteration is typical of osteosarcoma.
+- MDM2 amplification marks parosteal and low-grade central osteosarcoma.
+
+@W 27f228c00b
+E: Denosumab is a monoclonal antibody that inhibits RANKL, blocking osteoclast activation.
+- Bevacizumab inhibits VEGF.
+- Cetuximab blocks EGFR.
+- Vemurafenib and dabrafenib inhibit BRAF.
+- Rituximab targets CD20.
+
+@W b4171fc879
+E: Giant cell tumour of bone can send benign metastases to the lungs, in a small minority of cases.
+- Brain metastases are not a feature.
+- Marrow metastases are not a feature.
+- Nodal metastases are not a feature.
+- Skin metastases are not a feature.
+
+@W aa3e594321
+E: Aneurysmal bone cyst shows fluid–fluid levels on MRI and carries a USP6 rearrangement.
+- A sunburst reaction is typical of osteosarcoma.
+- An onion-skin reaction is typical of Ewing sarcoma.
+- A central nidus is typical of osteoid osteoma.
+- A ground-glass matrix is typical of fibrous dysplasia.
+
+@W e13e9f594a
+E: Osteoid osteoma is small (under about 2 cm) and causes night pain relieved by NSAIDs.
+- Osteoblastoma is the larger lesion, over 2 cm.
+- Both are benign.
+- Osteoblastoma, not osteoid osteoma, prefers the spine.
+- Neither needs chemotherapy.
+
+@W 3081ec923f
+E: Langerhans cell histiocytosis of bone causes punched-out lytic lesions, and vertebra plana in the spine.
+- A sunburst periosteal reaction is typical of osteosarcoma.
+- A sclerotic metaphyseal lesion suggests osteosarcoma.
+- An onion-skin reaction is typical of Ewing sarcoma.
+- A soap-bubble epiphyseal lesion suggests giant cell tumour of bone.
