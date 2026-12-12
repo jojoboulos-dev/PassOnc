@@ -1,0 +1,76 @@
+@W e7270f8cb5
+E: Childhood chronic-phase CML shows a very high WBC (median about 250 × 10⁹/L) with every stage of granulocyte maturation, myelocyte and neutrophil peaks, basophilia, eosinophilia and under 2% blasts.
+- Pancytopenia with over 20% blasts fits blast phase or acute leukaemia, not chronic phase.
+- Monocytosis over 1,000/μL with a raised HbF is typical of JMML.
+- Lymphocytosis with smudge cells is typical of adult CLL.
+- Leucopenia with ring sideroblasts suggests MDS or sideroblastic anaemia.
+
+@W d22277fb49
+E: Long-term imatinib in children slows growth, by affecting the growth hormone–IGF axis and bone growth, so height is followed closely.
+- Precocious puberty is not linked to imatinib; delayed puberty is a more common concern.
+- Gigantism is caused by growth hormone excess, the opposite of imatinib's effect.
+- Imatinib causes low phosphate and calcium, not hypercalcaemia.
+- Hyperthyroidism is not a typical imatinib effect; thyroid problems are more often seen with sunitinib.
+
+@W 56c5e7583e
+E: T315I is the gatekeeper mutation that blocks most TKIs; ponatinib, and the allosteric inhibitor asciminib, remain active against it.
+- Imatinib is ineffective against T315I; it is the first-line TKI in children.
+- Dasatinib is ineffective against T315I, though it covers many other imatinib-resistant mutations.
+- Nilotinib is ineffective against T315I, though it covers many other imatinib-resistant mutations.
+- Bosutinib is ineffective against T315I; it is used for imatinib intolerance or resistance in adults.
+
+@W 10ad44dc77
+E: CML blast phase is 20% or more blasts in blood or marrow, or extramedullary blast disease; 10–19% blasts suggests accelerated phase.
+- 2% blasts is within chronic phase.
+- 5% blasts is still chronic phase.
+- 10% blasts falls in the accelerated-phase range, not blast phase.
+- 50% is not the threshold; blast phase starts at 20%.
+
+@W 4dbe903ff5
+E: Nilotinib is taken twice daily on an empty stomach, because food raises its absorption and the risk of QT prolongation.
+- Imatinib is taken once daily with food to reduce nausea.
+- Dasatinib is taken once daily, with or without food.
+- Ponatinib is taken once daily.
+- Hydroxyurea is not a TKI; it is used to lower the WBC before the diagnosis is confirmed.
+
+@W 6cf8eeb181
+E: Major molecular response is BCR–ABL1 ≤0.1% on the international scale, the 12-month target; the earlier milestones are ≤10% at 3 months and ≤1% at 6 months.
+- ≤10% is the 3-month target.
+- ≤1% is the 6-month target, not the 3-month one.
+- An undetectable transcript at 1 month is unrealistic and is not a milestone.
+- ≤50% is far above any milestone and would mean treatment failure.
+
+@W 767c50781a
+E: CML usually produces the p210 BCR–ABL1 protein; paediatric Ph+ ALL usually produces p190.
+- p190 is typical of Ph+ ALL.
+- p230 is linked to the rare neutrophilic form of CML.
+- p53 is the TP53 tumour suppressor protein, not a BCR–ABL1 form.
+- p16 is the CDKN2A tumour suppressor protein, deleted in many ALLs.
+
+@W 6b2ccdf643
+E: TKIs are first line in childhood CML; HSCT is kept for TKI failure or intolerance and for accelerated or blast phase.
+- HSCT is not given to everyone at diagnosis; TKIs come first.
+- HSCT is indicated for some children; it is still curative for resistant disease.
+- Sex does not decide transplant.
+- Hydroxyurea is not a step before HSCT; it is used only briefly to lower the WBC at diagnosis.
+
+@W 735924b872
+E: Stopping TKIs in children with CML is still investigational and best done in a clinical trial; adult criteria for treatment-free remission exist, but paediatric data are limited.
+- Stopping after 6 months is not standard; it would risk relapse.
+- Guidelines don't forbid it forever; it is being studied.
+- Stopping at puberty is not mandatory.
+- Stopping once major molecular response is reached is not routine; adults need years of deep response first.
+
+@W 1f063604f5
+E: Lanzkowsky calls TKI discontinuation in children experimental and to be done only in a trial, since adult criteria aren't validated in children and growth effects need study.
+- It is not standard after 2 years of major molecular response; adult protocols need longer and deeper responses.
+- It is not banned in children; it is being studied.
+- It is not required before puberty.
+- It is not mandatory after 1 year of therapy.
+
+@W 0ab25b0b25
+E: Lanzkowsky notes that ponatinib has no established safe paediatric dose and its use in children is anecdotal; imatinib, dasatinib and nilotinib are approved for children.
+- Imatinib has an established paediatric dose and is first line.
+- Dasatinib has an established paediatric dose and approval.
+- Nilotinib has an established paediatric dose and approval.
+- Bosutinib is being studied in children, but it is not the drug Lanzkowsky names.
