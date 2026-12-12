@@ -1,0 +1,279 @@
+@W ebe804ce81
+E: Infantile haemangioma is small or absent at birth and proliferates after birth (GLUT-1 positive); congenital haemangioma is fully grown at birth (GLUT-1 negative).
+- IH is GLUT-1 positive.
+- Congenital haemangiomas finish growing before birth.
+- IH involutes over several years.
+- Congenital haemangiomas are benign.
+
+@W 678c22e642
+E: GLUT-1 is positive in infantile haemangioma at every stage and separates it from congenital haemangiomas and other vascular lesions.
+- CD99 is a marker of Ewing sarcoma.
+- D2-40 (podoplanin) marks lymphatic endothelium and KHE.
+- Desmin marks muscle tumours such as rhabdomyosarcoma.
+- S-100 marks neural crest tumours and melanoma.
+
+@W 31a503fbc0
+E: Venous malformations cause localised intravascular coagulopathy: raised D-dimer with low-normal fibrinogen and near-normal platelets.
+- Severe thrombocytopenia suggests Kasabach–Merritt phenomenon.
+- Ferritin is not a marker of vascular malformations.
+- Calcium is not affected.
+- AFP is a marker of hepatoblastoma and germ cell tumours.
+
+@W 10b1094359
+E: Vascular malformations are present from birth, grow with the child and never involute.
+- Rapid growth then involution describes infantile haemangioma.
+- They do not regress.
+- They are not malignant.
+- They are congenital, though some become obvious later.
+
+@W 78c2b38ae2
+E: RICH (rapidly involuting congenital haemangioma) regresses within about 12–16 months.
+- NICH does not involute.
+- PICH partly involutes.
+- Infantile haemangioma involutes over several years.
+- Tufted angioma is a separate tumour that can cause KMP.
+
+@W d9295b80b0
+E: Lymphatic malformations show macro- or microcysts with no internal blood flow on Doppler.
+- High arterial flow with shunting is an AVM.
+- Slow venous flow with phleboliths is a venous malformation.
+- A solid fast-flow mass suggests a tumour such as IH.
+- A pulsatile aneurysm is a vascular lesion.
+
+@W f80d89bdfa
+E: AVM pain is ischaemic, so compression can worsen necrosis; compression helps venous and lymphatic malformations.
+- Phleboliths form in venous malformations.
+- Infection is not the concern.
+- Compression treats lymphoedema.
+- Compression does not trigger KMP.
+
+@W f4fb0ece12
+E: MRI with and without contrast, with MRA or MRV as needed, defines the extent and flow of most vascular anomalies; ultrasound suits superficial lesions.
+- Plain films show only phleboliths or bone changes.
+- Conventional angiography is invasive and kept for intervention.
+- PET-CT is not used.
+- Bone scans are not used.
+
+@W 9cb4888813
+E: Venous malformations hurt from thrombosis and phleboliths (LMWH may help); AVM pain is ischaemic or pressure-related.
+- The mechanisms are reversed.
+- Lymphatic malformations swell with infection or bleeding but lack phleboliths.
+- Both can be painful.
+- Capillary malformations are painless.
+
+@W 53efacb082
+E: Oral propranolol is first-line systemic therapy for high-risk infantile haemangioma.
+- Sirolimus is used for KHE and complex malformations.
+- Vincristine is used in KHE with KMP.
+- Interferon-α was abandoned because of spastic diplegia.
+- Surgery is kept for selected residual lesions.
+
+@W fdf34da296
+E: Kasabach–Merritt phenomenon occurs with kaposiform haemangioendothelioma and tufted angioma.
+- Infantile haemangioma does not cause KMP.
+- Venous malformations cause localised intravascular coagulopathy.
+- Pyogenic granuloma bleeds easily but causes no coagulopathy.
+- NICH does not cause KMP.
+
+@W 2ddbc9dc7f
+E: KMP is severe thrombocytopenia, low fibrinogen and raised D-dimer, from consumption within the tumour.
+- Neutropenia with high LDH suggests marrow disease.
+- Thrombocytosis with high fibrinogen is an acute-phase response.
+- A prolonged PT alone suggests FVII or early vitamin K deficiency.
+- Low FVIII alone suggests haemophilia A or VWD.
+
+@W 3486aeb6a6
+E: In KMP, transfused platelets are trapped in the tumour and may enlarge it, so they are kept for bleeding or procedures.
+- TRALI is not the concern.
+- Propranolol does not interact with platelets.
+- Hyperkalaemia is a red cell concern.
+- KMP can bleed.
+
+@W 571cff1f29
+E: KHE with KMP is treated with sirolimus or vincristine, usually with steroids, often for 1–2 years.
+- Propranolol is ineffective for KHE.
+- Imatinib is not used.
+- Hydroxyurea is not used.
+- Methotrexate is not used.
+
+@W b204e0b811
+E: KHE expresses the lymphatic markers D2-40 (podoplanin) and PROX1, and is GLUT-1 negative.
+- GLUT-1 marks IH; CD99 marks Ewing sarcoma.
+- Desmin and myogenin mark rhabdomyosarcoma.
+- Synaptophysin and chromogranin mark neuroendocrine tumours.
+- CD117 and DOG1 mark GIST.
+
+@W 4f0eda9637
+E: Epithelioid haemangioendothelioma usually has t(1;3) WWTR1–CAMTA1; a minority has YAP1–TFE3.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+- ETV6–NTRK3 defines infantile fibrosarcoma.
+- SS18–SSX defines synovial sarcoma.
+
+@W d2811543df
+E: Topical timolol, a beta-blocker, treats small thin superficial infantile haemangiomas.
+- Tacrolimus is not standard.
+- Imiquimod is not standard.
+- Hydrocortisone cream is ineffective.
+- Topical sirolimus is used in some malformations, not as first line for IH.
+
+@W 95d54877c4
+E: Epithelioid haemangioendothelioma carries WWTR1–CAMTA1 (most) or YAP1–TFE3.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- ETV6–NTRK3 defines infantile fibrosarcoma.
+- PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+- COL1A1–PDGFB defines dermatofibrosarcoma protuberans.
+
+@W a818119b99
+E: KMP's coagulopathy is thrombocytopenia, low fibrinogen and raised D-dimer, from platelet trapping in KHE or tufted angioma.
+- Thrombocytosis with high fibrinogen is an acute-phase response.
+- An isolated prolonged aPTT is a factor deficiency.
+- Cytopenias without coagulopathy suggest marrow disease.
+- DAT-positive haemolysis is autoimmune haemolytic anaemia.
+
+@W ea8525e324
+E: Infants with five or more cutaneous haemangiomas need liver ultrasound, because they are more likely to have hepatic haemangiomas.
+- Size alone does not trigger liver screening.
+- One or two haemangiomas do not need screening.
+- AFP is normally high in infants.
+- Screening reduces morbidity.
+
+@W 24217ba20f
+E: Diffuse hepatic haemangiomas make type 3 iodothyronine deiodinase, which inactivates thyroid hormone; large levothyroxine doses may be needed.
+- Maternal antibodies cause neonatal Graves or transient hypothyroidism.
+- Propranolol does not block TSH.
+- Iodine is not consumed.
+- Haemangiomas do not metastasise.
+
+@W aa1783d07b
+E: Hepatic congenital haemangioma is solitary, present at birth, GLUT-1 negative and may calcify; medical therapy does not help.
+- Multifocal lesions with many cutaneous IHs suggest hepatic IH.
+- GLUT-1 positivity marks IH.
+- Hypothyroidism occurs with diffuse hepatic IH.
+- Postnatal growth fits IH.
+
+@W bf9f9d629a
+E: Hepatic haemangioma is the commonest liver tumour in infancy; hepatoblastoma is the commonest malignant one.
+- Hepatoblastoma is the commonest malignant liver tumour, mostly under 3 years.
+- Hepatocellular carcinoma occurs in older children.
+- Mesenchymal hamartoma is the second commonest benign tumour.
+- Angiosarcoma is rare.
+
+@W b6e5188685
+E: In PHACE, the cardiac defect is chiefly coarctation or another aortic arch anomaly.
+- Tetralogy of Fallot is linked to 22q11 deletion.
+- Ebstein anomaly is linked to maternal lithium.
+- HCM is linked to Noonan syndrome and infants of diabetic mothers.
+- An isolated ASD is not typical.
+
+@W bf18a351c0
+E: In PHACE, cerebral arterial stenoses mean propranolol-induced hypotension could cause stroke, so lower doses and slower titration are used.
+- Propranolol does not worsen coarctation directly.
+- It does not cause malformations.
+- It works in segmental haemangiomas.
+- It does not cause retinal detachment.
+
+@W 86fd1b1bb3
+E: LUMBAR syndrome needs screening for tethered cord and spinal dysraphism: ultrasound under 3 months, MRI after.
+- Atlantoaxial instability is screened in Down syndrome.
+- Scoliosis alone is not the target.
+- Syringomyelia is not the main screen.
+- Vertebral haemangioma is a different lesion.
+
+@W 5bf2da0a2d
+E: Hepatic angiosarcoma has developed in toddlers previously diagnosed with hepatic IH, so follow-up continues until complete resolution.
+- Hepatoblastoma is not the reported tumour.
+- FNH is benign.
+- Wilms tumour is a renal tumour.
+- Neuroblastoma is not reported.
+
+@W 13d16cc611
+E: The PIK3CA-related overgrowth spectrum (PROS), including Klippel–Trenaunay and CLOVES, is caused by somatic PIK3CA mutations.
+- RASA1 causes CM-AVM and Parkes Weber.
+- GNAQ causes Sturge–Weber syndrome.
+- Germline PTEN causes PTEN hamartoma tumour syndrome.
+- AKT1 causes Proteus syndrome.
+
+@W 4cdb2f33b0
+E: Sirolimus, an mTOR inhibitor, is the main medical therapy for complicated slow-flow and lymphatic malformations.
+- Propranolol treats infantile haemangioma.
+- Bevacizumab is used for bleeding in HHT.
+- Imatinib is not used.
+- Thalidomide is used for HHT bleeding.
+
+@W 5c786333e1
+E: CLOVES and hemihypertrophy-type PROS disorders need Wilms tumour ultrasound until about age 7.
+- Sturge–Weber needs eye and neurological screening.
+- Blue rubber bleb naevus syndrome needs GI bleeding monitoring.
+- Gorham–Stout disease needs bone imaging.
+- Parkes Weber needs cardiac assessment.
+
+@W 34b3b95846
+E: Sturge–Weber syndrome is caused by somatic GNAQ mutation, giving a facial capillary malformation with leptomeningeal and eye involvement.
+- IDH1 and IDH2 cause Maffucci and Ollier.
+- AKT1 causes Proteus syndrome.
+- TEK causes venous malformations and blue rubber bleb naevus syndrome.
+- ENG causes HHT type 1.
+
+@W d500d3e428
+E: Parkes Weber is a fast-flow limb overgrowth with AV fistulas (RASA1); Klippel–Trenaunay is slow-flow (PIK3CA).
+- Parkes Weber is not lymphatic-only.
+- Klippel–Trenaunay is slow-flow and rarely causes heart failure.
+- Parkes Weber affects limbs.
+- They differ in flow and gene.
+
+@W 39c04ce926
+E: Maffucci syndrome combines enchondromas with spindle-cell haemangiomas or venous malformations (IDH1/IDH2) and carries a chondrosarcoma risk.
+- Proteus syndrome has cerebriform connective tissue naevi.
+- Ollier disease has enchondromas without vascular lesions.
+- CLOVES is a PIK3CA overgrowth syndrome.
+- Gorham–Stout disease causes bone loss.
+
+@W 05e9c0c77e
+E: Blue rubber bleb naevus syndrome (TEK) causes venous malformations in skin and gut, with chronic GI bleeding and iron deficiency.
+- High-output heart failure comes from AVMs or diffuse hepatic IH.
+- Seizures are a feature of Sturge–Weber syndrome.
+- Wilms tumour risk is a feature of CLOVES.
+- Chylothorax comes from lymphatic anomalies.
+
+@W 4a9e0638af
+E: Gorham–Stout disease is progressive osteolysis with cortical loss, the "vanishing bone disease".
+- GLA has lytic lesions in the medullary bone that spare the cortex.
+- Kaposiform lymphangiomatosis causes consumptive coagulopathy.
+- CCLA causes chylous leaks.
+- Klippel–Trenaunay syndrome is a limb malformation.
+
+@W daa48467d6
+E: Kaposiform lymphangiomatosis is aggressive, with soft-tissue masses, effusions and consumptive coagulopathy.
+- Gorham–Stout disease causes progressive bone loss.
+- CCLA causes chylous leaks.
+- Simple lymphatic malformations do not cause coagulopathy.
+- Lymphoedema praecox is limb swelling without coagulopathy.
+
+@W af53eb9e12
+E: Rib biopsy in complex lymphatic anomaly can cause persistent lymph leak and chylothorax, so diagnosis is usually clinical and radiological.
+- Ribs are often involved.
+- It does not cause KMP.
+- These lesions are not malignant.
+- Histology is informative but risky to obtain.
+
+@W 7511e72164
+E: A bubble contrast echo screens for pulmonary AVMs in HHT; a positive result is followed by CT angiography.
+- Spirometry is insensitive.
+- A chest X-ray misses small AVMs.
+- A V/Q scan is not the screen.
+- Bronchoscopy does not detect AVMs.
+
+@W 53a1334d8a
+E: A cerebriform connective tissue naevus on the sole is pathognomonic of Proteus syndrome (AKT1 mosaicism).
+- A port-wine stain on the forehead suggests Sturge–Weber syndrome.
+- A sandal gap is a feature of Down syndrome.
+- Penile freckling is a feature of PTEN hamartoma tumour syndrome.
+- Café-au-lait macules suggest NF1.
+
+@W 9f6d3fabdd
+E: HHT causes AVMs of the nasal mucosa, lungs, liver and brain, with epistaxis and paradoxical emboli.
+- Skin telangiectasias occur, but not alone.
+- Bone and muscle are not typical sites.
+- Kidneys and adrenals are not typical sites.
+- Spleen and pancreas are not typical sites.

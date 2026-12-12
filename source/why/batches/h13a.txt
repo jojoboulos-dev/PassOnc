@@ -1,0 +1,286 @@
+@W 2b31c0d164
+E: Factors II, VII, IX and X, and proteins C and S, need vitamin K–dependent gamma-carboxylation to bind calcium and phospholipid.
+- V, VIII, XI and XIII are not vitamin K–dependent; V and VIII are cofactors.
+- Fibrinogen, V, VIII and XII are not vitamin K–dependent.
+- VII and IX are vitamin K–dependent, but VIII and XI are not.
+- VII is only one of four vitamin K–dependent factors; it falls first because its half-life is shortest.
+
+@W b6779156eb
+E: FVIII is also made by endothelial cells (sinusoidal and others), so it stays normal or high in liver disease.
+- FIX is made in the liver and falls in liver disease.
+- FVII is made in the liver and falls first in liver disease.
+- Fibrinogen is made in the liver; it falls late in liver failure.
+- Prothrombin is made in the liver and is vitamin K–dependent.
+
+@W c50fc3ecda
+E: In propagation, the tenase complex (FIXa with FVIIIa) on activated platelets makes the burst of FXa.
+- TF–FVIIa starts initiation, making small amounts of FXa and FIXa.
+- Prothrombinase (FXa–FVa) converts prothrombin to thrombin.
+- Thrombin–thrombomodulin activates protein C, an anticoagulant pathway.
+- FXIIa with prekallikrein starts contact activation, not needed for haemostasis.
+
+@W 58ad3dd666
+E: FXIII cross-links fibrin after the clot forms, so PT and aPTT are normal; FXIII deficiency needs a specific assay and causes umbilical stump and intracranial bleeding.
+- FVIII deficiency prolongs the aPTT.
+- FVII deficiency prolongs the PT alone.
+- FX deficiency prolongs both PT and aPTT.
+- Fibrinogen deficiency prolongs PT, aPTT and thrombin time.
+
+@W 3837422c9e
+E: When a prolonged aPTT corrects on 1:1 mixing, normal plasma has supplied a missing factor, so it is a deficiency.
+- A lupus anticoagulant does not correct on mixing.
+- A specific factor inhibitor fails to correct, often more after incubation.
+- Heparin does not correct on mixing and also prolongs the thrombin time.
+- Platelet dysfunction does not affect the aPTT.
+
+@W 3f3a41b958
+E: Reptilase time uses a snake venom enzyme that heparin does not inhibit, so a prolonged result points to fibrinogen problems such as dysfibrinogenaemia.
+- Thrombin time is prolonged by heparin.
+- aPTT is prolonged by heparin.
+- Anti-Xa level measures heparin effect.
+- ACT is a bedside heparin monitor.
+
+@W b296273946
+E: Newborn FVIII and VWF are normal or higher than adult levels, with large VWF multimers; vitamin K–dependent factors, AT, protein C and protein S are low.
+- 10% is lower than real newborn FVIII levels.
+- 50% fits vitamin K–dependent factors in term newborns, not FVIII.
+- FVIII and VWF are present, so haemophilia A can be diagnosed at birth.
+- FVIII and VWF are among the higher factors at birth.
+
+@W cc5af6cba0
+E: Menses over 7 days, soaking a pad within an hour or clots over about 1 inch suggest heavy menstrual bleeding and a possible bleeding disorder.
+- A 28-day cycle is normal.
+- Mild day-1 cramps are normal.
+- 4 days of bleeding is normal.
+- Premenstrual spotting is not a bleeding red flag.
+
+@W 20ad2e503b
+E: PFA-100 closure time screens for platelet function defects and VWD, but a normal result does not exclude mild disease.
+- FVIII deficiency prolongs the aPTT, not closure time.
+- FXIII deficiency needs a specific assay.
+- Vitamin K deficiency prolongs the PT.
+- Heparin is detected by aPTT and anti-Xa.
+
+@W 29084d482d
+E: The Beighton score (5 or more out of 9) detects joint hypermobility, as in EDS, which can add to bruising and bleeding.
+- Haemophilic arthropathy is graded by clinical and imaging scores such as HJHS.
+- DIC is scored with the ISTH DIC score.
+- Inhibitor risk depends on F8 mutation, family history and early exposure.
+- Heavy menstrual bleeding is graded with the PBAC chart.
+
+@W 7b8a9e917d
+E: Classic VKDB appears on days 2–7, as vitamin K–dependent factors reach their nadir.
+- The first 24 hours is early VKDB, linked to maternal drugs.
+- 6 months falls in late VKDB.
+- 1 year is beyond VKDB.
+- Classic VKDB occurs in term babies too.
+
+@W 3b7967e490
+E: Early VKDB in the first 24 hours follows maternal drugs that cross the placenta and block vitamin K: anticonvulsants, warfarin and some anti-tuberculosis drugs.
+- Paracetamol is not linked.
+- Penicillin is not linked.
+- Insulin is not linked.
+- Iron is not linked.
+
+@W 69baeb2af3
+E: Late VKDB occurs from 2 weeks to 6 months, often with ICH, in breastfed infants without prophylaxis or with cholestasis or malabsorption.
+- The first hour is far too early.
+- Umbilical oozing is typical of classic VKDB.
+- VKDB is acquired, not haemophilia.
+- Formula contains vitamin K, so it occurs mainly in breastfed infants.
+
+@W 079b3126fc
+E: FVIII is made outside the liver and is an acute-phase reactant, so it stays normal or high in liver disease but falls in DIC.
+- FVII falls in both.
+- FIX falls in both.
+- FX falls in both.
+- Prothrombin falls in both.
+
+@W 852f964c1a
+E: Breast milk has little vitamin K (about 1.5 µg/L versus about 6 µg/L in cow's milk), and the breastfed infant's gut flora makes little.
+- Breast milk contains no vitamin K antagonist.
+- Breast milk does not cause cholestasis.
+- Iron is not related.
+- Breast milk contains fat.
+
+@W 6f5bbd92c9
+E: DIC consumes platelets and factors and activates fibrinolysis: low platelets and fibrinogen, prolonged PT and aPTT, high D-dimer and schistocytes.
+- Normal platelets with an isolated prolonged PT suggest early vitamin K deficiency or FVII deficiency.
+- High fibrinogen with thrombocytosis is an acute-phase response.
+- An isolated aPTT that corrects on mixing is a factor deficiency.
+- Normal PT and aPTT with low FXIII is FXIII deficiency.
+
+@W f43ac964d7
+E: Treating the cause, such as sepsis, comes first in DIC; blood products support haemostasis and heparin is kept for thrombotic forms.
+- Heparin is for DIC with thrombosis, as in purpura fulminans.
+- The usual platelet target is about 50,000/µL with bleeding.
+- Tranexamic acid can worsen thrombosis in DIC.
+- Vitamin K corrects deficiency but not consumption.
+
+@W a856e91afa
+E: FVII has the shortest half-life of the vitamin K–dependent factors, so vitamin K deficiency prolongs the PT first.
+- Thrombin time measures fibrinogen conversion and stays normal.
+- Bleeding time reflects platelets and vessels.
+- The platelet count is unaffected.
+- Fibrinogen is not vitamin K–dependent.
+
+@W ff4602e2d0
+E: Haemophilia A affects about 1 in 5000 males; haemophilia B about 1 in 30,000.
+- 1 in 500 is far too common.
+- 1 in 30,000 is the figure for haemophilia B.
+- 1 in a million is far too rare.
+- 1 in 100 is far too common.
+
+@W 25f32432b5
+E: The F8 intron 22 inversion causes about 45% of severe haemophilia A.
+- Promoter deletions are rare.
+- F9 mutations cause haemophilia B.
+- The intron 1 inversion is in F8, not F9, and causes about 5% of severe haemophilia A.
+- Large F8 deletions are a minority and carry a high inhibitor risk.
+
+@W 550a434a57
+E: Severe haemophilia is a factor level under 1%; moderate is 1–5% and mild 5–40%.
+- Under 5% includes moderate disease.
+- Under 10% includes mild disease.
+- Under 40% includes all haemophilia.
+- 50% is within normal range.
+
+@W 02a0e0559d
+E: The first joint bleed in severe haemophilia comes at a median of about 10 months, as infants start to crawl and cruise.
+- At birth, bleeds are usually intracranial or from circumcision or heel pricks.
+- About 3 years is later than typical.
+- About 6 years is later than typical.
+- Puberty is much later than typical.
+
+@W f18a987da5
+E: For a known haemophilia carrier, vacuum extraction, forceps and fetal scalp electrodes are avoided to prevent intracranial and scalp bleeding.
+- Vaginal delivery is acceptable if uncomplicated.
+- Epidural is allowed if the mother's factor level is adequate.
+- Cord blood is collected to test the baby's factor level.
+- Delivery in a tertiary centre is recommended.
+
+@W ac9dd0114d
+E: DDAVP is avoided under 2 years because water retention can cause hyponatraemic seizures.
+- DDAVP works in mild haemophilia A and type 1 VWD.
+- Thrombosis is not the main concern in infants.
+- DDAVP does not worsen jaundice.
+- DDAVP does not cause inhibitors.
+
+@W 3e22276083
+E: About 30% of haemophilia arises from new mutations, so no family history does not exclude it.
+- 1% underestimates new mutations.
+- 5% underestimates new mutations.
+- 70% overestimates new mutations.
+- Most cases have a family history.
+
+@W 3a51ae3945
+E: FIX is physiologically low at birth, so a mildly low level is repeated later in infancy before diagnosing mild haemophilia B.
+- FIX is low at birth.
+- FIX can be measured at birth; severe deficiency is diagnosable then.
+- FIX rises over months, unrelated to weaning.
+- FIX levels depend on age.
+
+@W eb50c7bc8d
+E: In haemophilia, factor replacement for suspected ICH is given immediately, before imaging.
+- Waiting for imaging delays treatment of a bleed that can be fatal.
+- Observation alone is unsafe.
+- DDAVP cannot raise FVIII enough in severe haemophilia.
+- Aspirin impairs platelet function and is avoided.
+
+@W 781814f793
+E: Iliopsoas bleeds compress the femoral nerve and can hide large volumes of blood; they present with hip flexion and groin pain.
+- Deltoid bleeds do not affect the femoral nerve.
+- Biceps bleeds can compress forearm nerves.
+- Calf bleeds can cause compartment syndrome.
+- Tongue and neck bleeds threaten the airway.
+
+@W 5315b8cd6b
+E: Emicizumab is a bispecific antibody bridging FIXa and FX, mimicking FVIIIa; it works whether or not FVIII inhibitors are present.
+- Fc-fusion FVIII is an extended half-life factor.
+- Anti-TFPI antibodies include concizumab and marstacimab.
+- An antithrombin siRNA is fitusiran.
+- rFVIIa is a bypassing agent.
+
+@W 4a56530a19
+E: Emicizumab is given subcutaneously weekly to monthly, avoiding venous access; acute bleeds still need other treatment.
+- It is prophylaxis, not a cure.
+- It is not used to treat acute bleeds.
+- It replaces FVIIIa, so it does not work in haemophilia B.
+- It interacts with aPCC and affects aPTT-based assays.
+
+@W e61a25c0be
+E: High cumulative doses of aPCC with emicizumab caused TMA and thrombosis, so breakthrough bleeds in inhibitor patients are treated with rFVIIa.
+- rFVIIa is the preferred bypassing agent with emicizumab.
+- Tranexamic acid alone was not linked.
+- FVIII with emicizumab was not linked.
+- DDAVP was not linked.
+
+@W 226b006d03
+E: Prophylaxis keeps trough levels above 1%, turning severe haemophilia into a moderate phenotype and preventing joint damage.
+- Troughs above 50% are not needed.
+- Troughs above 100% are not needed.
+- 0.1% is still severe.
+- A trough target guides dosing.
+
+@W e5de747cab
+E: IV DDAVP for mild haemophilia A is 0.3 µg/kg in saline over 15–20 minutes, raising FVIII 2–5-fold within 30–60 minutes.
+- 3 µg/kg is ten times the dose.
+- 0.03 µg/kg is a tenth of the dose.
+- 30 µg/kg is a hundred times the dose.
+- 1 mg/kg is a gross overdose.
+
+@W fdb75e6c32
+E: The concentrated 1.5 mg/mL intranasal DDAVP spray is used for bleeding disorders, unlike the dilute spray for diabetes insipidus.
+- The dilute 0.01% spray is for diabetes insipidus.
+- Oral DDAVP is used for enuresis and diabetes insipidus.
+- DDAVP is not given as eye drops.
+- DDAVP is not nebulised.
+
+@W a1b29eae5f
+E: A DDAVP trial documents the patient's FVIII or VWF rise, because responses vary.
+- Anaphylaxis is rare.
+- Renal function is not what the trial tests.
+- Inhibitors are detected by the Bethesda assay.
+- Bleeding time is not the outcome measured.
+
+@W 4c04ed61c4
+E: Repeated DDAVP at short intervals causes tachyphylaxis, as endothelial VWF and FVIII stores are depleted.
+- The response falls with repeated doses.
+- DDAVP does not cause inhibitors.
+- DDAVP does not raise platelet counts.
+- DDAVP causes hyponatraemia, not hypernatraemia.
+
+@W e8b153ae8b
+E: Antifibrinolytics are avoided in upper urinary tract bleeding because clots can obstruct the ureters.
+- Tranexamic acid is excreted and active in urine.
+- They do not cause haemolysis.
+- They do not raise blood pressure.
+- They do not affect platelets.
+
+@W c859b81f88
+E: Extended half-life FIX products allow prophylaxis every 7–10 days or longer; EHL FVIII every 3–5 days.
+- 12-hourly dosing fits standard products around surgery.
+- Daily dosing is not needed.
+- Every 3 months is too long for factor products.
+- Yearly is too long.
+
+@W c822e5f2e5
+E: Inhibitors develop in about 30% of severe haemophilia A, compared with 3–5% in haemophilia B.
+- 1% underestimates it.
+- 5% fits haemophilia B.
+- 60% overestimates it.
+- 90% overestimates it.
+
+@W 771ce27fb7
+E: FVIII inhibitors are measured by the Bethesda assay; 1 Bethesda unit neutralises 50% of FVIII activity.
+- A mixing study shows an inhibitor is present but does not measure it.
+- Anti-Xa assays measure heparin and Xa inhibitors.
+- VWF ELISA measures VWF antigen.
+- PFA-100 screens for platelet function and VWD.
+
+@W 66d5c67d19
+E: A high-responder inhibitor is 5 BU or more, with an anamnestic rise on re-exposure; it needs bypassing agents or emicizumab.
+- Under 1 BU is a low titre.
+- A transient inhibitor disappears without treatment.
+- Under 5 BU without anamnesis is a low responder, often treated with high-dose FVIII.
+- FIX inhibitors occur in haemophilia B; high response is defined by titre and anamnesis, not by which factor.

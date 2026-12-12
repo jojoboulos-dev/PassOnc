@@ -1,0 +1,265 @@
+@W 02e141c563
+E: Platelets are stored at 20–24°C with agitation for 5–7 days, which is why they carry the highest bacterial contamination risk.
+- 4°C for up to 42 days is red cell storage.
+- −18°C or colder for 12 months is frozen plasma storage.
+- 37°C is body temperature, not storage.
+- Cold-stored platelets exist for bleeding trauma patients, but the standard is room temperature.
+
+@W 45fa9ece0e
+E: The usual paediatric red cell dose is 10–15 mL/kg, raising Hb by about 2–3 g/dL.
+- 1–2 mL/kg raises Hb very little.
+- 30–40 mL/kg risks overload outside massive bleeding.
+- 50 mL/kg is near exchange-transfusion volume.
+- Paediatric doses are weight-based.
+
+@W 559e00e869
+E: Lanzkowsky lists platelet thresholds of under 10 × 10⁹/L for prophylaxis, under 25 for minor procedures such as LP, and under 50 for bleeding or major surgery.
+- 100 is the target for neurosurgery or ICH.
+- 5 is below even the prophylactic threshold.
+- 150 is the lower limit of normal.
+- Platelets are given before procedures when the count is low.
+
+@W 8b63fa9c9b
+E: Group AB recipients have no anti-A or anti-B, so they may receive only AB plasma; AB plasma is the universal plasma donor.
+- Group O plasma contains anti-A and anti-B.
+- Plasma must be ABO-compatible.
+- Group A plasma contains anti-B.
+- Group B plasma contains anti-A.
+
+@W c0ffc2398c
+E: Cryoprecipitate concentrates fibrinogen; 1–2 units per 10 kg raise it about 60–100 mg/dL in small volume.
+- FFP contains fibrinogen but in large volume.
+- Platelets carry little fibrinogen.
+- PCC contains factors II, VII, IX and X.
+- Albumin contains no clotting factors.
+
+@W 5c8178188e
+E: Severe chronic anaemia is compensated by high cardiac output, so red cells are given slowly in small aliquots (about 5 mL/kg) with monitoring for overload.
+- A rapid 20 mL/kg risks circulatory overload and heart failure.
+- Exchange transfusion is not needed.
+- Withholding transfusion at Hb 4 is unsafe.
+- 40 mL/kg of whole blood would cause overload.
+
+@W b65e81c031
+E: Platelet refractoriness is a 1-hour CCI under 7500 on two consecutive transfusions, or a percentage platelet recovery under 30%.
+- The CCI is not measured against 100,000.
+- A post-transfusion count alone does not correct for dose and body size.
+- A gradual fall reflects consumption or production failure.
+- A CCI over 20,000 is an adequate response.
+
+@W 73981f6c0d
+E: Non-immune causes such as sepsis, fever, splenomegaly, DIC and drugs are the commonest cause of platelet refractoriness; HLA or HPA antibodies are less common.
+- HLA alloimmunisation causes a minority of cases and needs HLA-matched platelets.
+- ABO incompatibility lowers increments only modestly.
+- Irradiation does not reduce platelet survival.
+- Room-temperature storage is standard.
+
+@W d022ffa502
+E: PCC contains factors II, VII, IX and X and reverses warfarin rapidly in small volume, with vitamin K; plasma is the fallback.
+- Cryoprecipitate contains fibrinogen, FVIII, VWF and FXIII.
+- Platelets do not replace vitamin K–dependent factors.
+- FVIII is not vitamin K–dependent.
+- Albumin contains no clotting factors.
+
+@W b9a86900e2
+E: Granulocytes must be irradiated and given within 24 hours of collection; they contain many red cells, so they need crossmatching.
+- They cannot be leukoreduced, since the white cells are the product.
+- They survive only hours, not weeks.
+- Trials have not shown a survival benefit.
+- Their red cell content needs ABO crossmatching.
+
+@W 8a476b38ea
+E: Granulocytes cannot be leukoreduced, so CMV-seronegative donors are used for at-risk recipients.
+- Irradiation does not activate CMV.
+- CMV-positive donors can receive G-CSF.
+- Febrile reactions are not the reason.
+- TRALI risk is unrelated to donor CMV status.
+
+@W 373ade2dbc
+E: Directed donations are not safer than volunteer units and are slow to provide, since testing and ABO confirmation take time.
+- First-time directed donors may have higher infection marker rates.
+- They do not prevent alloimmunisation.
+- Relatives' blood carries a TA-GVHD risk from shared HLA.
+- They are slower to provide.
+
+@W 5d2781dffd
+E: Irradiation stops donor lymphocytes dividing and prevents TA-GVHD; leukoreduction leaves enough T cells to cause it.
+- Leukoreduction lowers febrile reactions, HLA alloimmunisation and CMV transmission.
+- Washing removes plasma proteins.
+- Volume reduction removes plasma to limit volume.
+- CMV-negative selection prevents CMV transmission.
+
+@W 036423aaff
+E: Hodgkin lymphoma needs irradiated products, as do purine analogue therapy, HSCT and severe T-cell immunodeficiency.
+- Iron deficiency anaemia does not need irradiation.
+- ITP does not need irradiation.
+- Hereditary spherocytosis does not need irradiation.
+- Heavy menstrual bleeding does not need irradiation.
+
+@W d57d7091ad
+E: Irradiation speeds potassium leak from stored red cells, so neonatal units are irradiated shortly before issue to avoid hyperkalaemia.
+- The effect of irradiation does not decay.
+- Oxygen-carrying capacity is not lost.
+- Irradiation does not activate complement.
+- 2,3-DPG falls with storage, not specifically with irradiation.
+
+@W 7a9eaa59db
+E: Leukoreduction lowers febrile reactions, HLA alloimmunisation and CMV transmission; leukoreduced units are considered CMV-safe.
+- TA-GVHD needs irradiation.
+- TRALI comes from donor antibodies in plasma.
+- IgA removal needs washing.
+- Prions are not removed by filtration.
+
+@W 9df0a5525f
+E: Washed red cells remove plasma proteins and are used for IgA deficiency with anti-IgA and anaphylaxis; their shelf life falls to 24 hours.
+- TA-GVHD needs irradiation.
+- Hodgkin lymphoma needs irradiation.
+- Sickle cell disease needs extended antigen matching.
+- Iron overload needs chelation.
+
+@W 0190e449db
+E: Directed donations from relatives are not safer and carry a higher TA-GVHD risk from shared HLA, so they must be irradiated.
+- They do not always carry HIV.
+- They can be ABO typed.
+- Cost is not the issue.
+- They undergo full infectious testing.
+
+@W f44468543e
+E: Psoralen–UV pathogen inactivation damages nucleic acids, so it does not affect prions.
+- Most bacteria are inactivated.
+- HIV is inactivated.
+- Babesia is inactivated.
+- CMV is inactivated.
+
+@W b228480fa1
+E: Massive transfusion in children is more than 40 mL/kg of blood products in 24 hours; balanced ratios prevent dilutional coagulopathy.
+- 5 mL/kg is a small transfusion.
+- One unit is not massive.
+- A month is the wrong timeframe.
+- Two platelet units is not massive.
+
+@W 1bff51b0fc
+E: ABO incompatibility from a clerical or identification error is the commonest cause of acute haemolytic reactions; IgM anti-A or anti-B fix complement and lyse cells intravascularly.
+- Kidd antibodies cause delayed haemolytic reactions.
+- HLA antibodies cause febrile reactions and platelet refractoriness.
+- Bacterial contamination causes septic reactions.
+- Irradiation does not cause haemolysis.
+
+@W ea29a09b7a
+E: Delayed haemolytic reactions come 24 hours to about 10 days after transfusion, from anamnestic IgG responses to minor antigens such as Kidd.
+- Minutes is an acute reaction.
+- They come within days, not months.
+- The first 15 mL is when acute reactions show.
+- They do occur after red cells.
+
+@W 3cd477a38d
+E: In sickle cell disease, delayed haemolytic reactions mimic a pain crisis and can cause hyperhaemolysis with Hb below the pre-transfusion level.
+- They do not cause polycythaemia.
+- They do not stop sickling.
+- They cause more than fever.
+- Hyperkalaemia is not the concern.
+
+@W ba2ef9c32b
+E: Hypertension, raised BNP and improvement with diuretics favour TACO; TRALI brings hypotension and no response to diuresis.
+- Hypotension without response to diuretics favours TRALI.
+- Donor anti-HLA antibodies favour TRALI.
+- A normal BNP favours TRALI.
+- Neutropenia does not discriminate; transient leukopenia can occur in TRALI.
+
+@W 0892df038b
+E: In TRALI, donor anti-HLA or anti-HNA antibodies injure the recipient's pulmonary endothelium within 6 hours of transfusion.
+- Recipient IgE causes allergic reactions.
+- Volume overload is TACO.
+- ABO incompatibility causes haemolysis.
+- Bacterial endotoxin causes septic reactions.
+
+@W 21ce02e537
+E: Platelets cause most septic transfusion reactions because room-temperature storage lets bacteria grow.
+- Red cells are refrigerated; Yersinia is the classic contaminant.
+- Cryoprecipitate is frozen.
+- Plasma is frozen.
+- Albumin is heat-treated.
+
+@W eb175f0fe6
+E: When a reaction is suspected, stop the transfusion and keep the IV line open, then return the unit to the blood bank and investigate.
+- Speeding up the transfusion gives more of the cause.
+- A second unit may cause the same reaction.
+- Antibiotics may follow, but stopping comes first.
+- The bag is needed for testing.
+
+@W 59d7294f15
+E: Prestorage leukoreduction reduces febrile non-haemolytic reactions by limiting cytokines from white cells.
+- ABO errors are prevented by correct identification.
+- IgA anaphylaxis needs washed products or IgA-deficient donors.
+- TACO is prevented by slower, smaller volumes.
+- TA-GVHD needs irradiation.
+
+@W cba4876e46
+E: TA-GVHD kills over 90%, because donor T cells also attack the recipient's marrow, causing pancytopenia.
+- Under 1% underestimates it.
+- 10% underestimates it.
+- 30% underestimates it.
+- It is not self-limited.
+
+@W 5e9c9ef09f
+E: TRALI is non-cardiogenic lung injury from donor antibodies that does not respond to diuretics and can kill within 48–72 hours; TACO is volume overload that responds to diuresis.
+- The blood pressure pattern is reversed.
+- Both occur within hours.
+- TRALI is antibody-mediated, not IgE-mediated.
+- TACO responds to diuretics.
+
+@W 0cebdb6ee2
+E: PlaNeT-2 supported a threshold of 25 × 10⁹/L for non-bleeding preterm neonates; a threshold of 50 increased death or major bleeding.
+- 50 caused more harm.
+- 100 is unnecessary.
+- 10 was not tested in PlaNeT-2.
+- 150 is the lower limit of normal.
+
+@W 2c06fcee2a
+E: Simple transfusion in sickle cell disease aims for Hb about 10 g/dL, since higher Hb with HbS raises viscosity.
+- 15 g/dL causes hyperviscosity.
+- 6 g/dL is too low.
+- 13 g/dL is too high.
+- A limit is needed.
+
+@W 9583627103
+E: In splenic sequestration, red cells are given in small aliquots because trapped cells are released as the spleen shrinks, risking overshoot.
+- Large rapid volumes can cause hyperviscosity.
+- Plasma does not treat anaemia.
+- Exchange transfusion is not needed.
+- Transfusion is often life-saving.
+
+@W 155a1806ca
+E: Extended phenotype matching for Rh C, E and Kell reduces alloimmunisation in sickle cell disease.
+- ABO matching alone leaves minor antigens unmatched.
+- HLA matching is for platelet refractoriness.
+- CMV-negative selection prevents CMV.
+- Irradiation prevents TA-GVHD.
+
+@W dc615aa987
+E: Citrate binds ionised calcium, so hypocalcaemia is the commonest complication of plasma exchange; calcium gluconate is given.
+- Calcium falls.
+- Polycythaemia is not typical.
+- Hyperkalaemia is not typical.
+- Platelets tend to fall.
+
+@W c55da78734
+E: TTP is a classic indication for plasma exchange with plasma, which removes the inhibitor and replaces ADAMTS13.
+- ITP is treated with IVIG, steroids or TPO agonists.
+- Iron deficiency is treated with iron.
+- Hereditary spherocytosis is treated with splenectomy if severe.
+- Aplastic anaemia is treated with IST or HSCT.
+
+@W 633d8c52ed
+E: Anaemia of prematurity comes from an inadequate erythropoietin response, low iron stores, phlebotomy losses and short red cell lifespan, not excess erythropoietin.
+- Low iron stores contribute.
+- Phlebotomy losses contribute.
+- A short red cell lifespan contributes.
+- A poor erythropoietin response contributes.
+
+@W 5687a45690
+E: Very low birth weight infants get leukoreduced, CMV-seronegative red cells; if seronegative units are unavailable, leukoreduced units are given without delay.
+- Washing alone does not make units CMV-safe.
+- Parental whole blood carries TA-GVHD and other risks.
+- Neonatal units are usually irradiated.
+- Granulocytes are irrelevant.

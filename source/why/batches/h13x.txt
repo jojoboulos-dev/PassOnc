@@ -1,0 +1,125 @@
+@W 71ed2c99fe
+E: Thrombin-activated FXIII (FXIIIa) cross-links fibrin into a stable clot; its deficiency causes delayed bleeding and poor wound healing with normal PT and aPTT.
+- Plasmin breaks down the clot.
+- Thrombin activates FXIII but does not cross-link fibrin itself.
+- t-PA converts plasminogen to plasmin.
+- FVIIa with tissue factor starts coagulation.
+
+@W 331ae2770e
+E: TAFI, activated by thrombin–thrombomodulin, removes C-terminal lysines from fibrin, so less plasminogen binds and fibrinolysis slows.
+- Plasminogen activators are t-PA and urokinase; TAFI inhibits.
+- FXa is inhibited by antithrombin and TFPI.
+- Platelets are activated by thrombin, ADP and collagen.
+- VWF is bound by FVIII and platelet GPIb.
+
+@W 4229230fa2
+E: TEG and ROTEM measure clot initiation, strength and lysis in whole blood at the bedside, guiding transfusion in surgery and trauma.
+- The platelet count comes from a blood count.
+- FVIII activity needs a factor assay.
+- VWF multimers need gel electrophoresis.
+- D-dimer is measured by immunoassay.
+
+@W ded6b648ae
+E: Chorionic villus sampling can diagnose haemophilia at 10–12 weeks; amniocentesis is used from about 15 weeks.
+- 4 weeks is too early for any invasive test.
+- At 20 weeks the options are amniocentesis or cordocentesis.
+- Prenatal diagnosis is possible.
+- 36 weeks is too late to inform decisions.
+
+@W 0cda107576
+E: Antifibrinolytics with aPCC (FEIBA) raise the risk of thrombosis and DIC; rFVIIa is combined with them more safely.
+- They do not inactivate FEIBA.
+- They do not cause inhibitors.
+- They do not cause hyperkalaemia.
+- They are effective; thrombosis is the concern.
+
+@W 32f368fd79
+E: Immunoadsorption over staphylococcal protein A columns rapidly removes FVIII inhibitors in life-threatening bleeding; it can cause fever and hypotension.
+- Splenectomy does not remove inhibitors.
+- Whole blood exchange is not used.
+- Vitamin K does not affect FVIII inhibitors.
+- Platelets do not affect FVIII inhibitors.
+
+@W 4d81b1c337
+E: In lupus anticoagulant–hypoprothrombinaemia syndrome, antibodies clear prothrombin, so the patient bleeds despite a lupus anticoagulant; it often follows a viral infection.
+- It causes bleeding, unlike typical lupus anticoagulant.
+- Haemolysis with high platelets is not a feature.
+- FVIII inhibitors cause acquired haemophilia.
+- Low fibrinogen is not the mechanism.
+
+@W 8f50dd9c0e
+E: GPIb-binding VWF activity assays (such as GPIbM) are replacing ristocetin cofactor assays, with better precision and high negative predictive value for type 2.
+- Bleeding time is obsolete.
+- PFA-100 is only a screen.
+- FVIII alone cannot diagnose VWD.
+- The platelet count does not measure VWF.
+
+@W df4891e2fd
+E: About 24% of neonatal renal vein thromboses are bilateral, and about half extend into the IVC.
+- Under 1% underestimates it.
+- 75% overestimates it.
+- Most are unilateral.
+- 5% underestimates it.
+
+@W 3412add698
+E: In older children, portal vein thrombosis follows pancreatitis, sickle cell disease, splenectomy, cirrhosis or liver transplant; in neonates, umbilical venous catheters cause most.
+- Iron deficiency is not a recognised cause.
+- Asthma is not a recognised cause.
+- Migraine is not a recognised cause.
+- ITP is not a recognised cause.
+
+@W 93b44a7b85
+E: For moderate (4–6 mm) Kawasaki coronary aneurysms, clopidogrel is added to aspirin; giant aneurysms need anticoagulation plus aspirin.
+- Warfarin or LMWH is for giant aneurysms (8 mm or more).
+- Heparin infusion is for acute thrombosis.
+- Ticagrelor alone is not standard.
+- Aspirin alone is for small aneurysms.
+
+@W 580ccc82fc
+E: RNF213 is the moyamoya susceptibility gene in East Asian populations; surgical revascularisation is the main treatment.
+- ACTA2 causes a smooth muscle vasculopathy with moyamoya-like disease and aortic disease.
+- COL4A1 causes small vessel disease and porencephaly.
+- NOTCH3 causes CADASIL.
+- JAK2 drives MPNs.
+
+@W a5a9b79c90
+E: Unexplained fetal death at or after 10 weeks with normal morphology counts toward APS; so do three consecutive losses before 10 weeks or birth before 34 weeks from preeclampsia.
+- One early miscarriage is common and does not count.
+- Twin pregnancy is not a criterion.
+- Gestational diabetes is not a criterion.
+- Postpartum anaemia is not a criterion.
+
+@W 805e879ea4
+E: Warfarin lowers short-lived protein C before factors II, IX and X, so heparin overlaps for at least 5 days and until the INR is therapeutic.
+- Warfarin takes days to work fully.
+- Heparin does not reverse warfarin.
+- Warfarin lowers protein C.
+- The overlap prevents early thrombosis, not bleeding.
+
+@W 7c6163ae94
+E: LMWH's short chains bind antithrombin but cannot bridge it to thrombin, so it inhibits FXa more than thrombin.
+- It needs antithrombin.
+- It has some anti-thrombin effect.
+- It does not activate protein C.
+- Vitamin K antagonists are warfarin and acenocoumarol.
+
+@W c60a79023d
+E: IV protamine neutralises unfractionated heparin within about 5 minutes; the aPTT is checked 15 minutes later.
+- 24 hours is far too slow.
+- 6 hours is far too slow.
+- Protamine fully neutralises UFH.
+- A week is meaningless.
+
+@W 116916eee7
+E: Mastoiditis is a classic cause of CSVT, as are sinusitis and orbital cellulitis.
+- Otitis externa is superficial.
+- Tonsillitis is linked to Lemierre syndrome (internal jugular thrombosis), not classic CSVT.
+- Dental caries is not a classic cause.
+- Conjunctivitis is not a classic cause.
+
+@W ffa35682c2
+E: Children with CVCs do not need routine surveillance or prophylactic anticoagulation; symptomatic thrombosis is treated when it occurs.
+- Prophylactic warfarin is not routine.
+- Weekly Doppler scans are not routine.
+- Prophylactic aspirin is not routine.
+- Lines can stay as long as needed.

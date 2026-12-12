@@ -1,0 +1,279 @@
+@W 6094f87b6f
+E: For bleeds in haemophilia with inhibitors, rFVIIa is 90 µg/kg every 2 hours, usually for two to three doses; higher doses are used in emergencies.
+- 9 µg/kg is a tenth of the dose.
+- A single 270 µg/kg dose is an alternative; 900 µg/kg is not standard.
+- 50 units/kg every 12 hours is a factor dosing pattern.
+- rFVIIa has a short half-life, so weekly dosing is meaningless.
+
+@W 514f4373fa
+E: Immune tolerance induction uses frequent high-dose FVIII to eradicate the inhibitor, succeeding in about 70%, so bleeds can again be treated with FVIII.
+- ITI does not prevent bleeding by itself; prophylaxis is still needed.
+- FIX production is unrelated to haemophilia A ITI.
+- ITI is immunological, not gene repair.
+- ITI does not affect platelets.
+
+@W 3ce59bf518
+E: ITI succeeds more often when the starting titre is under 10 BU, the historical peak is low and the child is young.
+- A historical peak over 200 BU predicts failure.
+- Large F8 deletions raise inhibitor risk and lower ITI success.
+- Older age and a long gap since inhibitor detection predict failure.
+- High-dose and low-dose regimens give similar success, with faster responses on high doses.
+
+@W 564d3124b0
+E: In haemophilia B with inhibitors, ITI with high-dose FIX can cause nephrotic syndrome, often after anaphylaxis to FIX.
+- Thrombocytosis is not linked.
+- Iron overload is not linked.
+- Hyperkalaemia is not linked.
+- Polycythaemia is not linked.
+
+@W c248165c10
+E: SIPPETT found about twice as many inhibitors with recombinant FVIII as with plasma-derived FVIII (with VWF) in previously untreated patients.
+- Recombinant FVIII had more inhibitors, not fewer.
+- The difference was significant.
+- Inhibitors occurred with both.
+- Both caused inhibitors; recombinant caused more.
+
+@W 5c9fea596d
+E: Lupus anticoagulant–hypoprothrombinaemia syndrome adds anti-prothrombin antibodies that clear prothrombin, prolonging PT and aPTT and causing bleeding, often after a viral infection.
+- Typical lupus anticoagulant causes thrombosis, not bleeding.
+- It is acquired, not inherited.
+- Vitamin K does not correct it.
+- FV inhibitors after bovine thrombin exposure are a separate disorder.
+
+@W e2f73231d0
+E: Type 1 VWD, a partial quantitative deficiency of normal VWF, is the commonest type (about 70–80%).
+- Type 2A is the commonest qualitative type.
+- Type 2B is less common and causes thrombocytopenia.
+- Type 2N is rare and mimics mild haemophilia A.
+- Type 3 is rare and severe, with almost no VWF.
+
+@W ad4e18daec
+E: Type 2B VWD has gain-of-function A1 mutations, so large multimers bind platelets spontaneously and both are cleared, causing mild thrombocytopenia.
+- Type 2A lacks large multimers without thrombocytopenia.
+- Type 2M has reduced platelet binding.
+- Type 2N cannot bind FVIII.
+- Type 1 is quantitative with normal platelets.
+
+@W 34aaf5865b
+E: In type 2N VWD, VWF cannot bind FVIII, so FVIII is low with normal VWF, mimicking mild haemophilia A; it is autosomal recessive.
+- Type 2B causes thrombocytopenia.
+- Type 2M has reduced GPIb binding.
+- Type 1 lowers VWF and FVIII in proportion.
+- Type 3 is severe, with almost no VWF.
+
+@W acd087389b
+E: A VWF activity to antigen ratio under 0.6 suggests a qualitative (type 2) defect.
+- The antigen to FVIII ratio is not used this way; a low FVIII to VWF ratio suggests type 2N.
+- A ratio over 1.5 is not a type 2 pattern.
+- A FVIII to VWF ratio of 1 is normal.
+- The PT to aPTT ratio is irrelevant.
+
+@W 3482054349
+E: Type 3 VWD has no releasable VWF, so bleeding is treated with VWF-containing concentrates.
+- DDAVP needs VWF stores, which are absent in type 3.
+- Platelets carry little VWF and are only an adjunct.
+- Vitamin K is irrelevant.
+- Emicizumab replaces FVIIIa function, not VWF.
+
+@W a8727ff147
+E: Type 2A VWD lacks high-molecular-weight multimers, from defective multimerisation or increased ADAMTS13 cleavage.
+- Normal multimers with low FVIII binding is type 2N.
+- Absent multimers is type 3.
+- Excess ultralarge multimers is TTP.
+- Normal multimers with reduced GPIb binding is type 2M.
+
+@W 39720df7ad
+E: Type 2M VWD has a normal multimer pattern but reduced binding to platelet GPIb from an A1 domain defect.
+- Type 2A lacks large multimers.
+- Type 2B lacks large multimers and causes thrombocytopenia.
+- Type 2N cannot bind FVIII.
+- Type 1C has increased VWF clearance.
+
+@W 7256ff791d
+E: Blood group O lowers VWF levels by about 25%, which complicates diagnosing mild type 1 VWD.
+- Pregnancy raises VWF.
+- Oestrogen raises VWF.
+- Acute stress raises VWF.
+- Inflammation raises VWF.
+
+@W 89ca38ccba
+E: Platelet-type VWD is a gain-of-function GPIb mutation that mimics type 2B; platelets, with or without low-dose VWF, treat bleeding.
+- It is not a loss of VWF.
+- Defective FVIII binding is type 2N.
+- An antibody against VWF causes acquired VWD.
+- Collagen receptor defects (GPVI) cause a different platelet disorder.
+
+@W 95679c84dc
+E: Repeated VWF/FVIII concentrate can accumulate FVIII, so levels are kept under about 150 units/dL to avoid thrombosis.
+- 10 units/dL is too low to protect against bleeding.
+- 50 units/dL is a common haemostatic target.
+- Levels under 100 units/dL are not a concern.
+- A detectable level is the goal.
+
+@W 45b8fc90c6
+E: In type 2B VWD, DDAVP releases hyper-adhesive VWF that binds platelets and can worsen thrombocytopenia.
+- Anaphylaxis is not the concern.
+- DDAVP does raise VWF in type 2B.
+- DDAVP works in most type 1 VWD.
+- DDAVP does not cause inhibitors.
+
+@W 983dfb1877
+E: FXI deficiency (haemophilia C) is common in Ashkenazi Jews; bleeding is mainly after trauma or surgery, especially at fibrinolytic sites.
+- FXIII deficiency is rare and not linked to Ashkenazi ancestry.
+- FX deficiency is rare and not linked.
+- FV deficiency is rare and not linked.
+- Fibrinogen deficiency is rare and not linked.
+
+@W 698d4edc6f
+E: Umbilical stump bleeding with normal PT and aPTT suggests FXIII deficiency, which also carries a high risk of ICH.
+- FVIII deficiency prolongs the aPTT.
+- FIX deficiency prolongs the aPTT.
+- FXII deficiency prolongs the aPTT and does not cause bleeding.
+- Prekallikrein deficiency prolongs the aPTT and does not cause bleeding.
+
+@W 68718b8ee0
+E: No FV concentrate exists, so FV deficiency is treated with FFP, and platelets, which carry FV.
+- FVII deficiency is treated with rFVIIa.
+- FXIII deficiency has a concentrate.
+- Fibrinogen deficiency has a concentrate.
+- FX deficiency has a concentrate.
+
+@W 2249584e1a
+E: FXII deficiency prolongs the aPTT but causes no bleeding, because contact factors are not needed for haemostasis in the body.
+- FXI deficiency can bleed after trauma or surgery.
+- FIX deficiency is haemophilia B.
+- FVIII deficiency is haemophilia A.
+- FX deficiency can cause severe bleeding.
+
+@W 53c50e619a
+E: Severe FX deficiency causes serious GI and CNS bleeding.
+- FXII deficiency does not bleed.
+- FXI deficiency bleeds mainly with trauma or surgery.
+- Mild FVII deficiency causes milder bleeding.
+- Prekallikrein deficiency does not bleed.
+
+@W ad90be395e
+E: Dysfibrinogenaemia shows prolonged thrombin and reptilase times, with normal fibrinogen antigen but low clotting activity.
+- Low antigen and activity together is hypofibrinogenaemia or afibrinogenaemia.
+- Normal thrombin and reptilase times make it unlikely.
+- A prolonged PT alone suggests FVII deficiency.
+- Isolated low FXIII is FXIII deficiency.
+
+@W 037f997073
+E: Factor V Leiden is the commonest inherited thrombophilia in white populations (about 5%), making FVa resistant to activated protein C.
+- Protein C deficiency is less common.
+- Antithrombin deficiency is less common but carries a higher risk.
+- Protein S deficiency is less common.
+- Dysfibrinogenaemia is rare.
+
+@W af7341f127
+E: Factor V Leiden is R506Q, which removes an APC cleavage site so FVa resists inactivation.
+- Raised prothrombin synthesis is the G20210A mutation.
+- Absent antithrombin is antithrombin deficiency.
+- Loss of protein S binding is not the defect.
+- Plasminogen deficiency causes ligneous conjunctivitis.
+
+@W a1953032fd
+E: Heparin works by potentiating antithrombin, so in antithrombin deficiency it works poorly; AT concentrate or direct inhibitors are used.
+- Heparin is not destroyed.
+- High FVIII can confuse aPTT monitoring, but low AT is the cause.
+- Heparin is a standard treatment for thrombosis.
+- Antithrombin does not affect platelets.
+
+@W bb8075f8b8
+E: Homozygous protein C deficiency presents with purpura fulminans and DIC in the first days of life; FFP or protein C concentrate is given.
+- Umbilical stump bleeding suggests FXIII deficiency.
+- Thrombocytopenia with absent radii is TAR syndrome.
+- Haemarthrosis at 10 months suggests haemophilia.
+- An isolated prolonged aPTT suggests an intrinsic factor deficiency.
+
+@W 2bb10d0d34
+E: Warfarin lowers short-lived protein C first, so heparin bridging until the INR is therapeutic, without loading doses, prevents skin necrosis.
+- Anticoagulation is still needed.
+- Vitamin K would block warfarin.
+- Aspirin does not treat venous thrombosis.
+- Loading doses provoke skin necrosis.
+
+@W 090820906b
+E: APS needs lupus anticoagulant, anticardiolipin or anti-β2-GPI positive twice at least 12 weeks apart, plus a clinical event.
+- A single test can reflect a transient antibody.
+- D-dimer is not a criterion.
+- Low protein S is not a criterion.
+- ANA is an SLE marker.
+
+@W 9cfaf46820
+E: DOACs are linked to recurrent thrombosis in APS, especially triple-positive, so warfarin remains preferred.
+- Bleeding is not the main reason.
+- DOACs can affect lupus anticoagulant testing, but recurrence is the reason.
+- Rivaroxaban and dabigatran are licensed for children with VTE.
+- DOACs do not worsen thrombocytopenia.
+
+@W 82c33f55b8
+E: Prothrombin G20210A is the second commonest inherited thrombophilia; it raises prothrombin levels.
+- Protein C deficiency is less common.
+- Antithrombin deficiency is less common.
+- Plasminogen deficiency is not a major thrombophilia.
+- FXII deficiency is not a thrombophilia.
+
+@W 2b57897dd0
+E: Raised lipoprotein(a) is an independent risk factor for childhood stroke and VTE; it competes with plasminogen and impairs fibrinolysis.
+- HDL is protective against atherosclerosis.
+- VLDL is not an independent risk factor.
+- Chylomicrons are not linked.
+- Low LDL is not a risk factor.
+
+@W 925c3454ea
+E: Central venous catheters cause about 90% of neonatal VTE and about 60% of VTE in older children.
+- Factor V Leiden contributes but is less important.
+- Protein C deficiency is rare.
+- Dehydration contributes but rarely alone.
+- Maternal diabetes is linked to renal vein thrombosis.
+
+@W 52ed5bbb4b
+E: Neonatal renal vein thrombosis presents with haematuria, a flank mass and thrombocytopenia; asphyxia, polycythaemia and maternal diabetes are risk factors.
+- Fever, rash and arthritis suggest infection or inflammation.
+- Hypertension and proteinuria come later.
+- Jaundice, hepatomegaly and anaemia suggest haemolysis or liver disease.
+- Seizures and apnoea suggest CNS events such as CSVT.
+
+@W 22ecfac4e7
+E: Provoked DVT in children is treated for 6–12 weeks; unprovoked events or high-risk thrombophilia need longer.
+- 3 days is far too short.
+- 2 weeks is too short.
+- 6–12 months is for unprovoked VTE.
+- Lifelong treatment is for recurrent or high-risk VTE.
+
+@W 31c6ec6b4b
+E: A non-functioning CVC with thrombosis is removed after about 3–5 days of anticoagulation, to lower the risk of embolising clot.
+- Immediate removal risks embolism.
+- A non-functioning line should be removed.
+- 6 months is too long to wait.
+- Removal is indicated whether or not it is infected.
+
+@W 8c51d2c6d9
+E: Once portal vein thrombosis has cavernous transformation, anticoagulation adds variceal bleeding risk without benefit.
+- It does not always resolve.
+- Heparin works in the portal system.
+- Anticoagulation does not cause liver failure.
+- Anticoagulation does not worsen the spleen.
+
+@W 637f34ca68
+E: About a quarter of children develop post-thrombotic syndrome (pain, swelling, cramps) after limb DVT.
+- Under 1% underestimates it.
+- 5% underestimates it.
+- 60% overestimates it.
+- 90% overestimates it.
+
+@W 0091b8fe91
+E: Combined oral contraceptives raise VTE risk about 3–5-fold, highest in the first 6 months, and more with a thrombophilia.
+- They raise the risk.
+- 1.1-fold underestimates it.
+- 50-fold overestimates it in most girls.
+- The risk applies to all users, not only smokers over 35.
+
+@W f2fcc035bf
+E: CT pulmonary angiography is the test for suspected PE in children; adult scores and D-dimer are not validated.
+- D-dimer is not validated in children.
+- A chest X-ray is often normal.
+- ECG changes are non-specific.
+- Echo can show right heart strain but cannot exclude PE.

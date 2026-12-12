@@ -75,6 +75,11 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/11_wbc.txt | 34 | done |
 | heme/11b_wbc_other.txt | 36 | done (1 distractor fixed) |
 | heme/12_platelets.txt | 85 | done |
+| heme/12b_vascular_purpura.txt | 15 | done |
+| heme/13_coag.txt | 82 | done |
+| heme/13b_coag_extra.txt | 18 | done |
+| heme/14_vascular.txt | 40 | done (2 duplicate pairs noted) |
+| heme/35_transfusion.txt | 38 | done |
 
 ## Flagged for Joseph's review
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
@@ -86,3 +91,4 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 - heme/06_bmf ffc690fe3b: porphyria stem says all porphyria defects are cytoplasmic; CPOX, PPOX and FECH are mitochondrial. Left as written; explanation adds a note.
 - heme/07_hemolytic 1327e4ecd0: keyed answer read M:E 'from 1:5 toward 1:1' (reversed); corrected to 'from 5:1 toward 1:1'. Key unchanged.
 - heme/11b_wbc_other a828909360: two distractors were both splenectomy ('Splenectomy' and 'Prophylactic splenectomy'); the second replaced with 'Lifelong penicillin prophylaxis'. Key unchanged.
+- heme/14_vascular: two pairs of near-identical questions (4f0eda9637 and 95d54877c4 on EHE fusions; 2ddbc9dc7f and a818119b99 on the KMP triad). Left as written; consider deleting one of each.
