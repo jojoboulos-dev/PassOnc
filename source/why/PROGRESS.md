@@ -99,8 +99,12 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | pizzo/h_more6.txt | 26 of 50 | 24 skipped by topic (ALL biology, predisposition, glioma, Wilms, Ewing fusion, CAR-T, EBV/PTLD, germline endocrine) |
 | pizzo/hz01_15_basics.txt | 0 | skipped (safety stop) |
 | pizzo/hz05_09_diag.txt | 0 | skipped (safety stop) |
+| pizzo/hz10_14 to hz38_53, p2_*, p3_* | 0 | skipped (safety stop on hz10/hz16/hz17; rest of Pizzo left as written) |
+
+| zz_coldrills.txt | 140 | done (each wrong option now names what it really matches, from the Collections table; tool source/tools/coldrill_why.py) |
 
 ## Flagged for Joseph's review
+- zz_coldrills, coldrill-srbct 88db81567b: the "LEMON-W" mnemonic is set as a question whose answer is "Memory trick", and "Memory trick" also appears as a distractor in other SRBCT drills. Left as written; consider dropping the mnemonic from the drill.
 - 20b_lymph_deep, hl-deep: "Which drug in OEPA/COPDAC replaced procarbazine" had two right answers (etoposide replaced procarbazine in OEPA, dacarbazine in COPDAC). Stem changed to ask about COPDAC only, so dacarbazine is the one answer. This question's saved progress resets.
 - 23_nb, nb-hr: "Adding dinutuximab to induction (ANBL1531 / St Jude)" named the wrong trial; ANBL1531 tested MIBG therapy and ALK inhibitors, while St Jude NB2012 added anti-GD2 antibody to induction. Stem now names St Jude NB2012 only. This question's saved progress resets.
 - heme/03_anemia_approach: 6 mismatched distractors replaced (RDW 25-30%; unstable Hb -> electrophoresis alone; chronic loss -> delayed cord clamping; iron duration -> stop at normal Hb; MCA-PSV -> fetal heart rate monitoring; phototherapy -> replaces exchange)
