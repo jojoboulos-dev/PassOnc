@@ -1,0 +1,111 @@
+@W 73313fdfb9
+E: LCH cells are CD1a-positive and CD207 (langerin)-positive; langerin is the protein of Birbeck granules. S100 is also positive but not specific.
+- CD68 and CD163 alone don't define LCH. They are general macrophage markers, positive in juvenile xanthogranuloma and Rosai–Dorfman disease.
+- CD30 and CD15 don't mark Langerhans cells. Together they mark Reed–Sternberg cells of classical Hodgkin lymphoma.
+- CD34 and CD117 don't mark LCH cells. They mark immature progenitors and blasts, as in AML.
+- LCH cells are positive, not negative, for S100 and CD1a. An S100-positive, CD1a-negative histiocyte fits Rosai–Dorfman disease.
+
+@W ff6f8d2511
+E: BRAF V600E is found in about half of LCH; most of the rest carry MAP2K1 mutations or other MAPK pathway changes.
+- KRAS mutations are uncommon in LCH. KRAS mutations are typical of pancreatic and colorectal cancer, and occur in JMML.
+- MAP2K1 is not found in every case. It occurs in a minority, mostly in BRAF-wild-type LCH.
+- NRAS mutations are rare in LCH. NRAS mutations are common in JMML and melanoma.
+- ALK fusions are not typical of LCH. They define ALK-positive histiocytosis, as well as ALCL and inflammatory myofibroblastic tumour.
+
+@W 6f4a69de9f
+E: The risk organs in LCH are the haematopoietic system, liver and spleen; their involvement defines high-risk multisystem disease. Lung is no longer counted.
+- Bone, skin and lymph nodes are not risk organs. They are low-risk sites, and bone is the commonest site of all.
+- Lung is no longer a risk organ, and the pituitary is not one either. Pituitary disease causes diabetes insipidus and links to CNS-risk skull lesions.
+- Brain and kidney are not risk organs. Brain involvement appears as LCH neurodegeneration or mass lesions.
+- Gut and thyroid are not risk organs. They are rare sites; gut involvement causes diarrhoea and protein loss.
+
+@W c486570f97
+E: Central diabetes insipidus is the commonest endocrinopathy in LCH (5–35%), usually within 4 years, with a thick pituitary stalk and loss of the posterior bright spot on MRI.
+- Hypothyroidism is less common in LCH. It occurs with thyroid infiltration or after hypothalamic disease.
+- Adrenal insufficiency is rare in LCH. It is commoner after long steroid therapy.
+- Hyperprolactinaemia is less common than diabetes insipidus. It reflects pituitary stalk damage.
+- Precocious puberty is uncommon in LCH. Growth hormone deficiency is the second commonest anterior pituitary problem.
+
+@W 4309242e96
+E: Lesions in the mastoid, orbit, sphenoid and temporal bones are CNS-risk lesions; they predict diabetes insipidus and neurodegeneration, so systemic therapy is given.
+- An isolated parietal vault lesion is not CNS-risk. It is a single-system bone lesion, usually treated by curettage.
+- The mandible is not a CNS-risk site. Jaw disease causes "floating teeth."
+- The nasal bone is not part of the classic CNS-risk sites.
+- An isolated occipital vault lesion is not CNS-risk. It is managed like other single-bone lesions.
+
+@W eea7193645
+E: Multisystem LCH is treated with vinblastine and prednisone. LCH-III found that methotrexate added nothing and that 12 months of therapy reduced reactivations compared with 6.
+- Cladribine alone is not first line. It is used for refractory LCH, especially with risk-organ involvement.
+- Etoposide and dexamethasone are not LCH therapy. They form the HLH-94 regimen for haemophagocytic lymphohistiocytosis.
+- Cyclophosphamide and doxorubicin are not LCH therapy. They are part of lymphoma regimens such as CHOP.
+- Methotrexate alone is not first line. In LCH-III, adding methotrexate to vinblastine and prednisone gave no benefit.
+
+@W 88387d3d0a
+E: LCH neurodegeneration affects about 5%, often years after systemic disease. It involves the pons, cerebellum and basal ganglia and causes ataxia, dysarthria and cognitive decline.
+- LCH neurodegeneration is not limited to the cerebral cortex. Its typical sites are the cerebellum, pons and basal ganglia.
+- The spinal cord is not its typical site.
+- The optic nerves are not typically involved. Orbital bone lesions are CNS-risk, but they are not neurodegeneration.
+- Peripheral nerves are not involved. Peripheral neuropathy in LCH patients points to vinblastine toxicity.
+
+@W f570db8f81
+E: Vertebra plana, a collapsed and flattened vertebral body, is the classic spinal sign of LCH.
+- Ewing sarcoma doesn't classically cause vertebra plana. It causes a permeative, onion-skin lesion with a large soft tissue mass.
+- Osteosarcoma doesn't cause vertebra plana. It arises in long-bone metaphyses with a sunburst periosteal reaction.
+- Neuroblastoma doesn't classically cause vertebra plana. Its bone metastases are lytic, and it can spread into the spinal canal through the foramina.
+- Leukaemia doesn't classically cause vertebra plana. It causes osteopenia and metaphyseal lucent bands, though compression fractures can occur.
+
+@W bd2efb6acf
+E: BRAF and MEK inhibitors give high response rates in LCH but rarely cure it, and most patients relapse within months of stopping.
+- Cure is not maintained after stopping; most patients relapse.
+- Stopping the drug does not cause AML. Therapy-related AML is linked to etoposide and alkylating agents.
+- Stopping the drug does not cause diabetes insipidus. DI comes from pituitary involvement by LCH.
+- Stopping the drug does not cause HLH, which comes from inherited or acquired defects of cytotoxic lymphocyte function.
+
+@W 694d06983b
+E: In LCH-III, 12 months of vinblastine and prednisone in multisystem low-risk disease lowered the reactivation rate compared with 6 months.
+- The 12-month result was in low-risk disease and concerned reactivation, not survival in risk-organ-positive disease.
+- Mortality did not increase with longer therapy.
+- Longer therapy did have an effect: fewer reactivations.
+- Longer therapy did not prevent all diabetes insipidus, which can still develop.
+
+@W 79cb323f6b
+E: A single LCH bone lesion needs only curettage at biopsy, with or without intralesional steroid. Complete excision is not needed, and radical surgery causes needless deformity.
+- Wide en bloc resection is not needed for LCH. It is the approach for primary bone sarcomas such as osteosarcoma.
+- Amputation is never indicated for LCH. It is sometimes needed for limb sarcomas when limb salvage is not possible.
+- 30 Gy is far too much. Radiotherapy is avoided in children with LCH, and only low doses were used in the past.
+- A solitary lesion does not need systemic chemotherapy. Cytarabine is used for multifocal bone LCH and for refractory disease.
+
+@W 99cb7732c6
+E: Lanzkowsky defines haematological dysfunction in LCH as Hb under 10 g/dL (not from iron deficiency or infection), WBC under 4,000/μL or platelets under 100,000/μL; it makes the disease high risk.
+- CD1a-positive cells in the marrow alone do not define dysfunction; the definition is based on blood counts.
+- The haemoglobin threshold is under 10 g/dL, not 12, and splenomegaly is a separate risk-organ criterion.
+- The platelet threshold is under 100,000/μL, not 150,000.
+- A raised serum ACE is not an LCH criterion. It is a marker of sarcoidosis.
+
+@W cea5c7a215
+E: VE1 is a mutation-specific antibody that shows BRAF V600E by immunohistochemistry; PCR is the other way to test.
+- CD1a staining confirms the cell is a Langerhans cell, but it says nothing about BRAF status.
+- Langerin (CD207) staining confirms LCH, but it says nothing about BRAF status.
+- S100 staining is not mutation-specific. It is positive in LCH, Rosai–Dorfman disease and neural tumours.
+- CD68 staining marks macrophages in general and does not show BRAF status.
+
+@W d2b66836f2
+E: Emperipolesis, intact lymphocytes inside histiocyte cytoplasm, is the hallmark of Rosai–Dorfman disease, whose histiocytes are S100-positive and CD1a-negative.
+- LCH is defined by Birbeck granules and CD1a and langerin positivity, not emperipolesis.
+- HLH shows haemophagocytosis, where macrophages engulf blood cells. That is different from emperipolesis.
+- JXG shows Touton giant cells and foamy histiocytes.
+- Erdheim–Chester disease shows foamy, lipid-laden histiocytes with fibrosis.
+
+@W e2e51cffa2
+E: JXG histiocytes are CD163-positive (also CD68 and factor XIIIa) and CD1a-negative, resembling dermal dendrocytes rather than Langerhans cells.
+- CD1a and CD207 positivity defines LCH, not JXG.
+- S100 positivity with emperipolesis defines Rosai–Dorfman disease.
+- CD30 marks anaplastic large cell lymphoma and Reed–Sternberg cells, not JXG.
+- MPO marks myeloid cells, as in AML or myeloid sarcoma, not JXG.
+
+@W 95d16d060d
+E: Erdheim–Chester disease is mostly a disease of adults. It infiltrates the retroperitoneum around the kidneys ("hairy kidney") and causes symmetrical sclerosis of the long bones, often with BRAF V600E.
+- Skin nodules in infants fit juvenile xanthogranuloma.
+- Massive painless cervical nodes in young boys fit Rosai–Dorfman disease.
+- Isolated skull lesions in children fit LCH.
+- The thymus is not a site of Erdheim–Chester disease. Thymic enlargement can occur in LCH.

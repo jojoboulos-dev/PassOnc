@@ -1,0 +1,62 @@
+@W 181f830b1e
+E: HLH-2004 needs a molecular diagnosis or 5 of 8 criteria: fever, splenomegaly, cytopenias in at least 2 lines, high triglycerides or low fibrinogen, haemophagocytosis, low or absent NK activity, ferritin ≥500 ng/mL, and soluble CD25 ≥2400 U/mL.
+- Lymphadenopathy is common in HLH but is not one of the 8 criteria.
+- A raised CRP is not a criterion. It is a non-specific inflammation marker; in macrophage activation syndrome the ESR may even fall as fibrinogen drops.
+- Hepatomegaly is common but is not a criterion; splenomegaly is.
+- Thrombocytosis is the opposite of HLH; the criterion is cytopenia in at least 2 lines.
+
+@W fa20d340a0
+E: Absent perforin on flow cytometry points to PRF1 mutation (FHL2); a normal perforin with a defective CD107a degranulation assay points to UNC13D, STX11, STXBP2, RAB27A or LYST.
+- UNC13D (Munc13-4, FHL3) gives normal perforin with a degranulation defect.
+- STXBP2 (Munc18-2, FHL5) gives normal perforin with a degranulation defect.
+- SH2D1A causes X-linked lymphoproliferative disease type 1; flow shows absent SAP protein, not absent perforin.
+- RAB27A causes Griscelli syndrome type 2; it gives normal perforin with a degranulation defect and partial albinism.
+
+@W 3a55f45e38
+E: HLH-94 starts with etoposide and dexamethasone, adding cyclosporine in some cases and intrathecal methotrexate with hydrocortisone for CNS disease.
+- Vinblastine and prednisone are not HLH therapy. They are first-line treatment for multisystem LCH.
+- Rituximab alone is not standard HLH therapy. It is added in EBV-driven HLH to clear infected B cells.
+- Cyclophosphamide is not part of HLH-94. It is used in lymphoma regimens and in conditioning for transplant.
+- IVIG alone is not enough for HLH. It is sometimes used in mild infection-triggered cases or for low immunoglobulins.
+
+@W 7b2e518d60
+E: Emapalumab is a monoclonal antibody against interferon-γ, the central driver of HLH, approved for refractory, recurrent or progressive primary HLH.
+- The IL-6 receptor is the target of tocilizumab, used for cytokine release syndrome after CAR-T.
+- IL-1 is the target of anakinra, used in macrophage activation syndrome.
+- CD20 is the target of rituximab, used in EBV-driven HLH.
+- JAK1/2 is the target of ruxolitinib, a small molecule used in refractory HLH and graft-versus-host disease.
+
+@W 921fad6e80
+E: In EBV-driven HLH, rituximab is added to clear the EBV-infected B cells, with a falling EBV viral load as the response marker.
+- Imatinib is a BCR–ABL1 inhibitor for CML and Ph+ ALL; it has no role in EBV-HLH.
+- ATRA treats acute promyelocytic leukaemia (PML–RARA) and has no role in HLH.
+- Bevacizumab is an anti-VEGF antibody used in some solid tumours, not in HLH.
+- Vinblastine is first-line LCH therapy, not EBV-HLH therapy.
+
+@W e02105248f
+E: The HLH-2004 criterion is ferritin ≥500 ng/mL; over 3,000 is concerning and over 10,000 is highly suspicious for HLH in children.
+- 200 ng/mL is below even the diagnostic criterion and is near the normal range.
+- 500 ng/mL is the diagnostic criterion, not the "highly suspicious" level.
+- 1,000 ng/mL is not one of the quoted thresholds; the next step after 500 is over 3,000.
+- Ferritin is raised in HLH; a normal ferritin argues against it.
+
+@W a5a8837f73
+E: Familial HLH is fatal without allogeneic HSCT, which replaces the defective cytotoxic lymphocytes; etoposide and dexamethasone only control the disease until transplant.
+- Etoposide controls HLH but does not cure familial disease, and long-term use risks secondary AML.
+- Splenectomy does not cure HLH. It is sometimes used for hypersplenism or in selected refractory cases.
+- Antivirals do not cure familial HLH. They may help a viral trigger, but the immune defect remains.
+- Steroids control inflammation but do not correct the inherited defect.
+
+@W 506fff2e39
+E: Griscelli syndrome type 2 is caused by RAB27A mutations and combines HLH with partial albinism (silvery-grey hair).
+- LYST causes Chédiak–Higashi syndrome, with giant granules in leucocytes, partial albinism and HLH.
+- PRF1 causes familial HLH type 2 (FHL2), without albinism.
+- SH2D1A causes X-linked lymphoproliferative disease type 1, with EBV-triggered HLH and lymphoma.
+- XIAP (BIRC4) causes X-linked lymphoproliferative disease type 2, with HLH and colitis.
+
+@W 61f4057a0b
+E: When primary HLH is strongly suspected, Lanzkowsky advises starting treatment before the disease advances, even if not all criteria are met; NK function is rechecked after treatment if no mutation is found.
+- Waiting for genetic results delays treatment and risks death from uncontrolled HLH.
+- Antibiotics alone treat infection, not the immune activation of HLH.
+- HSCT is done only after the disease is controlled with induction therapy.
+- IVIG alone does not control HLH, and waiting a week risks deterioration.
