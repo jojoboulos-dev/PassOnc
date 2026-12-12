@@ -1,0 +1,209 @@
+@W 0b98b9fb59
+E: About 43% of allogeneic transplants in patients under 20 are for acute leukaemia; most of the rest are for non-malignant disease.
+- 10% understates acute leukaemia, the single largest indication.
+- 25% understates it.
+- 65% overstates it; immune deficiencies, marrow failure and haemoglobinopathies make up much of the rest.
+- 90% overstates it.
+
+@W 4df530e161
+E: Lanzkowsky lists FLT3-ITD with an allelic ratio above 0.4 as an indication for transplant in first remission of AML.
+- t(8;21) is favourable; these patients are not transplanted in first remission.
+- inv(16) is favourable; these patients are not transplanted in first remission.
+- NPM1 mutation without FLT3-ITD is favourable.
+- Myeloid leukaemia of Down syndrome is cured with reduced-intensity chemotherapy.
+
+@W f2a8edc318
+E: An infant under 6 months with KMT2A-rearranged ALL and a WBC over 300,000/μL meets the indication for transplant in first remission.
+- ETV6–RUNX1 ALL with negative MRD is low risk and cured with chemotherapy.
+- Double trisomy 4 and 10 is favourable.
+- NCI high risk with negative MRD does not need a transplant.
+- Down syndrome ALL in remission is treated with chemotherapy, with care over toxicity.
+
+@W 24cf4d5303
+E: T-cell ALL that relapses in the marrow, at any time, is an indication for transplant in second remission.
+- A late isolated testicular relapse is treated with chemotherapy and local therapy.
+- A late isolated CNS relapse is treated with chemotherapy and cranial radiotherapy.
+- A late B-cell marrow relapse with good MRD response is treated with chemotherapy.
+- Sex is not an indication.
+
+@W 68a8851496
+E: In severe congenital neutropenia, transplant is clearly indicated when G-CSF of 10 μg/kg/day or more is needed, or when MDS or AML develops.
+- An ANC under 500 defines severe neutropenia; it is not the transplant trigger.
+- Infections are first managed with G-CSF.
+- Most patients respond to G-CSF and do not need transplant at diagnosis.
+- Transplant is indicated for poor responders and those who develop MDS.
+
+@W 62c172197e
+E: LAD-I is treated by transplant when neutrophil CD11b/CD18 expression is 1% or less (the severe form).
+- Expression of 2–30% is the moderate form, often managed without transplant.
+- Normal expression rules out LAD-I.
+- Expression above 10% is the moderate form.
+- LAD-I is diagnosed on neutrophils.
+
+@W 027aff25f8
+E: After CD19 CAR-T, early loss of B-cell aplasia (within 6 months) or failure to reach NGS-MRD-negative remission predicts relapse and supports early transplant.
+- Persistent B-cell aplasia shows the CAR-T cells are still working.
+- Mild CRS does not predict relapse.
+- Normal immunoglobulins at day 28 are not the marker.
+- Fever after infusion is CRS, not a relapse marker.
+
+@W 5e2acc27b2
+E: In ELIANA (tisagenlecleucel), 12-month EFS was about 50% and OS about 76%.
+- 10% and 20% understate both.
+- 90% and 95% overstate both.
+- 30% and 40% understate both.
+- 73% and 90% overstate EFS.
+
+@W 8d1398b95b
+E: SCID is a classic indication for allogeneic transplant in infancy, ideally before infections.
+- Hereditary spherocytosis is managed with splenectomy if needed.
+- Iron deficiency is treated with iron.
+- ITP rarely needs transplant.
+- G6PD deficiency is managed by avoiding triggers.
+
+@W 4488b0bf7d
+E: Severe aplastic anaemia with a matched sibling donor is treated first with allogeneic transplant from that sibling.
+- Immunosuppression (ATG and ciclosporin) is for patients without a matched sibling.
+- An autologous graft cannot correct marrow failure.
+- Splenectomy is not a treatment for aplastic anaemia.
+- Steroids alone do not work.
+
+@W 829d595cfc
+E: Autologous transplant in paediatric oncology is mainly used to allow high-dose chemotherapy in chemosensitive tumours, such as high-risk neuroblastoma and relapsed Hodgkin lymphoma.
+- Graft-versus-leukaemia needs an allogeneic graft.
+- Inherited marrow failure needs donor cells.
+- SCID needs donor cells.
+- Thalassaemia needs donor cells or gene-corrected cells.
+
+@W eca474dde5
+E: Transfusion-dependent β-thalassaemia and severe sickle cell disease are accepted indications for allogeneic transplant.
+- Thalassaemia trait causes no symptoms.
+- HbE trait is benign.
+- Sickle cell trait is benign.
+- Hereditary persistence of fetal haemoglobin is benign.
+
+@W dd97def42f
+E: Hurler syndrome (MPS I) benefits from transplant early, before neurological decline.
+- Gaucher type 1 responds to enzyme replacement.
+- Fabry disease is treated with enzyme replacement.
+- Pompe disease is treated with enzyme replacement.
+- MPS IV (Morquio) gains little from transplant.
+
+@W fcc314548a
+E: Familial HLH (such as PRF1 or UNC13D) and recurrent or refractory HLH need transplant.
+- A single EBV-HLH episode that resolves may not need transplant if no genetic cause is found.
+- Macrophage activation syndrome that responds to steroids does not need transplant.
+- Infection-related HLH that fully resolves does not need transplant.
+- Transplant is the cure for familial HLH.
+
+@W 5502015674
+E: Allogeneic transplant cures chronic granulomatous disease.
+- Interferon-gamma reduces infections but does not cure.
+- Antibiotic and antifungal prophylaxis reduces infections but does not cure.
+- Splenectomy is irrelevant.
+- IVIG is not curative.
+
+@W 1a5de71473
+E: The HLA genes sit on the short arm of chromosome 6 (6p21).
+- HLA is on 6p, not 6q.
+- Chromosome 15 carries β2-microglobulin, part of class I, not the HLA genes.
+- Chromosome 11 does not carry HLA.
+- HLA is autosomal.
+
+@W a166f8db94
+E: Only about 20–25% of patients have an HLA-matched sibling donor.
+- 5% understates it.
+- 50% overstates it.
+- 75% overstates it.
+- 90% overstates it.
+
+@W b11de1a875
+E: An adult unrelated marrow or PBSC donor should match at least 7/8 at high resolution for HLA-A, -B, -C and -DRB1.
+- A 4/6 match is acceptable only for cord blood.
+- A 5/10 match is haploidentical.
+- A 3/6 match is haploidentical.
+- 12/12 is ideal but not required.
+
+@W 6cd8613ac5
+E: An HLA-C*03:03 versus C*03:04 mismatch is considered permissive and treated like a match.
+- C*07:01 versus C*07:02 is an allele mismatch.
+- C*04:01 versus C*06:02 is an antigen mismatch.
+- Most HLA-C mismatches are not permissive.
+- Some, such as C*03:03 versus C*03:04, are.
+
+@W 822cc55443
+E: A single 6/6-matched cord blood unit should give at least 2.5 × 10⁷ total nucleated cells per kg.
+- 1 × 10⁶/kg is far too low.
+- 5 × 10⁸/kg is closer to a marrow dose and is unrealistic for cord.
+- 2.5 × 10⁵/kg is far too low.
+- 1 × 10⁹/kg is unrealistic.
+
+@W 8f46fe4e41
+E: Group A marrow into a group O recipient is a major ABO mismatch, so the graft is red cell depleted.
+- A minor mismatch is a donor with antibodies against the recipient's red cells, such as an O donor to an A recipient, needing plasma depletion.
+- A bidirectional mismatch is A to B or B to A.
+- There is a mismatch.
+- It is not a contraindication.
+
+@W cf3f296ba2
+E: Up to 20 mL/kg of donor weight can be harvested without the donor needing transfusion.
+- 5 mL/kg is a conservative volume.
+- The limit is based on the donor's weight, not the recipient's.
+- 40 mL/kg is too much.
+- 50 mL/kg is too much.
+
+@W e66c2b852b
+E: Plerixafor is added when the blood CD34+ count after G-CSF is below about 20 cells/μL.
+- 200 cells/μL is a good mobilisation.
+- 5 cells/μL is a very poor mobilisation, already below the threshold.
+- 100 cells/μL is adequate.
+- 1000 cells/μL is very high.
+
+@W 619474d247
+E: A PBSC graft needs at least 2 × 10⁶ CD34+ cells/kg, and over 5 × 10⁶/kg is preferred.
+- 2 × 10⁴/kg is far too low.
+- 2 × 10⁸/kg is unrealistic.
+- 1 × 10³/kg is far too low.
+- 50 × 10⁶/kg is unnecessary.
+
+@W 2db8cd68c5
+E: Among otherwise equal donors, a young male, ABO-matched donor, CMV-negative for a CMV-negative recipient, is preferred.
+- Multiparous female donors raise the risk of GVHD.
+- Older donors are less preferred.
+- A major ABO mismatch complicates the transplant.
+- A CMV-positive donor is avoided for a CMV-negative recipient.
+
+@W 0788be53ff
+E: Cord blood has a small, fixed cell dose, engrafts slowly, and leaves no donor cells for later lymphocyte infusion.
+- Cord blood causes less GVHD.
+- Collection carries no risk to the donor.
+- Cord blood tolerates more mismatch.
+- Cord blood is available quickly.
+
+@W 6acc59343d
+E: Purging autologous grafts is rarely done because trials showed no clear benefit; relapse comes mainly from disease left in the patient.
+- Purging is technically possible.
+- Autologous grafts do not cause GVHD.
+- It is not mandatory in neuroblastoma.
+- Purging does not destroy all stem cells.
+
+@W 63582a1fdf
+E: Next-generation sequencing-based HLA typing has become routine.
+- Serological typing is low resolution.
+- Mixed lymphocyte culture is historical.
+- A flow crossmatch detects antibodies; it does not type HLA.
+- CDC typing is serological and low resolution.
+
+@W 2e933edacb
+E: Each full sibling has a 25% chance of being HLA-identical.
+- 50% is the chance of sharing one haplotype (haploidentical).
+- 10% understates it.
+- 100% applies only to identical twins.
+- 75% overstates it.
+
+@W 3cfc536181
+E: Post-transplant cyclophosphamide makes haploidentical transplant possible with acceptable GVHD rates.
+- It does not expand cord blood.
+- It is not used for purging.
+- It does not change ABO compatibility.
+- It is used beyond matched sibling grafts.

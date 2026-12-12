@@ -1,0 +1,209 @@
+@W 2ae2435ed7
+E: Neutrophil engraftment is the first of 3 consecutive days with an ANC above 500/μL.
+- A single value is not enough.
+- An ANC above 1500 for 7 days is not the definition.
+- Total WBC is not the measure; neutrophils are.
+- Stopping G-CSF does not define engraftment.
+
+@W 438a0cb499
+E: Fractionated TBI with cyclophosphamide (or etoposide) is the traditional conditioning for ALL.
+- BEAM is conditioning for lymphoma.
+- CBV (cyclophosphamide, BCNU, etoposide) is conditioning for lymphoma.
+- Busulfan–melphalan is used in neuroblastoma and Ewing sarcoma.
+- Carboplatin, etoposide and melphalan (CEM) is used in neuroblastoma.
+
+@W 689dd6cb74
+E: BEAM is BCNU (carmustine), etoposide, cytarabine (ara-C) and melphalan.
+- Busulfan, ATG and methotrexate are not in BEAM.
+- Bleomycin and mitoxantrone are not in BEAM.
+- Busulfan and mesna are not in BEAM.
+- Epirubicin and asparaginase are not in BEAM.
+
+@W 0b10c07a0e
+E: Blood from family members can sensitise the recipient to donor antigens and raise the risk of graft rejection, especially in aplastic anaemia.
+- Infection risk is not the main reason.
+- Hyperkalaemia is not the reason.
+- ABO compatibility is not the issue.
+- They do not prevent GVHD.
+
+@W cbdb6f125e
+E: Days 30–120 after allogeneic transplant are dominated by viral reactivation (CMV, adenovirus, EBV, HHV-6), PJP and moulds.
+- Encapsulated bacteria dominate the late period, especially with chronic GVHD.
+- Coagulase-negative staphylococcal bacteraemia dominates the early neutropenic period.
+- Varicella zoster reactivates mostly later, after day 100.
+- Tuberculosis is uncommon.
+
+@W fd94f7316a
+E: Before engraftment, CMV is treated with foscarnet because ganciclovir suppresses the marrow.
+- Foscarnet is given intravenously.
+- Foscarnet, not ganciclovir, is the nephrotoxic drug.
+- CMV is not resistant to ganciclovir before engraftment.
+- Foscarnet does not prevent GVHD.
+
+@W 2bf941231b
+E: Azoles are avoided during conditioning and early after transplant because of drug interactions (such as with busulfan and cyclophosphamide) and liver toxicity during the SOS risk period.
+- Azoles do not cause neutropenia.
+- Azoles are active against Candida.
+- Azoles do not cause GVHD.
+- Liver toxicity and interactions, not kidney damage, are the issue.
+
+@W ea0d4bb33b
+E: The voriconazole treatment trough target is above 2 μg/mL, kept below 5 μg/mL.
+- 0.1 μg/mL is subtherapeutic.
+- 10 μg/mL is toxic, with visual, liver and neurological effects.
+- 0.5 μg/mL is too low for treatment.
+- 20–40 μg/mL is far too high.
+
+@W c19f27a2f6
+E: Interstitial pneumonitis after transplant carries a mortality of about 40%.
+- 5% understates it.
+- 10% understates it.
+- 75% overstates it.
+- 95% overstates it.
+
+@W 50d5a40624
+E: NK cells are the first immune cells to recover after transplant, within weeks.
+- CD4+ T cells recover last, over a year or more.
+- B cells recover over months.
+- Plasma cells recover late.
+- CD8+ memory T cells are not first.
+
+@W 1d8155a92b
+E: G-CSF is routinely given after all cord blood and autologous transplants, to speed engraftment.
+- It is not limited to matched sibling marrow.
+- G-CSF is commonly used.
+- It is not limited to haploidentical grafts.
+- It is started early, not delayed to day 30.
+
+@W d97a7f32ca
+E: Lanzkowsky quotes a myeloablative busulfan target AUC of about 900–1,500 µmol·min/L per dose, or a cumulative exposure target.
+- Trough levels are not the target.
+- Peak levels are not used.
+- Busulfan exposure varies widely, so monitoring is needed.
+- An AUC above 5,000 per dose is far above the target and raises SOS risk.
+
+@W 54e91a1e4d
+E: Myeloablative conditioning permanently destroys the host marrow, so stem cell rescue is required.
+- Reduced-intensity conditioning relies mainly on immunosuppression.
+- Myeloablative conditioning is more toxic.
+- It is widely used in children.
+- It can include TBI.
+
+@W 4cf80b88c1
+E: TBI-based conditioning in children causes growth failure, cataracts, endocrine problems and neurocognitive impairment.
+- Ototoxicity is a cisplatin effect.
+- TBI has many late effects.
+- SOS (VOD) is an early complication.
+- Pure red cell aplasia follows a major ABO mismatch.
+
+@W 6945c3c618
+E: Busulfan exposure (AUC) varies widely between patients and affects SOS, engraftment and relapse, so it is monitored.
+- Busulfan is metabolised in the liver by glutathione conjugation.
+- Busulfan is toxic.
+- It is given intravenously in conditioning.
+- It crosses the blood–brain barrier, so seizure prophylaxis is given.
+
+@W 89226993e0
+E: Prior acute GVHD is the strongest risk factor for chronic GVHD.
+- Cord blood grafts lower chronic GVHD risk.
+- Older, not younger, recipients are at higher risk.
+- A female donor for a male recipient is the risk, not a male donor.
+- Reduced-intensity conditioning is not the strongest factor.
+
+@W dfdbcac46b
+E: Steroid-refractory acute GVHD is progression within 3 days, or no improvement after 7 days, of methylprednisolone 2 mg/kg/day.
+- Needing steroids is not refractoriness.
+- Duration beyond 100 days is not the definition.
+- Grade I skin GVHD is mild and often treated topically.
+- A flare after tapering is steroid dependence.
+
+@W f55f6113c2
+E: Peripheral blood stem cell grafts carry the highest GVHD risk, especially chronic GVHD, because they contain more T cells.
+- Marrow carries less GVHD than PBSC.
+- Cord blood carries the lowest GVHD risk.
+- CD34 selection removes T cells.
+- TCRαβ depletion lowers GVHD.
+
+@W fcd392d22b
+E: Grade II–IV acute GVHD is linked to about a 2.5-fold lower relapse rate, the graft-versus-leukaemia effect.
+- GVHD does affect relapse.
+- GVHD lowers relapse.
+- Severe GVHD raises mortality, offsetting the benefit.
+- The effect is not limited to AML.
+
+@W d1aeaf2fbf
+E: Under MAGIC criteria, stage 4 gut GVHD makes the overall grade IV.
+- Grade I is skin stage 1–2 only.
+- Grade II includes gut stage 1.
+- Grade III includes gut stage 2–3.
+- It is graded.
+
+@W 68b58bf12b
+E: Grade III acute skin GVHD on histology shows clefts separating the dermis from the epidermis.
+- Basal vacuolar change alone is grade I.
+- Dyskeratotic (eosinophilic) bodies are grade II.
+- Vasculitis is not part of the grading.
+- A normal epidermis is grade 0.
+
+@W 2ea96f81e2
+E: After matched sibling marrow transplant, children under 10 have a chronic GVHD rate of about 10–15%.
+- 1% understates it.
+- 30% overstates it for young children.
+- 50% overstates it.
+- 80% overstates it.
+
+@W d8b12b8346
+E: Chronic GVHD that follows straight on from acute GVHD (progressive onset) has the worst prognosis.
+- De novo onset has the best prognosis.
+- Quiescent onset, after acute GVHD has resolved, is intermediate.
+- Onset after a year is not the worst.
+- Limited skin disease is mild.
+
+@W 1ad1d255d8
+E: Under NIH criteria, a lung score of 2 or more makes chronic GVHD severe.
+- Mild needs no lung involvement.
+- Moderate allows a lung score of 1 at most.
+- Limited and extensive are the older categories.
+- Overlap means acute features within chronic GVHD.
+
+@W d6572f0fe3
+E: Infection is the main cause of death in extensive chronic GVHD.
+- Liver failure is less common.
+- Relapse is less common in chronic GVHD.
+- Bronchiolitis obliterans contributes but is not the main cause.
+- Renal failure is uncommon.
+
+@W 8a8b7ec26c
+E: Standard GVHD prophylaxis in many centres is a calcineurin inhibitor (ciclosporin or tacrolimus) with methotrexate.
+- Steroids alone are not prophylaxis.
+- Rituximab with ATG is not standard prophylaxis.
+- Ruxolitinib treats steroid-refractory GVHD; sirolimus is a prophylaxis option.
+- Etoposide with dexamethasone is HLH therapy.
+
+@W a18ef2443d
+E: The combined trough of sirolimus and tacrolimus should not exceed about 12 ng/mL, to limit TMA and SOS.
+- 3 ng/mL is too low.
+- 25 ng/mL is too high.
+- 50 ng/mL is too high.
+- 100 ng/mL is far too high.
+
+@W 889af04a0d
+E: Sirolimus with tacrolimus produced a 62% response in steroid-refractory chronic GVHD.
+- MMF with tacrolimus was not the regimen behind that figure.
+- Ibrutinib is an approved later option.
+- PUVA is skin-directed therapy.
+- Rituximab is used mainly for sclerotic chronic GVHD.
+
+@W 5ae066b602
+E: A Schirmer test wetting of under 5 mm suggests ocular chronic GVHD.
+- 1 mm is extremely low, well past the cut-off.
+- 15 mm is normal.
+- 20 mm is normal.
+- 30 mm is normal.
+
+@W e3571541df
+E: Adding abatacept to calcineurin inhibitor and methotrexate prophylaxis reduced severe acute GVHD; it was approved in 2021 for unrelated donor transplants.
+- It reduced GVHD.
+- It is added to standard prophylaxis.
+- It is approved as prophylaxis, not chronic GVHD treatment.
+- It is not used for SOS.

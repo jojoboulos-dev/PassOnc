@@ -1,0 +1,202 @@
+@W de0be802dd
+E: Inactivated vaccines such as influenza and pneumococcal conjugate restart about 3–6 months after transplant, once the graft can mount a response.
+- Right after conditioning there are no functioning lymphocytes, so the vaccine would be wasted.
+- Waiting 5 years leaves the child unprotected for years; schedules start within the first year.
+- Transplant wipes out prior immunity, so revaccination is always needed.
+- 24 months is the threshold for live vaccines, not inactivated ones.
+
+@W 67c19a7cca
+E: Live vaccines such as MMR are given at 24 months, and only if the child is off immunosuppression with no active GVHD (the "2-1-8" rule).
+- At 3 months the immune system cannot safely contain a live virus.
+- Active GVHD or ongoing immunosuppression rules out live vaccines at any time point.
+- Live vaccines are allowed once the 24-month criteria are met.
+- Before engraftment a live vaccine could cause disseminated infection.
+
+@W 36aab23eb3
+E: CMV prophylaxis or pre-emptive monitoring targets seropositive recipients and those receiving a seropositive graft, since reactivation or transmission is possible.
+- A seronegative donor with a seronegative recipient has the lowest CMV risk and needs only CMV-safe blood.
+- Autologous recipients rarely develop CMV disease, so routine prophylaxis is reserved for allogeneic transplants.
+- Skin GVHD is not the criterion; serostatus decides who is at risk.
+- At-risk patients do need it; CMV is a major cause of post-transplant morbidity.
+
+@W dac512644c
+E: Immune reconstitution takes about 6 months to 2 years, longer with GVHD or T-cell depletion.
+- A week is the time to neutrophil recovery at best, not immune recovery.
+- At 1 month only NK cells and neutrophils have returned; T and B cells lag for months.
+- Most children recover within 2 years; more than 10 years is not the rule.
+- The immune system does recover, which is why revaccination works.
+
+@W f4e8dab505
+E: Children with chronic GVHD on immunosuppression often make poor antibody responses, so titres are checked and doses repeated if needed.
+- Inactivated vaccines do not trigger GVHD.
+- Vaccine titres measure protection, not relapse risk.
+- Most post-transplant vaccines are inactivated; live ones wait until 24 months.
+- CMV is detected by PCR, not by vaccine titres.
+
+@W c1ce53eaef
+E: Late after transplant, chronic GVHD causes functional asplenia and low antibody levels, so encapsulated bacteria such as pneumococcus and VZV reactivation dominate.
+- Gram-negative rods dominate the early neutropenic phase.
+- Candida dominates the early neutropenic phase.
+- HSV reactivation dominates the first weeks after transplant.
+- Late infections are a leading cause of death in chronic GVHD.
+
+@W cd9b59ef83
+E: Inactivated influenza vaccine can be given yearly before transplant and restarted early afterwards, as soon as about 4–6 months, or earlier in an outbreak.
+- MMR is live and waits until 24 months.
+- Live varicella vaccine also waits until 24 months with no GVHD or immunosuppression.
+- BCG is live and avoided after transplant.
+- Oral polio vaccine is live and avoided; inactivated polio vaccine is used instead.
+
+@W 956adbc3df
+E: IVIG after allogeneic transplant is usually 400–500 mg/kg every 4 weeks, adjusted to keep IgG above about 400 mg/dL.
+- 2 g/kg is an immunomodulatory dose for conditions such as Kawasaki disease or ITP, not replacement.
+- A single 50 mg/kg dose would not raise IgG meaningfully.
+- IVIG is used for hypogammaglobulinaemia after transplant.
+- 1 g/kg daily for a month is far beyond any replacement dose.
+
+@W 5179fe3780
+E: Letermovir inhibits the CMV terminase complex and is given as prophylaxis to CMV-seropositive recipients, without suppressing the marrow.
+- EBV viraemia is monitored by PCR and managed with rituximab, not letermovir.
+- Letermovir has no activity against adenovirus, which is treated with cidofovir.
+- BK virus is not a letermovir target; it causes haemorrhagic cystitis.
+- HHV-6 is not covered by letermovir; foscarnet or ganciclovir is used for HHV-6 disease.
+
+@W bfd008e355
+E: Adenovirus after transplant is treated with cidofovir, virus-specific T cells where available, and reduced immunosuppression.
+- Ganciclovir has little activity against adenovirus; it is a CMV drug.
+- Oseltamivir is a neuraminidase inhibitor for influenza.
+- Aciclovir treats HSV and VZV, not adenovirus.
+- Ribavirin alone has not proved effective against adenovirus.
+
+@W 1941876f0e
+E: BK polyomavirus reactivates in the urinary tract and causes haemorrhagic cystitis, typically after engraftment.
+- Pneumonitis after transplant is mostly CMV, adenovirus or idiopathic.
+- Encephalitis after transplant, especially cord, is classically HHV-6.
+- Hepatitis after transplant points to adenovirus or HBV reactivation.
+- Retinitis is a CMV complication.
+
+@W 727e862e29
+E: HHV-6 reactivation, especially after cord blood transplant, can cause limbic encephalitis and delayed engraftment.
+- Haemorrhagic cystitis is caused by BK virus (or adenovirus, cyclophosphamide).
+- An HBV flare is a separate reactivation of hepatitis B.
+- Retinitis is a CMV complication.
+- Mononucleosis is the primary EBV syndrome.
+
+@W e0b944fc20
+E: PJP prophylaxis continues until immunosuppression stops and CD4 counts recover, for at least 6 months after transplant.
+- Two weeks is far too short; PJP risk lasts as long as T cells are low.
+- PJP risk follows T-cell deficiency, not neutropenia.
+- Prophylaxis is standard after allogeneic transplant.
+- HIV is not required; transplant itself causes the T-cell deficiency.
+
+@W 274626eca1
+E: Aciclovir or valaciclovir prophylaxis against VZV is given for about a year, longer while immunosuppression continues.
+- Live varicella vaccine at day 30 could cause disseminated infection.
+- IVIG does not prevent VZV reactivation from latency.
+- Prophylaxis is recommended because zoster is common in the first year.
+- Ganciclovir is a CMV drug and is myelosuppressive.
+
+@W 69f6202eea
+E: Ruxolitinib, a JAK1/2 inhibitor, is approved for steroid-refractory acute and chronic GVHD.
+- Imatinib inhibits ABL and PDGFR and has a niche role in sclerotic chronic GVHD.
+- Tofacitinib is a JAK inhibitor used for arthritis, not standard GVHD therapy.
+- Ibrutinib is a BTK inhibitor approved for chronic, not acute, GVHD.
+- Sirolimus is an mTOR inhibitor, not a JAK inhibitor.
+
+@W 8ec0a7a847
+E: Extracorporeal photopheresis collects the patient's white cells, treats them with psoralen and UVA light, and reinfuses them to induce tolerance.
+- Plasma exchange removes plasma and replaces it with albumin; it does not treat cells.
+- Red cell exchange is used in sickle cell disease.
+- CD34 selection is a way of engineering the graft before transplant.
+- Total skin electron irradiation treats cutaneous T-cell lymphoma.
+
+@W d573223b22
+E: SOS presents with painful hepatomegaly, weight gain or ascites, and raised bilirubin, usually within 3 weeks of conditioning.
+- Rash and diarrhoea point to acute GVHD.
+- Fever with pancytopenia fits infection or graft failure, not SOS.
+- Haemorrhagic cystitis comes from BK virus or cyclophosphamide.
+- Bronchiolitis obliterans is a lung form of chronic GVHD.
+
+@W e55b22aab8
+E: Pre-existing liver disease or hepatitis is a strong risk factor for SOS, along with busulfan, high-dose TBI and prior gemtuzumab or inotuzumab.
+- Sex is not a recognised SOS risk factor.
+- Donor age affects GVHD, not SOS.
+- PBSC grafts raise GVHD risk, not SOS risk.
+- Low-dose TBI lowers SOS risk; high-dose TBI raises it.
+
+@W 84c1733442
+E: Defibrotide treats severe SOS and is also used as prophylaxis in high-risk children.
+- Eculizumab blocks complement and treats transplant-associated TMA.
+- Rituximab treats EBV reactivation and some autoimmune complications.
+- Tocilizumab blocks IL-6 and treats cytokine release syndrome.
+- Vitamin K corrects coagulation factors but does not treat sinusoidal injury.
+
+@W edc0d270b6
+E: A parous female donor for a male recipient raises GVHD risk, because of alloimmunisation from pregnancy and reactivity against Y-chromosome antigens.
+- Young male donors are preferred because they carry the lowest GVHD risk.
+- CMV status affects infection risk, not GVHD.
+- ABO matching affects haemolysis and red cell recovery, not GVHD.
+- Sibling donors reduce GVHD compared with unrelated donors.
+
+@W 343e901136
+E: Oral chronic GVHD shows lichenoid lesions, mucosal atrophy and sensitivity to spicy or acidic foods.
+- Gingival hyperplasia suggests leukaemic infiltration, classically monocytic AML.
+- Herpangina is a coxsackievirus infection with posterior palatal vesicles.
+- Koplik spots are an early sign of measles.
+- Geographic tongue is a benign variant, not GVHD.
+
+@W ce2783cbd8
+E: Oral beclomethasone or budesonide is a topical steroid for gut GVHD that spares systemic steroid exposure.
+- Topical tacrolimus cream treats skin GVHD.
+- Mesalazine enemas are used for inflammatory bowel disease.
+- Oral vancomycin treats C. difficile colitis, which must be excluded in diarrhoea after transplant.
+- Loperamide may ease symptoms but does not treat the GVHD.
+
+@W cd19d10f45
+E: Belumosudil, a ROCK2 inhibitor, is approved for chronic GVHD after at least 2 prior lines of therapy.
+- It is not used as acute GVHD prophylaxis.
+- SOS is treated with defibrotide.
+- CMV is treated with antivirals such as ganciclovir, foscarnet or maribavir.
+- Engraftment syndrome is treated with a short course of steroids.
+
+@W fc9df8a656
+E: Bronchiolitis obliterans syndrome is the lung form of chronic GVHD, with an obstructive pattern on spirometry.
+- TBI can cause restrictive lung disease, but BOS is obstructive.
+- BOS is an immune process, not an infection, although infection must be excluded.
+- Fluid overload causes oedema, not fixed airflow obstruction.
+- Pulmonary embolism is a vascular event, not airway fibrosis.
+
+@W 6b66b679ac
+E: Engraftment syndrome is fever, rash and capillary leak around the time neutrophils recover.
+- Hepatomegaly with ascites before engraftment is SOS.
+- Late-onset bronchiolitis is a chronic GVHD complication.
+- Haemorrhagic cystitis comes from BK virus or cyclophosphamide.
+- Pure red cell aplasia follows a major ABO mismatch.
+
+@W a4db1d54a2
+E: Transplant-associated TMA presents with haemolysis and schistocytes, raised LDH, low platelets, hypertension and proteinuria.
+- Hepatomegaly with ascites is SOS.
+- Pancytopenia with an empty marrow suggests graft failure.
+- A rash alone fits GVHD or a drug reaction.
+- Neutrophilia is not a feature of TMA.
+
+@W 373f0a91c1
+E: Defibrotide protects the endothelium and has profibrinolytic and antithrombotic effects.
+- Direct thrombin inhibitors include argatroban and bivalirudin.
+- Warfarin is the vitamin K antagonist.
+- Abciximab and eptifibatide block platelet GPIIb/IIIa.
+- Defibrotide has no antiviral activity.
+
+@W 3717a1389f
+E: Lichen planus-like changes or sclerosis are diagnostic signs of chronic skin GVHD.
+- A maculopapular rash on the palms and soles is typical of acute GVHD.
+- Erythroderma in the first weeks is severe acute GVHD.
+- Bullae in the first month mark grade IV acute skin GVHD.
+- A morbilliform rash alone fits acute GVHD or a drug reaction.
+
+@W e3327d3762
+E: Graft failure is more common with cord blood, HLA mismatch, low cell dose, reduced-intensity conditioning and non-malignant diseases such as haemoglobinopathies.
+- Matched sibling marrow for leukaemia has a low risk of graft failure.
+- A high CD34 dose lowers the risk of graft failure.
+- Myeloablative conditioning lowers the risk of rejection.
+- Autologous grafts rarely fail, because there is no immune barrier.
