@@ -1,0 +1,209 @@
+@W a37cd36025
+E: Nephrectomy alone is used for very low-risk Wilms tumour: stage I favourable histology, under 24 months, under 550 g, with lymph nodes sampled.
+- Older or heavier stage I tumours need vincristine–actinomycin D (EE-4A).
+- Stage II tumours need EE-4A whatever the age.
+- Focal anaplasia needs DD-4A.
+- Bilateral tumours need preoperative chemotherapy.
+
+@W 622021c905
+E: Stage I–II favourable-histology Wilms tumour without LOH 1p/16q is treated with vincristine and actinomycin D (EE-4A).
+- Adding doxorubicin (DD-4A) is for stage III–IV, or stage I–II with LOH 1p/16q.
+- Regimen M adds cyclophosphamide and etoposide for stage III–IV tumours with LOH or slow lung response.
+- ICE is a regimen for high-risk relapse.
+- Only very low-risk tumours are treated with nephrectomy alone.
+
+@W 8e3baf3b54
+E: In AREN0533, lung-only stage IV favourable-histology Wilms with complete lung response after 6 weeks of DD-4A and no LOH could skip lung radiotherapy, with about 96% overall survival though more relapses.
+- Lung radiotherapy was omitted for these rapid complete responders.
+- HSCT has no role in frontline Wilms tumour.
+- Regimen M was for incomplete responders or tumours with LOH 1p/16q.
+- Stage IV disease always needs chemotherapy.
+
+@W b1d2da567c
+E: Stage III favourable-histology Wilms tumour gets 10.8 Gy flank radiotherapy.
+- 19.8 Gy is used for diffuse anaplasia stage III and for rhabdoid tumour of the kidney.
+- 30.6 Gy is above any Wilms flank dose.
+- 45 Gy is a sarcoma dose, far above Wilms doses.
+- 6 Gy is too low to control residual disease.
+
+@W d0015c35e0
+E: Whole-abdominal radiotherapy is given for peritoneal seeding or diffuse spill during surgery.
+- A preoperative biopsy makes the tumour stage III but is treated with flank radiotherapy.
+- Spill confined to the flank is treated with flank radiotherapy.
+- Most stage III tumours need only flank radiotherapy.
+- Bilateral disease is treated with chemotherapy and nephron-sparing surgery.
+
+@W 3843f743a1
+E: COG gives preoperative chemotherapy for tumour thrombus in the IVC above the hepatic veins, as well as for bilateral disease, tumours judged unresectable and extensive lung disease affecting breathing.
+- Size alone is not a COG indication, although SIOP treats all tumours preoperatively.
+- Age under 2 is part of the very low-risk definition, not an indication for preoperative chemotherapy.
+- Hypertension from renin is common and is not an indication.
+- Microscopic haematuria is common and is not an indication.
+
+@W ecbf446632
+E: Bilateral Wilms tumour is treated with three-drug chemotherapy, then nephron-sparing surgery within about 12 weeks.
+- Bilateral nephrectomy leaves the child needing dialysis and a transplant and is avoided.
+- Radiotherapy alone cannot control the tumours.
+- Removing one kidney and observing the other leaves a tumour untreated.
+- Vincristine alone is too weak for bilateral Wilms tumour.
+
+@W d310c103e6
+E: COG treats stage II–IV diffuse anaplastic Wilms tumour with regimen UH-1 (vincristine, doxorubicin, cyclophosphamide, carboplatin, etoposide); UH-2 adds vincristine and irinotecan.
+- EE-4A is for low-risk favourable-histology tumours.
+- DD-4A alone is not enough for diffuse anaplasia above stage I.
+- Nephrectomy alone is only for very low-risk favourable histology.
+- Ifosfamide with etoposide is a relapse combination, not this regimen.
+
+@W ad17182b22
+E: Stage IV diffuse anaplastic Wilms tumour has about 42% 4-year EFS with regimen UH-1.
+- About 90% is the cure rate of Wilms tumour overall.
+- About 75% is close to the 4-year EFS of stage III diffuse anaplasia.
+- About 10% understates it.
+- About 60% overstates stage IV diffuse anaplasia.
+
+@W 29931a600d
+E: Actinomycin D and doxorubicin are given at 50% dose within 6 weeks of whole-lung or whole-abdomen radiotherapy, because they sensitise tissue to radiation injury.
+- Infants under 12 months get reduced doses for age, but that is a separate rule, not for under-3s.
+- Vincristine is routinely given alongside these drugs.
+- Full doses are used after nephrectomy unless this radiotherapy is given.
+- Sex is not a reason to reduce doses.
+
+@W 71865fc6fa
+E: Children receiving whole-lung radiotherapy need Pneumocystis jirovecii prophylaxis.
+- Antifungal prophylaxis is used in AML and transplant, not for lung radiotherapy.
+- Antiviral prophylaxis is used in transplant, not for lung radiotherapy.
+- Dexrazoxane protects the heart from anthracyclines.
+- Mesna protects the bladder from ifosfamide and cyclophosphamide.
+
+@W 31dd87ac14
+E: At nephrectomy, perihilar and para-aortic or paracaval nodes are sampled, along with any suspicious nodes.
+- CT is unreliable for detecting nodal disease.
+- Small nodes can contain tumour.
+- Inguinal nodes drain the lower limb and perineum, not the kidney.
+- The contralateral kidney is assessed by imaging, not biopsy.
+
+@W 84c486f645
+E: Regimen DD-4A is vincristine, actinomycin D and doxorubicin, used for stage III–IV favourable-histology Wilms tumour.
+- Vincristine and actinomycin D alone is EE-4A.
+- Ifosfamide, carboplatin and etoposide (ICE) is relapse therapy.
+- Cisplatin with doxorubicin is used in hepatoblastoma and osteosarcoma.
+- Vincristine, irinotecan and temozolomide is used in relapsed sarcomas.
+
+@W 3a355aa8f4
+E: Nephron-sparing surgery is used for bilateral disease and for children with syndromes that raise the risk of renal failure or a second tumour.
+- Unilateral non-syndromic tumours are treated with radical nephrectomy.
+- An IVC thrombus calls for preoperative chemotherapy, not partial nephrectomy.
+- Stage IV is not an indication.
+- Anaplasia is not an indication.
+
+@W 4da17ccc03
+E: Wilms lung metastases are treated with 12 Gy whole-lung radiotherapy (10.5 Gy in children under 18 months).
+- 30 Gy is far above lung tolerance for whole-lung radiotherapy.
+- 45 Gy is a sarcoma dose.
+- 6 Gy is too low to control lung metastases.
+- 21 Gy is close to the 21.6 Gy primary dose in high-risk neuroblastoma.
+
+@W 1749118d72
+E: A child with stage I favourable-histology Wilms who relapsed in the lungs after vincristine–actinomycin D alone has standard-risk relapse, with about 80% survival.
+- 20% is the outlook of diffuse anaplastic relapse.
+- 42% is the 4-year EFS of stage IV diffuse anaplasia.
+- 50% is closer to the outlook of high-risk relapse after three or more drugs.
+- 10% understates it.
+
+@W f3b9a5c3aa
+E: A meta-analysis suggests high-dose chemotherapy with autologous rescue may help very high-risk relapse (after four or more drugs, multiple relapses or anaplasia).
+- Standard-risk relapse does well with conventional chemotherapy and radiotherapy.
+- High-risk favourable-histology relapse after three drugs showed no clear benefit.
+- Most relapses do not benefit.
+- One subgroup did appear to benefit.
+
+@W 2f0a8ed10a
+E: Relapsed Wilms tumour most often recurs in the lungs.
+- Bone relapse suggests clear cell sarcoma of the kidney.
+- Brain relapse suggests clear cell sarcoma or rhabdoid tumour.
+- A new tumour in the other kidney is uncommon outside predisposition syndromes.
+- The liver is the second commonest site, after the lungs.
+
+@W b5287546db
+E: Standard-risk relapsed favourable-histology Wilms (vincristine–actinomycin D only, no radiotherapy) is treated with regimen I (vincristine, doxorubicin, cyclophosphamide, etoposide) plus radiotherapy.
+- Observation is never appropriate for relapse.
+- Repeating the drugs that failed is inadequate.
+- HSCT is not used for standard-risk relapse.
+- Ifosfamide alone is not a standard regimen.
+
+@W de1563d352
+E: High-risk relapse is relapse after three or more drugs including doxorubicin, with radiotherapy.
+- Relapse after vincristine–actinomycin D alone is standard risk.
+- Late lung relapse after stage I is standard risk.
+- Relapse in an unirradiated tumour bed after surgery alone is not automatically high risk.
+- Infant age does not by itself make relapse high risk.
+
+@W 5125b2d045
+E: High-risk relapsed Wilms tumour is commonly treated with ICE (ifosfamide, carboplatin, etoposide).
+- Vincristine–actinomycin D is first-line low-risk therapy.
+- ABVD is a Hodgkin lymphoma regimen.
+- MAP is the osteosarcoma regimen.
+- Vincristine with prednisone is ALL induction therapy.
+
+@W 9da9757f85
+E: Most Wilms tumour relapses occur within 2 years of diagnosis.
+- Relapses are not confined to the first 6 months.
+- Relapse after 5 years is uncommon, so 10 years is far too long.
+- 20 years is the time frame of second cancers and heart disease, not relapse.
+- Late relapses after 5 years are uncommon.
+
+@W 168807b95b
+E: Relapse has a better outlook after initial stage I–II disease, vincristine–actinomycin D only and a late relapse.
+- Relapse during therapy is adverse.
+- Prior doxorubicin and radiotherapy are adverse.
+- Abdominal relapse in an irradiated field is adverse.
+- Diffuse anaplasia is adverse, with under 20% survival after relapse.
+
+@W 2417627f3b
+E: An isolated lung relapse after vincristine–actinomycin D alone is treated with chemotherapy plus whole-lung radiotherapy, and sometimes resection.
+- Observation is never appropriate for relapse.
+- Surgery alone leaves microscopic lung disease untreated.
+- HSCT is not used for standard-risk relapse.
+- Radiotherapy to one nodule leaves the rest of the lungs untreated.
+
+@W 2e281f86e3
+E: Relapsed diffuse anaplastic Wilms tumour has a survival under 20%.
+- About 80% is the outlook of standard-risk relapse.
+- About 60% overstates it.
+- About 95% is near the survival of low-stage favourable histology.
+- About 50% is closer to high-risk favourable-histology relapse.
+
+@W aa27e1745d
+E: Relapsed Wilms tumour is a setting for early-phase trials of novel agents, such as XPO1 and IGF1R inhibitors and drugs aimed at 1q-related pathways.
+- Imatinib targets BCR–ABL1, KIT and PDGFR and is not active.
+- Rituximab targets CD20 on B cells.
+- ATRA treats acute promyelocytic leukaemia.
+- Anti-GD2 antibodies are standard in neuroblastoma, not Wilms.
+
+@W da532e9310
+E: After Wilms therapy, chest and abdominal imaging is done every 3 months at first, then less often, because most relapses occur within 2 years in lungs and abdomen.
+- PET is not part of routine Wilms surveillance.
+- Surveillance imaging is needed to catch relapse early.
+- Brain MRI is not routine, as Wilms rarely spreads to the brain.
+- Bone scan is not routine, as bone spread suggests clear cell sarcoma.
+
+@W 7863b09b66
+E: Relapse in an irradiated tumour bed carries a poorer prognosis than relapse in an unirradiated site, because options for further local therapy are limited.
+- It has a worse, not better, prognosis.
+- The prognosis differs by prior radiotherapy.
+- Relapsed Wilms tumour does not regress spontaneously.
+- Relapse always needs treatment.
+
+@W 893017b73a
+E: Autologous HSCT has not shown a clear survival advantage over chemotherapy alone in relapsed Wilms tumour; it is considered only for very high-risk relapse.
+- It is not standard for all relapses.
+- It is not contraindicated.
+- Standard-risk relapse does well without it.
+- Surgery remains part of local control.
+
+@W 46ba1aecff
+E: Long-term deaths in Wilms survivors are mainly from second cancers and heart disease, linked to doxorubicin and radiotherapy.
+- Hypothyroidism follows neck or spinal radiotherapy and is not a major cause of death.
+- Hearing loss follows platinum drugs and is not typical of frontline Wilms therapy.
+- Diabetes is not the main cause of late death.
+- Anaemia is not a cause of late death.

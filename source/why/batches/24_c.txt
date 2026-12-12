@@ -1,0 +1,209 @@
+@W 92aad349cf
+E: In COG staging any preoperative biopsy makes the tumour stage III, even if it is then completely resected with negative nodes.
+- Stage I needs a tumour confined to the kidney with no biopsy, rupture or sinus vessel involvement.
+- Stage II is local extension that is completely resected; a biopsy takes it beyond stage II.
+- Stage IV needs haematogenous metastases or nodes outside the abdomen and pelvis.
+- Stage V means bilateral tumours, and this one is unilateral.
+
+@W 09080b85c7
+E: Renal sinus vessel invasion in a completely resected tumour with negative nodes and margins is stage II.
+- Sinus vessel invasion takes the tumour beyond stage I.
+- Stage III needs residual abdominal disease, such as positive nodes or margins, spill or biopsy.
+- Stage IV needs haematogenous metastases such as lung or liver.
+- Stage V means bilateral tumours.
+
+@W 136b7f05b3
+E: Positive para-aortic or other abdominal lymph nodes make a Wilms tumour stage III.
+- Stage II requires complete resection with negative nodes.
+- Abdominal nodes are regional disease; stage IV needs haematogenous spread or nodes beyond the abdomen and pelvis.
+- Stage I requires negative nodes and a tumour confined to the kidney.
+- Stage V means bilateral tumours.
+
+@W 9e83103f77
+E: Nodes are sampled even when they look normal because positive nodes make the tumour stage III, which adds flank radiotherapy and doxorubicin.
+- Wilms tumour relapses most often in the lungs, not in nodes.
+- LOH testing is done on the primary tumour, not on lymph nodes.
+- Imaging and the surgeon's eye understage nodal disease, which is why sampling is needed.
+- Anaplasia is assessed in the primary tumour.
+
+@W e73af938ba
+E: COG stage I means a tumour limited to the kidney and completely resected with an intact capsule, no biopsy or rupture, no sinus vessel involvement and negative nodes.
+- Positive lymph nodes make it stage III.
+- Peritoneal implants make it stage III.
+- Lung metastases make it stage IV.
+- Rupture makes it stage III.
+
+@W 08c2394e27
+E: In current COG staging any tumour spill, even confined to the flank, is stage III.
+- Any spill excludes stage I.
+- Older NWTS staging allowed local spill in stage II, but COG now counts it as stage III.
+- Stage IV needs haematogenous metastases.
+- Stage V means bilateral tumours.
+
+@W 62dd975ee9
+E: Bilateral Wilms tumour is stage V, and each kidney is staged separately to plan treatment.
+- Stage IV means haematogenous metastases.
+- Stage III means residual abdominal disease.
+- Stage I means a unilateral tumour confined to the kidney and completely resected.
+- Stage II means local extension that is completely resected.
+
+@W 7fa29700a6
+E: Haematogenous metastases to lung, liver, bone or brain, or nodes beyond the abdomen and pelvis, define stage IV.
+- Stage III means residual abdominal disease.
+- Stage II means local extension that is completely resected.
+- Stage V means bilateral tumours.
+- Stage I means a tumour confined to the kidney.
+
+@W 9deca2c76b
+E: Peritoneal implants make a Wilms tumour stage III, because they are residual disease within the abdomen.
+- Stage II requires complete excision with no implants.
+- Stage I means a tumour confined to the kidney.
+- Peritoneal implants are local, not haematogenous, so they are not stage IV.
+- Stage V means bilateral tumours.
+
+@W 8158a149d2
+E: A positive surgical margin leaves residual tumour, which makes it stage III.
+- Stage I needs complete resection with clear margins.
+- Stage II also needs negative margins.
+- Stage IV needs haematogenous metastases.
+- Stage V means bilateral tumours.
+
+@W e9657c387a
+E: SIOP assigns local stage at nephrectomy after preoperative chemotherapy, while COG stages at upfront surgery.
+- SIOP staging is surgical and pathological, not based on imaging alone.
+- It is assigned after preoperative chemotherapy, not before any treatment.
+- SIOP does not routinely biopsy, so staging is not biopsy-based.
+- The two systems differ in timing and in some definitions, such as necrotic tumour at the margin.
+
+@W 4c12559e32
+E: COG stage II is extension beyond the kidney, through the capsule or into sinus vessels, that is completely excised with negative margins and nodes.
+- Lymph node involvement makes it stage III.
+- Positive margins make it stage III.
+- Lung metastases make it stage IV.
+- Tumour rupture makes it stage III.
+
+@W 263decbb97
+E: Transecting a tumour thrombus while extracting it from the IVC counts as residual disease or spill, so it is stage III.
+- Stage II requires the thrombus to be removed intact with negative margins.
+- Stage I excludes any vascular extension beyond the kidney.
+- Stage IV needs haematogenous metastases.
+- Stage V means bilateral tumours.
+
+@W cbed3b629f
+E: Wilms nephrectomy uses a transabdominal or thoracoabdominal approach that allows careful exploration, intact removal and lymph node sampling.
+- Laparoscopic surgery without node sampling risks understaging and spill.
+- A posterior flank incision limits exploration of the abdomen and nodes.
+- Needle core removal is a biopsy and would make the tumour stage III.
+- Partial nephrectomy is kept for bilateral tumours, solitary kidneys and predisposition syndromes.
+
+@W 5233a24f6c
+E: At least seven regional nodes (hilar, para-aortic and paracaval) should be sampled to stage the abdomen reliably.
+- One node is too few to exclude nodal disease.
+- Normal-looking nodes may still contain tumour.
+- Inguinal nodes drain the lower limb and perineum, not the kidney.
+- Mediastinal nodes are not regional for the kidney and are not sampled.
+
+@W d878394bc7
+E: Combined LOH of 1p and 16q leads to intensified therapy in favourable-histology Wilms tumour in COG trials.
+- 11p LOH (11p15) is linked to Beckwith–Wiedemann and to relapse in very low-risk tumours, and 13q to retinoblastoma.
+- 1q gain, not loss, is the other adverse marker, and 17q gain is a neuroblastoma marker.
+- 11q loss is a neuroblastoma marker and 3p loss marks clear cell renal cell carcinoma.
+- 7q and 22q are not used in Wilms risk grouping.
+
+@W f462cbcc3d
+E: 1q gain in favourable-histology Wilms tumour lowers survival, with about 77% versus 90% 8-year EFS.
+- 1q gain worsens, not improves, survival.
+- Anaplasia is linked to TP53 mutation.
+- Bilateral disease is linked to germline predisposition.
+- 1q gain is prognostic and is being added to risk grouping.
+
+@W dfb278d97f
+E: In AREN0532, stage I–II favourable-histology Wilms with LOH 1p/16q moves from EE-4A to DD-4A, adding doxorubicin.
+- EE-4A is the regimen for stage I–II tumours without LOH.
+- Nephrectomy alone is only for very low-risk tumours.
+- Regimen M with radiotherapy is for stage III–IV tumours with LOH 1p/16q.
+- UH-1 is for diffuse anaplasia.
+
+@W a8328b27d2
+E: Combined LOH of 1p and 16q is found in about 5% of favourable-histology Wilms tumours.
+- About 50% overstates it.
+- About 25% is closer to the frequency of 1q gain.
+- About 75% overstates it.
+- It does occur, and it changes treatment.
+
+@W 5c7bfa8ae4
+E: 1q gain occurs in about 25–30% of favourable-histology Wilms tumours, making it the commonest adverse marker.
+- 1% understates it.
+- 60% overstates it.
+- 90% overstates it.
+- 5% is the frequency of combined LOH 1p/16q.
+
+@W dcf65983ef
+E: In very low-risk stage I tumours observed without chemotherapy, LOH or loss of imprinting at 11p15 predicted a higher relapse risk.
+- 11p15 status did make a difference in this group.
+- It predicted higher, not lower, relapse.
+- Anaplasia is linked to TP53.
+- Bilateral disease is linked to germline predisposition.
+
+@W 4354d12019
+E: AREN0532 observed very low-risk Wilms tumour without chemotherapy: stage I favourable histology, under 2 years, under 550 g, with adequate nodes sampled.
+- Older or heavier stage I tumours received EE-4A.
+- Stage II favourable-histology tumours receive EE-4A.
+- Bilateral tumours need preoperative chemotherapy.
+- Focal anaplasia needs DD-4A.
+
+@W 89795d23f7
+E: Wilms tumours carry mutations in microRNA-processing genes such as DROSHA, DGCR8, DICER1 and XPO5.
+- BCR–ABL1 is the Philadelphia fusion in CML and Ph+ ALL.
+- ALK mutation and MYCN amplification are neuroblastoma drivers.
+- EWSR1–FLI1 defines Ewing sarcoma.
+- PAX3–FOXO1 defines alveolar rhabdomyosarcoma.
+
+@W 09b4fbed0a
+E: SIX1/SIX2 mutations, like microRNA-processing mutations, are linked to blastemal-type Wilms tumour and a higher relapse risk.
+- Stromal tumours are linked to WT1 and CTNNB1, not SIX mutations.
+- Anaplasia is linked to TP53.
+- Bilateral disease is linked to germline predisposition.
+- SIX mutations are found in the tumours themselves.
+
+@W a0112a6873
+E: CTNNB1 mutations in Wilms tumour often occur together with WT1 mutations, in stromal-type tumours.
+- TP53 mutations go with anaplasia.
+- 1q gain is a separate adverse marker.
+- SIX2 mutation lies in a separate, blastemal pathway.
+- MYCN amplification is a neuroblastoma marker, and MYCN gain in Wilms goes with anaplasia.
+
+@W 6899f8730c
+E: AMER1 (WTX) lies on the X chromosome, so one hit in a boy, or on the active X in a girl, inactivates it.
+- 11p13 is the WT1 locus.
+- 11p15 is the WT2 imprinted region linked to Beckwith–Wiedemann.
+- 17p carries TP53.
+- 16q is one of the LOH regions used in risk grouping.
+
+@W 8588678a14
+E: MYCN gain in Wilms tumour is linked to anaplasia and a poorer outcome.
+- It is an adverse, not favourable, marker.
+- It is not limited to infants.
+- Nephrogenic rests are linked to WT1 and 11p15 changes.
+- Bilateral disease is linked to germline predisposition.
+
+@W f29563cf82
+E: Diffuse anaplasia mainly means chemotherapy resistance rather than a greater tendency to spread, so stage I anaplastic tumours still do well.
+- Stage I anaplastic tumours do well, showing that metastatic potential is not the main problem.
+- Outcome is clearly worse in advanced stages.
+- Surgery alone is not enough beyond the very lowest stages.
+- Radiotherapy resistance is not the main issue; the tumour resists chemotherapy.
+
+@W 069e920c36
+E: In stage I favourable-histology Wilms, a tumour weight of 550 g or more raises relapse risk and excludes observation without chemotherapy.
+- Weight does not predict anaplasia.
+- Bilateral disease is defined by imaging and surgery, not weight.
+- Radiotherapy dose depends on stage and histology, not weight.
+- Weight is a key very low-risk criterion.
+
+@W db28cde697
+E: In AREN0533, children with lung metastases had therapy augmented to regimen M with lung radiotherapy if the lungs had not fully responded after 6 weeks of DD-4A or the tumour had LOH 1p/16q.
+- Rapid complete responders without LOH continued DD-4A and had lung radiotherapy omitted.
+- Augmentation was based on response and LOH, so some patients did get it.
+- Brain metastases were not the criterion.
+- Liver metastases were not the criterion.
