@@ -117,7 +117,7 @@ F: - Rapid molecular diagnostics: blood culture PCR panels (BioFire BCID2), dete
 F: - Rectal surveillance cultures for colonisation (guides empirical choice and isolation).
 F: ## ESBL-producing Enterobacterales
 F: - Carbapenems (meropenem, imipenem, ertapenem when stable) are preferred for serious or bloodstream infection (MERINO trial: piperacillin–tazobactam inferior).
-F: - Cystitis: nitrofurantoin, co-trimoxazole, fosfomycin, aminoglycoside.
+F: - Cystitis: nitrofurantoin, co-trimoxazole, single-dose aminoglycoside, pivmecillinam, sulopenem or gepotidacin; oral fosfomycin is an alternative for E. coli only.
 F: - Oral step-down (fluoroquinolone or co-trimoxazole) when stable and susceptible.
 F: - AmpC producers (Enterobacter cloacae complex, Citrobacter freundii, Klebsiella aerogenes, Hafnia alvei): cefepime if the MIC is 8 µg/mL or less (susceptible or susceptible dose-dependent); carbapenem above that. Avoid ceftriaxone and piperacillin–tazobactam for invasive disease; ceftolozane–tazobactam is not suggested.
 F: ## Carbapenem-resistant Enterobacterales (CRE)
@@ -125,12 +125,12 @@ F: Identify the carbapenemase:
 F: - KPC: ceftazidime–avibactam (paediatric approval), meropenem–vaborbactam or imipenem–cilastatin–relebactam. Resistance emerges on therapy in about 10% with ceftazidime–avibactam against under 3% with the other two. Cefiderocol is an alternative.
 F: - Metallo-β-lactamases (NDM, VIM, IMP; common in Egypt and South Asia): aztreonam–avibactam or cefiderocol are now preferred; ceftazidime–avibactam plus aztreonam is the substitute where aztreonam–avibactam is unavailable (aztreonam escapes the MBL; avibactam protects it from co-produced serine enzymes).
 F: - OXA-48-like: ceftazidime–avibactam (preferred) or cefiderocol.
-F: - Non-carbapenemase CRE: meropenem extended infusion if MIC allows, or novel agents.
-F: - Older options when novel agents are unavailable: polymyxins (colistin; nephrotoxic and neurotoxic; loading dose), tigecycline (not for bacteraemia; low serum levels), aminoglycosides, fosfomycin IV. Combination therapy is used, though monotherapy with a novel agent is preferred.
+F: - Non-carbapenemase CRE: extended-infusion meropenem or imipenem if both MICs are 1 µg/mL or less, otherwise a novel agent.
+F: - Older options when novel agents are unavailable: polymyxins (colistin; nephrotoxic and neurotoxic; loading dose), tigecycline (not for bacteraemia; low serum levels), aminoglycosides, fosfomycin IV. Combinations are for when no active β-lactam exists; once a novel agent tests active, give it alone (IDSA 2026).
 F: ## Difficult-to-treat Pseudomonas aeruginosa
-F: - Ceftolozane–tazobactam (paediatric approval), ceftazidime–avibactam, imipenem–relebactam, cefiderocol.
+F: - Ceftolozane–tazobactam (paediatric approval; preferred for pneumonia), ceftazidime–avibactam or imipenem–relebactam. Cefiderocol is an alternative outside the urinary tract.
 F: - MBL-producing Pseudomonas: cefiderocol.
-F: - Aminoglycoside or polymyxin combinations for salvage. Inhaled antibiotics for VAP adjunct.
+F: - If no β-lactam tests active: tobramycin (or polymyxin B if tobramycin-resistant) plus the newer β-lactam whose MIC is closest to its breakpoint. Nebulised antibiotics are not suggested routinely (IDSA 2026: no survival benefit in three trials); consider them only when no newer β-lactam is active and the response is poor.
 F: - Optimise pharmacokinetics: extended or continuous infusion of β-lactams, TDM.
 F: ## Carbapenem-resistant Acinetobacter baumannii (CRAB)
 F: - Preferred (2026): sulbactam–durlobactam combined with imipenem or meropenem. Durlobactam inhibits Ambler classes A, C and D (not class B), letting sulbactam reach PBP1a/1b and PBP3 while the carbapenem adds PBP2 binding. ATTACK trial: 28-day survival 81% against 68% for colistin plus imipenem, clinical cure 62% against 40%.

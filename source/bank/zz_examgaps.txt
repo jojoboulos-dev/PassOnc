@@ -168,7 +168,8 @@ W: Adenovirus is not the classic cause of PRES. After transplant, adenovirus cau
 W: Platelet transfusion does not cause PRES. PRES comes from hypertension and endothelial injury, classically with calcineurin inhibitors.
 
 @T exam-gaps-drugs | Oncologic emergencies and supportive care | Past-exam gaps: vincristine extravasation, oxaliplatin, trabectedin and Stenotrophomonas | easy | NCI past papers; Lanzkowsky ch. 31–32
-R: Vinca alkaloids are vesicants. After extravasation, apply warm compresses and inject hyaluronidase around the site; cold is used for anthracyclines. Intrathecal vincristine is fatal, so it should be dispensed in a minibag labelled "for IV use only". Oxaliplatin causes acute cold-induced neuropathy (pharyngolaryngeal dysaesthesia) and chronic cumulative sensory neuropathy, with little nephro- or ototoxicity. Trabectedin binds the DNA minor groove and blocks transcription; it is used in soft-tissue sarcomas, especially myxoid liposarcoma, and causes hepatotoxicity, myelosuppression and rhabdomyolysis. Stenotrophomonas maltophilia is intrinsically resistant to carbapenems, and TMP-SMX is the treatment of choice.
+R: Vinca alkaloids are vesicants. After extravasation, apply warm compresses and inject hyaluronidase around the site; cold is used for anthracyclines. Intrathecal vincristine is fatal, so it should be dispensed in a minibag labelled "for IV use only". Oxaliplatin causes acute cold-induced neuropathy (pharyngolaryngeal dysaesthesia) and chronic cumulative sensory neuropathy, with little nephro- or ototoxicity. Trabectedin binds the DNA minor groove and blocks transcription; it is used in soft-tissue sarcomas, especially myxoid liposarcoma, and causes hepatotoxicity, myelosuppression and rhabdomyolysis. Stenotrophomonas maltophilia is intrinsically resistant to carbapenems, and TMP-SMX is the textbook treatment; the 2026 IDSA guidance now prefers cefiderocol for invasive infection.
+N: Differs from Pizzo and the past-paper answer (update, IDSA 2026): for invasive S. maltophilia infection cefiderocol monotherapy is now preferred, and TMP-SMX is an alternative used only as part of combination therapy, because it is bacteriostatic at best.
 Q: Which local measures are recommended after vincristine extravasation?
 * Warm compresses and subcutaneous hyaluronidase around the site
 - Cold compresses and dexrazoxane
@@ -191,13 +192,13 @@ W: Severe ototoxicity is not the oxaliplatin feature. It is typical of cisplatin
 W: Major nephrotoxicity with magnesium wasting is not the oxaliplatin feature. It is the classic cisplatin toxicity, prevented by hyperhydration and magnesium.
 W: Haemorrhagic cystitis is not a platinum toxicity. It comes from acrolein after ifosfamide or cyclophosphamide and is prevented with mesna.
 W: Pulmonary fibrosis is not the oxaliplatin feature. It is the classic toxicity of bleomycin, and of busulfan and carmustine.
-Q: Which antibiotic is first choice for Stenotrophomonas maltophilia in a neutropenic child?
+Q: Which antibiotic is the traditional textbook first choice for Stenotrophomonas maltophilia (the past-paper answer, before the 2026 IDSA guidance)?
 * Trimethoprim–sulfamethoxazole
 - Meropenem
 - Vancomycin
 - Ceftriaxone
 - Gentamicin alone
-E: S. maltophilia is intrinsically carbapenem-resistant (L1 metallo-β-lactamase). Alternatives include levofloxacin, minocycline and cefiderocol. Risk factors are carbapenem exposure, central lines and mucositis.
+E: Trimethoprim–sulfamethoxazole is the textbook answer. Current guidance differs: IDSA 2026 prefers cefiderocol alone for invasive infection and uses TMP-SMX only within a combination. S. maltophilia is intrinsically carbapenem-resistant (L1 metallo-β-lactamase). Risk factors are carbapenem exposure, central lines and mucositis.
 W: Meropenem does not work. S. maltophilia makes the L1 metallo-beta-lactamase, so it is intrinsically resistant to carbapenems, and carbapenem exposure selects for it.
 W: Vancomycin does not work. It covers only Gram-positive organisms such as MRSA and coagulase-negative staphylococci.
 W: Ceftriaxone does not work. S. maltophilia's beta-lactamases make it resistant to most beta-lactams.

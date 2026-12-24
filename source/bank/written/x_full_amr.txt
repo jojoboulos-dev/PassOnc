@@ -50,11 +50,11 @@ F: - Constitutive chromosomal hyperexpression from mutations in ampC promoters o
 F: - Plasmid-mediated ampC genes (blaACT, blaCMY, blaDHA, blaFOX, blaMIR), sometimes chromosomally integrated. These are found in under 10% of ceftriaxone-non-susceptible United States isolates, mainly CMY-2 in E. coli and CMY or DHA types in K. pneumoniae.
 F: Induction is the clinically dangerous one: an isolate that initially tests ceftriaxone-susceptible can become resistant during therapy, sometimes after only a few doses. The guidance calls these organisms "moderate risk for clinically significant AmpC production".
 F: ### Which organisms
-F: Enterobacter cloacae complex, Klebsiella aerogenes and Citrobacter freundii are the commonly encountered moderate-risk species. In vitro data place Hafnia alvei in the same category.
+F: Enterobacter cloacae complex, Klebsiella aerogenes and Citrobacter freundii are the commonly encountered moderate-risk species. In vitro data place Hafnia alvei in the same category. Serratia marcescens, Morganella morganii and Providencia species are now treated by their susceptibility result, because clinically significant AmpC production occurs in under 5%; the SPACE, SPICE and ESCPM mnemonics are considered misleading.
 F: ### Treatment
-F: - Cefepime is suggested when the cefepime MIC is 8 µg/mL or less (susceptible or susceptible dose-dependent). Cefepime is a weak inducer and is stable to AmpC hydrolysis. If the MIC is higher, use a carbapenem.
+F: - Cefepime is suggested when the cefepime MIC is 8 µg/mL or less (susceptible or susceptible dose-dependent). Cefepime is a weak inducer and is stable to AmpC hydrolysis. This holds only if no ESBL has been identified. If the MIC is higher, use a carbapenem.
 F: - Ceftriaxone, cefotaxime and ceftazidime are not suggested for invasive infection. If ceftriaxone was started empirically for a non-severe infection, the patient is improving and source control is adequate, completing the course may be reasonable.
-F: - Piperacillin-tazobactam is not suggested for invasive infection: piperacillin is a potent inducer and tazobactam does not inhibit AmpC.
+F: - Piperacillin-tazobactam is not suggested for invasive infection: piperacillin is a weak inducer but is hydrolysed by AmpC, and tazobactam protects it poorly. (The potent inducers are aminopenicillins, first-generation cephalosporins, cephamycins and imipenem; imipenem survives because it is stable to AmpC.)
 F: - Aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam, meropenem-vaborbactam and cefiderocol are active but reserved for carbapenem-resistant organisms. Ceftolozane-tazobactam is specifically not suggested for AmpC-E.
 F: - Non-β-lactams (TMP-SMX, fluoroquinolones, aminoglycosides, tetracyclines) are not AmpC substrates and remain effective when the isolate tests susceptible, subject to the site of infection, severity and toxicity.
 @F w-amr-cre
@@ -72,7 +72,7 @@ F: - Uncomplicated cystitis: a single-dose aminoglycoside, ciprofloxacin, levofl
 F: - Complicated UTI: ciprofloxacin, levofloxacin or TMP-SMX if susceptible; an IV agent from the list above is also preferred, particularly if the patient is unstable. IV fosfomycin and once-daily aminoglycosides (amikacin, gentamicin, plazomicin, tobramycin) are alternatives.
 F: - Colistin is administered as a prodrug that is renally cleared and converted to active drug in the urinary tract; polymyxin B is not, so only colistin is an option for UTI. CLSI gives no susceptible category for either: MICs of 2 µg/mL or less are reported as intermediate.
 F: ## Treatment of invasive infection by enzyme
-F: - No carbapenemase, ertapenem-resistant but meropenem or imipenem MIC 1 µg/mL or less: extended-infusion meropenem or imipenem. If only one of the two is active and the patient is not critically ill with adequate source control, that agent by extended infusion may be used. If no carbapenem is active: aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam, with cefiderocol, eravacycline or tigecycline as alternatives.
+F: - No carbapenemase, ertapenem-resistant but both meropenem and imipenem MIC 1 µg/mL or less: extended-infusion meropenem or imipenem. If only one of the two is active and the patient is not critically ill with adequate source control, that agent by extended infusion may be used. If no carbapenem is active: aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam, with cefiderocol, eravacycline or tigecycline as alternatives.
 F: - KPC: ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam. Resistance emerging during therapy has been reported in about 10% of cases with ceftazidime-avibactam against under 3% with imipenem-relebactam and meropenem-vaborbactam. Aztreonam-avibactam, cefiderocol, eravacycline and tigecycline are alternatives, the last two not for bloodstream or urinary infection.
 F: - NDM and other MBLs: aztreonam-avibactam or cefiderocol. If aztreonam-avibactam is unavailable, ceftazidime-avibactam plus aztreonam. Eravacycline and tigecycline are alternatives for infections not involving blood or urine.
 F: - OXA-48-like: ceftazidime-avibactam is preferred. Aztreonam-avibactam, cefiderocol, eravacycline and tigecycline are alternatives, the tetracyclines again not for blood or urine.
@@ -100,7 +100,7 @@ F: - Laboratories should test all four newer agents whenever a DTR isolate is fo
 F: ## When a carbapenemase is present
 F: Carbapenemase production is still uncommon in United States P. aeruginosa, but it changes therapy:
 F: - KPC-producing: cefiderocol, ceftazidime-avibactam or imipenem-relebactam.
-F: - MBL-producing (NDM, VIM, IMP): cefiderocol is preferred.
+F: - MBL-producing (NDM, VIM, IMP): cefiderocol is preferred. Aztreonam-avibactam is not suggested here, unlike in Enterobacterales, because efflux (MexAB-OprM) keeps aztreonam from its target; ceftazidime-avibactam plus aztreonam is used only if cefiderocol cannot be.
 F: ## Resistance during therapy and combination therapy
 F: - Treatment-emergent resistance occurs with every β-lactam used against P. aeruginosa and affects roughly 20% of isolates treated with the newer agents. Repeat cultures and susceptibility testing if the patient does not improve.
 F: - Combination therapy is not suggested once in vitro susceptibility to cefiderocol, ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam has been confirmed.

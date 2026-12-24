@@ -265,7 +265,7 @@ W: Escherichia coli and Proteus mirabilis have only weakly inducible chromosomal
 W: Salmonella typhi and Shigella sonnei are not AmpC inducers; their resistance comes from ESBLs, fluoroquinolone target mutations and azithromycin resistance.
 W: Serratia marcescens and Morganella morganii do carry inducible AmpC but are regarded as lower risk in this guidance than the Enterobacter, Klebsiella aerogenes, Citrobacter freundii group.
 W: Acinetobacter baumannii and Pseudomonas aeruginosa are not Enterobacterales; both carry chromosomal cephalosporinases, but they fall under separate treatment guidance.
-Q: A child with Enterobacter cloacae bacteraemia is improving on ceftriaxone started empirically, the source is controlled and the infection is not severe. What does the guidance allow?
+Q: A child with a non-severe Enterobacter cloacae urinary infection, not bacteraemic, is improving on ceftriaxone started empirically and the source is controlled. What does the guidance allow?
 * Completing the ceftriaxone course may be reasonable
 - Ceftriaxone must be stopped immediately in every case
 - Ceftriaxone should be continued for all invasive infections
@@ -304,10 +304,10 @@ Q: An isolate of Klebsiella aerogenes from blood has a cefepime MIC of 4 µg/mL.
 - Ceftriaxone
 - Piperacillin-tazobactam
 - Ceftolozane-tazobactam
-E: Cefepime is suggested at an MIC of 8 µg/mL or less; above that, use a carbapenem.
+E: Cefepime is suggested at an MIC of 8 µg/mL or less, provided no ESBL has been identified; above that, use a carbapenem.
 W: A carbapenem is reserved for a cefepime MIC above 8 micrograms/mL; using one at an MIC of 4 escalates unnecessarily and promotes carbapenem resistance.
 W: Ceftriaxone risks selecting a derepressed mutant during treatment, which is the central hazard of the inducible AmpC organisms.
-W: Piperacillin-tazobactam is a potent AmpC inducer and tazobactam does not inhibit AmpC, so the combination offers no protection.
+W: Piperacillin-tazobactam is only a weak AmpC inducer, but AmpC hydrolyses piperacillin and tazobactam protects it poorly, so it is not suggested for invasive infection.
 W: Ceftolozane-tazobactam is specifically not suggested for AmpC-producing Enterobacterales; it is reserved for difficult-to-treat Pseudomonas aeruginosa.
 Q: Why does the inoculum effect matter when choosing therapy for ESBL-E infection?
 * At high bacterial density, such as in an abscess, β-lactamase production rises and agents that test susceptible may fail
@@ -368,7 +368,7 @@ Q: An isolate of K. pneumoniae produces KPC. Which preferred agent should prompt
 - Eravacycline
 E: Resistance arises in about 10% of cases with ceftazidime-avibactam, against under 3% with imipenem-relebactam and meropenem-vaborbactam.
 W: Meropenem-vaborbactam selects resistance in under 3% of treated KPC infections, because vaborbactam binds the enzyme covalently and reversibly in a way less easily escaped by point mutation.
-W: Imipenem-relebactam likewise selects resistance in under 3%, and relebactam also restores imipenem activity where porin loss contributes.
+W: Imipenem-relebactam likewise selects resistance in under 3%; when it does fail, the usual cause is reduced permeability from ompK35 and ompK36 porin disruption.
 W: Cefiderocol is an alternative rather than a preferred agent for KPC, used mainly for metallo-enzyme producers and for difficult-to-treat Pseudomonas.
 W: Eravacycline is an alternative tetracycline derivative, and like the other tetracyclines it achieves low serum and urinary levels, so it is not used for bacteraemia or urinary infection.
 Q: What proportion of NDM-producing Enterobacterales remain susceptible to cefiderocol in United States surveillance?
@@ -468,7 +468,7 @@ Q: Which newer agent should a laboratory NOT be expected to help with when a DTR
 E: All four of the others should be tested, because their activity against DTR isolates varies between agents.
 W: Ceftolozane-tazobactam should be tested, because it retains activity against many difficult-to-treat isolates and is a preferred option.
 W: Ceftazidime-avibactam should be tested, since avibactam restores activity against AmpC hyperproducers and some carbapenemase producers.
-W: Imipenem-relebactam should be tested; relebactam also helps where porin loss contributes to carbapenem resistance.
+W: Imipenem-relebactam should be tested; relebactam protects imipenem from the pseudomonal AmpC, although OprD loss and efflux can still defeat it.
 W: Cefiderocol should be tested, particularly when a metallo-enzyme is suspected or the isolate comes from a region where VIM is common.
 Q: A patient with DTR P. aeruginosa pneumonia improves initially on ceftolozane-tazobactam then deteriorates at day 10. What is the most important next step?
 * Repeat cultures and susceptibility testing, because resistance emerges during therapy in about 20%
@@ -527,7 +527,7 @@ W: Monotherapy does not prevent emergent resistance; roughly 20% of Pseudomonas 
 W: Availability is not the reason; the partner drugs are widely available, but adding them increases toxicity without demonstrated benefit.
 
 @T amr-crab-steno-deep | Oncologic emergencies and supportive care | CRAB and Stenotrophomonas: evidence and pitfalls | easy | IDSA AMR Guidance 2026
-R: CRAB and Stenotrophomonas maltophilia share two problems: separating colonisation from infection, and a thin evidence base. For CRAB the ATTACK trial gives the strongest data yet, with sulbactam-durlobactam plus imipenem beating colistin plus imipenem on both 28-day survival and clinical cure; over 95% of United States isolates are susceptible, so it can be started before results return. The carbapenem is added for complementary penicillin-binding protein coverage, and may reasonably be stopped after sustained improvement during a long course such as osteomyelitis. For S. maltophilia the preference for cefiderocol rests largely on neutropenic animal models, breakpoints exist for only four agents (cefiderocol, levofloxacin, minocycline and TMP-SMX), and the familiar options each have a specific weakness: TMP-SMX gives stasis at best, levofloxacin selects resistance in about 20%, and tigecycline lacks breakpoints and adequate serum levels.
+R: CRAB and Stenotrophomonas maltophilia share two problems: separating colonisation from infection, and a thin evidence base. For CRAB the ATTACK trial gives the strongest data yet, with sulbactam-durlobactam plus imipenem beating colistin plus imipenem on both 28-day survival and clinical cure; over 95% of United States isolates are susceptible, so it can be started before results return. The carbapenem is added for complementary penicillin-binding protein coverage, and may reasonably be stopped after sustained improvement during a long course such as osteomyelitis. For S. maltophilia the preference for cefiderocol rests largely on neutropenic animal models, breakpoints exist for only four agents in current use (cefiderocol, levofloxacin, minocycline and TMP-SMX), and the familiar options each have a specific weakness: TMP-SMX gives stasis at best, levofloxacin selects resistance in about 20%, and tigecycline lacks breakpoints and adequate serum levels.
 N: Durlobactam is a diazabicyclooctane related to avibactam and inhibits Ambler classes A, C and D but not class B.
 N: In one trial of cefiderocol for CRAB, 28-day survival was 51% against 82% for mainly polymyxin-based comparators, while observational data and meta-analyses have been more favourable.
 N: Minocycline has oral bioavailability of about 95% and about 90% of S. maltophilia isolates are susceptible, which makes it the preferred tetracycline and a usable step-down.
@@ -620,17 +620,17 @@ W: Curing every patient is the opposite of what happened; 28-day survival was 51
 W: Fatal nephrotoxicity in most patients was not the problem; cefiderocol is notably less nephrotoxic than the polymyxins it was compared with.
 W: Never having been studied in CRAB is untrue; the CREDIBLE-CR trial specifically included carbapenem-resistant Acinetobacter.
 W: Superiority to sulbactam-durlobactam has never been shown; the two have not been compared head to head, and the ATTACK data favour the sulbactam combination.
-Q: For how many agents are susceptibility breakpoints available for Stenotrophomonas maltophilia?
+Q: For how many agents in current use can a laboratory report an interpretable MIC for Stenotrophomonas maltophilia?
 * Four — cefiderocol, levofloxacin, minocycline and TMP-SMX
 - All commonly used antibiotics
 - None at all
 - Only TMP-SMX
 - Only the β-lactams
-E: The shortage of breakpoints is one reason treatment of this organism is poorly standardised.
+E: CLSI lists six agents, but ticarcillin-clavulanate is no longer made and chloramphenicol is rarely used because of toxicity, which leaves four.
 W: All commonly used antibiotics is far from the case; the shortage of breakpoints is one reason treatment of this organism is so poorly standardised.
-W: None at all is wrong; four agents do have breakpoints — cefiderocol, levofloxacin, minocycline and TMP-SMX.
+W: None at all is wrong; four usable agents have CLSI breakpoints. It is aztreonam-avibactam that has neither a CLSI nor an FDA breakpoint for this organism.
 W: Only TMP-SMX understates it by three; the other three agents also have CLSI breakpoints.
-W: Only the beta-lactams is wrong on both counts: beta-lactams are largely inactive against this organism because of the L1 and L2 enzymes, and they lack breakpoints.
+W: Only the beta-lactams is wrong: cefiderocol is the one usable beta-lactam with a breakpoint, and the ceftazidime breakpoint has been withdrawn because L1 and L2 inactivate it.
 Q: Why does aztreonam need to be paired with avibactam against S. maltophilia?
 * Aztreonam escapes the L1 metallo-β-lactamase but is hydrolysed by the L2 cephalosporinase, which avibactam inhibits
 - Avibactam has intrinsic activity against this organism

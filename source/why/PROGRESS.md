@@ -80,14 +80,14 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | heme/13b_coag_extra.txt | 18 | done |
 | heme/14_vascular.txt | 40 | done (2 duplicate pairs noted) |
 | heme/35_transfusion.txt | 38 | done |
-| pizzo/h02_22_pred_glioma.txt | 25 | done |
+| pizzo/h02_22_pred_glioma.txt | 14 | done |
 | pizzo/h16_all.txt | 17 | done |
 | pizzo/h17_aml.txt | 10 | done |
 | pizzo/h18_19_lymph.txt | 11 | done |
 | pizzo/h21_29_histio_gct.txt | 12 | done |
 | pizzo/h23_nb.txt | 11 | done |
 | pizzo/h24_wt.txt | 12 | done |
-| pizzo/h25_27_sarc.txt | 18 | done |
+| pizzo/h25_27_sarc.txt | 12 | done |
 | pizzo/h28_22_os_cns.txt | 13 | done |
 | pizzo/h32_rb.txt | 16 | done |
 | pizzo/h45_36_late_inf.txt | 12 | done |
@@ -97,9 +97,9 @@ Order: oncology (Lanzkowsky) → heme → Pizzo → zz drills.
 | pizzo/h_more4.txt | 12 | done |
 | pizzo/h_more5.txt | 9 | done |
 | pizzo/h_more6.txt | 50 | done |
-| pizzo/hz01_15_basics.txt | 31 | done |
-| pizzo/hz05_09_diag.txt | 22 | done |
-| pizzo/hz10_14 to hz38_53, p2_*, p3_* | 165 | done |
+| pizzo/hz01_15_basics.txt | 6 | done |
+| pizzo/hz05_09_diag.txt | 6 | done |
+| pizzo/hz10_14 to hz38_53, p2_*, p3_* | 218 | done |
 
 | zz_coldrills.txt | 140 | done (each wrong option now names what it really matches, from the Collections table; tool source/tools/coldrill_why.py) |
 | zz_essaydrills.txt | 241 | done (each wrong option names the essay it really belongs to, looked up in the Written-mode outlines; about 220 old lines had named the wrong essay; tool source/tools/essaydrill_why.py) |

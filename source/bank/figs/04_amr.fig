@@ -25,13 +25,13 @@ J: Reserve aztreonam-avibactam, ceftazidime-avibactam, meropenem-vaborbactam, im
 @G f-amr-ampc | AmpC Enterobacterales: induction and drug choice | amr-esbl-ampc,amr-esbl-deep | w-amr-esbl
 C: Moderate-risk species: Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii and Hafnia alvei.
 H: The inducible ampC shield, in four steps
-S: [Step 1] Wild type: chromosomal ampC dormant, low-level baseline resistance || [Step 2] Exposure to a potent inducer such as piperacillin-tazobactam || [Step 3] Derepression triggers massive enzyme production || [Step 4] !r Hydrolysis of ceftriaxone, cefotaxime, ceftazidime and piperacillin-tazobactam
+S: [Step 1] Wild type: chromosomal ampC dormant, low-level baseline resistance || [Step 2] Exposure to a β-lactam switches ampC on, or selects mutants that overproduce it || [Step 3] Derepression triggers massive enzyme production || [Step 4] !r Hydrolysis of ceftriaxone, cefotaxime, ceftazidime and piperacillin-tazobactam
 J: A ceftriaxone-susceptible isolate can test resistant after only a few doses
 T: Situation | Action
-R: Cefepime MIC 8 µg/mL or less (susceptible or SDD) | Cefepime — a weak inducer, stable to AmpC hydrolysis
+R: Cefepime MIC 8 µg/mL or less (susceptible or SDD) | Cefepime, if no ESBL is present — a weak inducer, stable to AmpC hydrolysis
 R: Cefepime MIC above 8 µg/mL | Carbapenem
 R: Ceftriaxone, cefotaxime or ceftazidime | Not suggested for invasive infection; a non-severe infection already improving with good source control may be completed
-R: Piperacillin-tazobactam | Not suggested for invasive infection — a potent inducer, and tazobactam does not inhibit AmpC
+R: Piperacillin-tazobactam | Not suggested for invasive infection — a weak inducer, but hydrolysed by AmpC and poorly protected by tazobactam
 R: Ceftolozane-tazobactam | Not suggested for AmpC-E
 R: Newer agents (aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam, meropenem-vaborbactam, cefiderocol) | Active, but reserved for carbapenem-resistant organisms
 R: TMP-SMX, fluoroquinolones, aminoglycosides, tetracyclines | Not AmpC substrates — usable when susceptible and the site allows
@@ -43,7 +43,7 @@ S: [Urinary tract] Uncomplicated cystitis: single-dose aminoglycoside, ciproflox
 N: Complicated UTI: ciprofloxacin, levofloxacin or TMP-SMX, or an IV agent if unstable || -
 N: Susceptibility to the oral options is often low — test and confirm || -
 N: Colistin, not polymyxin B, is renally cleared as active drug and so can be used in urine || -
-S: [No carbapenemase] Ertapenem-resistant but meropenem or imipenem MIC 1 or less: extended-infusion meropenem or imipenem || [KPC — class A] !g Ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam || [NDM, VIM, IMP — metallo] !g Aztreonam-avibactam or cefiderocol || [OXA-48-like — class D] !g Ceftazidime-avibactam
+S: [No carbapenemase] Ertapenem-resistant but both meropenem and imipenem MIC 1 or less: extended-infusion meropenem or imipenem || [KPC — class A] !g Ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam || [NDM, VIM, IMP — metallo] !g Aztreonam-avibactam or cefiderocol || [OXA-48-like — class D] !g Ceftazidime-avibactam
 N: If no carbapenem is active: aztreonam-avibactam, ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam || Resistance on therapy about 10% with ceftazidime-avibactam against under 3% with the other two || If aztreonam-avibactam is unavailable: ceftazidime-avibactam plus aztreonam || Alternatives: aztreonam-avibactam, cefiderocol
 J: Eravacycline and tigecycline are alternatives only — never for bloodstream or urinary infection
 J: !r Combination therapy is not routinely suggested once an active agent has been identified
@@ -76,7 +76,7 @@ N: If critically ill or source control is poor, a newer agent the isolate tests 
 S: - || [Complicated UTI] Cefiderocol, ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam
 N: - || [Pneumonia] !g Ceftolozane-tazobactam preferred
 N: - || [Other sites] Ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam; cefiderocol as an alternative
-J: Carbapenemase producers: KPC — cefiderocol, ceftazidime-avibactam or imipenem-relebactam. Metallo-enzymes (NDM, VIM, IMP) — cefiderocol preferred
+J: Carbapenemase producers: KPC — cefiderocol, ceftazidime-avibactam or imipenem-relebactam. Metallo-enzymes (NDM, VIM, IMP) — cefiderocol preferred; aztreonam-avibactam is not suggested in Pseudomonas
 J: !r Resistance emerges during therapy in about 20% — repeat cultures if the patient does not improve
 J: No combination therapy once susceptibility to an active agent is confirmed; nebulised antibiotics are not suggested routinely
 
@@ -111,8 +111,8 @@ R: CRE — KPC | Class A serine carbapenemase | Ceftazidime-avibactam, imipenem-
 R: CRE — NDM, VIM, IMP | Class B metallo-β-lactamase | Aztreonam-avibactam or cefiderocol | Rarely available | Avibactam, relebactam and vaborbactam do not inhibit metallo-enzymes
 R: CRE — OXA-48-like | Class D serine carbapenemase | Ceftazidime-avibactam | Rarely available | Vaborbactam and relebactam are poorly active
 R: DTR P. aeruginosa | Porin loss, AmpC, efflux, PBP change | Ceftolozane-tazobactam (preferred for pneumonia), ceftazidime-avibactam or imipenem-relebactam | Rarely available | Do not add a second drug once an active agent is confirmed
-R: CRAB | OXA carbapenemases, ADC, porin loss, efflux | Sulbactam-durlobactam plus imipenem or meropenem | Minocycline | Ampicillin-sulbactam combinations are a bridge, not the goal
-R: S. maltophilia | Intrinsic L1 and L2 β-lactamases | Cefiderocol monotherapy | Minocycline or levofloxacin | Ceftazidime is inactive; TMP-SMX gives stasis only
+R: CRAB | OXA carbapenemases, ADC, porin loss, efflux | Sulbactam-durlobactam plus imipenem or meropenem | None established | Ampicillin-sulbactam combinations are a bridge, not the goal
+R: S. maltophilia | Intrinsic L1 and L2 β-lactamases | Cefiderocol monotherapy | Levofloxacin, minocycline or TMP-SMX, only after sustained improvement | Ceftazidime is inactive; TMP-SMX gives stasis only
 
 @G f-amr-newagents | Newer agents: what each one is and where it fits | amr-agents,amr-principles | w-amr-esbl,w-amr-cre
 C: Five agents approved or repositioned since 2024, with the single feature that explains each one.
@@ -132,3 +132,23 @@ S: [3] !r Inhibitor is overwhelmed // Several β-lactamases, or high-level expre
 D: Dose ratio is only 8:1 piperacillin to tazobactam, against 2:1 for ceftolozane-tazobactam
 B: !g Use a carbapenem for ESBL-E infection outside the urinary tract
 J: The one exception: an improving uncomplicated cystitis may simply be completed
+
+@G f-amr-inducer | AmpC: which β-lactams switch it on, and which survive it | amr26-ampc,amr-esbl-ampc,amr-esbl-deep | w-amr-esbl
+C: Two separate questions. A drug is useful only if AmpC cannot break it down (IDSA AMR guidance 2026).
+T: Drug | Switches ampC on? | Broken down by AmpC? | Use in moderate-risk species
+R: Ampicillin, first-generation cephalosporins, cephamycins | Strongly | Yes, even at basal levels | No — intrinsic resistance
+R: Imipenem | Strongly | No, stable | Active
+R: Meropenem, ertapenem | Not formally studied | No, generally stable | Active
+R: Ceftriaxone, cefotaxime, ceftazidime, aztreonam | Weakly | Yes | Avoid in invasive infection
+R: Piperacillin-tazobactam | Weakly | Yes; tazobactam protects poorly | Avoid in invasive infection
+R: Cefepime | Weakly | No, stable | Preferred if MIC is 8 or less and no ESBL
+J: Moderate risk: Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii, Hafnia alvei. Serratia, Morganella and Providencia: follow the susceptibility result
+
+@G f-amr-enzyme-species | Same enzyme, different organism, different drug | amr26-cre,amr26-pseudo,amr-cre-deep | w-amr-cre,w-amr-pseudo
+C: The commonest trap in enzyme-directed therapy: what works in Enterobacterales may not work in Pseudomonas.
+T: Enzyme | Enterobacterales | Pseudomonas aeruginosa
+R: KPC | Meropenem-vaborbactam, ceftazidime-avibactam or imipenem-relebactam | Cefiderocol, ceftazidime-avibactam or imipenem-relebactam, by test result; not ceftolozane-tazobactam
+R: NDM (Enterobacterales); NDM, VIM, IMP (Pseudomonas) | Aztreonam-avibactam or cefiderocol | Cefiderocol; not aztreonam-avibactam
+R: OXA-48-like | Ceftazidime-avibactam; not meropenem-vaborbactam or imipenem-relebactam | Not a typical Pseudomonas enzyme
+R: None, porin loss | Extended-infusion meropenem or imipenem if both are active | High-dose traditional β-lactam by prolonged infusion if susceptible
+J: Detecting the gene does not replace susceptibility testing

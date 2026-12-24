@@ -147,7 +147,7 @@ E: The 2026 IDSA AMR guidance gives adult doses only; paediatric β-lactam dosin
 W: Paediatric dosing is published separately.
 W: Neonatal dosing is not covered.
 W: The document has no paediatric weight bands.
-W: Renal dose changes are included, but the population is all adults.
+W: The dosing table assumes normal renal and hepatic function; it is not a renal-dosing table, although a few agents have a higher dose for augmented clearance.
 Q: Which statement about colonisation and resistant Gram-negative organisms is correct?
 * Treating colonisation drives further resistance and exposes patients to avoidable harm
 - Any positive culture for a resistant organism requires treatment
@@ -172,10 +172,11 @@ W: AmpC and ADC are cephalosporinases.
 W: TEM-1 and SHV-1 are narrow-spectrum penicillinases.
 
 @T amr-esbl-ampc | Oncologic emergencies and supportive care | ESBL and AmpC Enterobacterales: treatment | easy | IDSA AMR Guidance 2026
-R: For ESBL-E the site of infection decides the drug. Uncomplicated cystitis can be treated with a single-dose aminoglycoside, gepotidacin, nitrofurantoin, pivmecillinam, sulopenem or TMP-SMX, with oral fosfomycin as an alternative for E. coli only. Complicated UTI is treated with TMP-SMX, ciprofloxacin or levofloxacin when susceptible, and with cefepime-enmetazobactam or a carbapenem when it is not. Outside the urinary tract a carbapenem is preferred — meropenem or imipenem if the patient is critically ill or hypoalbuminaemic — with oral step-down to ciprofloxacin, levofloxacin or TMP-SMX once the patient responds. Piperacillin-tazobactam, cefepime and the cephamycins are not used for definitive therapy of ESBL-E outside the bladder even when they test susceptible. For organisms at moderate risk of inducible AmpC (Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii and Hafnia alvei) cefepime is suggested when the MIC is 8 µg/mL or less; ceftriaxone and piperacillin-tazobactam are avoided for invasive disease, and non-β-lactams remain fully active because they are not AmpC substrates.
+R: For ESBL-E the site of infection decides the drug. Uncomplicated cystitis can be treated with a single-dose aminoglycoside, gepotidacin, nitrofurantoin, pivmecillinam, sulopenem or TMP-SMX, with oral fosfomycin as an alternative for E. coli only. Complicated UTI is treated with TMP-SMX, ciprofloxacin or levofloxacin when susceptible, and with cefepime-enmetazobactam or a carbapenem when it is not. Outside the urinary tract a carbapenem is preferred — meropenem or imipenem if the patient is critically ill or hypoalbuminaemic — with oral step-down to ciprofloxacin, levofloxacin or TMP-SMX once the patient responds. Piperacillin-tazobactam, cefepime and the cephamycins are not used for definitive therapy of ESBL-E outside the bladder even when they test susceptible. For organisms at moderate risk of inducible AmpC (Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii and Hafnia alvei) cefepime is suggested when the MIC is 8 µg/mL or less and no ESBL has been identified; ceftriaxone and piperacillin-tazobactam are avoided for invasive disease, and non-β-lactams remain fully active because they are not AmpC substrates.
 N: ESBL-E most often means E. coli, K. pneumoniae or K. oxytoca, although any Gram-negative organism can carry the genes.
 N: Newer agents (aztreonam-avibactam, ceftazidime-avibactam, meropenem-vaborbactam, imipenem-relebactam, ceftolozane-tazobactam, cefiderocol) work against ESBL-E but are deliberately reserved for carbapenem-resistant organisms.
 N: AmpC is raised by three mechanisms: inducible chromosomal expression, constitutive hyperexpression from regulatory mutations (ampD, ampR, ampG), and plasmid-mediated genes (blaCMY, blaDHA, blaACT, blaFOX, blaMIR).
+N: Differs from older teaching (SPACE, SPICE and ESCPM mnemonics): the 2026 guidance drops them. Only E. cloacae complex, K. aerogenes, C. freundii and H. alvei count as moderate risk; Serratia, Morganella and Providencia are treated by their susceptibility result, because clinically significant AmpC production occurs in under 5%.
 N: Induction can turn a ceftriaxone-susceptible isolate into a resistant one during therapy, sometimes after only a few doses.
 N: Plasmid AmpC genes are found in under 10% of ceftriaxone-non-susceptible United States isolates, mostly E. coli (CMY-2) and K. pneumoniae (CMY and DHA types).
 Q: Which agents are preferred for uncomplicated cystitis caused by an ESBL-producing organism?
@@ -338,7 +339,7 @@ Q: Which newer β-lactam is specifically not suggested for AmpC-E infections?
 - Imipenem-relebactam
 - Meropenem-vaborbactam
 - Aztreonam-avibactam
-E: Ceftolozane–tazobactam is not suggested for AmpC-producing Enterobacterales, because tazobactam does not protect it against AmpC.
+E: Ceftolozane–tazobactam is not suggested for AmpC-producing Enterobacterales, because tazobactam protects only weakly against AmpC; in one study it was active against 19% of AmpC-producing Enterobacter cloacae.
 W: Ceftazidime–avibactam is active against AmpC.
 W: Imipenem–relebactam is active against AmpC.
 W: Meropenem–vaborbactam is active against AmpC.
@@ -367,7 +368,7 @@ W: Conjugation, transduction and transformation are ways genes spread between ba
 W: Biofilm, sporulation and quorum sensing are bacterial behaviours.
 
 @T amr-cre-pseudo | Oncologic emergencies and supportive care | CRE and DTR Pseudomonas aeruginosa: treatment | easy | IDSA AMR Guidance 2026
-R: For CRE the carbapenemase decides the drug. KPC producers are treated with ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam; resistance emerges during therapy in about 10% with ceftazidime-avibactam against under 3% with the other two. NDM and other metallo-enzymes need aztreonam-avibactam or cefiderocol, with ceftazidime-avibactam plus aztreonam as a substitute where aztreonam-avibactam is unavailable. OXA-48-like producers are treated with ceftazidime-avibactam. Isolates that do not make a carbapenemase but are ertapenem-resistant while meropenem or imipenem MICs remain 1 µg/mL or less are treated with extended-infusion meropenem or imipenem. Eravacycline and tigecycline are alternatives but never for bloodstream or urinary infection, and combination therapy is not routinely suggested. For P. aeruginosa, traditional β-lactams are preferred whenever the isolate is susceptible, even if carbapenems are not; true DTR isolates are treated with ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam, with ceftolozane-tazobactam preferred for pneumonia and cefiderocol as an alternative.
+R: For CRE the carbapenemase decides the drug. KPC producers are treated with ceftazidime-avibactam, imipenem-relebactam or meropenem-vaborbactam; resistance emerges during therapy in about 10% with ceftazidime-avibactam against under 3% with the other two. NDM and other metallo-enzymes need aztreonam-avibactam or cefiderocol, with ceftazidime-avibactam plus aztreonam as a substitute where aztreonam-avibactam is unavailable. OXA-48-like producers are treated with ceftazidime-avibactam. Isolates that do not make a carbapenemase but are ertapenem-resistant while both the meropenem and imipenem MICs remain 1 µg/mL or less are treated with extended-infusion meropenem or imipenem. Eravacycline and tigecycline are alternatives but never for bloodstream or urinary infection, and combination therapy is not routinely suggested. For P. aeruginosa, traditional β-lactams are preferred whenever the isolate is susceptible, even if carbapenems are not; true DTR isolates are treated with ceftazidime-avibactam, ceftolozane-tazobactam or imipenem-relebactam, with ceftolozane-tazobactam preferred for pneumonia and cefiderocol as an alternative.
 N: CRE uncomplicated cystitis: a single-dose aminoglycoside, ciprofloxacin, levofloxacin, nitrofurantoin or TMP-SMX, accepting that susceptibility to these is often low; colistin, oral fosfomycin (E. coli), gepotidacin or pivmecillinam are alternatives.
 N: Colistin is renally cleared in its active form and polymyxin B is not, so colistin — not polymyxin B — can be used for urinary infection.
 N: Carbapenemase producers account for 35–83% of CRE in the United States. KPC is spreading beyond K. pneumoniae; NDM has risen sharply since 2021 and OXA-48-like more gradually.
@@ -620,7 +621,7 @@ Q: What proportion of NDM-producing CRAB isolates remain susceptible to cefidero
 - Under 10%
 - All of them
 E: About 60% of NDM-producing CRAB isolates remain susceptible to cefiderocol.
-W: Over 95% applies to CRAB isolates in general.
+W: Over 90% is the cefiderocol figure for CRAB isolates in general, not for NDM producers.
 W: 80% overstates it for NDM producers.
 W: Under 10% understates it.
 W: NDM production clearly reduces activity.

@@ -833,9 +833,9 @@ function written() {
   window._wr = render; render();
 }
 function noteLi(n) {
-  const diff = /differs from lanzkowsky|contradicts lanzkowsky/i.test(n);
+  const dm = /(?:differs from|contradicts) (lanzkowsky|pizzo|older teaching)/i.exec(n), diff = !!dm;
   const upd = !diff && /update beyond lanzkowsky|\bupdate\b|^update:/i.test(n);
-  const badge = diff ? '<span class="nb nbd">⚠ Differs from Lanzkowsky</span>' : upd ? '<span class="nb nbu">Update</span>' : '';
+  const badge = diff ? '<span class="nb nbd">⚠ Differs from ' + ({ lanzkowsky: 'Lanzkowsky', pizzo: 'Pizzo' }[dm[1].toLowerCase()] || 'older teaching') + '</span>' : upd ? '<span class="nb nbu">Update</span>' : '';
   return `<li${diff ? ' class="ndiff"' : ''}>${badge}${esc(n)}</li>`;
 }
 function notesHtml(t) { return t.notes && t.notes.length ? `<ul class="notes">${t.notes.map(noteLi).join('')}</ul>` : ''; }
