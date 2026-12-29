@@ -1,0 +1,133 @@
+# SAMPLE LECTURE (placeholder). It shows the Masters Series layout until real lectures are added.
+# Delete this file, or replace its contents, once the first real lecture is ready.
+# The format is explained in source/bank/masters/README.md.
+
+@M nb-masters | Neuroblastoma | Staging, risk groups and the biology behind them
+
+@X sample-expert | Expert name (placeholder) | Role and institution go here
+B: A short biography goes here: training, field of expertise and the trials or guidelines the expert is known for.
+
+@L sample-nb-risk | Sample lecture: neuroblastoma staging and risk | sample-expert | 40 min | 2026
+SAMPLE
+D: Placeholder lecture that shows how a Masters Series lecture looks: video, chapters, transcript, slides and 5 quick MCQs per subtopic.
+V:
+S:
+TR: [00:00] Sample transcript. The real transcript of the recorded lecture goes here, one paragraph per line. A time in square brackets at the start of a line lets the reader tap it to jump the video to that point.
+TR: [00:45] Each paragraph is searchable from the Masters Series page, so a student can find the exact place where the expert discussed a term.
+TR: [12:00] This is where the second subtopic of the sample lecture would start.
+
+@U sample-nb-inrgss | INRG staging (INRGSS) | 00:00
+R: The INRG Staging System is decided before treatment from imaging. L1 is a localised tumour with no image-defined risk factors (IDRFs) in one body compartment; L2 is locoregional with one or more IDRFs; M is distant metastatic disease; MS is metastases limited to skin, liver and/or bone marrow (under 10% tumour cells) in a child under 18 months.
+Q: What does the INRG Staging System (INRGSS) use to assign a stage?
+* Pretreatment imaging, using image-defined risk factors
+- The extent of surgical resection
+- Lymph node status at surgery
+- Response to induction chemotherapy
+- MYCN copy number
+E: INRGSS is a pretreatment staging system: the stage comes from imaging, with image-defined risk factors deciding between L1 and L2.
+W: Surgical extent is the basis of the older INSS, not INRGSS.
+W: Lymph node status at surgery is part of INSS staging, not INRGSS.
+W: Response to treatment is used for response assessment, not for staging.
+W: MYCN is a risk factor in the INRG classification, not part of the stage.
+Q: A localised abdominal neuroblastoma encases the superior mesenteric artery on CT. What is its INRGSS stage?
+* L2
+- L1
+- M
+- MS
+- Stage 3
+E: Vessel encasement is an image-defined risk factor, so a localised tumour with it is L2.
+W: L1 requires no image-defined risk factors.
+W: M requires distant metastases.
+W: MS needs metastases to skin, liver or marrow in a child under 18 months.
+W: Stage 3 is an INSS stage, not an INRGSS stage.
+Q: Which finding is allowed in INRGSS stage MS?
+* Bone marrow involvement below 10% tumour cells
+- Cortical bone metastases
+- Lung metastases
+- Age 24 months at diagnosis
+- Distant lymph node metastases
+E: MS allows metastases to skin, liver and bone marrow, with marrow tumour cells below 10%, in a child under 18 months.
+W: Cortical bone disease makes it stage M, not MS.
+W: Lung metastases make it stage M.
+W: MS is limited to children under 18 months.
+W: Distant node spread makes it stage M.
+Q: Which imaging test is most widely used to look for bone and marrow spread of neuroblastoma?
+* MIBG scintigraphy
+- Plain chest radiograph
+- Echocardiography
+- Renal ultrasound
+- Brain MRI
+E: About 90% of neuroblastomas take up MIBG, so MIBG scintigraphy is the standard test for skeletal and marrow spread.
+W: A chest radiograph does not survey bone or marrow.
+W: Echocardiography has no role in staging.
+W: Ultrasound looks at the primary, not at distant bone or marrow.
+W: Brain MRI is not a survey for bone and marrow spread.
+Q: A 3-year-old has neuroblastoma with distant bone metastases. What is the INRGSS stage?
+* M
+- MS
+- L1
+- L2
+- Stage 4S
+E: Distant metastases outside the MS pattern, or in a child aged 18 months or older, make it stage M.
+W: MS applies only under 18 months and excludes cortical bone disease.
+W: L1 is localised disease.
+W: L2 is locoregional disease.
+W: 4S is the older INSS term, and it would not fit this child either.
+
+@U sample-nb-risk-factors | Risk factors in the INRG classification | 12:00
+R: The INRG pretreatment classification combines stage with age (cut-off 18 months), histology (INPC, which uses age, differentiation and the mitosis-karyorrhexis index), MYCN status, 11q status and DNA ploidy. MYCN amplification and segmental chromosome changes such as 11q loss carry a poor outlook; hyperdiploidy is favourable in infants.
+Q: How is MYCN amplification defined in the INRG classification?
+* More than a 4-fold increase in MYCN signals relative to chromosome 2
+- Any detectable MYCN expression
+- A 2-fold increase in MYCN signals
+- Loss of one MYCN allele
+- A point mutation in MYCN
+E: INRG defines MYCN amplification as more than a 4-fold increase in MYCN signals compared with the chromosome 2 reference.
+W: MYCN expression alone does not mean amplification.
+W: A 2-fold gain is a gain, not amplification.
+W: MYCN amplification is an increase in copies, not a loss.
+W: Amplification is a copy number change, not a point mutation.
+Q: What age cut-off does the INRG classification use?
+* 18 months
+- 12 months
+- 2 years
+- 5 years
+- 6 months
+E: The INRG classification uses 18 months as its age cut-off.
+W: 12 months was the older cut-off used before INRG.
+W: 2 years is not an INRG cut-off.
+W: 5 years is not an INRG cut-off.
+W: 6 months is not an INRG cut-off.
+Q: Which genetic change is a prognostic factor in the INRG classification?
+* 11q aberration
+- 17p gain
+- Trisomy 21
+- t(9;22)
+- 5q deletion
+E: 11q aberration is a segmental change that carries a poorer outlook, and it is one of the INRG prognostic factors.
+W: 17q gain, not 17p, is the common segmental gain in neuroblastoma, and it is not an INRG factor.
+W: Trisomy 21 is not a neuroblastoma risk factor.
+W: t(9;22) is the Philadelphia translocation of CML and some ALL.
+W: 5q deletion belongs to myeloid disease.
+Q: In an infant with neuroblastoma, which DNA ploidy is favourable?
+* Hyperdiploid (DNA index above 1)
+- Diploid (DNA index 1)
+- Hypodiploid
+- Near-tetraploid
+- Ploidy has no prognostic value
+E: Hyperdiploid tumours (DNA index above 1) do better in infants, so ploidy is one of the INRG factors.
+W: Diploid tumours have a poorer outlook in infants.
+W: Hypodiploidy is not the favourable pattern.
+W: Near-tetraploidy is not the favourable pattern.
+W: Ploidy is prognostic in infants, which is why INRG uses it.
+Q: Which features does the International Neuroblastoma Pathology Classification (INPC) use?
+* Age, grade of differentiation and mitosis-karyorrhexis index
+- MYCN status and ploidy
+- Tumour size and site
+- Urine catecholamines
+- LDH and ferritin
+E: INPC (the Shimada system) grades histology as favourable or unfavourable from age, differentiation and the mitosis-karyorrhexis index.
+W: MYCN and ploidy are separate INRG factors, not part of INPC.
+W: Size and site are not part of the INPC.
+W: Catecholamines help diagnosis, not histological grading.
+W: LDH and ferritin are serum markers, not histology.

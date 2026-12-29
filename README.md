@@ -8,6 +8,7 @@ A pediatric oncology MCQ web app organized into small topics (for example, *Gene
 - **Study mode:** shows the topic summary, then each question with a "Show answer" button.
 - **Mistakes and Quick 20:** redo the questions you got wrong, or take a random mix.
 - **Compete:** race friends on the same 20 MCQs with a live scoreboard (see `source/multiplayer/`).
+- **Masters Series:** recorded expert lectures with video, transcript, slides and 5 quick MCQs per subtopic (see `source/bank/masters/README.md`).
 - Progress is saved in the browser (localStorage). There is no login.
 
 It is a single static file (`index.html`), so it works on GitHub Pages as is.

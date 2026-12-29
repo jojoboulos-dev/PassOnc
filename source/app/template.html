@@ -286,6 +286,30 @@ body:not(.mpon) .mponly{display:none!important}
 .mpboard .sc{text-align:center;flex:none}.mpboard .sc b{display:block;font-size:22px;line-height:1}.mpboard .sc small{font-size:11px;color:var(--muted)}
 .mpbar{display:block;height:6px;border-radius:9px;background:var(--surface-2);overflow:hidden}.mpbar i{display:block;height:100%;background:var(--ok);border-radius:9px}
 .mpstrip{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:14px 0 -6px;padding:8px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:14px;flex-wrap:wrap}
+/* ===== Masters Series ===== */
+.lvl.masters{background:color-mix(in srgb,var(--accent) 22%,transparent);color:#7a5200}
+@media (prefers-color-scheme:dark){.lvl.masters{color:var(--accent)}}
+.vid{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden;margin:12px 0 4px;box-shadow:var(--shadow)}
+.vid iframe,.vid video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.vid.empty{background:var(--surface-2);display:grid;place-items:center;text-align:center;padding:16px;box-shadow:none;border:1px dashed var(--line)}
+.vid.empty b{display:block;font-size:16px;margin-bottom:2px}
+.slidebox{position:relative;width:100%;aspect-ratio:16/10;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface-2);margin:10px 0}
+.slidebox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.xp{display:flex;gap:12px;align-items:flex-start;margin:12px 0 0}
+.xp .av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;background:var(--brand);color:#fff;object-fit:cover}
+@media (prefers-color-scheme:dark){.xp .av{color:#131e3e}}
+.xp b{display:block;font-size:15px}.xp .hint{display:block}
+.xp details.more{margin-top:4px}.xp details.more p{margin:6px 0 0;font-size:14.5px}
+.mstabs{margin:16px 0 10px}
+.ch{display:flex;gap:10px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.ch:first-child{border-top:0}
+.ch .tx{flex:1;min-width:0}.ch .tx b{display:block;font-size:15px}
+.ch .btn{padding:8px 12px;font-size:13.5px;flex:none}
+.tsb{flex:none;border:1px solid var(--line);background:var(--surface-2);border-radius:8px;padding:2px 7px;font-size:12.5px;font-weight:700;color:var(--brand-2);font-variant-numeric:tabular-nums}
+.tsb:disabled{color:var(--muted);cursor:default}
+.trp{display:flex;gap:10px;align-items:flex-start;padding:10px 16px;border-top:1px solid var(--line);font-size:15px;line-height:1.55}
+.trp:first-child{border-top:0}.trp p{margin:0;flex:1;min-width:0}
+.samplebar{background:color-mix(in srgb,var(--accent) 16%,var(--surface));border:1px solid var(--accent);border-radius:12px;padding:10px 12px;font-size:14px;margin:10px 0}
 </style>
 </head>
 <body>
@@ -367,28 +391,30 @@ function favBtn(kind, id) {
 }
 function favList() {
   store.fav = store.fav || {};
-  const out = { topic: [], coll: [], fig: [], essay: [] };
+  const out = { topic: [], coll: [], fig: [], essay: [], lecture: [] };
   const W = BANK.written || [], C = BANK.collections || [];
   Object.keys(store.fav).forEach(k => {
     const i = k.indexOf(':'), kind = k.slice(0, i), id = k.slice(i + 1);
     if (kind === 'topic' && T[id]) out.topic.push({ id, name: T[id].topic, sub: T[id].group + ' · ' + T[id].qs.length + ' questions', act: `runStudy(['${id}'])` });
     if (kind === 'coll') { const c = C.find(x => x.id === id); if (c) out.coll.push({ id, name: c.title, sub: c.s.reduce((n, x) => n + x.i.length, 0) + ' entries', act: `go('collections','${id}')` }); }
     if (kind === 'fig' && FIG[id]) out.fig.push({ id, name: FIG[id].title, sub: 'Algorithm', act: `showFig('${id}')` });
+    if (kind === 'lecture') { const l = msLec(id)[1]; if (l) out.lecture.push({ id, name: l.title, sub: 'Masters Series · ' + (msExperts(l).map(x => x.name).join(', ') || 'lecture'), act: `lecture('${msId(id)}')` }); }
     if (kind === 'essay') { const w = W.find(x => x.id === id); if (w) out.essay.push({ id, name: w.q, sub: w.group + ' · ' + w.marks + ' marks', act: `essay('${id}')` }); }
   });
   return out;
 }
 function favs() {
   session = null;
-  const f = favList(), n = f.topic.length + f.coll.length + f.fig.length + f.essay.length;
+  const f = favList(), n = f.topic.length + f.coll.length + f.fig.length + f.essay.length + f.lecture.length;
   const sec = (title, kind, items) => items.length ? `<h2>${title}</h2><div class="card list">${items.map(x =>
     `<div class="task favrow" onclick="${x.act}"><span><b>${esc(x.name)}</b><br><span class="hint">${esc(x.sub)}</span></span>${favBtn(kind, x.id)}</div>`).join('')}</div>` : '';
   $('#app').innerHTML = `<h1>Favourites</h1>
-   <p class="lead">${n ? n + ' saved item' + (n > 1 ? 's' : '') + '. Tap the star anywhere in the app to add or remove.' : 'Nothing saved yet. Tap the ☆ beside any topic, collection, algorithm or essay to keep it here.'}</p>
+   <p class="lead">${n ? n + ' saved item' + (n > 1 ? 's' : '') + '. Tap the star anywhere in the app to add or remove.' : 'Nothing saved yet. Tap the ☆ beside any topic, collection, algorithm, essay or lecture to keep it here.'}</p>
    ${sec('Topics', 'topic', f.topic)}
    ${sec('Collections', 'coll', f.coll)}
    ${sec('Algorithms', 'fig', f.fig)}
-   ${sec('Essays', 'essay', f.essay)}`;
+   ${sec('Essays', 'essay', f.essay)}
+   ${sec('Masters Series', 'lecture', f.lecture)}`;
   setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
 }
 function paintHeader() { $('#logoSub').textContent = SUBJ[store.subj].logo; document.querySelectorAll('#subjSw button').forEach(b => b.classList.toggle('on', b.dataset.s === store.subj)); document.title = 'Pass' + SUBJ[store.subj].logo + ' — Pediatric ' + SUBJ[store.subj].name + ' Question Bank'; }
@@ -420,6 +446,8 @@ function go(view, arg) {
   if (view === 'written') return written();
   if (view === 'collections') return collections(arg);
   if (view === 'compete') return compete(arg);
+  if (view === 'masters') return masters();
+  if (view === 'lecture') return lecture(arg);
 }
 
 function home() {
@@ -448,6 +476,7 @@ function home() {
     ${tile('📖', '#fff4d6', 'Study a topic', 'Summary, diagrams, answers', "go('pick','study')")}
     ${tile('🔁', '#ffe5e1', 'Mistakes', wrong ? wrong + ' to redo' : 'None yet', 'startMistakes()', !wrong)}
     ${tile('⭐', '#e6f6ec', 'Favourites', nFav ? nFav + ' saved' : 'Star what matters', "go('favs')")}
+    ${MS.length ? tile('🎓', '#ece6ff', 'Masters Series', MS.reduce((n, m) => n + m.l.length, 0) + ' expert lecture' + (MS.reduce((n, m) => n + m.l.length, 0) === 1 ? '' : 's') + ' · video & MCQs', "go('masters')") : ''}
     ${(BANK.figs || []).length ? tile('🧭', '#efe8ff', 'Algorithms', BANK.figs.length + ' charts & risk tables', "go('figs')") : ''}
     ${store.subj === 'onc' ? tile('🗂️', '#e3f6f8', 'Collections', 'Compare across diseases', "go('collections')") : ''}
     ${store.subj === 'onc' ? tile('✍️', '#fde8f3', 'Essays', (BANK.written || []).length + ' past questions', "go('written')") : ''}
@@ -464,6 +493,7 @@ function more() {
   const row = (ic, t, s, a) => `<button class="task" onclick="${a}"><span class="ti sm">${ic}</span><span><b>${t}</b><br><span class="hint">${s}</span></span><span class="go">›</span></button>`;
   $('#app').innerHTML = `<h1>More</h1><div class="card list">
     ${row('🏆', 'Compete', 'Race friends on 20 MCQs with a live scoreboard', "go('compete')").replace('class="task"', 'class="task mponly"')}
+    ${MS.length ? row('🎓', 'Masters Series', 'Expert lectures with transcripts, slides and quick MCQs', "go('masters')") : ''}
     ${row('ℹ️', 'About PassOnc', 'Sources and counts', "go('about')")}
     ${row('⚙️', 'Settings', 'New cards per day, level, reminders', "go('settings')")}
     ${row('💾', 'Back up progress', 'Save a file, or restore from one', 'backupMenu()')}
@@ -642,7 +672,8 @@ function endQuiz() {
    ${Object.keys(weak).length ? `<h2>Topics to revisit</h2><div>${Object.entries(weak).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<span class="pill">${esc(T[id].topic)} (${n})</span>`).join('')}</div>` : ''}
    ${s.missed.length ? `<h2>What you missed</h2><ul class="missed">${s.missed.map(m => `<li><div>${esc(m.q.q)}</div><div class="hint">You chose: ${esc(m.q.o[m.pick])}</div><div class="a">${esc(m.q.o[m.q.a])}</div><div class="hint">${esc(m.q.e)}</div></li>`).join('')}</ul>` : ''}`;
   const weakIds = Object.keys(weak);
-  setActions(`<button class="btn ghost" onclick="home()">Home</button>${weakIds.length ? `<button class="btn full" onclick='runStudy(${JSON.stringify(weakIds)})'>Study weak topics</button>` : ''}`);
+  const back = s.back ? `<button class="btn ghost" onclick="lecture('${msId(s.back)}')">Lecture</button>` : '';
+  setActions(`<button class="btn ghost" onclick="home()">Home</button>${back}${weakIds.length ? `<button class="btn full" onclick='runStudy(${JSON.stringify(weakIds)})'>Study weak topics</button>` : ''}`);
   session = null; window.scrollTo(0, 0);
 }
 
@@ -851,6 +882,7 @@ function about() {
   <p class="hint">Every question and summary was written for this app as paraphrase, not copied text. It's a study aid, not a clinical reference: check doses and protocols against current trial documents and your institution's guidance.</p>
   <h2>Counts</h2>
   <p>${['onc', 'heme', 'pizzo'].map(sj => { const ts = BANK.topics.filter(t => t.subj === sj); return `<b>${SUBJ[sj].name}:</b> ${ts.length} topics · ${ts.reduce((n, t) => n + t.qs.length, 0)} questions (${['easy', 'hard'].map(l => ts.filter(t => t.level === l).reduce((n, t) => n + t.qs.length, 0) + ' ' + l).join(', ')})`; }).join('<br>')}</p>
+  ${MS.length ? `<h2>Masters Series</h2><p>Recorded lectures by leading experts, each with its transcript, slides and 5 quick MCQs per subtopic: ${MS.reduce((n, m) => n + m.l.length, 0)} lecture(s) · ${BANK.topics.filter(t => t.subj === 'masters').reduce((n, t) => n + t.qs.length, 0)} MCQs.</p>` : ''}
   <h2>Hematology section</h2>
   <p>The <b>Heme</b> switch at the top opens a separate hematology bank built from the hematology chapters of Lanzkowsky (anemias, marrow failure, hemoglobinopathies, white cells, platelets, coagulation, vascular anomalies, transfusion). It has its own topics, stats and progress.</p>
   <h2>Other good sources for pediatric oncology questions</h2>
@@ -1285,14 +1317,157 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'Enter' && session.done) nextQ();
 });
 
+/* ===== Masters Series: expert lectures with video, transcript, slides and 5 quick MCQs per subtopic ===== */
+const MS = BANK.masters || [], MX = BANK.experts || {};
+const msId = s => String(s).replace(/[^\w-]/g, '');
+function msLec(id) { for (const m of MS) for (const l of m.l) if (l.id === id) return [m, l]; return [null, null]; }
+function msSecs(t) { const p = String(t || '').trim().split(':').map(Number); if (!t || p.some(isNaN)) return null; return p.reduce((a, b) => a * 60 + b, 0); }
+function msTr(line) { const m = /^\[(\d{1,2}(?::\d{2}){1,2})\]\s*(.*)$/.exec(line); return m ? { at: m[1], s: msSecs(m[1]), txt: m[2] } : { at: '', s: null, txt: line }; }
+function msUrl(u) { // https anywhere, or a file in this site (e.g. masters/slides/x.pdf)
+  if (/^https:\/\/[^\s"'<>]+$/i.test(u)) return u;
+  if (/^[\w][\w./-]*$/.test(u) && !u.includes('..')) return (IS_APP ? 'https://jojoboulos-dev.github.io/PassOnc/' : '') + u;
+  return '';
+}
+function msSrc(v) {
+  if (!v) return null; let m;
+  if ((m = /^youtube:([\w-]{6,})$/i.exec(v)) || (m = /(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{6,})/i.exec(v))) return { k: 'yt', id: m[1] };
+  if ((m = /^vimeo:(\d+)(?:\/(\w+))?$/i.exec(v)) || (m = /vimeo\.com\/(?:video\/)?(\d+)(?:\/(\w+))?/i.exec(v))) return { k: 'vimeo', id: m[1], h: m[2] || '' };
+  const u = msUrl(v); if (!u) return null;
+  if (/\.m3u8(\?|$)/i.test(u)) return { k: 'hls', url: u };
+  if (/\.(mp4|webm|m4v|mov)(\?|$)/i.test(u)) return { k: 'file', url: u };
+  return /^https:/i.test(u) ? { k: 'embed', url: u } : null; // Bunny Stream, Cloudflare Stream or any player made to be embedded
+}
+function msCanSeek(l) { const s = msSrc(l.v); return !!s && s.k !== 'embed'; }
+function msPlayer(l, start) {
+  const s = msSrc(l.v), st = start ? Math.max(0, Math.floor(start)) : 0;
+  const ifr = src => `<div class="vid"><iframe src="${esc(src)}" title="${esc(l.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe></div>`;
+  if (!s) return `<div class="vid empty"><div><b>🎬 Video coming soon</b><span class="hint">The recorded lecture will appear here once it is uploaded.</span></div></div>`;
+  if (s.k === 'yt') return ifr(`https://www.youtube-nocookie.com/embed/${s.id}?rel=0&playsinline=1${st ? '&start=' + st + '&autoplay=1' : ''}`);
+  if (s.k === 'vimeo') return ifr(`https://player.vimeo.com/video/${s.id}?dnt=1${s.h ? '&h=' + s.h : ''}${st ? '&autoplay=1#t=' + st + 's' : ''}`);
+  if (s.k === 'embed') return ifr(s.url);
+  return `<div class="vid"><video id="msv" controls playsinline preload="metadata" ${s.k === 'file' ? `src="${esc(s.url)}"` : ''}></video></div>`;
+}
+function msAttach(l, start) { // start <video> players (HLS needs hls.js outside Safari)
+  const v = $('#msv'), s = msSrc(l.v); if (!v || !s) return;
+  const go = () => { if (start) { v.currentTime = start; v.play().catch(() => {}); } };
+  if (s.k === 'file') { if (start) v.addEventListener('loadedmetadata', go, { once: true }); return; }
+  if (v.canPlayType('application/vnd.apple.mpegurl')) { v.src = s.url; if (start) v.addEventListener('loadedmetadata', go, { once: true }); return; }
+  const run = () => { if (!window.Hls || !Hls.isSupported()) { v.outerHTML = '<div class="vid empty"><div><b>This video can’t play in this browser</b></div></div>'; return; }
+    const h = new Hls(); h.loadSource(s.url); h.attachMedia(v); if (start) h.on(Hls.Events.MANIFEST_PARSED, go); };
+  if (window.Hls) return run();
+  const sc = document.createElement('script'); sc.src = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js'; sc.onload = run; sc.onerror = run; document.head.appendChild(sc);
+}
+function msSeek(sec) {
+  const l = (window._msCur || {}).l; if (!l || sec == null) return;
+  const v = $('#msv');
+  if (v) { v.currentTime = sec; v.play().catch(() => {}); }
+  else if (msCanSeek(l)) { $('#msvid').innerHTML = msPlayer(l, sec); msAttach(l, sec); }
+  $('#msvid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function msSlides(l) {
+  const u = msUrl(l.s || '');
+  if (!u) return `<div class="card"><p style="margin:0"><b>Slides coming soon</b></p><p class="hint" style="margin:4px 0 0">The lecture slides will appear here once they are added.</p></div>`;
+  const open = (label, href) => `<a class="btn ghost" style="display:inline-block;text-decoration:none" href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`;
+  const abs = new URL(u, location.href).href; let m;
+  if ((m = /docs\.google\.com\/presentation\/d\/([\w-]+)/.exec(u)))
+    return `<div class="slidebox"><iframe src="https://docs.google.com/presentation/d/${m[1]}/embed?start=false&loop=false" title="Slides" allowfullscreen loading="lazy"></iframe></div>${open('Open slides ↗', u)}`;
+  if (/\.(pptx?|ppsx?)(\?|$)/i.test(u))
+    return `<div class="slidebox"><iframe src="https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(abs)}" title="Slides" allowfullscreen loading="lazy"></iframe></div>${open('Download PowerPoint', u)}`;
+  if (/\.pdf(\?|$)/i.test(u))
+    return `${matchMedia('(min-width:700px)').matches ? `<div class="slidebox"><iframe src="${esc(u)}" title="Slides" loading="lazy"></iframe></div>` : ''}${open('Open slides (PDF) ↗', u)}`;
+  return /^https:/i.test(u) ? `<div class="slidebox"><iframe src="${esc(u)}" title="Slides" allowfullscreen loading="lazy"></iframe></div>${open('Open slides ↗', u)}` : open('Open slides ↗', u);
+}
+function msExperts(l) { return l.x.map(x => MX[x]).filter(Boolean); }
+function msXHtml(x) {
+  const ini = x.name.replace(/\(.*?\)/g, '').split(/\s+/).filter(w => /^[A-Z]/.test(w) && !/^(Dr|Prof)\.?$/.test(w)).slice(0, 2).map(w => w[0]).join('') || '★';
+  const ph = msUrl(x.photo || '');
+  return `<div class="xp">${ph ? `<img class="av" src="${esc(ph)}" alt="">` : `<span class="av">${esc(ini)}</span>`}<div style="flex:1;min-width:0"><b>${esc(x.name)}</b><span class="hint">${esc(x.role)}</span>
+    ${x.bio ? `<details class="more"><summary>About the expert</summary><p>${esc(x.bio)}</p></details>` : ''}</div></div>`;
+}
+function msStats(l) { let n = 0, seen = 0, ok = 0; l.u.forEach(u => { const t = T[u.id]; if (!t) return; const s = tStats(t); n += s.n; seen += s.seen; ok += s.ok; }); return { n, seen, ok }; }
+function msQuiz(ids, lid) {
+  ids = ids.filter(id => T[id]); const pool = shuffle(ids.flatMap(id => T[id].qs)); if (!pool.length) return;
+  const l = msLec(lid)[1];
+  runQuiz(pool, 'Masters · ' + (ids.length === 1 ? T[ids[0]].topic : l ? l.title : 'lecture')); if (session) session.back = lid;
+}
+function masters() {
+  session = null;
+  const nL = MS.reduce((n, m) => n + m.l.length, 0);
+  setActions(`<button class="btn ghost full" onclick="home()">Home</button>`);
+  if (!nL) { $('#app').innerHTML = `<h1>Masters Series</h1><p class="lead">Recorded lectures by leading experts are on their way.</p>`; return; }
+  $('#app').innerHTML = `<h1>Masters Series</h1>
+    <p class="lead">Recorded lectures by leading experts in each topic, with the full transcript, the slides and 5 quick MCQs for every subtopic.</p>
+    <input class="search" id="q" placeholder="Search lectures, experts, subtopics and transcripts" oninput="window._ms(this.value)">
+    <div id="mslist"></div>`;
+  const hl = (t, f) => { const e = esc(t); if (!f) return e; const i = e.toLowerCase().indexOf(f); return i < 0 ? e : e.slice(0, i) + '<mark>' + e.slice(i, i + f.length) + '</mark>' + e.slice(i + f.length); };
+  const row = (l, f) => { const xs = msExperts(l), st = msStats(l);
+    return `<div class="task favrow" role="button" tabindex="0" onclick="lecture('${msId(l.id)}')" onkeydown="if(event.key==='Enter'){lecture('${msId(l.id)}')}"><span class="ti sm">🎓</span><span><b>${hl(l.title, f)}</b><br><span class="hint">${hl(xs.map(x => x.name).join(', ') || 'Expert to be announced', f)}${l.dur ? ' · ' + esc(l.dur) : ''} · ${l.u.length} subtopic${l.u.length === 1 ? '' : 's'} · ${st.seen ? st.ok + '/' + st.n + ' MCQs right' : st.n + ' MCQs'}</span></span>${favBtn('lecture', l.id)}</div>`; };
+  const render = f => {
+    f = (f || '').toLowerCase().trim();
+    let html = MS.map(m => {
+      const ls = m.l.filter(l => !f || [l.title, l.d, m.title, ...msExperts(l).flatMap(x => [x.name, x.role]), ...l.u.map(u => T[u.id] ? T[u.id].topic : '')].join(' ').toLowerCase().includes(f));
+      if (!ls.length) return '';
+      return `<details class="group" open><summary><span class="chev">▸</span>${hl(m.title, f)}<span class="count">${ls.length} lecture${ls.length === 1 ? '' : 's'}</span></summary>${m.d && !f ? `<div class="topic"><span class="hint">${esc(m.d)}</span></div>` : ''}<div class="card list" style="border:0;border-radius:0;box-shadow:none;border-top:1px solid var(--line)">${ls.map(l => row(l, f)).join('')}</div></details>`;
+    }).join('');
+    if (f.length > 2) {
+      const hits = []; MS.forEach(m => m.l.forEach(l => l.tr.forEach(line => { const p = msTr(line); if (p.txt.toLowerCase().includes(f)) hits.push([l, p]); })));
+      if (hits.length) html += `<h2>In the transcripts (${hits.length})</h2><div class="card list">${hits.slice(0, 60).map(([l, p]) =>
+        `<div class="trp" role="button" tabindex="0" style="cursor:pointer" onclick="lecture('${msId(l.id)}',${p.s == null ? 'null' : p.s},'tr')"><span class="tsb">${p.at ? esc(p.at) : '¶'}</span><p><span class="hint">${esc(l.title)}</span><br>${hl(p.txt, f)}</p></div>`).join('')}</div>`;
+    }
+    $('#mslist').innerHTML = html || '<p class="hint">Nothing found.</p>';
+  };
+  window._ms = render; render('');
+}
+function lecture(id, at, tab) {
+  session = null;
+  const [m, l] = msLec(id); if (!l) return masters();
+  window._msCur = { l };
+  const xs = msExperts(l), allIds = l.u.map(u => u.id).filter(id => T[id]);
+  const nQ = allIds.reduce((n, id) => n + T[id].qs.length, 0), seek = msCanSeek(l);
+  $('#app').innerHTML = `<p class="qtopic" style="margin-top:16px"><span class="lvl masters">MASTERS</span>${esc(m.title)}${l.dur ? ' · ' + esc(l.dur) : ''}${l.date ? ' · ' + esc(l.date) : ''}</p>
+    <div class="titlerow"><h1 style="margin-top:2px">${esc(l.title)}</h1>${favBtn('lecture', l.id)}</div>
+    ${l.sample ? '<div class="samplebar"><b>Sample lecture.</b> The expert, video, slides and transcript here are placeholders that show the layout. The MCQs are real.</div>' : ''}
+    <div id="msvid">${msPlayer(l, at)}</div>
+    ${xs.map(msXHtml).join('')}
+    ${l.d ? `<p class="lead" style="margin-top:12px">${esc(l.d)}</p>` : ''}
+    <div class="seg mstabs" id="mstabs">${[['ch', 'Subtopics & MCQs'], ['tr', 'Transcript'], ['sl', 'Slides']].map(([k, n]) => `<button data-k="${k}" onclick="window._mst('${k}')">${n}</button>`).join('')}</div>
+    <div id="mspane"></div>`;
+  msAttach(l, at);
+  const panes = {
+    ch: () => l.u.length ? `<div class="card list">${l.u.map(u => { const t = T[u.id]; if (!t) return ''; const s = tStats(t), sec = msSecs(u.at);
+      return `<div class="ch">${u.at ? `<button class="tsb" ${seek && sec != null ? `onclick="msSeek(${sec})"` : 'disabled'} aria-label="Play from ${esc(u.at)}">${esc(u.at)}</button>` : ''}
+        <div class="tx"><b>${esc(t.topic)}</b><span class="hint">${s.n} MCQs · ${s.seen ? s.ok + '/' + s.seen + ' correct' : 'not started'}</span></div>
+        <div class="pbar" title="${s.n ? Math.round(s.ok / s.n * 100) : 0}% right"><i style="width:${s.n ? s.ok / s.n * 100 : 0}%"></i></div>
+        <button class="btn" onclick="msQuiz(['${msId(u.id)}'],'${msId(l.id)}')" ${s.n ? '' : 'disabled'}>Quiz</button></div>`; }).join('')}</div>
+      <p class="hint">Each subtopic has 5 quick MCQs. A wrong answer shows why, with a quick review of the subtopic.</p>`
+      : '<p class="hint">No subtopics yet.</p>',
+    tr: () => l.tr.length ? `<input class="search" id="trq" placeholder="Search this transcript" oninput="window._msf(this.value)"><div class="card list" id="trl"></div>`
+      : '<div class="card"><p style="margin:0"><b>Transcript coming soon</b></p><p class="hint" style="margin:4px 0 0">The full transcript will appear here once it is added.</p></div>',
+    sl: () => msSlides(l)
+  };
+  window._msf = f => {
+    f = (f || '').toLowerCase().trim();
+    const hl = t => { const e = esc(t); if (!f) return e; const i = e.toLowerCase().indexOf(f); return i < 0 ? e : e.slice(0, i) + '<mark>' + e.slice(i, i + f.length) + '</mark>' + e.slice(i + f.length); };
+    const ps = l.tr.map(msTr).filter(p => !f || p.txt.toLowerCase().includes(f));
+    $('#trl').innerHTML = ps.map(p => `<div class="trp">${p.at ? `<button class="tsb" ${seek && p.s != null ? `onclick="msSeek(${p.s})"` : 'disabled'}>${esc(p.at)}</button>` : ''}<p>${hl(p.txt)}</p></div>`).join('') || '<div class="trp"><p class="hint">Nothing matches.</p></div>';
+  };
+  window._mst = k => {
+    document.querySelectorAll('#mstabs button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+    $('#mspane').innerHTML = panes[k](); if (k === 'tr' && l.tr.length) window._msf('');
+  };
+  window._mst(tab && panes[tab] ? tab : 'ch');
+  setActions(`<button class="btn ghost" onclick="go('masters')">All lectures</button><button class="btn full" ${nQ ? '' : 'disabled'} onclick="msQuiz(${esc(JSON.stringify(allIds.map(msId)))},'${msId(l.id)}')">All ${nQ} MCQs</button>`);
+  if (at != null && tab === 'tr') setTimeout(() => $('#msvid').scrollIntoView({ block: 'start' }), 50);
+}
+
 /* ===== Navigation: browser/Android back button, tab bar, header chips ===== */
 const NAV = []; let navIdx = -1, navLock = false;
-const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'favs', 'settings', 'backupMenu', 'compete', 'mpLobby', 'mpBoard', 'mpPlay'];
+const SCREENS = ['home', 'today', 'more', 'about', 'written', 'collections', 'figList', 'showFig', 'essay', 'pick', 'runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'favs', 'settings', 'backupMenu', 'compete', 'mpLobby', 'mpBoard', 'mpPlay', 'masters', 'lecture'];
 const SESSIONISH = ['runQuiz', 'runStudy', 'startSrs', 'startMistakes', 'mpPlay'];
 function chrome(name) {
   const inS = !!(session && !session.over);
   document.body.classList.toggle('insession', inS);
-  const tabOf = { home: 'home', today: 'today', pick: 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', settings: 'more', backupMenu: 'more', collections: 'home', figList: 'home', showFig: 'home', favs: 'home', compete: 'home', mpLobby: 'home', mpBoard: 'home' }[name];
+  const tabOf = { home: 'home', today: 'today', pick: 'pick-quiz', written: 'written', essay: 'written', more: 'more', about: 'more', settings: 'more', backupMenu: 'more', collections: 'home', figList: 'home', showFig: 'home', favs: 'home', compete: 'home', mpLobby: 'home', mpBoard: 'home', masters: 'home', lecture: 'home' }[name];
   if (tabOf) document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === tabOf));
   try { const c = srsCounts(), st = store.streak || {}, alive = st.last === todayKey() || st.last === todayKey(Date.now() - DAY);
     $('#streakChip').textContent = '🔥 ' + (alive ? st.n || 0 : 0); $('#dueChip').textContent = '📚 ' + (c.due + c.learn + c.newLeft); } catch (e) {}
